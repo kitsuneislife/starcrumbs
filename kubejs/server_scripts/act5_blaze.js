@@ -43,3 +43,81 @@ ServerEvents.tick(event => {
   act5Ticks = 0
   act5SyncAll(event.server)
 })
+
+// ------------------------------------------------------------------ Recipes
+ServerEvents.recipes(event => {
+  // The Twelve-Eyed Gate: a void world has no stronghold, so the team forges
+  // the twelve frames itself. Hepatizon needs blazing-blood heat (1400 C),
+  // which ties the End to this act; the eyes stay sealed until the Act V gate.
+  event.shaped('minecraft:end_portal_frame', [' P ', 'OHO', 'OOO'], {
+    P: 'minecraft:ender_pearl',
+    O: 'minecraft:obsidian',
+    H: 'tconstruct:hepatizon_ingot'
+  }).id('modpack:act5/end_portal_frame')
+
+  // Blood Calls Blood: superheated mixing turns lava into blazing blood, but
+  // only with blood already in the basin. The first blood is still a heart;
+  // after that the team automates what Act IV did by hand.
+  event.custom({
+    type: 'create:mixing',
+    heatRequirement: 'superheated',
+    ingredients: [
+      { item: 'minecraft:blaze_rod' },
+      { fluidTag: 'tconstruct:blazing_blood', amount: 50 },
+      { fluid: 'minecraft:lava', amount: 100 }
+    ],
+    results: [{ fluid: 'tconstruct:blazing_blood', amount: 250 }]
+  }).id('modpack:act5/blood_calls_blood')
+
+  // Ichor without Nether islands: earth slime steeped in blazing blood.
+  // Opens cinderslime (gold + ichor + scorched stone).
+  event.custom({
+    type: 'create:mixing',
+    heatRequirement: 'heated',
+    ingredients: [
+      { tag: 'forge:slimeball/earth' },
+      { fluidTag: 'tconstruct:blazing_blood', amount: 50 }
+    ],
+    results: [{ fluid: 'tconstruct:ichor', amount: 250 }]
+  }).id('modpack:act5/ichor_from_blood')
+
+  // Knightslime before the End: sky slime and molten ender stand in for ender
+  // slime (an Act VI resource), at a hotter forge than the stock alloy.
+  event.custom({
+    type: 'tconstruct:alloy',
+    inputs: [
+      { tag: 'forge:molten_cobalt', amount: 90 },
+      { tag: 'tconstruct:sky_slime', amount: 250 },
+      { tag: 'forge:ender', amount: 250 },
+      { tag: 'tconstruct:molten_obsidian', amount: 250 }
+    ],
+    result: { fluid: 'tconstruct:molten_knightslime', amount: 180 },
+    temperature: 1150
+  }).id('modpack:act5/knightslime_from_sky')
+
+  // Gate pearls for the two Act V gateways (kubejs/data/modpack/gateways).
+  event.custom({
+    type: 'gateways:gate_recipe',
+    pattern: ['MCM', 'CBC', 'MCM'],
+    key: {
+      M: { item: 'minecraft:magma_block' },
+      C: { item: 'minecraft:magma_cream' },
+      B: { item: 'tconstruct:blazing_blood_bucket' }
+    },
+    result: { item: 'gateways:gate_pearl' },
+    gateway: 'modpack:magma_tide'
+  }).id('modpack:act5/gate_magma_tide')
+
+  event.custom({
+    type: 'gateways:gate_recipe',
+    pattern: ['HMH', 'GBG', 'HMH'],
+    key: {
+      H: { item: 'tconstruct:hepatizon_ingot' },
+      M: { item: 'minecraft:magma_block' },
+      G: { tag: 'forge:storage_blocks/gold' },
+      B: { item: 'tconstruct:blazing_blood_bucket' }
+    },
+    result: { item: 'gateways:gate_pearl' },
+    gateway: 'modpack:ancient_forge'
+  }).id('modpack:act5/gate_ancient_forge')
+})

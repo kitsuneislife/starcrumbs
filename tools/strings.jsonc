@@ -16,5 +16,9 @@
   "modpack.end.opened": {
     "en": "Your island has earned the End. The eyes will seat now.",
     "pt": "Sua ilha conquistou o End. Agora os olhos encaixam."
-  }
+  },
+  // Gateway names: Gateways to Eternity names a gate by its id with ':' as '.'.
+  "modpack.magma_tide": { "en": "Magma Tide", "pt": "Maré de Magma" },
+  "modpack.ancient_forge": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },
+  "modpack.gateway.forgemaster": { "en": "The Forgemaster", "pt": "O Mestre da Forja" }
 }

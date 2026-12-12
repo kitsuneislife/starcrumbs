@@ -28,3 +28,9 @@ execute unless score #end_highlands act5 matches 1 run say TEST FAIL no outer En
 # Quest command rewards: wrong syntax prints "Incorrect argument" (a test failure);
 # with nobody online they only report that no player was found.
 kubejs stages add @a end
+dimdungeons givekey advanced @a
+dimdungeons givekey basic @a 1
+
+# Act 5 gateways (kubejs/data/modpack/gateways) cannot be opened from the
+# console: open_gateway needs a player as placer. A clean load shows in
+# logs/latest.log as "Registered 9 gateways" (7 stock + magma_tide, ancient_forge).

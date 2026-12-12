@@ -171,5 +171,8 @@
   "modpack.nether.sealed": "The portal will not take. The Nether stays sealed until Act III.",
   "modpack.end.eye_refused": "The eye will not seat. The frame waits for the end of Act V.",
   "modpack.end.sealed": "The portal will not take you. The End stays sealed until the end of Act V.",
-  "modpack.end.opened": "Your island has earned the End. The eyes will seat now."
+  "modpack.end.opened": "Your island has earned the End. The eyes will seat now.",
+  "modpack.magma_tide": "Magma Tide",
+  "modpack.ancient_forge": "The Ancient Forge",
+  "modpack.gateway.forgemaster": "The Forgemaster"
 }
