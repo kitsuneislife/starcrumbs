@@ -53,5 +53,24 @@
   "modpack.act4.wakes.member": {
     "en": "Your island woke the Nether: the blazes you kill drop blazing hearts.",
     "pt": "A sua ilha despertou o Nether: os blazes que você mata deixam corações flamejantes."
-  }
+  },
+  "modpack.end.eye_refused": {
+    "en": "The eye will not seat. The frame waits for the end of Act V.",
+    "pt": "O olho não encaixa. A moldura espera o fim do Ato V."
+  },
+  "modpack.end.sealed": {
+    "en": "The portal will not take you. The End stays sealed until the end of Act V.",
+    "pt": "O portal não te leva. O End fica selado até o fim do Ato V."
+  },
+  "modpack.end.opened": {
+    "en": "Your island has earned the End. The eyes will seat now.",
+    "pt": "Sua ilha conquistou o End. Agora os olhos encaixam."
+  },
+  // Titles shown by Act V quest rewards (tools/quests/act5_blaze.jsonc).
+  "modpack.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
+  "modpack.act5.gate": { "en": "The End is open", "pt": "O End está aberto" },
+  // Gateway names: Gateways to Eternity names a gate by its id with ':' as '.'.
+  "modpack.magma_tide": { "en": "Magma Tide", "pt": "Maré de Magma" },
+  "modpack.ancient_forge": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },
+  "modpack.gateway.forgemaster": { "en": "The Forgemaster", "pt": "O Mestre da Forja" }
 }

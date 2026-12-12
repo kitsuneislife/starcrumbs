@@ -2,8 +2,11 @@
   "End": {
   
     // Should end generate as in default world type? [default: false]
-    "Default": false,
-    
+    // Modpack: a real End (dragon island, outer islands, End cities, shulkers)
+    // for Act 6. It is reached only through a crafted portal and sealed until
+    // the Act 5 gate (kubejs/startup_scripts/act5_end_seal.js).
+    "Default": true,
+
     // Should the main island be generated as normal? [default: true]
     "mainIsland": true
   },

@@ -126,6 +126,11 @@
       // They are the only blazing blood source.
       "modpack:blazing_heart"
     ],
+    "5": [
+      // The Ancient Forge gateway reward (kubejs/data/modpack/gateways); gateway
+      // rewards are not modelled as recipes.
+      "minecraft:netherite_upgrade_smithing_template"
+    ],
     "6": [
       // The End.
       "entity:minecraft:shulker", "entity:minecraft:ender_dragon", "minecraft:end_stone",
@@ -169,6 +174,8 @@
     // Act 5 Blaze.
     "fluid:blazing_blood": 5, "material:tconstruct:manyullyn": 5, "material:tconstruct:hepatizon": 5,
     "material:tconstruct:queens_slime": 5, "minecraft:netherite_ingot": 4, "tconstruct:manyullyn_ingot": 5,
+    // Act 5 alloys this act opens (act5_blaze.js) and the crafted End portal frame.
+    "material:tconstruct:knightslime": 5, "material:tconstruct:cinderslime": 5, "fluid:ichor": 5, "tconstruct:knightslime_ingot": 5, "tconstruct:cinderslime_ingot": 5, "minecraft:netherite_upgrade_smithing_template": 5, "minecraft:end_portal_frame": 5,
     // Act 6 End.
     "minecraft:shulker_shell": 6, "minecraft:elytra": 6, "tconstruct:ender_slime_ball": 6,
     "modifier:tconstruct:unbreakable": 6, "modifier:tconstruct:wings": 6,

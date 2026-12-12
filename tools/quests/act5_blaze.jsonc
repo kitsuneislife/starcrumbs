@@ -1,0 +1,616 @@
+// Act V "Blaze" (P6): the forge burns white-hot. Rows: y 0 blood and the loop,
+// y 2.5 alloys, y 5 Tier 4 gear and netherite, y 7.5 late Create, y 10 Botania
+// Terra; gateways, dungeons and bosses above (y -2.5, mostly optional); the
+// team gate on the right. Design and numbers: docs/knowledge/act5-blaze.md.
+// Depends on the Act II gate until the Act IV chapter lands (relink then).
+{
+  "key": "act5_blaze",
+  "order": 5,
+  "icon": "tconstruct:blazing_blood_bucket",
+  "title": { "en": "Act V · Blaze", "pt": "Ato V · Chama" },
+  "subtitle": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
+  "quests": [
+    {
+      "key": "white_hot",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "tconstruct:blazing_blood_bucket",
+      "deps": ["act4_nether/wakes"],
+      "title": { "en": "White-Hot", "pt": "Brasa Branca" },
+      "description": {
+        "en": [
+          "Blazes no longer melt: the smeltery spits them out. Only a &6blazing heart&r, torn from a blaze by someone who has earned the Nether, melts into &6blazing blood&r.",
+          "Blood burns at 1500 °C. Lava never could. With it in the fuel tank, the alloys of the deep finally pour.",
+          "",
+          "Fill a bucket with blazing blood."
+        ],
+        "pt": [
+          "Blazes não derretem mais: a fundição os cospe de volta. Só um &6coração ardente&r, arrancado de um blaze por quem conquistou o Nether, derrete em &6sangue ardente&r.",
+          "O sangue queima a 1500 °C. A lava nunca conseguiu. Com ele no tanque de combustível, as ligas das profundezas finalmente escorrem.",
+          "",
+          "Encha um balde com sangue ardente."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:blazing_blood_bucket" } ],
+      "rewards": [
+        { "type": "command", "command": "/title {p} title {\"translate\":\"modpack.act5.white_hot\",\"color\":\"gold\"}", "elevate": true },
+        { "type": "command", "command": "/execute at {p} run playsound minecraft:entity.blaze.death master {p} ~ ~ ~ 1 0.5", "elevate": true },
+        { "type": "xp_levels", "value": 5 }
+      ]
+    },
+    {
+      "key": "blood_calls_blood",
+      "x": 2, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "create:blaze_cake",
+      "deps": ["white_hot"],
+      "title": { "en": "Blood Calls Blood", "pt": "Sangue Chama Sangue" },
+      "description": {
+        "en": [
+          "Hearts are slow. Blood is greedy.",
+          "In a &6superheated&r basin (a blaze burner fed a blaze cake), &650 mb of blazing blood, a blaze rod and 100 mb of lava&r become &6250 mb of blood&r. A rod cast from blood closes the loop: from now on the fuel makes itself, and nobody hunts blazes by hand again.",
+          "",
+          "Bake a blaze cake to superheat the burner."
+        ],
+        "pt": [
+          "Corações são lentos. Sangue é ganancioso.",
+          "Numa bacia &6superaquecida&r (um queimador de blaze alimentado com bolo de blaze), &650 mb de sangue ardente, uma vara de blaze e 100 mb de lava&r viram &6250 mb de sangue&r. Uma vara fundida do próprio sangue fecha o ciclo: daqui em diante o combustível se faz sozinho e ninguém mais caça blazes na mão.",
+          "",
+          "Asse um bolo de blaze para superaquecer o queimador."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:blaze_cake" } ],
+      "rewards": [
+        { "type": "item", "item": "create:blaze_cake", "count": 3 },
+        { "type": "item", "item": "tconstruct:rod_cast" }
+      ]
+    },
+    {
+      "key": "magma_tide",
+      "x": 4, "y": 0,
+      "icon": "minecraft:magma_cream",
+      "deps": ["blood_calls_blood"],
+      "title": { "en": "Magma Tide", "pt": "Maré de Magma" },
+      "description": {
+        "en": [
+          "Queen's slime wants &6liquid magma&r, and magma cubes are made of it. A cube that falls into the smeltery melts into 25 mb; cream melts into 250.",
+          "Craft a &6Magma Tide&r gate pearl (magma blocks, magma cream and a bucket of blood) and open it beside your smeltery. Its cubes may die any way you like, so lead them over the rim.",
+          "&7The tide rewards a stack of magma cream when it ebbs.&r"
+        ],
+        "pt": [
+          "A slime rainha quer &6magma líquido&r, e cubos de magma são feitos disso. Um cubo que cai na fundição derrete em 25 mb; o creme derrete em 250.",
+          "Crie uma pérola de portal da &6Maré de Magma&r (blocos de magma, creme de magma e um balde de sangue) e abra-a ao lado da fundição. Os cubos podem morrer de qualquer jeito, então guie-os pela borda.",
+          "&7A maré deixa um monte de creme de magma quando recua.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:magma_tide\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "manyullyn",
+      "x": 2, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:manyullyn_ingot",
+      "deps": ["white_hot"],
+      "title": { "en": "Manyullyn", "pt": "Manyullyn" },
+      "description": {
+        "en": [
+          "The oldest Tinkers secret: &6three parts cobalt, one part molten debris&r, at 1200 °C. Melt ancient debris beside your cobalt and the purple alloy pours.",
+          "&7Manyullyn hits hard and cuts deep. It also opens the terra plate and the endless gates.&r"
+        ],
+        "pt": [
+          "O segredo mais antigo do Tinkers: &6três partes de cobalto, uma de detrito derretido&r, a 1200 °C. Derreta detrito ancestral junto do cobalto e a liga roxa escorre.",
+          "&7Manyullyn bate forte e corta fundo. Também abre a placa terrestre e os portais infinitos.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:manyullyn_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "hepatizon",
+      "x": 4, "y": 2.5,
+      "icon": "tconstruct:hepatizon_ingot",
+      "deps": ["manyullyn"],
+      "title": { "en": "Hepatizon", "pt": "Hepatizon" },
+      "description": {
+        "en": [
+          "Copper, cobalt and &6molten quartz&r at 1400 °C. Only blood burns that hot.",
+          "Hepatizon is the metal of the gate at the end of this act: the &6End portal frames&r are forged from it."
+        ],
+        "pt": [
+          "Cobre, cobalto e &6quartzo derretido&r a 1400 °C. Só o sangue queima tão quente.",
+          "Hepatizon é o metal do portão no fim deste ato: as &6molduras do portal do End&r são forjadas com ele."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:hepatizon_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "queens_slime",
+      "x": 6, "y": 2.5,
+      "icon": "tconstruct:queens_slime_ingot",
+      "deps": ["hepatizon", "magma_tide"],
+      "title": { "en": "Queen's Slime", "pt": "Slime Rainha" },
+      "description": {
+        "en": [
+          "Cobalt, gold and &6liquid magma&r at 1150 °C. The Magma Tide pays for itself here.",
+          "&7Queen's slime makes the toughest handles in the forge.&r"
+        ],
+        "pt": [
+          "Cobalto, ouro e &6magma líquido&r a 1150 °C. A Maré de Magma se paga aqui.",
+          "&7Slime rainha faz os cabos mais resistentes da forja.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:queens_slime_ingot", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:magma_block", "count": 16 } ]
+    },
+    {
+      "key": "knightslime",
+      "x": 8, "y": 2.5,
+      "icon": "tconstruct:knightslime_ingot",
+      "deps": ["queens_slime"],
+      "title": { "en": "Knightslime Before the End", "pt": "Slime Cavaleiro Antes do End" },
+      "description": {
+        "en": [
+          "Knightslime wants ender slime, and ender slime lives in the End. The forge has a workaround:",
+          "&690 mb cobalt, 250 mb sky slime, 250 mb molten ender and 250 mb molten obsidian&r at 1150 °C. Ender pearls melt into molten ender."
+        ],
+        "pt": [
+          "Slime cavaleiro pede slime do End, e slime do End vive no End. A forja tem um atalho:",
+          "&690 mb de cobalto, 250 mb de slime celeste, 250 mb de ender derretido e 250 mb de obsidiana derretida&r a 1150 °C. Pérolas do End derretem em ender líquido."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:knightslime_ingot", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 4 } ]
+    },
+    {
+      "key": "ichor",
+      "x": 4, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:ichor_bucket",
+      "deps": ["blood_calls_blood"],
+      "title": { "en": "Steeped in Blood", "pt": "Mergulhado em Sangue" },
+      "description": {
+        "en": [
+          "No Nether island grows ichor slime here. Steep an &6earth slime ball in 50 mb of blazing blood&r in a heated mixer and it comes out as 250 mb of &6ichor&r."
+        ],
+        "pt": [
+          "Nenhuma ilha do Nether cria slime de icor aqui. Mergulhe uma &6bola de slime terrestre em 50 mb de sangue ardente&r num misturador aquecido e saem 250 mb de &6icor&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:ichor_bucket" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "cinderslime",
+      "x": 6, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:cinderslime_ingot",
+      "deps": ["ichor"],
+      "title": { "en": "Cinderslime", "pt": "Slime de Cinzas" },
+      "description": {
+        "en": [
+          "Gold, ichor and &6molten scorched stone&r at 1050 °C: a light, fiery metal for those who build a foundry of scorched bricks."
+        ],
+        "pt": [
+          "Ouro, icor e &6pedra queimada derretida&r a 1050 °C: um metal leve e ardente para quem constrói uma fundição de tijolos queimados."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:cinderslime_ingot", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "large_plate",
+      "x": 2, "y": 5,
+      "icon": "tconstruct:large_plate",
+      "deps": ["manyullyn"],
+      "title": { "en": "A Plate of Manyullyn", "pt": "Uma Placa de Manyullyn" },
+      "description": {
+        "en": [
+          "Tier 4 tools start with Tier 4 parts. Cast a &6large plate of manyullyn&r: the head of a sledge hammer, a broad axe or a cleaver."
+        ],
+        "pt": [
+          "Ferramentas de Tier 4 começam com peças de Tier 4. Funda uma &6placa grande de manyullyn&r: a cabeça de uma marreta, de um machado largo ou de um cutelo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:large_plate", "nbt": "{Material:\"tconstruct:manyullyn\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "broad_blade",
+      "x": 4, "y": 5,
+      "icon": "tconstruct:broad_blade",
+      "deps": ["hepatizon", "large_plate"],
+      "title": { "en": "A Broad Hepatizon Blade", "pt": "Uma Lâmina Larga de Hepatizon" },
+      "description": {
+        "en": [
+          "Cast a &6broad blade of hepatizon&r. Its trait shrugs off magic like the deep forge it came from."
+        ],
+        "pt": [
+          "Funda uma &6lâmina larga de hepatizon&r. Seu traço ignora magia como a forja funda de onde veio."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:broad_blade", "nbt": "{Material:\"tconstruct:hepatizon\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "cleaver",
+      "x": 6, "y": 5, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:cleaver",
+      "deps": ["broad_blade", "queens_slime"],
+      "title": { "en": "The Cleaver", "pt": "O Cutelo" },
+      "description": {
+        "en": [
+          "A broad blade, a large plate and two tough handles of queen's slime: the heaviest sword in the forge.",
+          "&7Any Tier 4 tool counts as the spirit of this quest; the cleaver is the one we check.&r"
+        ],
+        "pt": [
+          "Uma lâmina larga, uma placa grande e dois cabos resistentes de slime rainha: a espada mais pesada da forja.",
+          "&7Qualquer ferramenta de Tier 4 vale como espírito desta missão; o cutelo é o que conferimos.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:cleaver" } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:tough_handle_cast" }, { "type": "xp_levels", "value": 4 } ]
+    },
+    {
+      "key": "plate_armor",
+      "x": 6, "y": 7.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:plate_chestplate",
+      "deps": ["cleaver"],
+      "title": { "en": "Plated in the Deep", "pt": "Couraça das Profundezas" },
+      "description": {
+        "en": [
+          "Recast your plate armor with the new metals. Every plating piece takes the materials of this act."
+        ],
+        "pt": [
+          "Refunda sua armadura de placas com os metais novos. Toda peça de placa aceita os materiais deste ato."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:plate_chestplate" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "ancient_forge",
+      "x": 8, "y": 5,
+      "icon": "minecraft:ancient_debris",
+      "deps": ["hepatizon"],
+      "title": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },
+      "description": {
+        "en": [
+          "There are no bastions in the sky and no sieves on your island. Debris comes from &6The Ancient Forge&r, a gateway of magma, wither skeletons and blazes, guarded by &6the Forgemaster&r.",
+          "Its pearl takes hepatizon, magma, gold and a bucket of blood. Win, and it pays in &6ancient debris&r and a &6netherite upgrade template&r. Lose, and it explodes in fire."
+        ],
+        "pt": [
+          "Não há bastiões no céu nem peneiras na sua ilha. O detrito vem da &6Forja Ancestral&r, um portal de magma, esqueletos wither e blazes, guardado pelo &6Mestre da Forja&r.",
+          "A pérola leva hepatizon, magma, ouro e um balde de sangue. Vença e ela paga em &6detrito ancestral&r e um &6molde de melhoria de netherite&r. Perca e ela explode em fogo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:netherite_upgrade_smithing_template" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "netherite",
+      "x": 10, "y": 5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:netherite_ingot",
+      "deps": ["ancient_forge", "cleaver"],
+      "title": { "en": "Netherite, the Last Coat", "pt": "Netherite, a Última Camada" },
+      "description": {
+        "en": [
+          "Melt debris with gold for &6netherite&r. On a Tinkers tool it is a modifier, not a material: &6the upgrade template plus a netherite ingot&r in the tinker station. Copy the template with diamonds and netherrack before you spend it."
+        ],
+        "pt": [
+          "Derreta detrito com ouro para fazer &6netherite&r. Numa ferramenta do Tinkers ela é um modificador, não um material: &6o molde de melhoria mais um lingote de netherite&r na estação de ferreiro. Copie o molde com diamantes e netherrack antes de gastá-lo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:netherite_ingot" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "precision",
+      "x": 2, "y": 7.5, "shape": "rsquare", "size": 1.25,
+      "icon": "create:precision_mechanism",
+      "deps": ["blood_calls_blood"],
+      "title": { "en": "Precision", "pt": "Precisão" },
+      "description": {
+        "en": [
+          "The late machines of Create need a &6precision mechanism&r: a golden sheet passed through a deployer line of cogs, large cogs and iron nuggets, five times over. Build the line once and let it run."
+        ],
+        "pt": [
+          "As máquinas tardias da Create pedem um &6mecanismo de precisão&r: uma chapa de ouro passada por uma linha de implantadores com engrenagens, engrenagens grandes e pepitas de ferro, cinco vezes. Monte a linha uma vez e deixe rodar."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:precision_mechanism", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "create:electron_tube", "count": 8 } ]
+    },
+    {
+      "key": "arm",
+      "x": 4, "y": 7.5,
+      "icon": "create:mechanical_arm",
+      "deps": ["precision"],
+      "title": { "en": "A Hand for the Forge", "pt": "Uma Mão para a Forja" },
+      "description": {
+        "en": [
+          "A &6mechanical arm&r moves items between any blocks in reach: casting tables, basins, depots. Let it empty your casts while you fight."
+        ],
+        "pt": [
+          "Um &6braço mecânico&r move itens entre quaisquer blocos ao alcance: mesas de fundição, bacias, depósitos. Deixe-o esvaziar os moldes enquanto você luta."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:mechanical_arm" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "lava_diver",
+      "x": 2, "y": 10, "shape": "circle", "optional": true,
+      "icon": "create:netherite_diving_helmet",
+      "deps": ["precision", "netherite"],
+      "title": { "en": "Swimming in Fire", "pt": "Nadando no Fogo" },
+      "description": {
+        "en": [
+          "A netherite diving helmet and backtank let you &6see and breathe in lava&r. Useful near a smeltery that never cools."
+        ],
+        "pt": [
+          "Um capacete de mergulho e um tanque de netherite deixam você &6ver e respirar na lava&r. Útil perto de uma fundição que nunca esfria."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:netherite_diving_helmet" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "terra_plate",
+      "x": 6, "y": 10, "shape": "rsquare", "size": 1.25,
+      "icon": "botania:terra_plate",
+      "deps": ["manyullyn"],
+      "title": { "en": "The Terra Plate", "pt": "A Placa Terrestre" },
+      "description": {
+        "en": [
+          "Botania's late metal wants a plate of &6manyullyn, the four elemental runes, the rune of mana and a manasteel block&r. Build its base as the Lexica Botania shows and feed it mana."
+        ],
+        "pt": [
+          "O metal tardio da Botania pede uma placa de &6manyullyn, as quatro runas elementais, a runa de mana e um bloco de aço de mana&r. Monte a base como o Léxico Botânico mostra e alimente com mana."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:terra_plate" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "terrasteel",
+      "x": 8, "y": 10,
+      "icon": "botania:terrasteel_ingot",
+      "deps": ["terra_plate"],
+      "title": { "en": "Terrasteel", "pt": "Terraço" },
+      "description": {
+        "en": [
+          "Drop a manasteel ingot, a mana diamond and a mana pearl on the plate and pour in a full pool of mana."
+        ],
+        "pt": [
+          "Jogue um lingote de aço de mana, um diamante de mana e uma pérola de mana na placa e despeje uma piscina inteira de mana."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:terrasteel_ingot", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "botania:mana_diamond", "count": 2 } ]
+    },
+    {
+      "key": "terra_modifier",
+      "x": 8, "y": 12.5, "shape": "circle", "optional": true,
+      "icon": "botania:terra_sword",
+      "deps": ["terrasteel", "cleaver"],
+      "title": { "en": "Terra on Steel", "pt": "Terra no Aço" },
+      "description": {
+        "en": [
+          "Tinkers takes terrasteel too: the &6Terra&r modifier (two terrasteel, mystical flowers and livingwood) makes a melee tool fire beams, and &6Terrestrial&r boots (three terrasteel, a livingwood twig and the rune of winter) carry you over the ground.",
+          "Check this off when one of your Tinkers tools carries a Botania modifier."
+        ],
+        "pt": [
+          "O Tinkers também aceita terraço: o modificador &6Terra&r (dois terraços, flores místicas e madeira viva) faz uma arma disparar feixes, e botas &6Terrestres&r (três terraços, um graveto de madeira viva e a runa do inverno) levam você pelo chão.",
+          "Marque quando uma ferramenta do Tinkers sua levar um modificador da Botania."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "alfheim",
+      "x": 10, "y": 10,
+      "icon": "botania:alfheim_portal",
+      "deps": ["terrasteel"],
+      "title": { "en": "The Elven Gate", "pt": "O Portão Élfico" },
+      "description": {
+        "en": [
+          "A portal to Alfheim, framed in livingwood and glimmering wood and lit with mana. The elves trade: throw in manasteel and get &6elementium&r back."
+        ],
+        "pt": [
+          "Um portal para Alfheim, emoldurado em madeira viva e madeira cintilante, aceso com mana. Os elfos trocam: jogue aço de mana e receba &6elementium&r de volta."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:alfheim_portal" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "elementium",
+      "x": 12, "y": 10,
+      "icon": "botania:elementium_ingot",
+      "deps": ["alfheim"],
+      "title": { "en": "Elementium", "pt": "Elementium" },
+      "description": {
+        "en": [
+          "Elven metal. On a Tinkers tool it becomes the &6Elemental&r and &6Great Fairy&r modifiers."
+        ],
+        "pt": [
+          "Metal élfico. Numa ferramenta do Tinkers vira os modificadores &6Elemental&r e &6Grande Fada&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:elementium_ingot", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "botania:pixie_dust", "count": 4 } ]
+    },
+    {
+      "key": "orechid",
+      "x": 10, "y": 12.5, "shape": "circle", "optional": true,
+      "icon": "botania:orechid",
+      "deps": ["alfheim"],
+      "title": { "en": "Flowers That Dig", "pt": "Flores Que Cavam" },
+      "description": {
+        "en": [
+          "The &6Orechid&r turns stone into ore with mana. On an island in the sky, it is the slow, steady mine you never had."
+        ],
+        "pt": [
+          "A &6Orquídea de Minério&r transforma pedra em minério com mana. Numa ilha no céu, é a mina lenta e constante que vocês nunca tiveram."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:orechid" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "endless_blaze",
+      "x": 8, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "gateways:gate_pearl",
+      "deps": ["manyullyn", "blood_calls_blood"],
+      "title": { "en": "The Endless Blaze", "pt": "O Blaze Infinito" },
+      "description": {
+        "en": [
+          "Feed a basic blaze pearl manyullyn and magma cream, and it becomes a gate that never closes until you fall: wave after wave of stronger blazes, and better loot each time."
+        ],
+        "pt": [
+          "Alimente uma pérola básica de blaze com manyullyn e creme de magma e ela vira um portal que só fecha quando você cai: onda após onda de blazes mais fortes, e saque melhor a cada vez."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"gateways:endless/blaze\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "hellish_fortress",
+      "x": 10, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:wither_skeleton_skull",
+      "deps": ["endless_blaze"],
+      "title": { "en": "A Hellish Fortress", "pt": "Uma Fortaleza Infernal" },
+      "description": {
+        "en": [
+          "A large gate of piglins, wither skeletons and blazes, led by the Butcher. Bring the team, and bring a cleaver."
+        ],
+        "pt": [
+          "Um portal grande de piglins, esqueletos wither e blazes, liderado pelo Açougueiro. Tragam o time e tragam um cutelo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"gateways:hellish_fortress\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 4 } ]
+    },
+    {
+      "key": "deep_key",
+      "x": 12, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "dimdungeons:item_portal_key",
+      "deps": ["hepatizon"],
+      "title": { "en": "The Burning Key", "pt": "A Chave Ardente" },
+      "description": {
+        "en": [
+          "Dungeons of the hot themes hold blazes, brutes and wither skeletons, and better chests. Hand over 8 hepatizon ingots and your team gets an &6advanced key&r and a &6key to a burning dungeon&r.",
+          "&7The key goes to the team once; repeat it in the Market.&r"
+        ],
+        "pt": [
+          "Masmorras dos temas quentes guardam blazes, brutos e esqueletos wither, e baús melhores. Entregue 8 lingotes de hepatizon e o time recebe uma &6chave avançada&r e uma &6chave de masmorra ardente&r.",
+          "&7A chave vai para o time uma vez; repita no Mercado.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:hepatizon_ingot", "count": 8, "consume": true } ],
+      "rewards": [
+        { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true },
+        { "type": "command", "command": "/dimdungeons givekey basic {p} 1", "elevate": true, "team": true }
+      ]
+    },
+    {
+      "key": "ignis",
+      "x": 14, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "cataclysm:ignitium_ingot",
+      "deps": ["cleaver"],
+      "title": { "en": "Ignis", "pt": "Ignis" },
+      "description": {
+        "en": [
+          "A burning knight waits in an arena of fire somewhere in the Nether. Beat him for &6ignitium&r."
+        ],
+        "pt": [
+          "Um cavaleiro em chamas espera numa arena de fogo em algum lugar do Nether. Vença-o pelo &6ignitium&r."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ignis", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "monstrosity",
+      "x": 14, "y": 0, "shape": "circle", "optional": true,
+      "icon": "cataclysm:monstrous_horn",
+      "deps": ["cleaver"],
+      "title": { "en": "The Netherite Monstrosity", "pt": "A Monstruosidade de Netherite" },
+      "description": {
+        "en": [
+          "A forge that walks. It drops the &6Infernal Forge&r hammer and lava power cells."
+        ],
+        "pt": [
+          "Uma forja que anda. Deixa cair o martelo &6Forja Infernal&r e células de energia de lava."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:netherite_monstrosity", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "eyes",
+      "x": 12, "y": 5, "shape": "circle",
+      "icon": "minecraft:ender_eye",
+      "deps": ["netherite"],
+      "title": { "en": "Twelve Eyes", "pt": "Doze Olhos" },
+      "description": {
+        "en": [
+          "An eye of ender is a pearl with blaze powder in it. You will need &6twelve&r, one for every frame of the portal.",
+          "&7They will not seat in a frame until the gate quest is done.&r"
+        ],
+        "pt": [
+          "Um olho do End é uma pérola com pó de blaze. Vocês vão precisar de &6doze&r, um para cada moldura do portal.",
+          "&7Eles não encaixam numa moldura até a missão do portão estar concluída.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:ender_eye", "count": 12 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "frames",
+      "x": 12, "y": 7.5, "shape": "circle",
+      "icon": "minecraft:end_portal_frame",
+      "deps": ["hepatizon", "netherite"],
+      "title": { "en": "Twelve Frames", "pt": "Doze Molduras" },
+      "description": {
+        "en": [
+          "There is no stronghold in the sky, so you forge the portal yourselves: each &6End portal frame&r takes an ender pearl, a hepatizon ingot and five obsidian.",
+          "Lay them as a ring of twelve, every frame facing in, with the corners left empty."
+        ],
+        "pt": [
+          "Não existe fortaleza no céu, então vocês forjam o portal: cada &6moldura do portal do End&r leva uma pérola do End, um lingote de hepatizon e cinco obsidianas.",
+          "Montem um anel de doze, todas viradas para dentro, com os cantos vazios."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:end_portal_frame", "count": 12 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "gate",
+      "x": 14.5, "y": 6.25, "shape": "gear", "size": 2,
+      "icon": "minecraft:end_portal_frame",
+      "deps": ["eyes", "frames", "queens_slime", "precision", "terrasteel"],
+      "title": { "en": "The Twelve-Eyed Gate", "pt": "O Portão dos Doze Olhos" },
+      "subtitle": { "en": "Team goal · ends Act V", "pt": "Meta do time · fecha o Ato V" },
+      "description": {
+        "en": [
+          "Every forge of this act burns in your island now: blood that makes itself, alloys that pour, a mind of Create and a garden of Botania.",
+          "Build the ring of frames together. When you claim this quest, &6the eyes will seat for everyone on your island&r, and the End opens: a dragon, outer islands and cities of shulkers.",
+          "",
+          "&7Act VI waits on the other side.&r"
+        ],
+        "pt": [
+          "Toda forja deste ato arde na sua ilha agora: sangue que se faz sozinho, ligas que escorrem, uma mente da Create e um jardim da Botania.",
+          "Montem juntos o anel de molduras. Quando vocês resgatarem esta missão, &6os olhos encaixam para todos da sua ilha&r e o End se abre: um dragão, ilhas distantes e cidades de shulkers.",
+          "",
+          "&7O Ato VI espera do outro lado.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [
+        { "type": "command", "command": "/kubejs stages add {p} end", "elevate": true },
+        { "type": "command", "command": "/title {p} title {\"translate\":\"modpack.act5.gate\",\"color\":\"light_purple\"}", "elevate": true },
+        { "type": "command", "command": "/execute at {p} run playsound minecraft:block.end_portal.spawn master {p} ~ ~ ~ 1 1", "elevate": true },
+        { "type": "xp_levels", "value": 10 }
+      ]
+    }
+  ]
+}

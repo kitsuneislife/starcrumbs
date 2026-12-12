@@ -1,0 +1,57 @@
+{
+  "size": "small",
+  "color": "#FF7A1F",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "minecraft:magma_cube", "count": 4, "nbt": { "Size": 2 } }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "minecraft:magma_cube", "rolls": 8 }
+      ],
+      "max_wave_time": 900,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:magma_cube", "count": 5, "nbt": { "Size": 3 } }
+      ],
+      "modifiers": [
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.15 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "minecraft:magma_cube", "rolls": 12 }
+      ],
+      "max_wave_time": 1100,
+      "setup_time": 160
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:magma_cube", "count": 3, "nbt": { "Size": 4 } },
+        { "entity": "minecraft:magma_cube", "count": 4, "nbt": { "Size": 2 } }
+      ],
+      "modifiers": [
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.25 },
+        { "attribute": "generic.knockback_resistance", "operation": "ADDITION", "value": 0.2 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "minecraft:magma_cube", "rolls": 16 },
+        { "type": "gateways:stack", "stack": { "item": "minecraft:magma_block", "count": 8 } },
+        { "type": "gateways:experience", "experience": 120, "orb_size": 10 }
+      ],
+      "max_wave_time": 1400,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    { "type": "gateways:stack", "stack": { "item": "minecraft:magma_cream", "count": 16 } }
+  ],
+  "failures": [
+    { "type": "gateways:explosion", "strength": 2.0, "fire": true, "block_damage": false }
+  ],
+  "rules": {
+    "player_damage_only": false,
+    "spawn_range": 6,
+    "leash_range": 24
+  }
+}

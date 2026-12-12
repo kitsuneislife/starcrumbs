@@ -37,8 +37,16 @@ file = "config/ftbquests/quests/chapters/act4_nether.snbt"
 hash = "3c17b5be164e256c073c6e7dce0a0d2ed2678e7b50a523a2e4592511d9371c50"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
+hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
 hash = "c432f7cd6cde4658ca9e4db5e59371c5cab7b99572b2c4ea0f6f8cfe5fc91627"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/market.snbt"
+hash = "e4981e7406e5661bd01f0b5b87b9c7ce1439f3ce020adc2cf208368889185f0a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -58,7 +66,7 @@ hash = "3a5f963a6897a713957f26ad2ead697890d0da9bca457479957a8924abf2df45"
 
 [[files]]
 file = "config/skyblockbuilder/dimensions.json5"
-hash = "2ecf6369593e47fc55daf282edb461ea620e33921de5dc4eb2db1b48ea5b1b8d"
+hash = "771f5ba4f6cea528474f541cc3560a4b8c6f620cdfd2ee0496f1721f2bf49247"
 
 [[files]]
 file = "config/skyblockbuilder/inventory.json5"
@@ -98,11 +106,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "a4a094da24fd474931f7b8be3d22345b670c36f4f88c525858e9eaf5aec20854"
+hash = "21ee18d874d965f4cdc3d84eab06d3154472422ccf579f64e3196c342c59ef01"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "316eed7c50abbcc26003fc1bc35a42275fac03410382d84340d23a55f3939624"
+hash = "ba52a07e02b8594dfbda1302679a340b906e2c7c934206440d0e78cc5121d5bc"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -129,6 +137,14 @@ file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/ancient_forge.json"
+hash = "aa8d7eb1cd6e6c7c3e9729337c5aa3ec36d1af45a56b79a8990b491fa091e9b5"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/magma_tide.json"
+hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
+
+[[files]]
 file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
 hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 
@@ -149,6 +165,10 @@ file = "kubejs/server_scripts/act4_nether.js"
 hash = "abd7fff73ae9b8504e2074a3ee4a2f35cf44315779e4525b8ca968d855574b60"
 
 [[files]]
+file = "kubejs/server_scripts/act5_blaze.js"
+hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
@@ -167,6 +187,10 @@ hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
 hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
+
+[[files]]
+file = "kubejs/startup_scripts/act5_end_seal.js"
+hash = "a01e497124d152b0c82ba33ed0c7c6bf3048cb87069304444a8e9cfc1b275222"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"

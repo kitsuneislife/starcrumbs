@@ -33,6 +33,13 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Boss trophies.** Ignis' ignitium goes into the Wakening Ember instead of a weapon that would outclass Tinkers. [built]
 - **To consider:** Ignis re-summoned with burning ashes on its altar as a repeatable team fight [unverified]; a Bestiary tier for Cataclysm bosses.
 
+## Act 5 "Blaze" (built in P6, see [act5-blaze.md](act5-blaze.md))
+- **Built:** Blood Calls Blood (superheated mixing multiplies blazing blood from lava), Magma Tide (a gateway of magma cubes that may melt in the smeltery), The Ancient Forge (a boss gateway that pays in debris and the netherite template), the Twelve-Eyed Gate (crafted End portal frames, eyes sealed until the act gate), ichor from blood, knightslime before the End, and the emerald Market (D-033).
+- **Forge heat as a trophy.** A quest per fuel tier (lava 1000 °C, blood 1500 °C) that shows the smeltery's fuel gauge reading, so the jump in heat is felt.
+- **Ignis as a team fight.** A co-op quest that needs one player carrying blood buckets to douse the arena while another fights [unverified that Ignis arenas generate in the Act 4 Nether].
+- **Debris leaderboard.** The Ancient Forge could count wins per island on a scoreboard shown at the spawn hub, a friendly race between teams.
+- **Blood-fed blaze burners.** A Create filling recipe that superheats a burner with blazing blood instead of blaze cakes, to make the loop fully hands-off.
+
 ## Hubs (proposed)
 - **Emeralds as the Market.** Witch emeralds pay for a quest-book shop (item tasks that take emeralds, give rare items or dungeon keys). It needs no coin mod and gives the witch farm a purpose. A candidate answer for P3-T6.
 - **Bestiary tiers.** 10, 50 and 250 kills per mob, each tier with a better reward, so long-running farms keep paying off.

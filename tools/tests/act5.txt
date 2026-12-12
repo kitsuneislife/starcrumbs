@@ -1,0 +1,40 @@
+# Act 5 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Coordinates sit in the void beside spawn, inside a force-loaded area.
+forceload add 32 32 64 64
+scoreboard objectives add act5 dummy
+
+# End seal (kubejs/startup_scripts/act5_end_seal.js): with no staged player near,
+# a mob that walks into an End portal must stay in the overworld.
+setblock 40 199 40 minecraft:glass
+setblock 40 200 40 minecraft:end_portal
+summon minecraft:pig 40 200 40 {NoAI:1b,Tags:["act5_seal"]}
+setblock 40 202 40 minecraft:air
+execute if entity @e[type=minecraft:pig,tag=act5_seal] run say TEST PASS end portal sealed for a mob with no staged player
+execute unless entity @e[type=minecraft:pig,tag=act5_seal] run say TEST FAIL a mob crossed into the End without the stage
+kill @e[type=minecraft:pig,tag=act5_seal]
+setblock 40 200 40 minecraft:air
+setblock 40 199 40 minecraft:air
+
+# A real End for Act 6 (config/skyblockbuilder/dimensions.json5, End "Default": true).
+# Needs a world created with that config (smoke-server.ps1 -Fresh).
+execute in minecraft:the_end store success score #end_city act5 run locate structure minecraft:end_city
+execute if score #end_city act5 matches 1 run say TEST PASS the End has End cities
+execute unless score #end_city act5 matches 1 run say TEST FAIL no End city in the End
+execute in minecraft:the_end store success score #end_highlands act5 run locate biome minecraft:end_highlands
+execute if score #end_highlands act5 matches 1 run say TEST PASS the End has outer islands
+execute unless score #end_highlands act5 matches 1 run say TEST FAIL no outer End islands
+
+# Quest command rewards: wrong syntax prints "Incorrect argument" (a test failure);
+# with nobody online they only report that no player was found.
+kubejs stages add @a end
+dimdungeons givekey advanced @a
+dimdungeons givekey basic @a 1
+title @a title {"translate":"modpack.act5.white_hot","color":"gold"}
+title @a title {"translate":"modpack.act5.gate","color":"light_purple"}
+execute at @a run playsound minecraft:entity.blaze.death master @a ~ ~ ~ 1 0.5
+execute at @a run playsound minecraft:block.end_portal.spawn master @a ~ ~ ~ 1 1
+
+# Act 5 gateways (kubejs/data/modpack/gateways) cannot be opened from the
+# console: open_gateway needs a player as placer. A clean load shows in
+# logs/latest.log as "Registered 9 gateways" (7 stock + magma_tide, ancient_forge).
