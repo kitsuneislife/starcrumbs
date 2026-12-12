@@ -31,3 +31,8 @@ CHANGELOG.md  README.md  AGENTS.md
 - Semver tags (`v0.1.0`), one `CHANGELOG.md` entry per change (Keep a Changelog).
 - CI on release: `packwiz modrinth export` → `.mrpack` (and a server zip) → publish with `Kira-NT/mc-publish`.
 - Modrinth only allows mods hosted on Modrinth or with redistribution permission; CurseForge-only mods need explicit permission to bundle.
+
+## Generated content
+- Islands: edit `tools/islands/<name>.txt`, run `pwsh tools/build-island.ps1 -Name <name>`, commit the `.snbt` it writes.
+- Quests: edit `tools/quests/<chapter>.jsonc`, run `pwsh tools/build-quests.ps1`, commit the chapter `.snbt` and lang files. Never rename a quest key once players have a world: it resets that quest.
+- Then `packwiz refresh` and the smoke test.
