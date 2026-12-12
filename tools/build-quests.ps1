@@ -50,6 +50,12 @@ function ConvertTo-ItemSnbt([string]$item) {
   return ConvertTo-SnbtString $item
 }
 
+# An item with NBT (SNBT text, e.g. '{Material:"tconstruct:manyullyn"}') as a stack compound.
+function ConvertTo-StackSnbt([string]$item, [string]$nbt) {
+  if (-not $nbt) { return ConvertTo-ItemSnbt $item }
+  return "{ Count: 1b, id: $(ConvertTo-SnbtString $item), tag: $nbt }"
+}
+
 $chapters = Get-ChildItem $srcDir -Filter *.jsonc | ForEach-Object { Get-Content $_.FullName -Raw | ConvertFrom-Json }
 $questIds = @{}
 foreach ($ch in $chapters) {
@@ -92,15 +98,20 @@ foreach ($ch in $chapters) {
       $lines += "dependencies: [$($deps -join ', ')]"
     }
     if ($q.optional) { $lines += 'optional: true' }
+    if ($q.repeatable) { $lines += 'can_repeat: true' }
 
     $i = 0
     $tasks = foreach ($t in $q.tasks) {
       $parts = @("id: `"$(Get-QuestId "task/$qk/$i")`"", "type: `"$($t.type)`"")
       switch ($t.type) {
         'item' {
-          $parts += "item: $(ConvertTo-ItemSnbt $t.item)"; [void]$usedItems.Add($t.item)
+          $parts += "item: $(ConvertTo-StackSnbt $t.item $t.nbt)"; [void]$usedItems.Add($t.item)
           if ($t.count) { $parts += "count: $($t.count)L" }
-          if ($null -ne $t.match_nbt) { $parts += "match_nbt: $($t.match_nbt.ToString().ToLower())" }
+          # With nbt, the item must carry those tags (extra tags allowed).
+          if ($t.nbt) { $parts += 'match_nbt: true', 'weak_nbt_match: true' }
+          elseif ($null -ne $t.match_nbt) { $parts += "match_nbt: $($t.match_nbt.ToString().ToLower())" }
+          # Shop quests take the items when the player submits them.
+          if ($t.consume) { $parts += 'consume_items: true' }
         }
         'kill' { $parts += "entity: `"$($t.entity)`"", "value: $($t.value)L" }
         'checkmark' { }
@@ -116,14 +127,15 @@ foreach ($ch in $chapters) {
       $parts = @("id: `"$(Get-QuestId "reward/$qk/$i")`"", "type: `"$($r.type)`"")
       switch ($r.type) {
         'item' {
-          $parts += "item: $(ConvertTo-ItemSnbt $r.item)"; [void]$usedItems.Add($r.item)
+          $parts += "item: $(ConvertTo-StackSnbt $r.item $r.nbt)"; [void]$usedItems.Add($r.item)
           if ($r.count) { $parts += "count: $($r.count)" }
         }
         'xp' { $parts += "xp: $($r.value)" }
         'xp_levels' { $parts += "xp_levels: $($r.value)" }
         'command' {
-          # Personal: every player who claims it runs it for themselves.
-          $parts += "command: $(ConvertTo-SnbtString $r.command)", "elevate_perms: $([bool]$r.elevate | ForEach-Object { $_.ToString().ToLower() })", 'team_reward: false'
+          # Personal: every player who claims it runs it for themselves, unless
+          # "team" is set (one claim per team, e.g. a dungeon key bought once).
+          $parts += "command: $(ConvertTo-SnbtString $r.command)", "elevate_perms: $([bool]$r.elevate | ForEach-Object { $_.ToString().ToLower() })", "team_reward: $([bool]$r.team | ForEach-Object { $_.ToString().ToLower() })"
         }
         default { throw "$qk uses unsupported reward type $($r.type)" }
       }

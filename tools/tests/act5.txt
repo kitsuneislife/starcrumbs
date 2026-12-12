@@ -30,6 +30,10 @@ execute unless score #end_highlands act5 matches 1 run say TEST FAIL no outer En
 kubejs stages add @a end
 dimdungeons givekey advanced @a
 dimdungeons givekey basic @a 1
+title @a title {"translate":"modpack.act5.white_hot","color":"gold"}
+title @a title {"translate":"modpack.act5.gate","color":"light_purple"}
+execute at @a run playsound minecraft:entity.blaze.death master @a ~ ~ ~ 1 0.5
+execute at @a run playsound minecraft:block.end_portal.spawn master @a ~ ~ ~ 1 1
 
 # Act 5 gateways (kubejs/data/modpack/gateways) cannot be opened from the
 # console: open_gateway needs a player as placer. A clean load shows in

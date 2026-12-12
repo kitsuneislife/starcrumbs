@@ -17,6 +17,9 @@
     "en": "Your island has earned the End. The eyes will seat now.",
     "pt": "Sua ilha conquistou o End. Agora os olhos encaixam."
   },
+  // Titles shown by Act V quest rewards (tools/quests/act5_blaze.jsonc).
+  "modpack.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
+  "modpack.act5.gate": { "en": "The End is open", "pt": "O End está aberto" },
   // Gateway names: Gateways to Eternity names a gate by its id with ':' as '.'.
   "modpack.magma_tide": { "en": "Magma Tide", "pt": "Maré de Magma" },
   "modpack.ancient_forge": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },

@@ -25,6 +25,10 @@ file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
 hash = "6a2dd9a2dac86734bd8d5d491cc164310841519df5bfa9a974c666ef55840fe0"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
+hash = "47161718d60e04e85966471f9e37d4d7dac442f5b8fdf540138f8bb16e5e9c2c"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
 hash = "3d33a8ea8e069f93bdcdfb77c528ba0da6f84dac501b704345cdebf33d918ac5"
 
@@ -82,11 +86,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "36c57d629d093dd30f6e9b8750ce4143052955ea4fa66a35e72a38de91271a43"
+hash = "f756d82d99cf860928b479279bad3a73bbfd6840821a5a014daa8cf2e9aa08ed"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "da5201f01c97d08bb0edbecde5159ae6d202cac3918995edaf0ad683d834be5e"
+hash = "bb3528a8ecbe95a172a1d0f14daefcdea50351d1c3f0b29f3f987088522cc18a"
 
 [[files]]
 file = "kubejs/config/common.properties"
