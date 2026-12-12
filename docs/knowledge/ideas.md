@@ -10,21 +10,17 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **The sealed Nether.** A lit frame refuses to open and says why, so the act gate reads as story, not as a missing recipe. [measured] D-010
 - **Bestiary as a melting codex.** Each mob quest says what the mob melts into, so killing teaches the economy. [built in quests]
 - **Hints across acts.** The act 2 gate says "something sticky" comes next, pointing at Act 3 slime without spoiling it.
+- **Breaking the seal.** The `nether` stage comes from a Nether Sigil (brass cast on a rune of summer) used on the obsidian frame; the whole island is unsealed. Built without emerald. [console-tested; frame use needs a playtest] D-015
+- **The Freezing Pit.** Zinc from skeletons frozen into strays in powder snow, chosen over the other zinc options (a zinc stone on slime islands, a Gateway reward). [measured conversion] D-013
+- **Slime flux.** Brass and pig iron take 25 mb of liquid slime, so the slime meadow always has a job. D-014
+- **Machines take over the farm.** An optional Act III quest: a deployer with a sword or crushing wheels run the act 2 mob farm [inferred from Create; quest only]. [act3-slime-brass.md](act3-slime-brass.md)
+- **Bees for pig iron.** A quest gives a bee nest and two bee eggs; pig iron needs honey. Bees in winter not checked [unverified].
 
 ## Act 2 polish (proposed)
 - **Before the frost.** A late-autumn quest: stock gold and food before winter, because storms stop and crops die. Rewards something that helps through winter. Teaches that seasons plan the year. Risk: FTB Quests has no season task, so it would be a KubeJS check or plain wording [unverified].
 - **Winter freezes the pit.** In plains, Serene Seasons brings snow and may freeze the water of the drowning pit in winter [inferred, to test]. If it does, make it content: a quest tip to roof the pit or keep it lit, which turns a bug into a lesson.
 - **Trophy wall.** Lightning on a creeper makes it charged; a charged creeper's blast makes mobs drop their heads [vanilla]. A Bestiary tier asks for heads, which also decorate the island. Uses the same lightning rod as storm gold.
 - **Repeating summer rush.** A repeatable quest each summer ("Gold Rush, year N") with a small reward, so the storm season is an event the team waits for [FTB repeatable quests exist; unverified on 1.20.1].
-
-## Act 3 "Slime & Brass" (proposed)
-- **Breaking the seal.** The `nether` stage comes from a crafted item, not a checkbox: a "Nether sigil" made from brass, slime and emerald, used on the obsidian frame (KubeJS item-use event grants the stage to the team and lights the portal). The act ends with a ritual everyone sees.
-- **Machines take over the farm.** A Create deployer holding a sword attacks like a player [inferred from Create docs], so act 3 automates the act 2 mob farm. Act 2 by hand, act 3 by machine, as the roadmap principle says.
-- **Zinc source**, to choose one:
-  1. A zinc-bearing stone on the slime islands, crushed by Create (fits "resources from play"; needs the island template).
-  2. Zinc from melting a slime-island mob through a KubeJS entity-melting recipe (fits "metal from monsters").
-  3. A Gateway reward (planned in progression.md; arrives later than act 3 wants).
-- **Bees for pig iron.** Pig iron needs honey; a bee nest as a quest reward, with flowers from the Seasons & Kitchen hub. Check whether bees slow down in winter [unverified].
 
 ## Act 4/5 split (proposed)
 - **Blaze gate.** Blazes in the Nether open blazing blood in act 4, which breaks act 5. Options: remove blaze entity melting and get blazing blood from a Gateway wave or a boss; or grant a `blaze` stage at the act 4 gate and have blazes melt into something weaker before it. Decide in P5.

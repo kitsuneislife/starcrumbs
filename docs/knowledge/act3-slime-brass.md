@@ -1,0 +1,56 @@
+> **Summary.** Act 3 "Slime & Brass" as built (2026-12-12): slime grows on seeded slimy grass, zinc comes from skeletons frozen into strays, every new alloy needs a slime flux, Botania's mana bridges what a void island lacks, and a Nether Sigil breaks the seal for the whole island. Covers the mechanics, the tamed Dimensional Dungeons, the quests and the gate. Checked by the server smoke test, the progression audit and console tests; not yet playtested by kitsuneislife [unverified in game].
+
+# Act 3 "Slime & Brass" (as built)
+
+## Theme
+Act 2 turned monsters into metal by hand. Act 3 adds the two binders of the next tier, slime and brass, and hands the act 2 farms to machines. Tinkers reaches its second tier (slimewood, slimesteel, pig iron, brass), Create its brass tier (casing, electron tube, mechanical crafter, crushing wheel, deployer), and Botania opens up to the runes of water, earth, air and summer. Decisions D-012 to D-019 in [decisions.md](decisions.md).
+
+## Original mechanics
+Each one rests on a mechanic the game already has; KubeJS only connects them. Code: `kubejs/server_scripts/act3_slime_brass.js` unless noted.
+
+| Mechanic | Real mechanic underneath | What we add |
+|---|---|---|
+| **The Freezing Pit** | Vanilla: a skeleton in powder snow for about 440 ticks becomes a stray. Tinkers entity melting. Vanilla cauldrons fill with powder snow in snowfall. | Strays melt into molten zinc (10 mb per hit) and a stray head into one zinc ingot. Skeletons and wither skeletons keep their own melting (milk); strays leave the skeleton melt tag. Powder snow is free in a plains winter, or a water bucket in a mana pool. |
+| **Slime flux** | Tinkers alloying. | Brass (copper 90 + zinc 90 → 180 mb) and pig iron now each also take 25 mb of liquid slime. Zinc alone opens only chains and copycats; brass needs the slime meadow. |
+| **Breaking the Seal** | Vanilla portal ignition; the D-010 seal in `kubejs/startup_scripts/nether_seal.js`. | A Nether Sigil (`modpack:nether_sigil`, `kubejs/startup_scripts/act3_items.js`) is cast from 360 mb of molten brass on a rune of summer. Used on an obsidian frame, it lights the portal and grants the stage `nether` to every member of the island, online now or at the next login (island id stored in server persistent data, synced every 10 s). An incomplete frame keeps the sigil. |
+| **Mana bridges** | Botania mana infusion. | Earth slimy grass seeds → sky seeds (2000 mana), earth slime sapling → sky sapling (5000), redstone block → rose quartz (5000; the electron tube without Nether quartz), charcoal → coal (500; the earth rune needs a coal block), water bucket → powder snow bucket (2500). |
+
+Smaller changes:
+- **Slime source.** The act opener gives 4 earth slimy grass seeds and one earth slime sapling (D-012). Slimes spawn on slimy grass at any height [Tinkers spawn tag `tconstruct:slime_spawn/earth`; inferred from its spawn placement, to playtest]. Dungeon enemies include slimes and sky slimes.
+- **Wandering trader** no longer sells slime balls (`kubejs/startup_scripts/act3_trades.js`, a Forge `WandererTradesEvent` filter; it removes 1 offer) [measured].
+- **Botania sources.** A plains island has no sugar cane, mushrooms or melons, which the water, earth and summer runes need; the apothecary quest gives them once (D-019). Fire, spring and autumn runes need Nether brick or wart and stay act 4.
+- **No quartz from washing.** Crushed gold (dungeon raw gold, or salvage from a failed precision mechanism) washes into gold nuggets only; Create's default also gave Nether quartz, the Act 4 marker. The deployer makes precision mechanisms in Act 3; they open only convenience machines (mechanical arm, extendo grip, symmetry wand), so the audit now expects them at act 3.
+- **Slime gateway.** The default slime gate of Gateways to Eternity needs an ender pearl, mushrooms and redstone, so it opens with the mushrooms of this act. It summons slimes and rewards only slime drops and xp, so the audit ignores it with that reason; every other default gate still needs blaze rods or eyes of ender.
+- **Bees.** Pig iron needs honey; a quest gives a bee nest and two bee eggs. Bees can also hatch from Act 1 trees grown near flowers (vanilla, 5%), which is harmless because pig iron also needs the slime flux.
+
+## Dimensional Dungeons (basic tier tamed)
+The first key is a quest reward (`/dimdungeons givekey basic {p}`, elevated). So that an Act 3 key gives no Act 4+ items (D-017):
+- `config/dimdungeons-common-r207.toml`: the basic tier drops rooms with Nether stars, end crystals, diamond gear, blaze or wither skeleton spawners, blaze/shulker/magma eggs, and the key-selling villager (redore_1/2, slotmachine_1/2, advice_2, corner_7, coffin_1-4, tower_2, spawner_5, spawner_6, corner_5). Enemy sets: zombie, husk, drowned, spider, slime, sky slime; witch, stray, skeleton, pillager.
+- `defaultconfigs/dimdungeons-server.toml`: `chanceForThemeKeys = 0`, so enemies drop no theme keys.
+- `kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json`, `chestloot_basic_hard.json`, `chestloot_lucky.json`: copper, gold, glowstone, obsidian, pearls, slime, zinc, emeralds, random books, kits and trophies; no diamonds, quartz, ghast tears, keys, key chargers or crowns. Tested over 12 rolls [measured, `tools/tests/act3.txt`].
+- Left for Act 4 (L2): the theme and advanced tiers. Rooms that reuse the basic loot tables in the advanced tier get the tamed loot too.
+- Lootr is unchanged; each player is expected to get their own loot per chest [unverified].
+
+## Quests
+Generated from `tools/quests/act3_slime_brass.jsonc` by `tools/build-quests.ps1` (39 quests; 5 optional), plus three Act III pages in the Bestiary (slime, sky slime, stray). The builder gained the `gamestage` and `dimension` task types.
+
+- **Act III · Slime & Brass** ("Tame slime, forge brass, break the seal"), opened by the act 2 gate *Foundry*. Rows:
+  - Slime and Tinkers: *Something Sticky* (seeds and sapling) → *The Slime Meadow* (10 slimes) → *Sticky Fingers* → slimy dirt → greenheart → *Tier Two*.
+  - Sky slime: mana-infused seeds → 10 sky slimes → slimesteel.
+  - Botania: fertilizer → apothecary (sugar cane, mushrooms, melon seeds) → pure daisy → mana pool → manasteel → runic altar → runes of water, earth, air, summer.
+  - Zinc, brass and Create: *The Freezing Pit* → zinc → *Slime Flux* (brass) → brass casing → *Rose Quartz Without Quartz* (electron tubes) → 21 mechanical crafters → crushing wheels; deployer → *Machines Take Over the Farm* (optional).
+  - Bees: nest and eggs → honey → pig iron.
+  - Dungeons: keyhole (key) → enter the dungeon dimension (key) → homeward pearl (optional, key).
+  - Optional: slime boots, travelers' gear, lexicon.
+- **Gate *Breaking the Seal*** (gear): *The Nether Sigil* (needs the summer rune, brass and slimesteel), then a `gamestage` task on `nether`, which completes for the whole island when the sigil lights a portal.
+
+## Act gate
+P4 Act 3 gate: the island opens the Nether with the sigil and every member gets the stage `nether`; the progression audit shows 0 skips up to act 3.
+
+## How it was checked
+- `pwsh tools/smoke-server.ps1 -AcceptEula -Dump -Tests` on a freshly wiped `run/server`: Done, 0 crashes, 0 ERROR lines in `latest.log` and the KubeJS log, all 7 console tests pass (`tools/tests/act2.txt` and `act3.txt`: seal, storm gold, trader without slime, dungeon loot rolls with no Act 4+ items over 12 rolls, the sigil item, a skeleton in powder snow becoming a stray) [measured].
+- `pwsh tools/audit/audit.ps1`: 0 skips up to act 3; the 8 left are act 4 against 5 and all follow from blazing blood (manyullyn, hepatizon, queen's slime, then the terra plate, terrasteel and orechid that need manyullyn) [measured]. Before this act the audit could not see any `modpack:` recipe; the dump fix (p4-t2) made it read 8441 recipes [measured].
+- `diff -rq config/ftbquests run/server/config/ftbquests`: no difference, so FTB Quests accepted the generated files [measured].
+- Not run from the console: the sigil on a real frame (it needs a player), Lootr per-player chests.
+
+Only a playtest can confirm: slime spawns on slimy grass on a sky island, snowfall filling cauldrons with powder snow in a plains winter, the stray conversion inside a real farm, the sigil on a real frame (portal, particles, messages, the offline member at login), the quest book's look, and the dungeon rooms in play.

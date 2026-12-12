@@ -7,6 +7,7 @@
 - `packwiz curseforge add` pulls dependencies from CurseForge, even when a Modrinth copy is already there (it happened with Architectury). After the add, restore the Modrinth `.pw.toml` (`git checkout -- mods/<dep>.pw.toml`) and run `packwiz refresh`.
 - `packwiz.exe` lives in `~/.local/bin` and is not on the Bash PATH; call it by its full path.
 - After any file change, run `packwiz refresh` and commit `index.toml` and `pack.toml` with the change they describe. To split two changes into two commits, take one file out of the tree, refresh and commit, then put it back and refresh again.
+- A config copied from `run/server` has CRLF endings on Windows; normalize it to LF before `packwiz refresh`, or the hash in `index.toml` stops matching after git normalizes the file and the smoke test fails with `Hash invalid`.
 
 ## PowerShell 7 (primarina has no Python or Node)
 - `@{}` hashtables are case-insensitive: legend keys `s` and `S` collided, so stone became sand. Use `[hashtable]::new([StringComparer]::Ordinal)`.
@@ -24,6 +25,7 @@
 
 - Java getters without arguments are properties in KubeJS: `level.players` works, `level.players()` throws "is not a function". Such a mistake only fails when the handler runs, so the startup check stays green.
 - An event handler is untested until the event fires. Fire it from the server console with `smoke-server.ps1 -Tests` (a file in `tools/tests`) and assert with `execute if ... run say TEST PASS ...`.
+- `event.forEachRecipe` walks only recipes loaded from data packs, not the ones scripts add with `event.custom` or `event.shaped`; those are in `event.addedRecipes`. `tools/audit/dump.js` read only the first until P4, so every `modpack:` recipe reached the audit as an empty recipe with result air.
 
 ## FTB Quests 2001.4.x
 - Ids are quoted 16-digit hex strings in the range 2 to 7FFFFFFFFFFFFFFF. An invalid or duplicate id is replaced at random, which breaks progress. `build-quests.ps1` hashes stable keys instead. Never rename a quest key once players have a world.
