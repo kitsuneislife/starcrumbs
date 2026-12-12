@@ -1,6 +1,34 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/skyblockbuilder/inventory.json5"
+hash = "1f01fafd32b6dfd8f354c9e29424ca30812b559b71b490d794f0979909e596c9"
+
+[[files]]
+file = "config/skyblockbuilder/permissions.json5"
+hash = "dee41fa7a95fea6db427e8409dd735ee0f9acdab9cd52cb8b720c4da884ab866"
+
+[[files]]
+file = "config/skyblockbuilder/spawn.json5"
+hash = "b1365fe3ac602930e9bd6e4267701f8e828fc187696dc18af2274b6ad0b565b3"
+
+[[files]]
+file = "config/skyblockbuilder/starter_inventory.json5"
+hash = "2a2f2ee3be241b2dbf7a7d2a64fa4dd553bb8026f756cc26889e021317598d8a"
+
+[[files]]
+file = "config/skyblockbuilder/templates.json5"
+hash = "842543ffe1a60af8eaa16f03710fc63e79391356f8f3108e40c0481657991363"
+
+[[files]]
+file = "config/skyblockbuilder/templates/hub.snbt"
+hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
+
+[[files]]
+file = "config/skyblockbuilder/templates/spark.snbt"
+hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
