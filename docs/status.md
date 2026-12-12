@@ -18,7 +18,7 @@
 ## Next step
 1. kitsuneislife launches Prism (it syncs) and checks the quest book, hub, island and HUD visually.
 2. P2 and P3 gates: kitsuneislife plays a fresh world from the hub through a mob-farm smeltery to a first Create machine, ideally with a friend.
-3. P4 (Act 3 "Slime & Brass"): slime islands, zinc, the gate quest that grants the `nether` stage.
+3. P4 (Act 3 "Slime & Brass"): slime islands, zinc, the gate quest that grants the `nether` stage. Candidate mechanics in [knowledge/ideas.md](knowledge/ideas.md).
 
 ## Open risks
 - Team bridge and island visuals are untested with real players (no headless player on the server) [unverified].
@@ -27,5 +27,5 @@
 - ImmediatelyFast left out (no real 1.20.1 Forge build); Temurin 25 JRE could not be uninstalled without elevation.
 - Forge 1.20.1 is an older ecosystem; Apotheosis on Tinkers gear relies on community compat.
 - The Act 4/5 split leaks blazing blood (audit finding, for P5).
-- Mob melting rates, drowned conversion in a farm and the stage-allowed portal are untested in game [unverified].
+- Mob melting rates, drowned conversion in a farm (and whether winter freezes it) and the stage-allowed portal are untested in game [unverified].
 - Market and coins are not chosen yet (P3-T6, moved later).

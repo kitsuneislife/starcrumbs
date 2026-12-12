@@ -9,11 +9,12 @@
 - [knowledge/landscape.md](knowledge/landscape.md): modding landscape in 2026-12 and the candidate bases.
 - [knowledge/workflow.md](knowledge/workflow.md): packwiz, repo layout, test loop, releases.
 - [knowledge/customization.md](knowledge/customization.md): customization ladder, baseline mods, own-mod setup, pitfalls.
-- [knowledge/progression.md](knowledge/progression.md): draft of the full progression (acts, hubs, start island, open decisions).
+- [knowledge/progression.md](knowledge/progression.md): the approved progression plan (acts, hubs, start island, open decisions).
 - [knowledge/ftbquests-format.md](knowledge/ftbquests-format.md): FTB Quests 1.20.1 file format, used by `tools/build-quests.ps1`.
 - [knowledge/progression-audit.md](knowledge/progression-audit.md): recipe audit that finds progression skips per act; findings and inputs for later acts.
 - [knowledge/act1-spark.md](knowledge/act1-spark.md): Act 1 as built: hub, island, kit, resource loop, quests, gate.
 - [knowledge/act2-smeltery.md](knowledge/act2-smeltery.md): Act 2 as built: monster metal loop, storm gold, Create entry, Nether seal, quests, gate.
+- [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Act 1, the audit and Act 2).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:

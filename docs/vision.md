@@ -40,5 +40,5 @@ How the brief maps onto mods, based on the research notes from 2026-12-12 [infer
 - **Version** (D-001): every study points to **Forge 1.20.1**, the only version with official Tinkers' Construct and its addons.
 - Island mod: Skyblock Builder (Modrinth, flexible) or FTB Team Bases (CurseForge, private dimensions).
 - Coins: in or out, after the first playable loop.
-- Which magic mod, and whether Create is the tech spine.
+- Which magic mod. Create is the tech spine (D-008).
 - Shaders and the overall visual style.
