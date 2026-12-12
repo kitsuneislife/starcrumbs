@@ -10,7 +10,7 @@ hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "95ca6840cce13eea22c54388b6b5f00683afd3fb84d3147585adbe990ea546e1"
+hash = "1d41de79d8c2c58f75b31207f6d7577d4e3481a9533d605056ecd675fcaf80b1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -97,6 +97,10 @@ file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/last_gate.json"
+hash = "dbad70e8cff26fc6a96e5da15bc14ffdc124015451d92fd91afe800cecbfc591"
+
+[[files]]
 file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
 hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 
@@ -115,6 +119,10 @@ hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
 hash = "d2c512328033853202d87cd3f2b38b271fcd91dfe568a23b5bd2c7700a613ab3"
+
+[[files]]
+file = "kubejs/startup_scripts/act6_island_guard.js"
+hash = "82f459a548c75cf1e15f792c8f89b2d3693d300c43f3d1b08b9c170efb7a14de"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
