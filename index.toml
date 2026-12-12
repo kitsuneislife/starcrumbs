@@ -17,6 +17,10 @@ file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
 [[files]]
+file = "config/dimdungeons-common-r207.toml"
+hash = "a236995ddc55a0e85ca8141816a50b3266118f14fa7b0eb7c90666a2edf37725"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
 hash = "ec3aeb833f6cc85bb56af922b86d18a333533285f61da216ee8678e1ae302b1e"
 
@@ -25,8 +29,12 @@ file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
 hash = "6a2dd9a2dac86734bd8d5d491cc164310841519df5bfa9a974c666ef55840fe0"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
+hash = "5c1b442f578e5c4fab8b4c6b89570a767e02346983b620aa36705f68fdf8ce21"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "3d33a8ea8e069f93bdcdfb77c528ba0da6f84dac501b704345cdebf33d918ac5"
+hash = "a00356068f330a4ee2965a866ddf305231a480d08d7b5bd2a03dd524346f16dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -77,20 +85,36 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "defaultconfigs/dimdungeons-server.toml"
+hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
+
+[[files]]
 file = "defaultconfigs/irons_spellbooks-server.toml"
 hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "b147a4039643d5460d3e2e18071a27a90a1e8e1576d563cd114a5a8cd69ffc68"
+hash = "c324f76558f890fe76443c75b8904c76fc6ebf1173fc841c11e0a4c5cdde25f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
+hash = "f12892c8e24506a20dece325fcbebc04013f2cc3931cb614bb53debb04d6fff3"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json"
+hash = "8e6cce09453fe28a7656cd9b4b412284159d785a8e46bd55e7cb53bd1861fb7b"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_hard.json"
+hash = "203f86e57df166e62781547087958f0d16ce13c95841f3cd3b749b3c9f9529d3"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_lucky.json"
+hash = "6ba4d8a597022181e2007374a63724efb74c38a8695c6e77450d0c0669da8561"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
@@ -109,6 +133,10 @@ file = "kubejs/server_scripts/act2_smeltery.js"
 hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 
 [[files]]
+file = "kubejs/server_scripts/act3_slime_brass.js"
+hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
@@ -117,8 +145,16 @@ file = "kubejs/server_scripts/mod_entry_gates.js"
 hash = "d2c512328033853202d87cd3f2b38b271fcd91dfe568a23b5bd2c7700a613ab3"
 
 [[files]]
+file = "kubejs/startup_scripts/act3_items.js"
+hash = "6b3285479ec9115621a5a3a9fb532563c19340075aacb650d7b342f1856f10a1"
+
+[[files]]
+file = "kubejs/startup_scripts/act3_trades.js"
+hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
+
+[[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
-hash = "93bc92813d21aeb552fa5867483095da28882ed15b675b9143e63b8c69489500"
+hash = "da58c379941764c38328082458590342193b0ccca4663ed899061de2c5332fdc"
 
 [[files]]
 file = "mods/ae2.pw.toml"
