@@ -90,7 +90,15 @@
       // The End.
       "entity:minecraft:shulker", "entity:minecraft:ender_dragon", "minecraft:end_stone",
       "minecraft:chorus_fruit", "minecraft:shulker_shell", "minecraft:elytra", "minecraft:dragon_egg",
-      "minecraft:dragon_breath", "minecraft:dragon_head"
+      "minecraft:dragon_breath", "minecraft:dragon_head",
+      // Act 6 (docs/knowledge/act6-end.md): explosions tear scales off the
+      // dragon; Tinkers ender slime islands float among the outer islands;
+      // End cities give purpur; the Ruined Citadel holds the Ender Guardian
+      // (gauntlet) and ender golems (void cores).
+      "tconstruct:dragon_scale", "entity:tconstruct:ender_slime", "tconstruct:ender_slime_ball",
+      "tconstruct:ender_slime_crystal", "minecraft:purpur_block",
+      "entity:cataclysm:ender_guardian", "entity:cataclysm:ender_golem",
+      "cataclysm:gauntlet_of_guard", "cataclysm:void_core"
     ]
   },
   "expect": {
@@ -126,6 +134,8 @@
     // Act 6 End.
     "minecraft:shulker_shell": 6, "minecraft:elytra": 6, "tconstruct:ender_slime_ball": 6,
     "modifier:tconstruct:unbreakable": 6, "modifier:tconstruct:wings": 6,
+    "tconstruct:dragon_scale": 6, "modifier:tconstruct:dragonborn": 6, "modifier:tconstruct:shulking": 6,
+    "cataclysm:void_eye": 6, "ae2:molecular_assembler": 6, "ae2:pattern_provider": 6,
     // Mods of Acts 3-6 (docs/knowledge/mods-acts3-6.md): each entry at its act.
     "botania:fertilizer": 3, "botania:apothecary_default": 3, "botania:livingrock": 3, "botania:mana_pool": 3,
     "botania:runic_altar": 3, "botania:terra_plate": 5, "botania:terrasteel_ingot": 5, "botania:orechid": 5,
