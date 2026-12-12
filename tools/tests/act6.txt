@@ -1,5 +1,5 @@
 # Act 6 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
-# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; the runner waits for each line to run (see smoke-server.ps1).
 # Design: docs/knowledge/act6-end.md.
 forceload add 0 0 32 32
 difficulty normal
@@ -20,6 +20,7 @@ kill @e[type=cataclysm:the_harbinger]
 # a stone block; the missile must be gone and the stone must stay.
 setblock 24 199 24 minecraft:stone
 summon cataclysm:wither_missile 24.5 201 24.5 {power:[0.0d,-0.3d,0.0d],Motion:[0.0d,-1.0d,0.0d]}
+@wait 60
 execute if entity @e[type=cataclysm:wither_missile] run say TEST FAIL harbinger missile did not land
 execute unless entity @e[type=cataclysm:wither_missile] if block 24 199 24 minecraft:stone run say TEST PASS cataclysm explosion spares island blocks
 execute unless entity @e[type=cataclysm:wither_missile] unless block 24 199 24 minecraft:stone run say TEST FAIL cataclysm explosion broke an island block

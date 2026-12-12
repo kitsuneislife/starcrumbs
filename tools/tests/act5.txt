@@ -1,5 +1,5 @@
 # Act 5 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
-# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; the runner waits for each line to run (see smoke-server.ps1).
 # Coordinates sit in the void beside spawn, inside a force-loaded area.
 forceload add 32 32 64 64
 scoreboard objectives add act5 dummy
@@ -9,6 +9,7 @@ scoreboard objectives add act5 dummy
 setblock 40 199 40 minecraft:glass
 setblock 40 200 40 minecraft:end_portal
 summon minecraft:pig 40 200 40 {NoAI:1b,Tags:["act5_seal"]}
+@wait 40
 setblock 40 202 40 minecraft:air
 execute if entity @e[type=minecraft:pig,tag=act5_seal] run say TEST PASS end portal sealed for a mob with no staged player
 execute unless entity @e[type=minecraft:pig,tag=act5_seal] run say TEST FAIL a mob crossed into the End without the stage
@@ -38,3 +39,4 @@ execute at @a run playsound minecraft:block.end_portal.spawn master @a ~ ~ ~ 1 1
 # Act 5 gateways (kubejs/data/modpack/gateways) cannot be opened from the
 # console: open_gateway needs a player as placer. A clean load shows in
 # logs/latest.log as "Registered 9 gateways" (7 stock + magma_tide, ancient_forge).
+forceload remove 32 32 64 64

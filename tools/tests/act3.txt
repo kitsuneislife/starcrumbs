@@ -1,5 +1,5 @@
 # Act 3 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
-# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; the runner waits for each line to run (see smoke-server.ps1).
 # Design: docs/knowledge/act3-slime-brass.md.
 forceload add 0 0 48 48
 difficulty normal
@@ -88,7 +88,9 @@ setblock 34 201 40 minecraft:chest{Items:[{Slot:0b,id:"modpack:nether_sigil",Cou
 execute if block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST PASS the Nether sigil item exists
 execute unless block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST FAIL the Nether sigil item is missing
 setblock 34 201 40 minecraft:air
-# The Freezing Pit, checked about 40 s after the skeleton went in.
+# The Freezing Pit, checked after the skeleton spent the steps above in the snow.
+# Vanilla: 140 ticks to freeze, then 300 to convert; wait the rest of it here.
+@wait 460
 execute if entity @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3] run say TEST PASS a skeleton in powder snow turns into a stray
 execute unless entity @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3] run say TEST FAIL no stray from the Freezing Pit
 kill @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3]

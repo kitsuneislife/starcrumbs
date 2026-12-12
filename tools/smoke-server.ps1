@@ -95,17 +95,49 @@ try {
     }
     $testFailed = $false
     if ($done) {
+        $testOut = [System.Text.StringBuilder]::new()
         if ($Tests) {
+            # Commands run in game ticks, not wall time: a lagging server batches
+            # queued console lines into one tick, so entities summoned right after
+            # a forceload land in chunks that do not tick yet. After every command
+            # the runner queries the game time and waits for the answer (a
+            # barrier), `@wait <ticks>` waits for that many game ticks, and every
+            # `forceload add` waits 40 ticks so the chunks finish loading.
+            $script:pendingRead = $null
+            function Read-ServerLine([int]$timeoutMs) {
+                if (-not $script:pendingRead) { $script:pendingRead = $proc.StandardOutput.ReadLineAsync() }
+                if (-not $script:pendingRead.Wait($timeoutMs)) { return $null }
+                $l = $script:pendingRead.Result; $script:pendingRead = $null
+                if ($null -ne $l) { [void]$testOut.AppendLine($l) }
+                return $l
+            }
+            function Get-GameTime {
+                $proc.StandardInput.WriteLine('time query gametime')
+                $until = (Get-Date).AddSeconds(120)
+                while ((Get-Date) -lt $until) {
+                    $l = Read-ServerLine 5000
+                    if ($l -match 'The time is (\d+)') { return [long]$Matches[1] }
+                    if ($proc.HasExited) { break }
+                }
+                throw 'The server stopped answering console commands during the tests'
+            }
+            function Wait-Ticks([int]$ticks) {
+                $target = (Get-GameTime) + $ticks
+                while ((Get-GameTime) -lt $target) { Start-Sleep -Milliseconds 250 }
+            }
             foreach ($file in Get-ChildItem (Join-Path $PSScriptRoot 'tests') -Filter *.txt) {
                 foreach ($cmd in Get-Content $file.FullName) {
                     if ($cmd -match '^\s*(#|$)') { continue }
+                    if ($cmd -match '^\s*@wait\s+(\d+)\s*$') { Wait-Ticks ([int]$Matches[1]); continue }
                     $proc.StandardInput.WriteLine($cmd)
-                    Start-Sleep -Milliseconds 1200
+                    [void](Get-GameTime)
+                    if ($cmd -match '\bforceload add\b') { Wait-Ticks 40 }
                 }
             }
+            if ($script:pendingRead) { [void]$script:pendingRead.Wait(5000); if ($script:pendingRead.IsCompleted -and $null -ne $script:pendingRead.Result) { [void]$testOut.AppendLine($script:pendingRead.Result) } }
         }
         $proc.StandardInput.WriteLine('stop')
-        $rest = $proc.StandardOutput.ReadToEnd()
+        $rest = $testOut.ToString() + $proc.StandardOutput.ReadToEnd()
         if ($Tests) {
             foreach ($line in $rest -split "`n") {
                 if ($line -match 'TEST (PASS|FAIL).*') { Write-Host $Matches[0].Trim(); if ($Matches[1] -eq 'FAIL') { $testFailed = $true } }
@@ -118,7 +150,10 @@ try {
     # 5. Report.
     if (Test-Path crash-reports) { $crashesAfter = @(Get-ChildItem crash-reports).Count } else { $crashesAfter = 0 }
     # Forge writes levels as [thread/LEVEL], KubeJS as [LEVEL]; check both logs.
-    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
+    # Known benign: IronsLib calls its patreon service over the internet and logs
+    # an ERROR when that fails; it has no config switch and does not touch the pack.
+    $benign = 'iron431-patreon-service/ERROR'
+    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue | Where-Object { $_.Line -notmatch [regex]::Escape($benign) })
     $kjsErrors = @(Select-String -Path logs\kubejs\server.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
     foreach ($e in $errors + $kjsErrors) { Write-Host "  $($e.Line.Trim())" }
     Write-Host "Minecraft $mc / Forge $forge"
