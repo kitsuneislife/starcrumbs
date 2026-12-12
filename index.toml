@@ -9,12 +9,24 @@ file = "config/ftbquests/quests/chapters/act1_spark.snbt"
 hash = "ec3aeb833f6cc85bb56af922b86d18a333533285f61da216ee8678e1ae302b1e"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
+hash = "6a2dd9a2dac86734bd8d5d491cc164310841519df5bfa9a974c666ef55840fe0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bestiary.snbt"
+hash = "3d33a8ea8e069f93bdcdfb77c528ba0da6f84dac501b704345cdebf33d918ac5"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "3a5f963a6897a713957f26ad2ead697890d0da9bca457479957a8924abf2df45"
 
 [[files]]
 file = "config/skyblockbuilder/dimensions.json5"
@@ -50,19 +62,27 @@ hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7fe39c40182a345e3554e419d3a8dfe771d189b2eb14baa5a96ffd50518e4cd6"
+hash = "cfe5388ae081df471b9b54c4f9241b3bcb972a3dd7d484140c4ef57fb8b8467a"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "17084beb7bbac59b1b67eb0054dcf8b00698d81233ea64745a8fbf36ee9a9b08"
+hash = "8807c1d3655a41a260d0aba24c5a5fa249226dfb18c8165206d5f23cad4ffa22"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
 hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
+file = "kubejs/server_scripts/act2_smeltery.js"
+hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
+
+[[files]]
+file = "kubejs/startup_scripts/nether_seal.js"
+hash = "93bc92813d21aeb552fa5867483095da28882ed15b675b9143e63b8c69489500"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -107,6 +127,11 @@ metafile = true
 [[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "8dd23156830a68809e6449dbd64b83a47de1b1fa36c95785662ce5d04b39102b"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
 metafile = true
 
 [[files]]
