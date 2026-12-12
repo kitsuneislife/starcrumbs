@@ -16,6 +16,8 @@
       "minecraft:gravel", "minecraft:sand", "minecraft:clay", "minecraft:andesite",
       "minecraft:dripstone_block", "minecraft:pointed_dripstone",
       "minecraft:oak_log", "minecraft:oak_leaves", "minecraft:oak_sapling", "minecraft:apple", "minecraft:stick",
+      // An axe strips logs in the world (Create casing needs them).
+      "minecraft:stripped_oak_log", "minecraft:stripped_oak_wood",
       "minecraft:dandelion", "minecraft:poppy", "minecraft:grass", "minecraft:campfire",
       "fluid:water", "fluid:lava",
       // Starter kit (config/skyblockbuilder/starter_inventory.json5); the
@@ -45,7 +47,16 @@
       // Act 1 ends when the team casts the controller from the 8 copper ingots of
       // the "melter" quest (a one-off reward, so copper stays an act 2 resource).
       // Everything the smeltery unlocks (alloys, mob melting) is act 2.
-      "tconstruct:smeltery_controller"
+      "tconstruct:smeltery_controller",
+      // Metal from monsters (docs/knowledge/act2-smeltery.md). A zombie kept
+      // under water turns into a drowned (copper); a pig struck by lightning
+      // on a copper lightning rod turns into a zombified piglin (gold). Both
+      // tricks work in act 1 too, but without a smeltery only the drops
+      // (11% copper ingot, gold nuggets) come out: a trickle.
+      "entity:minecraft:drowned", "entity:minecraft:zombified_piglin",
+      "minecraft:copper_ingot", "minecraft:gold_nugget", "minecraft:trident", "minecraft:nautilus_shell",
+      // Pig spawn eggs from the act 2 "storm_chaser" quest.
+      "entity:minecraft:pig", "minecraft:porkchop"
     ],
     "3": [
       "entity:minecraft:slime", "minecraft:slime_ball"
@@ -75,15 +86,24 @@
     "fluid:molten_iron": 2, "fluid:molten_copper": 2, "fluid:molten_gold": 2, "minecraft:obsidian": 2,
     "material:tconstruct:iron": 2, "material:tconstruct:copper": 2, "material:tconstruct:seared_stone": 1,
     "minecraft:blast_furnace": 2, "minecraft:hopper": 2, "minecraft:anvil": 2, "minecraft:shears": 2,
-    "minecraft:iron_pickaxe": 2, "minecraft:piston": 2, "minecraft:rail": 2,
+    "minecraft:iron_pickaxe": 2, "minecraft:piston": 2, "minecraft:rail": 2, "minecraft:lightning_rod": 2,
+    // Witches melt into emerald: emeralds are the act 2 trade good.
+    "minecraft:emerald": 2,
+    // Gold comes with summer storms, so rose gold (copper + gold) is a storm reward.
+    "material:tconstruct:rose_gold": 2, "fluid:molten_rose_gold": 2,
+    "create:andesite_alloy": 2, "create:shaft": 2, "create:cogwheel": 2, "create:water_wheel": 2,
+    "create:mechanical_press": 2, "create:mechanical_mixer": 2, "create:encased_fan": 2, "create:mechanical_pump": 2,
+    "create:millstone": 2, "create:iron_sheet": 2,
+    // Create brass and anything that needs a blaze burner come later.
+    "create:brass_ingot": 3, "create:crushing_wheel": 3, "create:mechanical_crafter": 3, "create:zinc_ingot": 3, "create:blaze_burner": 4, "create:precision_mechanism": 5,
     // Act 3 Slime & Brass.
     "tconstruct:sky_slime_ball": 3, "tconstruct:earth_slime_sapling": 3, "material:tconstruct:slimewood": 3,
-    "material:tconstruct:slimesteel": 3, "material:tconstruct:pig_iron": 3, "material:tconstruct:rose_gold": 3,
-    "fluid:molten_rose_gold": 3, "fluid:molten_slimesteel": 3, "tconstruct:slimesteel_ingot": 3,
+    "material:tconstruct:slimesteel": 3, "material:tconstruct:pig_iron": 3,
+    "fluid:molten_slimesteel": 3, "tconstruct:slimesteel_ingot": 3, "fluid:slime": 3, "minecraft:slime_ball": 3,
     // Act 4 Nether.
     "tconstruct:cobalt_ingot": 4, "material:tconstruct:cobalt": 4, "fluid:molten_cobalt": 4,
     "material:tconstruct:amethyst_bronze": 4, "minecraft:quartz": 4, "minecraft:blaze_rod": 4,
-    "minecraft:diamond": 4, "minecraft:emerald": 4,
+    "minecraft:diamond": 4,
     // Act 5 Blaze.
     "fluid:blazing_blood": 5, "material:tconstruct:manyullyn": 5, "material:tconstruct:hepatizon": 5,
     "material:tconstruct:queens_slime": 5, "minecraft:netherite_ingot": 4, "tconstruct:manyullyn_ingot": 5,

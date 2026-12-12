@@ -41,16 +41,24 @@ $stations = @{
   'tconstruct:part_builder' = 'tconstruct:part_builder'; 'tconstruct:item_part_builder' = 'tconstruct:part_builder'
   'tconstruct:material_fluid' = 'tconstruct:seared_table'
   'tconstruct:severing' = 'modifier:tconstruct:severing'; 'tconstruct:ageable_severing' = 'modifier:tconstruct:severing'
+  # Create machines. Fan processing needs its catalyst: water (island) or soul fire.
+  'create:crushing' = 'create:crushing_wheel'; 'create:milling' = 'create:millstone'; 'create:cutting' = 'create:mechanical_saw'
+  'create:pressing' = 'create:mechanical_press'; 'create:compacting' = @('create:mechanical_press', 'create:basin')
+  'create:mixing' = @('create:mechanical_mixer', 'create:basin'); 'create:deploying' = 'create:deployer'
+  'create:filling' = 'create:spout'; 'create:emptying' = 'create:item_drain'; 'create:mechanical_crafting' = 'create:mechanical_crafter'
+  'create:splashing' = 'create:encased_fan'; 'create:haunting' = @('create:encased_fan', 'minecraft:soul_campfire')
+  'create:sequenced_assembly' = 'create:deployer'
 }
 $craftingTypes = 'minecraft:crafting_shaped', 'minecraft:crafting_shapeless', 'mantle:crafting_shaped_retextured',
   'tconstruct:crafting_shaped_materials', 'tconstruct:crafting_shapeless_materials', 'tconstruct:crafting_overslime_modifier',
-  'tconstruct:tipped_tool_transform', 'crafting_shaped', 'tconstruct:material'
+  'tconstruct:tipped_tool_transform', 'crafting_shaped', 'tconstruct:material', 'create:item_application', 'create:sandpaper_polishing'
 # Types that only re-arrange existing things (salvage, recycling, swaps, fills).
 $skipType = '^(minecraft:crafting_special_|minecraft:crafting_decorated_pot|minecraft:smithing_trim|tconstruct:(modifier_salvage|tool_building|.*recycling|.*swapping|basin_filling|table_filling|tinker_station_damaging|remove_modifier|extract_modifier|enchantment_converting|material_value|instrument|tool_hook|config))'
 $noSlot = 'type', 'result', 'results', 'output', 'outputs', 'byproducts', 'conditions', 'group', 'category', 'tools', 'slots',
   'level', 'title_key', 'cooling_time', 'temperature', 'time', 'rate', 'cost', 'needed', 'value', 'damage', 'material',
   'show_notification', 'experience', 'cookingtime', 'count', 'switch_slots', 'cast_consumed', 'allow_crystal', 'check_trait_level',
-  'amount_per_item', 'needed_per_level', 'looting_bonus', 'per_level_chance', 'item_cost', 'fluid_amount'
+  'amount_per_item', 'needed_per_level', 'looting_bonus', 'per_level_chance', 'item_cost', 'fluid_amount',
+  'processingTime', 'heatRequirement', 'keepHeldItem', 'loops', 'transitionalItem', 'acceptMirrored', 'chance'
 
 function Get-Fluid([string]$id) { 'fluid:' + ($id -split '[:/]')[-1] }
 function Get-Nodes($v, [bool]$fluid, [bool]$entity) {
@@ -112,6 +120,8 @@ foreach ($id in $recipes.Keys) {
   elseif ($type -match 'modifier') { $req += 'tconstruct:tinker_station' }
   elseif ($type -notin $craftingTypes) { $unknownTypes[$type] = 1 + [int]$unknownTypes[$type] }
   if ([int]$r.temperature -gt 1000) { $req += 'fluid:blazing_blood' }
+  # Heated Create recipes need a blaze burner, which needs a captured blaze.
+  if ($r.heatRequirement) { $req += 'entity:minecraft:blaze' }
   $parsed.Add([pscustomobject]@{ Id = $id; Slots = $slots; Out = $outs; Req = $req })
 }
 
