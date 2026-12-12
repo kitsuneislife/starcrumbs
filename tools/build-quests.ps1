@@ -104,6 +104,10 @@ foreach ($ch in $chapters) {
         }
         'kill' { $parts += "entity: `"$($t.entity)`"", "value: $($t.value)L" }
         'checkmark' { }
+        'dimension' { $parts += "dimension: `"$($t.dimension)`"" }
+        'structure' { $parts += "structure: `"$($t.structure)`"" }
+        # FTB XMod Compat stage task; the "default" stage selector reads KubeJS stages.
+        'gamestage' { $parts += "stage: `"$($t.stage)`"" }
         default { throw "$qk uses unsupported task type $($t.type)" }
       }
       $i++

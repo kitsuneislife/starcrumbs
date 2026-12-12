@@ -1,0 +1,616 @@
+// Act IV "Nether" (P5): a real Nether, Tinkers tier 3, magic and loot, and the
+// team ritual that wakes the Nether. Rows: y 0 the crossing and the fortress,
+// y 2.5 cobalt and amethyst bronze, y 5 fire (blaze burner, deep stone, spells),
+// y 7.5 gems and crops, y 10 bosses and gates; the gate on the right.
+// Design and numbers: docs/knowledge/act4-nether.md.
+// The first quest depends on the Act II gate until the Act III chapter exists;
+// relink it to the Act III gate when the chapters merge.
+{
+  "key": "act4_nether",
+  "order": 4,
+  "icon": "minecraft:netherrack",
+  "title": { "en": "Act IV · Nether", "pt": "Ato IV · Nether" },
+  "subtitle": { "en": "Below the sky, a world on fire", "pt": "Abaixo do céu, um mundo em chamas" },
+  "quests": [
+    {
+      "key": "crossing",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:obsidian",
+      "deps": ["act2_smeltery/foundry"],
+      "title": { "en": "The Crossing", "pt": "A Travessia" },
+      "description": {
+        "en": [
+          "The seal is broken. Under the sky lies a whole world, and this one has ground: &cnetherrack, ore, fortresses and worse&r.",
+          "Light a portal on your island and step through. It opens in the Nether at your island's coordinates divided by 8.",
+          "",
+          "&7Going home: walk back through the same portal, or use &f/skyblock home&7.&r"
+        ],
+        "pt": [
+          "O selo se rompeu. Abaixo do céu existe um mundo inteiro, e este tem chão: &cnetherrack, minério, fortalezas e coisa pior&r.",
+          "Acenda um portal na ilha e atravesse. Ele abre no Nether nas coordenadas da ilha divididas por 8.",
+          "",
+          "&7Voltando: passe pelo mesmo portal, ou use &f/skyblock home&7.&r"
+        ]
+      },
+      "tasks": [ { "type": "dimension", "dimension": "minecraft:the_nether" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:golden_carrot", "count": 16 }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "piglin_trade",
+      "x": 2, "y": -1.5,
+      "icon": "minecraft:crying_obsidian",
+      "deps": ["crossing"],
+      "title": { "en": "Gold Talks", "pt": "O Ouro Fala" },
+      "description": {
+        "en": [
+          "Piglins attack anyone not wearing gold. Wear a golden piece, drop them a gold ingot and they barter: &dcrying obsidian&r, ender pearls, quartz, string, fire resistance.",
+          "Crying obsidian goes into Iron's scroll forge. A small gold farm (your storm gold) pays for a lot of bartering."
+        ],
+        "pt": [
+          "Piglins atacam quem não usa ouro. Use uma peça de ouro, jogue um lingote de ouro e eles fazem escambo: &dobsidiana chorona&r, pérolas do ender, quartzo, linha, resistência ao fogo.",
+          "A obsidiana chorona vai na forja de pergaminhos do Iron's. Uma pequena fazenda de ouro (o ouro das tempestades) paga muito escambo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:crying_obsidian", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gold_ingot", "count": 8 } ]
+    },
+    {
+      "key": "fortress",
+      "x": 2, "y": 0,
+      "icon": "minecraft:nether_bricks",
+      "deps": ["crossing"],
+      "title": { "en": "Brick by Brick", "pt": "Tijolo por Tijolo" },
+      "description": {
+        "en": [
+          "Nether fortresses are long bridges of dark brick. They hold the &6blaze spawners&r, wither skeletons and nether wart.",
+          "Find one and walk inside."
+        ],
+        "pt": [
+          "Fortalezas do Nether são longas pontes de tijolo escuro. Guardam os &6geradores de blaze&r, os esqueletos wither e a verruga do Nether.",
+          "Encontre uma e entre."
+        ]
+      },
+      "tasks": [ { "type": "structure", "structure": "minecraft:fortress" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "blaze_rods",
+      "x": 4, "y": 0,
+      "icon": "minecraft:blaze_rod",
+      "deps": ["fortress"],
+      "title": { "en": "Living Flame", "pt": "Chama Viva" },
+      "description": {
+        "en": [
+          "Blazes guard the fortress spawners. Their rods are the act's fuel: blaze powder, arcane essence, the blaze burner, the gates.",
+          "&7Snowballs hurt them. So does a smeltery: a blaze melts into &cmolten cinder essence&7, the base of fire magic.&r"
+        ],
+        "pt": [
+          "Blazes guardam os geradores da fortaleza. Seus bastões são o combustível do ato: pó de blaze, essência arcana, o queimador de blaze, os portais.",
+          "&7Bolas de neve os ferem. Uma fundição também: um blaze derrete em &cessência de cinzas derretida&7, a base da magia de fogo.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:blaze_rod", "count": 8 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "wither_skulls",
+      "x": 6, "y": -1.5,
+      "icon": "minecraft:wither_skeleton_skull",
+      "deps": ["blaze_rods"],
+      "optional": true,
+      "title": { "en": "Black Bones", "pt": "Ossos Negros" },
+      "description": {
+        "en": [
+          "Wither skeletons drop coal, bones and, rarely, their skull. A skull on a Tinkers tool gives it an extra slot (&5Recapitated&r).",
+          "Beheading helps."
+        ],
+        "pt": [
+          "Esqueletos wither deixam carvão, ossos e, raramente, o crânio. Um crânio numa ferramenta do Tinkers dá um espaço extra (&5Recapitated&r).",
+          "Decapitar ajuda."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:wither_skeleton_skull" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "advanced_key",
+      "x": 6, "y": 0, "shape": "rsquare",
+      "icon": "dimdungeons:item_portal_key",
+      "deps": ["blaze_rods"],
+      "title": { "en": "A Heavier Key", "pt": "Uma Chave Mais Pesada" },
+      "description": {
+        "en": [
+          "You have robbed a fortress garden and come back. The dungeon keepers think you are ready for an &5advanced dungeon&r: bigger mazes, tougher monsters, better chests.",
+          "Claim the reward to receive the key, then use it on your keyhole portal."
+        ],
+        "pt": [
+          "Você saqueou a horta de uma fortaleza e voltou. Os guardiões das masmorras acham que você está pronto para uma &5masmorra avançada&r: labirintos maiores, monstros mais fortes, baús melhores.",
+          "Resgate a recompensa para receber a chave e use-a no portal da fechadura."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:nether_wart", "count": 8 } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true } ]
+    },
+    {
+      "key": "cobalt",
+      "x": 2, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:raw_cobalt",
+      "deps": ["crossing"],
+      "title": { "en": "Blue Ore", "pt": "Minério Azul" },
+      "description": {
+        "en": [
+          "&9Cobalt&r is the Nether's own metal: blue ore in the netherrack, at any height. It needs an iron-level pickaxe or better.",
+          "Cobalt is light and fast. Its tools swing quicker than anything you have made."
+        ],
+        "pt": [
+          "O &9cobalto&r é o metal do próprio Nether: minério azul no netherrack, em qualquer altura. Precisa de uma picareta de nível ferro ou melhor.",
+          "O cobalto é leve e rápido. As ferramentas dele golpeiam mais rápido que tudo o que você já fez."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:raw_cobalt", "count": 16 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "cobalt_ingot",
+      "x": 4, "y": 2.5,
+      "icon": "tconstruct:cobalt_ingot",
+      "deps": ["cobalt"],
+      "title": { "en": "Foundry Gems", "pt": "Gemas da Fundição" },
+      "description": {
+        "en": [
+          "Melt the raw cobalt in your foundry. Cobalt ore carries &bdiamond&r: the foundry gives it back as a molten diamond byproduct. Cast it in a gem cast.",
+          "That is where this world's diamonds come from: the enchanting table, the gem tools and Apotheosis all need them."
+        ],
+        "pt": [
+          "Derreta o cobalto bruto na fundição. O minério de cobalto carrega &bdiamante&r: a fundição o devolve como subproduto de diamante derretido. Funda-o num molde de gema.",
+          "É daí que vêm os diamantes deste mundo: a mesa de encantamento, as ferramentas de gema e o Apotheosis precisam deles."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:cobalt_ingot", "count": 9 }, { "type": "item", "item": "minecraft:diamond", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:gem_cast" } ]
+    },
+    {
+      "key": "cobalt_plate",
+      "x": 6, "y": 2.5,
+      "icon": "tconstruct:plate_helmet",
+      "deps": ["cobalt_ingot"],
+      "title": { "en": "Blue Plate", "pt": "Placa Azul" },
+      "description": {
+        "en": [
+          "Recast your plate armor with &9cobalt plating&r: lighter than iron, tougher than copper. Swap the plating in the part builder and tinker station; your armor keeps its modifiers.",
+          "Hand in any plate armor piece made after this point."
+        ],
+        "pt": [
+          "Refaça a armadura de placas com &9placas de cobalto&r: mais leve que ferro, mais resistente que cobre. Troque as placas no construtor de partes e na estação de ferraria; a armadura mantém os modificadores.",
+          "Entregue qualquer peça de armadura de placas feita a partir daqui."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:plate_helmet", "match_nbt": false } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "smooth_basalt",
+      "x": 2, "y": 4,
+      "icon": "minecraft:smooth_basalt",
+      "deps": ["crossing"],
+      "title": { "en": "Grey Pillars", "pt": "Pilares Cinzentos" },
+      "description": {
+        "en": [
+          "The basalt deltas are full of grey basalt. Smelt it into &7smooth basalt&r: it is the shell of a geode."
+        ],
+        "pt": [
+          "Os deltas de basalto estão cheios de basalto cinza. Asse-o em &7basalto liso&r: ele é a casca de um geodo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:smooth_basalt", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:quartz", "count": 16 } ]
+    },
+    {
+      "key": "living_geode",
+      "x": 4, "y": 4, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:budding_amethyst",
+      "deps": ["smooth_basalt"],
+      "title": { "en": "The Living Geode", "pt": "O Geodo Vivo" },
+      "description": {
+        "en": [
+          "There are no geodes in the sky, so grow one. Put &7smooth basalt&r in a casting basin and pour &f1000 mB of molten quartz&r over it (10 quartz).",
+          "The basalt is consumed and a &dbudding amethyst&r cools in its place. Placed on your island it grows amethyst buds on every open face.",
+          "",
+          "&7It breaks if you mine it, even with silk touch. Choose its home well.&r"
+        ],
+        "pt": [
+          "Não há geodos no céu, então cultive um. Coloque &7basalto liso&r numa bacia de fundição e despeje &f1000 mB de quartzo derretido&r sobre ele (10 quartzos).",
+          "O basalto é consumido e uma &dametista brotante&r esfria no lugar. Colocada na ilha, ela brota ametistas em toda face livre.",
+          "",
+          "&7Ela quebra se for minerada, mesmo com toque suave. Escolha bem o lugar dela.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:budding_amethyst" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "amethyst_bronze",
+      "x": 6, "y": 4,
+      "icon": "tconstruct:amethyst_bronze_ingot",
+      "deps": ["living_geode", "cobalt"],
+      "title": { "en": "Amethyst Bronze", "pt": "Bronze de Ametista" },
+      "description": {
+        "en": [
+          "Melt amethyst clusters (they give molten quartz back as a byproduct) and alloy &d100 mB of amethyst&r with &690 mB of copper&r.",
+          "&dAmethyst bronze&r is the flexible metal: tools that bend instead of breaking, and the base of the Expanded modifier."
+        ],
+        "pt": [
+          "Derreta drusas de ametista (elas devolvem quartzo derretido como subproduto) e ligue &d100 mB de ametista&r com &690 mB de cobre&r.",
+          "O &dbronze de ametista&r é o metal flexível: ferramentas que dobram em vez de quebrar, e a base do modificador Expanded."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:amethyst_bronze_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "tier_three",
+      "x": 8, "y": 3.25, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:pickaxe",
+      "deps": ["cobalt_ingot", "amethyst_bronze"],
+      "title": { "en": "Tier Three", "pt": "Nível Três" },
+      "description": {
+        "en": [
+          "Cobalt and amethyst bronze heads (and slimesteel and pig iron, from the slime act) mine at &bdiamond level&r: obsidian and ancient debris.",
+          "Build a pickaxe with one of them. Hand in any Tinkers pickaxe."
+        ],
+        "pt": [
+          "Cabeças de cobalto e de bronze de ametista (e de aço de slime e ferro-porco, do ato do slime) mineram no &bnível diamante&r: obsidiana e destroços antigos.",
+          "Monte uma picareta com uma delas. Entregue qualquer picareta do Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:pickaxe", "match_nbt": false } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "netherite",
+      "x": 10, "y": 3.25,
+      "icon": "minecraft:netherite_scrap",
+      "deps": ["tier_three"],
+      "optional": true,
+      "title": { "en": "Ancient Debris", "pt": "Destroços Antigos" },
+      "description": {
+        "en": [
+          "Deep in the Nether, near the lava sea, lie the &8ancient debris&r. Smelted into scrap they make the eyes that find Cataclysm's arenas, and netherite."
+        ],
+        "pt": [
+          "No fundo do Nether, perto do mar de lava, ficam os &8destroços antigos&r. Fundidos em sucata, fazem os olhos que acham as arenas do Cataclysm, e netherita."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:netherite_scrap", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "blaze_burner",
+      "x": 2, "y": 5.5,
+      "icon": "create:blaze_burner",
+      "deps": ["blaze_rods"],
+      "title": { "en": "A Blaze in a Cage", "pt": "Um Blaze na Gaiola" },
+      "description": {
+        "en": [
+          "Craft an empty blaze burner (iron sheets and netherrack) and right-click a blaze with it. The caged blaze heats a Create basin.",
+          "Heated mixing makes Create's alloys; heated compacting turns stone into deep stone. Feed it any fuel."
+        ],
+        "pt": [
+          "Faça um queimador de blaze vazio (chapas de ferro e netherrack) e clique com ele num blaze. O blaze engaiolado aquece uma bacia do Create.",
+          "A mistura aquecida faz as ligas do Create; a compactação aquecida transforma pedra em pedra profunda. Alimente com qualquer combustível."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:blaze_burner" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:coal", "count": 16 } ]
+    },
+    {
+      "key": "deep_stone",
+      "x": 4, "y": 5.5,
+      "icon": "minecraft:cobbled_deepslate",
+      "deps": ["blaze_burner"],
+      "title": { "en": "Deep Stone", "pt": "Pedra Profunda" },
+      "description": {
+        "en": [
+          "Under heat and pressure, stone goes deep. A mechanical press over a &cheated&r basin compacts &f2 cobblestone&r into &8cobbled deepslate&r.",
+          "Polished deepslate builds Iron's scroll forge; any deepslate makes Apotheosis' gem-fused slate."
+        ],
+        "pt": [
+          "Sob calor e pressão, a pedra afunda. Uma prensa mecânica sobre uma bacia &caquecida&r compacta &f2 pedregulhos&r em &8ardósia profunda&r.",
+          "A ardósia polida constrói a forja de pergaminhos do Iron's; qualquer ardósia faz a ardósia fundida com gemas do Apotheosis."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:cobbled_deepslate", "count": 32 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "arcane",
+      "x": 2, "y": 7,
+      "icon": "irons_spellbooks:arcane_essence",
+      "deps": ["blaze_rods"],
+      "title": { "en": "Arcane Essence", "pt": "Essência Arcana" },
+      "description": {
+        "en": [
+          "Blaze powder, quartz and glowstone make &barcane essence&r, the base of every spell item. Melted in the smeltery it becomes Construct's Casting's arcanium.",
+          "Wands, staffs and spellbooks are built in the tinker station like any Tinkers tool."
+        ],
+        "pt": [
+          "Pó de blaze, quartzo e pedra luminosa fazem &bessência arcana&r, a base de todo item de magia. Derretida na fundição, vira o arcânio do Construct's Casting.",
+          "Varinhas, cajados e grimórios são montados na estação de ferraria como qualquer ferramenta do Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:arcane_essence", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glowstone_dust", "count": 16 } ]
+    },
+    {
+      "key": "scroll_forge",
+      "x": 4, "y": 7,
+      "icon": "irons_spellbooks:scroll_forge",
+      "deps": ["arcane", "deep_stone", "piglin_trade"],
+      "title": { "en": "The Scroll Forge", "pt": "A Forja de Pergaminhos" },
+      "description": {
+        "en": [
+          "Polished deepslate and crying obsidian build the &5scroll forge&r. Ink, paper and a focus item forge a spell scroll.",
+          "&7Paper comes from sugar cane (the slime act).&r"
+        ],
+        "pt": [
+          "Ardósia polida e obsidiana chorona constroem a &5forja de pergaminhos&r. Tinta, papel e um item de foco forjam um pergaminho de magia.",
+          "&7O papel vem da cana-de-açúcar (o ato do slime).&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:scroll_forge" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "cinder",
+      "x": 6, "y": 7,
+      "icon": "irons_spellbooks:cinder_essence",
+      "deps": ["scroll_forge"],
+      "title": { "en": "Cinder Essence", "pt": "Essência de Cinzas" },
+      "description": {
+        "en": [
+          "Drop blazes into a lit smeltery: each melts into about &c100 mB of molten cinder essence&r. Cast &c250 mB&r on a casting table for one &ccinder essence&r.",
+          "It builds the alchemist cauldron, where inks and potions are brewed."
+        ],
+        "pt": [
+          "Jogue blazes numa fundição acesa: cada um derrete em cerca de &c100 mB de essência de cinzas derretida&r. Funda &c250 mB&r numa mesa de fundição para uma &cessência de cinzas&r.",
+          "Ela constrói o caldeirão do alquimista, onde se preparam tintas e poções."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:alchemist_cauldron" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "gems",
+      "x": 2, "y": 8.5,
+      "icon": "apotheosis:gem_dust",
+      "deps": ["fortress"],
+      "title": { "en": "Shards of Power", "pt": "Fragmentos de Poder" },
+      "description": {
+        "en": [
+          "Nether chests and bosses hold &dApotheosis gems&r. Socketed into gear they add stats; crushed under a falling anvil they become &dgem dust&r.",
+          "Gem dust builds the salvaging and gem cutting tables."
+        ],
+        "pt": [
+          "Baús do Nether e chefes guardam &dgemas do Apotheosis&r. Encaixadas no equipamento, dão atributos; esmagadas sob uma bigorna caindo, viram &dpó de gema&r.",
+          "O pó de gema constrói as mesas de recuperação e de lapidação."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:gem_dust", "count": 8 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "sockets",
+      "x": 4, "y": 8.5,
+      "icon": "apotheosis:sigil_of_socketing",
+      "deps": ["gems", "deep_stone", "living_geode"],
+      "title": { "en": "Sockets", "pt": "Encaixes" },
+      "description": {
+        "en": [
+          "Gem dust and deepslate make gem-fused slate; slate, gem dust, an amethyst shard and a &fghast tear&r make &dsigils of socketing&r.",
+          "A sigil and any tool or armor in a smithing table add a socket (up to 3). Tinkers tools take sockets and affixes too."
+        ],
+        "pt": [
+          "Pó de gema e ardósia fazem ardósia fundida com gemas; ardósia, pó de gema, um fragmento de ametista e uma &flágrima de ghast&r fazem &dsigilos de encaixe&r.",
+          "Um sigilo e qualquer ferramenta ou armadura numa mesa de ferraria adicionam um encaixe (até 3). Ferramentas do Tinkers também aceitam encaixes e afixos."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:sigil_of_socketing" } ],
+      "rewards": [ { "type": "item", "item": "apotheosis:gem_dust", "count": 8 } ]
+    },
+    {
+      "key": "enchanting",
+      "x": 6, "y": 8.5,
+      "icon": "minecraft:enchanting_table",
+      "deps": ["cobalt_ingot"],
+      "title": { "en": "Words of Power", "pt": "Palavras de Poder" },
+      "description": {
+        "en": [
+          "Two foundry diamonds, obsidian and a book make an &5enchanting table&r. Apotheosis rebuilds it: bookshelves add power, other shelves add more.",
+          "Tinkers With Enchants lets it enchant your Tinkers tools. The simple reforging table rerolls affixes."
+        ],
+        "pt": [
+          "Dois diamantes da fundição, obsidiana e um livro fazem uma &5mesa de encantamento&r. O Apotheosis a refaz: estantes dão poder, outras prateleiras dão mais.",
+          "O Tinkers With Enchants deixa ela encantar as ferramentas do Tinkers. A mesa de reforja simples rerrola afixos."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:enchanting_table" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:lapis_lazuli", "count": 32 } ]
+    },
+    {
+      "key": "prosperity",
+      "x": 2, "y": 10,
+      "icon": "mysticalagriculture:prosperity_shard",
+      "deps": ["crossing"],
+      "title": { "en": "Seeds of Plenty", "pt": "Sementes da Fartura" },
+      "description": {
+        "en": [
+          "Quartz, glowstone and a gold nugget make a &aprosperity shard&r. Shards build the infusion altar and the first &ainferium seeds&r."
+        ],
+        "pt": [
+          "Quartzo, pedra luminosa e uma pepita de ouro fazem um &afragmento de prosperidade&r. Fragmentos constroem o altar de infusão e as primeiras &asementes de inferium&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "mysticalagriculture:infusion_altar" }, { "type": "item", "item": "mysticalagriculture:inferium_seeds" } ],
+      "rewards": [ { "type": "item", "item": "mysticalagriculture:prosperity_shard", "count": 4 } ]
+    },
+    {
+      "key": "metal_crops",
+      "x": 4, "y": 10, "shape": "rsquare",
+      "icon": "mysticalagriculture:iron_seeds",
+      "deps": ["prosperity"],
+      "title": { "en": "Smeltery Crops", "pt": "Lavouras da Fundição" },
+      "description": {
+        "en": [
+          "Only a few crops grow here: the four elements, &firon&r, &6copper&r, &egold&r and &fnether quartz&r. Their essence does not craft into ingots: it &cmelts in the smeltery&r, half an ingot (or half a quartz) each.",
+          "A crop field is a second mob farm for your smeltery, not a replacement."
+        ],
+        "pt": [
+          "Só algumas lavouras crescem aqui: os quatro elementos, &fferro&r, &6cobre&r, &eouro&r e &fquartzo do Nether&r. A essência delas não vira lingote na bancada: ela &cderrete na fundição&r, meio lingote (ou meio quartzo) cada.",
+          "Uma plantação é uma segunda fazenda de monstros para a fundição, não um substituto."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "mysticalagriculture:iron_seeds" } ],
+      "rewards": [ { "type": "item", "item": "mysticalagriculture:inferium_essence", "count": 32 } ]
+    },
+    {
+      "key": "soulstone",
+      "x": 6, "y": 10,
+      "icon": "mysticalagriculture:soulstone",
+      "deps": ["prosperity"],
+      "optional": true,
+      "title": { "en": "Soulstone", "pt": "Pedra das Almas" },
+      "description": {
+        "en": [
+          "Grey veins of &8soulstone&r run through the netherrack. They build the awakening altar and the soul jars of Mystical Agriculture."
+        ],
+        "pt": [
+          "Veios cinzentos de &8pedra das almas&r correm pelo netherrack. Eles constroem o altar do despertar e os frascos de alma do Mystical Agriculture."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "mysticalagriculture:soulstone", "count": 32 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "blaze_gate",
+      "x": 2, "y": 11.5,
+      "icon": "gateways:gate_pearl",
+      "deps": ["blaze_rods"],
+      "optional": true,
+      "title": { "en": "Gate of Embers", "pt": "Portal de Brasas" },
+      "description": {
+        "en": [
+          "Gateways to Eternity opens a portal that spits out waves of monsters, with loot at the end. The basic blaze gate (blaze rods, an ender pearl, nether bricks) brings the fortress to your island.",
+          "Hand in any gate pearl."
+        ],
+        "pt": [
+          "O Gateways to Eternity abre um portal que cospe ondas de monstros, com saque no fim. O portal básico de blaze (bastões de blaze, uma pérola do ender, tijolos do Nether) traz a fortaleza até a sua ilha.",
+          "Entregue qualquer pérola de portal."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "match_nbt": false } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 4 } ]
+    },
+    {
+      "key": "flame_eye",
+      "x": 4, "y": 11.5,
+      "icon": "cataclysm:flame_eye",
+      "deps": ["netherite", "blaze_rods"],
+      "title": { "en": "The Eye of Flame", "pt": "O Olho da Chama" },
+      "description": {
+        "en": [
+          "Blaze powder, netherite scrap, an eye of ender and soul sand make a &6flame eye&r. Thrown, it flies toward the nearest &6Burning Arena&r, where Ignis waits."
+        ],
+        "pt": [
+          "Pó de blaze, sucata de netherita, um olho do ender e areia das almas fazem um &6olho da chama&r. Lançado, ele voa até a &6Arena Ardente&r mais próxima, onde Ignis espera."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "cataclysm:flame_eye" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:golden_apple", "count": 2 } ]
+    },
+    {
+      "key": "ignis",
+      "x": 6, "y": 11.5, "shape": "hexagon", "size": 1.25,
+      "icon": "cataclysm:ignitium_ingot",
+      "deps": ["flame_eye"],
+      "title": { "en": "Ignis", "pt": "Ignis" },
+      "description": {
+        "en": [
+          "Ignis is a knight of living fire. Bring the team, fire resistance and your best Tinkers gear.",
+          "He drops &6ignitium&r. Here it forges no armor or weapons: it is the core of the &6Wakening Ember&r.",
+          "",
+          "&7Another team already won the nearest arena? Ignited revenants drop burning ashes; ashes on the arena's altar call Ignis back.&r"
+        ],
+        "pt": [
+          "Ignis é um cavaleiro de fogo vivo. Traga o time, resistência ao fogo e o seu melhor equipamento do Tinkers.",
+          "Ele deixa &6ignítio&r. Aqui ele não forja armadura nem arma: é o núcleo da &6Brasa do Despertar&r.",
+          "",
+          "&7Outro time já venceu a arena mais próxima? Revenants incendiados deixam cinzas ardentes; cinzas no altar da arena chamam Ignis de volta.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ignis", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "monstrosity",
+      "x": 6, "y": 13, "shape": "hexagon",
+      "icon": "cataclysm:monstrous_horn",
+      "deps": ["flame_eye"],
+      "optional": true,
+      "title": { "en": "The Soul Black Smith", "pt": "O Ferreiro das Almas" },
+      "description": {
+        "en": [
+          "In a forge of blackstone and soul fire sleeps the &4Netherite Monstrosity&r. A monstrous eye (lava, netherite scrap, blackstone) finds it.",
+          "Its &4horn&r is a trophy, and the boss music discs make Tinkers tools Harmonious (+1 upgrade slot). Its hammer stays in the forge."
+        ],
+        "pt": [
+          "Numa forja de pedra-negra e fogo das almas dorme a &4Monstruosidade de Netherita&r. Um olho monstruoso (lava, sucata de netherita, pedra-negra) a encontra.",
+          "O &4chifre&r dela é um troféu, e os discos de música dos chefes deixam ferramentas do Tinkers Harmonious (+1 espaço de melhoria). O martelo dela fica na forja."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:netherite_monstrosity", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 15 } ]
+    },
+    {
+      "key": "ember",
+      "x": 9, "y": 9, "shape": "rsquare", "size": 1.5,
+      "icon": "modpack:wakening_ember",
+      "deps": ["ignis", "amethyst_bronze", "cobalt_ingot", "piglin_trade"],
+      "title": { "en": "The Wakening Ember", "pt": "A Brasa do Despertar" },
+      "description": {
+        "en": [
+          "Ignitium, cobalt, amethyst bronze, crying obsidian and a ghast tear: the whole Nether in one ember.",
+          "Craft the &6Wakening Ember&r. It is the act's last tool, and the team only needs one."
+        ],
+        "pt": [
+          "Ignítio, cobalto, bronze de ametista, obsidiana chorona e uma lágrima de ghast: o Nether inteiro numa brasa.",
+          "Faça a &6Brasa do Despertar&r. É a última ferramenta do ato, e o time só precisa de uma."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:wakening_ember" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "wakes",
+      "x": 11.5, "y": 9, "shape": "hexagon", "size": 2,
+      "icon": "modpack:blazing_heart",
+      "deps": ["ember"],
+      "title": { "en": "The Nether Wakes", "pt": "O Nether Desperta" },
+      "description": {
+        "en": [
+          "Take the ember to a &6blaze spawner&r in a fortress and use it on the cage. The fire there has slept for an age; wake it.",
+          "The whole island is marked. From then on, every blaze &cyour team&r kills drops a &6blazing heart&r, and a heart melts into &6blazing blood&r: the 1500-degree fuel of the next act.",
+          "",
+          "&7Bring the team: the spawner does not wake quietly.&r"
+        ],
+        "pt": [
+          "Leve a brasa até um &6gerador de blaze&r numa fortaleza e use-a na gaiola. O fogo dali dorme há eras; acorde-o.",
+          "A ilha inteira fica marcada. A partir daí, todo blaze que &cseu time&r matar deixa um &6coração flamejante&r, e um coração derrete em &6sangue flamejante&r: o combustível de 1500 graus do próximo ato.",
+          "",
+          "&7Traga o time: o gerador não acorda em silêncio.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "blaze" } ],
+      "rewards": [ { "type": "xp_levels", "value": 15 } ]
+    }
+  ]
+}

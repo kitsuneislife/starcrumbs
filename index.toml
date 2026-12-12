@@ -25,8 +25,12 @@ file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
 hash = "6a2dd9a2dac86734bd8d5d491cc164310841519df5bfa9a974c666ef55840fe0"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act4_nether.snbt"
+hash = "8a58315f7e96ed17626d15280c97cdffdc3ebafedf71baabf49a7ea9efef9398"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "3d33a8ea8e069f93bdcdfb77c528ba0da6f84dac501b704345cdebf33d918ac5"
+hash = "3b2c65217048927678a629cb619d2a6d96a6af5c67f7f1bacbb3727667de897e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -82,11 +86,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "a66849e563a44e0a826fdc83b889300232c13ff8702b2c5294465de656d9d2a3"
+hash = "b9d8ff1c08f27dde31ccb26f366cc32321e220e0a3e87320f807c0f8b17b6ea4"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "9c6e2df45761da16be745e8d95471b517a2e1987ac67b2045598f13843c1c806"
+hash = "46e3a8576413db86687210abc990cefbd091f6317937c46a90b6c6e6a5f6f549"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -122,7 +126,7 @@ hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
-hash = "76ecb7802848e97a93985ee9d2fd0cfd19a7722fc7924d940e430045f7dda976"
+hash = "b07a145092b207a0762c700c951443306b39352a529f9e397c2268502f5a512e"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
