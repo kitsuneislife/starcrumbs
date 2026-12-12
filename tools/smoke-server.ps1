@@ -1,9 +1,11 @@
 # Headless smoke test: installs a Forge dedicated server in run/server, syncs the
 # server-side mods from this repo, starts it on a skyblock world and checks that it
 # reaches "Done" without a crash. The client still needs a manual launch in Prism.
-# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-Dump] [-TimeoutSec 300]
+# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-Dump] [-Tests] [-TimeoutSec 300]
 # -Dump adds tools/audit/dump.js for this run only and leaves recipes.json and
 # tags.json in run/server/kubejs/probe for tools/audit/audit.ps1.
+# -Tests runs every tools/tests/*.txt as server console commands once the server is
+# up, prints the `say TEST ...` lines and fails on any `TEST FAIL` or command error.
 # -AcceptEula writes eula=true: only pass it if you accept the Minecraft EULA
 # (https://aka.ms/MinecraftEULA).
 [CmdletBinding()]
@@ -11,6 +13,7 @@ param(
     [switch]$AcceptEula,
     [switch]$Fresh,
     [switch]$Dump,
+    [switch]$Tests,
     [int]$TimeoutSec = 300
 )
 $ErrorActionPreference = 'Stop'
@@ -85,9 +88,25 @@ try {
         if ($null -eq $line) { break }
         if ($line -match 'Done \(([\d.]+)s\)!') { $done = $true; $doneLine = $line; break }
     }
+    $testFailed = $false
     if ($done) {
+        if ($Tests) {
+            foreach ($file in Get-ChildItem (Join-Path $PSScriptRoot 'tests') -Filter *.txt) {
+                foreach ($cmd in Get-Content $file.FullName) {
+                    if ($cmd -match '^\s*(#|$)') { continue }
+                    $proc.StandardInput.WriteLine($cmd)
+                    Start-Sleep -Milliseconds 1200
+                }
+            }
+        }
         $proc.StandardInput.WriteLine('stop')
-        $proc.StandardOutput.ReadToEnd() | Out-Null
+        $rest = $proc.StandardOutput.ReadToEnd()
+        if ($Tests) {
+            foreach ($line in $rest -split "`n") {
+                if ($line -match 'TEST (PASS|FAIL).*') { Write-Host $Matches[0].Trim(); if ($Matches[1] -eq 'FAIL') { $testFailed = $true } }
+                elseif ($line -match 'Unknown or incomplete command|Incorrect argument|unexpected error') { Write-Host "TEST FAIL command: $($line.Trim())"; $testFailed = $true }
+            }
+        }
     }
     if (-not $proc.WaitForExit(60000)) { $proc.Kill($true) }
 
@@ -99,7 +118,7 @@ try {
     Write-Host ("Started: {0} {1}" -f $done, $doneLine)
     Write-Host ("New crash reports: {0}" -f ($crashesAfter - $crashesBefore))
     Write-Host ("ERROR/FATAL lines in logs/latest.log: {0}" -f $errors.Count)
-    if (-not $done -or $crashesAfter -gt $crashesBefore) { exit 1 }
+    if (-not $done -or $crashesAfter -gt $crashesBefore -or $testFailed -or $errors.Count) { exit 1 }
 }
 finally {
     Pop-Location
