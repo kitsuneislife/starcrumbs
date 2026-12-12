@@ -19,6 +19,7 @@
 - [knowledge/act5-blaze.md](knowledge/act5-blaze.md): Act 5 as built: blazing blood loop, Tier 4 alloys, Magma Tide and Ancient Forge gateways, Botania Terra, the sealed End and its crafted portal, the Market.
 - [knowledge/act6-end.md](knowledge/act6-end.md): Act 6 and finale as built: End content, legendary crowning, AE2 payoff, the Last Gate, chronicle and credits.
 - [knowledge/mods-acts3-6.md](knowledge/mods-acts3-6.md): mods for Acts 3-6, their entry gates, quest ids, configs and risks (contract for the act agents).
+- [knowledge/expansion-p9.md](knowledge/expansion-p9.md): P9 charter: six lotes expand the acts, with themes, mod ownership, file ownership and the quality bar.
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the parallel lotes and the vertical pass).

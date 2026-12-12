@@ -39,5 +39,8 @@ T4 alloys, Gateways to Eternity, Botania Terra tier, higher dungeon keys and bos
 As built: [knowledge/act6-end.md](knowledge/act6-end.md) (D-036…D-043). Plan was:
 End content, AE2, legendary sets, final boss chapter, credits. Gate: full playthrough by a test team.
 
+## P9 Expansion (in progress)
+Six parallel lotes (L5–L10), one per act, each owning a theme and a hub: [knowledge/expansion-p9.md](knowledge/expansion-p9.md). Gate: every lote merged, 0 skips in the audit, all console tests pass, quests in EN and PT for every new mechanic.
+
 ## P8 Polish
 Main menu and loading branding, performance pass with spark, balance pass from playtests, first release.

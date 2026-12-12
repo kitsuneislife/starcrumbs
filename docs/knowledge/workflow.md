@@ -35,4 +35,5 @@ CHANGELOG.md  README.md  AGENTS.md
 ## Generated content
 - Islands: edit `tools/islands/<name>.txt`, run `pwsh tools/build-island.ps1 -Name <name>`, commit the `.snbt` it writes.
 - Quests: edit `tools/quests/<chapter>.jsonc`, run `pwsh tools/build-quests.ps1`, commit the chapter `.snbt` and lang files. Never rename a quest key once players have a world: it resets that quest.
+- Fragments keep parallel work in separate files: a quest file with `"extends": "<chapter key>"` adds quests to another chapter, `tools/strings.d/*.jsonc` adds script text, `tools/audit/progression.d/*.jsonc` extends the audit map (also recipe stations). The builders fail on duplicate keys and overlapping quest nodes.
 - Then `packwiz refresh` and the smoke test.
