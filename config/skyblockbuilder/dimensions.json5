@@ -11,7 +11,11 @@
   "Nether": {
   
     // Should nether generate as in default world type? [default: false]
-    "Default": false,
+    // Modpack: Act 4 needs a real Nether (cobalt, quartz, fortresses,
+    // bastions, Cataclysm and Iron's structures). Portals stay sealed until
+    // the Act III gate (kubejs/startup_scripts/nether_seal.js); a portal lit
+    // on an island links to the Nether at x/8, z/8, and back home.
+    "Default": true,
     
     // A list of biomes for each island in a circle shape around the island.
     // First entry will be first circle of that radius. Second entry will be the next ring and the radius will be added to the previous radius.
