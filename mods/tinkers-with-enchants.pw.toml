@@ -1,0 +1,13 @@
+name = "Tinkers With Enchants"
+filename = "tinkerswithenchants-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd95154c17bc93b088bb905c81fe065d6a2248ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7997417
+project-id = 1484624

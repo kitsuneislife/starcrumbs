@@ -1,0 +1,13 @@
+name = "Tinkers' Integrations and Tweaks"
+filename = "TCIntegrations-1.20.1-2.0.26.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jNa5P8yc/versions/evDNcgVv/TCIntegrations-1.20.1-2.0.26.0.jar"
+hash-format = "sha512"
+hash = "7d9503a30740c6dfac79763a21ab44d53e5b88fba46168536c0005b1df61a91c9e5d3638566444874ef2fc73045865654c84f048d56fc804ad3759f88d72977f"
+
+[update]
+[update.modrinth]
+mod-id = "jNa5P8yc"
+version = "evDNcgVv"
