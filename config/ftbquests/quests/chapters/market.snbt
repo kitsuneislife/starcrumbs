@@ -1,0 +1,156 @@
+{
+	id: "48C1E5A06F6FB196"
+	filename: "market"
+	group: ""
+	order_index: 22
+	icon: "minecraft:emerald"
+	title: "{modpack.chapter.market.title}"
+	subtitle: ["{modpack.chapter.market.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "26031B1CF88B3DBD"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecraft:emerald"
+			title: "{modpack.quest.market.stall.title}"
+			description: ["{modpack.quest.market.stall.desc0}", "{modpack.quest.market.stall.desc1}", "{modpack.quest.market.stall.desc2}"]
+			dependencies: ["5E0B73F71D6A01B1"]
+			tasks: [{ id: "4B01BE645820C5B3", type: "checkmark" }]
+			rewards: [{ id: "709625CE420CFB83", type: "xp", xp: 10 }]
+		}
+		{
+			id: "09DA32553E81F220"
+			x: 2.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "minecraft:name_tag"
+			title: "{modpack.quest.market.name_tag.title}"
+			description: ["{modpack.quest.market.name_tag.desc0}"]
+			dependencies: ["26031B1CF88B3DBD"]
+			can_repeat: true
+			tasks: [{ id: "1A6DE37F0DEAEBFC", type: "item", item: "minecraft:emerald", count: 6L, consume_items: true }]
+			rewards: [{ id: "653A2B990AACDFC5", type: "item", item: "minecraft:name_tag", count: 1 }]
+		}
+		{
+			id: "5869629DF00E76F0"
+			x: 3.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "minecraft:saddle"
+			title: "{modpack.quest.market.saddle.title}"
+			description: ["{modpack.quest.market.saddle.desc0}"]
+			dependencies: ["26031B1CF88B3DBD"]
+			can_repeat: true
+			tasks: [{ id: "3DD54BA98E389724", type: "item", item: "minecraft:emerald", count: 10L, consume_items: true }]
+			rewards: [{ id: "51E5E81487564C50", type: "item", item: "minecraft:saddle", count: 1 }]
+		}
+		{
+			id: "5259D00CB14CE618"
+			x: 4.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "minecraft:globe_banner_pattern"
+			title: "{modpack.quest.market.banner_globe.title}"
+			description: ["{modpack.quest.market.banner_globe.desc0}"]
+			dependencies: ["26031B1CF88B3DBD"]
+			can_repeat: true
+			tasks: [{ id: "5C2C7913AA5C861E", type: "item", item: "minecraft:emerald", count: 8L, consume_items: true }]
+			rewards: [{ id: "5A546CD186850EC3", type: "item", item: "minecraft:globe_banner_pattern", count: 1 }]
+		}
+		{
+			id: "3421100D00DBDB6F"
+			x: 2.0d
+			y: 2.0d
+			shape: "circle"
+			icon: "dimdungeons:item_portal_key"
+			title: "{modpack.quest.market.dungeon_key.title}"
+			description: ["{modpack.quest.market.dungeon_key.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "32194F3023C25E9A"]
+			can_repeat: true
+			tasks: [{ id: "4523FA6B6733D714", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
+			rewards: [{ id: "438FF2117DC6A4B4", type: "command", command: "/dimdungeons givekey basic {p}", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "687CD234B7083EE9"
+			x: 3.0d
+			y: 2.0d
+			shape: "circle"
+			icon: "gateways:gate_pearl"
+			title: "{modpack.quest.market.blaze_pearl.title}"
+			description: ["{modpack.quest.market.blaze_pearl.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "32194F3023C25E9A"]
+			can_repeat: true
+			tasks: [{ id: "4C0A782A33901EDD", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
+			rewards: [{ id: "15CAD556522DD647", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:basic/blaze"} }, count: 1 }]
+		}
+		{
+			id: "1EA3C48751371D2F"
+			x: 2.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "dimdungeons:item_portal_key"
+			title: "{modpack.quest.market.advanced_key.title}"
+			description: ["{modpack.quest.market.advanced_key.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "3984B1C18246478F"]
+			can_repeat: true
+			tasks: [{ id: "6F01329AF6F4F778", type: "item", item: "minecraft:emerald", count: 32L, consume_items: true }]
+			rewards: [{ id: "2562A657ABC2019C", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "57B849FA1F8A9B78"
+			x: 3.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "minecraft:blaze_powder"
+			title: "{modpack.quest.market.burning_key.title}"
+			description: ["{modpack.quest.market.burning_key.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "3984B1C18246478F"]
+			can_repeat: true
+			tasks: [{ id: "3FB151E2E40184B3", type: "item", item: "minecraft:emerald", count: 40L, consume_items: true }]
+			rewards: [{ id: "6BC6169B43912BC9", type: "command", command: "/dimdungeons givekey basic {p} 1", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "1DD0EC22094A1012"
+			x: 4.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			title: "{modpack.quest.market.netherite_template.title}"
+			description: ["{modpack.quest.market.netherite_template.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "15B7C3DD4A773B21"]
+			can_repeat: true
+			tasks: [{ id: "241094A6F1CFF721", type: "item", item: "minecraft:emerald", count: 48L, consume_items: true }]
+			rewards: [{ id: "35AA09B73284304E", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1 }]
+		}
+		{
+			id: "46FFA7981FF1811A"
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "minecraft:rib_armor_trim_smithing_template"
+			title: "{modpack.quest.market.rib_trim.title}"
+			description: ["{modpack.quest.market.rib_trim.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "724E2D550882B051"]
+			can_repeat: true
+			tasks: [{ id: "75E1E75AA7A57316", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
+			rewards: [{ id: "531E5EFC678D456E", type: "item", item: "minecraft:rib_armor_trim_smithing_template", count: 1 }]
+		}
+		{
+			id: "1F75644E0DA735FE"
+			x: 6.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "minecraft:music_disc_pigstep"
+			title: "{modpack.quest.market.pigstep.title}"
+			description: ["{modpack.quest.market.pigstep.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "724E2D550882B051"]
+			can_repeat: true
+			tasks: [{ id: "55312F5EAEC02A3A", type: "item", item: "minecraft:emerald", count: 20L, consume_items: true }]
+			rewards: [{ id: "36F09D7A4504B4FD", type: "item", item: "minecraft:music_disc_pigstep", count: 1 }]
+		}
+	]
+	quest_links: [ ]
+}

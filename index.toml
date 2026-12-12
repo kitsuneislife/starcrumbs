@@ -33,6 +33,10 @@ file = "config/ftbquests/quests/chapters/bestiary.snbt"
 hash = "3d33a8ea8e069f93bdcdfb77c528ba0da6f84dac501b704345cdebf33d918ac5"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/market.snbt"
+hash = "e4981e7406e5661bd01f0b5b87b9c7ce1439f3ce020adc2cf208368889185f0a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 
@@ -86,11 +90,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "f756d82d99cf860928b479279bad3a73bbfd6840821a5a014daa8cf2e9aa08ed"
+hash = "e330f1f1a355a3d96f741063d49b4f3807869accc1be3cf2c3670bc25c206795"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "bb3528a8ecbe95a172a1d0f14daefcdea50351d1c3f0b29f3f987088522cc18a"
+hash = "5e7947ea9a2598e198acdd58e880845407a998a5bc0088374370dd64fa1a848c"
 
 [[files]]
 file = "kubejs/config/common.properties"

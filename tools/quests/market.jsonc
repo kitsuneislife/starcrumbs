@@ -1,0 +1,165 @@
+// The Market (P3-T6): emeralds, the act 2 trade good, buy rare things the sky
+// cannot give, dungeon keys and cosmetics. Never raw power. Each offer is a
+// repeatable quest that takes its price; a row per act, and an offer opens
+// with the act quest it depends on. Prices: docs/knowledge/act5-blaze.md.
+// Later acts add their own row here (y = act row).
+{
+  "key": "market",
+  "order": 22,
+  "icon": "minecraft:emerald",
+  "title": { "en": "Market", "pt": "Mercado" },
+  "subtitle": { "en": "Emeralds for what the sky cannot give", "pt": "Esmeraldas pelo que o céu não dá" },
+  "quests": [
+    {
+      "key": "stall",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:emerald",
+      "deps": ["act2_smeltery/hungry"],
+      "title": { "en": "The Market", "pt": "O Mercado" },
+      "description": {
+        "en": [
+          "Witches melt into emerald. Here emeralds buy what an island in the sky cannot make: dungeon keys, rare templates and a few luxuries.",
+          "Every offer can be bought again. Submitting the price takes it from your inventory.",
+          "&7New offers open as your acts advance.&r"
+        ],
+        "pt": [
+          "Bruxas derretem em esmeralda. Aqui esmeraldas compram o que uma ilha no céu não faz: chaves de masmorra, moldes raros e alguns luxos.",
+          "Toda oferta pode ser comprada de novo. Entregar o preço tira os itens do seu inventário.",
+          "&7Novas ofertas abrem conforme os atos avançam.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 10 } ]
+    },
+    {
+      "key": "name_tag",
+      "x": 2, "y": 0, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:name_tag",
+      "deps": ["stall"],
+      "title": { "en": "Name Tag · 6 emeralds", "pt": "Etiqueta · 6 esmeraldas" },
+      "description": {
+        "en": [ "Keep your best mob from despawning, or just give it a name." ],
+        "pt": [ "Impeça seu melhor bicho de sumir, ou só dê um nome a ele." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 6, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:name_tag" } ]
+    },
+    {
+      "key": "saddle",
+      "x": 3, "y": 0, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:saddle",
+      "deps": ["stall"],
+      "title": { "en": "Saddle · 10 emeralds", "pt": "Sela · 10 esmeraldas" },
+      "description": {
+        "en": [ "No dungeon chest in the sky, so the saddler comes to you." ],
+        "pt": [ "Sem baú de masmorra no céu, então o seleiro vem até vocês." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 10, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:saddle" } ]
+    },
+    {
+      "key": "banner_globe",
+      "x": 4, "y": 0, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:globe_banner_pattern",
+      "deps": ["stall"],
+      "title": { "en": "Globe Banner Pattern · 8 emeralds", "pt": "Padrão de Estandarte Globo · 8 esmeraldas" },
+      "description": {
+        "en": [ "A flag for your island. Purely for show." ],
+        "pt": [ "Uma bandeira para a sua ilha. Só para enfeitar." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 8, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:globe_banner_pattern" } ]
+    },
+    {
+      "key": "dungeon_key",
+      "x": 2, "y": 2, "shape": "circle", "repeatable": true,
+      "icon": "dimdungeons:item_portal_key",
+      "deps": ["stall", "act2_smeltery/foundry"],
+      "title": { "en": "Dungeon Key · 24 emeralds", "pt": "Chave de Masmorra · 24 esmeraldas" },
+      "description": {
+        "en": [ "One more basic dungeon for the whole team." ],
+        "pt": [ "Mais uma masmorra básica para o time todo." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "blaze_pearl",
+      "x": 3, "y": 2, "shape": "circle", "repeatable": true,
+      "icon": "gateways:gate_pearl",
+      "deps": ["stall", "act2_smeltery/foundry"],
+      "title": { "en": "Blaze Gate Pearl · 16 emeralds", "pt": "Pérola de Portal de Blaze · 16 esmeraldas" },
+      "description": {
+        "en": [ "A small blaze gateway, ready to open. Blaze rods without the trip." ],
+        "pt": [ "Um portal pequeno de blazes, pronto para abrir. Varas de blaze sem a viagem." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 16, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"gateways:basic/blaze\"}" } ]
+    },
+    {
+      "key": "advanced_key",
+      "x": 2, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "dimdungeons:item_portal_key",
+      "deps": ["stall", "act5_blaze/deep_key"],
+      "title": { "en": "Advanced Key · 32 emeralds", "pt": "Chave Avançada · 32 esmeraldas" },
+      "description": {
+        "en": [ "A larger dungeon with harder rooms and better chests, for the team." ],
+        "pt": [ "Uma masmorra maior, com salas mais difíceis e baús melhores, para o time." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 32, "consume": true } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "burning_key",
+      "x": 3, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:blaze_powder",
+      "deps": ["stall", "act5_blaze/deep_key"],
+      "title": { "en": "Burning Dungeon Key · 40 emeralds", "pt": "Chave de Masmorra Ardente · 40 esmeraldas" },
+      "description": {
+        "en": [ "A dungeon of the burning theme: blazes, brutes and wither skeletons." ],
+        "pt": [ "Uma masmorra do tema ardente: blazes, brutos e esqueletos wither." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 40, "consume": true } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p} 1", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "netherite_template",
+      "x": 4, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:netherite_upgrade_smithing_template",
+      "deps": ["stall", "act5_blaze/ancient_forge"],
+      "title": { "en": "Netherite Template · 48 emeralds", "pt": "Molde de Netherite · 48 esmeraldas" },
+      "description": {
+        "en": [ "When you forgot to copy the last one." ],
+        "pt": [ "Para quando vocês esqueceram de copiar o último." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 48, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:netherite_upgrade_smithing_template" } ]
+    },
+    {
+      "key": "rib_trim",
+      "x": 5, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:rib_armor_trim_smithing_template",
+      "deps": ["stall", "act5_blaze/white_hot"],
+      "title": { "en": "Rib Armor Trim · 16 emeralds", "pt": "Acabamento Costela · 16 esmeraldas" },
+      "description": {
+        "en": [ "A fortress trim for your armor. Looks only." ],
+        "pt": [ "Um acabamento de fortaleza para a armadura. Só visual." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 16, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:rib_armor_trim_smithing_template" } ]
+    },
+    {
+      "key": "pigstep",
+      "x": 6, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:music_disc_pigstep",
+      "deps": ["stall", "act5_blaze/white_hot"],
+      "title": { "en": "Pigstep · 20 emeralds", "pt": "Pigstep · 20 esmeraldas" },
+      "description": {
+        "en": [ "The only disc of the bastions, which the sky never had." ],
+        "pt": [ "O único disco dos bastiões, que o céu nunca teve." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 20, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:music_disc_pigstep" } ]
+    }
+  ]
+}
