@@ -1,6 +1,7 @@
 <#
 .SYNOPSIS
-  Generates FTB Quests files and their en/pt lang files from tools/quests/*.jsonc.
+  Generates FTB Quests files and their en/pt lang files from tools/quests/*.jsonc,
+  plus the script messages in tools/strings.jsonc.
 .DESCRIPTION
   Each chapter source (format: see tools/quests/welcome.jsonc) becomes
   config/ftbquests/quests/chapters/<key>.snbt. Text is written as lang keys
@@ -165,6 +166,9 @@ $data = @'
 '@
 [IO.File]::WriteAllText((Join-Path $questDir 'data.snbt'), $data.Replace("`r`n", "`n") + "`n")
 $lang.en['modpack.quests.title'] = 'Quests'; $lang.pt['modpack.quests.title'] = 'Missões'
+# Game text outside the quest book (chat and action-bar messages from scripts).
+$strings = Get-Content (Join-Path $PSScriptRoot 'strings.jsonc') -Raw | ConvertFrom-Json
+foreach ($p in $strings.PSObject.Properties) { [void](Add-Text $p.Name $p.Value "strings.jsonc $($p.Name)") }
 
 $utf8 = [Text.UTF8Encoding]::new($false)
 [IO.File]::WriteAllText((Join-Path $langDir 'en_us.json'), ($lang.en | ConvertTo-Json -Depth 2) + "`n", $utf8)

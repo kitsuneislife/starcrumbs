@@ -1,0 +1,8 @@
+// Text shown by KubeJS scripts (chat and action bar), in English and Portuguese.
+// tools/build-quests.ps1 merges it into kubejs/assets/modpack/lang.
+{
+  "modpack.nether.sealed": {
+    "en": "The portal will not take. The Nether stays sealed until Act III.",
+    "pt": "O portal não acende. O Nether fica selado até o Ato III."
+  }
+}
