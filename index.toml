@@ -82,11 +82,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "b147a4039643d5460d3e2e18071a27a90a1e8e1576d563cd114a5a8cd69ffc68"
+hash = "231d0d465a3e730ca6ee7c9a2558a6c92568d2ec47a4dcf5bed47ff5dbde5e5d"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
+hash = "3bc9b946f5e402007107196c538c3d318b4a904c01c5ac06c16ddf6f1d9988c6"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -111,6 +111,10 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 [[files]]
 file = "kubejs/server_scripts/act2_smeltery.js"
 hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
+
+[[files]]
+file = "kubejs/server_scripts/act6_end.js"
+hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
