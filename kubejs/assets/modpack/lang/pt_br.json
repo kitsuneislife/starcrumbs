@@ -170,5 +170,13 @@
   "modpack.quests.title": "Missões",
   "modpack.nether.sealed": "O portal não acende. O Nether fica selado até o Ato III.",
   "item.modpack.blazing_heart": "Coração Flamejante",
-  "item.modpack.blazing_heart.tooltip": "Derrete em sangue flamejante."
+  "item.modpack.blazing_heart.tooltip": "Derrete em sangue flamejante.",
+  "item.modpack.wakening_ember": "Brasa do Despertar",
+  "item.modpack.wakening_ember.tooltip": "Use num gerador de blazes no Nether para despertá-lo para toda a sua ilha.",
+  "modpack.act4.wakes.not_nether": "A brasa continua fria. Ela só arde no Nether.",
+  "modpack.act4.wakes.not_blaze": "Esta jaula não guarda nenhum blaze. Ache um gerador de blazes numa fortaleza.",
+  "modpack.act4.wakes.already": "O Nether já despertou para a sua ilha.",
+  "modpack.act4.wakes.title": "O Nether desperta",
+  "modpack.act4.wakes.subtitle": "Os blazes agora carregam o coração",
+  "modpack.act4.wakes.member": "A sua ilha despertou o Nether: os blazes que você mata deixam corações flamejantes."
 }

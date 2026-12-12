@@ -154,7 +154,7 @@
     "mysticalagriculture:watering_can": 4, "mysticalagriculture:prudentium_essence": 4,
     // Act 4 Nether sources (docs/knowledge/act4-nether.md).
     "minecraft:budding_amethyst": 4, "irons_spellbooks:cinder_essence": 4, "minecraft:polished_deepslate": 4,
-    "apotheosis:sigil_of_socketing": 4,
+    "apotheosis:sigil_of_socketing": 4, "modpack:wakening_ember": 4,
     "ae2:inscriber": 6, "ae2:certus_quartz_crystal": 6, "ae2:silicon_press": 6, "ae2:fluix_crystal": 6, "ae2:controller": 6
   },
   "ignore_recipes": {

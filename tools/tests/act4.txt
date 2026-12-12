@@ -70,5 +70,9 @@ execute in minecraft:the_nether run summon minecraft:item 4 122 4 {Item:{id:"mod
 execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS blazing heart item is registered
 execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL blazing heart item missing
 execute in minecraft:the_nether run kill @e[type=minecraft:item,x=4,y=122,z=4,distance=..1]
+execute in minecraft:the_nether run summon minecraft:item 4 122 4 {Item:{id:"modpack:wakening_ember",Count:1b},NoGravity:1b}
+execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST PASS wakening ember item is registered
+execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST FAIL wakening ember item missing
+execute in minecraft:the_nether run kill @e[type=minecraft:item,x=4,y=122,z=4,distance=..1]
 execute in minecraft:the_nether run fill 2 120 2 6 124 6 minecraft:air
 execute in minecraft:the_nether run forceload remove 0 0 15 15

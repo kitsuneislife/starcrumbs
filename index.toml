@@ -82,11 +82,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "5a8f7125391c9b9bb80755ffdd85f404974e49fb5e427fab57a0d3c0406b3f19"
+hash = "a66849e563a44e0a826fdc83b889300232c13ff8702b2c5294465de656d9d2a3"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "1add7f24305af476af423b1f1942c013551908fba955138a6da00638f8110e8f"
+hash = "9c6e2df45761da16be745e8d95471b517a2e1987ac67b2045598f13843c1c806"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -114,7 +114,7 @@ hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "3a28cfc91a03e99cc6b995e29b10542311e13504eef9eaa18461eb13110f6299"
+hash = "abd7fff73ae9b8504e2074a3ee4a2f35cf44315779e4525b8ca968d855574b60"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
@@ -126,7 +126,7 @@ hash = "76ecb7802848e97a93985ee9d2fd0cfd19a7722fc7924d940e430045f7dda976"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
-hash = "cc786322c1d310d49e7763c21cfc97324116d4e6423eebd038febc5b55293c43"
+hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"

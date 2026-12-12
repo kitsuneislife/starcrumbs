@@ -170,5 +170,13 @@
   "modpack.quests.title": "Quests",
   "modpack.nether.sealed": "The portal will not take. The Nether stays sealed until Act III.",
   "item.modpack.blazing_heart": "Blazing Heart",
-  "item.modpack.blazing_heart.tooltip": "Melts into blazing blood."
+  "item.modpack.blazing_heart.tooltip": "Melts into blazing blood.",
+  "item.modpack.wakening_ember": "Wakening Ember",
+  "item.modpack.wakening_ember.tooltip": "Use it on a blaze spawner in the Nether to wake it for your whole island.",
+  "modpack.act4.wakes.not_nether": "The ember stays cold. It only burns in the Nether.",
+  "modpack.act4.wakes.not_blaze": "This cage holds no blaze. Find a blaze spawner in a fortress.",
+  "modpack.act4.wakes.already": "The Nether is already awake for your island.",
+  "modpack.act4.wakes.title": "The Nether wakes",
+  "modpack.act4.wakes.subtitle": "Blazes now carry their hearts",
+  "modpack.act4.wakes.member": "Your island woke the Nether: the blazes you kill drop blazing hearts."
 }
