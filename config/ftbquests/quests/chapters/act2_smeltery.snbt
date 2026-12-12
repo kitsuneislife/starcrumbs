@@ -1,0 +1,269 @@
+{
+	id: "48DF097420C871A2"
+	filename: "act2_smeltery"
+	group: ""
+	order_index: 2
+	icon: "tconstruct:smeltery_controller"
+	title: "{modpack.chapter.act2_smeltery.title}"
+	subtitle: ["{modpack.chapter.act2_smeltery.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "5E0B73F71D6A01B1"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "tconstruct:smeltery_controller"
+			title: "{modpack.quest.act2_smeltery.hungry.title}"
+			description: ["{modpack.quest.act2_smeltery.hungry.desc0}", "{modpack.quest.act2_smeltery.hungry.desc1}", "", "{modpack.quest.act2_smeltery.hungry.desc3}"]
+			dependencies: ["2200197409C56117"]
+			tasks: [{ id: "1651A72361C4A606", type: "checkmark" }]
+			rewards: [{ id: "7FDB1ADA99D54EB3", type: "xp", xp: 20 }]
+		}
+		{
+			id: "7D2697A5B15625FE"
+			x: 2.0d
+			y: 0.0d
+			icon: "minecraft:zombie_head"
+			title: "{modpack.quest.act2_smeltery.lights_out.title}"
+			description: ["{modpack.quest.act2_smeltery.lights_out.desc0}", "{modpack.quest.act2_smeltery.lights_out.desc1}"]
+			dependencies: ["5E0B73F71D6A01B1"]
+			tasks: [{ id: "605A71C2C64DF0F4", type: "kill", entity: "minecraft:zombie", value: 10L }]
+			rewards: [{ id: "27BD08459BD0022E", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "23D3D95BBB729E92"
+			x: 4.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:iron_ingot"
+			title: "{modpack.quest.act2_smeltery.iron.title}"
+			description: ["{modpack.quest.act2_smeltery.iron.desc0}", "", "{modpack.quest.act2_smeltery.iron.desc2}"]
+			dependencies: ["7D2697A5B15625FE"]
+			tasks: [{ id: "4FBDA41381A916BB", type: "item", item: "minecraft:iron_ingot", count: 18L }]
+			rewards: [{ id: "2CE024A4EB83ECCA", type: "item", item: "tconstruct:ingot_cast", count: 1 }]
+		}
+		{
+			id: "50A05ECB28E796E6"
+			x: 6.0d
+			y: 0.0d
+			icon: "tconstruct:blank_sand_cast"
+			title: "{modpack.quest.act2_smeltery.sand_casts.title}"
+			description: ["{modpack.quest.act2_smeltery.sand_casts.desc0}", "{modpack.quest.act2_smeltery.sand_casts.desc1}"]
+			dependencies: ["23D3D95BBB729E92"]
+			tasks: [{ id: "43FB9D589BBC2A66", type: "item", item: "tconstruct:pick_head_sand_cast", count: 1L }]
+			rewards: [{ id: "5F8DFA6AEC2BE4F5", type: "item", item: "minecraft:sand", count: 16 }]
+		}
+		{
+			id: "1AA8E7C83F1FDAFB"
+			x: 8.0d
+			y: 0.0d
+			icon: "tconstruct:plate_chestplate"
+			title: "{modpack.quest.act2_smeltery.plate_armor.title}"
+			description: ["{modpack.quest.act2_smeltery.plate_armor.desc0}", "{modpack.quest.act2_smeltery.plate_armor.desc1}"]
+			dependencies: ["50A05ECB28E796E6"]
+			tasks: [{ id: "65EE28FBC26C02F8", type: "item", item: "tconstruct:plate_chestplate", count: 1L, match_nbt: false }]
+			rewards: [{ id: "6DA2A9BEAA0C1D25", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "438CF9AC0F22FB31"
+			x: 4.0d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:copper_ingot"
+			title: "{modpack.quest.act2_smeltery.copper.title}"
+			description: ["{modpack.quest.act2_smeltery.copper.desc0}", "{modpack.quest.act2_smeltery.copper.desc1}", "", "{modpack.quest.act2_smeltery.copper.desc3}"]
+			dependencies: ["23D3D95BBB729E92"]
+			tasks: [{ id: "03EBBF2F150A4682", type: "item", item: "minecraft:copper_ingot", count: 16L }]
+			rewards: [{ id: "69965DB76DA5E3FA", type: "item", item: "tconstruct:plate_cast", count: 1 }]
+		}
+		{
+			id: "2F10EA4024E5B184"
+			x: 6.0d
+			y: 2.5d
+			icon: "minecraft:lightning_rod"
+			title: "{modpack.quest.act2_smeltery.storm_chaser.title}"
+			description: ["{modpack.quest.act2_smeltery.storm_chaser.desc0}", "{modpack.quest.act2_smeltery.storm_chaser.desc1}", "", "{modpack.quest.act2_smeltery.storm_chaser.desc3}"]
+			dependencies: ["438CF9AC0F22FB31"]
+			tasks: [{ id: "32F1A554BAEF2C79", type: "item", item: "minecraft:lightning_rod", count: 1L }]
+			rewards: [{ id: "5E890E73D1B782AF", type: "item", item: "minecraft:pig_spawn_egg", count: 2 }, { id: "7E773C748CE7CEE9", type: "item", item: "minecraft:carrot", count: 8 }]
+		}
+		{
+			id: "20014B327D12ADE3"
+			x: 8.0d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:gold_ingot"
+			title: "{modpack.quest.act2_smeltery.gold_rush.title}"
+			description: ["{modpack.quest.act2_smeltery.gold_rush.desc0}", "{modpack.quest.act2_smeltery.gold_rush.desc1}"]
+			dependencies: ["2F10EA4024E5B184"]
+			tasks: [{ id: "657674293598F6C4", type: "item", item: "minecraft:gold_ingot", count: 4L }]
+			rewards: [{ id: "754D8303B9E360E0", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "71CC5C02DBFC2E36"
+			x: 10.0d
+			y: 2.5d
+			shape: "circle"
+			icon: "tconstruct:rose_gold_ingot"
+			title: "{modpack.quest.act2_smeltery.rose_gold.title}"
+			description: ["{modpack.quest.act2_smeltery.rose_gold.desc0}"]
+			dependencies: ["20014B327D12ADE3"]
+			optional: true
+			tasks: [{ id: "033C6BB28DFC9ED6", type: "item", item: "tconstruct:rose_gold_ingot", count: 2L }]
+			rewards: [{ id: "4279BB6A138CD1C6", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "4F8E515B479D0EC4"
+			x: 4.0d
+			y: 5.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "create:andesite_alloy"
+			title: "{modpack.quest.act2_smeltery.gears.title}"
+			description: ["{modpack.quest.act2_smeltery.gears.desc0}", "{modpack.quest.act2_smeltery.gears.desc1}", "", "{modpack.quest.act2_smeltery.gears.desc3}"]
+			dependencies: ["23D3D95BBB729E92"]
+			tasks: [{ id: "584BE260E2CA7621", type: "item", item: "create:andesite_alloy", count: 16L }]
+			rewards: [{ id: "6308ED01048670CC", type: "item", item: "create:goggles", count: 1 }, { id: "7DFF7E16A42E0569", type: "item", item: "create:wrench", count: 1 }]
+		}
+		{
+			id: "1D68028561D1FDE3"
+			x: 6.0d
+			y: 5.0d
+			icon: "create:water_wheel"
+			title: "{modpack.quest.act2_smeltery.water_wheel.title}"
+			description: ["{modpack.quest.act2_smeltery.water_wheel.desc0}"]
+			dependencies: ["4F8E515B479D0EC4"]
+			tasks: [{ id: "6AD8F27183B09B9C", type: "item", item: "create:water_wheel", count: 1L }, { id: "2CE156E2124CE37C", type: "item", item: "create:shaft", count: 8L }, { id: "15C5F6EDA5B546E9", type: "item", item: "create:cogwheel", count: 4L }]
+			rewards: [{ id: "41279936CB8325C8", type: "item", item: "create:andesite_alloy", count: 16 }]
+		}
+		{
+			id: "634EEA5DB177F000"
+			x: 8.0d
+			y: 5.0d
+			icon: "create:mechanical_press"
+			title: "{modpack.quest.act2_smeltery.press.title}"
+			description: ["{modpack.quest.act2_smeltery.press.desc0}"]
+			dependencies: ["1D68028561D1FDE3"]
+			tasks: [{ id: "37F66B759CD85FEC", type: "item", item: "create:mechanical_press", count: 1L }]
+			rewards: [{ id: "4A9BCF68E9775D89", type: "item", item: "create:basin", count: 1 }]
+		}
+		{
+			id: "0EE1EB8874AB1DBE"
+			x: 10.0d
+			y: 5.0d
+			icon: "create:encased_fan"
+			title: "{modpack.quest.act2_smeltery.fan.title}"
+			description: ["{modpack.quest.act2_smeltery.fan.desc0}", "{modpack.quest.act2_smeltery.fan.desc1}"]
+			dependencies: ["634EEA5DB177F000"]
+			tasks: [{ id: "73C95D2061AEB08A", type: "item", item: "create:encased_fan", count: 1L }]
+			rewards: [{ id: "011A0E43EEC5E42E", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "2191F3860E403322"
+			x: 10.0d
+			y: 7.5d
+			icon: "create:mechanical_mixer"
+			title: "{modpack.quest.act2_smeltery.mixer.title}"
+			description: ["{modpack.quest.act2_smeltery.mixer.desc0}"]
+			dependencies: ["634EEA5DB177F000"]
+			tasks: [{ id: "7D828633D737A2BF", type: "item", item: "create:mechanical_mixer", count: 1L }]
+			rewards: [{ id: "43A8CACE544C419A", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "4BE7371CBC2B077A"
+			x: 12.0d
+			y: 5.0d
+			icon: "create:mechanical_pump"
+			title: "{modpack.quest.act2_smeltery.pump.title}"
+			description: ["{modpack.quest.act2_smeltery.pump.desc0}"]
+			dependencies: ["0EE1EB8874AB1DBE", "438CF9AC0F22FB31"]
+			tasks: [{ id: "488EACFD8FF7BE80", type: "item", item: "create:mechanical_pump", count: 1L }, { id: "65F45009978E6DFE", type: "item", item: "create:fluid_pipe", count: 8L }]
+			rewards: [{ id: "20E0068454A1B8BB", type: "item", item: "create:fluid_tank", count: 2 }]
+		}
+		{
+			id: "32194F3023C25E9A"
+			x: 14.5d
+			y: 5.0d
+			shape: "gear"
+			size: 2.0d
+			icon: "create:mechanical_pump"
+			title: "{modpack.quest.act2_smeltery.foundry.title}"
+			subtitle: "{modpack.quest.act2_smeltery.foundry.subtitle}"
+			description: ["{modpack.quest.act2_smeltery.foundry.desc0}", "", "{modpack.quest.act2_smeltery.foundry.desc2}", "{modpack.quest.act2_smeltery.foundry.desc3}"]
+			dependencies: ["4BE7371CBC2B077A", "2191F3860E403322", "1AA8E7C83F1FDAFB"]
+			tasks: [{ id: "5BED4EA7BF62A876", type: "checkmark" }]
+			rewards: [{ id: "09AE31A844A12842", type: "item", item: "create:andesite_alloy_block", count: 2 }, { id: "6E217D48C4B716BD", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "4B0B575CEFEA3DE3"
+			x: 0.0d
+			y: -2.5d
+			shape: "circle"
+			icon: "minecraft:obsidian"
+			title: "{modpack.quest.act2_smeltery.obsidian.title}"
+			description: ["{modpack.quest.act2_smeltery.obsidian.desc0}"]
+			dependencies: ["5E0B73F71D6A01B1"]
+			optional: true
+			tasks: [{ id: "60280C6F937F2E47", type: "item", item: "minecraft:obsidian", count: 4L }]
+			rewards: [{ id: "591E6B411B79503B", type: "xp_levels", xp_levels: 1 }]
+		}
+		{
+			id: "61617CA0D66D2EDA"
+			x: 2.0d
+			y: -2.5d
+			shape: "circle"
+			icon: "minecraft:emerald"
+			title: "{modpack.quest.act2_smeltery.witch_hunt.title}"
+			description: ["{modpack.quest.act2_smeltery.witch_hunt.desc0}"]
+			dependencies: ["7D2697A5B15625FE"]
+			optional: true
+			tasks: [{ id: "5D9BCAFAE494C283", type: "item", item: "minecraft:emerald", count: 2L }]
+			rewards: [{ id: "2336D6AAC8692C9D", type: "xp_levels", xp_levels: 1 }]
+		}
+		{
+			id: "098DCF83357BA74D"
+			x: 6.0d
+			y: -2.5d
+			shape: "circle"
+			icon: "minecraft:creeper_head"
+			title: "{modpack.quest.act2_smeltery.heads.title}"
+			description: ["{modpack.quest.act2_smeltery.heads.desc0}"]
+			dependencies: ["2F10EA4024E5B184"]
+			optional: true
+			tasks: [{ id: "14AE53FE1DB351BF", type: "item", item: "minecraft:zombie_head", count: 1L }]
+			rewards: [{ id: "5A8462CFABB9D3C9", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "038B5FA8B4DDFEE5"
+			x: 6.0d
+			y: 7.5d
+			shape: "circle"
+			icon: "create:belt_connector"
+			title: "{modpack.quest.act2_smeltery.belts.title}"
+			description: ["{modpack.quest.act2_smeltery.belts.desc0}"]
+			dependencies: ["1D68028561D1FDE3"]
+			optional: true
+			tasks: [{ id: "70A50D20FABE3334", type: "item", item: "create:belt_connector", count: 4L }]
+			rewards: [{ id: "117903AAFE6DE800", type: "item", item: "minecraft:leather", count: 6 }]
+		}
+		{
+			id: "486C9986CDC4F9D7"
+			x: 8.0d
+			y: 7.5d
+			shape: "circle"
+			icon: "create:millstone"
+			title: "{modpack.quest.act2_smeltery.millstone.title}"
+			description: ["{modpack.quest.act2_smeltery.millstone.desc0}"]
+			dependencies: ["1D68028561D1FDE3"]
+			optional: true
+			tasks: [{ id: "26EEFFFEBE7A36F5", type: "item", item: "create:millstone", count: 1L }]
+			rewards: [{ id: "29E66514D69FD04A", type: "item", item: "minecraft:bread", count: 8 }]
+		}
+	]
+	quest_links: [ ]
+}

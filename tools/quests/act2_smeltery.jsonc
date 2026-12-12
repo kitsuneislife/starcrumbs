@@ -1,0 +1,391 @@
+// Act II "Smeltery" (P3): turn monsters into metal, then let Create do the chores.
+// Rows: y 0 iron and casting, y 2.5 copper and the storm gold, y 5 Create, the
+// gate on the right. Side quests (optional) above. Design and numbers:
+// docs/knowledge/act2-smeltery.md.
+{
+  "key": "act2_smeltery",
+  "order": 2,
+  "icon": "tconstruct:smeltery_controller",
+  "title": { "en": "Act II · Smeltery", "pt": "Ato II · Fundição" },
+  "subtitle": { "en": "Turn monsters into metal", "pt": "Transforme monstros em metal" },
+  "quests": [
+    {
+      "key": "hungry",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "tconstruct:smeltery_controller",
+      "deps": ["act1_spark/smeltery"],
+      "title": { "en": "The Hungry Smeltery", "pt": "A Fundição Faminta" },
+      "description": {
+        "en": [
+          "There is no ore in the sky. There are monsters.",
+          "A lit smeltery hurts any creature standing inside it and melts it down: &bzombies give iron&r, and stranger beasts give stranger metals. The &6Bestiary&r chapter lists them all.",
+          "",
+          "Leave the top of your smeltery open, keep it fuelled with lava, and make the mobs fall in."
+        ],
+        "pt": [
+          "Não existe minério no céu. Existem monstros.",
+          "Uma fundição acesa machuca qualquer criatura dentro dela e a derrete: &bzumbis dão ferro&r, e bichos mais estranhos dão metais mais estranhos. O capítulo &6Bestiário&r lista todos.",
+          "",
+          "Deixe o topo da fundição aberto, mantenha-a abastecida de lava e faça os monstros caírem lá dentro."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 20 } ]
+    },
+    {
+      "key": "lights_out",
+      "x": 2, "y": 0,
+      "icon": "minecraft:zombie_head",
+      "deps": ["hungry"],
+      "title": { "en": "Lights Out", "pt": "Apaguem as Luzes" },
+      "description": {
+        "en": [
+          "Monsters spawn on dark blocks. Build a wide, unlit platform away from your base, ring it with walls, and use water streams to wash everything that spawns into one hole above the smeltery.",
+          "&7Tip: slabs and torches keep monsters off the rest of the island.&r"
+        ],
+        "pt": [
+          "Monstros nascem em blocos escuros. Faça uma plataforma larga e sem luz longe da base, cerque com muros e use correntes de água para levar tudo o que nascer até um buraco acima da fundição.",
+          "&7Dica: lajes e tochas impedem monstros no resto da ilha.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:zombie", "value": 10 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "iron",
+      "x": 4, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:iron_ingot",
+      "deps": ["lights_out"],
+      "title": { "en": "Iron from Flesh", "pt": "Ferro da Carne" },
+      "description": {
+        "en": [
+          "Every zombie that melts leaves molten iron behind. Pour it from the drain into a casting table to make ingots.",
+          "",
+          "Take this &6gold ingot cast&r: it never wears out, unlike sand casts."
+        ],
+        "pt": [
+          "Cada zumbi derretido deixa ferro líquido para trás. Despeje do dreno numa mesa de fundição para fazer lingotes.",
+          "",
+          "Toma este &6molde de lingote de ouro&r: ele nunca gasta, ao contrário dos moldes de areia."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:iron_ingot", "count": 18 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:ingot_cast", "count": 1 } ]
+    },
+    {
+      "key": "sand_casts",
+      "x": 6, "y": 0,
+      "icon": "tconstruct:blank_sand_cast",
+      "deps": ["iron"],
+      "title": { "en": "Casting in Sand", "pt": "Moldes de Areia" },
+      "description": {
+        "en": [
+          "Gold is rare for now, so cast your tool parts in sand. Craft sand into blank sand casts, put one on a casting table and press a tool part into it. Each sand cast survives a single pour.",
+          "Metal heads beat flint: iron is tough, copper is light."
+        ],
+        "pt": [
+          "Ouro ainda é raro, então funda as peças em areia. Transforme areia em moldes de areia vazios, coloque um na mesa de fundição e pressione uma peça nele. Cada molde de areia aguenta uma única fundição.",
+          "Cabeças de metal superam a pederneira: ferro é resistente, cobre é leve."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:pick_head_sand_cast" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:sand", "count": 16 } ]
+    },
+    {
+      "key": "plate_armor",
+      "x": 8, "y": 0,
+      "icon": "tconstruct:plate_chestplate",
+      "deps": ["sand_casts"],
+      "title": { "en": "Suit Up", "pt": "Vista a Armadura" },
+      "description": {
+        "en": [
+          "Tinkers armor is cast like tools: plating from metal, maille underneath. It levels up and takes modifiers just like your pickaxe.",
+          "Your monster farm will thank you."
+        ],
+        "pt": [
+          "A armadura do Tinkers é fundida como as ferramentas: placas de metal com malha por baixo. Ela evolui e aceita modificadores igual à sua picareta.",
+          "Sua fazenda de monstros agradece."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:plate_chestplate", "match_nbt": false } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "copper",
+      "x": 4, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:copper_ingot",
+      "deps": ["iron"],
+      "title": { "en": "Sunken Copper", "pt": "Cobre Afogado" },
+      "description": {
+        "en": [
+          "A zombie held under water for about 30 seconds turns into a &bdrowned&r, and drowned melt into &bcopper&r.",
+          "Route the farm's water stream through a deep pool before the drop, so the zombies soak on the way down.",
+          "",
+          "Here is a &6plate cast&r: it casts metal sheets for Create."
+        ],
+        "pt": [
+          "Um zumbi preso debaixo d'água por uns 30 segundos vira um &bafogado&r, e afogados derretem em &bcobre&r.",
+          "Passe a correnteza da fazenda por uma piscina funda antes da queda, assim os zumbis se encharcam no caminho.",
+          "",
+          "Toma um &6molde de placa&r: ele funde chapas de metal para a Create."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:copper_ingot", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:plate_cast", "count": 1 } ]
+    },
+    {
+      "key": "storm_chaser",
+      "x": 6, "y": 2.5,
+      "icon": "minecraft:lightning_rod",
+      "deps": ["copper"],
+      "title": { "en": "Storm Chaser", "pt": "Caçador de Tempestades" },
+      "description": {
+        "en": [
+          "Lightning that hits a rod turns nearby &bpigs into zombified piglins&r, and those melt into &6gold&r.",
+          "Pen these pigs right next to a lightning rod, breed them with carrots and wait for a thunderstorm.",
+          "",
+          "&eSummer is storm season.&r Winter never thunders. Watch the HUD."
+        ],
+        "pt": [
+          "Um raio que cai num para-raios transforma os &bporcos em volta em piglins zumbificados&r, e eles derretem em &6ouro&r.",
+          "Cerque estes porcos colados num para-raios, faça cruzarem com cenouras e espere uma tempestade.",
+          "",
+          "&eVerão é a estação das tempestades.&r No inverno nunca troveja. Fique de olho no HUD."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:lightning_rod" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:pig_spawn_egg", "count": 2 },
+        { "type": "item", "item": "minecraft:carrot", "count": 8 }
+      ]
+    },
+    {
+      "key": "gold_rush",
+      "x": 8, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:gold_ingot",
+      "deps": ["storm_chaser"],
+      "title": { "en": "Gold Rush", "pt": "Corrida do Ouro" },
+      "description": {
+        "en": [
+          "One storm, a pen full of pigs, a smeltery under the rod: that is a fortune.",
+          "Gold makes reusable casts, rose gold and Create's finer parts."
+        ],
+        "pt": [
+          "Uma tempestade, um curral cheio de porcos, uma fundição embaixo do para-raios: isso é uma fortuna.",
+          "Ouro faz moldes reutilizáveis, ouro rosé e as peças mais finas da Create."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:gold_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "rose_gold",
+      "x": 10, "y": 2.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:rose_gold_ingot",
+      "deps": ["gold_rush"],
+      "title": { "en": "Rose Gold", "pt": "Ouro Rosé" },
+      "description": {
+        "en": ["Melt copper and gold together in the smeltery and they alloy into rose gold. It is soft, but it loves enchantments."],
+        "pt": ["Derreta cobre e ouro juntos na fundição e eles viram liga de ouro rosé. É mole, mas adora encantamentos."]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:rose_gold_ingot", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "gears",
+      "x": 4, "y": 5, "shape": "rsquare", "size": 1.25,
+      "icon": "create:andesite_alloy",
+      "deps": ["iron"],
+      "title": { "en": "Gears and Grit", "pt": "Engrenagens e Cascalho" },
+      "description": {
+        "en": [
+          "&6Create&r arrives. Its base material is &bandesite alloy&r: put andesite in a casting basin and pour a nugget of molten iron over it.",
+          "Need more andesite? Craft cobblestone with gravel.",
+          "",
+          "Wear the goggles to read speed and stress, and use the wrench to turn and pick up parts."
+        ],
+        "pt": [
+          "A &6Create&r chegou. O material base é a &bliga de andesito&r: coloque andesito numa bacia de fundição e despeje uma pepita de ferro líquido por cima.",
+          "Precisa de mais andesito? Junte pedregulho com cascalho na bancada.",
+          "",
+          "Use os óculos para ler velocidade e estresse, e a chave para girar e recolher peças."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:andesite_alloy", "count": 16 } ],
+      "rewards": [
+        { "type": "item", "item": "create:goggles", "count": 1 },
+        { "type": "item", "item": "create:wrench", "count": 1 }
+      ]
+    },
+    {
+      "key": "water_wheel",
+      "x": 6, "y": 5,
+      "icon": "create:water_wheel",
+      "deps": ["gears"],
+      "title": { "en": "Water Power", "pt": "Força da Água" },
+      "description": {
+        "en": ["A water wheel in a flowing stream turns shafts, and cogwheels carry that rotation anywhere. Your pond is a power plant."],
+        "pt": ["Uma roda d'água numa correnteza gira eixos, e as engrenagens levam essa rotação para qualquer lugar. Seu lago é uma usina."]
+      },
+      "tasks": [
+        { "type": "item", "item": "create:water_wheel" },
+        { "type": "item", "item": "create:shaft", "count": 8 },
+        { "type": "item", "item": "create:cogwheel", "count": 4 }
+      ],
+      "rewards": [ { "type": "item", "item": "create:andesite_alloy", "count": 16 } ]
+    },
+    {
+      "key": "press",
+      "x": 8, "y": 5,
+      "icon": "create:mechanical_press",
+      "deps": ["water_wheel"],
+      "title": { "en": "Under Pressure", "pt": "Sob Pressão" },
+      "description": {
+        "en": ["The mechanical press flattens ingots into sheets on a depot or a belt. Over a basin it compacts items together."],
+        "pt": ["A prensa mecânica achata lingotes em chapas sobre um depósito ou uma esteira. Sobre uma bacia ela compacta itens."]
+      },
+      "tasks": [ { "type": "item", "item": "create:mechanical_press" } ],
+      "rewards": [ { "type": "item", "item": "create:basin", "count": 1 } ]
+    },
+    {
+      "key": "fan",
+      "x": 10, "y": 5,
+      "icon": "create:encased_fan",
+      "deps": ["press"],
+      "title": { "en": "Wind and Water", "pt": "Vento e Água" },
+      "description": {
+        "en": [
+          "An encased fan blowing through water &bwashes&r what passes: dirt becomes mud, gravel gives flint.",
+          "Blowing through lava it &bsmelts&r: grout into seared bricks, sand into glass. Your Act I chores, done by wind."
+        ],
+        "pt": [
+          "Um ventilador soprando através da água faz a &blavagem&r do que passa: terra vira lama, cascalho dá pederneira.",
+          "Soprando através da lava ele &bderrete&r: argamassa vira tijolo calcinado, areia vira vidro. As tarefas do Ato I, feitas pelo vento."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:encased_fan" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "mixer",
+      "x": 10, "y": 7.5,
+      "icon": "create:mechanical_mixer",
+      "deps": ["press"],
+      "title": { "en": "Mix It Up", "pt": "Mistura Tudo" },
+      "description": {
+        "en": ["A mixer over a basin stirs mud and sand into clay, clay, sand and gravel into grout, and cobblestone and gravel into two andesite."],
+        "pt": ["Um misturador sobre uma bacia mexe lama e areia em argila, argila, areia e cascalho em argamassa, e pedregulho com cascalho em dois andesitos."]
+      },
+      "tasks": [ { "type": "item", "item": "create:mechanical_mixer" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "pump",
+      "x": 12, "y": 5,
+      "icon": "create:mechanical_pump",
+      "deps": ["fan", "copper"],
+      "title": { "en": "Liquid Metal", "pt": "Metal Líquido" },
+      "description": {
+        "en": ["A mechanical pump pulls molten metal out of the smeltery drain and pushes it through copper pipes, straight into casting tables and basins. No more clicking faucets."],
+        "pt": ["Uma bomba mecânica puxa o metal líquido do dreno da fundição e empurra por canos de cobre direto para mesas e bacias de fundição. Chega de clicar torneira."]
+      },
+      "tasks": [
+        { "type": "item", "item": "create:mechanical_pump" },
+        { "type": "item", "item": "create:fluid_pipe", "count": 8 }
+      ],
+      "rewards": [ { "type": "item", "item": "create:fluid_tank", "count": 2 } ]
+    },
+    {
+      "key": "foundry",
+      "x": 14.5, "y": 5, "shape": "gear", "size": 2,
+      "icon": "create:mechanical_pump",
+      "deps": ["pump", "mixer", "plate_armor"],
+      "title": { "en": "The Foundry", "pt": "A Fundição Automática" },
+      "subtitle": { "en": "Team goal · ends Act II", "pt": "Meta do time · fecha o Ato II" },
+      "description": {
+        "en": [
+          "Build it together: a line where &6Create feeds the smeltery&r and carries the metal away. Monsters fall in, a pump drains the molten iron into basins of andesite, alloy comes out, and nobody touches a faucet.",
+          "",
+          "Check this off when your foundry runs on its own.",
+          "&7The Nether stays sealed until Act III. Something sticky is waiting first.&r"
+        ],
+        "pt": [
+          "Construam juntos: uma linha onde a &6Create alimenta a fundição&r e leva o metal embora. Monstros caem, uma bomba drena o ferro líquido para bacias com andesito, a liga sai pronta e ninguém toca numa torneira.",
+          "",
+          "Marque quando a sua fundição funcionar sozinha.",
+          "&7O Nether fica selado até o Ato III. Antes, algo grudento espera por vocês.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [
+        { "type": "item", "item": "create:andesite_alloy_block", "count": 2 },
+        { "type": "xp_levels", "value": 5 }
+      ]
+    },
+    {
+      "key": "obsidian",
+      "x": 0, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:obsidian",
+      "deps": ["hungry"],
+      "title": { "en": "Black Glass", "pt": "Vidro Negro" },
+      "description": {
+        "en": ["Water and lava in the same smeltery alloy into molten obsidian. Cast it into blocks, or onto planks for the nahuatl tool material. Obsidian plates make tools &breinforced&r."],
+        "pt": ["Água e lava na mesma fundição viram obsidiana líquida. Funda em blocos, ou sobre tábuas para o material nahuatl. Placas de obsidiana deixam ferramentas &breforçadas&r."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:obsidian", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    },
+    {
+      "key": "witch_hunt",
+      "x": 2, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:emerald",
+      "deps": ["lights_out"],
+      "title": { "en": "Witch Hunt", "pt": "Caça às Bruxas" },
+      "description": {
+        "en": ["Witches turn up in the dark like any monster, and they melt into &aemerald&r. Emeralds buy from wandering traders and make tools last longer."],
+        "pt": ["Bruxas aparecem no escuro como qualquer monstro, e derretem em &aesmeralda&r. Esmeraldas compram dos mercadores ambulantes e fazem ferramentas durarem mais."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    },
+    {
+      "key": "heads",
+      "x": 6, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:creeper_head",
+      "deps": ["storm_chaser"],
+      "title": { "en": "Heads Will Roll", "pt": "Cabeças Vão Rolar" },
+      "description": {
+        "en": ["Lightning also &bcharges creepers&r. A charged creeper that blows up a zombie, skeleton or creeper drops its head. Bring back a zombie's, and keep the rest: a later suit of armor wears them."],
+        "pt": ["Raios também &bcarregam creepers&r. Um creeper carregado que explode um zumbi, esqueleto ou creeper derruba a cabeça dele. Traga a de um zumbi e guarde as outras: uma armadura mais à frente usa elas."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:zombie_head" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "belts",
+      "x": 6, "y": 7.5, "shape": "circle", "optional": true,
+      "icon": "create:belt_connector",
+      "deps": ["water_wheel"],
+      "title": { "en": "Leather Belts", "pt": "Esteiras de Couro" },
+      "description": {
+        "en": ["There is no kelp in the sky, so belts are made of leather and string. Breed the cows."],
+        "pt": ["Não existe alga no céu, então as esteiras são de couro e linha. Faça as vacas cruzarem."]
+      },
+      "tasks": [ { "type": "item", "item": "create:belt_connector", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:leather", "count": 6 } ]
+    },
+    {
+      "key": "millstone",
+      "x": 8, "y": 7.5, "shape": "circle", "optional": true,
+      "icon": "create:millstone",
+      "deps": ["water_wheel"],
+      "title": { "en": "Daily Grind", "pt": "Moenda" },
+      "description": {
+        "en": ["A millstone grinds wheat into flour and flowers into dye. Wash flour with a fan for dough."],
+        "pt": ["A moenda mói trigo em farinha e flores em corante. Lave a farinha com um ventilador para ter massa."]
+      },
+      "tasks": [ { "type": "item", "item": "create:millstone" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bread", "count": 8 } ]
+    }
+  ]
+}

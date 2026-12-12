@@ -1,0 +1,122 @@
+{
+	id: "7BA1636A31CEE572"
+	filename: "bestiary"
+	group: ""
+	order_index: 20
+	icon: "minecraft:zombie_head"
+	title: "{modpack.chapter.bestiary.title}"
+	subtitle: ["{modpack.chapter.bestiary.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "22E7F76697E5B5A2"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecraft:writable_book"
+			title: "{modpack.quest.bestiary.intro.title}"
+			description: ["{modpack.quest.bestiary.intro.desc0}"]
+			dependencies: ["5E0B73F71D6A01B1"]
+			tasks: [{ id: "784BEAC84809F1EB", type: "checkmark" }]
+			rewards: [{ id: "61AE08B7CD41AE8C", type: "xp", xp: 10 }]
+		}
+		{
+			id: "10265D73718BA929"
+			x: 2.0d
+			y: -1.5d
+			shape: "circle"
+			icon: "minecraft:rotten_flesh"
+			title: "{modpack.quest.bestiary.zombie.title}"
+			description: ["{modpack.quest.bestiary.zombie.desc0}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			tasks: [{ id: "14C76AE131FD9650", type: "kill", entity: "minecraft:zombie", value: 20L }]
+			rewards: [{ id: "03D2B499A72F3096", type: "item", item: "minecraft:iron_nugget", count: 9 }]
+		}
+		{
+			id: "2A1AB45D7A0CC585"
+			x: 4.0d
+			y: -1.5d
+			shape: "circle"
+			icon: "minecraft:trident"
+			title: "{modpack.quest.bestiary.drowned.title}"
+			description: ["{modpack.quest.bestiary.drowned.desc0}"]
+			dependencies: ["10265D73718BA929"]
+			tasks: [{ id: "0A10FDD104611F20", type: "kill", entity: "minecraft:drowned", value: 10L }]
+			rewards: [{ id: "461D5169AC2DDCA7", type: "item", item: "minecraft:copper_ingot", count: 4 }]
+		}
+		{
+			id: "39F08503E26C2DC2"
+			x: 6.0d
+			y: -1.5d
+			shape: "circle"
+			icon: "minecraft:gold_nugget"
+			title: "{modpack.quest.bestiary.zombified_piglin.title}"
+			description: ["{modpack.quest.bestiary.zombified_piglin.desc0}"]
+			dependencies: ["2A1AB45D7A0CC585"]
+			tasks: [{ id: "1E4D0685E8FDAED0", type: "kill", entity: "minecraft:zombified_piglin", value: 5L }]
+			rewards: [{ id: "08EFF8C056C074BC", type: "item", item: "minecraft:golden_carrot", count: 4 }]
+		}
+		{
+			id: "0CFB1EF356699E14"
+			x: 2.0d
+			y: 1.5d
+			shape: "circle"
+			icon: "minecraft:bone"
+			title: "{modpack.quest.bestiary.skeleton.title}"
+			description: ["{modpack.quest.bestiary.skeleton.desc0}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			tasks: [{ id: "76105498C21E8C1C", type: "kill", entity: "minecraft:skeleton", value: 15L }]
+			rewards: [{ id: "42BE20B7162C7039", type: "item", item: "minecraft:arrow", count: 32 }]
+		}
+		{
+			id: "089CF4C788C35CD9"
+			x: 4.0d
+			y: 1.5d
+			shape: "circle"
+			icon: "minecraft:spider_eye"
+			title: "{modpack.quest.bestiary.spider.title}"
+			description: ["{modpack.quest.bestiary.spider.desc0}"]
+			dependencies: ["0CFB1EF356699E14"]
+			tasks: [{ id: "1559125C626E0A7E", type: "kill", entity: "minecraft:spider", value: 10L }]
+			rewards: [{ id: "313ECCC3097723F2", type: "item", item: "minecraft:string", count: 16 }]
+		}
+		{
+			id: "6BB1F5D1D1335996"
+			x: 6.0d
+			y: 1.5d
+			shape: "circle"
+			icon: "minecraft:gunpowder"
+			title: "{modpack.quest.bestiary.creeper.title}"
+			description: ["{modpack.quest.bestiary.creeper.desc0}"]
+			dependencies: ["089CF4C788C35CD9"]
+			tasks: [{ id: "29AD77F69CC55BAB", type: "kill", entity: "minecraft:creeper", value: 8L }]
+			rewards: [{ id: "61693926339AFD14", type: "item", item: "minecraft:gunpowder", count: 8 }]
+		}
+		{
+			id: "09C52ECD958B80E7"
+			x: 8.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "minecraft:emerald"
+			title: "{modpack.quest.bestiary.witch.title}"
+			description: ["{modpack.quest.bestiary.witch.desc0}"]
+			dependencies: ["6BB1F5D1D1335996", "39F08503E26C2DC2"]
+			tasks: [{ id: "23EAE1069C8007BA", type: "kill", entity: "minecraft:witch", value: 3L }]
+			rewards: [{ id: "3CB157121F2B3972", type: "item", item: "minecraft:glowstone_dust", count: 8 }]
+		}
+		{
+			id: "10C409B64EC4D1CF"
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "minecraft:ender_pearl"
+			title: "{modpack.quest.bestiary.enderman.title}"
+			description: ["{modpack.quest.bestiary.enderman.desc0}"]
+			dependencies: ["09C52ECD958B80E7"]
+			tasks: [{ id: "44427D5F83DB3986", type: "kill", entity: "minecraft:enderman", value: 3L }]
+			rewards: [{ id: "76DEFA384F889090", type: "item", item: "minecraft:ender_pearl", count: 2 }]
+		}
+	]
+	quest_links: [ ]
+}

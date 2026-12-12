@@ -1,0 +1,130 @@
+// Bestiary hub: every monster, what it drops and what it melts into.
+// Optional and parallel to the acts; each act adds its new creatures here.
+// Melting numbers come from Tinkers' entity melting recipes (see
+// docs/knowledge/act2-smeltery.md); they are per hit, about 4 damage each.
+{
+  "key": "bestiary",
+  "order": 20,
+  "icon": "minecraft:zombie_head",
+  "title": { "en": "Bestiary", "pt": "Bestiário" },
+  "subtitle": { "en": "Know what you melt", "pt": "Conheça o que você derrete" },
+  "quests": [
+    {
+      "key": "intro",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:writable_book",
+      "deps": ["act2_smeltery/hungry"],
+      "title": { "en": "The Bestiary", "pt": "O Bestiário" },
+      "description": {
+        "en": ["Each page is a creature: how to meet it and what the smeltery turns it into. New pages open as the acts go on."],
+        "pt": ["Cada página é uma criatura: como encontrá-la e no que a fundição a transforma. Novas páginas abrem conforme os atos avançam."]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 10 } ]
+    },
+    {
+      "key": "zombie",
+      "x": 2, "y": -1.5, "shape": "circle",
+      "icon": "minecraft:rotten_flesh",
+      "deps": ["intro"],
+      "title": { "en": "Zombie", "pt": "Zumbi" },
+      "description": {
+        "en": ["Spawns in the dark. Melts into &bmolten iron&r. Rarely drops an iron ingot or a carrot."],
+        "pt": ["Nasce no escuro. Derrete em &bferro líquido&r. Às vezes derruba um lingote de ferro ou uma cenoura."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:zombie", "value": 20 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:iron_nugget", "count": 9 } ]
+    },
+    {
+      "key": "drowned",
+      "x": 4, "y": -1.5, "shape": "circle",
+      "icon": "minecraft:trident",
+      "deps": ["zombie"],
+      "title": { "en": "Drowned", "pt": "Afogado" },
+      "description": {
+        "en": ["A zombie that stayed under water too long. Melts into &bmolten copper&r. Sometimes drops copper, and very rarely a trident."],
+        "pt": ["Um zumbi que ficou debaixo d'água tempo demais. Derrete em &bcobre líquido&r. Às vezes derruba cobre e, muito raramente, um tridente."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:drowned", "value": 10 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:copper_ingot", "count": 4 } ]
+    },
+    {
+      "key": "zombified_piglin",
+      "x": 6, "y": -1.5, "shape": "circle",
+      "icon": "minecraft:gold_nugget",
+      "deps": ["drowned"],
+      "title": { "en": "Zombified Piglin", "pt": "Piglin Zumbificado" },
+      "description": {
+        "en": ["A pig struck by lightning. Melts into &6molten gold&r. Peaceful until you hit one: then the whole group comes for you."],
+        "pt": ["Um porco atingido por um raio. Derrete em &6ouro líquido&r. Pacífico até você bater em um: aí o bando inteiro vem atrás de você."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:zombified_piglin", "value": 5 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:golden_carrot", "count": 4 } ]
+    },
+    {
+      "key": "skeleton",
+      "x": 2, "y": 1.5, "shape": "circle",
+      "icon": "minecraft:bone",
+      "deps": ["intro"],
+      "title": { "en": "Skeleton", "pt": "Esqueleto" },
+      "description": {
+        "en": ["Spawns in the dark. Bones make light handles. Melts into &fmilk&r, which cures poison."],
+        "pt": ["Nasce no escuro. Ossos fazem cabos leves. Derrete em &fleite&r, que cura veneno."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:skeleton", "value": 15 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:arrow", "count": 32 } ]
+    },
+    {
+      "key": "spider",
+      "x": 4, "y": 1.5, "shape": "circle",
+      "icon": "minecraft:spider_eye",
+      "deps": ["skeleton"],
+      "title": { "en": "Spider", "pt": "Aranha" },
+      "description": {
+        "en": ["Climbs walls, so give your farm a lip. Melts into &2venom&r: cast venom onto bone for the &2venombone&r tool material, which poisons what it hits."],
+        "pt": ["Escala paredes, então coloque uma borda na fazenda. Derrete em &2veneno&r: funda veneno sobre osso para o material &2osso venenoso&r, que envenena o que acerta."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:spider", "value": 10 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:string", "count": 16 } ]
+    },
+    {
+      "key": "creeper",
+      "x": 6, "y": 1.5, "shape": "circle",
+      "icon": "minecraft:gunpowder",
+      "deps": ["spider"],
+      "title": { "en": "Creeper", "pt": "Creeper" },
+      "description": {
+        "en": ["Melts into &bmolten glass&r before it can explode. Lightning charges it into a head hunter."],
+        "pt": ["Derrete em &bvidro líquido&r antes de explodir. Um raio o carrega e ele vira caçador de cabeças."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:creeper", "value": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gunpowder", "count": 8 } ]
+    },
+    {
+      "key": "witch",
+      "x": 8, "y": 0, "shape": "circle",
+      "icon": "minecraft:emerald",
+      "deps": ["creeper", "zombified_piglin"],
+      "title": { "en": "Witch", "pt": "Bruxa" },
+      "description": {
+        "en": ["Throws potions and drinks her own. Melts into &aemerald&r, the trade good of the skies."],
+        "pt": ["Joga poções e bebe as próprias. Derrete em &aesmeralda&r, a moeda de troca dos céus."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:witch", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glowstone_dust", "count": 8 } ]
+    },
+    {
+      "key": "enderman",
+      "x": 10, "y": 0, "shape": "circle",
+      "icon": "minecraft:ender_pearl",
+      "deps": ["witch"],
+      "title": { "en": "Enderman", "pt": "Enderman" },
+      "description": {
+        "en": ["Do not look it in the eye. Melts into &5liquid ender&r. Its pearls teleport you, and later open far stranger doors."],
+        "pt": ["Não olhe nos olhos dele. Derrete em &5ender líquido&r. As pérolas te teletransportam e, mais à frente, abrem portas bem mais estranhas."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:enderman", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 2 } ]
+    }
+  ]
+}
