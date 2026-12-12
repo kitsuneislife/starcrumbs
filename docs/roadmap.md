@@ -20,7 +20,7 @@ Principles for every phase: gate with recipes and config before adding a staging
 - P3-T3 Nether sealed until Act III by the `nether` stage (D-010). Done.
 - P3-T4 Act II quest chapter and the Bestiary hub. Done.
 - P3-T5 Console regression tests in the smoke test (`-Tests`). Done.
-- P3-T6 Market and coins (moved: no coin mod chosen yet; emeralds and the wandering trader are the act 2 trade for now). Open.
+- P3-T6 Market and coins: built in P6 as the emerald Market chapter, no coin mod ([act5-blaze.md](knowledge/act5-blaze.md)). Done.
 - Gate: a first Create machine feeds the smeltery; the audit shows no skips up to act 2 (passes [measured]); kitsuneislife plays act 2 in game.
 
 ## P4 Act 3 "Slime & Brass" (built, not playtested)

@@ -51,5 +51,5 @@ Chapter `tools/quests/act4_nether.jsonc` (order 4, bilingual, 32 quests): crossi
 ## How it was checked
 - `pwsh tools/smoke-server.ps1 -Fresh -AcceptEula -Dump -Tests` (2026-12-12): Done, 0 crashes, 0 KubeJS errors, all 12 console tests pass, 10 of them from `act4.txt` [measured]. IronsLib's patreon ping sometimes logs one network ERROR line (`iron431-patreon-service`, `ConnectException`); it is not from the pack and a rerun clears it.
 - `tools/tests/act4.txt`: portal seal, structures located, ores counted without changing the world (`clone ... filtered` into the empty space above the roof), no heart without the stage, items registered.
-- `pwsh tools/audit/audit.ps1`: 0 skips [measured]. The only act 4 item still unreachable is the simple reforging table: it needs an enchanting table, so a book, so paper, which comes from the act 3 sugar cane (L1).
+- `pwsh tools/audit/audit.ps1`: 0 skips [measured]. After the merge with act 3 (sugar cane, so books) and soul-stained lapis (D-044), the enchanting table and simple reforging table are reachable in act 4: the audit shows 0 late or unreachable [measured].
 - Not testable from the console: the positive heart drop (needs a player with the stage), the ember ritual, boss fights and Apotheosis affixes on Tinkers tools [unverified in game].

@@ -3,7 +3,7 @@
 # Act 6 "End" (as built)
 
 ## Entry and what is assumed
-- The chapter `act6_end` (order 6) depends on the Act II gate `act2_smeltery/foundry` for now. Relink `threshold` to the Act V gate once Act V lands.
+- The chapter `act6_end` (order 6) starts with `threshold`, which depends on the Act V gate `act5_blaze/gate` (relinked at the merge).
 - The End is assumed vanilla and shared by every island: main island with the dragon, outer islands with End cities and ships, Tinkers ender slime islands, and Cataclysm's Ruined Citadel. End access, the `end` stage and its seal, and `config/skyblockbuilder/dimensions.json5` belong to Act V; this act builds none of them [inferred from the lote contract].
 - If the outer End generates void, End cities, ships (elytra, dragon head), ender slime and the Citadel (gauntlet, void cores) are all missing, and the Last Gate key cannot be crafted. Act V must keep the outer End generating.
 

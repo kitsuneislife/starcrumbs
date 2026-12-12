@@ -39,5 +39,5 @@ FTB Quests + FTB Teams + FTB Library + Architectury (CurseForge only), KubeJS, C
 1. **Clay, gravel, sand and renewable lava** in a void world: decided in D-006 (flint stonecutter, mud, dripstone) and automated by Create in act 2 (D-008).
 2. **Team sync:** decided in D-005 (a KubeJS bridge mirrors islands into FTB Teams parties) [untested with real players].
 3. **Distribution:** FTB mods are CurseForge-only; that pushes D-003 toward CurseForge or private sharing.
-4. **Coins:** quest-book shop first; real currency mod later or never. Not built yet: emeralds and the wandering trader are the act 2 trade (P3-T6 open).
+4. **Coins:** no currency mod. The Market chapter (act 5, [act5-blaze.md](act5-blaze.md)) sells keys, rare templates and cosmetics for emeralds; emeralds and the wandering trader are the act 2 trade.
 5. Nether and End stay vanilla so cobalt, blazes and dragon content exist; slime islands need a spread template [prototype].

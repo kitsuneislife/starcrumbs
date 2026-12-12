@@ -47,4 +47,9 @@ Fixed, now 0 skips up to act 2 [measured]:
 - **Iron nuggets from gravel washing** would make the encased fan a sieve. Replaced with a flint-only washing recipe.
 - Act 2 copper and gold now come from drowned and storm-made zombified piglins (D-009); rose gold and emerald moved to act 2 by design.
 
-Still open: the act 4/5 split (blazing blood, manyullyn, hepatizon, queen's slime) for P5; slime, zinc and brass wait for the act 3 slime islands.
+Resolved later: slime, zinc and brass by the act 3 slime meadow and Freezing Pit; the act 4/5 split by the blazing heart (D-021).
+## Findings, 2026-12-12 (Acts 3–6, after the merge)
+0 skips, 0 late or unreachable, 0 unmapped types over all six acts [measured]. What the merge found:
+- **A duplicated `"5"` key** in `sources` (one block per lote) made `ConvertFrom-Json` keep only the second, so the blazing heart vanished and the act 5 alloys showed unreachable. Merged into one block.
+- **No lapis in a void world**, while act 4 enchanting and the act 5 terra plate need it. Lapis now comes from soul-stained amethyst (D-044); the map expects lapis and the enchanting table in act 4.
+- One ignored recipe: the default Gateways slime gate (reason in `ignore_recipes`).
