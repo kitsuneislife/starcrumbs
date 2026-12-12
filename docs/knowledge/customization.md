@@ -13,7 +13,9 @@
 
 Rule: tweaks in KubeJS, systems in a mod.
 
-## Baseline mods (NeoForge 1.21.1 unless decided otherwise)
+## Baseline mods (written for NeoForge 1.21.1)
+If D-001 lands on Forge 1.20.1, the performance set changes: no Lithium or official Sodium there, Embeddium instead, plus ServerCore; see [the performance section](research/notes/2026-12-12-seasons-economy-progression.md). Recheck every row against the pinned version.
+
 - **Performance**: Sodium, Lithium, ModernFix, FerriteCore, ImmediatelyFast, Entity Culling; Iris if shaders; Spark for profiling. Never Embeddium with Sodium; avoid C2ME (alpha).
 - **Experience**: EMI or JEI (recipes), Jade (block info), FTB Quests (quests), Patchouli/Modonomicon (guidebook), Default Options (keybinds and settings), FancyMenu + Drippy (menu and loading branding), Crash Assistant (readable crashes).
 - **Pack tooling**: KubeJS + ProbeJS (typed scripts), AlmostUnified (one item per ore/material).

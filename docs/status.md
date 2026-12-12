@@ -3,16 +3,18 @@
 # Status (2026-12-12)
 
 ## State
-- Phase 0 (foundation) done: research on loaders, tooling and customization written; workflow and baseline decided; repo started.
-- No `pack.toml` yet: it needs the loader and version decision (D-001).
-- primarina has Prism Launcher 12 and Temurin JRE 21 + 25.
+- Phase 0 (foundation) done: research, workflow, decision log, repo.
+- Vision drafted from kitsuneislife's brief: co-op skyblock, one island per player, no sieves, Tinkers as the star, seasons + HUD, dungeons and mobs, magic + tech, light ([vision.md](vision.md)).
+- Three design studies written (Tinkers/Apotheosis, skyblock/exploration, seasons/economy/progression); all recommend Forge 1.20.1.
+- Development stays on primarina (D-002). Prism Launcher 12 and Temurin JRE 21 + 25 installed; Forge 1.20.1 needs Java 17, which Prism can download per instance.
+- No `pack.toml` yet: waits for D-001.
 
 ## Next step
-1. kitsuneislife describes the idea → fill [vision.md](vision.md).
-2. Decide D-001 (version), D-002 (where development runs) and D-003 (distribution) in [knowledge/decisions.md](knowledge/decisions.md).
-3. Phase 1 plan: `packwiz init`, baseline performance and experience mods, Prism test instance, first smoke test.
+1. kitsuneislife confirms D-001 (Forge 1.20.1) and reacts to the concept draft in [vision.md](vision.md).
+2. Phase 1 plan: install packwiz, `packwiz init`, performance baseline, Tinkers + Skyblock Builder + Serene Seasons core, Prism test instance, first void-world test (island biome and seasons).
 
 ## Open risks
-- 1.21.1 stops getting new mods during 2027; 26.x lacks Create and Mekanism today.
-- packwiz has no binary releases (build or nixpkgs).
-- CurseForge-only mods limit publishing on Modrinth.
+- Forge 1.20.1 is an older ecosystem; migration to 1.21.1 depends on official Tinkers.
+- Seasons on void islands depend on the island biome [unverified].
+- Apotheosis on Tinkers gear relies on community compat.
+- packwiz has no binary releases.

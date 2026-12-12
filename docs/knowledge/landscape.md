@@ -18,4 +18,4 @@
 | NeoForge 26.1.2 | 25 | Packs that don't need Create/Mekanism and want newer vanilla content | Beta loader, KubeJS beta, smaller pool, no EMI/ProbeJS |
 | Fabric 26.2+ | 25 | Vanilla-plus, exploration, performance packs | No Create, no KubeJS on 26.x |
 
-Default recommendation until the pack vision says otherwise: **NeoForge 1.21.1** [inferred from the facts above].
+General default without a specific vision: **NeoForge 1.21.1** [inferred from the facts above]. For this pack the Tinkers' Construct requirement points to Forge 1.20.1 instead; see D-001 in [decisions.md](decisions.md).
