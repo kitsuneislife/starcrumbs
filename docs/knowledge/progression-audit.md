@@ -1,0 +1,38 @@
+> **Summary.** The progression audit computes, from every recipe in the running pack, the earliest act where each item, fluid, Tinkers material and modifier becomes reachable, and flags anything that skips ahead of the progression map. It runs headless in seconds. No act is done until the audit shows no skips up to that act. The first run (2026-12-12) found and closed two free-iron routes in Act 1 and gave the design inputs for Acts 2 to 5 listed below.
+
+# Progression audit
+
+## Why
+Two hand-picked recipe changes (the flint stonecutter and the stone cauldron) each opened an infinite iron route through Tinkers melting, which nobody would notice until a player found it. Recipes in a pack interact, so the check has to cover all of them and run again after every mod or script change.
+
+## How to run
+```
+pwsh tools/smoke-server.ps1 -Dump
+pwsh tools/audit/audit.ps1
+```
+- `-Dump` adds `tools/audit/dump.js` to the test server for that run only. After every script has run, it writes `run/server/kubejs/probe/recipes.json` (every live recipe as JSON), `tags.json` (item tags used by recipes) and `entity_tags.json` (entity tags used by recipes) [measured: 3,291 recipes, 425 item tags, 23 entity tags].
+- `audit.ps1` writes `run/audit-report.md`: skips with the cheapest recipe chain behind each one, late or unreachable key items, and everything reachable in one act (`-ListAct 2` for another). It exits 1 when there is a skip.
+- The map is `tools/audit/progression.jsonc`. It holds the sources per act (island, kit, mob drops, fishing, dimensions), the expected act of key items, and `ignore_recipes` (each with the reason it is not a real route).
+
+## Model and limits
+- A recipe is usable in act N when every input slot has an alternative reachable by N and its station is reachable by N. Stations are mapped per recipe type: furnace, stonecutter, Melter, smeltery controller, casting table and basin, part builder, tinker station. Melting above 1000 °C also needs blazing blood. Fluids are matched by name, so `tconstruct:molten_iron` and `#forge:molten_iron` are one node.
+- The smeltery controller counts as an act 2 source: building it is the Act 1 gate, and alloys and mob melting are Act 2 content.
+- Quantities are ignored. Finite or very slow routes are listed in `ignore_recipes` with the reason, so an ignore is never silent.
+- Non-recipe sources (loot tables, trades, mob drops) are only as good as the `sources` lists. They were reviewed by hand on 2026-12-12; see the findings below.
+- Compound ingredients (`forge:intersection` and similar) count every nested item as an alternative. This can only make an item look earlier than it really is, never later.
+
+## Findings, 2026-12-12
+Act 1 (fixed, now 0 skips up to act 1) [measured]:
+- **Free iron from the stone cauldron.** Tinkers melts a cauldron into 7 iron ingots, and our cauldron is smooth stone. Fixed by removing `tconstruct:smeltery/melting/metal/iron/cauldron`.
+- **Free iron from the flint stonecutter.** Tinkers melts a stonecutter into 1 iron ingot. Fixed by recreating that melting recipe without the stonecutter (`modpack:melting/iron_from_rails_and_pistons`).
+- **Random island biome.** Skyblock Builder put each island in a random non-ocean biome. Mushroom fields would have no hostile mobs (no bones or string), desert no rain, snowy biomes permanent snow. Fixed: every island and the hub sit in plains (`config/skyblockbuilder/dimensions.json5`); the spawn biome reads `minecraft:plains` in a fresh world [measured].
+- Accepted trickles: the kit bucket melts into 3 iron once; tripwire hooks from fishing junk melt into iron at roughly 250 catches per ingot [inferred from vanilla fishing odds]; zombies drop an iron ingot 2.5% of the time [vanilla loot table]. All three are slow, and they fit the Act 2 theme of metal from monsters.
+- The wandering trader needs emeralds, and emeralds are not reachable in Act 1, so its trades open nothing early [inferred].
+
+Inputs for later acts (not fixed yet; each belongs to that act's phase):
+- **Act 2 copper has no source.** Drowned are the planned copper mobs, but they spawn only in river and ocean biomes, and the islands are plains. Options: a river ring around each island through `centeredBiomes`, a copper drop or melting for another mob, or a Create route.
+- **Act 2 gold has no source.** Gold melting needs piglins, which live in the Nether (Act 4), yet rose gold is planned for Act 3.
+- **Emeralds arrive in Act 2** through witch melting into molten emerald. That unlocks the wandering trader, which sells slime balls (Act 3). Gate one or the other.
+- **The Act 4/5 split does not hold.** Blazes are in the Nether (Act 4), so blazing blood, manyullyn and queen's slime are all reachable in Act 4. Either merge the two acts or gate blaze melting.
+- **Netherite** is reachable in Act 4 by vanilla means; its expectation was moved to Act 4.
+- Slime (Act 3), the ender slime (Act 6) and amethyst bronze have no sources yet, as planned (slime islands and later dimensions).

@@ -11,6 +11,7 @@
 - [knowledge/customization.md](knowledge/customization.md): customization ladder, baseline mods, own-mod setup, pitfalls.
 - [knowledge/progression.md](knowledge/progression.md): draft of the full progression (acts, hubs, start island, open decisions).
 - [knowledge/ftbquests-format.md](knowledge/ftbquests-format.md): FTB Quests 1.20.1 file format, used by `tools/build-quests.ps1`.
+- [knowledge/progression-audit.md](knowledge/progression-audit.md): recipe audit that finds progression skips per act; findings and inputs for later acts.
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.

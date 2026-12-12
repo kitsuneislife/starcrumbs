@@ -1,13 +1,16 @@
 # Headless smoke test: installs a Forge dedicated server in run/server, syncs the
 # server-side mods from this repo, starts it on a skyblock world and checks that it
 # reaches "Done" without a crash. The client still needs a manual launch in Prism.
-# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-TimeoutSec 300]
+# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-Dump] [-TimeoutSec 300]
+# -Dump adds tools/audit/dump.js for this run only and leaves recipes.json and
+# tags.json in run/server/kubejs/probe for tools/audit/audit.ps1.
 # -AcceptEula writes eula=true: only pass it if you accept the Minecraft EULA
 # (https://aka.ms/MinecraftEULA).
 [CmdletBinding()]
 param(
     [switch]$AcceptEula,
     [switch]$Fresh,
+    [switch]$Dump,
     [int]$TimeoutSec = 300
 )
 $ErrorActionPreference = 'Stop'
@@ -57,6 +60,10 @@ try {
     elseif (-not ((Test-Path eula.txt) -and (Select-String -Path eula.txt -Pattern 'eula=true' -Quiet))) {
         throw 'Minecraft EULA not accepted: re-run with -AcceptEula if you accept https://aka.ms/MinecraftEULA'
     }
+
+    $dumpScript = Join-Path $run kubejs\server_scripts\zz_audit_dump.js
+    if ($Dump) { New-Item -ItemType Directory -Force (Join-Path $run 'kubejs\probe') | Out-Null; Copy-Item (Join-Path $PSScriptRoot 'audit\dump.js') $dumpScript -Force }
+    else { Remove-Item $dumpScript -ErrorAction SilentlyContinue }
 
     # 4. Start, wait for Done or a failure, then stop cleanly.
     if (Test-Path crash-reports) { $crashesBefore = @(Get-ChildItem crash-reports).Count } else { $crashesBefore = 0 }

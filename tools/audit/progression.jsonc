@@ -1,0 +1,99 @@
+// Progression map read by tools/audit/audit.ps1.
+// "sources": what each act gives without any recipe (world, island, kit, mob
+//   drops, fishing, trades, spawn eggs from quests). Ids are items, or
+//   "fluid:<name>" (fluids are matched by name: tconstruct:molten_iron and the
+//   tag forge:molten_iron are both "fluid:molten_iron"), or "entity:<id>".
+// "expect": the act where a key item, fluid, Tinkers material ("material:<id>")
+//   or modifier ("modifier:<id>") should first become reachable. The audit
+//   flags anything reachable earlier (a skip) or never reachable.
+// "ignore_recipes": recipe ids skipped on purpose, with the reason.
+// Design: docs/knowledge/progression.md. Keep act numbers in step with it.
+{
+  "sources": {
+    "1": [
+      // Spark island (tools/islands/spark.txt) and its cobblestone generator.
+      "minecraft:grass_block", "minecraft:dirt", "minecraft:stone", "minecraft:cobblestone",
+      "minecraft:gravel", "minecraft:sand", "minecraft:clay", "minecraft:andesite",
+      "minecraft:dripstone_block", "minecraft:pointed_dripstone",
+      "minecraft:oak_log", "minecraft:oak_leaves", "minecraft:oak_sapling", "minecraft:apple", "minecraft:stick",
+      "minecraft:dandelion", "minecraft:poppy", "minecraft:grass", "minecraft:campfire",
+      "fluid:water", "fluid:lava",
+      // Starter kit (config/skyblockbuilder/starter_inventory.json5); the
+      // lava bucket leaves an empty bucket behind.
+      "minecraft:lava_bucket", "minecraft:bucket", "minecraft:water_bucket", "minecraft:bone_meal",
+      "minecraft:wheat_seeds", "minecraft:wheat", "minecraft:bread", "minecraft:torch",
+      // Clay balls from the pond clay, mud from a water bottle on dirt.
+      "minecraft:clay_ball", "minecraft:mud",
+      // Night mobs on the island (no slimes: islands sit above slime height).
+      "entity:minecraft:zombie", "entity:minecraft:skeleton", "entity:minecraft:spider",
+      "entity:minecraft:creeper", "entity:minecraft:enderman", "entity:minecraft:witch",
+      "minecraft:rotten_flesh", "minecraft:bone", "minecraft:arrow", "minecraft:bow",
+      "minecraft:string", "minecraft:spider_eye", "minecraft:gunpowder", "minecraft:ender_pearl",
+      "minecraft:glass_bottle", "minecraft:glowstone_dust", "minecraft:redstone", "minecraft:sugar",
+      // Spawn eggs from the "livestock" quest.
+      "entity:minecraft:sheep", "entity:minecraft:cow", "entity:minecraft:chicken",
+      "minecraft:white_wool", "minecraft:mutton", "minecraft:beef", "minecraft:leather",
+      "minecraft:feather", "minecraft:egg", "minecraft:chicken", "minecraft:milk_bucket",
+      // Fishing (fish, junk and treasure).
+      "minecraft:cod", "minecraft:salmon", "minecraft:pufferfish", "minecraft:tropical_fish",
+      "minecraft:bowl", "minecraft:lily_pad", "minecraft:ink_sac", "minecraft:tripwire_hook",
+      "minecraft:name_tag", "minecraft:nautilus_shell", "minecraft:saddle", "minecraft:enchanted_book",
+      // Bone meal on grass and saplings from leaves.
+      "minecraft:tall_grass", "minecraft:cornflower", "minecraft:azure_bluet", "minecraft:oxeye_daisy"
+    ],
+    "2": [
+      // Act 1 ends when the team casts the controller from the 8 copper ingots of
+      // the "melter" quest (a one-off reward, so copper stays an act 2 resource).
+      // Everything the smeltery unlocks (alloys, mob melting) is act 2.
+      "tconstruct:smeltery_controller"
+    ],
+    "3": [
+      "entity:minecraft:slime", "minecraft:slime_ball"
+    ],
+    "4": [
+      // The Nether.
+      "entity:minecraft:blaze", "entity:minecraft:piglin", "entity:minecraft:zombified_piglin",
+      "entity:minecraft:wither_skeleton", "entity:minecraft:magma_cube", "entity:minecraft:ghast",
+      "minecraft:netherrack", "minecraft:soul_sand", "minecraft:nether_quartz_ore", "minecraft:quartz",
+      "minecraft:glowstone", "minecraft:blaze_rod", "minecraft:magma_cream", "minecraft:ghast_tear",
+      "minecraft:nether_wart", "minecraft:crimson_stem", "minecraft:warped_stem", "minecraft:gold_nugget",
+      "tconstruct:cobalt_ore", "minecraft:ancient_debris", "minecraft:basalt", "minecraft:blackstone"
+    ],
+    "6": [
+      // The End.
+      "entity:minecraft:shulker", "entity:minecraft:ender_dragon", "minecraft:end_stone",
+      "minecraft:chorus_fruit", "minecraft:shulker_shell", "minecraft:elytra", "minecraft:dragon_egg",
+      "minecraft:dragon_breath", "minecraft:dragon_head"
+    ]
+  },
+  "expect": {
+    // Act 1 Spark: the smeltery itself.
+    "tconstruct:seared_brick": 1, "tconstruct:seared_melter": 1, "tconstruct:smeltery_controller": 2,
+    "tconstruct:seared_table": 1, "tconstruct:seared_basin": 1, "minecraft:stonecutter": 1,
+    // Act 2 Smeltery: metals from mob melting.
+    "minecraft:iron_ingot": 2, "minecraft:copper_ingot": 2, "minecraft:gold_ingot": 2,
+    "fluid:molten_iron": 2, "fluid:molten_copper": 2, "fluid:molten_gold": 2, "minecraft:obsidian": 2,
+    "material:tconstruct:iron": 2, "material:tconstruct:copper": 2, "material:tconstruct:seared_stone": 1,
+    "minecraft:blast_furnace": 2, "minecraft:hopper": 2, "minecraft:anvil": 2, "minecraft:shears": 2,
+    "minecraft:iron_pickaxe": 2, "minecraft:piston": 2, "minecraft:rail": 2,
+    // Act 3 Slime & Brass.
+    "tconstruct:sky_slime_ball": 3, "tconstruct:earth_slime_sapling": 3, "material:tconstruct:slimewood": 3,
+    "material:tconstruct:slimesteel": 3, "material:tconstruct:pig_iron": 3, "material:tconstruct:rose_gold": 3,
+    "fluid:molten_rose_gold": 3, "fluid:molten_slimesteel": 3, "tconstruct:slimesteel_ingot": 3,
+    // Act 4 Nether.
+    "tconstruct:cobalt_ingot": 4, "material:tconstruct:cobalt": 4, "fluid:molten_cobalt": 4,
+    "material:tconstruct:amethyst_bronze": 4, "minecraft:quartz": 4, "minecraft:blaze_rod": 4,
+    "minecraft:diamond": 4, "minecraft:emerald": 4,
+    // Act 5 Blaze.
+    "fluid:blazing_blood": 5, "material:tconstruct:manyullyn": 5, "material:tconstruct:hepatizon": 5,
+    "material:tconstruct:queens_slime": 5, "minecraft:netherite_ingot": 4, "tconstruct:manyullyn_ingot": 5,
+    // Act 6 End.
+    "minecraft:shulker_shell": 6, "minecraft:elytra": 6, "tconstruct:ender_slime_ball": 6,
+    "modifier:tconstruct:unbreakable": 6, "modifier:tconstruct:wings": 6
+  },
+  "ignore_recipes": {
+    "tconstruct:smeltery/melting/metal/copper/smeltery_controller": "Melts the one controller back into the quest copper: finite, not a source",
+    "tconstruct:smeltery/melting/metal/iron/bucket": "The kit bucket melts into 3 iron once: finite, and it costs the team its only bucket",
+    "tconstruct:smeltery/melting/metal/iron/tripwire": "Tripwire hooks are rare fishing junk: about 250 catches per iron ingot, a trickle, not a route"
+  }
+}
