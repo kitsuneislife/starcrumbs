@@ -110,7 +110,7 @@ hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "fa7b1c3efb896473eb962cf7cea019d02ff1eb9f8bda4c9308fd67997c55adec"
+hash = "3a28cfc91a03e99cc6b995e29b10542311e13504eef9eaa18461eb13110f6299"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
