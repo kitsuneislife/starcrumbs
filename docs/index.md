@@ -12,6 +12,9 @@
 - [knowledge/progression.md](knowledge/progression.md): draft of the full progression (acts, hubs, start island, open decisions).
 - [knowledge/ftbquests-format.md](knowledge/ftbquests-format.md): FTB Quests 1.20.1 file format, used by `tools/build-quests.ps1`.
 - [knowledge/progression-audit.md](knowledge/progression-audit.md): recipe audit that finds progression skips per act; findings and inputs for later acts.
+- [knowledge/act1-spark.md](knowledge/act1-spark.md): Act 1 as built: hub, island, kit, resource loop, quests, gate.
+- [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
+- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation to Act 1 and the audit).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.

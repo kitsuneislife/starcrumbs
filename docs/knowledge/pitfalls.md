@@ -1,0 +1,33 @@
+> **Summary.** Technical traps hit while building this pack, each with its fix, so the next change does not repeat them. Covers packwiz, PowerShell on primarina, KubeJS 6 / Rhino, FTB Quests and the test server. Mod-compatibility checks after adding a mod are in [customization.md](customization.md).
+
+# Pitfalls
+
+## packwiz
+- `.packwizignore` must be a denylist; gitignore negations (`!path`) are ignored and an allowlist empties the index [measured].
+- `packwiz curseforge add` pulls dependencies from CurseForge, even when a Modrinth copy is already there (it happened with Architectury). After the add, restore the Modrinth `.pw.toml` (`git checkout -- mods/<dep>.pw.toml`) and run `packwiz refresh`.
+- `packwiz.exe` lives in `~/.local/bin` and is not on the Bash PATH; call it by its full path.
+- After any file change, run `packwiz refresh` and commit `index.toml` and `pack.toml` with the change they describe. To split two changes into two commits, take one file out of the tree, refresh and commit, then put it back and refresh again.
+
+## PowerShell 7 (primarina has no Python or Node)
+- `@{}` hashtables are case-insensitive: legend keys `s` and `S` collided, so stone became sand. Use `[hashtable]::new([StringComparer]::Ordinal)`.
+- An `[ordered]` dictionary with int keys indexes by position, not by key. Use a plain hashtable and sort the keys.
+- `ConvertFrom-Json` accepts `//` and `/* */` comments, so JSONC sources need no preprocessing [measured].
+- Write generated game files as UTF-8 without a BOM and with LF endings (`[IO.File]::WriteAllText` with `UTF8Encoding($false)`).
+- In `pwsh -Command '...'` inside Bash single quotes, a doubled `''` closes and reopens the Bash string, so the inner quotes disappear and replacements silently fail. Use the Edit tool or a script file for anything with quotes.
+
+## KubeJS 6 / Rhino
+- `JsonIO.write` does not create folders: create `kubejs/probe` first, or the write throws an `IOException`.
+- Java streams (`holder.tags()`, `registry.getTags()`) throw `IllegalAccessException` from Rhino, because the concrete stream class is not public. Use non-stream APIs, for example `entityType.is(TagKey)` over `registry.keySet()`.
+- Tinkers ships melting recipes for vanilla items that assume vanilla contents. When we change what an item is made of (cauldron, stonecutter), also remove or rewrite its melting recipe. The progression audit catches this.
+
+## FTB Quests 2001.4.x
+- Ids are quoted 16-digit hex strings in the range 2 to 7FFFFFFFFFFFFFFF. An invalid or duplicate id is replaced at random, which breaks progress. `build-quests.ps1` hashes stable keys instead. Never rename a quest key once players have a world.
+- Item tag tasks need FTB Filter System (`ftbfiltersystem:item_tag(...)`). There is no built-in tag task on this version.
+- Typed doubles are required for `size`, `default_quest_size` and `icon_scale`; a plain int is ignored.
+- Command rewards pass through `String.format`, so a literal `%` breaks them.
+- If the server rewrites the quest files on load, a value was invalid. Check after a run with `diff -rq config/ftbquests run/server/config/ftbquests`. Full format: [ftbquests-format.md](ftbquests-format.md).
+
+## Test server
+- `smoke-server.ps1 -Fresh` deletes `run/server`, including `eula.txt`, so it must run with `-AcceptEula`. kitsuneislife gave consent for this use.
+- An old world keeps the biome and templates it was generated with; config changes to islands or biomes need a fresh world to show.
+- The server never runs the client: rendering, HUD and quest-book looks need a Prism launch.
