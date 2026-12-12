@@ -1,6 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/apotheosis/adventure.cfg"
+hash = "60c36017c08ca01c5104286d3f9f2fbc69c5121bf5b52b12316581110b45de96"
+
+[[files]]
+file = "config/apotheosis/apotheosis.cfg"
+hash = "9f56c059434d5cd928eb6b46ac3665429b4b09d84c76ae2f51549e7e6035d328"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "d8366d823dfb18549083fe934f7c902e8ad069e631e2e9f8ca1b86205b9cf3af"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
@@ -23,6 +35,10 @@ hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
+
+[[files]]
+file = "config/mysticalagriculture-common.toml"
+hash = "8f50c3eaaf5d009ecc4e085f33fb455e21a72350600520bbceaafeeebfb268ac"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -61,12 +77,20 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "defaultconfigs/irons_spellbooks-server.toml"
+hash = "ebf9ad4670f3a178cbdd3b0adfd0276a40e25408142cfd382b53cff6cc18b203"
+
+[[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
 hash = "b147a4039643d5460d3e2e18071a27a90a1e8e1576d563cd114a5a8cd69ffc68"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
 hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
+hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
@@ -79,6 +103,10 @@ hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
+
+[[files]]
+file = "kubejs/server_scripts/mod_entry_gates.js"
+hash = "d2c512328033853202d87cd3f2b38b271fcd91dfe568a23b5bd2c7700a613ab3"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
