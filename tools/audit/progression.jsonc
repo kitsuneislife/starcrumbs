@@ -59,7 +59,17 @@
       "entity:minecraft:pig", "minecraft:porkchop"
     ],
     "3": [
-      "entity:minecraft:slime", "minecraft:slime_ball"
+      "entity:minecraft:slime", "minecraft:slime_ball",
+      // Floral Fertilizer on grass grows mystical flowers; its recipe needs a
+      // slime ball (kubejs/server_scripts/mod_entry_gates.js, Botania block).
+      "botania:white_mystical_flower", "botania:orange_mystical_flower", "botania:magenta_mystical_flower",
+      "botania:light_blue_mystical_flower", "botania:yellow_mystical_flower", "botania:lime_mystical_flower",
+      "botania:pink_mystical_flower", "botania:gray_mystical_flower", "botania:light_gray_mystical_flower",
+      "botania:cyan_mystical_flower", "botania:purple_mystical_flower", "botania:blue_mystical_flower",
+      "botania:brown_mystical_flower", "botania:green_mystical_flower", "botania:red_mystical_flower",
+      "botania:black_mystical_flower",
+      // The first dungeon key is a quest reward (no recipe).
+      "dimdungeons:item_portal_key"
     ],
     "4": [
       // The Nether.
@@ -68,7 +78,13 @@
       "minecraft:netherrack", "minecraft:soul_sand", "minecraft:nether_quartz_ore", "minecraft:quartz",
       "minecraft:glowstone", "minecraft:blaze_rod", "minecraft:magma_cream", "minecraft:ghast_tear",
       "minecraft:nether_wart", "minecraft:crimson_stem", "minecraft:warped_stem", "minecraft:gold_nugget",
-      "tconstruct:cobalt_ore", "minecraft:ancient_debris", "minecraft:basalt", "minecraft:blackstone"
+      "tconstruct:cobalt_ore", "minecraft:ancient_debris", "minecraft:basalt", "minecraft:blackstone",
+      // Apotheosis gems from Nether chests and bosses; an anvil dropped on a
+      // gem crushes it into gem dust (mob gem drops are off).
+      "apotheosis:gem", "apotheosis:gem_dust",
+      // Harvest of inferium crops, whose seeds need prosperity shards
+      // (mod_entry_gates.js, Mystical Agriculture block).
+      "mysticalagriculture:inferium_essence"
     ],
     "6": [
       // The End.
@@ -109,7 +125,16 @@
     "material:tconstruct:queens_slime": 5, "minecraft:netherite_ingot": 4, "tconstruct:manyullyn_ingot": 5,
     // Act 6 End.
     "minecraft:shulker_shell": 6, "minecraft:elytra": 6, "tconstruct:ender_slime_ball": 6,
-    "modifier:tconstruct:unbreakable": 6, "modifier:tconstruct:wings": 6
+    "modifier:tconstruct:unbreakable": 6, "modifier:tconstruct:wings": 6,
+    // Mods of Acts 3-6 (docs/knowledge/mods-acts3-6.md): each entry at its act.
+    "botania:fertilizer": 3, "botania:apothecary_default": 3, "botania:livingrock": 3, "botania:mana_pool": 3,
+    "botania:runic_altar": 3, "botania:terra_plate": 5, "botania:terrasteel_ingot": 5, "botania:orechid": 5,
+    "dimdungeons:block_portal_keyhole": 3, "gateways:gate_pearl": 4,
+    "irons_spellbooks:arcane_essence": 4, "material:constructs_casting:arcanium": 4, "irons_spellbooks:scroll_forge": 4, "irons_spellbooks:alchemist_cauldron": 4,
+    "apotheosis:salvaging_table": 4, "apotheosis:gem_cutting_table": 4, "apotheosis:simple_reforging_table": 4,
+    "mysticalagriculture:prosperity_shard": 4, "mysticalagriculture:infusion_altar": 4,
+    "mysticalagriculture:watering_can": 4, "mysticalagriculture:prudentium_essence": 4,
+    "ae2:inscriber": 6, "ae2:certus_quartz_crystal": 6, "ae2:silicon_press": 6, "ae2:fluix_crystal": 6, "ae2:controller": 6
   },
   "ignore_recipes": {
     "tconstruct:smeltery/melting/metal/copper/smeltery_controller": "Melts the one controller back into the quest copper: finite, not a source",

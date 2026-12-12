@@ -33,7 +33,17 @@ ServerEvents.loaded(event => {
     let id = String(recipe.getId())
     let json = auditRecipes[id]
     if (json) { collect(json, false); out[id] = JSON.parse(String(json.toString())) }
-    else out[id] = { type: String(recipe.getType()), missing_json: true, result: String(recipe.getResultItem(server.registryAccess()).id) }
+    else {
+      // Recipes built in code (KubeJS shortcuts, some mods) have no JSON here:
+      // keep their ingredients, one list of alternatives per slot, so the
+      // audit does not read them as free.
+      let ingredients = []
+      recipe.getIngredients().forEach(ing => {
+        let alts = ing.getItemIds().toArray().map(i => ({ item: String(i) }))
+        if (alts.length) ingredients.push(alts)
+      })
+      out[id] = { type: String(recipe.getType()), missing_json: true, ingredients: ingredients, result: String(recipe.getResultItem(server.registryAccess()).id) }
+    }
   })
   let items = {}
   Object.keys(itemTags).forEach(t => {
