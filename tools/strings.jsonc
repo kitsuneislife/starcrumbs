@@ -2,7 +2,23 @@
 // tools/build-quests.ps1 merges it into kubejs/assets/modpack/lang.
 {
   "modpack.nether.sealed": {
-    "en": "The portal will not take. The Nether stays sealed until Act III.",
-    "pt": "O portal não acende. O Nether fica selado até o Ato III."
+    "en": "The portal will not take. The Nether stays sealed until a Nether Sigil breaks the seal (Act III).",
+    "pt": "O portal não acende. O Nether fica selado até um Sigilo do Nether romper o selo (Ato III)."
+  },
+  "modpack.nether.unsealed": {
+    "en": "The seal breaks. The Nether is open to your island.",
+    "pt": "O selo se rompe. O Nether está aberto para a sua ilha."
+  },
+  "modpack.nether.frame": {
+    "en": "The sigil needs a complete obsidian frame.",
+    "pt": "O sigilo precisa de uma moldura de obsidiana completa."
+  },
+  "item.modpack.nether_sigil": {
+    "en": "Nether Sigil",
+    "pt": "Sigilo do Nether"
+  },
+  "item.modpack.nether_sigil.tooltip": {
+    "en": "Use it on an obsidian frame to break the seal for your whole island.",
+    "pt": "Use numa moldura de obsidiana para romper o selo para toda a sua ilha."
   }
 }

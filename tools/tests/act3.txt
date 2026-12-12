@@ -1,0 +1,97 @@
+# Act 3 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Design: docs/knowledge/act3-slime-brass.md.
+forceload add 0 0 48 48
+difficulty normal
+
+# The Freezing Pit: a skeleton held in powder snow turns into a stray (vanilla,
+# about 22 s). Walls keep it in, a roof keeps the sun off. Checked further down.
+fill 23 200 23 27 204 27 minecraft:stone
+fill 25 201 25 25 202 25 minecraft:air
+setblock 25 201 25 minecraft:powder_snow
+summon minecraft:skeleton 25 201 25 {PersistenceRequired:1b}
+
+# Wandering trader (kubejs/startup_scripts/act3_trades.js): no slime ball offer.
+# Thirty traders: with the offer present, about 99% of runs would show one.
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+summon minecraft:wandering_trader 5 201 40 {NoAI:1b,Tags:["a3t"]}
+execute if entity @e[type=minecraft:wandering_trader,tag=a3t,nbt={Offers:{Recipes:[{sell:{id:"minecraft:slime_ball"}}]}}] run say TEST FAIL a wandering trader sells slime balls
+execute unless entity @e[type=minecraft:wandering_trader,tag=a3t,nbt={Offers:{Recipes:[{sell:{id:"minecraft:slime_ball"}}]}}] if entity @e[type=minecraft:wandering_trader,tag=a3t,nbt={Offers:{Recipes:[{}]}}] run say TEST PASS wandering traders trade without slime balls
+execute unless entity @e[type=minecraft:wandering_trader,tag=a3t,nbt={Offers:{Recipes:[{}]}}] run say TEST FAIL wandering traders have no offers at all
+kill @e[type=minecraft:wandering_trader,tag=a3t]
+kill @e[type=minecraft:item]
+
+# Dimensional Dungeons basic loot (kubejs/data/dimdungeons/loot_tables): twelve
+# rolls of the stock table give a Nether, diamond or key item about 99.8% of the
+# time; the act 3 table has none.
+setblock 30 200 40 minecraft:glass
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+loot spawn 30 201 40 loot dimdungeons:chests/chestloot_basic_hard
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4] run say TEST PASS act 3 dungeon loot table rolls
+execute unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4] run say TEST FAIL act 3 dungeon loot table gave nothing
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_pickaxe"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond_pickaxe
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_sword"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond_sword
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_chestplate"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond_chestplate
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_helmet"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond_helmet
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_leggings"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond_leggings
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_boots"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:diamond_boots
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:ghast_tear"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:ghast_tear
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:quartz"}}] run say TEST FAIL act 3 dungeon loot gave minecraft:quartz
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"dimdungeons:block_key_charger"}}] run say TEST FAIL act 3 dungeon loot gave dimdungeons:block_key_charger
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"dimdungeons:block_portal_crown"}}] run say TEST FAIL act 3 dungeon loot gave dimdungeons:block_portal_crown
+execute if entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"dimdungeons:item_portal_key"}}] run say TEST FAIL act 3 dungeon loot gave dimdungeons:item_portal_key
+execute unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_pickaxe"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_sword"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_chestplate"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_helmet"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_leggings"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:diamond_boots"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:ghast_tear"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"minecraft:quartz"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"dimdungeons:block_key_charger"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"dimdungeons:block_portal_crown"}}] unless entity @e[type=minecraft:item,x=30,y=201,z=40,distance=..4,nbt={Item:{id:"dimdungeons:item_portal_key"}}] run say TEST PASS act 3 dungeon loot has no act 4+ items
+kill @e[type=minecraft:item]
+setblock 30 200 40 minecraft:air
+# Breaking the Seal (kubejs/startup_scripts/act3_items.js): the Nether sigil is
+# a registered item (an unknown id would leave the chest empty).
+setblock 34 201 40 minecraft:chest{Items:[{Slot:0b,id:"modpack:nether_sigil",Count:1b}]}
+execute if block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST PASS the Nether sigil item exists
+execute unless block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST FAIL the Nether sigil item is missing
+setblock 34 201 40 minecraft:air
+# The Freezing Pit, checked about 40 s after the skeleton went in.
+execute if entity @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3] run say TEST PASS a skeleton in powder snow turns into a stray
+execute unless entity @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3] run say TEST FAIL no stray from the Freezing Pit
+kill @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3]
+kill @e[type=minecraft:skeleton,x=25,y=201,z=25,distance=..3]
+fill 23 200 23 27 204 27 minecraft:air
+forceload remove 0 0 48 48
