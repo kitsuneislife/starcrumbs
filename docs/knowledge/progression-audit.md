@@ -19,6 +19,7 @@ pwsh tools/audit/audit.ps1
 - The smeltery controller counts as an act 2 source: building it is the Act 1 gate, and alloys and mob melting are Act 2 content.
 - Quantities are ignored. Finite or very slow routes are listed in `ignore_recipes` with the reason, so an ignore is never silent.
 - Non-recipe sources (loot tables, trades, mob drops) are only as good as the `sources` lists. They were reviewed by hand on 2026-12-12; see the findings below.
+- Create recipe types are mapped to their machines (crushing wheel, millstone, saw, press, press + basin, mixer + basin, deployer, spout, item drain, mechanical crafter, encased fan; haunting also needs a soul campfire). A recipe with a heat requirement also needs a blaze.
 - Compound ingredients (`forge:intersection` and similar) count every nested item as an alternative. This can only make an item look earlier than it really is, never later.
 
 ## Findings, 2026-12-12
@@ -36,3 +37,13 @@ Inputs for later acts (not fixed yet; each belongs to that act's phase):
 - **The Act 4/5 split does not hold.** Blazes are in the Nether (Act 4), so blazing blood, manyullyn and queen's slime are all reachable in Act 4. Either merge the two acts or gate blaze melting.
 - **Netherite** is reachable in Act 4 by vanilla means; its expectation was moved to Act 4.
 - Slime (Act 3), the ender slime (Act 6) and amethyst bronze have no sources yet, as planned (slime islands and later dimensions).
+
+## Findings, 2026-12-12 (Act 2, after Create)
+Fixed, now 0 skips up to act 2 [measured]:
+- **Create recipe types were read as hand crafting**, which put soul sand (haunting), and through it gold, quartz and iron, into act 1. Fixed by mapping every Create type to its machine (18 skips down to 5, all in acts 4 and 5).
+- **Create machines looked unreachable**: stripped logs are an axe action (added to act 1 sources); belts need kelp (a leather recipe added); the crushing wheel needs a mechanical crafter, which needs brass (expectation moved to act 3).
+- **Endless slime in act 2** through Create dough and lime dye. Recipe removed.
+- **Iron nuggets from gravel washing** would make the encased fan a sieve. Replaced with a flint-only washing recipe.
+- Act 2 copper and gold now come from drowned and storm-made zombified piglins (D-009); rose gold and emerald moved to act 2 by design.
+
+Still open: the act 4/5 split (blazing blood, manyullyn, hepatizon, queen's slime) for P5; slime, zinc and brass wait for the act 3 slime islands.

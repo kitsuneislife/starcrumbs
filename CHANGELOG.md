@@ -20,3 +20,10 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Progression audit (`tools/audit`): checks every live recipe against the act map; Act 1 has no skips.
 - Fixed: a smooth stone cauldron or a flint stonecutter could be melted into iron in Act 1.
 - Every island and the spawn hub are in plains (no more mushroom-field or snowy islands).
+- Create 6.0.8: andesite machines, water wheels, press, mixer, fan, millstone and pump in Act 2.
+- Act 2 "metal from monsters": drowned melt into copper, lightning turns pigs into gold-giving zombified piglins, witches give emeralds. Summer is now the storm season.
+- Andesite from cobblestone and gravel, belts from leather, mud, clay and grout through fan washing and the mixer.
+- Create gravel washing gives flint only, and its dough-to-slime recipe is removed (no early iron or slime).
+- The Nether stays sealed until Act III: portals do not light without the Act III stage.
+- Quests: Act II "Smeltery" and the Bestiary chapter (59 quests in total, English and Portuguese).
+- Smoke test `-Tests` runs console regression checks (`tools/tests`).

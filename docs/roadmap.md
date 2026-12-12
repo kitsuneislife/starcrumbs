@@ -14,11 +14,17 @@ Principles for every phase: gate with recipes and config before adding a staging
 - P2-T7 Act 1 quest chapter plus the quest book's welcome and hub layout.
 - Gate: server smoke test passes; the progression audit shows no skips up to act 1; a fresh world goes from spawn to a working smeltery using only quest guidance; two players on one island share quest progress.
 
-## P3 Act 2 "Smeltery"
-Mob melting setups, Create basics fed by the smeltery, Create crushing automating Act 1 by-hand steps, first coins and Market chapter, Bestiary hub start. Gate: a first Create machine feeds the smeltery.
+## P3 Act 2 "Smeltery" (in progress)
+- P3-T1 Create 6.0.8 added; Create recipe types mapped in the progression audit. Done.
+- P3-T2 Metal from monsters: drowned copper, storm gold (summer storms), witch emerald; Create gaps for a plains island (andesite, belts, washing, grout); gravel washing without iron; no early slime. Done (D-008, D-009).
+- P3-T3 Nether sealed until Act III by the `nether` stage (D-010). Done.
+- P3-T4 Act II quest chapter and the Bestiary hub. Done.
+- P3-T5 Console regression tests in the smoke test (`-Tests`). Done.
+- P3-T6 Market and coins (moved: no coin mod chosen yet; emeralds and the wandering trader are the act 2 trade for now). Open.
+- Gate: a first Create machine feeds the smeltery; the audit shows no skips up to act 2 (passes [measured]); kitsuneislife plays act 2 in game.
 
 ## P4 Act 3 "Slime & Brass"
-Slime islands (spread template), zinc source, Travelers' gear and Slimesuit, Botania basics, Dimensional Dungeons key 1, Lootr. Gate: Nether portal opened by the team.
+Slime islands (spread template), zinc source, Travelers' gear and Slimesuit, Botania basics, Dimensional Dungeons key 1, Lootr. Gate: Nether portal opened by the team (the Act 3 gate quest grants the `nether` stage, D-010).
 
 ## P5 Act 4 "Nether"
 Nether content, Iron's Spells + Construct's Casting, Apotheosis + Tinkers compat, Mystical Agriculture (short list), dungeon key 2, Seasons & Kitchen hub complete. Gate: blazing blood fuel.

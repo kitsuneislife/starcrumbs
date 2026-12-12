@@ -20,6 +20,9 @@
 - Java streams (`holder.tags()`, `registry.getTags()`) throw `IllegalAccessException` from Rhino, because the concrete stream class is not public. Use non-stream APIs, for example `entityType.is(TagKey)` over `registry.keySet()`.
 - Tinkers ships melting recipes for vanilla items that assume vanilla contents. When we change what an item is made of (cauldron, stonecutter), also remove or rewrite its melting recipe. The progression audit catches this.
 
+- Java getters without arguments are properties in KubeJS: `level.players` works, `level.players()` throws "is not a function". Such a mistake only fails when the handler runs, so the startup check stays green.
+- An event handler is untested until the event fires. Fire it from the server console with `smoke-server.ps1 -Tests` (a file in `tools/tests`) and assert with `execute if ... run say TEST PASS ...`.
+
 ## FTB Quests 2001.4.x
 - Ids are quoted 16-digit hex strings in the range 2 to 7FFFFFFFFFFFFFFF. An invalid or duplicate id is replaced at random, which breaks progress. `build-quests.ps1` hashes stable keys instead. Never rename a quest key once players have a world.
 - Item tag tasks need FTB Filter System (`ftbfiltersystem:item_tag(...)`). There is no built-in tag task on this version.
