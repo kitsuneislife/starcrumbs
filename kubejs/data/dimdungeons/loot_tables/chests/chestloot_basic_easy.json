@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "modpack:act3_basic_easy",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:raw_copper_block", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:raw_gold_block", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "minecraft:glowstone", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 12 } }] },
+        { "type": "minecraft:item", "name": "minecraft:obsidian", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:experience_bottle", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } }] },
+        { "type": "minecraft:item", "name": "minecraft:slime_ball", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "tconstruct:sky_slime_ball", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "create:zinc_nugget", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 9, "max": 18 } }] },
+        { "type": "minecraft:item", "name": "minecraft:ender_pearl", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "minecraft:name_tag", "weight": 3 },
+        { "type": "minecraft:item", "name": "dimdungeons:item_homeward_pearl", "weight": 4 },
+        { "type": "minecraft:item", "name": "minecraft:enchanted_book", "weight": 6, "functions": [{ "function": "minecraft:enchant_randomly" }] },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/kit_random", "weight": 16 },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/trophy_1", "weight": 1 }
+      ]
+    }
+  ]
+}
