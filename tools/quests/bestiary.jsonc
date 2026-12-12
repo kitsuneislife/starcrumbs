@@ -165,6 +165,72 @@
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:stray", "value": 10 } ],
       "rewards": [ { "type": "item", "item": "create:zinc_nugget", "count": 9 } ]
+    },
+    // ----------------------------------------------- Act 4 Nether (a4_)
+    {
+      "key": "a4_blaze",
+      "x": 2, "y": 4.5, "shape": "circle",
+      "icon": "minecraft:blaze_rod",
+      "deps": ["intro"],
+      "title": { "en": "Blaze", "pt": "Blaze" },
+      "description": {
+        "en": ["Floats over fortresses and throws fire. Melts into &cmolten cinder essence&r (about 100 mB each), the base of fire magic. Once your island wakes the Nether, the blazes you kill drop &6blazing hearts&r."],
+        "pt": ["Flutua sobre as fortalezas e atira fogo. Derrete em &cessência de cinzas derretida&r (cerca de 100 mB cada), a base da magia de fogo. Depois que a sua ilha desperta o Nether, os blazes que você mata deixam &6corações flamejantes&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:blaze", "value": 5 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:blaze_powder", "count": 8 } ]
+    },
+    {
+      "key": "a4_wither_skeleton",
+      "x": 4, "y": 4.5, "shape": "circle",
+      "icon": "minecraft:wither_skeleton_skull",
+      "deps": ["a4_blaze"],
+      "title": { "en": "Wither Skeleton", "pt": "Esqueleto Wither" },
+      "description": {
+        "en": ["Stalks the fortress halls with a stone sword. Its rare skull gives a Tinkers tool an extra slot, or melts into milk."],
+        "pt": ["Ronda os corredores da fortaleza com uma espada de pedra. O crânio raro dá um espaço extra a uma ferramenta do Tinkers, ou derrete em leite."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:wither_skeleton", "value": 5 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone", "count": 16 } ]
+    },
+    {
+      "key": "a4_piglin",
+      "x": 6, "y": 4.5, "shape": "circle",
+      "icon": "minecraft:gold_ingot",
+      "deps": ["a4_wither_skeleton"],
+      "title": { "en": "Piglin", "pt": "Piglin" },
+      "description": {
+        "en": ["Barters with anyone who wears gold. Melts into &6molten gold&r, but a live piglin trades crying obsidian."],
+        "pt": ["Faz escambo com quem usa ouro. Derrete em &6ouro derretido&r, mas um piglin vivo troca obsidiana chorona."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:piglin", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gold_nugget", "count": 18 } ]
+    },
+    {
+      "key": "a4_magma_cube",
+      "x": 8, "y": 4.5, "shape": "circle",
+      "icon": "minecraft:magma_cream",
+      "deps": ["a4_piglin"],
+      "title": { "en": "Magma Cube", "pt": "Cubo de Magma" },
+      "description": {
+        "en": ["A slime that swallowed lava. Melts into &6molten magma&r, the fuel of magma cream and fire resistance."],
+        "pt": ["Um slime que engoliu lava. Derrete em &6magma derretido&r, o combustível do creme de magma e da resistência ao fogo."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:magma_cube", "value": 5 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:magma_cream", "count": 4 } ]
+    },
+    {
+      "key": "a4_ghast",
+      "x": 10, "y": 4.5, "shape": "circle",
+      "icon": "minecraft:ghast_tear",
+      "deps": ["a4_magma_cube"],
+      "title": { "en": "Ghast", "pt": "Ghast" },
+      "description": {
+        "en": ["Cries over the lava seas and spits fireballs. Melts into a &dpotion of regeneration&r; its tears seal sigils of socketing."],
+        "pt": ["Chora sobre os mares de lava e cospe bolas de fogo. Derrete em &dpoção de regeneração&r; as lágrimas dele selam sigilos de encaixe."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:ghast", "value": 2 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ghast_tear", "count": 2 } ]
     }
   ]
 }

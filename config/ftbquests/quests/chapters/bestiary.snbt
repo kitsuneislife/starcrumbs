@@ -153,6 +153,66 @@
 			tasks: [{ id: "56F999B71DA68601", type: "kill", entity: "minecraft:stray", value: 10L }]
 			rewards: [{ id: "247A06532B50F74D", type: "item", item: "create:zinc_nugget", count: 9 }]
 		}
+		{
+			id: "3A506CE735C16241"
+			x: 2.0d
+			y: 4.5d
+			shape: "circle"
+			icon: "minecraft:blaze_rod"
+			title: "{modpack.quest.bestiary.a4_blaze.title}"
+			description: ["{modpack.quest.bestiary.a4_blaze.desc0}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			tasks: [{ id: "32B1A1665AB9BB97", type: "kill", entity: "minecraft:blaze", value: 5L }]
+			rewards: [{ id: "53ABB875438C1187", type: "item", item: "minecraft:blaze_powder", count: 8 }]
+		}
+		{
+			id: "29F606D62F5714CE"
+			x: 4.0d
+			y: 4.5d
+			shape: "circle"
+			icon: "minecraft:wither_skeleton_skull"
+			title: "{modpack.quest.bestiary.a4_wither_skeleton.title}"
+			description: ["{modpack.quest.bestiary.a4_wither_skeleton.desc0}"]
+			dependencies: ["3A506CE735C16241"]
+			tasks: [{ id: "317C49E590B605B6", type: "kill", entity: "minecraft:wither_skeleton", value: 5L }]
+			rewards: [{ id: "69ECD7142E763494", type: "item", item: "minecraft:bone", count: 16 }]
+		}
+		{
+			id: "2240E2AAC7AD027B"
+			x: 6.0d
+			y: 4.5d
+			shape: "circle"
+			icon: "minecraft:gold_ingot"
+			title: "{modpack.quest.bestiary.a4_piglin.title}"
+			description: ["{modpack.quest.bestiary.a4_piglin.desc0}"]
+			dependencies: ["29F606D62F5714CE"]
+			tasks: [{ id: "695668B777E7D8DD", type: "kill", entity: "minecraft:piglin", value: 3L }]
+			rewards: [{ id: "158CFFA36347B46B", type: "item", item: "minecraft:gold_nugget", count: 18 }]
+		}
+		{
+			id: "10446E20B1509943"
+			x: 8.0d
+			y: 4.5d
+			shape: "circle"
+			icon: "minecraft:magma_cream"
+			title: "{modpack.quest.bestiary.a4_magma_cube.title}"
+			description: ["{modpack.quest.bestiary.a4_magma_cube.desc0}"]
+			dependencies: ["2240E2AAC7AD027B"]
+			tasks: [{ id: "349A56ADAB1297AD", type: "kill", entity: "minecraft:magma_cube", value: 5L }]
+			rewards: [{ id: "0204086A24F3D157", type: "item", item: "minecraft:magma_cream", count: 4 }]
+		}
+		{
+			id: "51CCD539F2D41FE5"
+			x: 10.0d
+			y: 4.5d
+			shape: "circle"
+			icon: "minecraft:ghast_tear"
+			title: "{modpack.quest.bestiary.a4_ghast.title}"
+			description: ["{modpack.quest.bestiary.a4_ghast.desc0}"]
+			dependencies: ["10446E20B1509943"]
+			tasks: [{ id: "65A3A057EA18C042", type: "kill", entity: "minecraft:ghast", value: 2L }]
+			rewards: [{ id: "3874C8A85E2E9B49", type: "item", item: "minecraft:ghast_tear", count: 2 }]
+		}
 	]
 	quest_links: [ ]
 }

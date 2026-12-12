@@ -106,7 +106,25 @@
       "apotheosis:gem", "apotheosis:gem_dust",
       // Harvest of inferium crops, whose seeds need prosperity shards
       // (mod_entry_gates.js, Mystical Agriculture block).
-      "mysticalagriculture:inferium_essence"
+      "mysticalagriculture:inferium_essence",
+      // Piglin bartering and Nether ruined portals.
+      "minecraft:crying_obsidian",
+      // A budding amethyst cast from molten quartz grows these on the island
+      // (kubejs/server_scripts/act4_nether.js, living geode).
+      "minecraft:amethyst_cluster", "minecraft:amethyst_shard",
+      // A blaze caught in an empty blaze burner (Create's in-world capture).
+      "create:blaze_burner",
+      // Cataclysm Nether bosses: Ignis (burning arena) and the netherite
+      // monstrosity (soul black smith); their gear recipes are removed.
+      "cataclysm:ignitium_ingot", "cataclysm:monstrous_horn", "cataclysm:lava_power_cell",
+      // Mystical Agriculture's soulstone generates in the Nether.
+      "mysticalagriculture:soulstone"
+    ],
+    "5": [
+      // Blazing hearts drop from blazes killed by a player of an island woken by
+      // the Act 4 gate (stage "blaze", kubejs/server_scripts/act4_nether.js).
+      // They are the only blazing blood source.
+      "modpack:blazing_heart"
     ],
     "6": [
       // The End.
@@ -162,6 +180,9 @@
     "apotheosis:salvaging_table": 4, "apotheosis:gem_cutting_table": 4, "apotheosis:simple_reforging_table": 4,
     "mysticalagriculture:prosperity_shard": 4, "mysticalagriculture:infusion_altar": 4,
     "mysticalagriculture:watering_can": 4, "mysticalagriculture:prudentium_essence": 4,
+    // Act 4 Nether sources (docs/knowledge/act4-nether.md).
+    "minecraft:budding_amethyst": 4, "irons_spellbooks:cinder_essence": 4, "minecraft:polished_deepslate": 4,
+    "apotheosis:sigil_of_socketing": 4, "modpack:wakening_ember": 4,
     "ae2:inscriber": 6, "ae2:certus_quartz_crystal": 6, "ae2:silicon_press": 6, "ae2:fluix_crystal": 6, "ae2:controller": 6
   },
   "ignore_recipes": {

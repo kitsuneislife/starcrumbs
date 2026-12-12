@@ -106,6 +106,7 @@ foreach ($ch in $chapters) {
         'checkmark' { }
         'gamestage' { $parts += "stage: $(ConvertTo-SnbtString $t.stage)" }
         'dimension' { $parts += "dimension: $(ConvertTo-SnbtString $t.dimension)" }
+        'structure' { $parts += "structure: $(ConvertTo-SnbtString $t.structure)" }
         default { throw "$qk uses unsupported task type $($t.type)" }
       }
       $i++

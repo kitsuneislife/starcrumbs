@@ -1,0 +1,78 @@
+# Act 4 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Design: docs/knowledge/act4-nether.md.
+scoreboard objectives add a4 dummy
+
+# A real Nether (config/skyblockbuilder/dimensions.json5): its structures exist.
+# `locate` stores 0 or more on success and leaves the score alone on failure.
+scoreboard players set #fortress a4 -1
+execute in minecraft:the_nether store result score #fortress a4 run locate structure minecraft:fortress
+execute if score #fortress a4 matches 0.. run say TEST PASS nether fortress located
+execute unless score #fortress a4 matches 0.. run say TEST FAIL no nether fortress
+scoreboard players set #bastion a4 -1
+execute in minecraft:the_nether store result score #bastion a4 run locate structure minecraft:bastion_remnant
+execute if score #bastion a4 matches 0.. run say TEST PASS bastion located
+execute unless score #bastion a4 matches 0.. run say TEST FAIL no bastion
+scoreboard players set #arena a4 -1
+execute in minecraft:the_nether store result score #arena a4 run locate structure cataclysm:burning_arena
+execute if score #arena a4 matches 0.. run say TEST PASS burning arena (Ignis) located
+execute unless score #arena a4 matches 0.. run say TEST FAIL no burning arena
+scoreboard players set #smith a4 -1
+execute in minecraft:the_nether store result score #smith a4 run locate structure cataclysm:soul_black_smith
+execute if score #smith a4 matches 0.. run say TEST PASS soul black smith located
+execute unless score #smith a4 matches 0.. run say TEST FAIL no soul black smith
+
+# Nether ores: count them in force-loaded Nether chunks without changing them.
+# `clone ... filtered` copies only the ore into the empty space above the
+# bedrock roof and stores how many blocks it copied (clone and fill are
+# capped at 32768 blocks: one 16x128x16 chunk column per command).
+execute in minecraft:the_nether run forceload add 64 64 111 111
+scoreboard players set #ores a4 0
+execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 64 0 64 79 127 79 64 128 64 filtered tconstruct:cobalt_ore
+scoreboard players operation #ores a4 += #c a4
+execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 96 0 96 111 127 111 96 128 96 filtered tconstruct:cobalt_ore
+scoreboard players operation #ores a4 += #c a4
+execute if score #ores a4 matches 1.. run say TEST PASS cobalt ore generates in the nether
+execute unless score #ores a4 matches 1.. run say TEST FAIL no cobalt ore in 2 nether chunks
+scoreboard players set #ores a4 0
+execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 64 0 64 79 127 79 64 128 64 filtered minecraft:nether_quartz_ore
+scoreboard players operation #ores a4 += #c a4
+execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 96 0 96 111 127 111 96 128 96 filtered minecraft:nether_quartz_ore
+scoreboard players operation #ores a4 += #c a4
+execute if score #ores a4 matches 1.. run say TEST PASS nether quartz ore generates in the nether
+execute unless score #ores a4 matches 1.. run say TEST FAIL no nether quartz ore in 2 nether chunks
+scoreboard players set #ores a4 0
+execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 64 0 64 79 127 79 64 128 64 filtered mysticalagriculture:soulstone
+scoreboard players operation #ores a4 += #c a4
+execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 96 0 96 111 127 111 96 128 96 filtered mysticalagriculture:soulstone
+scoreboard players operation #ores a4 += #c a4
+execute if score #ores a4 matches 1.. run say TEST PASS soulstone generates in the nether
+execute unless score #ores a4 matches 1.. run say TEST FAIL no soulstone in 2 nether chunks
+execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
+execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
+execute in minecraft:the_nether run forceload remove 64 64 111 111
+
+# Blazing heart (kubejs/server_scripts/act4_nether.js): a blaze that dies
+# without a staged player killing it drops no heart.
+execute in minecraft:the_nether run forceload add 0 0 15 15
+execute in minecraft:the_nether run fill 2 120 2 6 124 6 minecraft:glass hollow
+execute in minecraft:the_nether run summon minecraft:blaze 4 121 4 {NoAI:1b}
+execute in minecraft:the_nether run kill @e[type=minecraft:blaze,x=4,y=121,z=4,distance=..3]
+execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=121,z=4,distance=..4,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL a blaze killed without the stage dropped a heart
+execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=121,z=4,distance=..4,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS no blazing heart without the stage
+execute in minecraft:the_nether run summon minecraft:item 4 122 4 {Item:{id:"modpack:blazing_heart",Count:1b},NoGravity:1b}
+execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS blazing heart item is registered
+execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL blazing heart item missing
+execute in minecraft:the_nether run kill @e[type=minecraft:item,x=4,y=122,z=4,distance=..1]
+execute in minecraft:the_nether run summon minecraft:item 4 122 4 {Item:{id:"modpack:wakening_ember",Count:1b},NoGravity:1b}
+execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST PASS wakening ember item is registered
+execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST FAIL wakening ember item missing
+execute in minecraft:the_nether run kill @e[type=minecraft:item,x=4,y=122,z=4,distance=..1]
+execute in minecraft:the_nether run fill 2 120 2 6 124 6 minecraft:air
+execute in minecraft:the_nether run forceload remove 0 0 15 15

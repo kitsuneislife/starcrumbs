@@ -22,8 +22,16 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **Trophy wall.** Lightning on a creeper makes it charged; a charged creeper's blast makes mobs drop their heads [vanilla]. A Bestiary tier asks for heads, which also decorate the island. Uses the same lightning rod as storm gold.
 - **Repeating summer rush.** A repeatable quest each summer ("Gold Rush, year N") with a small reward, so the storm season is an event the team waits for [FTB repeatable quests exist; unverified on 1.20.1].
 
-## Act 4/5 split (proposed)
-- **Blaze gate.** Blazes in the Nether open blazing blood in act 4, which breaks act 5. Options: remove blaze entity melting and get blazing blood from a Gateway wave or a boss; or grant a `blaze` stage at the act 4 gate and have blazes melt into something weaker before it. Decide in P5.
+## Act 4 "Nether" (built, P5)
+The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits for the blazing heart and the `blaze` stage (D-021, D-022). Details: [act4-nether.md](act4-nether.md).
+- **The Nether wakes.** A team ritual: a Wakening Ember used on a fortress blaze spawner grants `blaze` to the whole island, with lightning, a title and a ring of blazes. Rooted in a vanilla spawner and KubeJS stages. [built; ritual unverified in game]
+- **Blazing hearts.** After the ritual, the blazes you kill drop hearts that melt into blazing blood; before it, they never do. The fuel of act 5 is earned in act 4. [built; the drop without the stage is measured, the drop with it is unverified in game]
+- **The living geode.** Molten quartz poured over smooth basalt casts a budding amethyst: the island grows its own amethyst for amethyst bronze. [built; recipe in the dump, growth is vanilla]
+- **Fire in the smeltery.** Blazes melt into molten cinder essence, cast into Iron's cinder essence: the act 2 mob-melting loop now feeds fire magic. [built]
+- **Crops that feed the smeltery.** Mystical Agriculture metal essences melt into half an ingot of metal instead of crafting into ingots. [built]
+- **Diamonds from cobalt.** Cobalt ore leaves molten diamond in the smeltery; the gem cast quest reward turns the act's mining into diamonds. [Tinkers default, measured in the dump]
+- **Boss trophies.** Ignis' ignitium goes into the Wakening Ember instead of a weapon that would outclass Tinkers. [built]
+- **To consider:** Ignis re-summoned with burning ashes on its altar as a repeatable team fight [unverified]; a Bestiary tier for Cataclysm bosses.
 
 ## Hubs (proposed)
 - **Emeralds as the Market.** Witch emeralds pay for a quest-book shop (item tasks that take emeralds, give rare items or dungeon keys). It needs no coin mod and gives the witch farm a purpose. A candidate answer for P3-T6.

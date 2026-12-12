@@ -10,10 +10,15 @@ ServerEvents.recipes(event => {
   event.forEachRecipe({}, r => {
     auditRecipes[String(r.getOrCreateId())] = r.json
   })
-  // forEachRecipe walks only the recipes loaded from data packs; recipes our
-  // scripts add live in addedRecipes (this file runs last, so all are there).
+  // Recipes our scripts add are not in forEachRecipe; without their JSON the
+  // audit would lose fluid results, temperatures and heat requirements.
   event.addedRecipes.forEach(r => {
-    try { auditRecipes[String(r.getOrCreateId())] = r.json } catch (err) { console.warn(`Audit dump: ${err}`) }
+    try {
+      r.serialize()
+      auditRecipes[String(r.getOrCreateId())] = r.json
+    } catch (err) {
+      console.warn(`audit dump: no JSON for an added recipe: ${err}`)
+    }
   })
 })
 

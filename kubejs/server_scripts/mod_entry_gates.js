@@ -33,6 +33,23 @@ ServerEvents.recipes(event => {
   // ---------------------------------------------------- Gateways to Eternity
   // Act 4 for the basic gates (they all need an eye of ender or blaze rods).
   // Act 5 for the endless and fortress gates: they take manyullyn.
+  // The slime gate needed only redstone, mushrooms and an ender pearl (all
+  // act 2-3): magma cream from the Nether takes the pearl's place (P5).
+  event.remove({ id: 'gateways:basic/slime' })
+  event.custom({
+    type: 'gateways:gate_recipe',
+    group: 'gateways',
+    pattern: ['RRR', 'MAB', 'WWW'],
+    key: {
+      R: { tag: 'forge:dusts/redstone' },
+      M: { item: 'minecraft:red_mushroom' },
+      A: { item: 'minecraft:magma_cream' },
+      B: { item: 'minecraft:brown_mushroom' },
+      W: { type: 'forge:partial_nbt', item: 'minecraft:potion', nbt: { Potion: 'minecraft:water' } }
+    },
+    result: { item: 'gateways:gate_pearl' },
+    gateway: 'gateways:basic/slime'
+  }).id('modpack:gates/gateways/basic_slime')
   event.remove({ id: 'gateways:endless/blaze' })
   event.custom({
     type: 'gateways:gate_recipe',
@@ -90,6 +107,16 @@ ServerEvents.recipes(event => {
     P: '#minecraft:planks',
     G: 'apotheosis:gem_dust'
   }).id('modpack:gates/apotheosis/gem_cutting_table')
+  // Sockets in act 4 (P5): the sigil of socketing takes a ghast tear in
+  // place of dragon's breath (act 6). Its gem-fused slate needs deepslate,
+  // which a heated basin presses from cobblestone (act4_nether.js).
+  event.remove({ id: 'apotheosis:sigil_of_socketing' })
+  event.shaped(Item.of('apotheosis:sigil_of_socketing', 3), ['GTG', 'SSS', 'GAG'], {
+    T: 'minecraft:ghast_tear',
+    G: 'apotheosis:gem_dust',
+    S: 'apotheosis:gem_fused_slate',
+    A: 'minecraft:amethyst_shard'
+  }).id('modpack:gates/apotheosis/sigil_of_socketing')
 
   // --------------------------------------------------- Mystical Agriculture
   // Act 4. Prosperity shards come from an ore a void world lacks: they are
@@ -111,6 +138,30 @@ ServerEvents.recipes(event => {
     I: '#forge:ingots/iron',
     W: 'minecraft:bowl'
   }).id('modpack:gates/mysticalagriculture/watering_can')
+  // Act 4 trim (P5): crops multiply the smeltery, they do not replace it.
+  // Only the four elements and the smeltery metals keep seed recipes, and
+  // metal and quartz essence melt into half an ingot (or half a quartz)
+  // instead of crafting into ingots (8 essence made 6 ingots).
+  const keptCrops = ['air', 'earth', 'water', 'fire', 'iron', 'copper', 'gold', 'nether_quartz']
+  event.remove({ id: new RegExp('^mysticalagriculture:seed/infusion/(?!(' + keptCrops.join('|') + ')$)') })
+  const essenceMelting = {
+    iron: { result: { tag: 'forge:molten_iron', amount: 45 }, temperature: 800 },
+    copper: { result: { tag: 'forge:molten_copper', amount: 45 }, temperature: 500 },
+    gold: { result: { tag: 'forge:molten_gold', amount: 45 }, temperature: 700 },
+    nether_quartz: { result: { fluid: 'tconstruct:molten_quartz', amount: 50 }, temperature: 637 }
+  }
+  Object.keys(essenceMelting).forEach(crop => {
+    event.custom({
+      type: 'tconstruct:melting',
+      ingredient: { item: `mysticalagriculture:${crop}_essence` },
+      result: essenceMelting[crop].result,
+      temperature: essenceMelting[crop].temperature,
+      time: 40
+    }).id(`modpack:gates/mysticalagriculture/melting/${crop}_essence`)
+  })
+  ;['iron_ingot', 'copper_ingot', 'gold_ingot', 'quartz'].forEach(item => {
+    event.remove({ id: `mysticalagriculture:essence/minecraft/${item}` })
+  })
 
   // ---------------------------------------------------- Applied Energistics 2
   // Act 6. No meteorites in a void world: certus quartz, sky stone and the
@@ -136,8 +187,22 @@ ServerEvents.recipes(event => {
       .id(`modpack:gates/ae2/${press}`)
   })
 
-  // ------------------------------------------- Lootr, L_Ender's Cataclysm,
-  // Tinkers' Integrations, Tinkers With Enchants: no recipe gate. Cataclysm
-  // bosses live in Nether and End structures; its overworld spawns are off
-  // in config/cataclysm-common.toml.
+  // ---------------------------------------------------- L_Ender's Cataclysm
+  // Bosses live in Nether and End structures; overworld spawns are off in
+  // config/cataclysm-common.toml. Act 4 (P5): Nether boss loot stays a
+  // trophy or a Tinkers input, never gear that replaces Tinkers. Ignitium
+  // (Ignis) goes into the Wakening Ember (act4_nether.js); its armor,
+  // weapons and shield go. The Netherite Monstrosity no longer drops its
+  // hammer (kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json).
+  ;[
+    'cataclysm:blazing_grips', 'cataclysm:bulwark_of_the_flame', 'cataclysm:the_incinerator',
+    'cataclysm:ignitium_upgrade_smithing_template', 'cataclysm:smithing/monstrous_helm',
+    'cataclysm:weapon_infusion/the_immolator', 'cataclysm:weapon_infusion/ignitium_elytra_chestplate'
+  ].forEach(id => event.remove({ id: id }))
+  ;['helmet', 'chestplate', 'leggings', 'boots'].forEach(piece => {
+    event.remove({ id: `cataclysm:smithing/ignitium_${piece}` })
+  })
+
+  // ------------------------------------------- Lootr, Tinkers' Integrations,
+  // Tinkers With Enchants: no recipe gate.
 })

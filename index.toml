@@ -33,8 +33,12 @@ file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
 hash = "5c1b442f578e5c4fab8b4c6b89570a767e02346983b620aa36705f68fdf8ce21"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act4_nether.snbt"
+hash = "3c17b5be164e256c073c6e7dce0a0d2ed2678e7b50a523a2e4592511d9371c50"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "a00356068f330a4ee2965a866ddf305231a480d08d7b5bd2a03dd524346f16dd"
+hash = "c432f7cd6cde4658ca9e4db5e59371c5cab7b99572b2c4ea0f6f8cfe5fc91627"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -54,7 +58,7 @@ hash = "3a5f963a6897a713957f26ad2ead697890d0da9bca457479957a8924abf2df45"
 
 [[files]]
 file = "config/skyblockbuilder/dimensions.json5"
-hash = "8716148b9edf9e84803adf71bfdcdac410fe6dc4eda0f6be8dc908cb26ca3cb3"
+hash = "2ecf6369593e47fc55daf282edb461ea620e33921de5dc4eb2db1b48ea5b1b8d"
 
 [[files]]
 file = "config/skyblockbuilder/inventory.json5"
@@ -94,15 +98,19 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "c324f76558f890fe76443c75b8904c76fc6ebf1173fc841c11e0a4c5cdde25f6"
+hash = "a4a094da24fd474931f7b8be3d22345b670c36f4f88c525858e9eaf5aec20854"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "f12892c8e24506a20dece325fcbebc04013f2cc3931cb614bb53debb04d6fff3"
+hash = "316eed7c50abbcc26003fc1bc35a42275fac03410382d84340d23a55f3939624"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
+
+[[files]]
+file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
+hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json"
@@ -137,12 +145,16 @@ file = "kubejs/server_scripts/act3_slime_brass.js"
 hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
 
 [[files]]
+file = "kubejs/server_scripts/act4_nether.js"
+hash = "abd7fff73ae9b8504e2074a3ee4a2f35cf44315779e4525b8ca968d855574b60"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
-hash = "d2c512328033853202d87cd3f2b38b271fcd91dfe568a23b5bd2c7700a613ab3"
+hash = "b07a145092b207a0762c700c951443306b39352a529f9e397c2268502f5a512e"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_items.js"
@@ -151,6 +163,10 @@ hash = "6b3285479ec9115621a5a3a9fb532563c19340075aacb650d7b342f1856f10a1"
 [[files]]
 file = "kubejs/startup_scripts/act3_trades.js"
 hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
+
+[[files]]
+file = "kubejs/startup_scripts/act4_items.js"
+hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
