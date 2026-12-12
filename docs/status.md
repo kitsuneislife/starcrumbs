@@ -3,18 +3,18 @@
 # Status (2026-12-12)
 
 ## State
-- Phase 0 (foundation) done: research, workflow, decision log, repo.
-- Vision drafted from kitsuneislife's brief: co-op skyblock, one island per player, no sieves, Tinkers as the star, seasons + HUD, dungeons and mobs, magic + tech, light ([vision.md](vision.md)).
-- Three design studies written (Tinkers/Apotheosis, skyblock/exploration, seasons/economy/progression); all recommend Forge 1.20.1.
-- Development stays on primarina (D-002). Prism Launcher 12 and Temurin JRE 21 + 25 installed; Forge 1.20.1 needs Java 17, which Prism can download per instance.
-- No `pack.toml` yet: waits for D-001.
+- Phase 0 (foundation) done; vision drafted ([vision.md](vision.md)); base decided: Forge 1.20.1 (D-001).
+- Phase 1 (playable core) built: packwiz pack on Forge 47.4.29 with 15 mod files (performance baseline, Tinkers' Construct, Skyblock Builder, Serene Seasons, JEI, Jade); see [../CHANGELOG.md](../CHANGELOG.md).
+- Prism instance `modpack-dev` created; it syncs from the repo on every launch ([knowledge/workflow.md](knowledge/workflow.md)).
+- Server sync verified: 13 server-side jars install, client-only Embeddium and Entity Culling are skipped [measured]. The server start itself is not run yet: it needs kitsuneislife to accept the Minecraft EULA (`-AcceptEula`).
 
 ## Next step
-1. kitsuneislife confirms D-001 (Forge 1.20.1) and reacts to the concept draft in [vision.md](vision.md).
-2. Phase 1 plan: install packwiz, `packwiz init`, performance baseline, Tinkers + Skyblock Builder + Serene Seasons core, Prism test instance, first void-world test (island biome and seasons).
+1. Gate of phase 1: server smoke test passes and kitsuneislife launches `modpack-dev`, creates a skyblock world and checks the island, Tinkers and the season.
+2. Check the island biome and whether seasons and snow work on it (Serene Seasons in a void world) [unverified].
+3. Phase 2 plan: sieve-free resource loop (smeltery-centered ore sources), seasons HUD, first dungeon/mob mods, quests.
 
 ## Open risks
+- ImmediatelyFast left out: Modrinth has no build made for 1.20.1 Forge (only 1.20.2/1.20.4 builds that claim 1.20.1).
+- Temurin 25 JRE could not be uninstalled without elevation (winget exit 1603); it is unused.
 - Forge 1.20.1 is an older ecosystem; migration to 1.21.1 depends on official Tinkers.
-- Seasons on void islands depend on the island biome [unverified].
 - Apotheosis on Tinkers gear relies on community compat.
-- packwiz has no binary releases.
