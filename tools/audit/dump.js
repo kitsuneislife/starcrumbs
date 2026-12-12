@@ -10,6 +10,16 @@ ServerEvents.recipes(event => {
   event.forEachRecipe({}, r => {
     auditRecipes[String(r.getOrCreateId())] = r.json
   })
+  // Recipes our scripts add are not in forEachRecipe; without their JSON the
+  // audit would lose fluid results, temperatures and heat requirements.
+  event.addedRecipes.forEach(r => {
+    try {
+      r.serialize()
+      auditRecipes[String(r.getOrCreateId())] = r.json
+    } catch (err) {
+      console.warn(`audit dump: no JSON for an added recipe: ${err}`)
+    }
+  })
 })
 
 ServerEvents.loaded(event => {
