@@ -6,3 +6,4 @@
 - Check each mod's `side` and its availability for the pinned version before adding it.
 - Customize with the lowest rung that works (config → datapack → KubeJS → own mod), see `docs/knowledge/customization.md`.
 - After a change: run the server smoke test when possible, add a `CHANGELOG.md` entry, update `docs/status.md`.
+- After a recipe, loot, mod or world change: `pwsh tools/smoke-server.ps1 -Dump` then `pwsh tools/audit/audit.ps1`; an act is done only with 0 skips up to it. A real exception goes in `tools/audit/progression.jsonc` `ignore_recipes` with its reason (`docs/knowledge/progression-audit.md`).

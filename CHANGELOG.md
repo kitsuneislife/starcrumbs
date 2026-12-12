@@ -17,3 +17,6 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Act 1 resource loop without sieves: flint stonecutter (cobblestone to gravel to sand), clay from mud, smooth stone cauldron.
 - Quests: Welcome and Act I "Spark" chapters (29 quests, English and Portuguese), generated from `tools/quests` by `tools/build-quests.ps1`; FTB Filter System for tag tasks.
 - Vanilla tutorial toasts and onboarding screens are skipped on first launch.
+- Progression audit (`tools/audit`): checks every live recipe against the act map; Act 1 has no skips.
+- Fixed: a smooth stone cauldron or a flint stonecutter could be melted into iron in Act 1.
+- Every island and the spawn hub are in plains (no more mushroom-field or snowy islands).

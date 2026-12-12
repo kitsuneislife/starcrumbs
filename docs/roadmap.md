@@ -12,7 +12,7 @@ Principles for every phase: gate with recipes and config before adding a staging
 - P2-T5 Start island template and starter kit; no vanilla-skyblock chest.
 - P2-T6 Act 1 resource loop without sieves or grind: cobble generator, gravel and sand, renewable lava, clay, dirt.
 - P2-T7 Act 1 quest chapter plus the quest book's welcome and hub layout.
-- Gate: server smoke test passes; a fresh world goes from spawn to a working smeltery using only quest guidance; two players on one island share quest progress.
+- Gate: server smoke test passes; the progression audit shows no skips up to act 1; a fresh world goes from spawn to a working smeltery using only quest guidance; two players on one island share quest progress.
 
 ## P3 Act 2 "Smeltery"
 Mob melting setups, Create basics fed by the smeltery, Create crushing automating Act 1 by-hand steps, first coins and Market chapter, Bestiary hub start. Gate: a first Create machine feeds the smeltery.
