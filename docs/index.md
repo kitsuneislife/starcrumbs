@@ -14,6 +14,7 @@
 - [knowledge/progression-audit.md](knowledge/progression-audit.md): recipe audit that finds progression skips per act; findings and inputs for later acts.
 - [knowledge/act1-spark.md](knowledge/act1-spark.md): Act 1 as built: hub, island, kit, resource loop, quests, gate.
 - [knowledge/act2-smeltery.md](knowledge/act2-smeltery.md): Act 2 as built: monster metal loop, storm gold, Create entry, Nether seal, quests, gate.
+- [knowledge/act5-blaze.md](knowledge/act5-blaze.md): Act 5 as built: blazing blood loop, Tier 4 alloys, Magma Tide and Ancient Forge gateways, Botania Terra, the sealed End and its crafted portal, the Market.
 - [knowledge/mods-acts3-6.md](knowledge/mods-acts3-6.md): mods for Acts 3-6, their entry gates, quest ids, configs and risks (contract for the act agents).
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
