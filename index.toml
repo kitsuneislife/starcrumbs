@@ -93,6 +93,10 @@ file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
 
 [[files]]
+file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
+hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
+
+[[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
@@ -118,7 +122,7 @@ hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
-hash = "d2c512328033853202d87cd3f2b38b271fcd91dfe568a23b5bd2c7700a613ab3"
+hash = "76ecb7802848e97a93985ee9d2fd0cfd19a7722fc7924d940e430045f7dda976"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
