@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/server_scripts/island_teams.js"
+hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "793693a85f3c87d4e899ee0c58deabc53690bf5a70f17343f28fd5063ce8a1e1"
 metafile = true
