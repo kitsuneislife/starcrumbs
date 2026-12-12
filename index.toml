@@ -13,10 +13,6 @@ file = "config/cataclysm-common.toml"
 hash = "d8366d823dfb18549083fe934f7c902e8ad069e631e2e9f8ca1b86205b9cf3af"
 
 [[files]]
-file = "config/cucumber-tags.json"
-hash = "3e1f70ec798afff385350de2cec45bae4d6d8db610ac0bb0e417263ecf4e4c1f"
-
-[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
@@ -91,6 +87,10 @@ hash = "b147a4039643d5460d3e2e18071a27a90a1e8e1576d563cd114a5a8cd69ffc68"
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
 hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
