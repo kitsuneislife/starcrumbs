@@ -14,6 +14,7 @@
 - [knowledge/progression-audit.md](knowledge/progression-audit.md): recipe audit that finds progression skips per act; findings and inputs for later acts.
 - [knowledge/act1-spark.md](knowledge/act1-spark.md): Act 1 as built: hub, island, kit, resource loop, quests, gate.
 - [knowledge/act2-smeltery.md](knowledge/act2-smeltery.md): Act 2 as built: monster metal loop, storm gold, Create entry, Nether seal, quests, gate.
+- [knowledge/act4-nether.md](knowledge/act4-nether.md): Act 4 as built: real Nether, Tinkers T3, blazing heart split, mod integration, bosses, quests, the Nether-waking gate.
 - [knowledge/mods-acts3-6.md](knowledge/mods-acts3-6.md): mods for Acts 3-6, their entry gates, quest ids, configs and risks (contract for the act agents).
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
