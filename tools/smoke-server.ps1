@@ -37,8 +37,17 @@ $java = Join-Path $javaDir.FullName 'bin\java.exe'
 $lock = [System.Threading.Mutex]::new($false, 'Local\modpack-smoke-server')
 try { if (-not $lock.WaitOne([TimeSpan]::FromMinutes(60))) { throw 'Another smoke test held the lock for 60 minutes' } }
 catch [System.Threading.AbandonedMutexException] { }
-if ($Fresh -and (Test-Path $run)) { Remove-Item -Recurse -Force $run }
+# -Fresh keeps the packwiz jars: their GitHub download is rate-limited and
+# fails when several agents start fresh servers in one hour.
+$keep = @('packwiz-installer-bootstrap.jar', 'packwiz-installer.jar')
+$cache = Join-Path $repo 'run\cache'
+if ($Fresh -and (Test-Path $run)) {
+    New-Item -ItemType Directory -Force $cache | Out-Null
+    $keep | ForEach-Object { if (Test-Path (Join-Path $run $_)) { Copy-Item (Join-Path $run $_) $cache -Force } }
+    Remove-Item -Recurse -Force $run
+}
 New-Item -ItemType Directory -Force $run | Out-Null
+$keep | ForEach-Object { $c = Join-Path $cache $_; if ((Test-Path $c) -and -not (Test-Path (Join-Path $run $_))) { Copy-Item $c $run } }
 Push-Location $run
 try {
     # 1. Forge server (installed once per Forge version).
