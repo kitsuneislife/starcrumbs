@@ -1,10 +1,9 @@
-# Allowlist: only game content goes into the pack.
-/*
-!/mods/
-!/config/
-!/defaultconfigs/
-!/kubejs/
-!/resourcepacks/
-!/shaderpacks/
-!/options.txt
-/kubejs/probe/
+# Repo files that must not go into the pack (gitignore syntax).
+docs/
+tools/
+.github/
+*.md
+.gitattributes
+.gitignore
+.packwizignore
+kubejs/probe/
