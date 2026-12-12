@@ -157,7 +157,7 @@ foreach ($ch in $chapters) {
     "quests: [`n$($quests -join "`n")`n`t]",
     'quest_links: [ ]'
   )
-  [void]$usedItems.Add($ch.icon)
+  [void]$usedItems.Add((Get-ItemId $ch.icon))
   $snbt = "{`n`t$($chLines -join "`n`t")`n}`n"
   [IO.File]::WriteAllText((Join-Path $questDir "chapters/$ck.snbt"), $snbt.Replace("`r`n", "`n"))
 }

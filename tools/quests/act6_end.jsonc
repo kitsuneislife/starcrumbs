@@ -1,0 +1,743 @@
+// Act VI "End" (P7): the End as content, the legendary set, the ME network,
+// and the key to the Last Gate. Rows: y 0 the dragon, y 3 the outer islands,
+// y 6.5 the legend, y 10.5 the ME network, y 15 the Ruined Citadel; the gate
+// on the right. Optional quests are side paths. Design and numbers:
+// docs/knowledge/act6-end.md.
+// Entry: depends on the Act II gate for now; the orchestrator relinks it to the
+// Act V gate once Act V lands.
+{
+  "key": "act6_end",
+  "order": 6,
+  "icon": "minecraft:dragon_head",
+  "title": { "en": "Act VI · End", "pt": "Ato VI · Fim" },
+  "subtitle": { "en": "Become a legend", "pt": "Torne-se uma lenda" },
+  "quests": [
+    {
+      "key": "threshold",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:end_portal_frame",
+      "deps": ["act2_smeltery/foundry"],
+      "title": { "en": "The Last Sky", "pt": "O Último Céu" },
+      "description": {
+        "en": [
+          "You have been living on a rock in the sky. The End is the same idea, taken to its limit: pale islands in the void, and something enormous circling the tallest one.",
+          "",
+          "Step through. Bring blocks to bridge with, and a bed only if you want to learn the hard way that beds explode here."
+        ],
+        "pt": [
+          "Vocês vivem numa pedra no céu. O Fim é a mesma ideia levada ao limite: ilhas pálidas no vazio, e algo enorme circulando a mais alta delas.",
+          "",
+          "Atravessem. Levem blocos para fazer pontes, e uma cama só se quiserem descobrir do jeito difícil que camas explodem aqui."
+        ]
+      },
+      "tasks": [ { "type": "dimension", "dimension": "minecraft:the_end" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:potion{Potion:\"minecraft:long_slow_falling\"}", "count": 2 },
+        { "type": "xp_levels", "value": 3 }
+      ]
+    },
+    {
+      "key": "end_stone",
+      "x": 2, "y": 1.5,
+      "icon": "minecraft:end_stone",
+      "deps": ["threshold"],
+      "title": { "en": "Pale Stone", "pt": "Pedra Pálida" },
+      "description": {
+        "en": [
+          "End stone is the new cobblestone: the ME network is built on it (certus, sky stone and the inscriber all ask for it).",
+          "&7Tip: a Tinkers pickaxe with Haste makes short work of the main island's edges, far from the pillars.&r"
+        ],
+        "pt": [
+          "Pedra do Fim é o novo pedregulho: a rede ME é feita dela (certus, pedra celeste e o gravador pedem).",
+          "&7Dica: uma picareta do Tinkers com Pressa acaba rápido com as bordas da ilha principal, longe dos pilares.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:end_stone", "count": 64 } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "dragon",
+      "x": 4, "y": 0, "shape": "gear", "size": 1.5,
+      "icon": "minecraft:dragon_egg",
+      "deps": ["threshold"],
+      "title": { "en": "The Dragon", "pt": "O Dragão" },
+      "description": {
+        "en": [
+          "Break the crystals on the obsidian pillars first; the caged ones need a bow or a climb. Then the dragon is just very large and very angry.",
+          "",
+          "The End is shared by every island. If another team got there first, call the dragon back with four end crystals on the exit portal."
+        ],
+        "pt": [
+          "Quebrem primeiro os cristais nos pilares de obsidiana; os engaiolados pedem um arco ou uma escalada. Depois o dragão é só muito grande e muito bravo.",
+          "",
+          "O Fim é compartilhado por todas as ilhas. Se outro time chegou antes, chamem o dragão de volta com quatro cristais do Fim no portal de saída."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:ender_dragon", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "crystals",
+      "x": 4, "y": -2, "optional": true,
+      "icon": "minecraft:end_crystal",
+      "deps": ["dragon"],
+      "title": { "en": "Call It Back", "pt": "Chamem de Volta" },
+      "description": {
+        "en": [
+          "Four end crystals, one on each side of the exit portal, bring the dragon back. Every fight is another chance at scales and breath, and every team gets its own kill."
+        ],
+        "pt": [
+          "Quatro cristais do Fim, um de cada lado do portal de saída, trazem o dragão de volta. Cada luta é outra chance de escamas e bafo, e cada time tem a sua vitória."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:end_crystal", "count": 4 } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "egg",
+      "x": 2, "y": -2, "optional": true,
+      "icon": "minecraft:dragon_egg",
+      "deps": ["dragon"],
+      "title": { "en": "Only One", "pt": "Só Existe Um" },
+      "description": {
+        "en": [
+          "There is one dragon egg per world. It floats on the exit portal after the first kill, and it teleports when struck: push it off with a piston or let it drop onto a torch.",
+          "&7Whoever holds it, holds the bragging rights.&r"
+        ],
+        "pt": [
+          "Existe um ovo de dragão por mundo. Ele fica no portal de saída depois da primeira vitória e se teletransporta quando é golpeado: empurrem com um pistão ou deixem cair sobre uma tocha.",
+          "&7Quem tiver o ovo, tem o direito de se gabar.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:dragon_egg" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "scales",
+      "x": 6, "y": -1,
+      "icon": "tconstruct:dragon_scale",
+      "deps": ["dragon"],
+      "title": { "en": "Bed Bombing", "pt": "Bombardeio de Camas" },
+      "description": {
+        "en": [
+          "Explosions tear &bdragon scales&r off the dragon, and in the End every bed is a bomb. Wait for it to perch on the portal, place a bed by its head, and click it from behind cover.",
+          "",
+          "Five scales make one level of &6Dragonborn&r on Tinkers armor. Your legendary set needs a lot of them."
+        ],
+        "pt": [
+          "Explosões arrancam &bescamas de dragão&r do dragão, e no Fim toda cama é uma bomba. Esperem ele pousar no portal, ponham uma cama perto da cabeça e cliquem nela protegidos.",
+          "",
+          "Cinco escamas dão um nível de &6Dracônico&r numa armadura do Tinkers. O conjunto lendário precisa de muitas."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:dragon_scale", "count": 10 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:white_bed", "count": 3 } ]
+    },
+    {
+      "key": "breath",
+      "x": 6, "y": 1,
+      "icon": "minecraft:dragon_breath",
+      "deps": ["dragon"],
+      "title": { "en": "Bottled Fury", "pt": "Fúria Engarrafada" },
+      "description": {
+        "en": [
+          "When the dragon breathes purple fire on the portal, catch the cloud in glass bottles. Dragon's breath goes into &6Unbreakable&r, into Apotheosis sigils of socketing, and into lingering potions."
+        ],
+        "pt": [
+          "Quando o dragão cospe fogo roxo no portal, capturem a nuvem com frascos de vidro. Bafo de dragão vai no &6Inquebrável&r, nos sigilos de engaste do Apotheosis e em poções persistentes."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:dragon_breath", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 16 } ]
+    },
+    {
+      "key": "outer",
+      "x": 0, "y": 3,
+      "icon": "minecraft:chorus_fruit",
+      "deps": ["dragon"],
+      "title": { "en": "Beyond the Gateway", "pt": "Além do Portal" },
+      "description": {
+        "en": [
+          "Killing the dragon opens a small gateway at the edge of the main island. Throw an ender pearl into it to reach the outer islands, where chorus trees grow and cities stand.",
+          "&7Chorus fruit teleports you a few blocks when eaten: a panic button over the void.&r"
+        ],
+        "pt": [
+          "Matar o dragão abre um pequeno portal na borda da ilha principal. Joguem uma pérola do Ender nele para chegar às ilhas externas, onde crescem árvores de coro e ficam as cidades.",
+          "&7Fruta do coro teletransporta alguns blocos quando comida: um botão de pânico sobre o vazio.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:chorus_fruit", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 4 } ]
+    },
+    {
+      "key": "end_city",
+      "x": 2, "y": 4,
+      "icon": "minecraft:purpur_block",
+      "deps": ["outer"],
+      "title": { "en": "The Purple Towers", "pt": "As Torres Roxas" },
+      "description": {
+        "en": [
+          "End cities are purpur towers guarded by shulkers that make you float. Their chests hold enchanted gear, and some cities have a ship moored alongside.",
+          "&7Carry blocks to come down safely when the levitation wears off.&r"
+        ],
+        "pt": [
+          "Cidades do Fim são torres de púrpura guardadas por shulkers que fazem vocês flutuarem. Os baús guardam equipamento encantado, e algumas cidades têm um navio atracado ao lado.",
+          "&7Levem blocos para descer em segurança quando a levitação acabar.&r"
+        ]
+      },
+      "tasks": [ { "type": "structure", "structure": "minecraft:end_city" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:firework_rocket{Fireworks:{Flight:2b}}", "count": 16 } ]
+    },
+    {
+      "key": "shulker",
+      "x": 4, "y": 3,
+      "icon": "minecraft:shulker_shell",
+      "deps": ["end_city"],
+      "title": { "en": "Shells", "pt": "Cascos" },
+      "description": {
+        "en": [
+          "Shulkers drop their shells. They are the most wanted thing in the End: &6Unbreakable&r takes two, each level of &6Shulking&r takes three, and boxes take two.",
+          "&7Shulkers do not come back. Share the cities with the other teams.&r"
+        ],
+        "pt": [
+          "Shulkers deixam cair os cascos. É a coisa mais disputada do Fim: &6Inquebrável&r leva dois, cada nível de &6Shulking&r leva três, e caixas levam dois.",
+          "&7Shulkers não voltam. Dividam as cidades com os outros times.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:shulker_shell", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:shulker_box" } ]
+    },
+    {
+      "key": "elytra",
+      "x": 6, "y": 3,
+      "icon": "minecraft:elytra",
+      "deps": ["end_city"],
+      "title": { "en": "Wings of the Ship", "pt": "Asas do Navio" },
+      "description": {
+        "en": [
+          "The elytra hangs in an item frame at the back of an End ship. Wear it, or better: put it into a Tinkers chestplate as the &6Wings&r modifier, and your legendary armor can fly.",
+          "&7One ship, one elytra. Every player in the team will want one.&r"
+        ],
+        "pt": [
+          "O élitro fica numa moldura no fundo de um navio do Fim. Vistam, ou melhor: ponham num peitoral do Tinkers como o modificador &6Asas&r, e a armadura lendária voa.",
+          "&7Um navio, um élitro. Cada pessoa do time vai querer o seu.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:elytra" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:firework_rocket{Fireworks:{Flight:2b}}", "count": 32 } ]
+    },
+    {
+      "key": "dragon_head",
+      "x": 8, "y": 4,
+      "icon": "minecraft:dragon_head",
+      "deps": ["elytra"],
+      "title": { "en": "The Figurehead", "pt": "A Carranca" },
+      "description": {
+        "en": [
+          "The bow of every End ship carries a dragon head. Keep one: it is part of the key to the Last Gate."
+        ],
+        "pt": [
+          "A proa de todo navio do Fim leva uma cabeça de dragão. Guardem uma: ela faz parte da chave do Último Portal."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:dragon_head" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "ender_slime",
+      "x": 2, "y": 2, "shape": "circle",
+      "icon": "tconstruct:ender_slime_ball",
+      "deps": ["outer"],
+      "title": { "en": "Ender Slime", "pt": "Slime do Ender" },
+      "description": {
+        "en": [
+          "Purple slime islands float among the outer islands, the last of the slime worlds you met in Act III. Their slimes give &bender slime&r, the material of the &6Warping&r modifier and of slingshots that blink you forward."
+        ],
+        "pt": [
+          "Ilhas de slime roxas flutuam entre as ilhas externas, a última dos mundos de slime que vocês conheceram no Ato III. Os slimes de lá dão &bslime do Ender&r, material do modificador &6Dobra&r e de estilingues que teleportam para a frente."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:ender_slime_ball", "count": 16 } ],
+      "rewards": [ { "type": "xp", "value": 80 } ]
+    },
+    {
+      "key": "ender_geode",
+      "x": 0, "y": 1.5, "optional": true,
+      "icon": "tconstruct:ender_slime_crystal",
+      "deps": ["ender_slime"],
+      "title": { "en": "Ender Geode", "pt": "Geodo do Ender" },
+      "description": {
+        "en": [
+          "Ender slime islands hide geodes. Their crystals grow back on budding blocks, so mine around them, never through them."
+        ],
+        "pt": [
+          "Ilhas de slime do Ender escondem geodos. Os cristais voltam a crescer nos blocos brotantes, então minerem em volta, nunca através deles."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:ender_slime_crystal", "count": 4 } ],
+      "rewards": [ { "type": "xp", "value": 60 } ]
+    },
+    {
+      "key": "forge",
+      "x": 0, "y": 6.5, "shape": "hexagon", "size": 1.5,
+      "icon": "tconstruct:tinker_station",
+      "deps": ["scales", "shulker"],
+      "title": { "en": "The Legendary Forge", "pt": "A Forja Lendária" },
+      "description": {
+        "en": [
+          "Everything you gathered here has one purpose: to make each of you a legend.",
+          "",
+          "&6A legendary tool&r is any Tinkers tool with &6Unbreakable&r.",
+          "&6A legendary armor&r is a full Tinkers set: &6Wings&r on the chestplate, and &6Dragonborn&r or &6Shulking&r on every piece.",
+          "",
+          "The world notices the moment you hold one or wear the other. Forge both and you are &dcrowned&r; the Last Gate opens only for a team of crowned legends."
+        ],
+        "pt": [
+          "Tudo o que vocês juntaram aqui serve para uma coisa: fazer de cada um uma lenda.",
+          "",
+          "&6Uma ferramenta lendária&r é qualquer ferramenta do Tinkers com &6Inquebrável&r.",
+          "&6Uma armadura lendária&r é um conjunto completo do Tinkers: &6Asas&r no peitoral, e &6Dracônico&r ou &6Shulking&r em todas as peças.",
+          "",
+          "O mundo percebe o momento em que vocês seguram uma ou vestem a outra. Forjem as duas e vocês são &dcoroados&r; o Último Portal só se abre para um time de lendas coroadas."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "legend_tool",
+      "x": 2, "y": 5.5,
+      "icon": "tconstruct:cleaver",
+      "deps": ["forge", "breath"],
+      "title": { "en": "Never Breaks", "pt": "Nunca Quebra" },
+      "description": {
+        "en": [
+          "&6Unbreakable&r: two shulker shells, a dragon's breath and two netherite ingots, on any tool with durability. It takes an ability slot, so plan the tool around it.",
+          "",
+          "Hold the finished tool to be recognised."
+        ],
+        "pt": [
+          "&6Inquebrável&r: dois cascos de shulker, um bafo de dragão e dois lingotes de netherite, em qualquer ferramenta com durabilidade. Ocupa um espaço de habilidade, então planejem a ferramenta em volta dele.",
+          "",
+          "Segurem a ferramenta pronta para ser reconhecidos."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "legend_tool" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "legend_armor",
+      "x": 2, "y": 7.5,
+      "icon": "tconstruct:plate_chestplate",
+      "deps": ["forge", "elytra"],
+      "title": { "en": "Armor of the End", "pt": "Armadura do Fim" },
+      "description": {
+        "en": [
+          "Four Tinkers armor pieces. &6Wings&r (an elytra) on the chestplate. On every piece, &6Dragonborn&r (five dragon scales a level) or &6Shulking&r (three shulker shells a level).",
+          "",
+          "Put the set on to be recognised."
+        ],
+        "pt": [
+          "Quatro peças de armadura do Tinkers. &6Asas&r (um élitro) no peitoral. Em todas as peças, &6Dracônico&r (cinco escamas de dragão por nível) ou &6Shulking&r (três cascos de shulker por nível).",
+          "",
+          "Vistam o conjunto para serem reconhecidos."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "legend_armor" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "crowned",
+      "x": 4, "y": 6.5, "shape": "gear", "size": 1.75,
+      "icon": "minecraft:totem_of_undying",
+      "deps": ["legend_tool", "legend_armor"],
+      "title": { "en": "Crowned a Legend", "pt": "Coroado uma Lenda" },
+      "subtitle": { "en": "Personal goal", "pt": "Meta pessoal" },
+      "description": {
+        "en": [
+          "A legendary tool in hand and a legendary set on your back. The chronicle of your island records the day.",
+          "&7Every player crowns themselves. The finale waits for all of you.&r"
+        ],
+        "pt": [
+          "Uma ferramenta lendária na mão e um conjunto lendário no corpo. A crônica da sua ilha registra o dia.",
+          "&7Cada pessoa se coroa sozinha. O final espera todos vocês.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "legend" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "mythic",
+      "x": 6, "y": 5.5, "optional": true,
+      "icon": "apotheosis:mythic_material",
+      "deps": ["legend_tool"],
+      "title": { "en": "Mythic Polish", "pt": "Polimento Mítico" },
+      "description": {
+        "en": [
+          "Apotheosis can reforge Tinkers gear to a higher rarity. A &dmythic&r or ancient affix on a Tinkers tool or armor piece is the last polish of a legend: pure pride, never required."
+        ],
+        "pt": [
+          "O Apotheosis reforja equipamento do Tinkers para uma raridade maior. Um afixo &dmítico&r ou ancestral numa ferramenta ou armadura do Tinkers é o último polimento de uma lenda: puro orgulho, nunca obrigatório."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "legend_mythic" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "socketed",
+      "x": 6, "y": 7.5, "optional": true,
+      "icon": "apotheosis:sigil_of_socketing",
+      "deps": ["legend_tool", "breath"],
+      "title": { "en": "A Gem in the Hilt", "pt": "Uma Gema no Cabo" },
+      "description": {
+        "en": [
+          "A sigil of socketing (it takes dragon's breath) opens a socket in a Tinkers tool. Set a gem in it to finish the piece."
+        ],
+        "pt": [
+          "Um sigilo de engaste (leva bafo de dragão) abre um encaixe numa ferramenta do Tinkers. Ponham uma gema nele para terminar a peça."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "legend_socketed" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "certus",
+      "x": 0, "y": 10.5,
+      "icon": "ae2:certus_quartz_crystal",
+      "deps": ["end_stone"],
+      "title": { "en": "Quartz of the End", "pt": "Quartzo do Fim" },
+      "description": {
+        "en": [
+          "Act VI ends the chores for good. Applied Energistics turns items into energy and back, and it all starts here: nether quartz and end stone make &bcertus quartz&r."
+        ],
+        "pt": [
+          "O Ato VI acaba com as tarefas repetitivas de vez. O Applied Energistics transforma itens em energia e de volta, e tudo começa aqui: quartzo do Nether e pedra do Fim fazem &bquartzo certus&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2:certus_quartz_crystal", "count": 16 } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "inscriber",
+      "x": 2, "y": 10.5,
+      "icon": "ae2:inscriber",
+      "deps": ["certus"],
+      "title": { "en": "The Inscriber", "pt": "O Gravador" },
+      "description": {
+        "en": [
+          "The inscriber prints circuits. There are no meteorites in the sky, so its four presses are made here: an iron block, a shulker shell and the material the press will print."
+        ],
+        "pt": [
+          "O gravador imprime circuitos. Não há meteoritos no céu, então as quatro prensas são feitas aqui: um bloco de ferro, um casco de shulker e o material que a prensa vai imprimir."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2:inscriber" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "presses",
+      "x": 4, "y": 9.5,
+      "icon": "ae2:logic_processor_press",
+      "deps": ["inscriber", "shulker"],
+      "title": { "en": "Four Presses", "pt": "Quatro Prensas" },
+      "description": {
+        "en": [
+          "Silicon, logic, calculation and engineering. Four shulker shells you will never regret."
+        ],
+        "pt": [
+          "Silício, lógica, cálculo e engenharia. Quatro cascos de shulker dos quais vocês nunca vão se arrepender."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "ae2:silicon_press" },
+        { "type": "item", "item": "ae2:logic_processor_press" },
+        { "type": "item", "item": "ae2:calculation_processor_press" },
+        { "type": "item", "item": "ae2:engineering_processor_press" }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "power",
+      "x": 4, "y": 11.5,
+      "icon": "ae2:vibration_chamber",
+      "deps": ["inscriber"],
+      "title": { "en": "Spark of the Network", "pt": "Faísca da Rede" },
+      "description": {
+        "en": [
+          "A network needs energy. A &bvibration chamber&r burns fuel into it; a &bcharger&r and its crank turn certus into charged certus for fluix.",
+          "&7Your Create kinetics and blaze fuel from earlier acts keep it fed.&r"
+        ],
+        "pt": [
+          "Uma rede precisa de energia. Uma &bcâmara de vibração&r queima combustível para isso; um &bcarregador&r com a manivela transforma certus em certus carregado para o fluix.",
+          "&7A cinética da Create e o combustível de blaze dos atos anteriores mantêm tudo abastecido.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "ae2:vibration_chamber" },
+        { "type": "item", "item": "ae2:charger" }
+      ],
+      "rewards": [ { "type": "item", "item": "minecraft:coal_block", "count": 8 } ]
+    },
+    {
+      "key": "fluix",
+      "x": 6, "y": 11.5,
+      "icon": "ae2:fluix_crystal",
+      "deps": ["power"],
+      "title": { "en": "Fluix", "pt": "Fluix" },
+      "description": {
+        "en": [
+          "Charged certus, redstone and nether quartz, dropped together into water, become fluix. Fluix is the copper wire of the network."
+        ],
+        "pt": [
+          "Certus carregado, redstone e quartzo do Nether, jogados juntos na água, viram fluix. Fluix é o fio de cobre da rede."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2:fluix_crystal", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "ae2:fluix_glass_cable", "count": 16 } ]
+    },
+    {
+      "key": "processors",
+      "x": 6, "y": 9.5,
+      "icon": "ae2:engineering_processor",
+      "deps": ["presses"],
+      "title": { "en": "Thinking Stone", "pt": "Pedra que Pensa" },
+      "description": {
+        "en": [
+          "Print each circuit, print the silicon, and press them together with redstone. Every AE2 machine is built around these three processors."
+        ],
+        "pt": [
+          "Imprimam cada circuito, imprimam o silício e prensem os dois com redstone. Toda máquina do AE2 é feita em volta destes três processadores."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "ae2:logic_processor", "count": 4 },
+        { "type": "item", "item": "ae2:calculation_processor", "count": 4 },
+        { "type": "item", "item": "ae2:engineering_processor", "count": 4 }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "network",
+      "x": 8, "y": 10.5, "shape": "hexagon", "size": 1.25,
+      "icon": "ae2:controller",
+      "deps": ["processors", "fluix"],
+      "title": { "en": "The Network Wakes", "pt": "A Rede Acorda" },
+      "description": {
+        "en": [
+          "A controller, a drive, a storage cell and a terminal: every chest on the island becomes one searchable inventory.",
+          "&7Tip: one controller per island. Run cables to the smeltery, the farms and the Create lines.&r"
+        ],
+        "pt": [
+          "Um controlador, um gabinete, uma célula de armazenamento e um terminal: todos os baús da ilha viram um inventário só, com busca.",
+          "&7Dica: um controlador por ilha. Passem cabos até a fundição, as fazendas e as linhas da Create.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "ae2:controller" },
+        { "type": "item", "item": "ae2:drive" },
+        { "type": "item", "item": "ae2:item_storage_cell_1k" },
+        { "type": "item", "item": "ae2:terminal" }
+      ],
+      "rewards": [ { "type": "item", "item": "ae2:fluix_glass_cable", "count": 32 } ]
+    },
+    {
+      "key": "autocrafting",
+      "x": 10, "y": 10.5,
+      "icon": "ae2:molecular_assembler",
+      "deps": ["network"],
+      "title": { "en": "Ask and It Is Made", "pt": "Peça e Será Feito" },
+      "description": {
+        "en": [
+          "A molecular assembler next to a pattern provider crafts whatever you encode in a pattern. A crafting CPU (crafting units) plans the steps.",
+          "Ask the terminal for 64 of something, and walk away."
+        ],
+        "pt": [
+          "Um montador molecular ao lado de um provedor de padrões fabrica o que vocês gravarem num padrão. Uma CPU de fabricação (unidades de fabricação) planeja os passos.",
+          "Peçam 64 de alguma coisa ao terminal e vão embora."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "ae2:molecular_assembler" },
+        { "type": "item", "item": "ae2:pattern_provider" },
+        { "type": "item", "item": "ae2:crafting_unit" },
+        { "type": "item", "item": "ae2:pattern_encoding_terminal" }
+      ],
+      "rewards": [ { "type": "item", "item": "ae2:blank_pattern", "count": 16 } ]
+    },
+    {
+      "key": "molecular_smeltery",
+      "x": 12, "y": 10.5,
+      "icon": "tconstruct:seared_chute",
+      "deps": ["autocrafting"],
+      "title": { "en": "The Molecular Smeltery", "pt": "A Fundição Molecular" },
+      "description": {
+        "en": [
+          "The heart of the island has been the smeltery since Act II. Now the network can feed it.",
+          "Put a pattern provider against a &bseared chute&r, encode a processing pattern (ingredients in, cast result out), and bring the result back with an import bus on the casting table or basin.",
+          "",
+          "Check this off when the terminal can order molten metal turned into something, with nobody at the faucet."
+        ],
+        "pt": [
+          "O coração da ilha é a fundição desde o Ato II. Agora a rede pode alimentá-la.",
+          "Encostem um provedor de padrões numa &bcalha queimada&r, gravem um padrão de processamento (ingredientes entram, resultado fundido sai) e tragam o resultado de volta com um barramento de importação na mesa ou bacia de fundição.",
+          "",
+          "Marquem quando o terminal conseguir pedir metal derretido transformado em alguma coisa, sem ninguém na torneira."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "island_runs",
+      "x": 14, "y": 10.5, "shape": "gear", "size": 2,
+      "icon": "ae2:controller",
+      "deps": ["molecular_smeltery"],
+      "title": { "en": "The Island Runs Itself", "pt": "A Ilha Anda Sozinha" },
+      "subtitle": { "en": "Team goal", "pt": "Meta do time" },
+      "description": {
+        "en": [
+          "Look at what you built. Monsters fall into a smeltery, Create carries the metal, the Nether and the End feed the forge, and the network orders it all.",
+          "",
+          "Check this off together when your island would keep working if every one of you went away for a week.",
+          "&7Now go and become legends. The island will be fine.&r"
+        ],
+        "pt": [
+          "Olhem o que vocês construíram. Monstros caem numa fundição, a Create carrega o metal, o Nether e o Fim alimentam a forja, e a rede comanda tudo.",
+          "",
+          "Marquem juntos quando a ilha continuar funcionando mesmo se todos vocês sumissem por uma semana.",
+          "&7Agora vão se tornar lendas. A ilha vai ficar bem.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "wireless",
+      "x": 10, "y": 12.5, "optional": true,
+      "icon": "ae2:wireless_terminal",
+      "deps": ["autocrafting"],
+      "title": { "en": "The Island in Your Pocket", "pt": "A Ilha no Bolso" },
+      "description": {
+        "en": [
+          "A wireless access point and a wireless terminal reach the network from anywhere nearby: ask for torches while you build at the edge of the island."
+        ],
+        "pt": [
+          "Um ponto de acesso sem fio e um terminal sem fio alcançam a rede de qualquer lugar próximo: peçam tochas enquanto constroem na borda da ilha."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2:wireless_terminal" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "spatial",
+      "x": 12, "y": 12.5, "optional": true,
+      "icon": "ae2:spatial_io_port",
+      "deps": ["autocrafting"],
+      "title": { "en": "A Room in a Cell", "pt": "Uma Sala numa Célula" },
+      "description": {
+        "en": [
+          "Spatial IO stores a whole cube of the world in a storage cell. Move a finished build, or keep a souvenir of the first rock you woke up on."
+        ],
+        "pt": [
+          "O IO espacial guarda um cubo inteiro do mundo numa célula. Mudem uma construção pronta de lugar, ou guardem uma lembrança da primeira pedra onde vocês acordaram."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2:spatial_io_port" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "citadel",
+      "x": 2, "y": 14.5,
+      "icon": "minecraft:purpur_pillar",
+      "deps": ["end_city"],
+      "title": { "en": "The Ruined Citadel", "pt": "A Cidadela em Ruínas" },
+      "description": {
+        "en": [
+          "Far out among the outer islands stands a broken fortress of purpur and obsidian. Something old sleeps in its heart, and ender golems walk its halls."
+        ],
+        "pt": [
+          "Longe, entre as ilhas externas, há uma fortaleza quebrada de púrpura e obsidiana. Algo antigo dorme no coração dela, e golens do Ender andam pelos salões."
+        ]
+      },
+      "tasks": [ { "type": "structure", "structure": "cataclysm:ruined_citadel" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "void_core",
+      "x": 4, "y": 15.5,
+      "icon": "cataclysm:void_core",
+      "deps": ["citadel"],
+      "title": { "en": "Hearts of the Golems", "pt": "Corações dos Golens" },
+      "description": {
+        "en": [
+          "Ender golems carry &bvoid cores&r. Two of them belong in the key to the Last Gate.",
+          "&7They hit hard and slow. Dodge, then strike.&r"
+        ],
+        "pt": [
+          "Golens do Ender carregam &bnúcleos do vazio&r. Dois deles fazem parte da chave do Último Portal.",
+          "&7Eles batem forte e devagar. Desviem e depois ataquem.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "cataclysm:void_core", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "void_eye",
+      "x": 4, "y": 13.5,
+      "icon": "cataclysm:void_eye",
+      "deps": ["citadel"],
+      "title": { "en": "The Void Eye", "pt": "O Olho do Vazio" },
+      "description": {
+        "en": [
+          "Purpur, end stone bricks, a shulker shell and an eye of ender make a &bvoid eye&r. It wakes what sleeps in the Citadel."
+        ],
+        "pt": [
+          "Púrpura, tijolos de pedra do Fim, um casco de shulker e um olho do Ender fazem um &bolho do vazio&r. Ele acorda o que dorme na Cidadela."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "cataclysm:void_eye" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "guardian",
+      "x": 6, "y": 14.5, "shape": "gear", "size": 1.5,
+      "icon": "cataclysm:gauntlet_of_guard",
+      "deps": ["void_eye", "legend_armor"],
+      "title": { "en": "The Ender Guardian", "pt": "O Guardião do Ender" },
+      "description": {
+        "en": [
+          "Wake it with the void eye, and fight it together. It drops the &6Gauntlet of Guard&r.",
+          "&7A fine weapon, but its place is in the key to the Last Gate, not in your hand. Tinkers is still your forge.&r"
+        ],
+        "pt": [
+          "Acordem-no com o olho do vazio e lutem juntos. Ele deixa cair a &6Manopla da Guarda&r.",
+          "&7Uma boa arma, mas o lugar dela é na chave do Último Portal, não na sua mão. O Tinkers continua sendo a forja de vocês.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "cataclysm:gauntlet_of_guard" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "last_gate",
+      "x": 16.5, "y": 6.5, "shape": "gear", "size": 2,
+      "icon": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}",
+      "deps": ["crowned", "island_runs", "guardian", "void_core", "dragon_head"],
+      "title": { "en": "The Key of Six Acts", "pt": "A Chave dos Seis Atos" },
+      "subtitle": { "en": "Team goal · ends Act VI", "pt": "Meta do time · fecha o Ato VI" },
+      "description": {
+        "en": [
+          "One piece of every act: a campfire for the Spark, a gold block for the storm, slimesteel, cobalt and manyullyn for the slime, the Nether and the foundry, around the Gauntlet of Guard, two void cores and the dragon's head.",
+          "",
+          "Craft the &5Last Gate&r pearl. Then turn to the &6Finale&r chapter."
+        ],
+        "pt": [
+          "Uma peça de cada ato: uma fogueira pela Faísca, um bloco de ouro pela tempestade, aço-slime, cobalto e manyullyn pelo slime, pelo Nether e pela fundição de liga, em volta da Manopla da Guarda, de dois núcleos do vazio e da cabeça do dragão.",
+          "",
+          "Fabriquem a pérola do &5Último Portal&r. Depois sigam para o capítulo &6Final&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}", "match_nbt": true } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+	id: "2CACD43235A2ABE6"
+	filename: "act6_end"
+	group: ""
+	order_index: 6
+	icon: "minecraft:dragon_head"
+	title: "{modpack.chapter.act6_end.title}"
+	subtitle: ["{modpack.chapter.act6_end.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "68E0D7A08138BF23"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecraft:end_portal_frame"
+			title: "{modpack.quest.act6_end.threshold.title}"
+			description: ["{modpack.quest.act6_end.threshold.desc0}", "", "{modpack.quest.act6_end.threshold.desc2}"]
+			dependencies: ["32194F3023C25E9A"]
+			tasks: [{ id: "7A52DD637E23ADEE", type: "dimension", dimension: "minecraft:the_end" }]
+			rewards: [{ id: "7CA892507C1335F1", type: "item", item: { Count: 1b, id: "minecraft:potion", tag: {Potion:"minecraft:long_slow_falling"} }, count: 2 }, { id: "6234136D7898ADAF", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "58964289132BE44A"
+			x: 2.0d
+			y: 1.5d
+			icon: "minecraft:end_stone"
+			title: "{modpack.quest.act6_end.end_stone.title}"
+			description: ["{modpack.quest.act6_end.end_stone.desc0}", "{modpack.quest.act6_end.end_stone.desc1}"]
+			dependencies: ["68E0D7A08138BF23"]
+			tasks: [{ id: "1C2E4D87524CB873", type: "item", item: "minecraft:end_stone", count: 64L }]
+			rewards: [{ id: "35624120AF093582", type: "xp", xp: 50 }]
+		}
+		{
+			id: "188D02F5A61C3003"
+			x: 4.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			icon: "minecraft:dragon_egg"
+			title: "{modpack.quest.act6_end.dragon.title}"
+			description: ["{modpack.quest.act6_end.dragon.desc0}", "", "{modpack.quest.act6_end.dragon.desc2}"]
+			dependencies: ["68E0D7A08138BF23"]
+			tasks: [{ id: "223B5CA7F3122C1B", type: "kill", entity: "minecraft:ender_dragon", value: 1L }]
+			rewards: [{ id: "4FF4B0091587E5C5", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "65C7CA9A416FD26B"
+			x: 4.0d
+			y: -2.0d
+			icon: "minecraft:end_crystal"
+			title: "{modpack.quest.act6_end.crystals.title}"
+			description: ["{modpack.quest.act6_end.crystals.desc0}"]
+			dependencies: ["188D02F5A61C3003"]
+			optional: true
+			tasks: [{ id: "14E0CFFD904309C1", type: "item", item: "minecraft:end_crystal", count: 4L }]
+			rewards: [{ id: "35552C0162855D17", type: "xp", xp: 100 }]
+		}
+		{
+			id: "353BF4A5C96646F7"
+			x: 2.0d
+			y: -2.0d
+			icon: "minecraft:dragon_egg"
+			title: "{modpack.quest.act6_end.egg.title}"
+			description: ["{modpack.quest.act6_end.egg.desc0}", "{modpack.quest.act6_end.egg.desc1}"]
+			dependencies: ["188D02F5A61C3003"]
+			optional: true
+			tasks: [{ id: "794D755EEDC7C9F2", type: "item", item: "minecraft:dragon_egg", count: 1L }]
+			rewards: [{ id: "50EC18247E4E4A50", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "489DF7A3B47EEC91"
+			x: 6.0d
+			y: -1.0d
+			icon: "tconstruct:dragon_scale"
+			title: "{modpack.quest.act6_end.scales.title}"
+			description: ["{modpack.quest.act6_end.scales.desc0}", "", "{modpack.quest.act6_end.scales.desc2}"]
+			dependencies: ["188D02F5A61C3003"]
+			tasks: [{ id: "09BC086C67EACA55", type: "item", item: "tconstruct:dragon_scale", count: 10L }]
+			rewards: [{ id: "0029FA677F393817", type: "item", item: "minecraft:white_bed", count: 3 }]
+		}
+		{
+			id: "234140F154E731B9"
+			x: 6.0d
+			y: 1.0d
+			icon: "minecraft:dragon_breath"
+			title: "{modpack.quest.act6_end.breath.title}"
+			description: ["{modpack.quest.act6_end.breath.desc0}"]
+			dependencies: ["188D02F5A61C3003"]
+			tasks: [{ id: "22D498BF37F59699", type: "item", item: "minecraft:dragon_breath", count: 8L }]
+			rewards: [{ id: "0A4BE871B752E88C", type: "item", item: "minecraft:glass_bottle", count: 16 }]
+		}
+		{
+			id: "23B48D5E657A15C3"
+			x: 0.0d
+			y: 3.0d
+			icon: "minecraft:chorus_fruit"
+			title: "{modpack.quest.act6_end.outer.title}"
+			description: ["{modpack.quest.act6_end.outer.desc0}", "{modpack.quest.act6_end.outer.desc1}"]
+			dependencies: ["188D02F5A61C3003"]
+			tasks: [{ id: "0FFC0800000ACA31", type: "item", item: "minecraft:chorus_fruit", count: 16L }]
+			rewards: [{ id: "6DC12894B0CFCFF2", type: "item", item: "minecraft:ender_pearl", count: 4 }]
+		}
+		{
+			id: "47BDAD83BC602B13"
+			x: 2.0d
+			y: 4.0d
+			icon: "minecraft:purpur_block"
+			title: "{modpack.quest.act6_end.end_city.title}"
+			description: ["{modpack.quest.act6_end.end_city.desc0}", "{modpack.quest.act6_end.end_city.desc1}"]
+			dependencies: ["23B48D5E657A15C3"]
+			tasks: [{ id: "1632E79ECA497D02", type: "structure", structure: "minecraft:end_city" }]
+			rewards: [{ id: "40B2760E2ACBF1DF", type: "item", item: { Count: 1b, id: "minecraft:firework_rocket", tag: {Fireworks:{Flight:2b}} }, count: 16 }]
+		}
+		{
+			id: "0297F537A3D4DD70"
+			x: 4.0d
+			y: 3.0d
+			icon: "minecraft:shulker_shell"
+			title: "{modpack.quest.act6_end.shulker.title}"
+			description: ["{modpack.quest.act6_end.shulker.desc0}", "{modpack.quest.act6_end.shulker.desc1}"]
+			dependencies: ["47BDAD83BC602B13"]
+			tasks: [{ id: "3E60A22C2D336F2A", type: "item", item: "minecraft:shulker_shell", count: 8L }]
+			rewards: [{ id: "2C619CA8A117E7B8", type: "item", item: "minecraft:shulker_box", count: 1 }]
+		}
+		{
+			id: "26CACB38330AB1A2"
+			x: 6.0d
+			y: 3.0d
+			icon: "minecraft:elytra"
+			title: "{modpack.quest.act6_end.elytra.title}"
+			description: ["{modpack.quest.act6_end.elytra.desc0}", "{modpack.quest.act6_end.elytra.desc1}"]
+			dependencies: ["47BDAD83BC602B13"]
+			tasks: [{ id: "53BFE16961F4AC62", type: "item", item: "minecraft:elytra", count: 1L }]
+			rewards: [{ id: "6596C6DE90BB8DB7", type: "item", item: { Count: 1b, id: "minecraft:firework_rocket", tag: {Fireworks:{Flight:2b}} }, count: 32 }]
+		}
+		{
+			id: "3708EE6673453F5B"
+			x: 8.0d
+			y: 4.0d
+			icon: "minecraft:dragon_head"
+			title: "{modpack.quest.act6_end.dragon_head.title}"
+			description: ["{modpack.quest.act6_end.dragon_head.desc0}"]
+			dependencies: ["26CACB38330AB1A2"]
+			tasks: [{ id: "21AB1DEEFE1B5715", type: "item", item: "minecraft:dragon_head", count: 1L }]
+			rewards: [{ id: "2CE259A97CA6929C", type: "xp", xp: 100 }]
+		}
+		{
+			id: "44EE96DB15786CAA"
+			x: 2.0d
+			y: 2.0d
+			shape: "circle"
+			icon: "tconstruct:ender_slime_ball"
+			title: "{modpack.quest.act6_end.ender_slime.title}"
+			description: ["{modpack.quest.act6_end.ender_slime.desc0}"]
+			dependencies: ["23B48D5E657A15C3"]
+			tasks: [{ id: "45B4EEE02F6BCD1C", type: "item", item: "tconstruct:ender_slime_ball", count: 16L }]
+			rewards: [{ id: "0EF8A740CB8FD432", type: "xp", xp: 80 }]
+		}
+		{
+			id: "49CF2EA1FC620F8F"
+			x: 0.0d
+			y: 1.5d
+			icon: "tconstruct:ender_slime_crystal"
+			title: "{modpack.quest.act6_end.ender_geode.title}"
+			description: ["{modpack.quest.act6_end.ender_geode.desc0}"]
+			dependencies: ["44EE96DB15786CAA"]
+			optional: true
+			tasks: [{ id: "180000896C57A8BC", type: "item", item: "tconstruct:ender_slime_crystal", count: 4L }]
+			rewards: [{ id: "7A0EC9949FDB0D42", type: "xp", xp: 60 }]
+		}
+		{
+			id: "06C31AB78820684F"
+			x: 0.0d
+			y: 6.5d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "tconstruct:tinker_station"
+			title: "{modpack.quest.act6_end.forge.title}"
+			description: ["{modpack.quest.act6_end.forge.desc0}", "", "{modpack.quest.act6_end.forge.desc2}", "{modpack.quest.act6_end.forge.desc3}", "", "{modpack.quest.act6_end.forge.desc5}"]
+			dependencies: ["489DF7A3B47EEC91", "0297F537A3D4DD70"]
+			tasks: [{ id: "0A685BC562896A25", type: "checkmark" }]
+			rewards: [{ id: "2798235AFC99DCBD", type: "xp", xp: 50 }]
+		}
+		{
+			id: "2252562BABA6877E"
+			x: 2.0d
+			y: 5.5d
+			icon: "tconstruct:cleaver"
+			title: "{modpack.quest.act6_end.legend_tool.title}"
+			description: ["{modpack.quest.act6_end.legend_tool.desc0}", "", "{modpack.quest.act6_end.legend_tool.desc2}"]
+			dependencies: ["06C31AB78820684F", "234140F154E731B9"]
+			tasks: [{ id: "28391D362079E5E0", type: "gamestage", stage: "legend_tool" }]
+			rewards: [{ id: "51310B5F857B247D", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "5D56B52F191B0F0D"
+			x: 2.0d
+			y: 7.5d
+			icon: "tconstruct:plate_chestplate"
+			title: "{modpack.quest.act6_end.legend_armor.title}"
+			description: ["{modpack.quest.act6_end.legend_armor.desc0}", "", "{modpack.quest.act6_end.legend_armor.desc2}"]
+			dependencies: ["06C31AB78820684F", "26CACB38330AB1A2"]
+			tasks: [{ id: "6AE5BCB05BD4AA84", type: "gamestage", stage: "legend_armor" }]
+			rewards: [{ id: "48B824485C9F818A", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "3C431F7C913E7083"
+			x: 4.0d
+			y: 6.5d
+			shape: "gear"
+			size: 1.75d
+			icon: "minecraft:totem_of_undying"
+			title: "{modpack.quest.act6_end.crowned.title}"
+			subtitle: "{modpack.quest.act6_end.crowned.subtitle}"
+			description: ["{modpack.quest.act6_end.crowned.desc0}", "{modpack.quest.act6_end.crowned.desc1}"]
+			dependencies: ["2252562BABA6877E", "5D56B52F191B0F0D"]
+			tasks: [{ id: "7673B9B8EBBC498E", type: "gamestage", stage: "legend" }]
+			rewards: [{ id: "3A303AF68FC175B6", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "1B81AFDEA5BB87C1"
+			x: 6.0d
+			y: 5.5d
+			icon: "apotheosis:mythic_material"
+			title: "{modpack.quest.act6_end.mythic.title}"
+			description: ["{modpack.quest.act6_end.mythic.desc0}"]
+			dependencies: ["2252562BABA6877E"]
+			optional: true
+			tasks: [{ id: "037C7DE61FAC085D", type: "gamestage", stage: "legend_mythic" }]
+			rewards: [{ id: "309A459326779EBB", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "1683109BB844D214"
+			x: 6.0d
+			y: 7.5d
+			icon: "apotheosis:sigil_of_socketing"
+			title: "{modpack.quest.act6_end.socketed.title}"
+			description: ["{modpack.quest.act6_end.socketed.desc0}"]
+			dependencies: ["2252562BABA6877E", "234140F154E731B9"]
+			optional: true
+			tasks: [{ id: "1F86B09044442D33", type: "gamestage", stage: "legend_socketed" }]
+			rewards: [{ id: "427BE41342309D02", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "22379B403961CFB7"
+			x: 0.0d
+			y: 10.5d
+			icon: "ae2:certus_quartz_crystal"
+			title: "{modpack.quest.act6_end.certus.title}"
+			description: ["{modpack.quest.act6_end.certus.desc0}"]
+			dependencies: ["58964289132BE44A"]
+			tasks: [{ id: "03299991B2221BB0", type: "item", item: "ae2:certus_quartz_crystal", count: 16L }]
+			rewards: [{ id: "6D3711C29AF14CCB", type: "xp", xp: 50 }]
+		}
+		{
+			id: "02F69A2C3F5BB186"
+			x: 2.0d
+			y: 10.5d
+			icon: "ae2:inscriber"
+			title: "{modpack.quest.act6_end.inscriber.title}"
+			description: ["{modpack.quest.act6_end.inscriber.desc0}"]
+			dependencies: ["22379B403961CFB7"]
+			tasks: [{ id: "743176DA9C95B88F", type: "item", item: "ae2:inscriber", count: 1L }]
+			rewards: [{ id: "4C46646B66D866CE", type: "xp", xp: 50 }]
+		}
+		{
+			id: "6816EB90E13455EF"
+			x: 4.0d
+			y: 9.5d
+			icon: "ae2:logic_processor_press"
+			title: "{modpack.quest.act6_end.presses.title}"
+			description: ["{modpack.quest.act6_end.presses.desc0}"]
+			dependencies: ["02F69A2C3F5BB186", "0297F537A3D4DD70"]
+			tasks: [{ id: "1A037ADB35AA71F7", type: "item", item: "ae2:silicon_press", count: 1L }, { id: "684A62793A1D7727", type: "item", item: "ae2:logic_processor_press", count: 1L }, { id: "5DA289E6182159DE", type: "item", item: "ae2:calculation_processor_press", count: 1L }, { id: "4BCA8D29C8BC410E", type: "item", item: "ae2:engineering_processor_press", count: 1L }]
+			rewards: [{ id: "200FA8FE632A1779", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "1841A39B197B12A7"
+			x: 4.0d
+			y: 11.5d
+			icon: "ae2:vibration_chamber"
+			title: "{modpack.quest.act6_end.power.title}"
+			description: ["{modpack.quest.act6_end.power.desc0}", "{modpack.quest.act6_end.power.desc1}"]
+			dependencies: ["02F69A2C3F5BB186"]
+			tasks: [{ id: "175F534D06520900", type: "item", item: "ae2:vibration_chamber", count: 1L }, { id: "50EAE27ACCB49958", type: "item", item: "ae2:charger", count: 1L }]
+			rewards: [{ id: "59DDE04560B0CB1D", type: "item", item: "minecraft:coal_block", count: 8 }]
+		}
+		{
+			id: "44721C251E07584D"
+			x: 6.0d
+			y: 11.5d
+			icon: "ae2:fluix_crystal"
+			title: "{modpack.quest.act6_end.fluix.title}"
+			description: ["{modpack.quest.act6_end.fluix.desc0}"]
+			dependencies: ["1841A39B197B12A7"]
+			tasks: [{ id: "624B75CAAB0C7F89", type: "item", item: "ae2:fluix_crystal", count: 16L }]
+			rewards: [{ id: "4B6925BA934F9004", type: "item", item: "ae2:fluix_glass_cable", count: 16 }]
+		}
+		{
+			id: "2B393F9FAE707C19"
+			x: 6.0d
+			y: 9.5d
+			icon: "ae2:engineering_processor"
+			title: "{modpack.quest.act6_end.processors.title}"
+			description: ["{modpack.quest.act6_end.processors.desc0}"]
+			dependencies: ["6816EB90E13455EF"]
+			tasks: [{ id: "54A4B4E582DB3816", type: "item", item: "ae2:logic_processor", count: 4L }, { id: "68969FF56F34273C", type: "item", item: "ae2:calculation_processor", count: 4L }, { id: "3F538F1D8AE35028", type: "item", item: "ae2:engineering_processor", count: 4L }]
+			rewards: [{ id: "3B42268E153094A2", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "1475206FD960323D"
+			x: 8.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.25d
+			icon: "ae2:controller"
+			title: "{modpack.quest.act6_end.network.title}"
+			description: ["{modpack.quest.act6_end.network.desc0}", "{modpack.quest.act6_end.network.desc1}"]
+			dependencies: ["2B393F9FAE707C19", "44721C251E07584D"]
+			tasks: [{ id: "6A91CE7B8BC754E5", type: "item", item: "ae2:controller", count: 1L }, { id: "30B3ECE8CB0732F0", type: "item", item: "ae2:drive", count: 1L }, { id: "5443A9C5137434CF", type: "item", item: "ae2:item_storage_cell_1k", count: 1L }, { id: "456A768F9E03A0BF", type: "item", item: "ae2:terminal", count: 1L }]
+			rewards: [{ id: "10821A164E4E810D", type: "item", item: "ae2:fluix_glass_cable", count: 32 }]
+		}
+		{
+			id: "3437A42811D5605F"
+			x: 10.0d
+			y: 10.5d
+			icon: "ae2:molecular_assembler"
+			title: "{modpack.quest.act6_end.autocrafting.title}"
+			description: ["{modpack.quest.act6_end.autocrafting.desc0}", "{modpack.quest.act6_end.autocrafting.desc1}"]
+			dependencies: ["1475206FD960323D"]
+			tasks: [{ id: "5DC45CC1549D1038", type: "item", item: "ae2:molecular_assembler", count: 1L }, { id: "725335867373074F", type: "item", item: "ae2:pattern_provider", count: 1L }, { id: "1453CE62BD43E735", type: "item", item: "ae2:crafting_unit", count: 1L }, { id: "44BAF56DC5821E8E", type: "item", item: "ae2:pattern_encoding_terminal", count: 1L }]
+			rewards: [{ id: "45DA6659584F8AF6", type: "item", item: "ae2:blank_pattern", count: 16 }]
+		}
+		{
+			id: "0AF983FFECBEE702"
+			x: 12.0d
+			y: 10.5d
+			icon: "tconstruct:seared_chute"
+			title: "{modpack.quest.act6_end.molecular_smeltery.title}"
+			description: ["{modpack.quest.act6_end.molecular_smeltery.desc0}", "{modpack.quest.act6_end.molecular_smeltery.desc1}", "", "{modpack.quest.act6_end.molecular_smeltery.desc3}"]
+			dependencies: ["3437A42811D5605F"]
+			tasks: [{ id: "121E8E06E35169C7", type: "checkmark" }]
+			rewards: [{ id: "2EBE02CA75AB27DA", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "3A5D4E5A3CBFE568"
+			x: 14.0d
+			y: 10.5d
+			shape: "gear"
+			size: 2.0d
+			icon: "ae2:controller"
+			title: "{modpack.quest.act6_end.island_runs.title}"
+			subtitle: "{modpack.quest.act6_end.island_runs.subtitle}"
+			description: ["{modpack.quest.act6_end.island_runs.desc0}", "", "{modpack.quest.act6_end.island_runs.desc2}", "{modpack.quest.act6_end.island_runs.desc3}"]
+			dependencies: ["0AF983FFECBEE702"]
+			tasks: [{ id: "7CDCF0113785C3F4", type: "checkmark" }]
+			rewards: [{ id: "36CE6EBAA43A9BC7", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "6F0B984D1E9353AC"
+			x: 10.0d
+			y: 12.5d
+			icon: "ae2:wireless_terminal"
+			title: "{modpack.quest.act6_end.wireless.title}"
+			description: ["{modpack.quest.act6_end.wireless.desc0}"]
+			dependencies: ["3437A42811D5605F"]
+			optional: true
+			tasks: [{ id: "0CF873C8498EFA3D", type: "item", item: "ae2:wireless_terminal", count: 1L }]
+			rewards: [{ id: "04EBCFB27125F455", type: "xp", xp: 100 }]
+		}
+		{
+			id: "1932CC02524ACBEC"
+			x: 12.0d
+			y: 12.5d
+			icon: "ae2:spatial_io_port"
+			title: "{modpack.quest.act6_end.spatial.title}"
+			description: ["{modpack.quest.act6_end.spatial.desc0}"]
+			dependencies: ["3437A42811D5605F"]
+			optional: true
+			tasks: [{ id: "5BB13CF20B7D4FDD", type: "item", item: "ae2:spatial_io_port", count: 1L }]
+			rewards: [{ id: "682F230FF07D4E13", type: "xp", xp: 100 }]
+		}
+		{
+			id: "428AA53168701AFC"
+			x: 2.0d
+			y: 14.5d
+			icon: "minecraft:purpur_pillar"
+			title: "{modpack.quest.act6_end.citadel.title}"
+			description: ["{modpack.quest.act6_end.citadel.desc0}"]
+			dependencies: ["47BDAD83BC602B13"]
+			tasks: [{ id: "13C2B8C22DDCD641", type: "structure", structure: "cataclysm:ruined_citadel" }]
+			rewards: [{ id: "717A08FB75307997", type: "xp", xp: 100 }]
+		}
+		{
+			id: "38CEED5055AB17E3"
+			x: 4.0d
+			y: 15.5d
+			icon: "cataclysm:void_core"
+			title: "{modpack.quest.act6_end.void_core.title}"
+			description: ["{modpack.quest.act6_end.void_core.desc0}", "{modpack.quest.act6_end.void_core.desc1}"]
+			dependencies: ["428AA53168701AFC"]
+			tasks: [{ id: "20424784CED1B036", type: "item", item: "cataclysm:void_core", count: 2L }]
+			rewards: [{ id: "460EF232F9C2CA8D", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "059F7681A1316845"
+			x: 4.0d
+			y: 13.5d
+			icon: "cataclysm:void_eye"
+			title: "{modpack.quest.act6_end.void_eye.title}"
+			description: ["{modpack.quest.act6_end.void_eye.desc0}"]
+			dependencies: ["428AA53168701AFC"]
+			tasks: [{ id: "16DF6949EA256073", type: "item", item: "cataclysm:void_eye", count: 1L }]
+			rewards: [{ id: "014BDAAEFD3D7CBF", type: "xp", xp: 100 }]
+		}
+		{
+			id: "43F1B686FE52F89C"
+			x: 6.0d
+			y: 14.5d
+			shape: "gear"
+			size: 1.5d
+			icon: "cataclysm:gauntlet_of_guard"
+			title: "{modpack.quest.act6_end.guardian.title}"
+			description: ["{modpack.quest.act6_end.guardian.desc0}", "{modpack.quest.act6_end.guardian.desc1}"]
+			dependencies: ["059F7681A1316845", "5D56B52F191B0F0D"]
+			tasks: [{ id: "43235BE4B636989C", type: "item", item: "cataclysm:gauntlet_of_guard", count: 1L }]
+			rewards: [{ id: "01E176BFD517172B", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "0835626128FFEF9C"
+			x: 16.5d
+			y: 6.5d
+			shape: "gear"
+			size: 2.0d
+			icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:last_gate"} }
+			title: "{modpack.quest.act6_end.last_gate.title}"
+			subtitle: "{modpack.quest.act6_end.last_gate.subtitle}"
+			description: ["{modpack.quest.act6_end.last_gate.desc0}", "", "{modpack.quest.act6_end.last_gate.desc2}"]
+			dependencies: ["3C431F7C913E7083", "3A5D4E5A3CBFE568", "43F1B686FE52F89C", "38CEED5055AB17E3", "3708EE6673453F5B"]
+			tasks: [{ id: "386A4CC21194034E", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:last_gate"} }, count: 1L, match_nbt: true }]
+			rewards: [{ id: "78901B9C19A6171E", type: "xp_levels", xp_levels: 10 }]
+		}
+	]
+	quest_links: [ ]
+}
