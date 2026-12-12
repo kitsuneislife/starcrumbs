@@ -1,5 +1,5 @@
 # Act 2 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
-# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; the runner waits for each line to run (see smoke-server.ps1).
 # Coordinates sit in the void beside spawn, inside a force-loaded area.
 forceload add 0 0 32 32
 
