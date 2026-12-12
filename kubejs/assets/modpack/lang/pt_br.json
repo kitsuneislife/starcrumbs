@@ -168,5 +168,8 @@
   "modpack.chapter.welcome.title": "Boas-vindas",
   "modpack.chapter.welcome.subtitle": "Comece por aqui",
   "modpack.quests.title": "Missões",
-  "modpack.nether.sealed": "O portal não acende. O Nether fica selado até o Ato III."
+  "modpack.nether.sealed": "O portal não acende. O Nether fica selado até o Ato III.",
+  "modpack.end.eye_refused": "O olho não encaixa. A moldura espera o fim do Ato V.",
+  "modpack.end.sealed": "O portal não te leva. O End fica selado até o fim do Ato V.",
+  "modpack.end.opened": "Sua ilha conquistou o End. Agora os olhos encaixam."
 }

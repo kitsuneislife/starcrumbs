@@ -4,5 +4,17 @@
   "modpack.nether.sealed": {
     "en": "The portal will not take. The Nether stays sealed until Act III.",
     "pt": "O portal não acende. O Nether fica selado até o Ato III."
+  },
+  "modpack.end.eye_refused": {
+    "en": "The eye will not seat. The frame waits for the end of Act V.",
+    "pt": "O olho não encaixa. A moldura espera o fim do Ato V."
+  },
+  "modpack.end.sealed": {
+    "en": "The portal will not take you. The End stays sealed until the end of Act V.",
+    "pt": "O portal não te leva. O End fica selado até o fim do Ato V."
+  },
+  "modpack.end.opened": {
+    "en": "Your island has earned the End. The eyes will seat now.",
+    "pt": "Sua ilha conquistou o End. Agora os olhos encaixam."
   }
 }
