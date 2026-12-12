@@ -16,3 +16,6 @@ kubejs/probe/
 .idea/
 Thumbs.db
 .DS_Store
+
+# agent worktrees
+.claude/
