@@ -101,6 +101,32 @@ $noSlot = 'type', 'result', 'results', 'output', 'outputs', 'byproducts', 'condi
   'processingTime', 'heatRequirement', 'keepHeldItem', 'loops', 'transitionalItem', 'acceptMirrored', 'chance',
   'byproduct', 'circumstance', 'mana', 'weight', 'souls', 'requirements', 'max_requirements', 'mode', 'gateway', 'transfer_nbt'
 
+# Fragments: tools/audit/progression.d/*.jsonc extend the map, so parallel
+# lotes never edit the same file. Each may hold "sources" (act -> ids, appended),
+# "expect" and "ignore_recipes" (new keys only), "stations" (recipe type ->
+# station id or list), "crafting_types", "skip_types" (regex alternatives) and
+# "no_slot" (recipe keys that are not ingredients).
+foreach ($f in Get-ChildItem (Join-Path $PSScriptRoot 'progression.d') -Filter *.jsonc -ErrorAction SilentlyContinue | Sort-Object Name) {
+  $frag = Get-Content $f.FullName -Raw | ConvertFrom-Json -AsHashtable
+  foreach ($a in @($frag.sources.Keys | Where-Object { $_ })) {
+    if (-not $map.sources.Contains($a)) { $map.sources[$a] = @() }
+    $map.sources[$a] = @($map.sources[$a]) + @($frag.sources[$a])
+  }
+  foreach ($sec in 'expect', 'ignore_recipes') {
+    foreach ($k in @($frag[$sec].Keys | Where-Object { $_ })) {
+      if ($map[$sec].Contains($k)) { throw "$($f.Name): $sec key $k is already defined" }
+      $map[$sec][$k] = $frag[$sec][$k]
+    }
+  }
+  foreach ($t in @($frag.stations.Keys | Where-Object { $_ })) {
+    if ($stations.Contains($t)) { throw "$($f.Name): station for $t is already defined" }
+    $stations[$t] = if ($frag.stations[$t] -is [System.Collections.IList]) { @($frag.stations[$t]) } else { $frag.stations[$t] }
+  }
+  if ($frag.crafting_types) { $craftingTypes = @($craftingTypes) + @($frag.crafting_types) }
+  if ($frag.skip_types) { $skipType = $skipType.TrimEnd(')') + '|' + (@($frag.skip_types) -join '|') + ')' }
+  if ($frag.no_slot) { $noSlot = @($noSlot) + @($frag.no_slot) }
+}
+
 function Get-Fluid([string]$id) { 'fluid:' + ($id -split '[:/]')[-1] }
 function Get-Nodes($v, [bool]$fluid, [bool]$entity) {
   if ($null -eq $v) { return }

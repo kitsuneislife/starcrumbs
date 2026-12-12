@@ -60,7 +60,27 @@ function ConvertTo-StackSnbt([string]$item, [string]$nbt) {
   return "{ Count: 1b, id: $(ConvertTo-SnbtString $item), tag: $nbt }"
 }
 
-$chapters = Get-ChildItem $srcDir -Filter *.jsonc | ForEach-Object { Get-Content $_.FullName -Raw | ConvertFrom-Json }
+$sources = Get-ChildItem $srcDir -Filter *.jsonc | Sort-Object Name | ForEach-Object {
+  $s = Get-Content $_.FullName -Raw | ConvertFrom-Json
+  $s | Add-Member -NotePropertyName '_file' -NotePropertyValue $_.Name -Force
+  $s
+}
+# A fragment ({ "extends": "<chapter key>", "quests": [...] }) adds quests to a
+# chapter defined in another file, so parallel lotes never edit the same source.
+$chapters = @($sources | Where-Object { -not $_.extends })
+foreach ($frag in $sources | Where-Object { $_.extends }) {
+  $target = $chapters | Where-Object { $_.key -eq $frag.extends }
+  if (-not $target) { throw "$($frag._file) extends unknown chapter $($frag.extends)" }
+  $target.quests = @($target.quests) + @($frag.quests)
+}
+foreach ($ch in $chapters) {
+  $cells = @{}
+  foreach ($q in $ch.quests) {
+    $cell = "$($q.x),$($q.y)"
+    if ($cells.ContainsKey($cell)) { throw "Quests $($ch.key)/$($cells[$cell]) and $($ch.key)/$($q.key) overlap at $cell" }
+    $cells[$cell] = $q.key
+  }
+}
 $questIds = @{}
 foreach ($ch in $chapters) {
   foreach ($q in $ch.quests) {
@@ -189,8 +209,16 @@ $data = @'
 [IO.File]::WriteAllText((Join-Path $questDir 'data.snbt'), $data.Replace("`r`n", "`n") + "`n")
 $lang.en['modpack.quests.title'] = 'Quests'; $lang.pt['modpack.quests.title'] = 'Missões'
 # Game text outside the quest book (chat and action-bar messages from scripts).
-$strings = Get-Content (Join-Path $PSScriptRoot 'strings.jsonc') -Raw | ConvertFrom-Json
-foreach ($p in $strings.PSObject.Properties) { [void](Add-Text $p.Name $p.Value "strings.jsonc $($p.Name)") }
+# tools/strings.d/*.jsonc hold the same shape, one file per lote or topic.
+$stringFiles = @(Get-Item (Join-Path $PSScriptRoot 'strings.jsonc')) +
+  @(Get-ChildItem (Join-Path $PSScriptRoot 'strings.d') -Filter *.jsonc -ErrorAction SilentlyContinue | Sort-Object Name)
+foreach ($sf in $stringFiles) {
+  $strings = Get-Content $sf.FullName -Raw | ConvertFrom-Json
+  foreach ($p in $strings.PSObject.Properties) {
+    if ($lang.en.Contains($p.Name)) { throw "$($sf.Name): string $($p.Name) is already defined" }
+    [void](Add-Text $p.Name $p.Value "$($sf.Name) $($p.Name)")
+  }
+}
 
 $utf8 = [Text.UTF8Encoding]::new($false)
 [IO.File]::WriteAllText((Join-Path $langDir 'en_us.json'), ($lang.en | ConvertTo-Json -Depth 2).Replace("`r`n", "`n") + "`n", $utf8)
