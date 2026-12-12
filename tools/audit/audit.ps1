@@ -165,7 +165,8 @@ foreach ($id in $recipes.Keys) {
     elseif ($v -is [bool] -or $v -is [ValueType]) { continue }
     else { $n = @(Get-Nodes $v ($k -match 'fluid') ($k -eq 'entity')); if ($n.Count) { $slots.Add($n) } }
   }
-  if ($type -eq 'tconstruct:material') { $outs = @("material:$($r.material)") }
+  # A wood or rock variant (`tconstruct:slimewood#greenheart`) counts as its material.
+  if ($type -eq 'tconstruct:material') { $outs = @("material:$(($r.material -split '#')[0])") }
   elseif ($type -eq 'tconstruct:material_fluid') { $outs = @("material:$($r.output)") }
   elseif ($type -match 'modifier' -and $r.result -is [string]) { $outs = @("modifier:$($r.result)") }
   else {
