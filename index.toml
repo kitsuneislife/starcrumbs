@@ -62,11 +62,11 @@ hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "cfe5388ae081df471b9b54c4f9241b3bcb972a3dd7d484140c4ef57fb8b8467a"
+hash = "b147a4039643d5460d3e2e18071a27a90a1e8e1576d563cd114a5a8cd69ffc68"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "8807c1d3655a41a260d0aba24c5a5fa249226dfb18c8165206d5f23cad4ffa22"
+hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"

@@ -171,8 +171,8 @@ $strings = Get-Content (Join-Path $PSScriptRoot 'strings.jsonc') -Raw | ConvertF
 foreach ($p in $strings.PSObject.Properties) { [void](Add-Text $p.Name $p.Value "strings.jsonc $($p.Name)") }
 
 $utf8 = [Text.UTF8Encoding]::new($false)
-[IO.File]::WriteAllText((Join-Path $langDir 'en_us.json'), ($lang.en | ConvertTo-Json -Depth 2) + "`n", $utf8)
-[IO.File]::WriteAllText((Join-Path $langDir 'pt_br.json'), ($lang.pt | ConvertTo-Json -Depth 2) + "`n", $utf8)
+[IO.File]::WriteAllText((Join-Path $langDir 'en_us.json'), ($lang.en | ConvertTo-Json -Depth 2).Replace("`r`n", "`n") + "`n", $utf8)
+[IO.File]::WriteAllText((Join-Path $langDir 'pt_br.json'), ($lang.pt | ConvertTo-Json -Depth 2).Replace("`r`n", "`n") + "`n", $utf8)
 
 # Check modded item ids against the jars of the local test server, when present.
 $modsDir = Join-Path $root 'run/server/mods'
