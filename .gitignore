@@ -1,0 +1,18 @@
+# exports and tools
+*.mrpack
+*.zip
+packwiz
+packwiz.exe
+packwiz-installer*.jar
+
+# game runtime output (local test instances)
+run/
+logs/
+crash-reports/
+kubejs/probe/
+
+# editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
