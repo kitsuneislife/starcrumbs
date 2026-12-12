@@ -15,6 +15,17 @@ ServerEvents.recipes(event => {
     S: 'minecraft:stone'
   }).id('modpack:stonecutter_from_flint')
 
+  // Tinkers melts a stonecutter into an iron ingot; ours has no iron in it.
+  event.remove({ id: 'tconstruct:smeltery/melting/metal/iron/ingot_1' })
+  event.custom({
+    type: 'tconstruct:melting',
+    ingredient: ['minecraft:activator_rail', 'minecraft:detector_rail', 'minecraft:piston', 'minecraft:sticky_piston']
+      .map(item => ({ item: item })),
+    result: { tag: 'forge:molten_iron', amount: 90 },
+    temperature: 800,
+    time: 60
+  }).id('modpack:melting/iron_from_rails_and_pistons')
+
   event.stonecutting('minecraft:gravel', 'minecraft:cobblestone').id('modpack:stonecutting/gravel_from_cobblestone')
   event.stonecutting('minecraft:sand', 'minecraft:gravel').id('modpack:stonecutting/sand_from_gravel')
 
@@ -24,4 +35,7 @@ ServerEvents.recipes(event => {
   event.shaped('minecraft:cauldron', ['S S', 'S S', 'SSS'], {
     S: 'minecraft:smooth_stone'
   }).id('modpack:cauldron_from_smooth_stone')
+  // Tinkers melts a cauldron into 7 iron ingots: with a stone cauldron that
+  // would be free iron from the Melter.
+  event.remove({ id: 'tconstruct:smeltery/melting/metal/iron/cauldron' })
 })

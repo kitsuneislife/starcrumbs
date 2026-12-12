@@ -54,7 +54,7 @@ hash = "17084beb7bbac59b1b67eb0054dcf8b00698d81233ea64745a8fbf36ee9a9b08"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
-hash = "d57b154573337de7f17db867e095e86f95dd0ee777548e0231b2140bbcac3271"
+hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
