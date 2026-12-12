@@ -1,0 +1,13 @@
+name = "Skyblock Builder"
+filename = "SkyblockBuilder-1.20.1-5.1.34.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/por2AZc5/versions/eRTw2ZFe/SkyblockBuilder-1.20.1-5.1.34.jar"
+hash-format = "sha512"
+hash = "bc84cd38fe38cc83652b9f5c62d7c1d32624c0fde215fd7ecdb56b256a7c5fdd5ab3d066cb34a36d45677563330877c6c1b2a014f713b5d6dc6630e8b4348f39"
+
+[update]
+[update.modrinth]
+mod-id = "por2AZc5"
+version = "eRTw2ZFe"
