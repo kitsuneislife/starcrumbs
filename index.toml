@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/defaultoptions/options.txt"
+hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
+
+[[files]]
 file = "config/skyblockbuilder/inventory.json5"
 hash = "1f01fafd32b6dfd8f354c9e29424ca30812b559b71b490d794f0979909e596c9"
 
@@ -27,6 +31,10 @@ hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
+
+[[files]]
+file = "kubejs/server_scripts/act1_resources.js"
+hash = "d57b154573337de7f17db867e095e86f95dd0ee777548e0231b2140bbcac3271"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
