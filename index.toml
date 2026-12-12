@@ -17,6 +17,10 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 
 [[files]]
+file = "config/skyblockbuilder/dimensions.json5"
+hash = "8716148b9edf9e84803adf71bfdcdac410fe6dc4eda0f6be8dc908cb26ca3cb3"
+
+[[files]]
 file = "config/skyblockbuilder/inventory.json5"
 hash = "1f01fafd32b6dfd8f354c9e29424ca30812b559b71b490d794f0979909e596c9"
 
