@@ -168,5 +168,7 @@
   "modpack.chapter.welcome.title": "Boas-vindas",
   "modpack.chapter.welcome.subtitle": "Comece por aqui",
   "modpack.quests.title": "Missões",
-  "modpack.nether.sealed": "O portal não acende. O Nether fica selado até o Ato III."
+  "modpack.nether.sealed": "O portal não acende. O Nether fica selado até o Ato III.",
+  "item.modpack.blazing_heart": "Coração Flamejante",
+  "item.modpack.blazing_heart.tooltip": "Derrete em sangue flamejante."
 }

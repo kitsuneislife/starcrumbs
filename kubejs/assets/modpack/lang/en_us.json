@@ -168,5 +168,7 @@
   "modpack.chapter.welcome.title": "Welcome",
   "modpack.chapter.welcome.subtitle": "Start here",
   "modpack.quests.title": "Quests",
-  "modpack.nether.sealed": "The portal will not take. The Nether stays sealed until Act III."
+  "modpack.nether.sealed": "The portal will not take. The Nether stays sealed until Act III.",
+  "item.modpack.blazing_heart": "Blazing Heart",
+  "item.modpack.blazing_heart.tooltip": "Melts into blazing blood."
 }

@@ -4,5 +4,11 @@
   "modpack.nether.sealed": {
     "en": "The portal will not take. The Nether stays sealed until Act III.",
     "pt": "O portal não acende. O Nether fica selado até o Ato III."
+  },
+  // Act 4 items (kubejs/startup_scripts/act4_items.js).
+  "item.modpack.blazing_heart": { "en": "Blazing Heart", "pt": "Coração Flamejante" },
+  "item.modpack.blazing_heart.tooltip": {
+    "en": "Melts into blazing blood.",
+    "pt": "Derrete em sangue flamejante."
   }
 }

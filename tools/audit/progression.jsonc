@@ -86,6 +86,12 @@
       // (mod_entry_gates.js, Mystical Agriculture block).
       "mysticalagriculture:inferium_essence"
     ],
+    "5": [
+      // Blazing hearts drop from blazes killed by a player of an island woken by
+      // the Act 4 gate (stage "blaze", kubejs/server_scripts/act4_nether.js).
+      // They are the only blazing blood source.
+      "modpack:blazing_heart"
+    ],
     "6": [
       // The End.
       "entity:minecraft:shulker", "entity:minecraft:ender_dragon", "minecraft:end_stone",
