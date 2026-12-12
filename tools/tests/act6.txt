@@ -1,0 +1,28 @@
+# Act 6 regression checks, run by: pwsh tools/smoke-server.ps1 -Tests
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`; one line runs per ~1.2 s.
+# Design: docs/knowledge/act6-end.md.
+forceload add 0 0 32 32
+difficulty normal
+
+# Pure checks inside kubejs/server_scripts/act6_end.js: legendary tool and armor
+# detection, Apotheosis mythic and socket detection, the Last Gate pearl, the
+# chronicle order, the chronicle book, and that the gate and its recipe loaded.
+act6 selftest
+
+# The Last Gate's final wave: the Harbinger, already awake, tagged by the gate.
+summon cataclysm:the_harbinger 8 200 8 {Is_Act:1b,NoAI:1b,Tags:["modpack_last_gate"]}
+execute if entity @e[type=cataclysm:the_harbinger,tag=modpack_last_gate] run say TEST PASS harbinger summons awake with the gate tag
+execute unless entity @e[type=cataclysm:the_harbinger,tag=modpack_last_gate] run say TEST FAIL harbinger did not summon
+kill @e[type=cataclysm:the_harbinger]
+
+# Island guard (kubejs/startup_scripts/act6_island_guard.js): a Cataclysm
+# explosion in the overworld hurts nothing built. A Harbinger missile falls on
+# a stone block; the missile must be gone and the stone must stay.
+setblock 24 199 24 minecraft:stone
+summon cataclysm:wither_missile 24.5 201 24.5 {power:[0.0d,-0.3d,0.0d],Motion:[0.0d,-1.0d,0.0d]}
+execute if entity @e[type=cataclysm:wither_missile] run say TEST FAIL harbinger missile did not land
+execute unless entity @e[type=cataclysm:wither_missile] if block 24 199 24 minecraft:stone run say TEST PASS cataclysm explosion spares island blocks
+execute unless entity @e[type=cataclysm:wither_missile] unless block 24 199 24 minecraft:stone run say TEST FAIL cataclysm explosion broke an island block
+setblock 24 199 24 minecraft:air
+kill @e[type=item]
+forceload remove 0 0 32 32

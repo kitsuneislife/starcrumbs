@@ -10,7 +10,7 @@ hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "95ca6840cce13eea22c54388b6b5f00683afd3fb84d3147585adbe990ea546e1"
+hash = "1d41de79d8c2c58f75b31207f6d7577d4e3481a9533d605056ecd675fcaf80b1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -41,8 +41,16 @@ file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
 hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/act6_end.snbt"
+hash = "9070d612df413d2cccf52e62be3d8ee1ec409c4333d3d0f9d6ba4ec34b3f5651"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
 hash = "c432f7cd6cde4658ca9e4db5e59371c5cab7b99572b2c4ea0f6f8cfe5fc91627"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/finale.snbt"
+hash = "e009fce24839ba27e303fa9621cb9a640b340a360e0c2151bc23d0c714bbcb25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
@@ -106,11 +114,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "21ee18d874d965f4cdc3d84eab06d3154472422ccf579f64e3196c342c59ef01"
+hash = "0fbaedd22fdb5e86b00e0d061645c9a1a003a6f588b5bb3f85bcbf0dce9cea8f"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "ba52a07e02b8594dfbda1302679a340b906e2c7c934206440d0e78cc5121d5bc"
+hash = "f65daf9d82d2797046949e8dfa3e114589602165f74cda110ed7c75cf4ace2e6"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -141,6 +149,10 @@ file = "kubejs/data/modpack/gateways/ancient_forge.json"
 hash = "aa8d7eb1cd6e6c7c3e9729337c5aa3ec36d1af45a56b79a8990b491fa091e9b5"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/last_gate.json"
+hash = "dbad70e8cff26fc6a96e5da15bc14ffdc124015451d92fd91afe800cecbfc591"
+
+[[files]]
 file = "kubejs/data/modpack/gateways/magma_tide.json"
 hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
 
@@ -169,6 +181,10 @@ file = "kubejs/server_scripts/act5_blaze.js"
 hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 
 [[files]]
+file = "kubejs/server_scripts/act6_end.js"
+hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
@@ -191,6 +207,10 @@ hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
 [[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
 hash = "a01e497124d152b0c82ba33ed0c7c6bf3048cb87069304444a8e9cfc1b275222"
+
+[[files]]
+file = "kubejs/startup_scripts/act6_island_guard.js"
+hash = "82f459a548c75cf1e15f792c8f89b2d3693d300c43f3d1b08b9c170efb7a14de"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"

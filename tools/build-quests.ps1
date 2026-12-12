@@ -47,8 +47,12 @@ function ConvertTo-ItemSnbt([string]$item) {
     $filter = "ftbfiltersystem:item_tag($($item.Substring(1)))"
     return "{ Count: 1b, id: `"ftbfiltersystem:smart_filter`", tag: { `"ftbfiltersystem:filter`": $(ConvertTo-SnbtString $filter) } }"
   }
+  # "mod:item{snbt}" carries NBT (a potion type, a firework): kept as raw SNBT.
+  $brace = $item.IndexOf('{')
+  if ($brace -gt 0) { return "{ Count: 1b, id: $(ConvertTo-SnbtString $item.Substring(0, $brace)), tag: $($item.Substring($brace)) }" }
   return ConvertTo-SnbtString $item
 }
+function Get-ItemId([string]$item) { $b = $item.IndexOf('{'); if ($b -gt 0) { $item.Substring(0, $b) } else { $item } }
 
 # An item with NBT (SNBT text, e.g. '{Material:"tconstruct:manyullyn"}') as a stack compound.
 function ConvertTo-StackSnbt([string]$item, [string]$nbt) {
@@ -77,7 +81,7 @@ foreach ($ch in $chapters) {
     $lines = @("id: `"$($questIds[$qk])`"", "x: $(ConvertTo-SnbtDouble $q.x)", "y: $(ConvertTo-SnbtDouble $q.y)")
     if ($q.shape) { $lines += "shape: `"$($q.shape)`"" }
     if ($q.size) { $lines += "size: $(ConvertTo-SnbtDouble $q.size)" }
-    if ($q.icon) { $lines += "icon: $(ConvertTo-ItemSnbt $q.icon)"; [void]$usedItems.Add($q.icon) }
+    if ($q.icon) { $lines += "icon: $(ConvertTo-ItemSnbt $q.icon)"; [void]$usedItems.Add((Get-ItemId $q.icon)) }
     $lines += "title: $(Add-Text "$lk.title" $q.title $qk)"
     if ($q.subtitle) { $lines += "subtitle: $(Add-Text "$lk.subtitle" $q.subtitle $qk)" }
     if ($q.description) {
@@ -105,7 +109,7 @@ foreach ($ch in $chapters) {
       $parts = @("id: `"$(Get-QuestId "task/$qk/$i")`"", "type: `"$($t.type)`"")
       switch ($t.type) {
         'item' {
-          $parts += "item: $(ConvertTo-StackSnbt $t.item $t.nbt)"; [void]$usedItems.Add($t.item)
+          $parts += "item: $(ConvertTo-StackSnbt $t.item $t.nbt)"; [void]$usedItems.Add((Get-ItemId $t.item))
           if ($t.count) { $parts += "count: $($t.count)L" }
           # With nbt, the item must carry those tags (extra tags allowed).
           if ($t.nbt) { $parts += 'match_nbt: true', 'weak_nbt_match: true' }
@@ -114,6 +118,7 @@ foreach ($ch in $chapters) {
           if ($t.consume) { $parts += 'consume_items: true' }
         }
         'kill' { $parts += "entity: `"$($t.entity)`"", "value: $($t.value)L" }
+        'advancement' { $parts += "advancement: `"$($t.advancement)`"", 'criterion: ""' }
         'checkmark' { }
         'gamestage' { $parts += "stage: $(ConvertTo-SnbtString $t.stage)" }
         'dimension' { $parts += "dimension: $(ConvertTo-SnbtString $t.dimension)" }
@@ -130,7 +135,7 @@ foreach ($ch in $chapters) {
       $parts = @("id: `"$(Get-QuestId "reward/$qk/$i")`"", "type: `"$($r.type)`"")
       switch ($r.type) {
         'item' {
-          $parts += "item: $(ConvertTo-StackSnbt $r.item $r.nbt)"; [void]$usedItems.Add($r.item)
+          $parts += "item: $(ConvertTo-StackSnbt $r.item $r.nbt)"; [void]$usedItems.Add((Get-ItemId $r.item))
           if ($r.count) { $parts += "count: $($r.count)" }
         }
         'xp' { $parts += "xp: $($r.value)" }
@@ -139,6 +144,8 @@ foreach ($ch in $chapters) {
           # Personal: every player who claims it runs it for themselves, unless
           # "team" is set (one claim per team, e.g. a dungeon key bought once).
           $parts += "command: $(ConvertTo-SnbtString $r.command)", "elevate_perms: $([bool]$r.elevate | ForEach-Object { $_.ToString().ToLower() })", "team_reward: $([bool]$r.team | ForEach-Object { $_.ToString().ToLower() })"
+          if ($r.silent) { $parts += 'silent: true' }
+          if ($r.auto) { $parts += "auto: `"$($r.auto)`"" }
         }
         default { throw "$qk uses unsupported reward type $($r.type)" }
       }
@@ -161,7 +168,7 @@ foreach ($ch in $chapters) {
     "quests: [`n$($quests -join "`n")`n`t]",
     'quest_links: [ ]'
   )
-  [void]$usedItems.Add($ch.icon)
+  [void]$usedItems.Add((Get-ItemId $ch.icon))
   $snbt = "{`n`t$($chLines -join "`n`t")`n}`n"
   [IO.File]::WriteAllText((Join-Path $questDir "chapters/$ck.snbt"), $snbt.Replace("`r`n", "`n"))
 }
