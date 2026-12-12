@@ -27,6 +27,18 @@ execute unless score #smith a4 matches 0.. run say TEST FAIL no soul black smith
 # bedrock roof and stores how many blocks it copied (clone and fill are
 # capped at 32768 blocks: one 16x128x16 chunk column per command).
 execute in minecraft:the_nether run forceload add 64 64 111 111
+# Give the force-loaded chunks time to finish generating (ores are placed
+# late): each console line waits 1.2 s.
+time query gametime
+time query gametime
+time query gametime
+time query gametime
+time query gametime
+time query gametime
+time query gametime
+time query gametime
+time query gametime
+time query gametime
 scoreboard players set #ores a4 0
 execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
 execute in minecraft:the_nether store result score #c a4 run clone 64 0 64 79 127 79 64 128 64 filtered tconstruct:cobalt_ore
