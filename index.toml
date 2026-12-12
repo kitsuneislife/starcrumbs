@@ -13,6 +13,10 @@ file = "config/cataclysm-common.toml"
 hash = "d8366d823dfb18549083fe934f7c902e8ad069e631e2e9f8ca1b86205b9cf3af"
 
 [[files]]
+file = "config/cucumber-tags.json"
+hash = "3e1f70ec798afff385350de2cec45bae4d6d8db610ac0bb0e417263ecf4e4c1f"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
@@ -91,6 +95,10 @@ hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
+
+[[files]]
+file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
+hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
