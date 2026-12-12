@@ -124,9 +124,7 @@
       // Blazing hearts drop from blazes killed by a player of an island woken by
       // the Act 4 gate (stage "blaze", kubejs/server_scripts/act4_nether.js).
       // They are the only blazing blood source.
-      "modpack:blazing_heart"
-    ],
-    "5": [
+      "modpack:blazing_heart",
       // The Ancient Forge gateway reward (kubejs/data/modpack/gateways); gateway
       // rewards are not modelled as recipes.
       "minecraft:netherite_upgrade_smithing_template"

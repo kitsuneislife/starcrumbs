@@ -72,19 +72,19 @@ execute in minecraft:the_nether run forceload remove 64 64 111 111
 
 # Blazing heart (kubejs/server_scripts/act4_nether.js): a blaze that dies
 # without a staged player killing it drops no heart.
-execute in minecraft:the_nether run forceload add 0 0 15 15
-execute in minecraft:the_nether run fill 2 120 2 6 124 6 minecraft:glass hollow
-execute in minecraft:the_nether run summon minecraft:blaze 4 121 4 {NoAI:1b}
-execute in minecraft:the_nether run kill @e[type=minecraft:blaze,x=4,y=121,z=4,distance=..3]
-execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=121,z=4,distance=..4,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL a blaze killed without the stage dropped a heart
-execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=121,z=4,distance=..4,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS no blazing heart without the stage
-execute in minecraft:the_nether run summon minecraft:item 4 122 4 {Item:{id:"modpack:blazing_heart",Count:1b},NoGravity:1b}
-execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS blazing heart item is registered
-execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL blazing heart item missing
-execute in minecraft:the_nether run kill @e[type=minecraft:item,x=4,y=122,z=4,distance=..1]
-execute in minecraft:the_nether run summon minecraft:item 4 122 4 {Item:{id:"modpack:wakening_ember",Count:1b},NoGravity:1b}
-execute in minecraft:the_nether if entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST PASS wakening ember item is registered
-execute in minecraft:the_nether unless entity @e[type=minecraft:item,x=4,y=122,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST FAIL wakening ember item missing
-execute in minecraft:the_nether run kill @e[type=minecraft:item,x=4,y=122,z=4,distance=..1]
-execute in minecraft:the_nether run fill 2 120 2 6 124 6 minecraft:air
-execute in minecraft:the_nether run forceload remove 0 0 15 15
+# It runs in the overworld test area (force-loaded by act2.txt): a Nether chunk
+# loaded by forceload may hold no entities yet while the server lags generating it.
+fill 2 220 2 6 224 6 minecraft:glass hollow
+summon minecraft:blaze 4 221 4 {NoAI:1b}
+kill @e[type=minecraft:blaze,x=4,y=221,z=4,distance=..3]
+execute if entity @e[type=minecraft:item,x=4,y=221,z=4,distance=..4,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL a blaze killed without the stage dropped a heart
+execute unless entity @e[type=minecraft:item,x=4,y=221,z=4,distance=..4,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS no blazing heart without the stage
+summon minecraft:item 4 222 4 {Item:{id:"modpack:blazing_heart",Count:1b},NoGravity:1b}
+execute if entity @e[type=minecraft:item,x=4,y=222,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST PASS blazing heart item is registered
+execute unless entity @e[type=minecraft:item,x=4,y=222,z=4,distance=..1,nbt={Item:{id:"modpack:blazing_heart"}}] run say TEST FAIL blazing heart item missing
+kill @e[type=minecraft:item,x=4,y=222,z=4,distance=..1]
+summon minecraft:item 4 222 4 {Item:{id:"modpack:wakening_ember",Count:1b},NoGravity:1b}
+execute if entity @e[type=minecraft:item,x=4,y=222,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST PASS wakening ember item is registered
+execute unless entity @e[type=minecraft:item,x=4,y=222,z=4,distance=..1,nbt={Item:{id:"modpack:wakening_ember"}}] run say TEST FAIL wakening ember item missing
+kill @e[type=minecraft:item,x=4,y=222,z=4,distance=..1]
+fill 2 220 2 6 224 6 minecraft:air
