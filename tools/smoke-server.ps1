@@ -32,6 +32,11 @@ $javaDir = Get-ChildItem 'C:\Program Files\Eclipse Adoptium' -Directory -Filter 
 if (-not $javaDir) { throw 'Temurin 17 not found: winget install EclipseAdoptium.Temurin.17.JRE' }
 $java = Join-Path $javaDir.FullName 'bin\java.exe'
 
+# One server at a time on this machine: parallel agents in several worktrees
+# would otherwise start servers that need more RAM than the PC has.
+$lock = [System.Threading.Mutex]::new($false, 'Local\modpack-smoke-server')
+try { if (-not $lock.WaitOne([TimeSpan]::FromMinutes(60))) { throw 'Another smoke test held the lock for 60 minutes' } }
+catch [System.Threading.AbandonedMutexException] { }
 if ($Fresh -and (Test-Path $run)) { Remove-Item -Recurse -Force $run }
 New-Item -ItemType Directory -Force $run | Out-Null
 Push-Location $run
@@ -122,4 +127,5 @@ try {
 }
 finally {
     Pop-Location
+    $lock.ReleaseMutex()
 }
