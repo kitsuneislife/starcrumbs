@@ -1,0 +1,83 @@
+> **Summary.** Act 6 "End" and the finale as built (2026-12-12): the End as content (dragon, cities, Ruined Citadel), a legendary Tinkers set that crowns each player, the AE2 network as the "island runs itself" payoff, and a finale with a six-wave Gateways trial ending on the Harbinger, then credits and a chronicle book built from the team's own history. Checked by the server smoke test, console tests and the progression audit; not yet playtested [unverified in game].
+
+# Act 6 "End" (as built)
+
+## Entry and what is assumed
+- The chapter `act6_end` (order 6) depends on the Act II gate `act2_smeltery/foundry` for now. Relink `threshold` to the Act V gate once Act V lands.
+- The End is assumed vanilla and shared by every island: main island with the dragon, outer islands with End cities and ships, Tinkers ender slime islands, and Cataclysm's Ruined Citadel. End access, the `end` stage and its seal, and `config/skyblockbuilder/dimensions.json5` belong to Act V; this act builds none of them [inferred from the lote contract].
+- If the outer End generates void, End cities, ships (elytra, dragon head), ender slime and the Citadel (gauntlet, void cores) are all missing, and the Last Gate key cannot be crafted. Act V must keep the outer End generating.
+
+## The End as content
+| Row | What | Feeds |
+|---|---|---|
+| Dragon | kill it; respawn with 4 end crystals (one per team) | dragon's breath (Unbreakable, sigils), dragon scales |
+| Bed bombing | beds explode in the End; explosion damage tears `tconstruct:dragon_scale` off the dragon [Tinkers code] | Dragonborn (5 scales a level), Draconic |
+| End cities | shulker shells, elytra, dragon head | Unbreakable (2 shells), Shulking (3 a level), Wings (elytra), the AE2 presses, the Last Gate key |
+| Ender slime islands | `tconstruct:ender_slime_ball`, crystals | Warping, ender slimewood |
+| Ruined Citadel | ender golems (void core), void eye wakes the Ender Guardian (Gauntlet of Guard) | the Last Gate key |
+
+Tinkers End modifiers [read in the Tinkers 3.12.1 jar]: Unbreakable is 2 shulker shells + dragon's breath + 2 netherite on `tconstruct:modifiable/durability` (1 ability slot); Wings is an elytra on a chestplate (2 ability slots); Dragonborn is 5 dragon scales a level on armor; Shulking is 3 shells a level on armor.
+
+## Mechanic 1: Crowning a Legend
+`kubejs/server_scripts/act6_end.js` checks every online player every 100 ticks.
+- **Legendary tool**: any Tinkers tool (not armor) whose `tic_modifiers` holds `tconstruct:unbreakable`, anywhere in the inventory. Stage `legend_tool`.
+- **Legendary armor**: four Tinkers pieces worn, `tconstruct:wings` on the chestplate, `tconstruct:dragonborn` or `tconstruct:shulking` on every piece. Stage `legend_armor`.
+- Each first success marks the moment: a visual-only lightning bolt (the storm gold of Act II), a title, a sound, totem particles, a server broadcast, and a gold lore line "Forged by <player> on day N" on the item.
+- Both: stage `legend`, saved per player in world data (`act6.legends`), a second title.
+- Polish layer (optional quests, no rewards beyond XP): `legend_mythic` when a Tinkers item carries an Apotheosis `affix_data.rarity` of mythic or ancient; `legend_socketed` when it carries a gem.
+- `fellowship` is given when every member of the player's FTB team, online or not, is crowned.
+
+## Mechanic 2: The Fellowship
+Using a Last Gate pearl on a block is cancelled, with an action bar message naming who is missing, unless:
+- the summoner is in the overworld (home, where the story began);
+- every online member of the summoner's FTB team is crowned;
+- each of them is within 24 blocks of the summoner.
+Offline members do not block the gate, so a team is never locked out by someone who stopped playing; the Fellowship quest still asks for everyone.
+
+## Mechanic 3: The Last Gate (final boss)
+`kubejs/data/modpack/gateways/last_gate.json`, a large Gateways trial, one wave per act:
+
+| Wave | Act | Mobs |
+|---|---|---|
+| I | Spark | zombies, skeletons, spiders (doubled health) |
+| II | Smeltery | drowned, witches, zombified piglins |
+| III | Slime | big slimes and sky slimes |
+| IV | Nether | blazes, wither skeletons, magma cubes |
+| V | End | endermapteras, two ender golems (half extra health) |
+| VI | Finale | `cataclysm:the_harbinger`, already awake (`Is_Act`), named "Harbinger of the End", 5 minutes |
+
+Rules: player damage only, leash 40, mobs removed on failure; failure gives Weakness for 2 minutes. Completion runs `/act6 victory <summoner>`: stage `victor` for the online team, titles, fireworks, the `victory` milestone and a broadcast.
+
+Why the Harbinger: it is a Cataclysm boss bound to a structure (the Ancient Factory) that a void world never generates, so no player meets it before [inferred]; it is a machine-like End/wither boss with heavy ranged attacks, built for a group (config caps per-hit damage at 22 and DPS at 14). The Ender Guardian is already the Act 6 world boss, and Ignis and the Netherite Monstrosity belong to the Nether acts.
+
+The key of six acts (`gateways:gate_recipe`, id `modpack:last_gate`): campfire (Act I), gold block (Act II storms), slimesteel block (Act III), cobalt block (Act IV), manyullyn block (Act V), the Gauntlet of Guard, two void cores and a dragon head. The gauntlet is consumed on purpose: Cataclysm weapons compete with Tinkers.
+
+Island guard: `kubejs/startup_scripts/act6_island_guard.js` empties the block list of any explosion caused by a Cataclysm entity in the overworld and denies their mob griefing; the Harbinger's `ignore_mobgriefing` is set to false in `config/cataclysm-common.toml` so it asks. Cataclysm mobs never spawn naturally in the overworld (their overworld spawns are off, D-011), so only gate mobs are affected. Damage to players is unchanged.
+
+## Mechanic 4: The Chronicle and the credits
+- The first in-game day (`overworld dayTime / 24000 + 1`) and the first player are kept per FTB team for: arrival (first login), first Tinkers tool, smeltery, andesite alloy, brass, the Nether, the foundry, the End, the dragon, the ME controller, the Ender Guardian, the first crowning and the victory. Advancements drive all but the first and last two.
+- The Epilogue quest (task: stage `victor`) rewards `/act6 credits {p}`: a title, then one chronicle line every 3 seconds in chat and on the action bar, then "Made for the team." / "Thank you for playing, together.", nine fireworks, and a written book "Chronicle" with every line. Each player claims it when ready.
+- Credits never name people outside the game: authored text says "the team"; the lines name only the players who did each thing in this world.
+
+## AE2: the island runs itself
+Recipes are unchanged from `mod_entry_gates.js` (inscriber, certus and sky stone from end stone; the four presses from an iron block, a shulker shell and a marker item). The quest line goes certus, inscriber, presses, power (vibration chamber, charger), fluix, processors, network, autocrafting, then "The Molecular Smeltery": a pattern provider against a seared chute with a processing pattern, the cast result imported back, so the terminal can order smeltery work. The team gate "The Island Runs Itself" is a checkmark. Wireless terminal and spatial IO are optional.
+
+## Quests
+- `tools/quests/act6_end.jsonc`: 39 quests in five rows (dragon, outer islands, legend, ME network, Citadel), ending in "The Key of Six Acts" (craft the pearl, NBT matched).
+- `tools/quests/finale.jsonc` (order 7): The Fellowship (stage `fellowship`), Where It Began, The Last Gate (kill the Harbinger), Epilogue (stage `victor`, credits), After the End (optional).
+- Rewards save time or feed the next step (slow falling, beds for bombing, bottles, rockets, a shulker box, cables, blank patterns, coal); none is gear or raw power.
+- New task types in `tools/build-quests.ps1`: `dimension`, `structure`, `advancement`, `gamestage`; items may carry SNBT (`id{...}`); command rewards take `silent` and `auto`.
+
+## Commands
+`/act6 selftest | credits <player> | victory <player> | check <player>` (permission 2). `selftest` prints `TEST PASS/FAIL` lines for the pure checks; `check` runs the crowning check at once.
+
+## Tests
+`tools/tests/act6.txt`: the selftest (legend detection, mythic and socket detection, pearl detection, chronicle order and book, gate recipe and gateway loaded), the Harbinger summoned awake with the gate tag, and a Harbinger missile exploding on a stone block that must survive. Run with `pwsh tools/smoke-server.ps1 -Tests`.
+
+## Pitfalls met
+- A script error inside a `ForgeEvents.onEvent` listener crashes the server: wrap the body in try/catch [measured].
+- KubeJS exposes `level.dimension` and `entity.level` as properties; calling `level.dimension()` or `entity.level()` throws [measured].
+- Rhino rejects a `const` declared inside a loop on its second pass ("redeclaration of var"): use `let` for locals [measured].
+
+## Needs an in-game playtest
+Crowning effects and lore on real Tinkers gear; whether Apotheosis affixes appear on Tinkers tools; the Fellowship message; the Harbinger's difficulty against a crowned team on an island, and that the guard keeps the island intact; the credits pacing and book; the gamestage tasks completing on their own.

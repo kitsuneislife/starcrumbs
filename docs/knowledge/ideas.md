@@ -33,3 +33,12 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **Emeralds as the Market.** Witch emeralds pay for a quest-book shop (item tasks that take emeralds, give rare items or dungeon keys). It needs no coin mod and gives the witch farm a purpose. A candidate answer for P3-T6.
 - **Bestiary tiers.** 10, 50 and 250 kills per mob, each tier with a better reward, so long-running farms keep paying off.
 - **Storm night (co-op).** A team quest that needs one player on the lightning pens and one running the smeltery during the same storm.
+
+## Act 6 "End" (built and proposed)
+- **Built: Crowning a Legend.** Holding an Unbreakable Tinkers tool or wearing a winged Dragonborn/Shulking set triggers a visual lightning strike, a title and a lore line with the day. See [act6-end.md](act6-end.md).
+- **Built: The Fellowship.** The Last Gate refuses to open until every online teammate is crowned and standing near the summoner.
+- **Built: The Last Gate.** A six-wave Gateways trial on the home island, one wave per act, ending on the Harbinger.
+- **Built: The Chronicle.** The first day of each milestone per team rolls as credits and becomes a written book.
+- **Proposed: Island monument.** On victory, place a dragon head on a purpur pillar at the island spawn, with a sign naming the day.
+- **Proposed: New Game+ gate.** A harder repeatable Last Gate (Ignis and the Netherite Monstrosity as extra waves) for teams that want more after the credits.
+- **Proposed: Chronicle sharing.** `/act6 chronicle` prints the team's chronicle in chat, so a team can compare with another island at the hub.
