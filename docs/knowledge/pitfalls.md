@@ -39,3 +39,7 @@
 - An old world keeps the biome and templates it was generated with; config changes to islands or biomes need a fresh world to show.
 - The server never runs the client: rendering, HUD and quest-book looks need a Prism launch.
 - Forge logs levels as `[thread/ERROR]` and KubeJS as `[ERROR]`. A check for `\[ERROR\]` alone misses every Forge error; `smoke-server.ps1` matches both since P4-T0.
+- A lagging server runs several queued console lines in one tick, and a chunk just force-loaded is not entity-ticking yet. Console tests that summon or count mobs failed at random until the runner waited on `time query gametime` after each line; use `@wait <ticks>` in `tools/tests/*.txt` for anything that needs time (the stray conversion needs 440 ticks).
+- GitHub rate-limits anonymous downloads; parallel `-Fresh` runs failed fetching the packwiz installer. `smoke-server.ps1` now caches the jars in `run/cache`.
+- Merging two branches that each add a key to the same JSONC object can leave the key twice. PowerShell's `ConvertFrom-Json` keeps the last one silently, so the audit lost the first block's sources. Search for duplicate keys after merging `tools/audit/progression.jsonc`.
+- Only one smoke server fits in RAM (-Xmx4G on 16 GB); `smoke-server.ps1` holds the named mutex `Local\modpack-smoke-server` so parallel agents queue.

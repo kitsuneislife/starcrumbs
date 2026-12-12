@@ -21,7 +21,7 @@
 - [knowledge/mods-acts3-6.md](knowledge/mods-acts3-6.md): mods for Acts 3-6, their entry gates, quest ids, configs and risks (contract for the act agents).
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
-- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Act 1, the audit and Act 2).
+- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the parallel lotes and the vertical pass).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.

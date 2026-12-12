@@ -23,16 +23,20 @@ Principles for every phase: gate with recipes and config before adding a staging
 - P3-T6 Market and coins (moved: no coin mod chosen yet; emeralds and the wandering trader are the act 2 trade for now). Open.
 - Gate: a first Create machine feeds the smeltery; the audit shows no skips up to act 2 (passes [measured]); kitsuneislife plays act 2 in game.
 
-## P4 Act 3 "Slime & Brass"
+## P4 Act 3 "Slime & Brass" (built, not playtested)
+As built: [knowledge/act3-slime-brass.md](knowledge/act3-slime-brass.md) (D-012…D-019). Plan was:
 Slime islands (spread template), zinc source, Travelers' gear and Slimesuit, Botania basics, Dimensional Dungeons key 1, Lootr. Gate: Nether portal opened by the team (the Act 3 gate quest grants the `nether` stage, D-010).
 
-## P5 Act 4 "Nether"
+## P5 Act 4 "Nether" (built, not playtested)
+As built: [knowledge/act4-nether.md](knowledge/act4-nether.md) (D-020…D-027, D-044). Plan was:
 Nether content, Iron's Spells + Construct's Casting, Apotheosis + Tinkers compat, Mystical Agriculture (short list), dungeon key 2, Seasons & Kitchen hub complete. Gate: blazing blood fuel.
 
-## P6 Act 5 "Blaze"
+## P6 Act 5 "Blaze" (built, not playtested)
+As built: [knowledge/act5-blaze.md](knowledge/act5-blaze.md) (D-028…D-033). Plan was:
 T4 alloys, Gateways to Eternity, Botania Terra tier, higher dungeon keys and bosses. Gate: End reached.
 
-## P7 Act 6 "End" and finale
+## P7 Act 6 "End" and finale (built, not playtested)
+As built: [knowledge/act6-end.md](knowledge/act6-end.md) (D-036…D-043). Plan was:
 End content, AE2, legendary sets, final boss chapter, credits. Gate: full playthrough by a test team.
 
 ## P8 Polish
