@@ -1,0 +1,99 @@
+# Headless smoke test: installs a Forge dedicated server in run/server, syncs the
+# server-side mods from this repo, starts it on a skyblock world and checks that it
+# reaches "Done" without a crash. The client still needs a manual launch in Prism.
+# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-TimeoutSec 300]
+# -AcceptEula writes eula=true: only pass it if you accept the Minecraft EULA
+# (https://aka.ms/MinecraftEULA).
+[CmdletBinding()]
+param(
+    [switch]$AcceptEula,
+    [switch]$Fresh,
+    [int]$TimeoutSec = 300
+)
+$ErrorActionPreference = 'Stop'
+
+$repo = Split-Path -Parent $PSScriptRoot
+$packToml = Join-Path $repo 'pack.toml'
+$run = Join-Path $repo 'run\server'
+
+$pack = Get-Content $packToml -Raw
+$mc = [regex]::Match($pack, '(?m)^minecraft\s*=\s*"([^"]+)"').Groups[1].Value
+$forge = [regex]::Match($pack, '(?m)^forge\s*=\s*"([^"]+)"').Groups[1].Value
+if (-not $mc -or -not $forge) { throw "Could not read versions from $packToml" }
+
+$javaDir = Get-ChildItem 'C:\Program Files\Eclipse Adoptium' -Directory -Filter 'jre-17*' -ErrorAction SilentlyContinue |
+    Sort-Object Name -Descending | Select-Object -First 1
+if (-not $javaDir) { throw 'Temurin 17 not found: winget install EclipseAdoptium.Temurin.17.JRE' }
+$java = Join-Path $javaDir.FullName 'bin\java.exe'
+
+if ($Fresh -and (Test-Path $run)) { Remove-Item -Recurse -Force $run }
+New-Item -ItemType Directory -Force $run | Out-Null
+Push-Location $run
+try {
+    # 1. Forge server (installed once per Forge version).
+    $argsFile = "libraries/net/minecraftforge/forge/$mc-$forge/win_args.txt"
+    if (-not (Test-Path $argsFile)) {
+        $installer = "forge-$mc-$forge-installer.jar"
+        Invoke-WebRequest "https://maven.minecraftforge.net/net/minecraftforge/forge/$mc-$forge/$installer" -OutFile $installer
+        & $java -jar $installer --installServer | Out-File forge-install.log
+        if ($LASTEXITCODE -ne 0) { throw "Forge installer failed, see $run\forge-install.log" }
+        Remove-Item $installer, "$installer.log" -ErrorAction SilentlyContinue
+    }
+
+    # 2. Server-side mods and configs from the repo.
+    $bootstrap = 'packwiz-installer-bootstrap.jar'
+    if (-not (Test-Path $bootstrap)) {
+        Invoke-WebRequest 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar' -OutFile $bootstrap
+    }
+    $packUrl = 'file:///' + ($packToml -replace '\\', '/')
+    & $java -jar $bootstrap -g -s server $packUrl | Out-File packwiz-sync.log
+    if ($LASTEXITCODE -ne 0) { throw "packwiz sync failed, see $run\packwiz-sync.log" }
+
+    # 3. World settings: Skyblock Builder world type, no player needed.
+    if (-not (Test-Path server.properties)) {
+        "level-type=skyblockbuilder\:skyblock`nonline-mode=false`nspawn-protection=0`n" | Set-Content server.properties -Encoding ascii
+    }
+    if ($AcceptEula) { 'eula=true' | Set-Content eula.txt -Encoding ascii }
+    elseif (-not ((Test-Path eula.txt) -and (Select-String -Path eula.txt -Pattern 'eula=true' -Quiet))) {
+        throw 'Minecraft EULA not accepted: re-run with -AcceptEula if you accept https://aka.ms/MinecraftEULA'
+    }
+
+    # 4. Start, wait for Done or a failure, then stop cleanly.
+    if (Test-Path crash-reports) { $crashesBefore = @(Get-ChildItem crash-reports).Count } else { $crashesBefore = 0 }
+    $psi = [System.Diagnostics.ProcessStartInfo]::new($java, "-Xmx4G @user_jvm_args.txt @$argsFile nogui")
+    $psi.WorkingDirectory = $run
+    $psi.RedirectStandardInput = $true
+    $psi.RedirectStandardOutput = $true
+    $psi.UseShellExecute = $false
+    $proc = [System.Diagnostics.Process]::Start($psi)
+    $deadline = (Get-Date).AddSeconds($TimeoutSec)
+    $done = $false
+    $doneLine = ''
+    while (-not $proc.HasExited -and (Get-Date) -lt $deadline) {
+        # Async read so a silent hang still respects the timeout.
+        $read = $proc.StandardOutput.ReadLineAsync()
+        $leftMs = [int][Math]::Max(1, ($deadline - (Get-Date)).TotalMilliseconds)
+        if (-not $read.Wait($leftMs)) { break }
+        $line = $read.Result
+        if ($null -eq $line) { break }
+        if ($line -match 'Done \(([\d.]+)s\)!') { $done = $true; $doneLine = $line; break }
+    }
+    if ($done) {
+        $proc.StandardInput.WriteLine('stop')
+        $proc.StandardOutput.ReadToEnd() | Out-Null
+    }
+    if (-not $proc.WaitForExit(60000)) { $proc.Kill($true) }
+
+    # 5. Report.
+    if (Test-Path crash-reports) { $crashesAfter = @(Get-ChildItem crash-reports).Count } else { $crashesAfter = 0 }
+    $errors = @(Select-String -Path logs\latest.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
+    Write-Host "Minecraft $mc / Forge $forge"
+    Write-Host ("Mods synced: {0}" -f @(Get-ChildItem mods -Filter *.jar).Count)
+    Write-Host ("Started: {0} {1}" -f $done, $doneLine)
+    Write-Host ("New crash reports: {0}" -f ($crashesAfter - $crashesBefore))
+    Write-Host ("ERROR/FATAL lines in logs/latest.log: {0}" -f $errors.Count)
+    if (-not $done -or $crashesAfter -gt $crashesBefore) { exit 1 }
+}
+finally {
+    Pop-Location
+}
