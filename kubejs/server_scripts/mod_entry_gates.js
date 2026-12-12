@@ -33,6 +33,23 @@ ServerEvents.recipes(event => {
   // ---------------------------------------------------- Gateways to Eternity
   // Act 4 for the basic gates (they all need an eye of ender or blaze rods).
   // Act 5 for the endless and fortress gates: they take manyullyn.
+  // The slime gate needed only redstone, mushrooms and an ender pearl (all
+  // act 2-3): magma cream from the Nether takes the pearl's place (P5).
+  event.remove({ id: 'gateways:basic/slime' })
+  event.custom({
+    type: 'gateways:gate_recipe',
+    group: 'gateways',
+    pattern: ['RRR', 'MAB', 'WWW'],
+    key: {
+      R: { tag: 'forge:dusts/redstone' },
+      M: { item: 'minecraft:red_mushroom' },
+      A: { item: 'minecraft:magma_cream' },
+      B: { item: 'minecraft:brown_mushroom' },
+      W: { type: 'forge:partial_nbt', item: 'minecraft:potion', nbt: { Potion: 'minecraft:water' } }
+    },
+    result: { item: 'gateways:gate_pearl' },
+    gateway: 'gateways:basic/slime'
+  }).id('modpack:gates/gateways/basic_slime')
   event.remove({ id: 'gateways:endless/blaze' })
   event.custom({
     type: 'gateways:gate_recipe',
