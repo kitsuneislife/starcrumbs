@@ -1,0 +1,186 @@
+<#
+.SYNOPSIS
+  Generates FTB Quests files and their en/pt lang files from tools/quests/*.jsonc.
+.DESCRIPTION
+  Each chapter source (format: see tools/quests/welcome.jsonc) becomes
+  config/ftbquests/quests/chapters/<key>.snbt. Text is written as lang keys
+  ({modpack.quest...}) resolved by kubejs/assets/modpack/lang/en_us.json and
+  pt_br.json. Ids are derived from stable keys, so editing a chapter never
+  resets progress unless a key is renamed. Format reference:
+  docs/knowledge/ftbquests-format.md.
+.EXAMPLE
+  pwsh tools/build-quests.ps1
+#>
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot -Parent
+$srcDir = Join-Path $PSScriptRoot 'quests'
+$questDir = Join-Path $root 'config/ftbquests/quests'
+$langDir = Join-Path $root 'kubejs/assets/modpack/lang'
+$sha = [System.Security.Cryptography.SHA256]::Create()
+
+# 16-digit hex id in 2..7FFFFFFFFFFFFFFF, stable for a given key.
+function Get-QuestId([string]$key) {
+  $bytes = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes("modpack:$key"))
+  $bytes[0] = $bytes[0] -band 0x7F
+  $hex = -join ($bytes[0..7] | ForEach-Object { $_.ToString('X2') })
+  if ([Convert]::ToInt64($hex, 16) -lt 2) { throw "Degenerate id for $key" }
+  return $hex
+}
+
+function ConvertTo-SnbtString([string]$s) { '"' + $s.Replace('\', '\\').Replace('"', '\"') + '"' }
+function ConvertTo-SnbtDouble($n) { ([double]$n).ToString('0.0###', [Globalization.CultureInfo]::InvariantCulture) + 'd' }
+
+$lang = @{ en = [ordered]@{}; pt = [ordered]@{} }
+$seenIds = @{}
+function Add-Text([string]$key, $text, [string]$where) {
+  if ($null -eq $text) { return $null }
+  foreach ($l in 'en', 'pt') {
+    if ([string]::IsNullOrEmpty($text.$l)) { throw "$where is missing '$l' text" }
+    $lang[$l][$key] = $text.$l
+  }
+  return ConvertTo-SnbtString "{$key}"
+}
+
+function ConvertTo-ItemSnbt([string]$item) {
+  if ($item.StartsWith('#')) {
+    $filter = "ftbfiltersystem:item_tag($($item.Substring(1)))"
+    return "{ Count: 1b, id: `"ftbfiltersystem:smart_filter`", tag: { `"ftbfiltersystem:filter`": $(ConvertTo-SnbtString $filter) } }"
+  }
+  return ConvertTo-SnbtString $item
+}
+
+$chapters = Get-ChildItem $srcDir -Filter *.jsonc | ForEach-Object { Get-Content $_.FullName -Raw | ConvertFrom-Json }
+$questIds = @{}
+foreach ($ch in $chapters) {
+  foreach ($q in $ch.quests) {
+    $k = "$($ch.key)/$($q.key)"
+    if ($questIds.ContainsKey($k)) { throw "Duplicate quest key $k" }
+    $questIds[$k] = Get-QuestId "quest/$k"
+  }
+}
+
+$usedItems = [System.Collections.Generic.HashSet[string]]::new()
+New-Item -ItemType Directory -Force (Join-Path $questDir 'chapters'), $langDir | Out-Null
+Get-ChildItem (Join-Path $questDir 'chapters') -Filter *.snbt | Remove-Item
+
+foreach ($ch in $chapters) {
+  $ck = $ch.key
+  $quests = foreach ($q in $ch.quests) {
+    $qk = "$ck/$($q.key)"; $lk = "modpack.quest.$ck.$($q.key)"
+    $lines = @("id: `"$($questIds[$qk])`"", "x: $(ConvertTo-SnbtDouble $q.x)", "y: $(ConvertTo-SnbtDouble $q.y)")
+    if ($q.shape) { $lines += "shape: `"$($q.shape)`"" }
+    if ($q.size) { $lines += "size: $(ConvertTo-SnbtDouble $q.size)" }
+    if ($q.icon) { $lines += "icon: $(ConvertTo-ItemSnbt $q.icon)"; [void]$usedItems.Add($q.icon) }
+    $lines += "title: $(Add-Text "$lk.title" $q.title $qk)"
+    if ($q.subtitle) { $lines += "subtitle: $(Add-Text "$lk.subtitle" $q.subtitle $qk)" }
+    if ($q.description) {
+      $en = @($q.description.en); $pt = @($q.description.pt)
+      if ($en.Count -ne $pt.Count) { throw "$qk description has $($en.Count) en lines and $($pt.Count) pt lines" }
+      $desc = for ($i = 0; $i -lt $en.Count; $i++) {
+        if ($en[$i] -eq '' -and $pt[$i] -eq '') { '""' }
+        else { Add-Text "$lk.desc$i" ([pscustomobject]@{ en = $en[$i]; pt = $pt[$i] }) $qk }
+      }
+      $lines += "description: [$($desc -join ', ')]"
+    }
+    if ($q.deps) {
+      $deps = foreach ($d in $q.deps) {
+        $full = if ($d.Contains('/')) { $d } else { "$ck/$d" }
+        if (-not $questIds.ContainsKey($full)) { throw "$qk depends on unknown quest $full" }
+        "`"$($questIds[$full])`""
+      }
+      $lines += "dependencies: [$($deps -join ', ')]"
+    }
+    if ($q.optional) { $lines += 'optional: true' }
+
+    $i = 0
+    $tasks = foreach ($t in $q.tasks) {
+      $parts = @("id: `"$(Get-QuestId "task/$qk/$i")`"", "type: `"$($t.type)`"")
+      switch ($t.type) {
+        'item' {
+          $parts += "item: $(ConvertTo-ItemSnbt $t.item)"; [void]$usedItems.Add($t.item)
+          if ($t.count) { $parts += "count: $($t.count)L" }
+          if ($null -ne $t.match_nbt) { $parts += "match_nbt: $($t.match_nbt.ToString().ToLower())" }
+        }
+        'kill' { $parts += "entity: `"$($t.entity)`"", "value: $($t.value)L" }
+        'checkmark' { }
+        default { throw "$qk uses unsupported task type $($t.type)" }
+      }
+      $i++
+      "{ $($parts -join ', ') }"
+    }
+    $lines += "tasks: [$($tasks -join ', ')]"
+
+    $i = 0
+    $rewards = foreach ($r in $q.rewards) {
+      $parts = @("id: `"$(Get-QuestId "reward/$qk/$i")`"", "type: `"$($r.type)`"")
+      switch ($r.type) {
+        'item' {
+          $parts += "item: $(ConvertTo-ItemSnbt $r.item)"; [void]$usedItems.Add($r.item)
+          if ($r.count) { $parts += "count: $($r.count)" }
+        }
+        'xp' { $parts += "xp: $($r.value)" }
+        'xp_levels' { $parts += "xp_levels: $($r.value)" }
+        'command' {
+          # Personal: every player who claims it runs it for themselves.
+          $parts += "command: $(ConvertTo-SnbtString $r.command)", "elevate_perms: $([bool]$r.elevate | ForEach-Object { $_.ToString().ToLower() })", 'team_reward: false'
+        }
+        default { throw "$qk uses unsupported reward type $($r.type)" }
+      }
+      $i++
+      "{ $($parts -join ', ') }"
+    }
+    if ($rewards) { $lines += "rewards: [$($rewards -join ', ')]" }
+    "`t`t{`n`t`t`t$($lines -join "`n`t`t`t")`n`t`t}"
+  }
+
+  $chLines = @(
+    "id: `"$(Get-QuestId "chapter/$ck")`"",
+    "filename: `"$ck`"",
+    'group: ""',
+    "order_index: $($ch.order)",
+    "icon: $(ConvertTo-ItemSnbt $ch.icon)",
+    "title: $(Add-Text "modpack.chapter.$ck.title" $ch.title $ck)",
+    "subtitle: [$(Add-Text "modpack.chapter.$ck.subtitle" $ch.subtitle $ck)]",
+    'default_quest_shape: "square"',
+    "quests: [`n$($quests -join "`n")`n`t]",
+    'quest_links: [ ]'
+  )
+  [void]$usedItems.Add($ch.icon)
+  $snbt = "{`n`t$($chLines -join "`n`t")`n}`n"
+  [IO.File]::WriteAllText((Join-Path $questDir "chapters/$ck.snbt"), $snbt.Replace("`r`n", "`n"))
+}
+
+$data = @'
+{
+	version: 13
+	title: "{modpack.quests.title}"
+	default_reward_team: true
+	default_consume_items: false
+	default_autoclaim_rewards: "disabled"
+	default_quest_shape: "square"
+	progression_mode: "flexible"
+	detection_delay: 20
+	show_lock_icons: true
+}
+'@
+[IO.File]::WriteAllText((Join-Path $questDir 'data.snbt'), $data.Replace("`r`n", "`n") + "`n")
+$lang.en['modpack.quests.title'] = 'Quests'; $lang.pt['modpack.quests.title'] = 'Missões'
+
+$utf8 = [Text.UTF8Encoding]::new($false)
+[IO.File]::WriteAllText((Join-Path $langDir 'en_us.json'), ($lang.en | ConvertTo-Json -Depth 2) + "`n", $utf8)
+[IO.File]::WriteAllText((Join-Path $langDir 'pt_br.json'), ($lang.pt | ConvertTo-Json -Depth 2) + "`n", $utf8)
+
+# Check modded item ids against the jars of the local test server, when present.
+$modsDir = Join-Path $root 'run/server/mods'
+if (Test-Path $modsDir) {
+  Add-Type -AssemblyName System.IO.Compression.FileSystem
+  $known = [System.Collections.Generic.HashSet[string]]::new()
+  foreach ($jar in Get-ChildItem $modsDir -Filter *.jar) {
+    $z = [IO.Compression.ZipFile]::OpenRead($jar.FullName)
+    foreach ($e in $z.Entries) { if ($e.FullName -match '^assets/([a-z0-9_.-]+)/models/item/([a-z0-9_/.-]+)\.json$') { [void]$known.Add("$($Matches[1]):$($Matches[2])") } }
+    $z.Dispose()
+  }
+  $missing = $usedItems | Where-Object { -not $_.StartsWith('#') -and -not $_.StartsWith('minecraft:') -and -not $known.Contains($_) }
+  foreach ($m in $missing) { Write-Warning "Unknown item id: $m" }
+}
+Write-Output "Generated $($chapters.Count) chapters, $($questIds.Count) quests, $($lang.en.Count) lang keys"

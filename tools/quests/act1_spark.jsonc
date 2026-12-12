@@ -1,0 +1,448 @@
+// Act I "Spark" (P2-T7): from a bare island to the first smeltery.
+// Main path: tool, cobble, crushing, clay, seared bricks, melter, smeltery.
+// Side quests (optional) bring food, mobs, animals and comfort.
+{
+  "key": "act1_spark",
+  "order": 1,
+  "icon": "tconstruct:seared_melter",
+  "title": { "en": "Act I · Spark", "pt": "Ato I · Faísca" },
+  "subtitle": { "en": "From a bare rock to your first smeltery", "pt": "De uma pedra pelada à sua primeira fundição" },
+  "quests": [
+    {
+      "key": "home",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:grass_block",
+      "deps": ["welcome/claim"],
+      "title": { "en": "Home, Sweet Rock", "pt": "Lar, Doce Pedra" },
+      "description": {
+        "en": [
+          "Take a look around. Everything here has a purpose:",
+          "&b the pond&r is endless water, and with your lava bucket it becomes a cobblestone generator;",
+          "&b two clay blocks&r rest under the pond, &bgravel&r and &bsand&r sit by the edges;",
+          "&b the dripstone&r on the rocks will give you renewable lava and clay;",
+          "&b the oak tree&r drops saplings, so replant it.",
+          "",
+          "&cDo not lose the lava bucket.&r"
+        ],
+        "pt": [
+          "Dê uma olhada em volta. Tudo aqui tem uma função:",
+          "&b o laguinho&r é água infinita e, com seu balde de lava, vira um gerador de pedregulho;",
+          "&b dois blocos de argila&r estão no fundo do lago, &bcascalho&r e &bareia&r ficam nas bordas;",
+          "&b o espeleotema&r nas pedras vai te dar lava e argila renováveis;",
+          "&b o carvalho&r dá mudas, então replante.",
+          "",
+          "&cNão perca o balde de lava.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 10 } ]
+    },
+    {
+      "key": "timber",
+      "x": 2, "y": 0,
+      "icon": "minecraft:oak_log",
+      "deps": ["home"],
+      "title": { "en": "Timber!", "pt": "Madeira!" },
+      "description": {
+        "en": ["Chop the tree, keep the saplings, plant them again. Bone meal speeds things up."],
+        "pt": ["Corte a árvore, guarde as mudas e plante de novo. Farinha de osso acelera tudo."]
+      },
+      "tasks": [ { "type": "item", "item": "#minecraft:logs", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 6 } ]
+    },
+    {
+      "key": "station",
+      "x": 4, "y": 0,
+      "icon": "tconstruct:crafting_station",
+      "deps": ["timber"],
+      "title": { "en": "The Tinker's Bench", "pt": "A Bancada do Ferreiro" },
+      "description": {
+        "en": [
+          "A crafting station keeps its items when you walk away, and it reaches into chests next to it.",
+          "Your Tinkers' book, &6Materials and You&r, explains everything that follows."
+        ],
+        "pt": [
+          "A estação de criação guarda os itens quando você sai, e alcança baús encostados nela.",
+          "Seu livro do Tinkers, &6Materials and You&r, explica tudo o que vem a seguir."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:crafting_station" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:chest", "count": 1 } ]
+    },
+    {
+      "key": "parts",
+      "x": 6, "y": 0,
+      "icon": "tconstruct:part_builder",
+      "deps": ["station"],
+      "title": { "en": "Patterns and Parts", "pt": "Moldes e Peças" },
+      "description": {
+        "en": [
+          "Tools are built from parts. The part builder carves a pattern into a part out of planks, flint, bone or stone.",
+          "Every material changes how the tool behaves. Hover a material in the book to compare."
+        ],
+        "pt": [
+          "Ferramentas são feitas de peças. O construtor de peças entalha um molde numa peça de tábuas, pederneira, osso ou pedra.",
+          "Cada material muda o jeito da ferramenta. Compare os materiais no livro."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "tconstruct:part_builder" },
+        { "type": "item", "item": "tconstruct:pattern", "count": 4 }
+      ],
+      "rewards": [ { "type": "item", "item": "tconstruct:pattern", "count": 8 } ]
+    },
+    {
+      "key": "first_tool",
+      "x": 8, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:pickaxe",
+      "deps": ["parts"],
+      "title": { "en": "Your First Tinker Tool", "pt": "Sua Primeira Ferramenta Tinkers" },
+      "description": {
+        "en": [
+          "Put the parts together in a tinker station. Flint heads are sharp, stone heads are cheap, bone handles are light.",
+          "Tinker tools never break for good: at zero durability they just stop working until you repair them."
+        ],
+        "pt": [
+          "Junte as peças numa estação do ferreiro. Cabeças de pederneira cortam bem, de pedra são baratas, cabos de osso são leves.",
+          "Ferramentas Tinkers nunca quebram de vez: com durabilidade zero elas só param até você consertar."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "tconstruct:tinker_station" },
+        { "type": "item", "item": "tconstruct:pickaxe", "match_nbt": false }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "cobble",
+      "x": 8, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:cobblestone",
+      "deps": ["first_tool"],
+      "title": { "en": "Cobblestone Forever", "pt": "Pedregulho Para Sempre" },
+      "description": {
+        "en": [
+          "Lava flowing into water makes cobblestone, again and again. Dig a channel from the pond, pour the lava one block away, and mine.",
+          "",
+          "Here is a second lava bucket. Keep one for the generator and one for later."
+        ],
+        "pt": [
+          "Lava escorrendo na água vira pedregulho, de novo e de novo. Abra um canal do lago, despeje a lava a um bloco de distância e minere.",
+          "",
+          "Toma um segundo balde de lava. Guarde um para o gerador e um para depois."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:cobblestone", "count": 64 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:lava_bucket", "count": 1 } ]
+    },
+    {
+      "key": "stone",
+      "x": 6, "y": 2.5,
+      "icon": "minecraft:furnace",
+      "deps": ["cobble"],
+      "title": { "en": "Stone Age", "pt": "Idade da Pedra" },
+      "description": {
+        "en": ["Smelt cobblestone into stone. Charcoal from logs keeps the furnace going."],
+        "pt": ["Derreta pedregulho em pedra. Carvão vegetal das toras mantém a fornalha acesa."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:stone", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:charcoal", "count": 8 } ]
+    },
+    {
+      "key": "stonecutter",
+      "x": 4, "y": 2.5,
+      "icon": "minecraft:stonecutter",
+      "deps": ["stone"],
+      "title": { "en": "Crush It", "pt": "Tritura" },
+      "description": {
+        "en": [
+          "Here the stonecutter is made with &bflint&r, from the island's gravel, and it does more than cut:",
+          "cobblestone becomes &bgravel&r, gravel becomes &bsand&r. No sieves, no hammers."
+        ],
+        "pt": [
+          "Aqui o cortador de pedra é feito com &bpederneira&r, do cascalho da ilha, e faz mais do que cortar:",
+          "pedregulho vira &bcascalho&r e cascalho vira &bareia&r. Sem peneira, sem martelo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:stonecutter" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:flint", "count": 4 } ]
+    },
+    {
+      "key": "crushed",
+      "x": 2, "y": 2.5,
+      "icon": "minecraft:sand",
+      "deps": ["stonecutter"],
+      "title": { "en": "Gravel and Sand", "pt": "Cascalho e Areia" },
+      "tasks": [
+        { "type": "item", "item": "minecraft:gravel", "count": 32 },
+        { "type": "item", "item": "minecraft:sand", "count": 32 }
+      ],
+      "rewards": [ { "type": "xp", "value": 20 } ]
+    },
+    {
+      "key": "glass",
+      "x": 0, "y": 2.5,
+      "icon": "minecraft:glass",
+      "deps": ["crushed"],
+      "title": { "en": "Clear as Glass", "pt": "Claro Como Vidro" },
+      "description": {
+        "en": ["Smelt sand into glass. You need it for bottles and for the melter's gauge."],
+        "pt": ["Derreta areia em vidro. Você vai precisar para frascos e para o medidor do derretedor."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:glass", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 3 } ]
+    },
+    {
+      "key": "mud",
+      "x": 0, "y": 5,
+      "icon": "minecraft:mud",
+      "deps": ["glass"],
+      "title": { "en": "Mud Pies", "pt": "Torta de Lama" },
+      "description": {
+        "en": [
+          "Use a water bottle on dirt to make mud.",
+          "&7Need more dirt? Two dirt and two gravel craft four coarse dirt, and a hoe turns coarse dirt back into dirt.&r"
+        ],
+        "pt": [
+          "Use um frasco de água na terra para fazer lama.",
+          "&7Precisa de mais terra? Duas terras e dois cascalhos fazem quatro terras grossas, e a enxada transforma terra grossa em terra.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:mud", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:dirt", "count": 8 } ]
+    },
+    {
+      "key": "clay",
+      "x": 2, "y": 5,
+      "icon": "minecraft:clay_ball",
+      "deps": ["mud"],
+      "title": { "en": "Clay, the Easy Way", "pt": "Argila do Jeito Fácil" },
+      "description": {
+        "en": [
+          "Mud and sand craft clay. For free clay, place mud on top of a dripstone block with a pointed dripstone below it: the mud slowly dries into clay."
+        ],
+        "pt": [
+          "Lama e areia fazem argila. Para argila de graça, coloque lama em cima de um bloco de espeleotema com uma ponta de espeleotema embaixo: a lama seca e vira argila aos poucos."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:clay_ball", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:clay_ball", "count": 8 } ]
+    },
+    {
+      "key": "grout",
+      "x": 4, "y": 5,
+      "icon": "tconstruct:grout",
+      "deps": ["clay", "crushed"],
+      "title": { "en": "Grout", "pt": "Argamassa" },
+      "description": {
+        "en": ["Clay, sand and gravel make grout. A clay block with four sand and four gravel makes eight at once."],
+        "pt": ["Argila, areia e cascalho fazem argamassa. Um bloco de argila com quatro areias e quatro cascalhos faz oito de uma vez."]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:grout", "count": 32 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:grout", "count": 8 } ]
+    },
+    {
+      "key": "bricks",
+      "x": 6, "y": 5,
+      "icon": "tconstruct:seared_brick",
+      "deps": ["grout"],
+      "title": { "en": "Seared Bricks", "pt": "Tijolos Chamuscados" },
+      "description": {
+        "en": ["Smelt grout into seared bricks. They hold molten metal, so you will need a lot of them."],
+        "pt": ["Derreta argamassa em tijolos chamuscados. Eles seguram metal derretido, então você vai precisar de muitos."]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:seared_brick", "count": 32 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:charcoal", "count": 16 } ]
+    },
+    {
+      "key": "melter",
+      "x": 8, "y": 5, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:seared_melter",
+      "deps": ["bricks", "glass"],
+      "title": { "en": "Melt Something", "pt": "Derreta Alguma Coisa" },
+      "description": {
+        "en": [
+          "The melter sits on a heater that burns wood or charcoal. Together they melt metal into liquid.",
+          "",
+          "&6A gift from the old tinkers:&r eight copper ingots. Melt four of them for the next step and keep the rest."
+        ],
+        "pt": [
+          "O derretedor fica em cima de um aquecedor que queima madeira ou carvão. Juntos, eles derretem metal em líquido.",
+          "",
+          "&6Um presente dos antigos ferreiros:&r oito barras de cobre. Derreta quatro para o próximo passo e guarde o resto."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "tconstruct:seared_heater" },
+        { "type": "item", "item": "tconstruct:seared_melter" }
+      ],
+      "rewards": [ { "type": "item", "item": "minecraft:copper_ingot", "count": 8 } ]
+    },
+    {
+      "key": "casting",
+      "x": 10, "y": 5,
+      "icon": "tconstruct:seared_basin",
+      "deps": ["melter"],
+      "title": { "en": "Pour and Cast", "pt": "Despeje e Molde" },
+      "description": {
+        "en": ["A faucet pours from the melter into a casting table (for ingots and parts) or a casting basin (for blocks). Right-click the faucet to pour."],
+        "pt": ["A torneira despeja do derretedor numa mesa de fundição (para barras e peças) ou numa bacia de fundição (para blocos). Clique com o direito na torneira para despejar."]
+      },
+      "tasks": [
+        { "type": "item", "item": "tconstruct:seared_faucet" },
+        { "type": "item", "item": "tconstruct:seared_table" },
+        { "type": "item", "item": "tconstruct:seared_basin" }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "controller",
+      "x": 12, "y": 5,
+      "icon": "tconstruct:smeltery_controller",
+      "deps": ["casting"],
+      "title": { "en": "The Heart of the Smeltery", "pt": "O Coração da Fundição" },
+      "description": {
+        "en": ["Place a block of seared bricks in the casting basin and pour 4 ingots worth of molten copper over it. That is your smeltery controller."],
+        "pt": ["Coloque um bloco de tijolos chamuscados na bacia de fundição e despeje o equivalente a 4 barras de cobre derretido por cima. Esse é o controlador da sua fundição."]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:smeltery_controller" } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:seared_bricks", "count": 8 } ]
+    },
+    {
+      "key": "smeltery",
+      "x": 14.5, "y": 5, "shape": "gear", "size": 2,
+      "icon": "tconstruct:seared_drain",
+      "deps": ["controller"],
+      "title": { "en": "The Smeltery", "pt": "A Fundição" },
+      "subtitle": { "en": "Team goal · ends Act I", "pt": "Meta do time · fecha o Ato I" },
+      "description": {
+        "en": [
+          "Build the smeltery together: a floor of seared bricks, walls around it, the controller in one wall, a drain to pour out and a fuel tank filled with lava.",
+          "",
+          "Once it lights up, anything can go in. &eEven monsters.&r That is Act II."
+        ],
+        "pt": [
+          "Construam a fundição juntos: um chão de tijolos chamuscados, paredes em volta, o controlador numa parede, um dreno para escoar e um tanque de combustível cheio de lava.",
+          "",
+          "Quando ela acender, qualquer coisa pode entrar. &eAté monstros.&r Isso é o Ato II."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "tconstruct:seared_drain" },
+        { "type": "item", "item": "tconstruct:seared_fuel_tank" },
+        { "type": "checkmark" }
+      ],
+      "rewards": [
+        { "type": "xp_levels", "value": 5 },
+        { "type": "item", "item": "minecraft:lava_bucket", "count": 1 }
+      ]
+    },
+
+    {
+      "key": "lava_farm",
+      "x": 10, "y": 2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:pointed_dripstone",
+      "deps": ["cobble"],
+      "title": { "en": "Lava That Never Ends", "pt": "Lava Que Nunca Acaba" },
+      "description": {
+        "en": [
+          "Put a lava source on top of a dripstone block, hang a pointed dripstone under it, and place a cauldron below. Every so often a drop of lava falls in.",
+          "Cauldrons can be made from smooth stone here."
+        ],
+        "pt": [
+          "Coloque uma fonte de lava em cima de um bloco de espeleotema, pendure uma ponta de espeleotema embaixo e ponha um caldeirão abaixo. De tempos em tempos cai uma gota de lava.",
+          "Aqui o caldeirão pode ser feito de pedra lisa."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:cauldron" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:pointed_dripstone", "count": 2 } ]
+    },
+    {
+      "key": "farm",
+      "x": 0, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:wheat",
+      "deps": ["home"],
+      "title": { "en": "First Harvest", "pt": "Primeira Colheita" },
+      "description": {
+        "en": ["Break grass for seeds and farm next to water. Check the season first: wheat sleeps through winter."],
+        "pt": ["Quebre grama para pegar sementes e plante perto da água. Veja a estação antes: o trigo dorme no inverno."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:wheat", "count": 16 } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:carrot", "count": 2 },
+        { "type": "item", "item": "minecraft:potato", "count": 2 }
+      ]
+    },
+    {
+      "key": "saplings",
+      "x": 2, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:birch_sapling",
+      "deps": ["timber"],
+      "title": { "en": "A Little Forest", "pt": "Uma Pequena Floresta" },
+      "tasks": [ { "type": "item", "item": "minecraft:oak_sapling", "count": 8 } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:birch_sapling", "count": 2 },
+        { "type": "item", "item": "minecraft:spruce_sapling", "count": 2 }
+      ]
+    },
+    {
+      "key": "night_shift",
+      "x": 6, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:bone",
+      "deps": ["first_tool"],
+      "title": { "en": "Night Shift", "pt": "Turno da Noite" },
+      "description": {
+        "en": ["Monsters spawn in the dark parts of your island. Their bones make light tool handles and their string makes rods and bows."],
+        "pt": ["Monstros nascem nas partes escuras da ilha. Os ossos viram cabos leves de ferramenta e as teias viram varas e arcos."]
+      },
+      "tasks": [
+        { "type": "kill", "entity": "minecraft:zombie", "value": 3 },
+        { "type": "kill", "entity": "minecraft:skeleton", "value": 3 },
+        { "type": "kill", "entity": "minecraft:spider", "value": 2 }
+      ],
+      "rewards": [ { "type": "item", "item": "minecraft:torch", "count": 16 } ]
+    },
+    {
+      "key": "fishing",
+      "x": 8, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:fishing_rod",
+      "deps": ["night_shift"],
+      "title": { "en": "Gone Fishing", "pt": "Fui Pescar" },
+      "description": {
+        "en": ["The pond is small but alive. Fishing gives food and, now and then, a surprise."],
+        "pt": ["O lago é pequeno, mas tem vida. Pescar dá comida e, de vez em quando, uma surpresa."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:cod", "count": 5 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:name_tag", "count": 1 } ]
+    },
+    {
+      "key": "livestock",
+      "x": 0, "y": -5, "shape": "circle", "optional": true,
+      "icon": "minecraft:white_wool",
+      "deps": ["farm"],
+      "title": { "en": "Company", "pt": "Companhia" },
+      "description": {
+        "en": ["Animals do not wander into the void on their own. Fence a pen and these will be your first herd."],
+        "pt": ["Animais não aparecem sozinhos no vazio. Cerque um curral e estes serão seu primeiro rebanho."]
+      },
+      "tasks": [ { "type": "item", "item": "#minecraft:fences", "count": 12 } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:sheep_spawn_egg", "count": 2 },
+        { "type": "item", "item": "minecraft:cow_spawn_egg", "count": 2 },
+        { "type": "item", "item": "minecraft:chicken_spawn_egg", "count": 2 }
+      ]
+    },
+    {
+      "key": "bed",
+      "x": 2, "y": -5, "shape": "circle", "optional": true,
+      "icon": "minecraft:red_bed",
+      "deps": ["livestock"],
+      "title": { "en": "A Bed of Your Own", "pt": "Uma Cama Só Sua" },
+      "description": {
+        "en": ["Sleep skips the night and sets your spawn. Breed the sheep with wheat before you take their wool."],
+        "pt": ["Dormir pula a noite e marca seu ponto de renascer. Faça as ovelhas cruzarem com trigo antes de tirar a lã delas."]
+      },
+      "tasks": [ { "type": "item", "item": "#minecraft:beds" } ],
+      "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    }
+  ]
+}

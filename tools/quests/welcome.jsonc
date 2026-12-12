@@ -1,0 +1,113 @@
+// Chapter source for tools/build-quests.ps1. Keys must stay stable: quest and
+// task ids are derived from "<chapter>/<quest>/<n>", so renaming a key resets
+// that quest's progress in existing worlds. Text has "en" and "pt" variants.
+{
+  "key": "welcome",
+  "order": 0,
+  "icon": "minecraft:campfire",
+  "title": { "en": "Welcome", "pt": "Boas-vindas" },
+  "subtitle": { "en": "Start here", "pt": "Comece por aqui" },
+  "quests": [
+    {
+      "key": "hello",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 2,
+      "icon": "minecraft:campfire",
+      "title": { "en": "A Spark in the Void", "pt": "Uma Faísca no Vazio" },
+      "subtitle": { "en": "Read me first", "pt": "Leia primeiro" },
+      "description": {
+        "en": [
+          "There is no world below you. Only the void, a few islands, and whatever you build.",
+          "",
+          "This pack has no sieves and no endless grinding. Every resource comes from a loop you set up yourself, and each act automates the chores of the one before.",
+          "",
+          "&6Tinkers' Construct&r is your companion from the first pickaxe to the last legendary blade. Keep it close."
+        ],
+        "pt": [
+          "Não existe mundo embaixo de você. Só o vazio, algumas ilhas e o que você construir.",
+          "",
+          "Este pack não tem peneira nem grind infinito. Todo recurso vem de um ciclo que você mesmo monta, e cada ato automatiza as tarefas do anterior.",
+          "",
+          "O &6Tinkers' Construct&r te acompanha da primeira picareta até a última lâmina lendária. Mantenha ele por perto."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:apple", "count": 3 } ]
+    },
+    {
+      "key": "claim",
+      "x": 3, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:grass_block",
+      "deps": ["hello"],
+      "title": { "en": "Claim Your Island", "pt": "Reivindique Sua Ilha" },
+      "subtitle": { "en": "Or join a friend's", "pt": "Ou entre na de um amigo" },
+      "description": {
+        "en": [
+          "Claim this quest to get your own island. You will be teleported there with a small starter kit.",
+          "",
+          "&ePlaying with friends?&r Only one of you claims an island. The owner runs &b/skyblock invite <name>&r and the friend runs &b/skyblock accept <island>&r. Island-mates share quest progress.",
+          "",
+          "&7Lost? &b/skyblock home&7 takes you back."
+        ],
+        "pt": [
+          "Resgate esta quest para ganhar sua própria ilha. Você será teleportado para lá com um pequeno kit inicial.",
+          "",
+          "&eJogando com amigos?&r Só um de vocês reivindica a ilha. O dono usa &b/skyblock invite <nome>&r e o amigo usa &b/skyblock accept <ilha>&r. Quem divide a ilha divide o progresso das quests.",
+          "",
+          "&7Perdido? &b/skyblock home&7 te leva de volta."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "command", "command": "/skyblock create", "elevate": false } ]
+    },
+    {
+      "key": "tools",
+      "x": 6, "y": -1.5, "shape": "circle",
+      "icon": "minecraft:knowledge_book",
+      "deps": ["claim"],
+      "optional": true,
+      "title": { "en": "Know Your Tools", "pt": "Conheça Suas Ferramentas" },
+      "description": {
+        "en": [
+          "A few helpers are always on:",
+          "&b JEI&r: hover an item and press &eR&r for its recipe, &eU&r for its uses.",
+          "&b Jade&r: look at a block to see what it is and what it holds.",
+          "&b Mouse Tweaks&r: drag to move stacks, scroll to move single items.",
+          "&b Trash slot&r: next to your inventory.",
+          "&b Corpse&r: when you die, your items wait in a corpse where you fell."
+        ],
+        "pt": [
+          "Alguns ajudantes estão sempre ligados:",
+          "&b JEI&r: passe o mouse num item e aperte &eR&r para a receita, &eU&r para os usos.",
+          "&b Jade&r: olhe para um bloco para ver o que ele é e o que guarda.",
+          "&b Mouse Tweaks&r: arraste para mover pilhas, role a rodinha para mover um item.",
+          "&b Lixeira&r: ao lado do seu inventário.",
+          "&b Corpse&r: quando você morre, seus itens esperam num corpo onde você caiu."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    },
+    {
+      "key": "seasons",
+      "x": 6, "y": 1.5, "shape": "circle",
+      "icon": "sereneseasons:calendar",
+      "deps": ["claim"],
+      "optional": true,
+      "title": { "en": "Turn of the Seasons", "pt": "A Virada das Estações" },
+      "description": {
+        "en": [
+          "Time matters here. Spring, summer, autumn and winter each last 24 days, and the HUD in the corner shows the day, time, weather and season.",
+          "",
+          "Crops only grow in their seasons, and winter brings snow. Plan your farm, store food, or build a greenhouse later."
+        ],
+        "pt": [
+          "O tempo importa aqui. Primavera, verão, outono e inverno duram 24 dias cada, e o HUD no canto mostra o dia, a hora, o clima e a estação.",
+          "",
+          "As plantações só crescem na estação delas, e o inverno traz neve. Planeje a fazenda, guarde comida ou construa uma estufa mais tarde."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bread", "count": 4 } ]
+    }
+  ]
+}

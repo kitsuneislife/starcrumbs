@@ -1,0 +1,11 @@
+{
+	version: 13
+	title: "{modpack.quests.title}"
+	default_reward_team: true
+	default_consume_items: false
+	default_autoclaim_rewards: "disabled"
+	default_quest_shape: "square"
+	progression_mode: "flexible"
+	detection_delay: 20
+	show_lock_icons: true
+}

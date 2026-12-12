@@ -15,4 +15,5 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Island teams: islands are mirrored into FTB Teams parties, so island-mates share quest progress.
 - Spawn hub and the "Spark" start island with a new starter kit, replacing the vanilla skyblock chest.
 - Act 1 resource loop without sieves: flint stonecutter (cobblestone to gravel to sand), clay from mud, smooth stone cauldron.
+- Quests: Welcome and Act I "Spark" chapters (29 quests, English and Portuguese), generated from `tools/quests` by `tools/build-quests.ps1`; FTB Filter System for tag tasks.
 - Vanilla tutorial toasts and onboarding screens are skipped on first launch.
