@@ -1,0 +1,10 @@
+# Allowlist: only game content goes into the pack.
+/*
+!/mods/
+!/config/
+!/defaultconfigs/
+!/kubejs/
+!/resourcepacks/
+!/shaderpacks/
+!/options.txt
+/kubejs/probe/
