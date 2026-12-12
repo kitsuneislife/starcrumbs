@@ -2,15 +2,15 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/apotheosis/adventure.cfg"
-hash = "60c36017c08ca01c5104286d3f9f2fbc69c5121bf5b52b12316581110b45de96"
+hash = "93599383c980967112b9bdbb0d416f10cb71cea89b0740aec4e7cf1c4f90314f"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
-hash = "9f56c059434d5cd928eb6b46ac3665429b4b09d84c76ae2f51549e7e6035d328"
+hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "d8366d823dfb18549083fe934f7c902e8ad069e631e2e9f8ca1b86205b9cf3af"
+hash = "95ca6840cce13eea22c54388b6b5f00683afd3fb84d3147585adbe990ea546e1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -38,7 +38,7 @@ hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
-hash = "8f50c3eaaf5d009ecc4e085f33fb455e21a72350600520bbceaafeeebfb268ac"
+hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -78,7 +78,7 @@ hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
 file = "defaultconfigs/irons_spellbooks-server.toml"
-hash = "ebf9ad4670f3a178cbdd3b0adfd0276a40e25408142cfd382b53cff6cc18b203"
+hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
