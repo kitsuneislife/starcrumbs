@@ -27,3 +27,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - The Nether stays sealed until Act III: portals do not light without the Act III stage.
 - Quests: Act II "Smeltery" and the Bestiary chapter (59 quests in total, English and Portuguese).
 - Smoke test `-Tests` runs console regression checks (`tools/tests`).
+- Mods for Acts 3-6 (D-011): Botania, Lootr, Dimensional Dungeons, Gateways to Eternity, Iron's Spells 'n Spellbooks with Construct's Casting, Apotheosis with Tinkers' Integrations and Tinkers With Enchants, Mystical Agriculture, L_Ender's Cataclysm and Applied Energistics 2, each entering only at its act (`kubejs/server_scripts/mod_entry_gates.js`, contract in `docs/knowledge/mods-acts3-6.md`).
+- Off for balance: Apotheosis random affixes, mob gem drops and Village module; necromancer spawns; inferium drops; Iron's wandering trader trades; Cataclysm overworld spawns.
+- Progression audit maps the recipe types of the new mods.
+- Fixed: the smoke test now counts Forge `[thread/ERROR]` lines and KubeJS errors; it had missed every Forge error. The two errors it then found are fixed: a Cucumber tag file race and a broken Tinkers' Integrations fluid effect.

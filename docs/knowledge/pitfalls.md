@@ -19,6 +19,8 @@
 - `JsonIO.write` does not create folders: create `kubejs/probe` first, or the write throws an `IOException`.
 - Java streams (`holder.tags()`, `registry.getTags()`) throw `IllegalAccessException` from Rhino, because the concrete stream class is not public. Use non-stream APIs, for example `entityType.is(TagKey)` over `registry.keySet()`.
 - Tinkers ships melting recipes for vanilla items that assume vanilla contents. When we change what an item is made of (cauldron, stonecutter), also remove or rewrite its melting recipe. The progression audit catches this.
+- On a 1.20.1 `Ingredient`, `getItems()` does not exist from a script; use `ingredient.getItemIds()`.
+- Cucumber (Mystical Agriculture) writes `config/cucumber-tags.json` from each recipe worker thread, which corrupts the file. Keep `allowAsyncStreams=false` in `kubejs/config/common.properties`.
 
 - Java getters without arguments are properties in KubeJS: `level.players` works, `level.players()` throws "is not a function". Such a mistake only fails when the handler runs, so the startup check stays green.
 - An event handler is untested until the event fires. Fire it from the server console with `smoke-server.ps1 -Tests` (a file in `tools/tests`) and assert with `execute if ... run say TEST PASS ...`.
@@ -34,3 +36,4 @@
 - `smoke-server.ps1 -Fresh` deletes `run/server`, including `eula.txt`, so it must run with `-AcceptEula`. kitsuneislife gave consent for this use.
 - An old world keeps the biome and templates it was generated with; config changes to islands or biomes need a fresh world to show.
 - The server never runs the client: rendering, HUD and quest-book looks need a Prism launch.
+- Forge logs levels as `[thread/ERROR]` and KubeJS as `[ERROR]`. A check for `\[ERROR\]` alone misses every Forge error; `smoke-server.ps1` matches both since P4-T0.

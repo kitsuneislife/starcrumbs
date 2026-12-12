@@ -1,6 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/apotheosis/adventure.cfg"
+hash = "60c36017c08ca01c5104286d3f9f2fbc69c5121bf5b52b12316581110b45de96"
+
+[[files]]
+file = "config/apotheosis/apotheosis.cfg"
+hash = "9f56c059434d5cd928eb6b46ac3665429b4b09d84c76ae2f51549e7e6035d328"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "d8366d823dfb18549083fe934f7c902e8ad069e631e2e9f8ca1b86205b9cf3af"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
@@ -23,6 +35,10 @@ hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
+
+[[files]]
+file = "config/mysticalagriculture-common.toml"
+hash = "8f50c3eaaf5d009ecc4e085f33fb455e21a72350600520bbceaafeeebfb268ac"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -61,12 +77,28 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "defaultconfigs/irons_spellbooks-server.toml"
+hash = "ebf9ad4670f3a178cbdd3b0adfd0276a40e25408142cfd382b53cff6cc18b203"
+
+[[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
 hash = "b147a4039643d5460d3e2e18071a27a90a1e8e1576d563cd114a5a8cd69ffc68"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
 hash = "9724025c10d82baa53980f3361325ddbc188a5b05eb302730a8b173c8683592a"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
+hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
+
+[[files]]
+file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
+hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
@@ -81,8 +113,27 @@ file = "kubejs/server_scripts/island_teams.js"
 hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 
 [[files]]
+file = "kubejs/server_scripts/mod_entry_gates.js"
+hash = "d2c512328033853202d87cd3f2b38b271fcd91dfe568a23b5bd2c7700a613ab3"
+
+[[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
 hash = "93bc92813d21aeb552fa5867483095da28882ed15b675b9143e63b8c69489500"
+
+[[files]]
+file = "mods/ae2.pw.toml"
+hash = "327ae6465d0d39a9286dbc4cd267ccdf9c761290dca4f19d16b1e48b32dfa175"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "9879628ffc31444830369bca2acb00ce0bde37a092ac2ee3f53447b28a6f6f04"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "1dc9e1a184ade4918dad17ef20de026053c841bd5a50f122fb783bb3f9185b89"
+metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -100,6 +151,11 @@ hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
 
 [[files]]
+file = "mods/botania.pw.toml"
+hash = "ff2aa5045d98d0303e288dd37a1613c6376d8cfe2c829219e6e7283fb86008bb"
+metafile = true
+
+[[files]]
 file = "mods/catalogue.pw.toml"
 hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
 metafile = true
@@ -112,6 +168,11 @@ metafile = true
 [[files]]
 file = "mods/configured.pw.toml"
 hash = "c1bdeff356cd2ac164e2c0e6d0ceeda234db9774c2df44fb9f0e71d3960cc3f1"
+metafile = true
+
+[[files]]
+file = "mods/constructs-casting.pw.toml"
+hash = "fc21f5b0e210ef4d5c9d34a5922c2cb0908fd496383f0b56c6f9f5a1ce71f877"
 metafile = true
 
 [[files]]
@@ -135,8 +196,23 @@ hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
 metafile = true
 
 [[files]]
+file = "mods/cucumber.pw.toml"
+hash = "20c32f8edb2bb36f9311d01857856948c249e7a22aca8868942c525678f3c3cc"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "9eefd607e0d54ec444e798ccdeede1a09a3939440bd1e11c11b84c07a5134be2"
+metafile = true
+
+[[files]]
 file = "mods/default-options.pw.toml"
 hash = "6311134242af3f639923e825caea40821c7e7ee7caadf4105234f5d7fa44ec8b"
+metafile = true
+
+[[files]]
+file = "mods/dimensional-dungeons.pw.toml"
+hash = "f2d6e4f93abbd4efdad16d85653a878415a43a7f389d12c3f0a4afdb5d002745"
 metafile = true
 
 [[files]]
@@ -180,8 +256,33 @@ hash = "39e65bf3c47517cdb2f9b4b49c6632dd56db797744faaf8b1a3726b1b95aacb4"
 metafile = true
 
 [[files]]
+file = "mods/gateways-to-eternity.pw.toml"
+hash = "7080af459bc242400750fbd611f29b0a644cba59ca81fb57976e042491ff3ac0"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
+metafile = true
+
+[[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "71f185e62d546881244d4b5a213ebc3d2d6df14b0218c0e5dd6426fcb22cb55f"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "7cbc557e23729a2ab1a0dfa8832359edb640a9c4b2f1919e7c43cd5c7ccfdf3c"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "6dce06d5283be9d59bdcf6fc23f219f4e6692423d323169f15ad0847997ee4ef"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "6fc7f6ca09b034c81402321a7d8439e4233741d3d04673060e9ab15ca715f668"
 metafile = true
 
 [[files]]
@@ -200,8 +301,23 @@ hash = "9ec37ad87c0c174bdafe7d52fc98f96b83aaef0ad42ae59e196655d3d784f31f"
 metafile = true
 
 [[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "dfdd246954f9bcfbff66668558b17ba5b3e75a12ba6031c441750a472670fbd8"
+metafile = true
+
+[[files]]
 file = "mods/libx.pw.toml"
 hash = "5f92ea3a89a013d4a004e1a391ee00dad45715d46e002210a5692b87ef324815"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "f3b6b7cd660a91a34a4e18010c9eaacaeb7ff306cadfee14431fa25a15b041ec"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
 metafile = true
 
 [[files]]
@@ -222,6 +338,26 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agriculture.pw.toml"
+hash = "2993c750abc8c7fda26fe8ec2be8692e041dd2bdf1a002d67bbc08e5f3058d1b"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "2242b76f7c4ee6d7f396a2d1380bee615d78408d00bff5cca38e4df777b18dc5"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "969078b157cd783f7c38ac33407abc4f532c244c973d52810d559f02be06db90"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "765987a78e5d8c782d0da2de99998b43b5907d6c41347d3804045ad109e4a586"
 metafile = true
 
 [[files]]
@@ -265,8 +401,18 @@ hash = "1c19b2b8d62094a64abb8a262abb121d84d0d940b473543b895da87ef6b7169b"
 metafile = true
 
 [[files]]
+file = "mods/tcintegrations.pw.toml"
+hash = "64cd043e3bc8ead5b3326f25155fa70e18d0c4f9cbba2aebb913ef15818a6c3d"
+metafile = true
+
+[[files]]
 file = "mods/tinkers-construct.pw.toml"
 hash = "9307e6dd4d1703a5bcf1353f7fde2f6ab17ef4f9b05f9fd6698b7fd2a15a031b"
+metafile = true
+
+[[files]]
+file = "mods/tinkers-with-enchants.pw.toml"
+hash = "c49cdb921c1759fb6b25748ddbd7aff7e3f8c45a4e14618a7a1a50a97e7eaf67"
 metafile = true
 
 [[files]]

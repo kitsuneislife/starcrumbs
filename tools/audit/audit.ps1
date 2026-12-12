@@ -48,17 +48,58 @@ $stations = @{
   'create:filling' = 'create:spout'; 'create:emptying' = 'create:item_drain'; 'create:mechanical_crafting' = 'create:mechanical_crafter'
   'create:splashing' = 'create:encased_fan'; 'create:haunting' = @('create:encased_fan', 'minecraft:soul_campfire')
   'create:sequenced_assembly' = 'create:deployer'
+  # Botania. "audit:mana" stands for a working mana setup (pool, spreader and a
+  # generating flower), added below as a synthetic recipe.
+  'botania:petal_apothecary' = 'botania:apothecary_default'; 'botania:pure_daisy' = 'botania:pure_daisy'
+  'botania:state_copying_pure_daisy' = 'botania:pure_daisy'; 'botania:mana_infusion' = 'audit:mana'
+  'botania:runic_altar' = @('botania:runic_altar', 'audit:mana'); 'botania:runic_altar_head' = @('botania:runic_altar', 'audit:mana')
+  'botania:orechid' = @('botania:orechid', 'audit:mana'); 'botania:orechid_ignem' = @('botania:orechid_ignem', 'audit:mana')
+  'botania:marimorphosis' = @('botania:marimorphosis', 'audit:mana'); 'botania:terra_plate' = @('botania:terra_plate', 'audit:mana')
+  'botania:elven_trade' = @('botania:alfheim_portal', 'botania:natura_pylon', 'audit:mana')
+  'botania:elven_trade_lexicon' = @('botania:alfheim_portal', 'botania:natura_pylon', 'audit:mana')
+  'botania:brew' = @('botania:brewery', 'audit:mana')
+  # Mystical Agriculture. Growing seeds into essence is the same step as the
+  # seed reprocessor recipe, so that recipe stands for the crop.
+  'mysticalagriculture:infusion' = @('mysticalagriculture:infusion_altar', 'mysticalagriculture:infusion_pedestal')
+  'mysticalagriculture:awakening' = @('mysticalagriculture:awakening_altar', 'mysticalagriculture:awakening_pedestal', 'mysticalagriculture:essence_vessel')
+  'mysticalagriculture:reprocessor' = 'mysticalagriculture:seed_reprocessor'; 'mysticalagriculture:soul_extraction' = 'mysticalagriculture:soul_extractor'
+  # Applied Energistics 2. Transform recipes happen in the world (water, explosions).
+  'ae2:inscriber' = 'ae2:inscriber'; 'ae2:charger' = 'ae2:charger'; 'ae2:entropy' = 'ae2:entropy_manipulator'
+  # Iron's Spells, Apotheosis, Cataclysm.
+  'irons_spellbooks:alchemist_cauldron_brew' = 'irons_spellbooks:alchemist_cauldron'
+  'irons_spellbooks:alchemist_cauldron_empty' = 'irons_spellbooks:alchemist_cauldron'
+  'irons_spellbooks:alchemist_cauldron_fill' = 'irons_spellbooks:alchemist_cauldron'
+  'apotheosis:enchanting' = 'minecraft:enchanting_table'; 'apotheosis:keep_nbt_enchanting' = 'minecraft:enchanting_table'
+  'apotheosis:potion_charm_enchanting' = 'minecraft:enchanting_table'; 'apotheosis:fletching' = 'minecraft:fletching_table'
+  'apotheosis:salvaging' = 'apotheosis:salvaging_table'; 'apotheosis:socketing' = 'minecraft:smithing_table'
+  'apotheosis:add_sockets' = 'minecraft:smithing_table'; 'apotheosis:unnaming' = 'minecraft:smithing_table'
+  'apotheosis:widthdrawal' = 'minecraft:smithing_table'
+  'cataclysm:weapon_fusion' = 'cataclysm:mechanical_fusion_anvil'; 'cataclysm:amethyst_bless' = 'cataclysm:altar_of_amethyst'
+  # Types written without a namespace by some mods.
+  'smelting' = 'minecraft:furnace'; 'campfire_cooking' = 'minecraft:campfire'
 }
 $craftingTypes = 'minecraft:crafting_shaped', 'minecraft:crafting_shapeless', 'mantle:crafting_shaped_retextured',
   'tconstruct:crafting_shaped_materials', 'tconstruct:crafting_shapeless_materials', 'tconstruct:crafting_overslime_modifier',
-  'tconstruct:tipped_tool_transform', 'crafting_shaped', 'tconstruct:material', 'create:item_application', 'create:sandpaper_polishing'
-# Types that only re-arrange existing things (salvage, recycling, swaps, fills).
-$skipType = '^(minecraft:crafting_special_|minecraft:crafting_decorated_pot|minecraft:smithing_trim|tconstruct:(modifier_salvage|tool_building|.*recycling|.*swapping|basin_filling|table_filling|tinker_station_damaging|remove_modifier|extract_modifier|enchantment_converting|material_value|instrument|tool_hook|config))'
+  'tconstruct:tipped_tool_transform', 'crafting_shaped', 'crafting_shapeless', 'tconstruct:material', 'create:item_application', 'create:sandpaper_polishing',
+  'botania:armor_upgrade', 'botania:mana_upgrade', 'botania:mana_upgrade_shapeless', 'botania:twig_wand',
+  'botania:water_bottle_matching_shaped', 'botania:terra_pick_tipping', 'botania:nbt_output_wrapper',
+  'mysticalagriculture:farmland_till', 'cucumber:shaped_no_mirror', 'cucumber:shaped_tag', 'cucumber:shaped_transfer_damage',
+  'cucumber:shaped_transfer_nbt', 'ae2:transform', 'gateways:gate_recipe', 'minecraft:crafting'
+# Types that only re-arrange existing things (salvage, recycling, swaps, fills, cosmetic attachments).
+$skipType = '^(minecraft:crafting_special_|minecraft:crafting_decorated_pot|minecraft:smithing_trim|tconstruct:(modifier_salvage|tool_building|.*recycling|.*swapping|basin_filling|table_filling|tinker_station_damaging|remove_modifier|extract_modifier|enchantment_converting|material_value|instrument|tool_hook|config)|botania:(ancient_will_attach|cosmetic_|keep_ivy|lens_dye|mana_gun_|merge_vial|phantom_ink_apply|spell_cloth_apply|split_lens|composite_lens|black_hole_talisman_extract|laputa_shard_upgrade)|mysticalagriculture:(soulium_spawner|soul_jar_empty)|apotheosis:reforging)'
+# Mystical Agriculture crop components name a crop, not an item. A crop's tier
+# is not in the recipe, so every tier essence and seed base is an alternative
+# (this can only make an item look earlier). The material comes from the
+# recipe's "tag is not empty" condition, or is left open when there is none.
+$maEssences = 'inferium', 'prudentium', 'tertium', 'imperium', 'supremium' | ForEach-Object { "mysticalagriculture:${_}_essence" }
+$maSeeds = 'mysticalagriculture:prosperity_seed_base', 'mysticalagriculture:soulium_seed_base'
+$script:cropMaterial = $null
 $noSlot = 'type', 'result', 'results', 'output', 'outputs', 'byproducts', 'conditions', 'group', 'category', 'tools', 'slots',
   'level', 'title_key', 'cooling_time', 'temperature', 'time', 'rate', 'cost', 'needed', 'value', 'damage', 'material',
   'show_notification', 'experience', 'cookingtime', 'count', 'switch_slots', 'cast_consumed', 'allow_crystal', 'check_trait_level',
   'amount_per_item', 'needed_per_level', 'looting_bonus', 'per_level_chance', 'item_cost', 'fluid_amount',
-  'processingTime', 'heatRequirement', 'keepHeldItem', 'loops', 'transitionalItem', 'acceptMirrored', 'chance'
+  'processingTime', 'heatRequirement', 'keepHeldItem', 'loops', 'transitionalItem', 'acceptMirrored', 'chance',
+  'byproduct', 'circumstance', 'mana', 'weight', 'souls', 'requirements', 'max_requirements', 'mode', 'gateway', 'transfer_nbt'
 
 function Get-Fluid([string]$id) { 'fluid:' + ($id -split '[:/]')[-1] }
 function Get-Nodes($v, [bool]$fluid, [bool]$entity) {
@@ -73,6 +114,14 @@ function Get-Nodes($v, [bool]$fluid, [bool]$entity) {
     if ($v.type -is [string]) { "entity:$($v.type)" }
     foreach ($t in @($v.types)) { if ($t) { "entity:$t" } }
     if ($v.tag) { if ($entityTags.Contains($v.tag)) { $entityTags[$v.tag] | ForEach-Object { "entity:$_" } } else { "entitytag:$($v.tag)" } }
+    return
+  }
+  if ($v.type -eq 'mysticalagriculture:crop_component') {
+    switch ($v.component) {
+      'essence' { $maEssences }
+      'seed' { $maSeeds }
+      default { if ($script:cropMaterial) { $script:cropMaterial } else { 'audit:any' } }
+    }
     return
   }
   if ($v.item -is [string]) { $v.item }
@@ -92,13 +141,24 @@ $parsed = [System.Collections.Generic.List[object]]::new()
 $unknownTypes = New-Map
 foreach ($id in $recipes.Keys) {
   $r = $recipes[$id]; $type = [string]$r.type
+  # Botania Garden of Glass alternation: outside that mode the base recipe is the live one.
+  if ($type -eq 'botania:gog_alternation') { $r = $r.base; $type = [string]$r.type }
   if ($map.ignore_recipes.Contains($id) -or $type -match $skipType) { continue }
   $slots = [System.Collections.Generic.List[object]]::new()
   $outs = @()
+  $script:cropMaterial = $null
+  if ($type -like 'mysticalagriculture:*') {
+    $m = [regex]::Match(($r.conditions | ConvertTo-Json -Depth 6 -Compress), '"tag":"([^"]+)"')
+    if ($m.Success) { $t = $m.Groups[1].Value; $script:cropMaterial = if ($tags.Contains($t) -and $tags[$t].Count) { $tags[$t] } else { "tag:$t" } }
+  }
   foreach ($k in $r.Keys) {
     if ($k -in $noSlot) { continue }
     $v = $r[$k]
-    if ($k -in 'ingredients', 'inputs' -and $v -is [System.Collections.IList]) { foreach ($e in $v) { $slots.Add(@(Get-Nodes $e ($k -eq 'inputs' -and $type -eq 'tconstruct:alloy') $false)) } }
+    if ($k -in 'ingredients', 'inputs', 'essences' -and $v -is [System.Collections.IList]) { foreach ($e in $v) { $slots.Add(@(Get-Nodes $e ($k -eq 'inputs' -and $type -eq 'tconstruct:alloy') $false)) } }
+    # Named slots (AE2 inscriber top / middle / bottom).
+    elseif ($k -eq 'ingredients' -and $v -is [System.Collections.IDictionary] -and -not ($v.Contains('item') -or $v.Contains('tag') -or $v.Contains('type'))) {
+      foreach ($e in $v.Values) { $n = @(Get-Nodes $e $false $false); if ($n.Count) { $slots.Add($n) } }
+    }
     elseif ($k -eq 'key') { foreach ($e in $v.Values) { $slots.Add(@(Get-Nodes $e $false $false)) } }
     elseif ($k -eq 'pattern' -and ($v -is [string] -or $v[0] -is [string])) { continue }
     elseif ($v -is [string]) { if ($k -in 'input', 'container', 'cast', 'base', 'template', 'addition') { $slots.Add(@($v)) } }
@@ -109,7 +169,7 @@ foreach ($id in $recipes.Keys) {
   elseif ($type -eq 'tconstruct:material_fluid') { $outs = @("material:$($r.output)") }
   elseif ($type -match 'modifier' -and $r.result -is [string]) { $outs = @("modifier:$($r.result)") }
   else {
-    foreach ($k in 'result', 'results', 'output', 'outputs', 'byproducts') {
+    foreach ($k in 'result', 'results', 'output', 'outputs', 'byproducts', 'byproduct') {
       if ($r.Contains($k)) { $outs += @(Get-Nodes $r[$k] $false $false) }
     }
   }
@@ -124,10 +184,18 @@ foreach ($id in $recipes.Keys) {
   if ($r.heatRequirement) { $req += 'entity:minecraft:blaze' }
   $parsed.Add([pscustomobject]@{ Id = $id; Slots = $slots; Out = $outs; Req = $req })
 }
+# Synthetic: Botania mana needs a pool, a spreader and any generating flower.
+$parsed.Add([pscustomobject]@{ Id = 'audit:botania_mana'; Req = @(); Out = @('audit:mana'); Slots = @(
+  , @('botania:mana_pool', 'botania:diluted_pool', 'botania:fabulous_pool')
+  , @('botania:mana_spreader', 'botania:redstone_spreader', 'botania:elven_spreader', 'botania:gaia_spreader')
+  , @('endoflame', 'hydroangeas', 'thermalily', 'rosa_arcana', 'munchdew', 'entropinnyum', 'kekimurus', 'gourmaryllia',
+      'narslimmus', 'spectrolus', 'dandelifeon', 'rafflowsia', 'shulk_me_not' | ForEach-Object { "botania:$_" })) })
 
 # Earliest act per node, by relaxation.
 $act = New-Map; $via = New-Map
 foreach ($a in $map.sources.Keys) { foreach ($n in $map.sources[$a]) { if (-not $act.Contains($n) -or $act[$n] -gt [int]$a) { $act[$n] = [int]$a; $via[$n] = 'source' } } }
+# An open crop material (see Get-Nodes) is satisfied by anything.
+$act['audit:any'] = 1; $via['audit:any'] = 'source'
 function Get-SlotAct($alts) { $best = 99; foreach ($n in $alts) { if ($act.Contains($n) -and $act[$n] -lt $best) { $best = $act[$n] } }; $best }
 do {
   $changed = $false

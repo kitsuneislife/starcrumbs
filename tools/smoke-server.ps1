@@ -117,13 +117,17 @@ try {
 
     # 5. Report.
     if (Test-Path crash-reports) { $crashesAfter = @(Get-ChildItem crash-reports).Count } else { $crashesAfter = 0 }
-    $errors = @(Select-String -Path logs\latest.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
+    # Forge writes levels as [thread/LEVEL], KubeJS as [LEVEL]; check both logs.
+    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
+    $kjsErrors = @(Select-String -Path logs\kubejs\server.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
+    foreach ($e in $errors + $kjsErrors) { Write-Host "  $($e.Line.Trim())" }
     Write-Host "Minecraft $mc / Forge $forge"
     Write-Host ("Mods synced: {0}" -f @(Get-ChildItem mods -Filter *.jar).Count)
     Write-Host ("Started: {0} {1}" -f $done, $doneLine)
     Write-Host ("New crash reports: {0}" -f ($crashesAfter - $crashesBefore))
     Write-Host ("ERROR/FATAL lines in logs/latest.log: {0}" -f $errors.Count)
-    if (-not $done -or $crashesAfter -gt $crashesBefore -or $testFailed -or $errors.Count) { exit 1 }
+    Write-Host ("ERROR/FATAL lines in logs/kubejs/server.log: {0}" -f $kjsErrors.Count)
+    if (-not $done -or $crashesAfter -gt $crashesBefore -or $testFailed -or $errors.Count -or $kjsErrors.Count) { exit 1 }
 }
 finally {
     Pop-Location
