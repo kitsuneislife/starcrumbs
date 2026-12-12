@@ -125,6 +125,46 @@
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:enderman", "value": 3 } ],
       "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 2 } ]
+    },
+    // Act III (P4, lote L1): slime and the Freezing Pit.
+    {
+      "key": "a3_slime",
+      "x": 2, "y": 4, "shape": "circle",
+      "icon": "minecraft:slime_ball",
+      "deps": ["intro", "act3_slime_brass/slime_seed"],
+      "title": { "en": "Slime", "pt": "Slime" },
+      "description": {
+        "en": ["Spawns on &aslimy grass&r, at any height. Melts into &aliquid slime&r, the flux of every Act III alloy. Big ones split in two."],
+        "pt": ["Nasce na &agrama gosmenta&r, em qualquer altura. Derrete em &aslime líquido&r, o fundente de toda liga do Ato III. Os grandes se dividem em dois."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:slime", "value": 20 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:slime_ball", "count": 4 } ]
+    },
+    {
+      "key": "a3_sky_slime",
+      "x": 4, "y": 4, "shape": "circle",
+      "icon": "tconstruct:sky_slime_ball",
+      "deps": ["a3_slime"],
+      "title": { "en": "Sky Slime", "pt": "Slime do Céu" },
+      "description": {
+        "en": ["Spawns on &bsky slimy grass&r, which mana makes from the earth kind. Melts into &bliquid sky slime&r for slimesteel."],
+        "pt": ["Nasce na &bgrama gosmenta do céu&r, que a mana faz a partir da versão da terra. Derrete em &bslime do céu líquido&r para o aço-slime."]
+      },
+      "tasks": [ { "type": "kill", "entity": "tconstruct:sky_slime", "value": 20 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:sky_slime_ball", "count": 4 } ]
+    },
+    {
+      "key": "a3_stray",
+      "x": 6, "y": 4, "shape": "circle",
+      "icon": "minecraft:powder_snow_bucket",
+      "deps": ["a3_slime"],
+      "title": { "en": "Stray", "pt": "Errante" },
+      "description": {
+        "en": ["A skeleton frozen in &bpowder snow&r. Melts into &bmolten zinc&r; its head melts into a whole ingot. Plain skeletons now melt into bone and milk only."],
+        "pt": ["Um esqueleto congelado na &bneve fofa&r. Derrete em &bzinco derretido&r; a cabeça derrete num lingote inteiro. Esqueletos comuns agora derretem só em osso e leite."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:stray", "value": 10 } ],
+      "rewards": [ { "type": "item", "item": "create:zinc_nugget", "count": 9 } ]
     }
   ]
 }

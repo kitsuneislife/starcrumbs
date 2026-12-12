@@ -1,0 +1,682 @@
+// Act III "Slime & Brass" (P4): tame slime, open Botania, make brass, break the seal.
+// Rows: y -2.5 dungeons, y 0 slime and Tinkers, y 2.5 sky slime, y 5 Botania,
+// y 7.5 zinc, brass and Create, y 10 bees and pig iron. The gate is on the
+// right; side quests (optional) are circles. Design and numbers:
+// docs/knowledge/act3-slime-brass.md.
+{
+  "key": "act3_slime_brass",
+  "order": 3,
+  "icon": "tconstruct:earth_slime_sapling",
+  "title": { "en": "Act III · Slime & Brass", "pt": "Ato III · Slime & Latão" },
+  "subtitle": { "en": "Tame slime, forge brass, break the seal", "pt": "Dome o slime, forje latão, rompa o selo" },
+  "quests": [
+    {
+      "key": "slime_seed",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "tconstruct:earth_slime_grass_seeds",
+      "deps": ["act2_smeltery/foundry"],
+      "title": { "en": "Something Sticky", "pt": "Algo Grudento" },
+      "description": {
+        "en": [
+          "Slimes never spawn this high in the sky. So you will grow their home yourself.",
+          "Plant these &aslimy grass seeds&r on dirt: the dirt turns into &aslimy grass&r, and &aslimes spawn on slimy grass&r at any height. Plant the &aslime sapling&r on that grass for a slime tree.",
+          "",
+          "&7Build the slime meadow above your smeltery, as you did with the zombie platform.&r"
+        ],
+        "pt": [
+          "Slimes nunca nascem tão alto no céu. Então você mesmo vai cultivar a casa deles.",
+          "Plante estas &asementes de grama gosmenta&r em terra: a terra vira &agrama gosmenta&r, e &aslimes nascem na grama gosmenta&r em qualquer altura. Plante a &amuda de slime&r nessa grama para ter uma árvore de slime.",
+          "",
+          "&7Faça o campo de slime acima da fundição, como fez com a plataforma de zumbis.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [
+        { "type": "item", "item": "tconstruct:earth_slime_grass_seeds", "count": 4 },
+        { "type": "item", "item": "tconstruct:earth_slime_sapling" }
+      ]
+    },
+    {
+      "key": "slime_hunt",
+      "x": 2, "y": 0,
+      "icon": "minecraft:slime_spawn_egg",
+      "deps": ["slime_seed"],
+      "title": { "en": "The Slime Meadow", "pt": "O Campo de Slime" },
+      "description": {
+        "en": [
+          "Slimy grass spreads to the dirt around it. Give it room, keep it fenced, and the slimes will come.",
+          "Big slimes split when they die, so a melting pit below catches every piece."
+        ],
+        "pt": [
+          "A grama gosmenta se espalha para a terra em volta. Dê espaço, cerque, e os slimes vão aparecer.",
+          "Slimes grandes se dividem ao morrer, então um poço de fundição embaixo pega todos os pedaços."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:slime", "value": 10 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "slime_ball",
+      "x": 4, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:slime_ball",
+      "deps": ["slime_hunt"],
+      "title": { "en": "Sticky Fingers", "pt": "Dedos Grudentos" },
+      "description": {
+        "en": [
+          "Slime balls glue the next tier together: sticky pistons, leads, the dungeon keyhole, Botania's fertilizer and the &aslime flux&r of every new alloy.",
+          "In the smeltery a slime melts into &aliquid slime&r while it lives."
+        ],
+        "pt": [
+          "Bolas de slime colam o próximo nível: pistões grudentos, laços, a fechadura da masmorra, o fertilizante do Botania e o &afundente de slime&r de toda liga nova.",
+          "Na fundição um slime derrete em &aslime líquido&r enquanto vive."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:slime_ball", "count": 16 } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "slimy_dirt",
+      "x": 6, "y": 0,
+      "icon": "tconstruct:earth_slime_dirt",
+      "deps": ["slime_ball"],
+      "title": { "en": "Slime Soil", "pt": "Solo de Slime" },
+      "description": {
+        "en": [
+          "Pour 500 mB of liquid slime over dirt in a casting basin for &aslimy dirt&r. Slime trees and slimy grass love it, and it grows your meadow without seeds."
+        ],
+        "pt": [
+          "Despeje 500 mB de slime líquido sobre terra numa bacia de fundição para ter &aterra gosmenta&r. Árvores de slime e grama gosmenta adoram, e ela aumenta o campo sem sementes."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:earth_slime_dirt", "count": 4 } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "slime_tree",
+      "x": 8, "y": 0,
+      "icon": "tconstruct:greenheart_log",
+      "deps": ["slimy_dirt"],
+      "title": { "en": "Greenheart", "pt": "Coração-Verde" },
+      "description": {
+        "en": [
+          "A slime sapling grows into a &agreenheart&r tree. Its leaves drop new saplings and, now and then, a slime ball.",
+          "Greenheart planks are &aslimewood&r for Tinkers' handles: light and self-healing."
+        ],
+        "pt": [
+          "Uma muda de slime cresce numa árvore de &acoração-verde&r. As folhas soltam novas mudas e, às vezes, uma bola de slime.",
+          "Tábuas de coração-verde são &amadeira de slime&r para cabos do Tinkers: leves e que se regeneram."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:greenheart_log", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 16 } ]
+    },
+    {
+      "key": "slimewood",
+      "x": 10, "y": 0,
+      "icon": "tconstruct:tool_handle",
+      "deps": ["slime_tree"],
+      "title": { "en": "Tier Two", "pt": "Nível Dois" },
+      "description": {
+        "en": [
+          "Act III is Tinkers' second tier: &aslimewood&r, &apig iron&r, &aslimesteel&r and &abrass&r.",
+          "Rebuild your tools with slimewood handles. The Tinkers' book shows what each material does to a tool."
+        ],
+        "pt": [
+          "O Ato III é o segundo nível do Tinkers: &amadeira de slime&r, &aferro-porco&r, &aaço-slime&r e &alatão&r.",
+          "Refaça suas ferramentas com cabos de madeira de slime. O livro do Tinkers mostra o que cada material faz numa ferramenta."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "slimesuit",
+      "x": 8, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:slime_boots",
+      "deps": ["slimy_dirt"],
+      "title": { "en": "Bounce", "pt": "Quique" },
+      "description": {
+        "en": [
+          "Pour liquid slime over laces in a casting basin: &aslime boots&r. No fall damage, only bounces. A ribcage and a shell give the rest of the slimesuit."
+        ],
+        "pt": [
+          "Despeje slime líquido sobre cadarços numa bacia de fundição: &abotas de slime&r. Sem dano de queda, só quiques. Uma caixa torácica e uma carapaça dão o resto do traje de slime."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:slime_boots" } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "travelers",
+      "x": 10, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:travelers_chestplate",
+      "deps": ["slimewood"],
+      "title": { "en": "Travelers' Gear", "pt": "Equipamento de Viajante" },
+      "description": {
+        "en": [
+          "Leather and metal plates make &atravelers' armor&r, which takes Tinkers' modifiers. Brass or pig iron plates are a fine start before the Nether."
+        ],
+        "pt": [
+          "Couro e placas de metal fazem a &aarmadura de viajante&r, que aceita modificadores do Tinkers. Placas de latão ou ferro-porco são um bom começo antes do Nether."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:travelers_chestplate" } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "dungeon_portal",
+      "x": 2, "y": -2.5,
+      "icon": "dimdungeons:block_portal_keyhole",
+      "deps": ["slime_ball"],
+      "title": { "en": "A Door in the Sky", "pt": "Uma Porta no Céu" },
+      "description": {
+        "en": [
+          "Gilded portal blocks and a keyhole (a slime ball seals it) build a door to the &dDimensional Dungeons&r. Frame it like a Nether portal, put the keyhole at the top centre, and turn the key in it.",
+          "Claim the reward for a key. Each player gets their own."
+        ],
+        "pt": [
+          "Blocos de portal dourado e uma fechadura (uma bola de slime a sela) fazem uma porta para as &dMasmorras Dimensionais&r. Monte a moldura como um portal do Nether, ponha a fechadura no topo ao centro e gire a chave nela.",
+          "Resgate a recompensa para ganhar uma chave. Cada jogador recebe a sua."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "dimdungeons:block_portal_keyhole" } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true } ]
+    },
+    {
+      "key": "dungeon_run",
+      "x": 4, "y": -2.5,
+      "icon": "dimdungeons:item_portal_key",
+      "deps": ["dungeon_portal"],
+      "title": { "en": "Into the Labyrinth", "pt": "Para o Labirinto" },
+      "description": {
+        "en": [
+          "Dungeon walls cannot be broken. Fight through, solve the rooms, and loot the chests: &aevery player gets their own loot&r from each chest, so nobody races.",
+          "A homeward pearl takes you back. Claim another key when you return."
+        ],
+        "pt": [
+          "As paredes da masmorra não quebram. Lute, resolva as salas e saqueie os baús: &acada jogador recebe o próprio saque&r de cada baú, então ninguém precisa correr.",
+          "Uma pérola de retorno te traz de volta. Resgate outra chave quando voltar."
+        ]
+      },
+      "tasks": [ { "type": "dimension", "dimension": "dimdungeons:dungeon_dimension" } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true } ]
+    },
+    {
+      "key": "dungeon_trophy",
+      "x": 6, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "dimdungeons:item_homeward_pearl",
+      "deps": ["dungeon_run"],
+      "title": { "en": "The Way Home", "pt": "O Caminho de Casa" },
+      "description": {
+        "en": [ "Dungeon chests sometimes hold a &ahomeward pearl&r. Keep one: it brings you home from deep inside, and rare chests may even hold a trophy for the shelf." ],
+        "pt": [ "Baús da masmorra às vezes guardam uma &apérola de retorno&r. Guarde uma: ela te traz para casa lá de dentro, e baús raros podem até ter um troféu para a estante." ]
+      },
+      "tasks": [ { "type": "item", "item": "dimdungeons:item_homeward_pearl" } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true } ]
+    },
+    {
+      "key": "fertilizer",
+      "x": 2, "y": 5,
+      "icon": "botania:fertilizer",
+      "deps": ["slime_ball"],
+      "title": { "en": "Flowers of Power", "pt": "Flores do Poder" },
+      "description": {
+        "en": [
+          "&dBotania&r begins with a pinch of slime: bone meal, a slime ball and dyes make &aFloral Fertilizer&r, which grows &amystical flowers&r on grass. Their petals are Botania's first ingredient."
+        ],
+        "pt": [
+          "O &dBotania&r começa com uma pitada de slime: farinha de osso, uma bola de slime e corantes fazem o &aFertilizante Floral&r, que faz brotar &aflores místicas&r na grama. As pétalas são o primeiro ingrediente do Botania."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:fertilizer", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 16 } ]
+    },
+    {
+      "key": "lexicon",
+      "x": 2, "y": 7.5, "shape": "circle", "optional": true,
+      "icon": "botania:lexicon",
+      "deps": ["fertilizer"],
+      "title": { "en": "Lexica Botania", "pt": "Lexica Botania" },
+      "description": {
+        "en": [ "A book and a sapling make Botania's guide. It explains every flower, rune and device of this act." ],
+        "pt": [ "Um livro e uma muda fazem o guia do Botania. Ele explica cada flor, runa e aparelho deste ato." ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:lexicon" } ],
+      "rewards": [ { "type": "xp", "value": 30 } ]
+    },
+    {
+      "key": "apothecary",
+      "x": 4, "y": 5,
+      "icon": "botania:apothecary_default",
+      "deps": ["fertilizer"],
+      "title": { "en": "The Apothecary", "pt": "O Boticário" },
+      "description": {
+        "en": [
+          "Fill a &apetal apothecary&r with water, drop in petals and a seed, and it brews functional flowers.",
+          "The reward holds what the island lacks for the runes ahead: &asugar cane&r (water rune, and paper for books), &amushrooms&r (earth rune) and &amelon seeds&r (summer rune). Plant them; they are the only ones you get."
+        ],
+        "pt": [
+          "Encha um &aboticário de pétalas&r com água, jogue pétalas e uma semente, e ele prepara flores funcionais.",
+          "A recompensa traz o que falta na ilha para as runas à frente: &acana-de-açúcar&r (runa da água, e papel para livros), &acogumelos&r (runa da terra) e &asementes de melancia&r (runa do verão). Plante; são as únicas que você ganha."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:apothecary_default" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:sugar_cane", "count": 3 },
+        { "type": "item", "item": "minecraft:red_mushroom", "count": 2 },
+        { "type": "item", "item": "minecraft:brown_mushroom", "count": 2 },
+        { "type": "item", "item": "minecraft:melon_seeds", "count": 2 }
+      ]
+    },
+    {
+      "key": "pure_daisy",
+      "x": 6, "y": 5,
+      "icon": "botania:livingrock",
+      "deps": ["apothecary"],
+      "title": { "en": "Living Stone", "pt": "Pedra Viva" },
+      "description": {
+        "en": [
+          "A &aPure Daisy&r turns the stone and logs around it into &alivingrock&r and &alivingwood&r. An &aEndoflame&r burns charcoal into mana."
+        ],
+        "pt": [
+          "Uma &aMargarida Pura&r transforma pedra e troncos em volta em &arocha viva&r e &amadeira viva&r. Uma &aChamendo&r queima carvão vegetal e gera mana."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:livingrock", "count": 16 } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "mana_pool",
+      "x": 8, "y": 5, "shape": "rsquare", "size": 1.25,
+      "icon": "botania:mana_pool",
+      "deps": ["pure_daisy"],
+      "title": { "en": "A Pool of Mana", "pt": "Uma Piscina de Mana" },
+      "description": {
+        "en": [
+          "A &amana spreader&r carries mana from flowers to a &amana pool&r. Items dropped into a full pool are &ainfused&r.",
+          "Mana does what a void island cannot: &acharcoal into coal&r, &aa water bucket into powder snow&r, &aredstone blocks into rose quartz&r, and the earth kind of slime seeds and saplings into their &bsky&r kind."
+        ],
+        "pt": [
+          "Um &adistribuidor de mana&r leva mana das flores até uma &apiscina de mana&r. Itens jogados numa piscina cheia são &ainfundidos&r.",
+          "A mana faz o que uma ilha no vazio não consegue: &acarvão vegetal em carvão&r, &abalde de água em neve fofa&r, &ablocos de redstone em quartzo rosa&r, e sementes e mudas de slime da terra na versão do &bcéu&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:mana_pool" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "manasteel",
+      "x": 10, "y": 5,
+      "icon": "botania:manasteel_ingot",
+      "deps": ["mana_pool"],
+      "title": { "en": "Manasteel", "pt": "Aço de Mana" },
+      "description": {
+        "en": [ "Iron infused in the pool becomes &amanasteel&r. Mana powder (gunpowder, redstone, glowstone or sugar in the pool) joins it in every rune." ],
+        "pt": [ "Ferro infundido na piscina vira &aaço de mana&r. Pó de mana (pólvora, redstone, pedra luminosa ou açúcar na piscina) entra com ele em toda runa." ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:manasteel_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "runic_altar",
+      "x": 12, "y": 5,
+      "icon": "botania:runic_altar",
+      "deps": ["manasteel"],
+      "title": { "en": "The Runic Altar", "pt": "O Altar Rúnico" },
+      "description": {
+        "en": [
+          "Runes are made on the &arunic altar&r: fill it with mana, drop the ingredients, add livingrock and strike it with a wand.",
+          "Act III reaches the runes of &bwater&r, &2earth&r, &fair&r and &esummer&r. Fire, and the runes built on it, need the Nether."
+        ],
+        "pt": [
+          "Runas são feitas no &aaltar rúnico&r: encha de mana, jogue os ingredientes, adicione rocha viva e bata com uma varinha.",
+          "O Ato III alcança as runas da &báguar&r, da &2terra&r, do &far&r e do &everão&r. O fogo, e as runas feitas com ele, precisam do Nether."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:runic_altar" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "rune_water",
+      "x": 14, "y": 4,
+      "icon": "botania:rune_water",
+      "deps": ["runic_altar"],
+      "title": { "en": "Rune of Water", "pt": "Runa da Água" },
+      "description": {
+        "en": [ "Bone meal, sugar cane and a fishing rod, with manasteel and mana powder." ],
+        "pt": [ "Farinha de osso, cana-de-açúcar e uma vara de pesca, com aço de mana e pó de mana." ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:rune_water" } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "rune_earth",
+      "x": 14, "y": 6,
+      "icon": "botania:rune_earth",
+      "deps": ["runic_altar"],
+      "title": { "en": "Rune of Earth", "pt": "Runa da Terra" },
+      "description": {
+        "en": [ "Stone, a block of coal and a mushroom. The island grows only charcoal: &ainfuse charcoal into coal&r in the mana pool." ],
+        "pt": [ "Pedra, um bloco de carvão e um cogumelo. A ilha só dá carvão vegetal: &ainfunda carvão vegetal em carvão&r na piscina de mana." ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:rune_earth" } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "rune_air",
+      "x": 16, "y": 4,
+      "icon": "botania:rune_air",
+      "deps": ["runic_altar"],
+      "title": { "en": "Rune of Air", "pt": "Runa do Ar" },
+      "description": {
+        "en": [ "A carpet, a feather and string: the sheep and chickens of Act I." ],
+        "pt": [ "Um tapete, uma pena e linha: as ovelhas e galinhas do Ato I." ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:rune_air" } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "rune_summer",
+      "x": 16, "y": 6, "shape": "rsquare", "size": 1.25,
+      "icon": "botania:rune_summer",
+      "deps": ["rune_earth", "rune_air"],
+      "title": { "en": "Rune of Summer", "pt": "Runa do Verão" },
+      "description": {
+        "en": [
+          "Earth and air, two sand, a slime ball and a melon slice.",
+          "&6Summer is the season of storms and fire.&r This rune is the heart of the Nether sigil."
+        ],
+        "pt": [
+          "Terra e ar, duas areias, uma bola de slime e uma fatia de melancia.",
+          "&6O verão é a estação das tempestades e do fogo.&r Esta runa é o coração do sigilo do Nether."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:rune_summer" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "sky_seeds",
+      "x": 10, "y": 2.5,
+      "icon": "tconstruct:sky_slime_grass_seeds",
+      "deps": ["slime_tree", "mana_pool"],
+      "title": { "en": "Brighter Slime", "pt": "Slime Mais Claro" },
+      "description": {
+        "en": [
+          "Drop earth slimy grass seeds into the mana pool: they come out as &bsky slimy grass seeds&r. A slime sapling becomes a &bsky slime sapling&r (skyroot) the same way.",
+          "Plant a second meadow of sky slimy grass. Only &bsky slimes&r spawn there."
+        ],
+        "pt": [
+          "Jogue sementes de grama gosmenta da terra na piscina de mana: elas saem como &bsementes de grama gosmenta do céu&r. Uma muda de slime vira &bmuda de slime do céu&r (raiz-celeste) do mesmo jeito.",
+          "Plante um segundo campo de grama gosmenta do céu. Só &bslimes do céu&r nascem lá."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:sky_slime_grass_seeds", "count": 4 } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "sky_slime",
+      "x": 12, "y": 2.5,
+      "icon": "tconstruct:sky_slime_ball",
+      "deps": ["sky_seeds"],
+      "title": { "en": "Sky Slime", "pt": "Slime do Céu" },
+      "description": {
+        "en": [ "Sky slimes melt into &bliquid sky slime&r and drop &bsky slime balls&r. Sky slime is the binder of slimesteel and the overslime modifier." ],
+        "pt": [ "Slimes do céu derretem em &bslime do céu líquido&r e soltam &bbolas de slime do céu&r. O slime do céu é o ligante do aço-slime e do modificador sobreslime." ]
+      },
+      "tasks": [ { "type": "kill", "entity": "tconstruct:sky_slime", "value": 10 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "slimesteel",
+      "x": 14, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:slimesteel_ingot",
+      "deps": ["sky_slime"],
+      "title": { "en": "Slimesteel", "pt": "Aço-Slime" },
+      "description": {
+        "en": [
+          "Iron, liquid sky slime and seared stone alloy into &aslimesteel&r: the best tool metal before the Nether, and it repairs itself with overslime."
+        ],
+        "pt": [
+          "Ferro, slime do céu líquido e pedra chamuscada formam a liga &aaço-slime&r: o melhor metal de ferramenta antes do Nether, e ele se repara com sobreslime."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:slimesteel_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "freezing_pit",
+      "x": 4, "y": 7.5,
+      "icon": "minecraft:powder_snow_bucket",
+      "deps": ["slime_seed"],
+      "title": { "en": "The Freezing Pit", "pt": "O Poço Congelante" },
+      "description": {
+        "en": [
+          "A skeleton that stands in &bpowder snow&r for about 20 seconds freezes into a &bstray&r. In this pack &bstrays melt into zinc&r.",
+          "Powder snow is free in &bwinter&r: a cauldron left out in the snowfall fills with it. Out of season, infuse a water bucket in a mana pool.",
+          "",
+          "&7Route the skeletons of your mob farm through a powder snow pit before they fall into the smeltery. Powder snow is never used up.&r"
+        ],
+        "pt": [
+          "Um esqueleto que fica uns 20 segundos em &bneve fofa&r congela e vira um &berrante&r. Neste pack &berrantes derretem em zinco&r.",
+          "A neve fofa é de graça no &binverno&r: um caldeirão deixado na neve se enche dela. Fora de época, infunda um balde de água numa piscina de mana.",
+          "",
+          "&7Faça os esqueletos da sua fazenda de monstros passarem por um poço de neve fofa antes de cair na fundição. A neve fofa nunca se gasta.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:powder_snow_bucket" } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "zinc",
+      "x": 6, "y": 7.5,
+      "icon": "create:zinc_ingot",
+      "deps": ["freezing_pit"],
+      "title": { "en": "Cold Metal", "pt": "Metal Frio" },
+      "description": {
+        "en": [ "Strays melt into &bmolten zinc&r, and a stray head (beheading) melts into a whole ingot. Cast it into ingots." ],
+        "pt": [ "Errantes derretem em &bzinco derretido&r, e uma cabeça de errante (decapitação) derrete num lingote inteiro. Molde em lingotes." ]
+      },
+      "tasks": [ { "type": "item", "item": "create:zinc_ingot", "count": 8 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "brass",
+      "x": 8, "y": 7.5, "shape": "rsquare", "size": 1.25,
+      "icon": "create:brass_ingot",
+      "deps": ["zinc", "slime_ball"],
+      "title": { "en": "Slime Flux", "pt": "Fundente de Slime" },
+      "description": {
+        "en": [
+          "Copper and zinc alloy into brass only with a splash of &aliquid slime&r as flux: 90 mB copper, 90 mB zinc and 25 mB slime give two ingots.",
+          "The same rule holds for pig iron. Brass is a Tinkers' material and the metal of Create's second tier."
+        ],
+        "pt": [
+          "Cobre e zinco só formam latão com um pouco de &aslime líquido&r como fundente: 90 mB de cobre, 90 mB de zinco e 25 mB de slime dão dois lingotes.",
+          "A mesma regra vale para o ferro-porco. O latão é material do Tinkers e o metal do segundo nível do Create."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:brass_ingot", "count": 8 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "brass_casing",
+      "x": 10, "y": 7.5,
+      "icon": "create:brass_casing",
+      "deps": ["brass"],
+      "title": { "en": "Brass Casing", "pt": "Revestimento de Latão" },
+      "description": {
+        "en": [ "Use a brass ingot on stripped logs for &abrass casing&r, the frame of Create's smarter machines." ],
+        "pt": [ "Use um lingote de latão em troncos descascados para ter &arevestimento de latão&r, a base das máquinas mais espertas do Create." ]
+      },
+      "tasks": [ { "type": "item", "item": "create:brass_casing", "count": 4 } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "electron_tube",
+      "x": 12, "y": 7.5,
+      "icon": "create:electron_tube",
+      "deps": ["brass_casing", "mana_pool"],
+      "title": { "en": "Rose Quartz Without Quartz", "pt": "Quartzo Rosa sem Quartzo" },
+      "description": {
+        "en": [
+          "Electron tubes need polished rose quartz, and quartz lives in the Nether. Mana finds another way: &ainfuse a block of redstone&r in the pool for rose quartz, then polish it with sandpaper."
+        ],
+        "pt": [
+          "Válvulas eletrônicas precisam de quartzo rosa polido, e quartzo vive no Nether. A mana acha outro caminho: &ainfunda um bloco de redstone&r na piscina para ter quartzo rosa, depois polia com lixa."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:electron_tube", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:redstone", "count": 18 } ]
+    },
+    {
+      "key": "mechanical_crafter",
+      "x": 14, "y": 7.5,
+      "icon": "create:mechanical_crafter",
+      "deps": ["electron_tube"],
+      "title": { "en": "Mechanical Crafters", "pt": "Fabricadores Mecânicos" },
+      "description": {
+        "en": [ "Crafters chain into big grids for recipes too large for a crafting table, and they never get tired. Each craft gives three; the crushing wheel needs 21 (five by five, corners empty)." ],
+        "pt": [ "Fabricadores se juntam em grades grandes para receitas maiores que a bancada, e nunca se cansam. Cada receita dá três; a roda trituradora precisa de 21 (cinco por cinco, sem os cantos)." ]
+      },
+      "tasks": [ { "type": "item", "item": "create:mechanical_crafter", "count": 21 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "crushing_wheel",
+      "x": 16, "y": 7.5,
+      "icon": "create:crushing_wheel",
+      "deps": ["mechanical_crafter"],
+      "title": { "en": "Crushing Wheels", "pt": "Rodas Trituradoras" },
+      "description": {
+        "en": [ "Andesite alloy, planks and stone on the crafter grid make &acrushing wheels&r. A pair crushes what falls between them, and kills what walks in." ],
+        "pt": [ "Liga de andesito, tábuas e pedra na grade de fabricadores fazem &arodas trituradoras&r. Um par tritura o que cai entre elas, e mata o que entra." ]
+      },
+      "tasks": [ { "type": "item", "item": "create:crushing_wheel", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "deployer",
+      "x": 14, "y": 10,
+      "icon": "create:deployer",
+      "deps": ["electron_tube"],
+      "title": { "en": "A Mechanical Hand", "pt": "Uma Mão Mecânica" },
+      "description": {
+        "en": [ "A &adeployer&r uses whatever it holds, like a player: it places, clicks, and swings a sword." ],
+        "pt": [ "Um &aimplantador&r usa o que estiver segurando, como um jogador: coloca, clica e golpeia com uma espada." ]
+      },
+      "tasks": [ { "type": "item", "item": "create:deployer" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "machine_farm",
+      "x": 16, "y": 10, "shape": "circle", "optional": true,
+      "icon": "minecraft:iron_sword",
+      "deps": ["deployer"],
+      "title": { "en": "Machines Take Over the Farm", "pt": "As Máquinas Assumem a Fazenda" },
+      "description": {
+        "en": [
+          "Act II farmed by hand; Act III farms by machine. Give a deployer a sword and let it guard the mob farm, or crushing wheels at the drop.",
+          "&7Tick this when your farm runs with nobody near.&r"
+        ],
+        "pt": [
+          "O Ato II cultivou à mão; o Ato III cultiva com máquinas. Dê uma espada a um implantador e deixe-o vigiar a fazenda de monstros, ou rodas trituradoras na queda.",
+          "&7Marque quando a fazenda funcionar sem ninguém por perto.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "bees",
+      "x": 4, "y": 10,
+      "icon": "minecraft:bee_nest",
+      "deps": ["slime_seed"],
+      "title": { "en": "Bees for Pig Iron", "pt": "Abelhas para Ferro-Porco" },
+      "description": {
+        "en": [
+          "Pig iron is iron, meat soup and honey. Place the nest near flowers, hatch the bees beside it, and keep the flowers blooming."
+        ],
+        "pt": [
+          "Ferro-porco é ferro, sopa de carne e mel. Ponha a colmeia perto de flores, solte as abelhas ao lado e mantenha as flores floridas."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:bee_nest" },
+        { "type": "item", "item": "minecraft:bee_spawn_egg", "count": 2 }
+      ]
+    },
+    {
+      "key": "honey",
+      "x": 6, "y": 10,
+      "icon": "minecraft:honey_bottle",
+      "deps": ["bees"],
+      "title": { "en": "Liquid Gold", "pt": "Ouro Líquido" },
+      "description": {
+        "en": [ "A full nest fills a glass bottle with honey. Four bottles make a honey block, which melts into 1000 mB of honey. A campfire under the nest calms the bees." ],
+        "pt": [ "Uma colmeia cheia enche uma garrafa de vidro com mel. Quatro garrafas fazem um bloco de mel, que derrete em 1000 mB de mel. Uma fogueira embaixo da colmeia acalma as abelhas." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:honey_bottle", "count": 8 } ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "pig_iron",
+      "x": 8, "y": 10, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:pig_iron_ingot",
+      "deps": ["honey", "slime_ball"],
+      "title": { "en": "Pig Iron", "pt": "Ferro-Porco" },
+      "description": {
+        "en": [
+          "Molten iron, meat soup (farm animals melt into it), honey and a splash of slime flux make &apig iron&r: tough, and it feeds you as you work."
+        ],
+        "pt": [
+          "Ferro derretido, sopa de carne (animais de fazenda derretem nela), mel e um pouco de fundente de slime fazem &aferro-porco&r: resistente, e te alimenta enquanto trabalha."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:pig_iron_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "sigil",
+      "x": 18.5, "y": 5, "shape": "rsquare", "size": 1.25,
+      "icon": "modpack:nether_sigil",
+      "deps": ["rune_summer", "brass", "slimesteel"],
+      "title": { "en": "The Nether Sigil", "pt": "O Sigilo do Nether" },
+      "description": {
+        "en": [
+          "The Nether is sealed: no portal takes without a key. Pour &a360 mB of molten brass&r over a &erune of summer&r on a casting table, and the rune becomes the &6Nether Sigil&r.",
+          "Brass from Create, slime from Tinkers, a rune from Botania: the whole act in one item."
+        ],
+        "pt": [
+          "O Nether está selado: nenhum portal acende sem uma chave. Despeje &a360 mB de latão derretido&r sobre uma &eruna do verão&r numa mesa de fundição, e a runa vira o &6Sigilo do Nether&r.",
+          "Latão do Create, slime do Tinkers, uma runa do Botania: o ato inteiro num item."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:nether_sigil" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "seal",
+      "x": 21, "y": 5, "shape": "gear", "size": 2,
+      "icon": "minecraft:obsidian",
+      "deps": ["sigil"],
+      "title": { "en": "Breaking the Seal", "pt": "Rompendo o Selo" },
+      "description": {
+        "en": [
+          "Gather the island. Build an obsidian frame, stand together, and &6use the sigil on the inside of the frame&r.",
+          "The seal breaks for &6everyone on your island&r, even those offline, and the portal lights. Beyond it waits cobalt, quartz and fire.",
+          "",
+          "&7The sigil is spent only when the portal lights; an incomplete frame keeps it.&r"
+        ],
+        "pt": [
+          "Reúna a ilha. Monte uma moldura de obsidiana, fiquem juntos e &6use o sigilo na parte de dentro da moldura&r.",
+          "O selo se rompe para &6todos da sua ilha&r, até quem estiver offline, e o portal acende. Do outro lado esperam cobalto, quartzo e fogo.",
+          "",
+          "&7O sigilo só se gasta quando o portal acende; uma moldura incompleta o devolve.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "nether" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    }
+  ]
+}

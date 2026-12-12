@@ -104,6 +104,8 @@ foreach ($ch in $chapters) {
         }
         'kill' { $parts += "entity: `"$($t.entity)`"", "value: $($t.value)L" }
         'checkmark' { }
+        'gamestage' { $parts += "stage: $(ConvertTo-SnbtString $t.stage)" }
+        'dimension' { $parts += "dimension: $(ConvertTo-SnbtString $t.dimension)" }
         default { throw "$qk uses unsupported task type $($t.type)" }
       }
       $i++
@@ -184,7 +186,7 @@ if (Test-Path $modsDir) {
     foreach ($e in $z.Entries) { if ($e.FullName -match '^assets/([a-z0-9_.-]+)/models/item/([a-z0-9_/.-]+)\.json$') { [void]$known.Add("$($Matches[1]):$($Matches[2])") } }
     $z.Dispose()
   }
-  $missing = $usedItems | Where-Object { -not $_.StartsWith('#') -and -not $_.StartsWith('minecraft:') -and -not $known.Contains($_) }
+  $missing = $usedItems | Where-Object { -not $_.StartsWith('#') -and -not $_.StartsWith('minecraft:') -and -not $_.StartsWith('modpack:') -and -not $known.Contains($_) }
   foreach ($m in $missing) { Write-Warning "Unknown item id: $m" }
 }
 Write-Output "Generated $($chapters.Count) chapters, $($questIds.Count) quests, $($lang.en.Count) lang keys"

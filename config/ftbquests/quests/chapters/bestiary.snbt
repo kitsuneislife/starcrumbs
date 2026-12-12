@@ -117,6 +117,42 @@
 			tasks: [{ id: "44427D5F83DB3986", type: "kill", entity: "minecraft:enderman", value: 3L }]
 			rewards: [{ id: "76DEFA384F889090", type: "item", item: "minecraft:ender_pearl", count: 2 }]
 		}
+		{
+			id: "5EACF5E54CA08084"
+			x: 2.0d
+			y: 4.0d
+			shape: "circle"
+			icon: "minecraft:slime_ball"
+			title: "{modpack.quest.bestiary.a3_slime.title}"
+			description: ["{modpack.quest.bestiary.a3_slime.desc0}"]
+			dependencies: ["22E7F76697E5B5A2", "72D53321A6CFAE26"]
+			tasks: [{ id: "0822642610BB74A9", type: "kill", entity: "minecraft:slime", value: 20L }]
+			rewards: [{ id: "19D3A127327D7ADC", type: "item", item: "minecraft:slime_ball", count: 4 }]
+		}
+		{
+			id: "1884B2770D609DF9"
+			x: 4.0d
+			y: 4.0d
+			shape: "circle"
+			icon: "tconstruct:sky_slime_ball"
+			title: "{modpack.quest.bestiary.a3_sky_slime.title}"
+			description: ["{modpack.quest.bestiary.a3_sky_slime.desc0}"]
+			dependencies: ["5EACF5E54CA08084"]
+			tasks: [{ id: "0FA730F9F5800F19", type: "kill", entity: "tconstruct:sky_slime", value: 20L }]
+			rewards: [{ id: "0CC1C1F751C1EB87", type: "item", item: "tconstruct:sky_slime_ball", count: 4 }]
+		}
+		{
+			id: "7E3422DAF4A18D49"
+			x: 6.0d
+			y: 4.0d
+			shape: "circle"
+			icon: "minecraft:powder_snow_bucket"
+			title: "{modpack.quest.bestiary.a3_stray.title}"
+			description: ["{modpack.quest.bestiary.a3_stray.desc0}"]
+			dependencies: ["5EACF5E54CA08084"]
+			tasks: [{ id: "56F999B71DA68601", type: "kill", entity: "minecraft:stray", value: 10L }]
+			rewards: [{ id: "247A06532B50F74D", type: "item", item: "create:zinc_nugget", count: 9 }]
+		}
 	]
 	quest_links: [ ]
 }

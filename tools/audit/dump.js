@@ -10,6 +10,11 @@ ServerEvents.recipes(event => {
   event.forEachRecipe({}, r => {
     auditRecipes[String(r.getOrCreateId())] = r.json
   })
+  // forEachRecipe walks only the recipes loaded from data packs; recipes our
+  // scripts add live in addedRecipes (this file runs last, so all are there).
+  event.addedRecipes.forEach(r => {
+    try { auditRecipes[String(r.getOrCreateId())] = r.json } catch (err) { console.warn(`Audit dump: ${err}`) }
+  })
 })
 
 ServerEvents.loaded(event => {

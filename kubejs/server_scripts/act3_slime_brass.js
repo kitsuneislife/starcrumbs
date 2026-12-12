@@ -1,0 +1,202 @@
+// Act 3 "Slime & Brass" (P4). Design: docs/knowledge/act3-slime-brass.md.
+// Slime comes from a quest seed (earth slime grass seeds and a slime sapling);
+// slimes then spawn on the slimy grass the team plants. Three rules live here:
+//   1. Slime flux: the new act 3 alloys (brass, pig iron) need a splash of
+//      earth slime in the smeltery, so they wait for the slime farm.
+//   2. The Freezing Pit: a skeleton held in powder snow turns into a stray
+//      (vanilla), and strays melt into molten zinc instead of milk.
+//   3. Mana bridges: Botania infuses what a void island lacks (sky slime
+//      seeds, rose quartz for electron tubes, coal, powder snow).
+
+ServerEvents.tags('entity_type', event => {
+  // Strays leave the skeleton melting tag (milk) for their own zinc recipe.
+  // The tag held #minecraft:skeletons, which includes strays.
+  event.remove('tconstruct:meltable/skeleton', '#minecraft:skeletons')
+  event.add('tconstruct:meltable/skeleton', ['minecraft:skeleton', 'minecraft:wither_skeleton'])
+})
+
+ServerEvents.recipes(event => {
+  // ------------------------------------------------------ 2. The Freezing Pit
+  event.custom({
+    type: 'tconstruct:entity_melting',
+    entity: { type: 'minecraft:stray' },
+    result: { tag: 'forge:molten_zinc', amount: 10 },
+    damage: 4
+  }).id('modpack:entity_melting/stray_to_zinc')
+  // The stray head joins the zinc side too (skulls of the other skeletons stay milk).
+  event.remove({ id: 'tconstruct:smeltery/entity_melting/heads/skeleton' })
+  event.custom({
+    type: 'tconstruct:melting',
+    ingredient: [{ item: 'minecraft:skeleton_skull' }, { item: 'minecraft:wither_skeleton_skull' }],
+    result: { fluid: 'minecraft:milk', amount: 250 },
+    temperature: 0,
+    time: 47
+  }).id('modpack:melting/skeleton_heads_to_milk')
+  event.custom({
+    type: 'tconstruct:melting',
+    ingredient: { item: 'tconstruct:stray_head' },
+    result: { tag: 'forge:molten_zinc', amount: 90 },
+    temperature: 420,
+    time: 50
+  }).id('modpack:melting/stray_head_to_zinc')
+
+  // ---------------------------------------------------------- 1. Slime flux
+  event.remove({ id: 'tconstruct:smeltery/alloys/molten_brass' })
+  event.custom({
+    type: 'tconstruct:alloy',
+    inputs: [
+      { tag: 'forge:molten_copper', amount: 90 },
+      { tag: 'forge:molten_zinc', amount: 90 },
+      { tag: 'forge:slime', amount: 25 }
+    ],
+    result: { tag: 'forge:molten_brass', amount: 180 },
+    temperature: 605
+  }).id('modpack:alloys/brass_with_slime_flux')
+  event.remove({ id: 'tconstruct:smeltery/alloys/molten_pig_iron' })
+  event.custom({
+    type: 'tconstruct:alloy',
+    inputs: [
+      { tag: 'forge:molten_iron', amount: 90 },
+      { tag: 'tconstruct:meat_soup', amount: 500 },
+      { tag: 'forge:honey', amount: 250 },
+      { tag: 'forge:slime', amount: 25 }
+    ],
+    result: { fluid: 'tconstruct:molten_pig_iron', amount: 180 },
+    temperature: 811
+  }).id('modpack:alloys/pig_iron_with_slime_flux')
+
+  // -------------------------------------------------------- 3. Mana bridges
+  // Sky slimes spawn only on sky slimy grass; mana brightens the earth kind.
+  event.custom({
+    type: 'botania:mana_infusion',
+    input: { item: 'tconstruct:earth_slime_grass_seeds' },
+    output: { item: 'tconstruct:sky_slime_grass_seeds' },
+    mana: 2000
+  }).id('modpack:mana_infusion/sky_slime_grass_seeds')
+  event.custom({
+    type: 'botania:mana_infusion',
+    input: { item: 'tconstruct:earth_slime_sapling' },
+    output: { item: 'tconstruct:sky_slime_sapling' },
+    mana: 5000
+  }).id('modpack:mana_infusion/sky_slime_sapling')
+  // Electron tubes need rose quartz, and quartz is a Nether item (act 4).
+  // Nine redstone and mana make one rose quartz; Create's own recipe stays.
+  event.custom({
+    type: 'botania:mana_infusion',
+    input: { item: 'minecraft:redstone_block' },
+    output: { item: 'create:rose_quartz' },
+    mana: 5000
+  }).id('modpack:mana_infusion/rose_quartz')
+  // Runes of earth need a coal block; the island grows only charcoal.
+  event.custom({
+    type: 'botania:mana_infusion',
+    input: { item: 'minecraft:charcoal' },
+    output: { item: 'minecraft:coal' },
+    mana: 500
+  }).id('modpack:mana_infusion/coal_from_charcoal')
+  // Powder snow for the Freezing Pit outside winter (in winter a cauldron
+  // left in the snowfall fills for free).
+  event.custom({
+    type: 'botania:mana_infusion',
+    input: { item: 'minecraft:water_bucket' },
+    output: { item: 'minecraft:powder_snow_bucket' },
+    mana: 2500
+  }).id('modpack:mana_infusion/powder_snow_bucket')
+
+  // Crushing wheels arrive here, and crushed gold (from dungeon raw gold or
+  // precision mechanism salvage) washes into Nether quartz by default. Quartz
+  // is the Act 4 marker, so washing keeps only the nuggets.
+  event.remove({ id: 'create:splashing/crushed_raw_gold' })
+  event.custom({
+    type: 'create:splashing',
+    ingredients: [{ item: 'create:crushed_raw_gold' }],
+    results: [{ item: 'minecraft:gold_nugget', count: 9 }]
+  }).id('modpack:splashing/crushed_raw_gold')
+})
+
+// ------------------------------------------------------- Breaking the Seal
+// The act gate (D-010). Brass cast over a rune of summer makes the Nether
+// sigil; used on a complete obsidian frame it lights the portal and gives the
+// "nether" stage to every member of the island, now and at their next login.
+// The seal itself is kubejs/startup_scripts/nether_seal.js.
+const A3_SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+const A3_NETHER_STAGE = 'nether'
+const A3_SIGIL = 'modpack:nether_sigil'
+
+ServerEvents.recipes(event => {
+  event.custom({
+    type: 'tconstruct:casting_table',
+    cast: { item: 'botania:rune_summer' },
+    cast_consumed: true,
+    fluid: { tag: 'forge:molten_brass', amount: 360 },
+    result: A3_SIGIL,
+    cooling_time: 120
+  }).id('modpack:casting/nether_sigil')
+})
+
+// Island id of a player, or null when they have none (the spawn team).
+function a3IslandId(server, player) {
+  const team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  return team != null && !team.isSpawn() ? String(team.getId()) : null
+}
+
+function a3UnsealedIslands(server) {
+  const data = server.persistentData
+  if (!data.contains('netherUnsealed')) data.put('netherUnsealed', {})
+  return data.getCompound('netherUnsealed')
+}
+
+// Gives the stage to a player whose island broke the seal.
+function a3SyncSeal(server, player) {
+  if (player.stages.has(A3_NETHER_STAGE)) return
+  const island = a3IslandId(server, player)
+  if (island != null && a3UnsealedIslands(server).contains(island)) {
+    player.stages.add(A3_NETHER_STAGE)
+    player.tell(Text.translate('modpack.nether.unsealed').gold())
+  }
+}
+
+BlockEvents.rightClicked('minecraft:obsidian', event => {
+  const { player, server, level } = event
+  if (player == null || event.item.id != A3_SIGIL) return
+  event.cancel()
+  const fire = event.block.offset(event.facing)
+  if (fire.id != 'minecraft:air') return
+
+  // Light the frame as a staged player would; the seal lets it through.
+  const hadStage = player.stages.has(A3_NETHER_STAGE)
+  if (!hadStage) player.stages.add(A3_NETHER_STAGE)
+  fire.set('minecraft:fire')
+  const lit = level.getBlock(fire.pos).id
+  if (lit != 'minecraft:nether_portal') {
+    if (lit == 'minecraft:fire') fire.set('minecraft:air')
+    if (!hadStage) player.stages.remove(A3_NETHER_STAGE)
+    player.displayClientMessage(Text.translate('modpack.nether.frame').gold(), true)
+    return
+  }
+
+  if (!player.isCreative()) event.item.shrink(1)
+  const island = a3IslandId(server, player)
+  if (island != null) a3UnsealedIslands(server).putBoolean(island, true)
+  server.players.forEach(member => {
+    if (member.uuid.equals(player.uuid) || (island != null && a3IslandId(server, member) == island)) {
+      if (!member.stages.has(A3_NETHER_STAGE)) member.stages.add(A3_NETHER_STAGE)
+      member.tell(Text.translate('modpack.nether.unsealed').gold())
+    }
+  })
+  const dim = level.dimension
+  const [x, y, z] = [fire.x + 0.5, fire.y + 0.5, fire.z + 0.5]
+  server.runCommandSilent(`execute in ${dim} run playsound minecraft:block.end_portal.spawn master @a ${x} ${y} ${z} 2 0.8`)
+  server.runCommandSilent(`execute in ${dim} run particle minecraft:soul_fire_flame ${x} ${y} ${z} 1 2 1 0.05 200`)
+  console.info(`act3: ${player.username} broke the Nether seal for island ${island}`)
+})
+
+PlayerEvents.loggedIn(event => a3SyncSeal(event.server, event.player))
+
+// Players who join an unsealed island while online get the stage within 10 s.
+let a3SealTicks = 0
+ServerEvents.tick(event => {
+  if (++a3SealTicks < 200) return
+  a3SealTicks = 0
+  event.server.players.forEach(player => a3SyncSeal(event.server, player))
+})

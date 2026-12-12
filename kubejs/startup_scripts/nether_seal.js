@@ -1,8 +1,8 @@
 // The Nether stays sealed until the Act III team gate (docs/knowledge/act2-smeltery.md).
 // Iron arrives in Act 2, and with it flint and steel; without this seal a team
 // could light a portal and skip Acts 3 and 4. A portal frame only lights when a
-// player within 8 blocks has the "nether" stage, which the Act III gate quest
-// grants. Admins can open it by hand: /kubejs stages add <player> nether
+// player within 8 blocks has the "nether" stage, which the Act III Nether sigil
+// grants (act3_slime_brass.js). Admins can open it by hand: /kubejs stages add <player> nether
 const NETHER_STAGE = 'nether'
 const SEAL_RADIUS_SQ = 8 * 8
 

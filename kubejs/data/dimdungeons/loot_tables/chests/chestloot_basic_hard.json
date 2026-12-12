@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "modpack:act3_basic_hard",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:raw_gold_block", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "create:zinc_ingot", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "tconstruct:sky_slime_ball", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "tconstruct:earth_slime_sapling", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:honey_block", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "minecraft:golden_apple", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:crossbow", "weight": 2, "functions": [{ "function": "minecraft:enchant_with_levels", "levels": { "min": 10, "max": 20 } }] },
+        { "type": "minecraft:item", "name": "minecraft:bow", "weight": 2, "functions": [{ "function": "minecraft:enchant_with_levels", "levels": { "min": 10, "max": 20 } }] },
+        { "type": "minecraft:item", "name": "minecraft:enchanted_book", "weight": 8, "functions": [{ "function": "minecraft:enchant_randomly" }] },
+        { "type": "minecraft:item", "name": "dimdungeons:item_secret_bell", "weight": 3 },
+        { "type": "minecraft:item", "name": "dimdungeons:item_homeward_pearl", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/kit_random", "weight": 8 },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/trophy_1", "weight": 2 }
+      ]
+    }
+  ]
+}

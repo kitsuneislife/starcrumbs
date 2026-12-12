@@ -59,7 +59,29 @@
       "entity:minecraft:pig", "minecraft:porkchop"
     ],
     "3": [
+      // Act 3 design: docs/knowledge/act3-slime-brass.md.
+      // The "slime seed" quest gives earth slime grass seeds and one slime
+      // sapling. Seeds on dirt make slimy grass, where earth slimes spawn at
+      // night (Tinkers' spawn rule); the sapling grows a slime tree whose
+      // leaves drop more saplings. Mana turns both into their sky kind, and
+      // sky slimes spawn on sky slimy grass.
+      "tconstruct:earth_slime_grass_seeds", "tconstruct:earth_slime_sapling",
+      "tconstruct:greenheart_log", "tconstruct:earth_slime_leaves",
+      "tconstruct:skyroot_log", "tconstruct:sky_slime_leaves",
       "entity:minecraft:slime", "minecraft:slime_ball",
+      "entity:tconstruct:sky_slime", "tconstruct:sky_slime_ball",
+      // The Freezing Pit: a skeleton in powder snow turns into a stray, which
+      // melts into zinc. Powder snow comes from a cauldron left in winter
+      // snowfall, so a team could make strays (and zinc) in a late act 2
+      // winter; zinc alone opens only chains and copycats, and brass waits
+      // for the slime flux.
+      "minecraft:powder_snow_bucket", "entity:minecraft:stray",
+      // Bees from the "bees for pig iron" quest (a bee nest can also appear on
+      // a tree grown near flowers; pig iron still needs the slime flux).
+      "entity:minecraft:bee", "minecraft:bee_nest", "minecraft:honey_bottle", "minecraft:honeycomb",
+      // Botania basics: one-off quest seeds for the rune ingredients.
+      "minecraft:sugar_cane", "minecraft:red_mushroom", "minecraft:brown_mushroom",
+      "minecraft:melon_seeds", "minecraft:melon", "minecraft:melon_slice",
       // Floral Fertilizer on grass grows mystical flowers; its recipe needs a
       // slime ball (kubejs/server_scripts/mod_entry_gates.js, Botania block).
       "botania:white_mystical_flower", "botania:orange_mystical_flower", "botania:magenta_mystical_flower",
@@ -111,11 +133,17 @@
     "create:mechanical_press": 2, "create:mechanical_mixer": 2, "create:encased_fan": 2, "create:mechanical_pump": 2,
     "create:millstone": 2, "create:iron_sheet": 2,
     // Create brass and anything that needs a blaze burner come later.
-    "create:brass_ingot": 3, "create:crushing_wheel": 3, "create:mechanical_crafter": 3, "create:zinc_ingot": 3, "create:blaze_burner": 4, "create:precision_mechanism": 5,
+    "create:brass_ingot": 3, "create:crushing_wheel": 3, "create:mechanical_crafter": 3, "create:zinc_ingot": 3, "create:blaze_burner": 4,
+    // The deployer (act 3) assembles precision mechanisms; they open only convenience machines
+    // (mechanical arm, extendo grip, symmetry wand). Their crushed gold salvage no longer washes into quartz.
+    "create:precision_mechanism": 3,
     // Act 3 Slime & Brass.
     "tconstruct:sky_slime_ball": 3, "tconstruct:earth_slime_sapling": 3, "material:tconstruct:slimewood": 3,
     "material:tconstruct:slimesteel": 3, "material:tconstruct:pig_iron": 3,
     "fluid:molten_slimesteel": 3, "tconstruct:slimesteel_ingot": 3, "fluid:slime": 3, "minecraft:slime_ball": 3,
+    "fluid:molten_brass": 3, "fluid:molten_pig_iron": 3, "create:brass_casing": 3, "create:electron_tube": 3,
+    "create:deployer": 3, "tconstruct:sky_slime_sapling": 3, "tconstruct:sky_slime_grass_seeds": 3,
+    "botania:rune_water": 3, "botania:rune_earth": 3, "botania:rune_air": 3, "botania:rune_summer": 3,
     // Act 4 Nether.
     "tconstruct:cobalt_ingot": 4, "material:tconstruct:cobalt": 4, "fluid:molten_cobalt": 4,
     "material:tconstruct:amethyst_bronze": 4, "minecraft:quartz": 4, "minecraft:blaze_rod": 4,
@@ -139,6 +167,7 @@
   "ignore_recipes": {
     "tconstruct:smeltery/melting/metal/copper/smeltery_controller": "Melts the one controller back into the quest copper: finite, not a source",
     "tconstruct:smeltery/melting/metal/iron/bucket": "The kit bucket melts into 3 iron once: finite, and it costs the team its only bucket",
-    "tconstruct:smeltery/melting/metal/iron/tripwire": "Tripwire hooks are rare fishing junk: about 250 catches per iron ingot, a trickle, not a route"
+    "tconstruct:smeltery/melting/metal/iron/tripwire": "Tripwire hooks are rare fishing junk: about 250 catches per iron ingot, a trickle, not a route",
+    "gateways:basic/slime": "Act 3 slime gate (ender pearl, mushrooms, redstone): it summons slimes and rewards only slime drops and xp, which the slime meadow already gives; the other default gates still need blaze rods or eyes of ender"
   }
 }
