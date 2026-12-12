@@ -141,3 +141,16 @@ PlayerEvents.loggedIn(event => {
   const player = event.player, server = event.server
   if (wokenIslands(server).contains(wakeKey(server, player))) grantBlaze(player)
 })
+
+// Players who join a woken island while online wake within 10 s, as the
+// Nether seal (act 3) and the End stage (act 5) do.
+let a4WakeTicks = 0
+ServerEvents.tick(event => {
+  if (++a4WakeTicks < 200) return
+  a4WakeTicks = 0
+  const server = event.server
+  const woken = wokenIslands(server)
+  server.players.forEach(p => {
+    if (!p.stages.has(BLAZE_STAGE) && woken.contains(wakeKey(server, p))) grantBlaze(p)
+  })
+})
