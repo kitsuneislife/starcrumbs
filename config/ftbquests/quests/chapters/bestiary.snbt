@@ -156,7 +156,7 @@
 		{
 			id: "3A506CE735C16241"
 			x: 2.0d
-			y: 4.5d
+			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:blaze_rod"
 			title: "{modpack.quest.bestiary.a4_blaze.title}"
@@ -168,7 +168,7 @@
 		{
 			id: "29F606D62F5714CE"
 			x: 4.0d
-			y: 4.5d
+			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:wither_skeleton_skull"
 			title: "{modpack.quest.bestiary.a4_wither_skeleton.title}"
@@ -180,7 +180,7 @@
 		{
 			id: "2240E2AAC7AD027B"
 			x: 6.0d
-			y: 4.5d
+			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:gold_ingot"
 			title: "{modpack.quest.bestiary.a4_piglin.title}"
@@ -192,7 +192,7 @@
 		{
 			id: "10446E20B1509943"
 			x: 8.0d
-			y: 4.5d
+			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:magma_cream"
 			title: "{modpack.quest.bestiary.a4_magma_cube.title}"
@@ -204,7 +204,7 @@
 		{
 			id: "51CCD539F2D41FE5"
 			x: 10.0d
-			y: 4.5d
+			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:ghast_tear"
 			title: "{modpack.quest.bestiary.a4_ghast.title}"

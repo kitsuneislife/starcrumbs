@@ -42,11 +42,11 @@ hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
-hash = "9070d612df413d2cccf52e62be3d8ee1ec409c4333d3d0f9d6ba4ec34b3f5651"
+hash = "5484de8d26457edd48270db5cf9a22a2e70dd774c220af6c6bd8aa435395ffdd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "c432f7cd6cde4658ca9e4db5e59371c5cab7b99572b2c4ea0f6f8cfe5fc91627"
+hash = "4f51e84a0f6de98ad6e37b2a412e87d72e2a2a5916d048271eb34c7608a0b9d9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
@@ -174,7 +174,7 @@ hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "abd7fff73ae9b8504e2074a3ee4a2f35cf44315779e4525b8ca968d855574b60"
+hash = "763155f604c31f591ab1b25c3847e862ebcaeba14ba75f1454e7d71a84087edf"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"

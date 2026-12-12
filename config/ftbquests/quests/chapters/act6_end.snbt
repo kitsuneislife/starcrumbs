@@ -148,8 +148,8 @@
 		}
 		{
 			id: "44EE96DB15786CAA"
-			x: 2.0d
-			y: 2.0d
+			x: -2.0d
+			y: 3.0d
 			shape: "circle"
 			icon: "tconstruct:ender_slime_ball"
 			title: "{modpack.quest.act6_end.ender_slime.title}"
@@ -160,7 +160,7 @@
 		}
 		{
 			id: "49CF2EA1FC620F8F"
-			x: 0.0d
+			x: -2.0d
 			y: 1.5d
 			icon: "tconstruct:ender_slime_crystal"
 			title: "{modpack.quest.act6_end.ender_geode.title}"

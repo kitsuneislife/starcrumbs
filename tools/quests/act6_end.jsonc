@@ -245,7 +245,7 @@
     },
     {
       "key": "ender_slime",
-      "x": 2, "y": 2, "shape": "circle",
+      "x": -2, "y": 3, "shape": "circle",
       "icon": "tconstruct:ender_slime_ball",
       "deps": ["outer"],
       "title": { "en": "Ender Slime", "pt": "Slime do Ender" },
@@ -262,7 +262,7 @@
     },
     {
       "key": "ender_geode",
-      "x": 0, "y": 1.5, "optional": true,
+      "x": -2, "y": 1.5, "optional": true,
       "icon": "tconstruct:ender_slime_crystal",
       "deps": ["ender_slime"],
       "title": { "en": "Ender Geode", "pt": "Geodo do Ender" },

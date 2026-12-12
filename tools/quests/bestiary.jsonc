@@ -169,7 +169,7 @@
     // ----------------------------------------------- Act 4 Nether (a4_)
     {
       "key": "a4_blaze",
-      "x": 2, "y": 4.5, "shape": "circle",
+      "x": 2, "y": 6, "shape": "circle",
       "icon": "minecraft:blaze_rod",
       "deps": ["intro"],
       "title": { "en": "Blaze", "pt": "Blaze" },
@@ -182,7 +182,7 @@
     },
     {
       "key": "a4_wither_skeleton",
-      "x": 4, "y": 4.5, "shape": "circle",
+      "x": 4, "y": 6, "shape": "circle",
       "icon": "minecraft:wither_skeleton_skull",
       "deps": ["a4_blaze"],
       "title": { "en": "Wither Skeleton", "pt": "Esqueleto Wither" },
@@ -195,7 +195,7 @@
     },
     {
       "key": "a4_piglin",
-      "x": 6, "y": 4.5, "shape": "circle",
+      "x": 6, "y": 6, "shape": "circle",
       "icon": "minecraft:gold_ingot",
       "deps": ["a4_wither_skeleton"],
       "title": { "en": "Piglin", "pt": "Piglin" },
@@ -208,7 +208,7 @@
     },
     {
       "key": "a4_magma_cube",
-      "x": 8, "y": 4.5, "shape": "circle",
+      "x": 8, "y": 6, "shape": "circle",
       "icon": "minecraft:magma_cream",
       "deps": ["a4_piglin"],
       "title": { "en": "Magma Cube", "pt": "Cubo de Magma" },
@@ -221,7 +221,7 @@
     },
     {
       "key": "a4_ghast",
-      "x": 10, "y": 4.5, "shape": "circle",
+      "x": 10, "y": 6, "shape": "circle",
       "icon": "minecraft:ghast_tear",
       "deps": ["a4_magma_cube"],
       "title": { "en": "Ghast", "pt": "Ghast" },
