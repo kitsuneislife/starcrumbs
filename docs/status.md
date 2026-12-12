@@ -11,7 +11,7 @@
 - Skyblock Builder still uses its default start (vanilla-skyblock chest: ice, lava, sand, melon, cactus, sugar cane, obsidian); kitsuneislife wants a different direction.
 
 ## Next step
-1. Phase 2 (design): full progression, quests, objectives and a custom start, researched and drafted in `docs/knowledge/progression.md`.
+1. Phase 2 (design): draft written in [knowledge/progression.md](knowledge/progression.md); waits for kitsuneislife's feedback and the open decisions (clay/gravel/lava, team sync, distribution).
 2. Then implement it in phases (start island, resource loop, chapter by chapter).
 
 ## Open risks

@@ -8,8 +8,11 @@
 - [knowledge/landscape.md](knowledge/landscape.md): modding landscape in 2026-12 and the candidate bases.
 - [knowledge/workflow.md](knowledge/workflow.md): packwiz, repo layout, test loop, releases.
 - [knowledge/customization.md](knowledge/customization.md): customization ladder, baseline mods, own-mod setup, pitfalls.
+- [knowledge/progression.md](knowledge/progression.md): draft of the full progression (acts, hubs, start island, open decisions).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.
   - `2026-12-12-skyblock-exploration.md`: island frameworks, sieve-free resources, dungeons, mob mods.
   - `2026-12-12-seasons-economy-progression.md`: seasons and HUD, coins, magic/tech mods, performance.
+  - `2026-12-12-quests-progression.md`: quest mod, gating, pack patterns, custom start, coins.
+  - `2026-12-12-resources-tinkers-tiers.md`: Tinkers tiers, sieve-free sources, tier gates.
