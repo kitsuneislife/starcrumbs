@@ -196,6 +196,17 @@
 			rewards: [{ id: "2D0454E65E282F87", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
+			id: "2CE35FFE21CE8BEF"
+			x: 6.0d
+			y: 5.5d
+			icon: "minecraft:lapis_lazuli"
+			title: "{modpack.quest.act4_nether.soul_stain.title}"
+			description: ["{modpack.quest.act4_nether.soul_stain.desc0}", "{modpack.quest.act4_nether.soul_stain.desc1}"]
+			dependencies: ["13CEE12DDCFF5C59", "52B3740A854544DD"]
+			tasks: [{ id: "6D2DCB506B1085F9", type: "item", item: "minecraft:lapis_lazuli", count: 16L }]
+			rewards: [{ id: "7E2D4406C5024BA7", type: "item", item: "create:encased_fan", count: 1 }]
+		}
+		{
 			id: "1F3AB45910BF370B"
 			x: 2.0d
 			y: 7.0d
@@ -257,7 +268,7 @@
 			icon: "minecraft:enchanting_table"
 			title: "{modpack.quest.act4_nether.enchanting.title}"
 			description: ["{modpack.quest.act4_nether.enchanting.desc0}", "{modpack.quest.act4_nether.enchanting.desc1}"]
-			dependencies: ["29D3B68FEF9263A1"]
+			dependencies: ["29D3B68FEF9263A1", "2CE35FFE21CE8BEF"]
 			tasks: [{ id: "5259FCAACD505B5C", type: "item", item: "minecraft:enchanting_table", count: 1L }]
 			rewards: [{ id: "1EF70880EFE24F26", type: "item", item: "minecraft:lapis_lazuli", count: 32 }]
 		}

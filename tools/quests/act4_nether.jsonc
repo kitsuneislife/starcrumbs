@@ -323,6 +323,25 @@
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
     },
     {
+      "key": "soul_stain",
+      "x": 6, "y": 5.5,
+      "icon": "minecraft:lapis_lazuli",
+      "deps": ["living_geode", "blaze_rods"],
+      "title": { "en": "Soul-Stained", "pt": "Manchada de Alma" },
+      "description": {
+        "en": [
+          "There is no lapis under a floating island. But blow &bsoul fire&r through an encased fan onto &damethyst shards&r and the stone drinks the blue: each shard becomes &9lapis&r.",
+          "Soul sand or soul soil from the Nether, with fire on it, makes the flame. Your living geode feeds the fan forever."
+        ],
+        "pt": [
+          "Não há lápis debaixo de uma ilha flutuante. Mas sopre &bfogo de alma&r por um ventilador revestido sobre &dfragmentos de ametista&r e a pedra bebe o azul: cada fragmento vira &9lápis&r.",
+          "Areia ou terra das almas do Nether, com fogo em cima, faz a chama. Sua geode viva alimenta o ventilador para sempre."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:lapis_lazuli", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "create:encased_fan" } ]
+    },
+    {
       "key": "arcane",
       "x": 2, "y": 7,
       "icon": "irons_spellbooks:arcane_essence",
@@ -421,7 +440,7 @@
       "key": "enchanting",
       "x": 6, "y": 8.5,
       "icon": "minecraft:enchanting_table",
-      "deps": ["cobalt_ingot"],
+      "deps": ["cobalt_ingot", "soul_stain"],
       "title": { "en": "Words of Power", "pt": "Palavras de Poder" },
       "description": {
         "en": [

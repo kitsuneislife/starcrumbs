@@ -18,6 +18,7 @@ The act starts when the act 3 gate unseals the portal (D-010). The Nether is rea
 ## Tinkers T3
 - **Cobalt** melts at lava heat; its molten diamond byproduct is the act's diamond source, so the gem cast (a quest reward) turns cobalt mining into diamonds without a new recipe.
 - **Amethyst bronze** (copper + amethyst) needs amethyst, which a void island has none of. The **living geode** (D-023) is a casting basin recipe: 1000 mB of molten quartz poured over smooth basalt (consumed) gives a budding amethyst, which grows clusters on the island.
+- **Lapis** (D-044): no void world has it, and enchanting needs it. A soul-fire fan (Create haunting) turns each amethyst shard from the living geode into one lapis; quest *Soul-Stained* teaches it before *Words of Power*.
 - **Plate armor** upgrades with cobalt plates; slimesteel and pig iron come from act 3 (L1) and are used here as T3 materials.
 - **Slot modifiers** stay at their Tinkers defaults: wither skeleton skulls (recapitated), music discs (harmonious, Cataclysm boss discs included), echo shards (soulbound, act 3 dungeon loot).
 
@@ -45,7 +46,7 @@ The team forges a **Wakening Ember** (shaped: ignitium ingot from Ignis, four am
 | Dimensional Dungeons | advanced key | quest reward `/dimdungeons givekey advanced`; the advanced loot holds diamond gear, ancient debris, ghast tears and shulker boxes (see risks) |
 
 ## Quests
-Chapter `tools/quests/act4_nether.jsonc` (order 4, bilingual, 31 quests): crossing, Nether trade and fortress, cobalt and the gem cast, the living geode and amethyst bronze, the blaze burner and deep stone, Iron's Spells, Apotheosis, Mystical Agriculture, the bosses, the ember and the gate. The first quest depends on `act2_smeltery/foundry` until the act 3 gate exists; relink it then. New task types in `tools/build-quests.ps1`: `dimension`, `structure`, `gamestage`. The Bestiary gains an act 4 row (`a4_` keys): blaze, wither skeleton, piglin, magma cube, ghast.
+Chapter `tools/quests/act4_nether.jsonc` (order 4, bilingual, 32 quests): crossing, Nether trade and fortress, cobalt and the gem cast, the living geode and amethyst bronze, the blaze burner and deep stone, Iron's Spells, Apotheosis, Mystical Agriculture, the bosses, the ember and the gate. The first quest depends on the act 3 gate `act3_slime_brass/seal`. New task types in `tools/build-quests.ps1`: `dimension`, `structure`, `gamestage`. The Bestiary gains an act 4 row (`a4_` keys): blaze, wither skeleton, piglin, magma cube, ghast.
 
 ## How it was checked
 - `pwsh tools/smoke-server.ps1 -Fresh -AcceptEula -Dump -Tests` (2026-12-12): Done, 0 crashes, 0 KubeJS errors, all 12 console tests pass, 10 of them from `act4.txt` [measured]. IronsLib's patreon ping sometimes logs one network ERROR line (`iron431-patreon-service`, `ConnectException`); it is not from the pack and a rerun clears it.

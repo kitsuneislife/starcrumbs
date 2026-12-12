@@ -41,6 +41,15 @@ ServerEvents.recipes(event => {
     cooling_time: 300
   }).id('modpack:casting/living_geode')
 
+  // Soul-stained amethyst: a soul-fire fan (Create haunting) turns amethyst
+  // shards into lapis. A void world has no lapis, and the enchanting table
+  // (Apotheosis, this act) and Botania's terra plate (act 5) both need it.
+  event.custom({
+    type: 'create:haunting',
+    ingredients: [{ item: 'minecraft:amethyst_shard' }],
+    results: [{ item: 'minecraft:lapis_lazuli' }]
+  }).id('modpack:haunting/lapis_from_amethyst')
+
   // Deep stone under heat and pressure: a heated basin (blaze burner) presses
   // cobblestone into cobbled deepslate, for polished deepslate (scroll forge)
   // and Apotheosis' gem-fused slate.

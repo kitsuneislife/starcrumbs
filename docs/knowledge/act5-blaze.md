@@ -61,6 +61,6 @@ No coin mod and no raw power: keys, rare templates and cosmetics only. Acts 3, 4
 ## Open risks and playtest checks
 - The pig test shows the seal holds, but no negative control (a staged player) runs in the console [inferred].
 - Do Magma Tide cubes reach the smeltery interior and melt there? Depends on gate placement [unverified in game].
-- The terra plate multiblock needs lapis blocks; a void world has no lapis source yet (Act 3 or 4 must provide it) [inferred].
+- The terra plate multiblock needs lapis blocks: they come from soul-stained amethyst in act 4 (D-044).
 - Ignis and the Monstrosity only spawn where Act 4's Nether generates their structures [unverified].
 - Gate quest balance (debris per Ancient Forge run, 6) and Market prices need a playtest.
