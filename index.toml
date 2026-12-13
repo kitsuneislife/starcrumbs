@@ -53,6 +53,10 @@ file = "config/farmersdelight-common.toml"
 hash = "bc6f1081c7f27d982905884380ac22e4c61832dd469563c4993cf40d69cfa169"
 
 [[files]]
+file = "config/forgivingvoid-common.toml"
+hash = "884c217eb9b1991d94682a2999a65004332165765e22dd335a13bf88732ed12d"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
@@ -294,11 +298,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "ae29887bd8cf4fd6ed3402bb839472871afe4a0a684664acc424024afa4689e9"
+hash = "ac8063249b58e303356d34c41182ef9eed92aaedee5ec24072dfdc399d64326f"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "e1254503abe785be4f67db605d70e63a6c066d48bc543f14b1470914b13b5969"
+hash = "f201bfbabc2198f81b7d0c33e01384ec8748a6be72554aa749bff57d4338de49"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -2014,7 +2018,7 @@ hash = "2c3777eaa1a2714030992cf9ebebbf56bfd2a59ce2e7e07324488ecb82d28593"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/guide.js"
-hash = "790130ac370661ac3638e02058e7d38e907491979d3a5f4e8dbdaf5106994cbe"
+hash = "803948bf0cb1b4fc8675f9606f14558eff14f52bf8d4eb51501b92a328ece502"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/journey.js"
@@ -2051,6 +2055,10 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
 hash = "c0491dd4ef262d9f645cfe30e0f24b07f911a45bbfb08badff573397b17dd1e6"
+
+[[files]]
+file = "kubejs/server_scripts/void_rescue.js"
+hash = "e8f878469061c663e3d1dd92edec7c5d2e0103ce36c6f34ce98442aa6cde629c"
 
 [[files]]
 file = "kubejs/server_scripts/waystones.js"
@@ -2363,6 +2371,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
+metafile = true
+
+[[files]]
+file = "mods/forgiving-void.pw.toml"
+hash = "7e46c4f7183e122b18e0539bdc2a10554647bee36af197894c0919a33cc06276"
 metafile = true
 
 [[files]]

@@ -1437,7 +1437,7 @@
   "modpack.quest.welcome.tools.desc2": "&b Jade&r: olhe para um bloco para ver o que ele é e o que guarda.",
   "modpack.quest.welcome.tools.desc3": "&b Mouse Tweaks&r: arraste para mover pilhas, role a rodinha para mover um item.",
   "modpack.quest.welcome.tools.desc4": "&b Lixeira&r: ao lado do seu inventário.",
-  "modpack.quest.welcome.tools.desc5": "&b Corpse&r: quando você morre, seus itens esperam num corpo onde você caiu.",
+  "modpack.quest.welcome.tools.desc5": "&b Túmulos&r: quando você morre, um túmulo no chão firme mais perto guarda todos os seus itens, e só você pode abri-lo. Caiu da ilha? O céu te devolve a ela, com um tombo.",
   "modpack.quest.welcome.tools.desc7": "&eTodo item diz por que está aqui.&r Passe o mouse: uma &6linha dourada&r (\"Ato 2: ...\") diz qual ato libera o item e como; uma &3linha azul&r (\"Serve para: ...\") diz para que ele serve. No JEI, itens com um truque escondido (lama, argila, lava, palha, sementes) têm uma página de &binformação&r.",
   "modpack.quest.welcome.seasons.title": "A Virada das Estações",
   "modpack.quest.welcome.seasons.desc0": "O tempo importa aqui. Primavera, verão, outono e inverno duram 24 dias cada, e o HUD no canto mostra o dia, a hora, o clima e a estação.",

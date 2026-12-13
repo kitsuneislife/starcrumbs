@@ -10,7 +10,8 @@
 //     a calm day, at most one per in-game day, and only to members she has not
 //     spoken to for 10 minutes (global.littleStar.quietFor).
 //  3. First deaths: on each of the first three deaths, a comfort line and one
-//     tip, once each, when the player has respawned.
+//     tip, once each, when the player has respawned. A void fall is no death
+//     (Forgiving Void, void_rescue.js): the first one gets the edge tip on landing.
 // State: player.persistentData.littleStarGuide {deaths, tips, pendingDeath,
 // pendingTip}; server.persistentData.littleStar.guide.islands[island] {act,
 // done, since, hintDay, hints<act>}. Admin: /littlestar guide reset (test only).
@@ -246,8 +247,8 @@
 
   // ---- first deaths --------------------------------------------------------
 
-  // Tip numbers: 1 Corpse keeps the items, 2 beds set the spawn, 3 edge fences.
-  // A fall or the void gets the edge tip first.
+  // Tip numbers: 1 the grave keeps the items, 2 beds set the spawn, 3 edge
+  // fences. A fall or the void gets the edge tip first.
   function pickTip(told, source) {
     let cause = String(source).replace(/^DamageSource \(|\)$/g, '')
     let order = /^(fall|outOfWorld|out_of_world)$/.test(cause) ? [3, 1, 2] : [1, 2, 3]
@@ -294,6 +295,39 @@
       console.error(`little_star: guide respawn failed: ${err}`)
     }
   })
+
+  // ---- void falls ----------------------------------------------------------
+
+  // Forgiving Void catches a void fall, so it is no death (void_rescue.js,
+  // D-330). The first one still earns the edge tip, said once the player has
+  // landed; it counts as that tip told, not as a death.
+  let LAND_POLL_TICKS = 10, LAND_POLLS = 60
+  global.littleStarVoidFall = player => {
+    try {
+      let st = playerState(player)
+      let told = st.getInt('tips')
+      if ((told & (1 << 3)) != 0) return
+      st.putInt('tips', told | (1 << 3))
+      let server = player.server
+      let uuid = player.getUuid()
+      let polls = 0
+      let wait = () => {
+        let p = server.getPlayerList().getPlayer(uuid)
+        if (p == null) return
+        if (!p.onGround() && ++polls < LAND_POLLS) {
+          server.scheduleInTicks(LAND_POLL_TICKS, wait)
+          return
+        }
+        server.scheduleInTicks(40, () => {
+          let q = server.getPlayerList().getPlayer(uuid)
+          if (q != null) star().say(q, `${KEY}.tip.3`)
+        })
+      }
+      server.scheduleInTicks(LAND_POLL_TICKS, wait)
+    } catch (err) {
+      console.error(`little_star: guide void fall failed: ${err}`)
+    }
+  }
 
   // ---- commands ------------------------------------------------------------
 

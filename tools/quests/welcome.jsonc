@@ -76,7 +76,7 @@
           "&b Jade&r: look at a block to see what it is and what it holds.",
           "&b Mouse Tweaks&r: drag to move stacks, scroll to move single items.",
           "&b Trash slot&r: next to your inventory.",
-          "&b Corpse&r: when you die, your items wait in a corpse where you fell.",
+          "&b Graves&r: when you die, a grave on the nearest solid ground keeps all your items, and only you can open it. Fall off the island and the sky drops you back on it, with a bump.",
           "",
           "&eEvery item says why it is here.&r Hover it: a &6gold line&r (\"Act 2: ...\") tells you which act unlocks it and how; an &3aqua line&r (\"Used for: ...\") tells you what it is for. In JEI, items with a hidden trick (mud, clay, lava, straw, seeds) have an &binformation&r page."
         ],
@@ -86,7 +86,7 @@
           "&b Jade&r: olhe para um bloco para ver o que ele é e o que guarda.",
           "&b Mouse Tweaks&r: arraste para mover pilhas, role a rodinha para mover um item.",
           "&b Lixeira&r: ao lado do seu inventário.",
-          "&b Corpse&r: quando você morre, seus itens esperam num corpo onde você caiu.",
+          "&b Túmulos&r: quando você morre, um túmulo no chão firme mais perto guarda todos os seus itens, e só você pode abri-lo. Caiu da ilha? O céu te devolve a ela, com um tombo.",
           "",
           "&eTodo item diz por que está aqui.&r Passe o mouse: uma &6linha dourada&r (\"Ato 2: ...\") diz qual ato libera o item e como; uma &3linha azul&r (\"Serve para: ...\") diz para que ele serve. No JEI, itens com um truque escondido (lama, argila, lava, palha, sementes) têm uma página de &binformação&r."
         ]
