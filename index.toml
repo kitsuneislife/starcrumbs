@@ -22,7 +22,7 @@ hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
 [[files]]
 file = "config/dimdungeons-common-r207.toml"
-hash = "a236995ddc55a0e85ca8141816a50b3266118f14fa7b0eb7c90666a2edf37725"
+hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
@@ -137,12 +137,24 @@ file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
 hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
 
 [[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_easy.json"
+hash = "02679a6bb773bc6491074ab818f3f56f874c302ce57c595e39d7e1822871e437"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_hard.json"
+hash = "ea4b5c554e587c9e7c2922ec72787d9ad266318c48967abbf24749d533407301"
+
+[[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json"
 hash = "8e6cce09453fe28a7656cd9b4b412284159d785a8e46bd55e7cb53bd1861fb7b"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_hard.json"
 hash = "203f86e57df166e62781547087958f0d16ce13c95841f3cd3b749b3c9f9529d3"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_crazy.json"
+hash = "841b505d9179aacd269480ae081d3180d1e706db3842a16f611269a94ad2bdbb"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_lucky.json"
@@ -195,6 +207,10 @@ hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
 hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
+
+[[files]]
+file = "kubejs/server_scripts/dungeons_loot.js"
+hash = "986380746be07d51f13561065d245495478b7192bc8a8b939b8825750e485764"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
