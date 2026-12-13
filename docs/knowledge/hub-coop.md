@@ -16,6 +16,7 @@ Every island is a team (Skyblock Builder team mirrored into an FTB Teams party b
 | Twin Stones (signature) | two sharestones: one at home, one on a friend's island | - |
 | Storm Night | a pig turns into a zombified piglin while one islander is within 48 blocks of it and another stands within 5 blocks of a smeltery controller | `coop_storm_night` |
 | Tide Watch (P10-L12) | two islanders within 64 blocks when their smeltery melts the Iron Tide's 32nd monster (`kubejs/server_scripts/act2_automation.js`, D-120) | `coop_tide_watch` |
+| Copy That (P11-L18, optional) | craft a schematic table and a schematicannon: copy a friend's build with the schematic and quill, print it at home (D-179) | - |
 | Into the Fire, Party of Two, The Far Shore | two islanders within 32 blocks in the Nether, a pocket dungeon, the End | `coop_together_nether`, `_dungeon`, `_end` |
 
 Rewards are time savers (warp scrolls, ender pearls, homeward pearls, fire resistance), never raw power.
@@ -29,7 +30,7 @@ Rewards are time savers (warp scrolls, ender pearls, homeward pearls, fire resis
 Islands sit 8192 blocks apart (`world.json5`), so walking is not an option. `/skyblock visit` has a 3600-tick cooldown and only reaches islands whose team opened visits. Waystones (D-055) are the lasting link: a waystone you touched on a friend's island brings you back any time, and same-colored sharestones link for everyone. Waystones never cross dimensions, so the Nether and End seals still hold.
 
 ## Layout for other lotes
-This file uses x 0 to 8, y -2 to 4.5. Other lotes add co-op quests with a fragment `{ "extends": "coop", ... }` in their own band, with `deps` on `together`:
+This file uses x 0 to 8, y -2 to 4.5 (*Copy That* at 6, 4.5). Other lotes add co-op quests with a fragment `{ "extends": "coop", ... }` in their own band, with `deps` on `together`:
 | Band (y) | Lote |
 |---|---|
 | 6.5 to 8 | L5 (seasons, kitchen) |
@@ -37,6 +38,9 @@ This file uses x 0 to 8, y -2 to 4.5. Other lotes add co-op quests with a fragme
 | 12.5 to 14 | L8 (dungeons, magic) |
 | 15.5 to 17 | L9 (power) |
 | 18.5 to 20 | L10 (AE2) |
+
+## Review (P11, L18)
+The chapter rewarded visiting and linking islands but not sharing what an island built; *Copy That* adds that with Create's schematics, already act 2 (D-179). The Iron Tide no longer follows a visitor to a host's island (D-178). The P10 fragment coop.l13 sits at y 37, far below the other bands; it belongs to its lote, so the move is left to L23. Findings in [the L18 notes](research/notes/2026-12-13-p11-l18-act2-review.md).
 
 ## How it was checked
 - `tools/tests/act2.txt`: the conversion handler counts a lightning-made zombified piglin [console-tested].
