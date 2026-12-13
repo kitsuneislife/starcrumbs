@@ -1,0 +1,60 @@
+{
+  "villagerMaps": {
+    "minecraft:cartographer": [
+      {
+        "tradeLevel": 1,
+        "structure": "idas:castle",
+        "mapName": "Castle Map",
+        "mapIcon": "BANNER_CYAN",
+        "emeraldsRequired": 15,
+        "tradesAllowed": 2,
+        "xpReward": 10,
+        "spawnRegionSearchRadius": 50
+      },
+      {
+        "tradeLevel": 2,
+        "structure": "idas:tinkers_workshop",
+        "mapName": "Tinker's Workshop Map",
+        "mapIcon": "BANNER_CYAN",
+        "emeraldsRequired": 20,
+        "tradesAllowed": 2,
+        "xpReward": 10,
+        "spawnRegionSearchRadius": 50
+      },
+      {
+        "tradeLevel": 3,
+        "structure": "idas:treetop_tavern",
+        "mapName": "Treetop Tavern Map",
+        "mapIcon": "BANNER_ORANGE",
+        "emeraldsRequired": 12,
+        "tradesAllowed": 2,
+        "xpReward": 10,
+        "spawnRegionSearchRadius": 50
+      },
+      {
+        "tradeLevel": 3,
+        "structure": "idas:bearclaw_inn",
+        "mapName": "Bearclaw Inn Map",
+        "mapIcon": "BANNER_BROWN",
+        "emeraldsRequired": 12,
+        "tradesAllowed": 2,
+        "xpReward": 10,
+        "spawnRegionSearchRadius": 50
+      },
+      {
+        "tradeLevel": 3,
+        "structure": "idas:bazaar",
+        "mapName": "Bazaar Map",
+        "mapIcon": "BANNER_YELLOW",
+        "emeraldsRequired": 12,
+        "tradesAllowed": 2,
+        "xpReward": 10,
+        "spawnRegionSearchRadius": 50
+      }
+    ]
+  },
+  "wanderingTraderMap": {
+    "rare": [],
+    "common": []
+  }
+}

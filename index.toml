@@ -129,6 +129,10 @@ file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
 
 [[files]]
+file = "config/quark-common.toml"
+hash = "a7607688fe0148636a575d8358ff8d2bbb7f34a050ed86f5e4b1044f00d4fb2a"
+
+[[files]]
 file = "config/sereneseasons/fertility.toml"
 hash = "e67138d1168068fa5a5ab66f90f9583b87dea826b7e6c0bb77730fe76b275c06"
 
@@ -525,8 +529,88 @@ file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_iceologer.json"
 hash = "63c7eb1171d7eb248b14bedc55b5ec49a87fac5a3d3951d7ddae025f6b4445cf"
 
 [[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/archmages_tower.json"
+hash = "aee0147ea94908e0f6717b29e9aaf02074349a7e3cc330ccad2744eb55b75b3b"
+
+[[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/dread_citadel.json"
+hash = "aee0147ea94908e0f6717b29e9aaf02074349a7e3cc330ccad2744eb55b75b3b"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/archmages_tower/archmages_tower.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/archmages_tower/archmages_tower_library.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/archmages_tower/archmages_tower_treasure.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/dread_citadel/dread_citadel.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/dread_citadel/dread_citadel_library.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/dread_citadel/dread_citadel_throne.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/enchantingtower/enchantingtower_basic_ars.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/enchantingtower/enchantingtower_top_ars.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/haunted_manor/if_haunted_manor.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/loot_tables/chests/labyrinth/if_labyrinth_tomb.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/has_structure/bopmohogany_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/has_structure/bopredwood_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/has_structure/byg_redwood_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/has_structure/bygmohogany_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/structure_set/idas_common.json"
+hash = "f517fc93643bf53a7a9878e5c2c3e9f0863c3b93c4bb011c7bf4bce130c3c469"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/structure_set/idas_rare.json"
+hash = "c1242034f8ec75573aab271e0dfdfa36ed1141af04ff3b41d81597effe0123f9"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/structure_set/idas_small.json"
+hash = "07b3793577042e33f8fdcf406227a00b78f5ba21e430841b43aa5da253895ac3"
+
+[[files]]
+file = "kubejs/data/integrated_api/integrated_structure_map_trades/idas_maps.json"
+hash = "0dfc46b0cf50097c96889375c812816364160f589c7cd288498cf9e746f99945"
+
+[[files]]
 file = "kubejs/data/integrated_api/tags/worldgen/structure/disabled_structures.json"
-hash = "dcd7b1eee491b9f69cbbe1f555c5442a1c5aae618d5968394dde900859cdccaf"
+hash = "b5f5d8311496d479b628a65d51e0aed59568b821ea2360f49896e0c858e9b9e6"
 
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/airship_village_biomes.json"
@@ -1187,6 +1271,11 @@ hash = "7cbc557e23729a2ab1a0dfa8832359edb640a9c4b2f1919e7c43cd5c7ccfdf3c"
 metafile = true
 
 [[files]]
+file = "mods/idas.pw.toml"
+hash = "d1d2f471ef09edfebf48ee7e52f4586152b5960ed585b87c0fe73a4a6f1bdf3a"
+metafile = true
+
+[[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "a908fe2cad31045ceffbdc0fc3a7f0179faf404383e654def9f16d24316e8012"
 metafile = true
@@ -1337,6 +1426,11 @@ hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
 metafile = true
 
 [[files]]
+file = "mods/quark.pw.toml"
+hash = "8df897c0f7831e919aa528c3c1e5239f39439c123d99761230ab2357132bad98"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
 metafile = true
@@ -1439,4 +1533,9 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-nether-fortresses.pw.toml"
 hash = "3ca605850961bbfb53cd2737349acb6cff01e452cce9f32c2da6c0593d89eda7"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+hash = "b43f507cffbcc7178b184fa63b2d74fc6b2b8103c4d299ec5633ccf1f5abdafb"
 metafile = true
