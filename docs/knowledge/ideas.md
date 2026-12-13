@@ -235,3 +235,9 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Way signs that point home.** A Supplementaries way sign placed on a player island could name the nearest Wilds village, so signposts become the Archipelago's road network. [inferred]
 - **Stickers for L27.** First Wilds village visited, boarding an airship, the Tinker's Workshop, the bazaar, a cartographer's map bought, a full trade level with one villager. [inferred]
 - **Village festival stalls.** On an Almanac festival day the marketstead's stalls could sell that festival's dish. [inferred]
+## P13 L27 (the Wilds loot, see [hub-wilds.md](hub-wilds.md))
+- **Built:** per-opener act loot in every wild chest, five relics for a curio dealer, village and dungeon wayfinders and a weathered chart that lead to unseen structures, a Wilds chapter and album page.
+- **A relic shelf.** A display block or a Market "museum" quest line that takes one of each relic for good and gives the island a plaque; the collector's version of selling. [inferred]
+- **Rumours from the dealer.** The curio dealer sells a "rumour" once a day: a chart to an epic structure (vault, throne, treasure) instead of the nearest landmark. Needs L26's final list for the epic tags. [inferred]
+- **A drifting crown hunt.** A seasonal event where one wild island per server holds a guaranteed crown, announced at dusk with a title card; whoever finds it first gets a sticker. [inferred]
+- **Weather in the Wilds.** Storms over the far islands make wild chests roll an extra goods pool, so a thunderstorm becomes a reason to fly out. [inferred]

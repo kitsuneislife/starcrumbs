@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#idas:common", "required": false },
+    { "id": "#idas:small", "required": false },
+    { "id": "#idas:adventure_map_destinations", "required": false }
+  ]
+}

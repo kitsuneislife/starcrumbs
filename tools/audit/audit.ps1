@@ -127,6 +127,30 @@ foreach ($f in Get-ChildItem (Join-Path $PSScriptRoot 'progression.d') -Filter *
   if ($frag.no_slot) { $noSlot = @($noSlot) + @($frag.no_slot) }
 }
 
+# P13-L27: the Wilds loot tables (kubejs/data/modpack/loot_tables/wilds/
+# <tier>_act<N>.json, docs/knowledge/hub-wilds.md) are sources of act N, so an
+# item in them that would open a later act early shows up as a skip. Nested
+# modpack tables are followed; item tags are read from the dump.
+function Get-WildsLoot([string]$table, [System.Collections.Generic.HashSet[string]]$seen) {
+  if (-not $seen.Add($table)) { return }
+  $file = Join-Path $root ('kubejs/data/modpack/loot_tables/' + ($table -replace '^modpack:', '') + '.json')
+  if (-not (Test-Path $file)) { throw "wilds loot: $table has no file" }
+  foreach ($pool in (Get-Content $file -Raw | ConvertFrom-Json -AsHashtable).pools) {
+    foreach ($e in $pool.entries) {
+      switch ($e.type) {
+        'minecraft:item' { $e.name }
+        'minecraft:tag' { $t = $e.name -replace '^#', ''; if ($tags.Contains($t)) { $tags[$t] } }
+        'minecraft:loot_table' { if ($e.name -like 'modpack:*') { Get-WildsLoot $e.name $seen } }
+      }
+    }
+  }
+}
+foreach ($f in Get-ChildItem (Join-Path $root 'kubejs/data/modpack/loot_tables/wilds') -Filter '*_act?.json' -ErrorAction SilentlyContinue) {
+  $a = $f.BaseName -replace '^.*_act', ''
+  if (-not $map.sources.Contains($a)) { $map.sources[$a] = @() }
+  $map.sources[$a] = @($map.sources[$a]) + @(Get-WildsLoot "modpack:wilds/$($f.BaseName)" ([System.Collections.Generic.HashSet[string]]::new()))
+}
+
 function Get-Fluid([string]$id) { 'fluid:' + ($id -split '[:/]')[-1] }
 function Get-Nodes($v, [bool]$fluid, [bool]$entity) {
   if ($null -eq $v) { return }

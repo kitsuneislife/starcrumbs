@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#dungeons_arise:major_structures", "required": false },
+    { "id": "#dungeons_arise:minor_structures", "required": false },
+    { "id": "#idas:rare", "required": false }
+  ]
+}

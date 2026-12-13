@@ -440,6 +440,128 @@
 			tasks: [{ id: "53237F5FD4A0CD72", type: "item", item: "ae2:fluix_crystal", count: 256L, consume_items: true }]
 			rewards: [{ id: "42BFB6C44E34D67D", type: "item", item: "minecraft:emerald", count: 32 }, { id: "2C4C1112D36E1448", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 8 }]
 		}
+		{
+			id: "319D83810D58E285"
+			x: 0.0d
+			y: 76.25d
+			shape: "hexagon"
+			size: 1.25d
+			icon: "modpack:relic_starglass"
+			title: "{modpack.quest.market.l27_curios.title}"
+			description: ["{modpack.quest.market.l27_curios.desc0}", "{modpack.quest.market.l27_curios.desc1}"]
+			dependencies: ["26031B1CF88B3DBD"]
+			tasks: [{ id: "035081C8D866CC9B", type: "checkmark" }]
+			rewards: [{ id: "7A57F1863A1D8493", type: "item", item: "modpack:wild_chart", count: 1 }]
+		}
+		{
+			id: "459C58D115E3C1B8"
+			x: 2.0d
+			y: 75.5d
+			shape: "rsquare"
+			icon: "modpack:relic_wind_feather"
+			title: "{modpack.quest.market.l27_sell_feather.title}"
+			description: ["{modpack.quest.market.l27_sell_feather.desc0}", "{modpack.quest.market.l27_sell_feather.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "5DB15700B6462F02", type: "item", item: "modpack:relic_wind_feather", count: 4L, consume_items: true }]
+			rewards: [{ id: "6BC72F8039EA8BAF", type: "item", item: "minecraft:emerald", count: 4 }, { id: "536E28786FEA7BB5", type: "xp", xp: 20 }]
+		}
+		{
+			id: "233FFC1660F0CC32"
+			x: 3.0d
+			y: 75.5d
+			shape: "rsquare"
+			icon: "modpack:relic_starglass"
+			title: "{modpack.quest.market.l27_sell_starglass.title}"
+			description: ["{modpack.quest.market.l27_sell_starglass.desc0}", "{modpack.quest.market.l27_sell_starglass.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "5A1F3BC9D7CA1A28", type: "item", item: "modpack:relic_starglass", count: 4L, consume_items: true }]
+			rewards: [{ id: "2DB47888CB0297B0", type: "item", item: "minecraft:emerald", count: 6 }, { id: "7FC27913850AAA96", type: "xp", xp: 30 }]
+		}
+		{
+			id: "77BC2C61426A7934"
+			x: 4.0d
+			y: 75.5d
+			shape: "rsquare"
+			icon: "modpack:relic_clockwork_heart"
+			title: "{modpack.quest.market.l27_sell_heart.title}"
+			description: ["{modpack.quest.market.l27_sell_heart.desc0}", "{modpack.quest.market.l27_sell_heart.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "0287575DF1AC735A", type: "item", item: "modpack:relic_clockwork_heart", count: 1L, consume_items: true }]
+			rewards: [{ id: "76E4FE23E6C12C0B", type: "item", item: "minecraft:emerald", count: 8 }, { id: "17B025044A0FA236", type: "xp", xp: 40 }]
+		}
+		{
+			id: "2A1EF968DE4AB0EE"
+			x: 5.0d
+			y: 75.5d
+			shape: "rsquare"
+			icon: "modpack:relic_moon_idol"
+			title: "{modpack.quest.market.l27_sell_idol.title}"
+			description: ["{modpack.quest.market.l27_sell_idol.desc0}", "{modpack.quest.market.l27_sell_idol.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "3B16DDFB6044F975", type: "item", item: "modpack:relic_moon_idol", count: 1L, consume_items: true }]
+			rewards: [{ id: "75BD474D7E074D4E", type: "item", item: "minecraft:emerald", count: 10 }, { id: "1550F1BB16F36CC0", type: "xp", xp: 50 }]
+		}
+		{
+			id: "538E6E18B679C948"
+			x: 6.0d
+			y: 75.5d
+			shape: "rsquare"
+			icon: "modpack:relic_drift_crown"
+			title: "{modpack.quest.market.l27_sell_crown.title}"
+			description: ["{modpack.quest.market.l27_sell_crown.desc0}", "{modpack.quest.market.l27_sell_crown.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "4DBAAE408022258C", type: "item", item: "modpack:relic_drift_crown", count: 1L, consume_items: true }]
+			rewards: [{ id: "5CB5A61E24134D59", type: "item", item: "minecraft:emerald", count: 20 }, { id: "4779511FFD817A41", type: "xp", xp: 100 }]
+		}
+		{
+			id: "272E5C7FC5F8FAC5"
+			x: 2.0d
+			y: 77.0d
+			shape: "circle"
+			icon: "modpack:wayfinder_village"
+			title: "{modpack.quest.market.l27_buy_wayfinder_village.title}"
+			description: ["{modpack.quest.market.l27_buy_wayfinder_village.desc0}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			tasks: [{ id: "3331EB20EB233931", type: "item", item: "minecraft:emerald", count: 6L, consume_items: true }]
+			rewards: [{ id: "5681AE4808949347", type: "item", item: "modpack:wayfinder_village", count: 1 }]
+		}
+		{
+			id: "0CBA3F453BA30AB4"
+			x: 3.0d
+			y: 77.0d
+			shape: "circle"
+			icon: "modpack:wayfinder_dungeon"
+			title: "{modpack.quest.market.l27_buy_wayfinder_dungeon.title}"
+			description: ["{modpack.quest.market.l27_buy_wayfinder_dungeon.desc0}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			tasks: [{ id: "4FEE8321957A700E", type: "item", item: "minecraft:emerald", count: 8L, consume_items: true }]
+			rewards: [{ id: "63E4D42A23607CE1", type: "item", item: "modpack:wayfinder_dungeon", count: 1 }]
+		}
+		{
+			id: "169158C4307E681C"
+			x: 4.0d
+			y: 77.0d
+			shape: "circle"
+			icon: "modpack:wild_chart"
+			title: "{modpack.quest.market.l27_buy_wild_chart.title}"
+			description: ["{modpack.quest.market.l27_buy_wild_chart.desc0}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			tasks: [{ id: "32583DB0E203CB71", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
+			rewards: [{ id: "0E12B96A84119716", type: "item", item: "modpack:wild_chart", count: 1 }]
+		}
 	]
 	quest_links: [ ]
 }

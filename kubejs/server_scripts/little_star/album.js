@@ -28,7 +28,9 @@
     if (s.trigger.stage) BY_STAGE.push(s)
     ;(s.trigger.quests || []).forEach(id => { BY_QUEST[String(id).toUpperCase()] = s.key })
   })
-  let TOTAL = DATA.stickers.length
+  // P13-L27: a "planned" sticker has no hook yet, so it cannot be earned and
+  // does not count toward a complete album until it is hooked.
+  let TOTAL = DATA.stickers.filter(s => !s.planned).length
 
   function root(server) {
     let data = server.persistentData
