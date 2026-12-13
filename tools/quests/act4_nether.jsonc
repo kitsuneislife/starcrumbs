@@ -272,14 +272,15 @@
       "x": 10, "y": 3.25,
       "icon": "minecraft:netherite_scrap",
       "deps": ["tier_three"],
-      "optional": true,
       "title": { "en": "Ancient Debris", "pt": "Destroços Antigos" },
       "description": {
         "en": [
-          "Deep in the Nether, near the lava sea, lie the &8ancient debris&r. Smelted into scrap they make the eyes that find Cataclysm's arenas, and netherite."
+          "Deep in the Nether, near the lava sea, lie the &8ancient debris&r. Smelted into scrap they make the eyes that find Cataclysm's arenas, and netherite.",
+          "&7Not a side trip: the flame eye that leads to Ignis takes two scrap, and Ignis guards the ingot the Wakening Ember needs.&r"
         ],
         "pt": [
-          "No fundo do Nether, perto do mar de lava, ficam os &8detritos ancestrais&r. Fundidos em sucata, fazem os olhos que acham as arenas do Cataclysm, e netherita."
+          "No fundo do Nether, perto do mar de lava, ficam os &8detritos ancestrais&r. Fundidos em sucata, fazem os olhos que acham as arenas do Cataclysm, e netherita.",
+          "&7Não é desvio: o olho de chamas que leva a Ignis usa duas sucatas, e Ignis guarda o lingote que a Brasa do Despertar pede.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:netherite_scrap", "count": 2 } ],
@@ -400,6 +401,47 @@
       "rewards": [ { "type": "xp_levels", "value": 5 } ]
     },
     {
+      // P11 L20: spells need a book to live in; nothing taught the table.
+      "key": "inscription",
+      "x": 8, "y": 7,
+      "icon": "irons_spellbooks:inscription_table",
+      "deps": ["scroll_forge"],
+      "title": { "en": "Writing Spells", "pt": "Escrevendo Feitiços" },
+      "description": {
+        "en": [
+          "A scroll casts once. The &5inscription table&r writes its spell into a &5spell book&r for good: put the book in, then the scroll, and pick a slot.",
+          "A book in your spell book slot puts its spells on your spell wheel. The alchemist cauldron brews the inks that rarer scrolls need."
+        ],
+        "pt": [
+          "Um pergaminho lança uma vez. A &5mesa de inscrição&r escreve o feitiço dele num &5livro de feitiços&r de vez: coloque o livro, depois o pergaminho, e escolha um espaço.",
+          "Um livro no espaço de livro de feitiços põe os feitiços dele na sua roda de magias. O caldeirão do alquimista prepara as tintas que os pergaminhos mais raros pedem."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:inscription_table" } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:common_ink", "count": 4 } ]
+    },
+    {
+      // P11 L20: Construct's Casting makes magic a Tinkers tool (D-198).
+      "key": "spellbook",
+      "x": 10, "y": 7,
+      "icon": "constructs_casting:travellers_spellbook",
+      "deps": ["inscription", "tier_three"],
+      "optional": true,
+      "title": { "en": "A Tinkered Grimoire", "pt": "Um Grimório Forjado" },
+      "description": {
+        "en": [
+          "&6Construct's Casting&r builds spell books, wands and staffs in the tinker station from Tinkers parts. Their materials set the spell slots and spell power, and they take modifiers like any tool.",
+          "Iron's &drunes and upgrade orbs&r are those modifiers: fire runes add fire spell power, an orb adds a school's affinity, mithril makes a spellblade. Build a traveller's spell book."
+        ],
+        "pt": [
+          "O &6Construct's Casting&r monta livros de feitiços, varinhas e cajados na estação de ferraria a partir de peças do Tinkers. Os materiais definem os espaços de feitiço e o poder mágico, e eles aceitam modificadores como qualquer ferramenta.",
+          "As &drunas e orbes de aprimoramento&r do Iron são esses modificadores: runas de fogo somam poder de fogo, um orbe soma a afinidade de uma escola, o mitrilo faz uma lâmina de feitiço. Monte um livro de feitiços de viajante."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "constructs_casting:travellers_spellbook", "match_nbt": false } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:blank_rune", "count": 4 } ]
+    },
+    {
       "key": "gems",
       "x": 2, "y": 8.5,
       "icon": "apotheosis:gem_dust",
@@ -464,10 +506,12 @@
       "title": { "en": "Seeds of Plenty", "pt": "Sementes da Fartura" },
       "description": {
         "en": [
-          "Quartz, glowstone and a gold nugget make a &aprosperity shard&r. Shards build the infusion altar and the first &ainferium seeds&r."
+          "Quartz, glowstone and a gold nugget make a &aprosperity shard&r. Shards build the infusion altar and the first &ainferium seeds&r.",
+          "Every other seed is infused on the altar with items on &ainfusion pedestals&r around it; each pedestal stands on two blocks of Botania &flivingrock&r."
         ],
         "pt": [
-          "Quartzo, pedra luminosa e uma pepita de ouro fazem um &afragmento de prosperidade&r. Fragmentos constroem o altar de infusão e as primeiras &asementes de inferium&r."
+          "Quartzo, pedra luminosa e uma pepita de ouro fazem um &afragmento de prosperidade&r. Fragmentos constroem o altar de infusão e as primeiras &asementes de inferium&r.",
+          "Toda outra semente é infundida no altar com itens em &apedestais de infusão&r ao redor; cada pedestal se ergue sobre dois blocos de &fpedra viva&r do Botania."
         ]
       },
       "tasks": [ { "type": "item", "item": "mysticalagriculture:infusion_altar" }, { "type": "item", "item": "mysticalagriculture:inferium_seeds" } ],
@@ -501,10 +545,12 @@
       "title": { "en": "Soulstone", "pt": "Pedra das Almas" },
       "description": {
         "en": [
-          "Grey veins of &8soulstone&r run through the netherrack. They build the awakening altar and the soul jars of Mystical Agriculture."
+          "Grey veins of &8soulstone&r run through the netherrack. They build the &5awakening altar&r, which later awakens supremium into the strongest essence of Mystical Agriculture.",
+          "&7Mob crops are gone from this pack, so soul jars have nothing to fill.&r"
         ],
         "pt": [
-          "Veios cinzentos de &8pedra das almas&r correm pelo netherrack. Eles constroem o altar do despertar e os frascos de alma do Mystical Agriculture."
+          "Veios cinzentos de &8pedra das almas&r correm pelo netherrack. Eles constroem o &5altar do despertar&r, que depois desperta o supremium na essência mais forte do Mystical Agriculture.",
+          "&7As lavouras de mobs não existem neste pack, então os frascos de alma não têm o que guardar.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "mysticalagriculture:soulstone", "count": 32 } ],
@@ -715,6 +761,26 @@
       "rewards": [ { "type": "item", "item": "irons_spellbooks:cinder_essence", "count": 4 } ]
     },
     {
+      // P11 L20: orbs had no place to go; the anvil now takes a mana diamond (D-196).
+      "key": "arcane_anvil",
+      "x": 8, "y": 13,
+      "icon": "irons_spellbooks:arcane_anvil",
+      "deps": ["upgrade_orb"],
+      "title": { "en": "The Arcane Anvil", "pt": "A Bigorna Arcana" },
+      "description": {
+        "en": [
+          "Amethyst blocks, polished deepslate, an anvil and a Botania &bmana diamond&r build the &5arcane anvil&r. It sets an upgrade orb into mage armor or a spell book, and imbues a weapon with a spell from a scroll.",
+          "&7Infuse a diamond in a mana pool for the mana diamond. Create: Wizardry also assembles the anvil, with the same diamond.&r"
+        ],
+        "pt": [
+          "Blocos de ametista, ardósia polida, uma bigorna e um &bdiamante de mana&r do Botania constroem a &5bigorna arcana&r. Ela encaixa um orbe de aprimoramento na armadura de mago ou num livro de feitiços, e imbui uma arma com o feitiço de um pergaminho.",
+          "&7Infunda um diamante numa piscina de mana para o diamante de mana. O Create: Wizardry também monta a bigorna, com o mesmo diamante.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:arcane_anvil" } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:arcane_essence", "count": 16 } ]
+    },
+    {
       "key": "mithril_tools",
       "x": 10, "y": 14.5, "optional": true,
       "icon": "tconstruct:pick_head",
@@ -795,11 +861,11 @@
       "description": {
         "en": [
           "Every &dnew moon&r the &dArcane Convergence&r comes: from dusk to dawn, every monster you kill may drop arcane essence, and this quest opens once for your island.",
-          "Its reward is &6arcane salvage&r, which melts into molten mithril. It comes back every eight nights; sleeping through the moon ends it."
+          "Its reward is &6arcane salvage&r: a blast furnace turns each into &bmithril scrap&r, and four scrap make a mithril ingot or one mithril part. It comes back every eight nights; sleeping through the moon ends it."
         ],
         "pt": [
           "Toda &dlua nova&r chega a &dConvergência Arcana&r: do anoitecer ao amanhecer, todo monstro que você mata pode deixar essência arcana, e esta missão abre uma vez para a sua ilha.",
-          "A recompensa é &6sucata arcana&r, que derrete em mitrilo fundido. Ela volta a cada oito noites; dormir durante a lua acaba com ela."
+          "A recompensa é &6sucata arcana&r: um alto-forno transforma cada uma em &bsucata de mitrilo&r, e quatro sucatas fazem um lingote de mitrilo ou uma peça de mitrilo. Ela volta a cada oito noites; dormir durante a lua acaba com ela."
         ]
       },
       "tasks": [ { "type": "gamestage", "stage": "arcane_convergence" } ],
