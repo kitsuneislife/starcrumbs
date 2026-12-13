@@ -160,3 +160,13 @@ Built as the base of S0–S2; nothing below is seen in a client yet [unverified 
 2. Is the Legends page in the album, or does the album stay cozy only (pages 1–4 and secrets, 30 stickers)?
 3. Voice: our synthesized chime (recommended) or kitsuneislife's own recorded syllables, pitched up.
 4. Is the star lamp block worth a new block (KubeJS startup), or is the reward only visual?
+
+## 8. Littlestar as a companion (planned 2026-12-13, IDs LS-20+)
+
+kitsuneislife asked for her to walk with the player through the whole pack: onboarding, tutorial, acts, quests, events, help, finale. Map of the touchpoints: [research note](research/notes/2026-12-13-little-star-album-voice.md) plus the inventory below. Rules: she speaks through `global.littleStar.say` only; one fact has one home (quest text keeps the detail, she gives the warm nudge); never more than one unprompted line every ~2 minutes outside events; everything works the same for a team.
+
+| Lote | What she does | Where |
+|---|---|---|
+| E onboarding (LS-20..23) | Greets on first join at the hub (before the island), points at the quest book and "Claim an island"; on the island: a 4-step first-day tour (quests, cobble loop, first night, the sky window and "something stirs"); a hello to a friend who joins an island | `little_star/onboarding.js`, `tools/strings.d/littlestar_onboarding.jsonc` |
+| F journey (LS-24..27) | A line when each act gate quest completes (act ends, next begins), on chapter finals, on the Last Gate and in the credits roll (her goodbye, then the team's sticker counts); postgame Ascension lines | `little_star/journey.js`, `act6_end.js` credits only, `tools/strings.d/littlestar_journey.jsonc` |
+| G guide (LS-28..31) | "Ask Littlestar": use a fallen star (right-click air) or `/littlestar ask` and she answers from context: the next open quest of the current act, tonight's sky event, the album count; gentle hints after long stalls in an act; a comfort line with a tip on the first deaths | `little_star/guide.js`, `tools/strings.d/littlestar_guide.jsonc` |
