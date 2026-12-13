@@ -62,7 +62,7 @@ hash = "e009fce24839ba27e303fa9621cb9a640b340a360e0c2151bc23d0c714bbcb25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "aa053e10ac44c995646016abaa7ec3e226877bd4cb4a570dedb93a274b6a3fe2"
+hash = "ace702e839ade4585155ff55b066baab027a11219e6f8ae6596a34a9f2cac178"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -126,11 +126,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "41a3597ed6f85d665ad402ec02832de02e3b93726646275a905bfdf4bb1a89ff"
+hash = "d567c54b52d2b365089dd9df9d0148720f4d3000eab9eae38331ec6c4a48bbb6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "0079b85fb361fc41475ce78e59b0483738ddb728109ea9b14770d61e50dd7ce3"
+hash = "8f27ddaa3ff2bc422650c54230013d4da61a690fb7423d3056fb5cd83cfc2308"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -185,6 +185,14 @@ file = "kubejs/data/modpack/gateways/magma_tide.json"
 hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
 
 [[files]]
+file = "kubejs/data/modpack/loot_tables/chests/act5_burning_easy.json"
+hash = "f9505d2710597f56094378ccfd6c566438bafb0d55c491f466f7b5bf9c796f49"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
+hash = "ea7e8db6132db9a12b0ba46a78889300dad0c2dd60d3b7598b24c4a60695e1ca"
+
+[[files]]
 file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
 hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 
@@ -213,12 +221,16 @@ file = "kubejs/server_scripts/act5_blaze.js"
 hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 
 [[files]]
+file = "kubejs/server_scripts/act5_dungeon_loot.js"
+hash = "b422209c012c1d2ab6f5d5aa68e25f652559afb7e01ecc7b24cbbd534431a611"
+
+[[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "a901523ad19aa3f9426e7a66aebd1cd843f398488eb6c6ce9781b2bea2e34798"
+hash = "069c918d95caae5f457f7f3e58c1697ef50d52a9aa175d5388b9c0de57bfd539"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"
-hash = "afdd05ef866702860f8a7562297a088c41bacdad8558e297ba71a61d5c03cf9e"
+hash = "fc2a3ee01aeba6632a7e3891fe0852e268ba9dfc4bdda5ceac1674242cfc8791"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"

@@ -121,6 +121,16 @@
       recipe.getIngredients().forEach(ing => { if (ing.test(Item.of('tconstruct:manyullyn_ingot'))) found = true })
       return found
     })
+    check('spout takes leather, not kelp', () => {
+      const recipe = recipes.byKey(new ResourceLocation('create:crafting/kinetics/spout')).get()
+      let leather = false
+      let kelp = false
+      recipe.getIngredients().forEach(ing => {
+        if (ing.test(Item.of('minecraft:leather'))) leather = true
+        if (ing.test(Item.of('minecraft:dried_kelp'))) kelp = true
+      })
+      return leather && !kelp
+    })
     return results
   }
 

@@ -27,6 +27,8 @@
     // Liquid experience: the grindstone is cheap, the enchanters are Act V.
     "create_enchantment_industry:mechanical_grindstone": 2,
     "create_enchantment_industry:blaze_enchanter": 5, "create_enchantment_industry:blaze_forger": 5,
-    "create_enchantment_industry:printer": 5
+    "create_enchantment_industry:printer": 5,
+    // The spout takes leather (no kelp in the sky): Act III with copper casing.
+    "create:spout": 3
   }
 }

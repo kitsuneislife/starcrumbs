@@ -67,4 +67,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create_enchantment_industry:pressing/super_enchanting_template' })
   event.replaceInput({ id: 'create_enchantment_industry:crafting/printer' },
     '#forge:storage_blocks/iron', 'tconstruct:manyullyn_ingot')
+  // No kelp in the sky (the act 2 belts use leather too): the spout, which the
+  // printer and every liquid experience line need, takes leather instead.
+  event.replaceInput({ id: 'create:crafting/kinetics/spout' }, 'minecraft:dried_kelp', 'minecraft:leather')
 })
