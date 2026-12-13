@@ -31,7 +31,7 @@
 - [knowledge/hub-endgame.md](knowledge/hub-endgame.md): the post-game: monument, Ascension endless gate, tiers and board, boss party scaling, AE2 megaprojects (P9 L10).
 - [knowledge/hub-workshop.md](knowledge/hub-workshop.md): the Workshop automation hub, its Act II row and the layout bands per lote (P10 L12).
 - [knowledge/progression-chains.md](knowledge/progression-chains.md): every cross-mod progression chain, act by act, and the moon calendar of night events (P10).
-- [knowledge/polish-p12.md](knowledge/polish-p12.md): P12 sky and HUD polish: GoG sky, moon calendar in the sky, act planets, Better Clouds, the moon plaque.
+- [knowledge/polish-p12.md](knowledge/polish-p12.md): P12 sky and HUD polish: GoG sky, moon calendar in the sky, act planets, Better Clouds, the corner HUD.
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge and the P11 review).

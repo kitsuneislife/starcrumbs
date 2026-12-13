@@ -69,7 +69,7 @@ Out of season every crop still grows at one sixth of the speed (D-050); glass wi
 | `config/sereneseasons/fertility.toml` | Written out with the defaults we rely on (D-050) |
 | `config/aquaculture-common.toml` | Neptunium off (D-048) |
 | `defaultconfigs/solcarrot-server.toml` | +1 heart at 10, 20, 35, 50, 70 foods (D-051) |
-| `config/stardewhud.json` | Emerald counter, 24-day fallback, no fortune (D-052) |
+| `kubejs/server_scripts/sky_hud.js` | Corner HUD: season and day, clock, weather, emeralds, moon events (D-238, replaced Stardew HUD) |
 
 ## Review (P11, L17)
 Reviewed with Act 1 on 2026-12-13 ([act1-spark.md](act1-spark.md#review-p11-l17), [research note](research/notes/2026-12-13-p11-l17-act1-review.md)).
@@ -85,4 +85,4 @@ Reviewed with Act 1 on 2026-12-13 ([act1-spark.md](act1-spark.md#review-p11-l17)
 
 ## Needs a client launch
 
-Stardew HUD layout and season display, JEI hiding, title and chat text of the Almanac, the festival quest flow with a real team (stage grant, consume, stage removal, repeat next season).
+Corner HUD layout and season display, JEI hiding, title and chat text of the Almanac, the festival quest flow with a real team (stage grant, consume, stage removal, repeat next season).
