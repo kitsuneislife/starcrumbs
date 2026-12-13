@@ -309,17 +309,21 @@ ServerEvents.commandRegistry(event => {
       const byId = id => recipes.byKey(new ResourceLocation(id))
       const has = id => byId(id).isPresent()
       const outputs = []
-      recipes.getRecipes().forEach(r => {
-        // The stack id, not getItem(): wrapping every Item class makes Rhino
-        // reflect client-only signatures (Iron's Spellbooks), which logs errors.
-        try { outputs.push(String(r.getResultItem(server.registryAccess()).getId())) } catch (err) { }
+      let scanError = ''
+      // Walk recipe ids, not getRecipes(): Rhino sometimes resolves getRecipes()
+      // to the collection of recipe types (pitfalls.md, P9-L9), and the scan
+      // came back empty on some runs. The stack id, not getItem(): wrapping
+      // every Item class makes Rhino reflect client-only signatures.
+      recipes.getRecipeIds().forEach(rid => {
+        try { outputs.push(String(recipes.byKey(rid).get().getResultItem(server.registryAccess()).getId())) } catch (err) { if (!scanError) scanError = String(err) }
       })
       const removed = act5DraconicRemovedPatterns()
       check('no recipe makes a removed draconic item', () => outputs.every(out =>
         !removed.some(p => typeof p == 'string' ? out == p : p.test(out))))
       // The draconium core proves the output list is real, not empty.
-      check('draconic gear really is gone', () => outputs.indexOf('draconicevolution:draconium_core') >= 0 && outputs.indexOf('draconicevolution:wyvern_pickaxe') < 0 && outputs.indexOf('draconicevolution:dislocator') < 0)
-      check('act 6 draconic recipes stay for L16', () => has('draconicevolution:machines/reactor_core') && has('draconicevolution:components/awakened_core'))
+      check(`the output scan sees the draconium core (${outputs.length} outputs${scanError ? ", first error " + scanError : ""})`, () => outputs.indexOf('draconicevolution:draconium_core') >= 0)
+      check('draconic gear really is gone', () => outputs.indexOf('draconicevolution:wyvern_pickaxe') < 0 && outputs.indexOf('draconicevolution:dislocator') < 0)
+      check('act 6 draconic recipes are in place (L16)', () => has('draconicevolution:machines/reactor_core') && has('modpack:draconic/awakened_core'))
       check('no furnace makes draconium ingots', () => !has('draconicevolution:components/draconium_ingot_from_dust') && !has('draconicevolution:components/draconium_ingot_from_ore'))
       check('draconium melts at blood heat', () => has('modpack:act5/draconium/melting/dust') && has('modpack:act5/draconium/casting/ingot_gold_cast'))
       check('molten draconium is registered', () => Fluid.of('modpack:molten_draconium').getId() == 'modpack:molten_draconium')

@@ -442,7 +442,7 @@ hash = "17000b7249435d044703e3868a165f85e2db24b5d172118bb76878f5e08bfa99"
 
 [[files]]
 file = "kubejs/server_scripts/act5_draconic.js"
-hash = "8ae238874695095a52af5d5a44c3e736b6b875eeb733080635537d762e90a74a"
+hash = "5c47102948fe271f3447a59b9039cb58e6b3e0c45227743fd38007fcd7123af3"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
