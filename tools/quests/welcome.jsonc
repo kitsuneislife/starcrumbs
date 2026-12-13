@@ -38,26 +38,29 @@
       "x": 3, "y": 0, "shape": "hexagon", "size": 1.5,
       "icon": "minecraft:grass_block",
       "deps": ["hello"],
-      "title": { "en": "Claim Your Island", "pt": "Reivindique Sua Ilha" },
-      "subtitle": { "en": "Or join a friend's", "pt": "Ou entre na de um amigo" },
+      // P13 L25 (D-254): every new player wakes on their own island in the
+      // Commons (kubejs/server_scripts/commons.js); the reward stays as a silent
+      // fallback for anyone who left their island and wants a fresh one.
+      "title": { "en": "Your Own Island", "pt": "Sua Própria Ilha" },
+      "subtitle": { "en": "Or share a friend's", "pt": "Ou divida a de um amigo" },
       "description": {
         "en": [
-          "Claim this quest to get your own island. You will be teleported there with a small starter kit.",
+          "You woke up on your own island in &bthe Commons&r, a ring of islands around the hub. Your neighbours are about 256 blocks away: close enough to see their lights, and one day to build a bridge.",
           "",
-          "&ePlaying with friends?&r Only one of you claims an island. The owner runs &b/skyblock invite <name>&r and the friend runs &b/skyblock accept <island>&r. Island-mates share quest progress.",
+          "&ePlaying with friends on one island?&r The owner runs &b/skyblock invite <name>&r. The friend runs &b/skyblock leave&r (what they carry drops on their old island) and then &b/skyblock accept <island>&r. Island-mates share quest progress.",
           "",
-          "&7Lost? &b/skyblock home&7 takes you back."
+          "&7Lost? &b/skyblock home&7 takes you back. No island? Claim this quest for a new one."
         ],
         "pt": [
-          "Resgate esta quest para ganhar sua própria ilha. Você será teleportado para lá com um pequeno kit inicial.",
+          "Você acordou na sua própria ilha nos &bCommons&r, um anel de ilhas ao redor do hub. Seus vizinhos estão a uns 256 blocos: perto o bastante para ver as luzes deles e, um dia, construir uma ponte.",
           "",
-          "&eJogando com amigos?&r Só um de vocês reivindica a ilha. O dono usa &b/skyblock invite <nome>&r e o amigo usa &b/skyblock accept <ilha>&r. Quem divide a ilha divide o progresso das quests.",
+          "&eJogando com amigos numa ilha só?&r O dono usa &b/skyblock invite <nome>&r. O amigo usa &b/skyblock leave&r (o que ele carrega cai na ilha antiga) e depois &b/skyblock accept <ilha>&r. Quem divide a ilha divide o progresso das quests.",
           "",
-          "&7Perdido? &b/skyblock home&7 te leva de volta."
+          "&7Perdido? &b/skyblock home&7 te leva de volta. Sem ilha? Resgate esta quest para ganhar uma nova."
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
-      "rewards": [ { "type": "command", "command": "/skyblock create", "elevate": false } ]
+      "rewards": [ { "type": "command", "command": "/skyblock create", "elevate": false, "silent": true } ]
     },
     {
       "key": "tools",

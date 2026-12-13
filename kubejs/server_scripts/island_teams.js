@@ -5,6 +5,9 @@
 // truth: every few seconds (and on login) each online player is moved into
 // the party that mirrors their island, or back to their personal team when
 // they have no island. Changes made while a player was offline apply on login.
+// P13 L25 (D-254): islands now also come from commons.js on first join, through
+// Skyblock Builder's own create command, so this mirror needs no change: it
+// sees the new island like any other and makes its party once.
 
 let SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 let FTBTeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
