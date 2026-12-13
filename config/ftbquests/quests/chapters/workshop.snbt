@@ -10,21 +10,21 @@
 	quests: [
 		{
 			id: "0A06AEEFA74CFAD8"
-			x: 0.0d
-			y: 0.0d
+			x: -3.0d
+			y: 30.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "create:cogwheel"
 			title: "{modpack.quest.workshop.workshop_open.title}"
-			description: ["{modpack.quest.workshop.workshop_open.desc0}", "{modpack.quest.workshop.workshop_open.desc1}"]
+			description: ["{modpack.quest.workshop.workshop_open.desc0}", "{modpack.quest.workshop.workshop_open.desc1}", "", "{modpack.quest.workshop.workshop_open.desc3}", "{modpack.quest.workshop.workshop_open.desc4}"]
 			dependencies: ["1D68028561D1FDE3"]
 			tasks: [{ id: "21531F65D6334A55", type: "checkmark" }]
 			rewards: [{ id: "36291E3022D777BB", type: "xp", xp: 20 }]
 		}
 		{
 			id: "3278F65387E8E3BB"
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: 33.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "create:andesite_alloy"
@@ -37,8 +37,8 @@
 		}
 		{
 			id: "013CE235DE3CB0E5"
-			x: 5.0d
-			y: 0.0d
+			x: 2.5d
+			y: 33.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:iron_reinforcement"
@@ -51,8 +51,8 @@
 		}
 		{
 			id: "7758968C08813992"
-			x: 7.5d
-			y: 0.0d
+			x: 5.0d
+			y: 33.5d
 			shape: "gear"
 			size: 1.5d
 			icon: "minecraft:zombie_head"

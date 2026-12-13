@@ -1,4 +1,4 @@
-> **Summary.** The Workshop hub chapter (P10, owned by L12, order 25, 2026-12-12): one row of automation milestones per act, each a goal only a running machine line can meet. Covers why it exists, the Act II row, the layout bands for the other P10 lotes and what was checked. Decision D-121; the act 2 machines behind it are in [act2-smeltery.md](act2-smeltery.md#expansion-p10-l12).
+> **Summary.** The Workshop hub chapter (P10, owned by L12, order 25, 2026-12-12): one row of automation milestones per act, each a goal only a running machine line can meet. Covers why it exists, the Act II row, the row layout by act (D-180) and what was checked. Decision D-121; the act 2 machines behind it are in [act2-smeltery.md](act2-smeltery.md#expansion-p10-l12).
 
 # Workshop hub
 
@@ -19,16 +19,20 @@ Rewards are time savers, never raw power.
 `kubejs/server_scripts/act2_automation.js` grants `act2_tide_rider` (and the Co-op `coop_tide_watch`) and calls FTB Quests' `StageTask.checkStages` so the quest completes at once.
 
 ## Layout for other lotes
-Rows run left to right from x 2.5, spaced 2.5. Other lotes add their act's row by a fragment `tools/quests/workshop.l<n>.jsonc` with `{ "extends": "workshop", ... }`, `deps` on `workshop_open` plus their own act quest, in the bands of [expansion-p10.md](expansion-p10.md):
-| Band (y) | Lote |
-|---|---|
-| 0 to 8 | L12 (act 2, owner rows in this file; its charter band 33.5 to 35.5 stays free) |
-| 30 to 32 | L11 |
-| 37 to 39 | L13 (act 3) |
-| 40.5 to 42.5 | L14 (act 4) |
-| 44 to 46 | L15 (act 5) |
-| 47.5 to 49.5 | L16 (act 6) |
+The entry sits at (-3, 30), left of the rows; rows run top to bottom in act order (reordered in P11-L18, D-180) and left to right from x 0, spaced 2 to 2.5. Other lotes add their act's row by a fragment `tools/quests/workshop.l<n>.jsonc` with `{ "extends": "workshop", ... }` and `deps` on `workshop_open` plus their own act quest:
+| Row (y) | Act | File |
+|---|---|---|
+| 30 | I | `workshop.l11.jsonc` |
+| 33.5 | II | `workshop.jsonc` (owner) |
+| 37 | III | `workshop.l13.jsonc` |
+| 41.5 | IV | `workshop.l14.jsonc` |
+| 44 | V | `workshop.l15.jsonc` |
+| 48 | VI | `workshop.l16.jsonc` |
 
+A new milestone goes on its act's row (extend it to the right), never in a band below Act VI, so the chapter keeps reading as one path from Act I to Act VI.
+
+## Review (P11, L18)
+The rows were out of act order: the entry and the Act II row sat at y 0, thirty rows above Act I. The entry moved to (-3, 30) and the Act II row to y 33.5, the band P10 had kept free for it; keys did not change, so progress is kept. The entry text is now a roadmap naming every act's milestones. Findings in [the L18 notes](research/notes/2026-12-13-p11-l18-act2-review.md).
 ## How it was checked
 - `pwsh tools/build-quests.ps1` builds the chapter with no overlapping nodes [measured].
 - The tide stage is granted by the same code the console test drives (`tools/tests/act2.txt`: forced tide, spawn pulse, melt counter); the 32-melt grant itself needs a real farm and players [unverified in game].

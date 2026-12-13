@@ -1,11 +1,11 @@
 // Workshop hub (P10, owned by L12): the automation chapter. One row of
 // milestones per act, each a goal that is only practical with machines; the
 // act chapters teach the machine, this chapter asks for its throughput.
-// Layout (docs/knowledge/hub-workshop.md): the entry and the Act II row sit in
-// y 0 to 8 (L12); other lotes add their act's row by fragment
-// (tools/quests/workshop.l<n>.jsonc, "extends": "workshop") in the bands of
-// docs/knowledge/expansion-p10.md: L11 y 30-32, L13 y 37-39, L14 y 40.5-42.5,
-// L15 y 44-46, L16 y 47.5-49.5. Repeatable bulk orders live in the Market's
+// Layout (docs/knowledge/hub-workshop.md; reordered in P11-L18, D-180): the
+// entry sits left of the act rows at (-3, 30) and the rows run top to bottom
+// in act order: Act I y 30 (workshop.l11), Act II y 33.5 (this file), Act III
+// y 37 (l13), Act IV y 41.5 (l14), Act V y 44 (l15), Act VI y 48 (l16). A new
+// act row goes in its act's band, never below Act VI. Repeatable bulk orders live in the Market's
 // Island Contracts, not here.
 {
   "key": "workshop",
@@ -16,18 +16,24 @@
   "quests": [
     {
       "key": "workshop_open",
-      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "x": -3, "y": 30, "shape": "hexagon", "size": 1.5,
       "icon": "create:cogwheel",
       "deps": ["act2_smeltery/water_wheel"],
       "title": { "en": "The Workshop", "pt": "A Oficina" },
       "description": {
         "en": [
           "Every act has a goal that hands are too slow for. This chapter collects them: build the machine, and the island works while you explore.",
-          "Each row is one act. The act chapter teaches the machine; the milestone here asks for what only a running line can deliver. When your factory also wants a customer, the Market's &6Island Contracts&r buy in bulk."
+          "Each row is one act, top to bottom. The act chapter teaches the machine; the milestone here asks for what only a running line can deliver.",
+          "",
+          "&6Act I&r: sails, fields on autopilot and a brickworks order. &6Act II&r: the andesite engine, the poured armory and the Iron Tide. &6Act III&r: a track factory and high logistics. &6Act IV&r: mana works and a mithril line. &6Act V&r: a power bank. &6Act VI&r: the fusion line and the reactor grid.",
+          "When your factory also wants a customer, the Market's &6Island Contracts&r buy in bulk."
         ],
         "pt": [
           "Todo ato tem uma meta lenta demais para fazer na mão. Este capítulo reúne essas metas: construa a máquina e a ilha trabalha enquanto você explora.",
-          "Cada linha é um ato. O capítulo do ato ensina a máquina; o marco aqui pede o que só uma linha funcionando entrega. Quando a sua fábrica também quiser um cliente, os &6Contratos da Ilha&r do Mercado compram no atacado."
+          "Cada linha é um ato, de cima para baixo. O capítulo do ato ensina a máquina; o marco aqui pede o que só uma linha funcionando entrega.",
+          "",
+          "&6Ato I&r: velas, uma plantação automática e uma encomenda da olaria. &6Ato II&r: o motor de andesito, o arsenal derramado e a Maré de Ferro. &6Ato III&r: uma fábrica de trilhos e alta logística. &6Ato IV&r: a usina de mana e uma linha de mitrilo. &6Ato V&r: um banco de energia. &6Ato VI&r: a linha de fusão e a rede do reator.",
+          "Quando a sua fábrica também quiser um cliente, os &6Contratos da Ilha&r do Mercado compram no atacado."
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
@@ -37,7 +43,7 @@
     // Create feeds Tinkers: the andesite engine, the poured armory, the tide.
     {
       "key": "w2_andesite_engine",
-      "x": 2.5, "y": 0, "shape": "rsquare", "size": 1.25,
+      "x": 0, "y": 33.5, "shape": "rsquare", "size": 1.25,
       "icon": "create:andesite_alloy",
       "deps": ["workshop_open", "act2_smeltery/drill_bits", "act2_smeltery/spout_line"],
       "title": { "en": "The Andesite Engine", "pt": "O Motor de Andesito" },
@@ -60,7 +66,7 @@
     },
     {
       "key": "w2_armory",
-      "x": 5, "y": 0, "shape": "rsquare", "size": 1.25,
+      "x": 2.5, "y": 33.5, "shape": "rsquare", "size": 1.25,
       "icon": "tconstruct:iron_reinforcement",
       "deps": ["workshop_open", "act2_smeltery/reinforcements"],
       "title": { "en": "The Poured Armory", "pt": "O Arsenal Derramado" },
@@ -83,7 +89,7 @@
     },
     {
       "key": "w2_tide_rider",
-      "x": 7.5, "y": 0, "shape": "gear", "size": 1.5,
+      "x": 5, "y": 33.5, "shape": "gear", "size": 1.5,
       "icon": "minecraft:zombie_head",
       "deps": ["workshop_open", "act2_smeltery/iron_tide"],
       "title": { "en": "Ride the Iron Tide", "pt": "Surfe a Maré de Ferro" },

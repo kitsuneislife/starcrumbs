@@ -31,7 +31,13 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **To consider: Tinkers' Ponder.** Ponder scenes for the smeltery, once a client session can check it and Create ships a Flywheel that matches its bundled one.
 - **To consider: Tinkers' Things.** Shields, the halberd and silky sacks, if Json Things ever reaches Modrinth (D-062, D-115).
 - **To consider: a tide leaderboard.** The dawn report already counts melts per island; a text display at the spawn hub like the Debris Board (D-089) would rank the best tide.
-- **To consider: goggles on helmets.** TCIntegrations' Engineer's Goggles modifier is reachable in act 2 and untaught; one optional quest would teach it.
+- **Built (P11-L18): goggles on helmets.** The optional quest *Engineer's Eye* teaches TCIntegrations' Engineer's Goggles modifier (D-181).
+
+## Act 2 review (built in P11-L18, see [act2-smeltery.md](act2-smeltery.md#review-p11-l18))
+- **Built: three machine heads from the smeltery.** The press ram is an iron hammer head, like the drill and saw bits (D-175).
+- **Built: the farm feeds leather.** Rotten flesh pressed over a basin; backpack magnets run on the electromagnet's spool (D-176, D-177).
+- **Built: storm gold by hook.** Channeling on a fishing rod calls lightning onto a hooked pig (D-181).
+- **To consider: a tide totem.** A placed block (or the smeltery controller) that marks a second island area for the Iron Tide, so a farm built away from the island centre still counts. Needs a real-player test of the 512-block range first.
 
 ## Act 3 "Slime & Brass" (built in P4, expanded in P9 L7)
 See [act3-slime-brass.md](act3-slime-brass.md).

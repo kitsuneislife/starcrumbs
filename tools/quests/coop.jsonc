@@ -209,6 +209,29 @@
       },
       "tasks": [ { "type": "gamestage", "stage": "coop_together_end" } ],
       "rewards": [ { "type": "item", "item": "minecraft:golden_apple", "count": 2 } ]
+    },
+    // P11-L18: islands share builds, not only visits (D-179).
+    {
+      "key": "copy_that",
+      "x": 6, "y": 4.5, "shape": "circle", "optional": true,
+      "icon": "create:schematicannon",
+      "deps": ["host", "act2_smeltery/gears"],
+      "title": { "en": "Copy That", "pt": "Copiado" },
+      "description": {
+        "en": [
+          "A friend's farm works? Copy it. Mark the build on their island with a &6schematic and quill&r, save it at a &6schematic table&r, and a &6schematicannon&r prints it on yours from your own blocks and gunpowder.",
+          "Every island that solves a problem solves it for everyone."
+        ],
+        "pt": [
+          "A fazenda de um amigo funciona? Copie. Marque a construção na ilha dele com um &6esquema e pena&r, salve numa &6mesa de esquemas&r, e um &6canhão de esquemas&r imprime na sua com os seus blocos e pólvora.",
+          "Cada ilha que resolve um problema resolve para todo mundo."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "create:schematic_table" },
+        { "type": "item", "item": "create:schematicannon" }
+      ],
+      "rewards": [ { "type": "item", "item": "minecraft:gunpowder", "count": 16 } ]
     }
   ]
 }
