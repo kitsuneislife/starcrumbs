@@ -19,6 +19,7 @@ OUT = ROOT / "kubejs" / "assets" / "modpack" / "textures" / "gui" / "album"
 # The star's palette (sky_art.py star_glyph) plus paper and ribbon tones.
 GOLD_HI, GOLD, GOLD_LO, BROWN = "fff4a0", "ffd23a", "e09a1c", "6b3a0c"
 PAPER, PAPER_EDGE, PAPER_LINE = "fbf1da", "d9c29c", "efe2c4"
+SOFT_GOLD = ("ffe98a", "ffe070", "ffd755", "fbcb42", "f4bc38")
 RIBBON, RIBBON_HI, RIBBON_LO, RIBBON_TAIL = "e8607a", "ff8fa3", "c4485f", "a83a50"
 
 
@@ -80,13 +81,14 @@ def sticker():
     put({(x, y) for (x, y) in rim - grow(face, 1) if (x + 1, y + 1) not in rim}, hexc("e6d8c0"))
     c = 16.0
     for (x, y) in face:
-        # Light from the top left; pixels on the lower edges take the deep tone.
-        t = ((x - c) + (y - c)) / 26 + 0.5
-        tone = GOLD_HI if t < 0.3 else GOLD if t < 0.7 else GOLD_LO
+        # Soft light from the top left: five close gold steps, and only a
+        # slightly warmer lower edge, so the star reads round, not faceted.
+        t = min(1.0, max(0.0, ((x - c) + (y - c)) / 30 + 0.5))
+        tone = SOFT_GOLD[min(len(SOFT_GOLD) - 1, int(t * len(SOFT_GOLD)))]
         if (x, y + 1) not in face or (x + 1, y) not in face:
-            tone = "c8860f"
+            tone = "eaa62a"
         img.putpixel((x, y), hexc(tone))
-    put({(14, 6), (14, 7), (13, 7), (15, 7), (14, 8), (9, 13), (10, 13)}, hexc("ffffff"))
+    put({(14, 7), (13, 8), (14, 8), (15, 8), (14, 9)}, hexc("fffbe0"))
     return img
 
 
@@ -95,11 +97,22 @@ def ring(color, alpha, inner_alpha):
     n = 32
     img = Image.new("RGBA", (n, n), (0, 0, 0, 0))
     c = (n - 1) / 2
-    for (x, y) in disc(n, 12.8):
+    r = 13.0
+    for (x, y) in disc(n, r):
         img.putpixel((x, y), hexc(color, inner_alpha))
-    for (x, y) in disc(n, 13.6) - disc(n, 12.4):
+    # A one-pixel circle (each column and each row crossed once per side), so
+    # the dashes are equally thin all round, cardinal points included.
+    outline = set()
+    for i in range(n):
+        d = (i - c) ** 2
+        if d <= r * r:
+            h = math.sqrt(r * r - d)
+            for v in (round(c - h), round(c + h)):
+                outline.add((i, v))
+                outline.add((v, i))
+    for (x, y) in outline:
         ang = math.atan2(y - c, x - c)
-        if int((ang + 3.2) / (2 * 3.14159) * 24) % 2 == 0:
+        if int((ang + math.pi) / (2 * math.pi) * 20) % 2 == 0:
             img.putpixel((x, y), hexc(color, alpha))
     return img
 
@@ -129,7 +142,7 @@ def slot_secret():
 
 
 def page():
-    """Cream paper card: a soft edge, faint ruled lines and two washi tapes."""
+    """Cream paper card: a soft edge and faint ruled lines."""
     w, h = 152, 112
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     for y in range(h):
@@ -152,19 +165,7 @@ def page():
         img.putpixel((x, h - 1), hexc("b89a70"))
     for y in range(2, h):
         img.putpixel((w - 1, y), hexc("b89a70"))
-    tape(img, 4, 2, "ffb0c8")
-    tape(img, w - 26, 2, "a8d8f0")
     return img
-
-
-def tape(img, x0, y0, color):
-    """A small slanted strip of washi tape, a little see-through."""
-    for i in range(22):
-        for j in range(7):
-            x, y = x0 + i, y0 + j + (i // 6) - 1
-            if 0 <= x < img.width and 0 <= y < img.height:
-                a = 175 if i % 5 else 140
-                img.putpixel((x, y), hexc(color, a))
 
 
 def ribbon():
