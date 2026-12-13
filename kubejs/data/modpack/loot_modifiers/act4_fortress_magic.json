@@ -1,0 +1,17 @@
+{
+  "type": "irons_spellbooks:append_loot",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        { "condition": "forge:loot_table_id", "loot_table_id": "betterfortresses:chests/hall" },
+        { "condition": "forge:loot_table_id", "loot_table_id": "betterfortresses:chests/keep" },
+        { "condition": "forge:loot_table_id", "loot_table_id": "betterfortresses:chests/quarters" },
+        { "condition": "forge:loot_table_id", "loot_table_id": "betterfortresses:chests/storage" },
+        { "condition": "forge:loot_table_id", "loot_table_id": "betterfortresses:chests/worship" },
+        { "condition": "forge:loot_table_id", "loot_table_id": "betterfortresses:chests/obsidian" }
+      ]
+    }
+  ],
+  "key": "irons_spellbooks:chests/additional_nether_loot"
+}
