@@ -603,19 +603,50 @@ def coin_icon():
 
 # Festival pennant, a glyph of the HUD font (kubejs/assets/modpack/font/hud.json):
 # one red swallowtail flag, as tall as a text line: a dark outline, lit on
-# its left edge, shaded on its right, with a small cream heart on it.
+# its left edge, shaded on its right, plain red.
 BUNTING_MAP = (
     "OOOOOOOOO",
-    "OhrWrwrdO",
-    "OhwwwwwdO",
-    "OhrwwwrdO",
-    "OhrrwrrdO",
+    "OhhrrrrdO",
+    "OhrrrrrdO",
+    "OhrrrrrdO",
+    "OhrrrrrdO",
     "OhrrrrrdO",
     "OhrrOrrdO",
     "OhrO.OrdO",
     "OOO...OOO",
 )
-BUNTING_TONES = {"O": "6a1418", "r": "e8403a", "h": "ff8070", "d": "b02a2a", "w": "ffe8c0", "W": "fffbf0"}
+BUNTING_TONES = {"O": "6a1418", "r": "e8403a", "h": "ff8070", "d": "b02a2a"}
+
+# The pack's little star (U+E001 of the HUD font), drawn now and kept ready to
+# reuse (docs/knowledge/ideas.md, "The little star"); nothing shows it yet.
+# Five points in warm yellow, lit top left, shaded bottom right, with the
+# coin's brown outline so it sits beside the coin and the date alike.
+STAR_MAP = (
+    ".....O.....",
+    "....OYO....",
+    "...OYyyO...",
+    "OOOOYyyOOOO",
+    "OYYYYyyyydO",
+    ".OYyyyyyyO.",
+    "..OyyyydO..",
+    ".OyyyOyydO.",
+    ".OyyO.OydO.",
+    ".OyO...OdO.",
+    ".OO.....OO.",
+)
+# The same star with a face (U+E002): two dark eyes and pink cheeks.
+STAR_FACE_ROWS = {5: ".OYyeyeyyO.", 6: "..OpyyypO.."}
+STAR_TONES = {"O": "6b3a0c", "Y": "fff4a0", "y": "ffd23a", "d": "e09a1c", "e": "4a2a10", "p": "ff9a8a"}
+
+
+def star_glyph(face=False):
+    rows = [STAR_FACE_ROWS.get(i, r) if face else r for i, r in enumerate(STAR_MAP)]
+    img = Image.new("RGBA", (11, 11), (0, 0, 0, 0))
+    for y, row in enumerate(rows):
+        for x, ch in enumerate(row):
+            if ch in STAR_TONES:
+                img.putpixel((x, y), hexc(STAR_TONES[ch]))
+    return img
 
 
 def bunting_glyph():
@@ -634,7 +665,9 @@ def build_icons():
             save(storm_icon(), "modpack/textures/gui/sky/storm.png"),
             save(snow_icon(), "modpack/textures/gui/sky/snow.png"),
             save(coin_icon(), "modpack/textures/gui/coin.png"),
-            save(bunting_glyph(), "modpack/textures/font/bunting.png")]
+            save(bunting_glyph(), "modpack/textures/font/bunting.png"),
+            save(star_glyph(), "modpack/textures/font/star.png"),
+            save(star_glyph(True), "modpack/textures/font/star_face.png")]
     return out
 
 
@@ -658,7 +691,8 @@ def build_sky_disc():
     return save(img, "modpack/textures/gui/sky/window_sky.png")
 
 
-OUTLINE_DARK = hexc("1a1424")
+OUTLINE_DARK = hexc("2a2438")
+OUTLINE_SOFT = hexc("4a4660")
 
 
 def build_frame(night):
@@ -672,8 +706,11 @@ def build_frame(night):
             edge4 = [inside(x + 1, y), inside(x - 1, y), inside(x, y + 1), inside(x, y - 1)]
             # The rim is every pixel touching the sky disc, diagonals included,
             # so it closes with no gaps; the bezel is the disc's own edge.
+            # Pixels that touch it only at a corner take a soft grey, which
+            # smooths the curve and keeps the ring from reading as heavy black.
             if not inside(x, y) and any(near):
-                img.putpixel((x, y), OUTLINE_DARK)
+                side = inside(x + 1, y) or inside(x - 1, y) or inside(x, y + 1) or inside(x, y - 1)
+                img.putpixel((x, y), OUTLINE_DARK if side else OUTLINE_SOFT)
             elif inside(x, y) and not all(edge4):
                 img.putpixel((x, y), (255, 255, 255, 70) if (x + y) < WIN - 1 else (0, 0, 0, 70))
     if night:
@@ -727,13 +764,13 @@ def window_sheet(path):
         sheet.alpha_composite(tex(rel), (i * 14 + 1, 23))
     sheet.resize((sheet.width * 8, sheet.height * 8), Image.NEAREST).save(path)
     # Close-up of the hand-drawn icons on the backgrounds they meet in play.
-    names = ["sun", "snow", "rain", "storm", "coin", "bunting"]
+    names = ["sun", "snow", "rain", "storm", "coin", "bunting", "star", "star_face"]
     grounds = ["#7ab8f0", "#d88aa8", "#8a9ab0", "#3c4250"]
     zoom = Image.new("RGBA", (14 * len(names), 14 * len(grounds)), (0, 0, 0, 255))
     for j, g in enumerate(grounds):
         for i, n in enumerate(names):
             zoom.paste(Image.new("RGBA", (14, 14), hexc(g[1:])), (i * 14, j * 14))
-            rel = {"coin": "modpack/textures/gui/coin.png", "bunting": "modpack/textures/font/bunting.png"}.get(n, f"modpack/textures/gui/sky/{n}.png")
+            rel = {"coin": "modpack/textures/gui/coin.png", "bunting": "modpack/textures/font/bunting.png", "star": "modpack/textures/font/star.png", "star_face": "modpack/textures/font/star_face.png"}.get(n, f"modpack/textures/gui/sky/{n}.png")
             zoom.alpha_composite(tex(rel), (i * 14 + 1, j * 14 + 1))
     zoom.resize((zoom.width * 16, zoom.height * 16), Image.NEAREST).save(path.with_name("icons_zoom.png"))
 

@@ -1,5 +1,7 @@
 {
   "providers": [
-    { "type": "bitmap", "file": "modpack:font/bunting.png", "ascent": 8, "height": 9, "chars": ["\ue000"] }
+    { "type": "bitmap", "file": "modpack:font/bunting.png", "ascent": 8, "height": 9, "chars": ["\ue000"] },
+    { "type": "bitmap", "file": "modpack:font/star.png", "ascent": 9, "height": 11, "chars": ["\ue001"] },
+    { "type": "bitmap", "file": "modpack:font/star_face.png", "ascent": 9, "height": 11, "chars": ["\ue002"] }
   ]
 }
