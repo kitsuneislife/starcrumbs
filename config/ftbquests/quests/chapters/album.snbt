@@ -1,0 +1,538 @@
+{
+	id: "5229CE88D5FE9464"
+	filename: "album"
+	group: ""
+	order_index: 26
+	icon: "modpack:fallen_star"
+	title: "{modpack.chapter.album.title}"
+	subtitle: ["{modpack.chapter.album.subtitle}"]
+	default_quest_shape: "square"
+	default_hide_dependency_lines: true
+	images: [
+		{ image: "modpack:textures/gui/album/page.png", x: 2.625d, y: 2.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 0.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.sky}"] }
+		{ image: "item:modpack:fallen_star", x: 2.625d, y: -0.05d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.sky}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wish_caught.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6A2817255206ACC8" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.star_shower.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "64FCC2E2AEEB833B" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.slime_moon.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1976F383D9C183AF" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.iron_tide.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "69A65FBA386A7640" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.convergence.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6B2D2302BD6578C0" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.comet.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2AEFB2451ABB9A35" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.whole_moon.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6B3B7D4842732394" }
+		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 2.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 0.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.seasons}"] }
+		{ image: "item:minecraft:sunflower", x: 11.625d, y: -0.05d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.seasons}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.festival_spring.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7907400AE6575CD9" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.festival_summer.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "5AFAFB2091E33A81" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.festival_autumn.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1575BA803E127653" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.festival_winter.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 1.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0147AB8FC5AD38D7" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.year_of_feasts.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1E39E1E0EACAC8DF" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.summer_rush.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0A07E6B031E58C40" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.before_frost.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1F108E8F04FC5D9C" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.birthday.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 3.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "102F246E5ED72E23" }
+		{ image: "modpack:textures/gui/album/page.png", x: 2.625d, y: 8.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 6.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.island}"] }
+		{ image: "item:minecraft:oak_sapling", x: 2.625d, y: 5.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.island}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.first_supper.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3DDDD244F787928C" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.pantry.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "123B905ACBD563B2" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.line_in_water.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "765853B8EF5E8CFD" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.market_day.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2FC106E8CB0E34E1" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.ember_awake.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3E2B3618318756C4" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.storm_gold.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1DB4B638711D8789" }
+		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 8.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 6.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.together}"] }
+		{ image: "item:minecraft:cake", x: 11.625d, y: 5.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.together}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.guest.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "518A70F926289FFD" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.host.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "361D3D0E7FAB6B89" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.tide_watch.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "512D36C631D8C743" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.forge_party.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 7.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6B26ACE92BED6F5F" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.long_burn.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "467C6D517828C537" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.fellowship.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "20ECF035310FEE9B" }
+		{ image: "modpack:textures/gui/album/page.png", x: 2.625d, y: 14.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 12.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.legends}"] }
+		{ image: "item:minecraft:nether_star", x: 2.625d, y: 11.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.legends}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.rematch.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "5C0457D1E03D6551" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.forge_board.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "01C59ABF192BA357" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.ascended_1.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "291D72821EC886C6" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.ascended_4.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "4E3B992726191B96" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.mythic.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "602E13173BC1E8FC" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.monument.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2E7D8F5589ACE6B0" }
+		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 14.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 12.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.secrets}"] }
+		{ image: "item:minecraft:spyglass", x: 11.625d, y: 11.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.secrets}"] }
+		{ image: "modpack:textures/gui/album/slot_secret.png", x: 9.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.her_name.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6324990423DE8C20" }
+		{ image: "modpack:textures/gui/album/slot_secret.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.stargazer.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0B28AEA62617500C" }
+		{ image: "modpack:textures/gui/album/slot_secret.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.after_rain.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "76E327E10BD22BB3" }
+	]
+	quests: [
+		{
+			id: "6A2817255206ACC8"
+			x: 0.0d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "modpack:fallen_star"
+			title: "{modpack.quest.album.wish_caught.title}"
+			description: ["{modpack.quest.album.wish_caught.desc0}"]
+			invisible: true
+			tasks: [{ id: "4C1641213B5893AB", type: "gamestage", stage: "album_wish_caught" }]
+		}
+		{
+			id: "64FCC2E2AEEB833B"
+			x: 1.75d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:firework_rocket"
+			title: "{modpack.quest.album.star_shower.title}"
+			description: ["{modpack.quest.album.star_shower.desc0}"]
+			invisible: true
+			tasks: [{ id: "0222BD708310E65E", type: "gamestage", stage: "album_star_shower" }]
+		}
+		{
+			id: "1976F383D9C183AF"
+			x: 3.5d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:slime_block"
+			title: "{modpack.quest.album.slime_moon.title}"
+			description: ["{modpack.quest.album.slime_moon.desc0}"]
+			invisible: true
+			tasks: [{ id: "2660051338AA9E72", type: "gamestage", stage: "album_slime_moon" }]
+		}
+		{
+			id: "69A65FBA386A7640"
+			x: 5.25d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:iron_block"
+			title: "{modpack.quest.album.iron_tide.title}"
+			description: ["{modpack.quest.album.iron_tide.desc0}"]
+			invisible: true
+			tasks: [{ id: "4E5759A2793BE728", type: "gamestage", stage: "album_iron_tide" }]
+		}
+		{
+			id: "6B2D2302BD6578C0"
+			x: 0.0d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:amethyst_shard"
+			title: "{modpack.quest.album.convergence.title}"
+			description: ["{modpack.quest.album.convergence.desc0}"]
+			invisible: true
+			tasks: [{ id: "0027DD7EE4FE320F", type: "gamestage", stage: "album_convergence" }]
+		}
+		{
+			id: "2AEFB2451ABB9A35"
+			x: 1.75d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:fire_charge"
+			title: "{modpack.quest.album.comet.title}"
+			description: ["{modpack.quest.album.comet.desc0}"]
+			invisible: true
+			tasks: [{ id: "7C22F8C4CC0FCE74", type: "gamestage", stage: "album_comet" }]
+		}
+		{
+			id: "6B3B7D4842732394"
+			x: 3.5d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:clock"
+			title: "{modpack.quest.album.whole_moon.title}"
+			description: ["{modpack.quest.album.whole_moon.desc0}"]
+			invisible: true
+			tasks: [{ id: "087280CAACF73917", type: "gamestage", stage: "album_whole_moon" }]
+		}
+		{
+			id: "7907400AE6575CD9"
+			x: 9.0d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:poppy"
+			title: "{modpack.quest.album.festival_spring.title}"
+			description: ["{modpack.quest.album.festival_spring.desc0}"]
+			invisible: true
+			tasks: [{ id: "49C00A711D9C09F2", type: "gamestage", stage: "album_festival_spring" }]
+		}
+		{
+			id: "5AFAFB2091E33A81"
+			x: 10.75d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:cooked_beef"
+			title: "{modpack.quest.album.festival_summer.title}"
+			description: ["{modpack.quest.album.festival_summer.desc0}"]
+			invisible: true
+			tasks: [{ id: "703D63158C76A78D", type: "gamestage", stage: "album_festival_summer" }]
+		}
+		{
+			id: "1575BA803E127653"
+			x: 12.5d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:pumpkin_pie"
+			title: "{modpack.quest.album.festival_autumn.title}"
+			description: ["{modpack.quest.album.festival_autumn.desc0}"]
+			invisible: true
+			tasks: [{ id: "3F63E950E7953DD8", type: "gamestage", stage: "album_festival_autumn" }]
+		}
+		{
+			id: "0147AB8FC5AD38D7"
+			x: 14.25d
+			y: 1.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:snow_block"
+			title: "{modpack.quest.album.festival_winter.title}"
+			description: ["{modpack.quest.album.festival_winter.desc0}"]
+			invisible: true
+			tasks: [{ id: "30D738BE08E8F86B", type: "gamestage", stage: "album_festival_winter" }]
+		}
+		{
+			id: "1E39E1E0EACAC8DF"
+			x: 9.0d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:firework_star"
+			title: "{modpack.quest.album.year_of_feasts.title}"
+			description: ["{modpack.quest.album.year_of_feasts.desc0}"]
+			invisible: true
+			tasks: [{ id: "169DB5A087AE6FA7", type: "gamestage", stage: "album_year_of_feasts" }]
+		}
+		{
+			id: "0A07E6B031E58C40"
+			x: 10.75d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:wheat"
+			title: "{modpack.quest.album.summer_rush.title}"
+			description: ["{modpack.quest.album.summer_rush.desc0}"]
+			invisible: true
+			tasks: [{ id: "58EB0AE26330B8D7", type: "gamestage", stage: "album_summer_rush" }]
+		}
+		{
+			id: "1F108E8F04FC5D9C"
+			x: 12.5d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:blue_ice"
+			title: "{modpack.quest.album.before_frost.title}"
+			description: ["{modpack.quest.album.before_frost.desc0}"]
+			invisible: true
+			tasks: [{ id: "3CAA2C0F663FA1D1", type: "gamestage", stage: "album_before_frost" }]
+		}
+		{
+			id: "102F246E5ED72E23"
+			x: 14.25d
+			y: 3.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:cake"
+			title: "{modpack.quest.album.birthday.title}"
+			description: ["{modpack.quest.album.birthday.desc0}"]
+			invisible: true
+			tasks: [{ id: "1560C9E59C7FCD02", type: "gamestage", stage: "album_birthday" }]
+		}
+		{
+			id: "3DDDD244F787928C"
+			x: 0.0d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:mushroom_stew"
+			title: "{modpack.quest.album.first_supper.title}"
+			description: ["{modpack.quest.album.first_supper.desc0}"]
+			invisible: true
+			tasks: [{ id: "3DD9F19E7BB0CED4", type: "gamestage", stage: "album_first_supper" }]
+		}
+		{
+			id: "123B905ACBD563B2"
+			x: 1.75d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:carrot"
+			title: "{modpack.quest.album.pantry.title}"
+			description: ["{modpack.quest.album.pantry.desc0}"]
+			invisible: true
+			tasks: [{ id: "052FA09D3F346ADE", type: "gamestage", stage: "album_pantry" }]
+		}
+		{
+			id: "765853B8EF5E8CFD"
+			x: 3.5d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:cod"
+			title: "{modpack.quest.album.line_in_water.title}"
+			description: ["{modpack.quest.album.line_in_water.desc0}"]
+			invisible: true
+			tasks: [{ id: "207700DF9A33040B", type: "gamestage", stage: "album_line_in_water" }]
+		}
+		{
+			id: "2FC106E8CB0E34E1"
+			x: 5.25d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:emerald"
+			title: "{modpack.quest.album.market_day.title}"
+			description: ["{modpack.quest.album.market_day.desc0}"]
+			invisible: true
+			tasks: [{ id: "35DB191E200FC836", type: "gamestage", stage: "album_market_day" }]
+		}
+		{
+			id: "3E2B3618318756C4"
+			x: 0.0d
+			y: 9.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:blaze_powder"
+			title: "{modpack.quest.album.ember_awake.title}"
+			description: ["{modpack.quest.album.ember_awake.desc0}"]
+			invisible: true
+			tasks: [{ id: "3CB08D8AC967E62D", type: "gamestage", stage: "album_ember_awake" }]
+		}
+		{
+			id: "1DB4B638711D8789"
+			x: 1.75d
+			y: 9.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:lightning_rod"
+			title: "{modpack.quest.album.storm_gold.title}"
+			description: ["{modpack.quest.album.storm_gold.desc0}"]
+			invisible: true
+			tasks: [{ id: "4D1799EF3BEAAE75", type: "gamestage", stage: "album_storm_gold" }]
+		}
+		{
+			id: "518A70F926289FFD"
+			x: 9.0d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:oak_door"
+			title: "{modpack.quest.album.guest.title}"
+			description: ["{modpack.quest.album.guest.desc0}"]
+			invisible: true
+			tasks: [{ id: "2FB1D6C0ACB5AFD4", type: "gamestage", stage: "album_guest" }]
+		}
+		{
+			id: "361D3D0E7FAB6B89"
+			x: 10.75d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:campfire"
+			title: "{modpack.quest.album.host.title}"
+			description: ["{modpack.quest.album.host.desc0}"]
+			invisible: true
+			tasks: [{ id: "3219EF41AEEF05F4", type: "gamestage", stage: "album_host" }]
+		}
+		{
+			id: "512D36C631D8C743"
+			x: 12.5d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:bell"
+			title: "{modpack.quest.album.tide_watch.title}"
+			description: ["{modpack.quest.album.tide_watch.desc0}"]
+			invisible: true
+			tasks: [{ id: "72A602E2AA073B8F", type: "gamestage", stage: "album_tide_watch" }]
+		}
+		{
+			id: "6B26ACE92BED6F5F"
+			x: 14.25d
+			y: 7.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:anvil"
+			title: "{modpack.quest.album.forge_party.title}"
+			description: ["{modpack.quest.album.forge_party.desc0}"]
+			invisible: true
+			tasks: [{ id: "50F1D9F07C530834", type: "gamestage", stage: "album_forge_party" }]
+		}
+		{
+			id: "467C6D517828C537"
+			x: 9.0d
+			y: 9.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:beacon"
+			title: "{modpack.quest.album.long_burn.title}"
+			description: ["{modpack.quest.album.long_burn.desc0}"]
+			invisible: true
+			tasks: [{ id: "0D9462F9253BE532", type: "gamestage", stage: "album_long_burn" }]
+		}
+		{
+			id: "20ECF035310FEE9B"
+			x: 10.75d
+			y: 9.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:totem_of_undying"
+			title: "{modpack.quest.album.fellowship.title}"
+			description: ["{modpack.quest.album.fellowship.desc0}"]
+			invisible: true
+			tasks: [{ id: "46CE904F4353F947", type: "gamestage", stage: "album_fellowship" }]
+		}
+		{
+			id: "5C0457D1E03D6551"
+			x: 0.0d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:netherite_sword"
+			title: "{modpack.quest.album.rematch.title}"
+			description: ["{modpack.quest.album.rematch.desc0}"]
+			invisible: true
+			tasks: [{ id: "63CDD048BFCF8D71", type: "gamestage", stage: "album_rematch" }]
+		}
+		{
+			id: "01C59ABF192BA357"
+			x: 1.75d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:smithing_table"
+			title: "{modpack.quest.album.forge_board.title}"
+			description: ["{modpack.quest.album.forge_board.desc0}"]
+			invisible: true
+			tasks: [{ id: "474B0F2E26BE7213", type: "gamestage", stage: "album_forge_board" }]
+		}
+		{
+			id: "291D72821EC886C6"
+			x: 3.5d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:end_crystal"
+			title: "{modpack.quest.album.ascended_1.title}"
+			description: ["{modpack.quest.album.ascended_1.desc0}"]
+			invisible: true
+			tasks: [{ id: "23F2E20207F0DABD", type: "gamestage", stage: "album_ascended_1" }]
+		}
+		{
+			id: "4E3B992726191B96"
+			x: 5.25d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:dragon_egg"
+			title: "{modpack.quest.album.ascended_4.title}"
+			description: ["{modpack.quest.album.ascended_4.desc0}"]
+			invisible: true
+			tasks: [{ id: "616A69ACDF8009FE", type: "gamestage", stage: "album_ascended_4" }]
+		}
+		{
+			id: "602E13173BC1E8FC"
+			x: 0.0d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:enchanted_golden_apple"
+			title: "{modpack.quest.album.mythic.title}"
+			description: ["{modpack.quest.album.mythic.desc0}"]
+			invisible: true
+			tasks: [{ id: "193BBFA4E2D0D529", type: "gamestage", stage: "album_mythic" }]
+		}
+		{
+			id: "2E7D8F5589ACE6B0"
+			x: 1.75d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:lodestone"
+			title: "{modpack.quest.album.monument.title}"
+			description: ["{modpack.quest.album.monument.desc0}"]
+			invisible: true
+			tasks: [{ id: "1DDF748E2120A3EF", type: "gamestage", stage: "album_monument" }]
+		}
+		{
+			id: "6324990423DE8C20"
+			x: 9.0d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "modpack:fallen_star"
+			title: "{modpack.quest.album.her_name.title}"
+			description: ["{modpack.quest.album.her_name.desc0}"]
+			invisible: true
+			tasks: [{ id: "12F82D149FF40392", type: "gamestage", stage: "album_her_name" }]
+		}
+		{
+			id: "0B28AEA62617500C"
+			x: 10.75d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:spyglass"
+			title: "{modpack.quest.album.stargazer.title}"
+			description: ["{modpack.quest.album.stargazer.desc0}"]
+			invisible: true
+			tasks: [{ id: "62011D2FECD9BF28", type: "gamestage", stage: "album_stargazer" }]
+		}
+		{
+			id: "76E327E10BD22BB3"
+			x: 12.5d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:prismarine_crystals"
+			title: "{modpack.quest.album.after_rain.title}"
+			description: ["{modpack.quest.album.after_rain.desc0}"]
+			invisible: true
+			tasks: [{ id: "4C63846C2844FEEE", type: "gamestage", stage: "album_after_rain" }]
+		}
+	]
+	quest_links: [ ]
+}

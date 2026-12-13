@@ -73,6 +73,10 @@ foreach ($frag in $sources | Where-Object { $_.extends }) {
   if (-not $target) { throw "$($frag._file) extends unknown chapter $($frag.extends)" }
   $target.quests = @($target.quests) + @($frag.quests)
 }
+# The Littlestar album chapter is built from tools/album/album.jsonc.
+. (Join-Path $PSScriptRoot 'album/album.ps1')
+$album = Read-Album
+$chapters += Get-AlbumChapter $album
 foreach ($ch in $chapters) {
   $cells = @{}
   foreach ($q in $ch.quests) {
@@ -122,6 +126,8 @@ foreach ($ch in $chapters) {
       $lines += "dependencies: [$($deps -join ', ')]"
     }
     if ($q.optional) { $lines += 'optional: true' }
+    # Hidden until completed (album stickers).
+    if ($q.invisible) { $lines += 'invisible: true' }
     if ($q.repeatable) { $lines += 'can_repeat: true' }
     # Seconds between claiming a repeatable quest and starting it again (contracts).
     if ($q.cooldown) { $lines += "repeat_cooldown: $([int]$q.cooldown)" }
@@ -189,7 +195,26 @@ foreach ($ch in $chapters) {
     "icon: $(ConvertTo-ItemSnbt $ch.icon)",
     "title: $(Add-Text "modpack.chapter.$ck.title" $ch.title $ck)",
     "subtitle: [$(Add-Text "modpack.chapter.$ck.subtitle" $ch.subtitle $ck)]",
-    'default_quest_shape: "square"',
+    'default_quest_shape: "square"'
+  )
+  if ($ch.hideLines) { $chLines += 'default_hide_dependency_lines: true' }
+  # Chapter images: x, y are centres; "dependency" is a quest key of this
+  # chapter (the image shows once it is completed); "hover" is a lang key.
+  if ($ch.images) {
+    $imgs = foreach ($im in $ch.images) {
+      $parts = @("image: $(ConvertTo-SnbtString $im.image)", "x: $(ConvertTo-SnbtDouble $im.x)", "y: $(ConvertTo-SnbtDouble $im.y)",
+        "width: $(ConvertTo-SnbtDouble $im.width)", "height: $(ConvertTo-SnbtDouble $im.height)", 'rotation: 0.0d', "order: $([int]$im.order)")
+      if ($im.hover) { $parts += "hover: [$(ConvertTo-SnbtString "{$($im.hover)}")]" }
+      if ($im.dependency) {
+        $full = "$ck/$($im.dependency)"
+        if (-not $questIds.ContainsKey($full)) { throw "$ck image depends on unknown quest $full" }
+        $parts += "dependency: `"$($questIds[$full])`""
+      }
+      "{ $($parts -join ', ') }"
+    }
+    $chLines += "images: [`n`t`t$($imgs -join "`n`t`t")`n`t]"
+  }
+  $chLines += @(
     "quests: [`n$($quests -join "`n")`n`t]",
     'quest_links: [ ]'
   )
@@ -224,6 +249,8 @@ foreach ($sf in $stringFiles) {
     [void](Add-Text $p.Name $p.Value "$($sf.Name) $($p.Name)")
   }
 }
+
+Write-AlbumData $album $questIds $root
 
 $utf8 = [Text.UTF8Encoding]::new($false)
 [IO.File]::WriteAllText((Join-Path $langDir 'en_us.json'), ($lang.en | ConvertTo-Json -Depth 2).Replace("`r`n", "`n") + "`n", $utf8)

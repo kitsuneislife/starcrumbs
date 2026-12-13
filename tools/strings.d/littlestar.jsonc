@@ -1,0 +1,7 @@
+// Littlestar (docs/knowledge/little-star.md): her name and sound subtitles.
+// Her album lines and sticker text live in tools/album/album.jsonc.
+{
+  "modpack.littlestar.name": { "en": "Littlestar", "pt": "Estrelinha" },
+  "modpack.subtitle.littlestar": { "en": "Littlestar hums", "pt": "Estrelinha cantarola" },
+  "modpack.subtitle.littlestar_sticker": { "en": "A gold star sticks", "pt": "Uma estrela dourada cola" }
+}
