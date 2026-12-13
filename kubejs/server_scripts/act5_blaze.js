@@ -136,8 +136,7 @@ function act5BotaniaGear() {
 ServerEvents.commandRegistry(event => {
   const Commands = event.commands
   event.register(Commands.literal('act5')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('review_selftest').executes(ctx => {
+    .then(Commands.literal('review_selftest').requires(source => source.hasPermission(2)).executes(ctx => {
       const server = ctx.source.getServer()
       const results = []
       const check = (name, test) => {

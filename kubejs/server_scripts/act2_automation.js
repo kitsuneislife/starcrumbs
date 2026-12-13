@@ -315,8 +315,7 @@ ServerEvents.commandRegistry(event => {
   let Commands = event.commands
   let Arguments = event.arguments
   event.register(Commands.literal('act2')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('tide')
+    .then(Commands.literal('tide').requires(source => source.hasPermission(2))
       .then(Commands.literal('start').executes(ctx => {
         a2aState(ctx.source.getServer()).putInt('forced', 1)
         a2aTideTick(ctx.source.getServer())

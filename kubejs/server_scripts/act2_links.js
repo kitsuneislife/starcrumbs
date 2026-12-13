@@ -84,8 +84,7 @@ function a2kSelftest(server) {
 ServerEvents.commandRegistry(event => {
   let Commands = event.commands
   event.register(Commands.literal('act2')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('selftest').executes(ctx => {
+    .then(Commands.literal('selftest').requires(source => source.hasPermission(2)).executes(ctx => {
       let server = ctx.source.getServer()
       let lines
       try { lines = a2kSelftest(server) } catch (err) { lines = [`TEST FAIL act2 selftest threw ${err}`] }

@@ -170,8 +170,7 @@
     const Commands = event.commands
     const Arguments = event.arguments
     event.register(Commands.literal('act5')
-      .requires(source => source.hasPermission(2))
-      .then(Commands.literal('forge_win').then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
+      .then(Commands.literal('forge_win').requires(source => source.hasPermission(2)).then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
         const server = ctx.source.getServer()
         const player = Arguments.PLAYER.getResult(ctx, 'player')
         const wins = addWin(server, player)
@@ -185,14 +184,14 @@
         forgeParty(server, player, String(island.getId()))
         return wins
       })))
-      .then(Commands.literal('selftest').executes(ctx => {
+      .then(Commands.literal('selftest').requires(source => source.hasPermission(2)).executes(ctx => {
         const server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act5 selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))
         return 1
       }))
-      .then(Commands.literal('forge_board').executes(ctx => {
+      .then(Commands.literal('forge_board').requires(source => source.hasPermission(2)).executes(ctx => {
         refreshBoard(ctx.source.getServer())
         return ranking(ctx.source.getServer()).length
       })))

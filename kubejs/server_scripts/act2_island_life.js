@@ -160,8 +160,7 @@ ServerEvents.commandRegistry(event => {
   const Commands = event.commands
   const Arguments = event.arguments
   event.register(Commands.literal('act2')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('rush_claim')
+    .then(Commands.literal('rush_claim').requires(source => source.hasPermission(2))
       .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
         a2lClaimRush(ctx.source.getServer(), Arguments.PLAYER.getResult(ctx, 'player'))
         return 1

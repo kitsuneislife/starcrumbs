@@ -398,15 +398,15 @@ hash = "a2139cc6f022626891d33059241036cee8b39cda3490699a5312337007233939"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
-hash = "942dd3598c7cefd763622681ede5c46b5b94b9f95e81face80119e8661f91642"
+hash = "8aae814023e84d89ff30c649b58a857e9a84c4b58c660059b8dac69fb61da8c0"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"
-hash = "8db3d563d34ecdc246c8d2efdb0005a8d8d44f98479a11b45bb15dc192a354b0"
+hash = "70f72f62762a2ff3848aef33c0ef2803543589c2d276fec860a863498ac0584b"
 
 [[files]]
 file = "kubejs/server_scripts/act2_links.js"
-hash = "0f855cf3025a8e0b8adf66840524cf876b7f4ff2a29ca52a7d44e34dc05a8a17"
+hash = "ddf5e7082f71bf84a34680c1f38c19a943beef84504071ca6a89fa2e303dbadb"
 
 [[files]]
 file = "kubejs/server_scripts/act2_smeltery.js"
@@ -426,7 +426,7 @@ hash = "c631935643aa067fe094d3e85b693d162df05907f22831916cc2dcf364202b71"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "ada55d0aa8947f5cedd9bef793293de2a884d453239662cc3b1a905bdc5db884"
+hash = "c47c98bae07095de5f04255278f7ffd464eaa5754fd0f104b6e5eeb3893f2171"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
@@ -434,7 +434,7 @@ hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic_tech.js"
-hash = "11d4cc4c3170e2390889bfb124cae388afffdec21b5c7a73c7f3f4a14b16029d"
+hash = "6cbde285c30673c821985482a30225b49e03249781b55c47800c33dea7501bfb"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
@@ -442,19 +442,19 @@ hash = "3d8b0fc37737fac8d6ff4cda0df81dab93328ff2a9763dc698bf85ab9c3bf186"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
-hash = "88795691b70d461a4199d68ca533eb3e200817f55f6fee3b250499039faa4c04"
+hash = "979a770fd413da534db8f4e63927bd308d323da07aedbe09a5d6e77d4900c3b1"
 
 [[files]]
 file = "kubejs/server_scripts/act5_draconic.js"
-hash = "d1491dfcbcf35c778d8908db4a0cdce0e665face9778815ecae15a374d55f168"
+hash = "699341ab976bf3fbf645e0d76b9a6bc7e09e07da34e25dcc3e1734dc67a805bd"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
-hash = "b422209c012c1d2ab6f5d5aa68e25f652559afb7e01ecc7b24cbbd534431a611"
+hash = "8f9b8167bec77686ab7cee55c596af16bf9ea46227ac7cc1eb513a954fd85b67"
 
 [[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "067116646b4e0d64fdb1a0d63f76cdc530d598b1000f858dae908c796f7a6a02"
+hash = "2c04b7154095955ae3202fddfcfdf5db8cdaff3552f66a54521c136560456e12"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"

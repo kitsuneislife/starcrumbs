@@ -97,8 +97,7 @@
   ServerEvents.commandRegistry(event => {
     const { commands: Commands } = event
     event.register(Commands.literal('act5')
-      .requires(source => source.hasPermission(2))
-      .then(Commands.literal('dungeon_selftest').executes(ctx => {
+      .then(Commands.literal('dungeon_selftest').requires(source => source.hasPermission(2)).executes(ctx => {
         let server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act5 dungeon selftest threw ${err}`] }
