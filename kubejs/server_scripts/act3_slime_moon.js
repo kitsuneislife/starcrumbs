@@ -87,7 +87,7 @@
     let data = server.persistentData
     if (force || data.getLong(TOLD) != night) {
       data.putLong(TOLD, night)
-      server.tell(Text.translate('modpack.act3.slime_moon.rise').green())
+      server.players.forEach(p => global.littleStar.say(p, 'modpack.act3.slime_moon.rise'))
     }
     server.players.forEach(p => {
       if (String(p.level.dimension) != 'minecraft:overworld') return
@@ -98,7 +98,7 @@
       p.persistentData.putLong(SEEN, night)
       if (kingNearby(overworld, p)) return
       spawnKing(overworld, pos)
-      p.tell(Text.translate('modpack.act3.slime_moon.near').green())
+      global.littleStar.say(p, 'modpack.act3.slime_moon.near')
     })
   }
 
@@ -117,7 +117,7 @@
       server.players.forEach(p => {
         if (p.getUUID().equals(player.getUUID()) || (island != null && a3IslandId(server, p) == island)) p.stages.add(STAGE)
       })
-      server.tell(Text.translate('modpack.act3.slime_moon.fallen', player.getName().getString()).green())
+      server.players.forEach(p => global.littleStar.say(p, 'modpack.act3.slime_moon.fallen', [player.getName().getString()]))
     } catch (err) {
       console.error(`act3_slime_moon: king death failed: ${err}`)
     }
