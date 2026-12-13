@@ -51,8 +51,8 @@
     "pt": "Os blazes agora carregam o coração"
   },
   "modpack.act4.wakes.member": {
-    "en": "Your island woke the Nether: the blazes you kill drop blazing hearts.",
-    "pt": "A sua ilha despertou o Nether: os blazes que você mata deixam corações flamejantes."
+    "en": "Your island woke the Nether! Blazes drop blazing hearts.",
+    "pt": "Sua ilha acordou o Nether! Blazes soltam corações flamejantes."
   },
   "modpack.end.eye_refused": {
     "en": "The eye will not seat. The frame waits for the end of Act V.",
@@ -63,8 +63,8 @@
     "pt": "O portal não te leva. O Fim fica selado até o fim do Ato V."
   },
   "modpack.end.opened": {
-    "en": "Your island has earned the End. The eyes will seat now.",
-    "pt": "Sua ilha conquistou o Fim. Agora os olhos encaixam."
+    "en": "Your island earned the End! The eyes will seat now.",
+    "pt": "Sua ilha conquistou o Fim! Agora os olhos encaixam."
   },
   // Titles shown by Act V quest rewards (tools/quests/act5_blaze.jsonc).
   "modpack.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
