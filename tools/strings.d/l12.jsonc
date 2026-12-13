@@ -1,0 +1,60 @@
+// P10 lote L12: Act 2 automation and the Iron Tide. Text for
+// kubejs/server_scripts/act2_automation.js and kubejs/client_scripts/act2_automation.js.
+{
+  "modpack.act2.tide.warn": {
+    "en": "Half moon tonight. The Iron Tide comes at dusk: light your base, darken your farm, feed the smeltery.",
+    "pt": "Quarto minguante hoje. A Maré de Ferro chega ao anoitecer: ilumine a base, escureça a fazenda, alimente a fundição."
+  },
+  "modpack.act2.tide.rise": {
+    "en": "The Iron Tide rises. The dead walk in packs tonight, and every one the smeltery melts counts for your island.",
+    "pt": "A Maré de Ferro subiu. Os mortos andam em bandos esta noite, e cada um que a fundição derreter conta para a sua ilha."
+  },
+  "modpack.act2.tide.ebb": {
+    "en": "The tide ebbs with the dawn. Your island's smeltery melted %s monsters.",
+    "pt": "A maré baixa com o amanhecer. A fundição da sua ilha derreteu %s monstros."
+  },
+  "modpack.act2.tide.rider": {
+    "en": "%s monsters melted in one tide. Your foundry rides the Iron Tide.",
+    "pt": "%s monstros derretidos numa só maré. Sua fundição surfa a Maré de Ferro."
+  },
+  "modpack.act2.tide.watch": {
+    "en": "Tide watch: you held the line together. The Co-op chapter remembers it.",
+    "pt": "Vigília da maré: vocês seguraram a linha juntos. O capítulo Cooperativa lembra disso."
+  },
+  "modpack.l12.tip.reinforcement": {
+    "en": "Used for: armor protection modifiers. Act II: a Create spout pours the molten metal onto a pattern.",
+    "pt": "Serve para: modificadores de proteção da armadura. Ato II: um bico da Create derrama o metal líquido sobre um molde."
+  },
+  "modpack.l12.tip.emerald_reinforcement": {
+    "en": "Used for: the Reinforced modifier. Act II: a Create spout pours molten emerald onto an obsidian pane.",
+    "pt": "Serve para: o modificador Reforçado. Ato II: um bico da Create derrama esmeralda líquida sobre uma vidraça de obsidiana."
+  },
+  "modpack.l12.tip.pattern": {
+    "en": "Used for: the Part Builder, and under a spout, reinforcements.",
+    "pt": "Serve para: o Construtor de Peças e, embaixo de um bico, reforços."
+  },
+  "modpack.l12.tip.spout": {
+    "en": "Used for: pouring smeltery metal onto belts. Makes andesite alloy and every Tinkers reinforcement.",
+    "pt": "Serve para: derramar o metal da fundição sobre esteiras. Faz liga de andesito e todos os reforços do Tinkers."
+  },
+  "modpack.l12.tip.drill_saw": {
+    "en": "Its bit is a Tinkers part: an iron pick head (drill) or an iron small blade (saw), cast in the smeltery.",
+    "pt": "A ponta é uma peça do Tinkers: uma cabeça de picareta (broca) ou uma lâmina pequena (serra) de ferro, fundidas na fundição."
+  },
+  "modpack.l12.tip.bit": {
+    "en": "Also used for: Create drill (iron pick head) and saw (iron small blade).",
+    "pt": "Também serve para: a broca (cabeça de picareta de ferro) e a serra (lâmina pequena de ferro) da Create."
+  },
+  "modpack.l12.tip.electromagnet": {
+    "en": "Used for: the Magnetic modifier. A copper spool and an iron rod make one electromagnet per level.",
+    "pt": "Serve para: o modificador Magnético. Um carretel de cobre e uma barra de ferro fazem um eletroímã por nível."
+  },
+  "modpack.l12.tip.compass": {
+    "en": "No longer magnetizes Tinkers tools: use a copper spool and an iron rod.",
+    "pt": "Não magnetiza mais ferramentas do Tinkers: use um carretel de cobre e uma barra de ferro."
+  },
+  "modpack.l12.tip.andesite": {
+    "en": "Used for: andesite alloy. Under a spout with 10 mb of molten iron, in a casting basin, or in a mixer with an iron nugget.",
+    "pt": "Serve para: liga de andesito. Embaixo de um bico com 10 mb de ferro líquido, numa bacia de fundição ou num misturador com uma pepita de ferro."
+  }
+}

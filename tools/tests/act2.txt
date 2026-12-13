@@ -45,3 +45,42 @@ season set mid_summer
 execute if score #summers modpack_l6 matches 2 run say TEST PASS a new summer opens a new rush
 execute unless score #summers modpack_l6 matches 2 run say TEST FAIL second summer not counted
 season set early_spring
+
+# Iron Tide (P10-L12, kubejs/server_scripts/act2_automation.js): a forced tide
+# is active, a spawn pulse raises a zombie pack in a dark stone room, and
+# a monster killed by smeltery heat during the tide is counted.
+time set 1000
+forceload add 32 32 63 63
+act2 tide start
+@wait 120
+execute if score #tide modpack_l12 matches 1 run say TEST PASS iron tide starts
+execute unless score #tide modpack_l12 matches 1 run say TEST FAIL iron tide did not start
+fill 35 148 35 47 152 47 minecraft:stone hollow
+@wait 40
+act2 tide pulse 41 149 41
+@wait 5
+execute if entity @e[type=minecraft:zombie,tag=modpack_tide] run say TEST PASS tide pulse raises a zombie pack in the dark
+execute unless entity @e[type=minecraft:zombie,tag=modpack_tide] run say TEST FAIL tide pulse raised no zombie
+kill @e[type=minecraft:zombie,tag=modpack_tide]
+fill 35 148 35 47 152 47 minecraft:air
+summon minecraft:zombie 56 200 56 {NoAI:1b,Tags:["l12_melt"]}
+damage @e[tag=l12_melt,limit=1] 1000 tconstruct:smeltery_heat
+@wait 5
+execute if score #tide_melts modpack_l12 matches 1.. run say TEST PASS smeltery melt counted during the tide
+execute unless score #tide_melts modpack_l12 matches 1.. run say TEST FAIL smeltery melt not counted
+act2 tide stop
+@wait 120
+execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide ends by day
+execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide still active by day
+# The natural tide follows the third-quarter moon (phase 2, day % 8 == 2):
+# night of day 2 rises, the full-moon night of day 0 (the Slime Moon) does not.
+time set 61000
+@wait 120
+execute if score #tide modpack_l12 matches 1 run say TEST PASS iron tide rises on the third-quarter night
+execute unless score #tide modpack_l12 matches 1 run say TEST FAIL iron tide did not rise on the third-quarter night
+time set 13000
+@wait 120
+execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide leaves the full moon to the slime moon
+execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide rose on the full moon
+time set 1000
+forceload remove 32 32 63 63

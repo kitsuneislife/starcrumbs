@@ -15,6 +15,7 @@ Every island is a team (Skyblock Builder team mirrored into an FTB Teams party b
 | A Stone That Remembers, Waystone | craft a warp stone, then a waystone | - |
 | Twin Stones (signature) | two sharestones: one at home, one on a friend's island | - |
 | Storm Night | a pig turns into a zombified piglin while one islander is within 48 blocks of it and another stands within 5 blocks of a smeltery controller | `coop_storm_night` |
+| Tide Watch (P10-L12) | two islanders within 64 blocks when their smeltery melts the Iron Tide's 32nd monster (`kubejs/server_scripts/act2_automation.js`, D-120) | `coop_tide_watch` |
 | Into the Fire, Party of Two, The Far Shore | two islanders within 32 blocks in the Nether, a pocket dungeon, the End | `coop_together_nether`, `_dungeon`, `_end` |
 
 Rewards are time savers (warp scrolls, ender pearls, homeward pearls, fire resistance), never raw power.
@@ -39,4 +40,4 @@ This file uses x 0 to 8, y -2 to 4.5. Other lotes add co-op quests with a fragme
 
 ## How it was checked
 - `tools/tests/act2.txt`: the conversion handler counts a lightning-made zombified piglin [console-tested].
-- Not tested in a console: the visit handler and the storm night itself (both need real players), the together checks, the Open House command as a player. They need a two-player client session [unverified in game].
+- Not tested in a console: the visit handler, the Tide Watch pair and the storm night itself (all need real players), the together checks, the Open House command as a player. They need a two-player client session [unverified in game].

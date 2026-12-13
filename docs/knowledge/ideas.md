@@ -24,6 +24,15 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **Tools that grow.** Tinkers' Levelling Addon's Improvable modifier from two emeralds and two rose gold: tools level to 6 and gain slots. [built; levelling unverified in game] D-056
 - **To consider:** a "Gold Rush, year N" title in the claim message; a summer leaderboard of gold per island at the spawn hub.
 
+## Act 2 automation and the Workshop (built in P10-L12, see [act2-smeltery.md](act2-smeltery.md#expansion-p10-l12))
+- **Built: the Iron Tide.** Half-moon (third-quarter) zombie packs for islands that call them; the smeltery's melts count per island. [pulse and counter console-tested; a real farm night unverified] D-120
+- **Built: Create feeds Tinkers.** Spout-poured reinforcements, an electromagnet Magnetic, drill and saw bits cast in the smeltery. D-116 to D-118
+- **To consider: andesite alloy as a Tinkers material.** A datapack material (cheap, light, "machinist" trait that repairs near a running kinetic block) would give the alloy a Tinkers use [needs a client to check renders].
+- **To consider: Tinkers' Ponder.** Ponder scenes for the smeltery, once a client session can check it and Create ships a Flywheel that matches its bundled one.
+- **To consider: Tinkers' Things.** Shields, the halberd and silky sacks, if Json Things ever reaches Modrinth (D-062, D-115).
+- **To consider: a tide leaderboard.** The dawn report already counts melts per island; a text display at the spawn hub like the Debris Board (D-089) would rank the best tide.
+- **To consider: goggles on helmets.** TCIntegrations' Engineer's Goggles modifier is reachable in act 2 and untaught; one optional quest would teach it.
+
 ## Act 3 "Slime & Brass" (built in P4, expanded in P9 L7)
 See [act3-slime-brass.md](act3-slime-brass.md).
 - **Built: Winter visitors.** Iceologers come to the islands only in winter; they melt into powder snow and drop the totem that keys the Frozen Throne. Serene Seasons and a KubeJS spawn check carry it. [console-tested; a real winter night needs a playtest] D-069

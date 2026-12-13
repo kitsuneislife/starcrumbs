@@ -1,0 +1,17 @@
+// P10 lote L12: Act 2 automation, Create feeding Tinkers
+// (docs/knowledge/act2-smeltery.md, "Expansion (P10, L12)";
+// recipes in kubejs/server_scripts/act2_automation.js).
+{
+  "expect": {
+    // Chain 1: reinforcements are poured by a spout (machine-only, act 2).
+    "tconstruct:iron_reinforcement": 2, "tconstruct:gold_reinforcement": 2,
+    "tconstruct:obsidian_reinforcement": 2, "tconstruct:emerald_reinforcement": 2,
+    "tconstruct:seared_reinforcement": 2,
+    "modifier:tconstruct:projectile_protection": 2, "modifier:tconstruct:reinforced": 2,
+    // Chain 2: Magnetic from a copper spool and an iron rod (rolling mill).
+    "createaddition:rolling_mill": 2, "createaddition:copper_spool": 2,
+    "createaddition:iron_rod": 2, "modifier:tconstruct:magnetic": 2,
+    // Chain 3: drill and saw bits are cast Tinkers parts.
+    "create:mechanical_drill": 2, "create:mechanical_saw": 2
+  }
+}

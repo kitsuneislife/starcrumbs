@@ -195,7 +195,7 @@
 			title: "{modpack.quest.act2_smeltery.foundry.title}"
 			subtitle: "{modpack.quest.act2_smeltery.foundry.subtitle}"
 			description: ["{modpack.quest.act2_smeltery.foundry.desc0}", "", "{modpack.quest.act2_smeltery.foundry.desc2}", "{modpack.quest.act2_smeltery.foundry.desc3}"]
-			dependencies: ["4BE7371CBC2B077A", "2191F3860E403322", "1AA8E7C83F1FDAFB"]
+			dependencies: ["4BE7371CBC2B077A", "2191F3860E403322", "1AA8E7C83F1FDAFB", "424A428D66263F80"]
 			tasks: [{ id: "5BED4EA7BF62A876", type: "checkmark" }]
 			rewards: [{ id: "09AE31A844A12842", type: "item", item: "create:andesite_alloy_block", count: 2 }, { id: "6E217D48C4B716BD", type: "xp_levels", xp_levels: 5 }]
 		}
@@ -343,6 +343,66 @@
 			optional: true
 			tasks: [{ id: "139DBE91BF1B8F26", type: "gamestage", stage: "act2_frost" }, { id: "57BDA8847B4CA5D0", type: "item", item: "minecraft:gold_ingot", count: 8L }, { id: "75DB4607DC84012D", type: "item", item: "minecraft:bread", count: 16L }]
 			rewards: [{ id: "737227C97385AF5B", type: "xp_levels", xp_levels: 3 }, { id: "701EE7956797EF35", type: "item", item: "minecraft:campfire", count: 2 }]
+		}
+		{
+			id: "79DF3CE8E9F9241B"
+			x: 2.0d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:zombie_head"
+			title: "{modpack.quest.act2_smeltery.iron_tide.title}"
+			subtitle: "{modpack.quest.act2_smeltery.iron_tide.subtitle}"
+			description: ["{modpack.quest.act2_smeltery.iron_tide.desc0}", "{modpack.quest.act2_smeltery.iron_tide.desc1}", "", "{modpack.quest.act2_smeltery.iron_tide.desc3}"]
+			dependencies: ["7D2697A5B15625FE"]
+			tasks: [{ id: "66EF2DC180CFBDFC", type: "checkmark" }]
+			rewards: [{ id: "406E30E377865288", type: "command", command: "/kubejs stages add {p} act2_iron_tide", elevate_perms: true, team_reward: false, silent: true }, { id: "42EA9CFBF786D872", type: "item", item: "minecraft:torch", count: 32 }]
+		}
+		{
+			id: "29F518CD8993C476"
+			x: 4.0d
+			y: 10.0d
+			icon: "create:mechanical_drill"
+			title: "{modpack.quest.act2_smeltery.drill_bits.title}"
+			description: ["{modpack.quest.act2_smeltery.drill_bits.desc0}", "{modpack.quest.act2_smeltery.drill_bits.desc1}"]
+			dependencies: ["1D68028561D1FDE3", "50A05ECB28E796E6"]
+			tasks: [{ id: "530E1BDCA579CB95", type: "item", item: "create:mechanical_drill", count: 1L }]
+			rewards: [{ id: "2AA8445689AB688C", type: "item", item: "create:andesite_casing", count: 2 }]
+		}
+		{
+			id: "557F2283B107D25D"
+			x: 8.0d
+			y: 10.0d
+			icon: "createaddition:copper_spool"
+			title: "{modpack.quest.act2_smeltery.electromagnet.title}"
+			description: ["{modpack.quest.act2_smeltery.electromagnet.desc0}", "{modpack.quest.act2_smeltery.electromagnet.desc1}", "{modpack.quest.act2_smeltery.electromagnet.desc2}"]
+			dependencies: ["634EEA5DB177F000", "438CF9AC0F22FB31"]
+			tasks: [{ id: "299E90C0EE1B5A70", type: "item", item: "createaddition:copper_spool", count: 1L }]
+			rewards: [{ id: "6F9E210A6FD5FC5D", type: "item", item: "createaddition:iron_rod", count: 4 }]
+		}
+		{
+			id: "424A428D66263F80"
+			x: 10.0d
+			y: 10.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "create:spout"
+			title: "{modpack.quest.act2_smeltery.spout_line.title}"
+			description: ["{modpack.quest.act2_smeltery.spout_line.desc0}", "{modpack.quest.act2_smeltery.spout_line.desc1}"]
+			dependencies: ["4BE7371CBC2B077A"]
+			tasks: [{ id: "1A0BA978BE9AB15E", type: "item", item: "create:spout", count: 1L }, { id: "324349BBF652A3DD", type: "item", item: "create:andesite_alloy", count: 32L }]
+			rewards: [{ id: "09BF97B2B49D3647", type: "item", item: "create:belt_connector", count: 4 }]
+		}
+		{
+			id: "420971E5E9E85B67"
+			x: 12.0d
+			y: 10.0d
+			icon: "tconstruct:iron_reinforcement"
+			title: "{modpack.quest.act2_smeltery.reinforcements.title}"
+			description: ["{modpack.quest.act2_smeltery.reinforcements.desc0}", "{modpack.quest.act2_smeltery.reinforcements.desc1}"]
+			dependencies: ["424A428D66263F80", "1AA8E7C83F1FDAFB"]
+			tasks: [{ id: "4BC15C126158FA92", type: "item", item: "tconstruct:iron_reinforcement", count: 5L }]
+			rewards: [{ id: "0A134E38085E86FB", type: "item", item: "tconstruct:pattern", count: 16 }]
 		}
 	]
 	quest_links: [ ]

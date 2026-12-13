@@ -151,6 +151,26 @@
       "tasks": [ { "type": "gamestage", "stage": "coop_storm_night" } ],
       "rewards": [ { "type": "xp_levels", "value": 5 }, { "type": "item", "item": "minecraft:golden_carrot", "count": 8 } ]
     },
+    // P10-L12: the Iron Tide watch (kubejs/server_scripts/act2_automation.js).
+    {
+      "key": "tide_watch",
+      "x": 4, "y": 4.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:zombie_head",
+      "deps": ["together", "act2_smeltery/iron_tide"],
+      "title": { "en": "Tide Watch", "pt": "Vigília da Maré" },
+      "description": {
+        "en": [
+          "An Iron Tide is a long night. Hold it together: two islanders within 64 blocks of the smeltery when it melts the tide's 32nd monster.",
+          "One keeps the farm dark and the drop clear, the other keeps the smeltery fuelled and its tank drained."
+        ],
+        "pt": [
+          "Uma Maré de Ferro é uma noite longa. Segurem juntos: dois da ilha a até 64 blocos da fundição quando ela derreter o 32º monstro da maré.",
+          "Um mantém a fazenda escura e a queda livre, o outro mantém a fundição abastecida e o tanque drenado."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_tide_watch" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 }, { "type": "item", "item": "minecraft:cooked_beef", "count": 16 } ]
+    },
     {
       "key": "nether_pair",
       "x": 8, "y": -2,

@@ -299,18 +299,18 @@
       "key": "foundry",
       "x": 14.5, "y": 5, "shape": "gear", "size": 2,
       "icon": "create:mechanical_pump",
-      "deps": ["pump", "mixer", "plate_armor"],
+      "deps": ["pump", "mixer", "plate_armor", "spout_line"],
       "title": { "en": "The Foundry", "pt": "A Fundição Automática" },
       "subtitle": { "en": "Team goal · ends Act II", "pt": "Meta do time · fecha o Ato II" },
       "description": {
         "en": [
-          "Build it together: a line where &6Create feeds the smeltery&r and carries the metal away. Monsters fall in, a pump drains the molten iron into basins of andesite, alloy comes out, and nobody touches a faucet.",
+          "Build it together: a line where &6Create feeds the smeltery&r and carries the metal away. Monsters fall in, a pump carries the molten iron to a spout, andesite rides under it on a belt, alloy comes out, and nobody touches a faucet.",
           "",
           "Check this off when your foundry runs on its own.",
           "&7The Nether stays sealed until Act III. Something sticky is waiting first.&r"
         ],
         "pt": [
-          "Construam juntos: uma linha onde a &6Create alimenta a fundição&r e leva o metal embora. Monstros caem, uma bomba drena o ferro líquido para bacias com andesito, a liga sai pronta e ninguém toca numa torneira.",
+          "Construam juntos: uma linha onde a &6Create alimenta a fundição&r e leva o metal embora. Monstros caem, uma bomba leva o ferro líquido até um bico, o andesito passa embaixo numa esteira, a liga sai pronta e ninguém toca numa torneira.",
           "",
           "Marque quando a sua fundição funcionar sozinha.",
           "&7O Nether fica selado até o Ato III. Antes, algo grudento espera por vocês.&r"
@@ -516,6 +516,117 @@
         { "type": "item", "item": "minecraft:bread", "count": 16 }
       ],
       "rewards": [ { "type": "xp_levels", "value": 3 }, { "type": "item", "item": "minecraft:campfire", "count": 2 } ]
+    },
+    // Automation (P10-L12): Create feeds Tinkers and Tinkers feeds Create,
+    // row y 10, plus the Iron Tide at (2, 2.5)
+    // (kubejs/server_scripts/act2_automation.js). Bulk goals: Workshop chapter.
+    {
+      "key": "iron_tide",
+      "x": 2, "y": 2.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:zombie_head",
+      "deps": ["lights_out"],
+      "title": { "en": "The Iron Tide", "pt": "A Maré de Ferro" },
+      "subtitle": { "en": "Event · every half moon", "pt": "Evento · todo quarto minguante" },
+      "description": {
+        "en": [
+          "When the moon wanes to a half, the dead walk in &cpacks&r. Claim this quest to call the &6Iron Tide&r to your island: from then on, every half-moon night (two nights after the full moon) raises pairs of zombies on the dark ground around you, from dusk to dawn.",
+          "Every monster your smeltery melts during the tide counts for your island, and the chat tells you the total at dawn. A farm that funnels them into the smeltery turns one night into a stack of iron.",
+          "",
+          "&7You get a warning on the morning of a half moon. Light your base, keep the farm dark, and don't sleep through it. The tide brings zombies only: no creepers, no explosions.&r"
+        ],
+        "pt": [
+          "Quando a lua mingua até a metade, os mortos andam em &cbandos&r. Resgate esta missão para chamar a &6Maré de Ferro&r para a sua ilha: daí em diante, toda noite de quarto minguante (duas noites depois da lua cheia) faz surgirem pares de zumbis no chão escuro à sua volta, do anoitecer ao amanhecer.",
+          "Cada monstro que a sua fundição derreter durante a maré conta para a sua ilha, e o chat diz o total ao amanhecer. Uma fazenda que leva todos para a fundição transforma uma noite numa pilha de ferro.",
+          "",
+          "&7Você recebe um aviso na manhã de quarto minguante. Ilumine a base, mantenha a fazenda escura e não durma a noite toda. A maré traz só zumbis: nada de creepers, nada de explosões.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [
+        { "type": "command", "command": "/kubejs stages add {p} act2_iron_tide", "elevate": true, "silent": true },
+        { "type": "item", "item": "minecraft:torch", "count": 32 }
+      ]
+    },
+    {
+      "key": "drill_bits",
+      "x": 4, "y": 10,
+      "icon": "create:mechanical_drill",
+      "deps": ["water_wheel", "sand_casts"],
+      "title": { "en": "Bits from the Smeltery", "pt": "Pontas da Fundição" },
+      "description": {
+        "en": [
+          "Create's cutting tools are Tinkers parts: the &6mechanical drill&r takes an &biron pick head&r and the &6mechanical saw&r an &biron small blade&r, both cast in the smeltery.",
+          "A drill against a cobblestone generator never stops, and a saw runs the stonecutter's recipes: cobblestone into gravel, gravel into sand. With a mixer, that is endless andesite."
+        ],
+        "pt": [
+          "As ferramentas de corte da Create são peças do Tinkers: a &6broca mecânica&r leva uma &bcabeça de picareta de ferro&r e a &6serra mecânica&r uma &blâmina pequena de ferro&r, as duas fundidas na fundição.",
+          "Uma broca contra um gerador de pedregulho nunca para, e uma serra faz as receitas do cortador de pedra: pedregulho em cascalho, cascalho em areia. Com um misturador, isso é andesito sem fim."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:mechanical_drill" } ],
+      "rewards": [ { "type": "item", "item": "create:andesite_casing", "count": 2 } ]
+    },
+    {
+      "key": "electromagnet",
+      "x": 8, "y": 10,
+      "icon": "createaddition:copper_spool",
+      "deps": ["press", "copper"],
+      "title": { "en": "Electromagnet", "pt": "Eletroímã" },
+      "description": {
+        "en": [
+          "A &6rolling mill&r (Crafts & Additions) rolls iron ingots into rods and copper sheets into wire. Wind the wire on a spool and you have a coil.",
+          "At the Tinker Station, a &bcopper spool and an iron rod&r give a tool or armor piece the &aMagnetic&r modifier: drops fly to you. A pickaxe goes up to level 5, one coil per level. The compass no longer does it.",
+          "&7Tip: magnetic boots make a mob farm's loot walk to you.&r"
+        ],
+        "pt": [
+          "Uma &6laminadora&r (Crafts & Additions) lamina lingotes de ferro em barras e chapas de cobre em fio. Enrole o fio num carretel e você tem uma bobina.",
+          "Na Estação do Tinker, um &bcarretel de cobre e uma barra de ferro&r dão a uma ferramenta ou peça de armadura o modificador &aMagnético&r: os drops voam até você. Uma picareta vai até o nível 5, uma bobina por nível. A bússola não faz mais isso.",
+          "&7Dica: botas magnéticas fazem o loot da fazenda de monstros andar até você.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "createaddition:copper_spool" } ],
+      "rewards": [ { "type": "item", "item": "createaddition:iron_rod", "count": 4 } ]
+    },
+    {
+      "key": "spout_line",
+      "x": 10, "y": 10, "shape": "rsquare", "size": 1.25,
+      "icon": "create:spout",
+      "deps": ["pump"],
+      "title": { "en": "The Spout Line", "pt": "A Linha de Bicos" },
+      "description": {
+        "en": [
+          "Pump the smeltery's molten iron into a &6spout&r above a belt. Andesite riding under it takes &b10 mb&r and comes out as &bandesite alloy&r: no basin, no clicks.",
+          "The same spout pours every Tinkers &breinforcement&r (next quest). This is where Create starts feeding Tinkers."
+        ],
+        "pt": [
+          "Bombeie o ferro líquido da fundição para um &6bico&r acima de uma esteira. O andesito que passa embaixo recebe &b10 mb&r e sai como &bliga de andesito&r: sem bacia, sem cliques.",
+          "O mesmo bico derrama todos os &breforços&r do Tinkers (próxima missão). É aqui que a Create começa a alimentar o Tinkers."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "create:spout" },
+        { "type": "item", "item": "create:andesite_alloy", "count": 32 }
+      ],
+      "rewards": [ { "type": "item", "item": "create:belt_connector", "count": 4 } ]
+    },
+    {
+      "key": "reinforcements",
+      "x": 12, "y": 10,
+      "icon": "tconstruct:iron_reinforcement",
+      "deps": ["spout_line", "plate_armor"],
+      "title": { "en": "Poured Protection", "pt": "Proteção Derramada" },
+      "description": {
+        "en": [
+          "Tinkers &breinforcements&r are poured, not cast: a spout fills a &6pattern&r with one ingot of molten metal. Iron gives projectile protection, gold magic protection, seared stone fire protection, obsidian (a whole bucket) blast protection; molten emerald on an &6obsidian pane&r gives the Reinforced modifier.",
+          "Each protection level takes five. A full suit wants dozens: put the patterns on a belt and let the spout work."
+        ],
+        "pt": [
+          "Os &breforços&r do Tinkers são derramados, não fundidos: um bico enche um &6molde&r com um lingote de metal líquido. Ferro dá proteção contra projéteis, ouro proteção mágica, pedra calcinada proteção contra fogo, obsidiana (um balde inteiro) proteção contra explosões; esmeralda líquida sobre uma &6vidraça de obsidiana&r dá o modificador Reforçado.",
+          "Cada nível de proteção pede cinco. Uma armadura completa quer dezenas: ponha os moldes numa esteira e deixe o bico trabalhar."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:iron_reinforcement", "count": 5 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:pattern", "count": 16 } ]
     }
   ]
 }
