@@ -3,8 +3,8 @@
 // y 2.5 cobalt and amethyst bronze, y 5 fire (blaze burner, deep stone, spells),
 // y 7.5 gems and crops, y 10 bosses and gates; the gate on the right.
 // Design and numbers: docs/knowledge/act4-nether.md.
-// The first quest depends on the Act II gate until the Act III chapter exists;
-// relink it to the Act III gate when the chapters merge.
+// The first quest follows the Act III gate (act3_slime_brass/seal). Fortresses
+// are YUNG's Better Nether Fortresses (betterfortresses:fortress, P9 L8).
 {
   "key": "act4_nether",
   "order": 4,
@@ -62,15 +62,15 @@
       "title": { "en": "Brick by Brick", "pt": "Tijolo por Tijolo" },
       "description": {
         "en": [
-          "Nether fortresses are long bridges of dark brick. They hold the &6blaze spawners&r, wither skeletons and nether wart.",
-          "Find one and walk inside."
+          "Nether fortresses here are rebuilt: bridges of dark brick, a keep, and lava halls that reach deep down. Every fortress holds at least one &6blaze spawner&r, plus wither skeletons and nether wart.",
+          "Find one and walk inside. &7These fortresses are big: keep exploring until you hear blazes.&r"
         ],
         "pt": [
-          "Fortalezas do Nether são longas pontes de tijolo escuro. Guardam os &6geradores de blaze&r, os esqueletos wither e a verruga do Nether.",
-          "Encontre uma e entre."
+          "Aqui as fortalezas do Nether foram refeitas: pontes de tijolo escuro, uma torre central e salões de lava que descem fundo. Toda fortaleza tem ao menos um &6gerador de blaze&r, além de esqueletos wither e verruga do Nether.",
+          "Encontre uma e entre. &7Essas fortalezas são grandes: explore até ouvir os blazes.&r"
         ]
       },
-      "tasks": [ { "type": "structure", "structure": "minecraft:fortress" } ],
+      "tasks": [ { "type": "structure", "structure": "betterfortresses:fortress" } ],
       "rewards": [ { "type": "xp_levels", "value": 2 } ]
     },
     {

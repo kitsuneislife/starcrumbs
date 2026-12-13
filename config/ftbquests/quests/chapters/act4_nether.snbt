@@ -40,7 +40,7 @@
 			title: "{modpack.quest.act4_nether.fortress.title}"
 			description: ["{modpack.quest.act4_nether.fortress.desc0}", "{modpack.quest.act4_nether.fortress.desc1}"]
 			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "7BFE7B0D06C042C1", type: "structure", structure: "minecraft:fortress" }]
+			tasks: [{ id: "7BFE7B0D06C042C1", type: "structure", structure: "betterfortresses:fortress" }]
 			rewards: [{ id: "53B20AAF3CBC726F", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
