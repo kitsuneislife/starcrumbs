@@ -158,10 +158,11 @@
       global.littleStar.say(target, K + key, [], last ? { mood: 'sleepy', hold: 100 } : {})
     }))
     if (island == null) return
-    const members = membersOnline(server, island).map(p => String(p.getName().getString()))
+    // Each member with the stickers they earned themselves (rewards.js), offline ones too.
+    const counts = global.littleStar.rewards ? global.littleStar.rewards.memberCounts(server, island) : []
     const base = GOODBYE_FROM + GOODBYE_STEP * bye.length
-    members.forEach((member, i) => later(base + COUNT_STEP * i, target => {
-      global.littleStar.say(target, `${K}credits.count`, [member, String(album().count(target))], {})
+    counts.forEach((m, i) => later(base + COUNT_STEP * i, target => {
+      global.littleStar.say(target, `${K}credits.count`, [String(m.name), String(m.n)], {})
     }))
   }
 
