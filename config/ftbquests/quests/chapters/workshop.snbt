@@ -1,0 +1,26 @@
+{
+	id: "2F3C6DF4C6E10DAA"
+	filename: "workshop"
+	group: ""
+	order_index: 25
+	icon: "create:mechanical_crafter"
+	title: "{modpack.chapter.workshop.title}"
+	subtitle: ["{modpack.chapter.workshop.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "0A06AEEFA74CFAD8"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "create:cogwheel"
+			title: "{modpack.quest.workshop.workshop_open.title}"
+			description: ["{modpack.quest.workshop.workshop_open.desc0}"]
+			dependencies: ["1D68028561D1FDE3"]
+			tasks: [{ id: "21531F65D6334A55", type: "checkmark" }]
+			rewards: [{ id: "36291E3022D777BB", type: "xp", xp: 20 }]
+		}
+	]
+	quest_links: [ ]
+}

@@ -20,6 +20,7 @@
 - [knowledge/act6-end.md](knowledge/act6-end.md): Act 6 and finale as built: End content, legendary crowning, AE2 payoff, the Last Gate, chronicle and credits.
 - [knowledge/mods-acts3-6.md](knowledge/mods-acts3-6.md): mods for Acts 3-6, their entry gates, quest ids, configs and risks (contract for the act agents).
 - [knowledge/expansion-p9.md](knowledge/expansion-p9.md): P9 charter: six lotes expand the acts, with themes, mod ownership, file ownership and the quality bar.
+- [knowledge/expansion-p10.md](knowledge/expansion-p10.md): P10 charter: six lotes add few strong mods, cross-mod progression chains (Draconic into Tinkers), automation, one event per act, item purpose; new pillar "depth before breadth".
 - [knowledge/hub-seasons-kitchen.md](knowledge/hub-seasons-kitchen.md): Seasons & Kitchen hub, Island Almanac, festivals, kitchen, fishing, seed sources (P9 L5).
 - [knowledge/hub-coop.md](knowledge/hub-coop.md): the Co-op hub chapter, its stages, scripts and layout bands for other lotes (P9 L6).
 - [knowledge/hub-bestiary.md](knowledge/hub-bestiary.md): Bestiary hub, kill tiers and every new creature (act, spawn rule, what it melts into) (P9 L7).

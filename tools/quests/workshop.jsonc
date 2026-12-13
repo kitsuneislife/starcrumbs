@@ -1,0 +1,26 @@
+// Workshop hub (P10, owned by L12): the automation chapter. One row of
+// milestones per act, each a goal that is only practical with machines.
+// Stub by the orchestrator; L12 fills it. Other lotes add quests by fragment
+// in their bands (docs/knowledge/expansion-p10.md).
+{
+  "key": "workshop",
+  "order": 25,
+  "icon": "create:mechanical_crafter",
+  "title": { "en": "Workshop", "pt": "Oficina" },
+  "subtitle": { "en": "Let the machines do it", "pt": "Deixe as máquinas trabalharem" },
+  "quests": [
+    {
+      "key": "workshop_open",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "create:cogwheel",
+      "deps": ["act2_smeltery/water_wheel"],
+      "title": { "en": "The Workshop", "pt": "A Oficina" },
+      "description": {
+        "en": ["Every act has a goal that hands are too slow for. This chapter collects them: build the machine, and the island works while you explore."],
+        "pt": ["Todo ato tem uma meta lenta demais para fazer na mão. Este capítulo reúne essas metas: construa a máquina e a ilha trabalha enquanto você explora."]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 20 } ]
+    }
+  ]
+}

@@ -21,6 +21,7 @@ Each friend starts on their own floating island. You grow it by forging: every m
 3. **Co-op without stepping on each other.** Own island per player or team, easy visits, shared goals.
 4. **Every mod earns its place.** If it doesn't serve a pillar or costs too much performance, it stays out.
 5. **Readable systems.** Seasons, time and progress are always visible in a clean HUD; quests explain the path.
+6. **Depth before breadth.** Use what the pack already has before adding a mod. A new mod enters only when no existing mod can deliver the experience; it is then configured to its full potential and tied to at least two existing systems, and every item it adds has a visible purpose (kitsuneislife, 2026-12-12, P10).
 
 ## Concept draft (to validate)
 How the brief maps onto mods, based on the research notes from 2026-12-12 [inferred]:
