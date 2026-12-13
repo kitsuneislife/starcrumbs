@@ -12,7 +12,7 @@
 
    *claim* also explains `/skyblock invite`, `accept` and `home`, so friends can share one island.
 3. **Team sync.** Everyone on one Skyblock Builder island is placed in one FTB Teams party, so the island shares quest progress and team rewards (D-005, `kubejs/server_scripts/island_teams.js`).
-4. **Starter kit**, given once per island team (`config/skyblockbuilder/starter_inventory.json5`): a lava bucket, 2 oak saplings, 6 bone meal, 4 wheat seeds, 8 bread and 8 torches. The vanilla skyblock chest is gone.
+4. **Starter kit**, given once per island team (`config/skyblockbuilder/starter_inventory.json5`): a lava bucket, 2 oak saplings, 6 bone meal, 4 wheat seeds, 2 carrots, 2 potatoes, 8 bread and 8 torches. The vanilla skyblock chest is gone.
 
 ## The Spark island
 13×12×13 blocks, built from `tools/islands/spark.txt` by `tools/build-island.ps1`:
@@ -85,7 +85,7 @@ The cozy layer, 2026-12-12 (D-045 to D-052; hub design in [hub-seasons-kitchen.m
 - **The Island Almanac:** season titles, the late-autumn frost warning and one festival per season per team, in the Seasons & Kitchen chapter (D-047). The Welcome *seasons* quest points to it.
 - **Quest polish:** *farm* explains which season wheat grows in and where spring crops come from; *fishing* takes any five fish and names what the line brings up.
 - **Tests:** `tools/tests/act1.txt` (Almanac season reads, fishing boxes free of metal and gems) [measured 2026-12-12, all pass].
-- **Starter kit:** owned by L6 (`starter_inventory.json5`). Proposed there: a couple of carrots or potatoes, since the game starts in early spring and the kit wheat is out of season.
+- **Starter kit:** owned by L6 (`starter_inventory.json5`). L6 added 2 carrots and 2 potatoes, since the game starts in early spring and the kit wheat is out of season (D-063).
 
 ## Gate
 - **Act 1 is done when** the team has a working smeltery (controller, drain, fuel tank).
