@@ -158,7 +158,7 @@ hash = "842543ffe1a60af8eaa16f03710fc63e79391356f8f3108e40c0481657991363"
 
 [[files]]
 file = "config/skyblockbuilder/templates/hub.snbt"
-hash = "47d6418e72a235153804597c6946607291989cb5dd47dd80f5dd41b2d26bbfd4"
+hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
 
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
