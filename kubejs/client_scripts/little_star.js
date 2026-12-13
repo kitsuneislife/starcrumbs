@@ -7,8 +7,11 @@
 // pauses on commas and full stops, a bright syllable on "!", a closing syllable
 // at the end. Mood "sleepy" uses a slower, lower, softer bank that ends in a
 // yawn. The player's voice setting (/littlestar voice) comes with every line:
-// full (the above), simple (one note per word) or off (no syllables). Sneak to
-// show the whole line at once. Finished lines are kept in chat with her face.
+// full (the above), simple (one note per word) or off (no syllables). Pressing
+// sneak shows the whole line at once (holding it, as when bridging, does not).
+// Finished lines are kept in chat with her face. When lines pile up, a finished
+// line steps aside sooner, and past MAX_QUEUE waiting lines the oldest go
+// straight to chat.
 // A line that earns a sticker also slides a small card in at the top right,
 // under the coin and star counter (server_scripts/sky_hud.js).
 // The bubble and the card pause while a screen is open or the HUD is hidden.
@@ -21,6 +24,7 @@
   const Serializer = Java.loadClass('net.minecraft.network.chat.Component$Serializer')
   const Minecraft = Java.loadClass('net.minecraft.client.Minecraft')
   const I18n = Java.loadClass('net.minecraft.client.resources.language.I18n')
+  const TextColor = Java.loadClass('net.minecraft.network.chat.TextColor')
   const FACE = new ResourceLocation('modpack', 'textures/font/star_face.png')
   const STICKER = new ResourceLocation('modpack', 'textures/gui/album/sticker.png')
 
@@ -33,6 +37,8 @@
   }
   const PAUSE_COMMA = 4, PAUSE_STOP = 8
   const HOLD = 70, FADE = 10                 // ticks a finished line stays, then fades
+  const BACKLOG_HOLD = 20                    // the stay when more lines wait
+  const MAX_QUEUE = 8                        // waiting lines kept for the bubble
   const POP_MS = 200                         // the bubble pops in over this long
   // The sky window and its date text take x 4..160, y 4..44 (sky_hud.js), so the
   // bubble starts below them; its name tab sticks 9 px above it.
@@ -47,6 +53,7 @@
   const toasts = []
   let cur = null
   let toast = null
+  let sneaking = false
 
   function sound(name) {
     if (!sounds[name]) sounds[name] = SoundEvent.createVariableRangeEvent(new ResourceLocation('modpack', `star.${name}`))
@@ -92,10 +99,26 @@
     return words.charAt(0).toUpperCase() + words.substring(1)
   }
 
-  function start(item) {
-    // An argument written "{lang.key}" is itself translated (quest titles).
+  // An argument written "{lang.key}" is itself translated (quest titles).
+  function componentOf(item) {
     const args = item.args.map(a => /^\{[a-z0-9_.]+\}$/.test(a) ? Text.translate(a.substring(1, a.length - 1)) : a)
-    const comp = Text.translate(item.key, args)
+    return Text.translate(item.key, args)
+  }
+
+  // Her line in chat, after her face glyph; plain if the styled copy fails.
+  function record(comp) {
+    try {
+      const line = Serializer.fromJson(JSON.stringify(['', { text: '\ue002', font: 'modpack:hud', color: '#ffffff' }, { text: ' ' }]))
+      line.append(comp.copy().withStyle(s => s.withColor(TextColor.parseColor(CHAT_INK))))
+      Client.player.tell(line)
+    } catch (err) {
+      console.error(`little_star: chat record failed: ${err}`)
+      Client.player.tell(comp)
+    }
+  }
+
+  function start(item) {
+    const comp = componentOf(item)
     const text = String(comp.getString())
     // Narrow windows or a large GUI scale: keep the bubble on screen.
     const screenW = Minecraft.getInstance().getWindow().getGuiScaledWidth()
@@ -107,7 +130,7 @@
       comp: comp, text: text, lines: lines, width: width, mood: MOODS[item.mood] || MOODS.happy, voice: item.voice,
       shown: 0, budget: 0, letters: 0, prev: ' ', last: '',
       note: 2 + Math.floor(Math.random() * 3),
-      wait: item.jingle ? 16 : 0, done: false, hold: item.hold > 0 ? item.hold : HOLD, fade: 0, t0: 0
+      wait: item.jingle ? 16 : 0, done: false, hold: item.hold > 0 ? item.hold : HOLD, held: item.hold > 0, fade: 0, t0: 0
     }
     if (item.jingle) play('sticker', 1, 0.7)
     if (item.sticker) toasts.push({ icon: item.icon, title: titleOf(item.sticker), t0: 0 })
@@ -128,23 +151,27 @@
       const p = cur.mood.prefix == '' ? pitchOf(Math.min(SCALE.length - 1, cur.note + rise)) : 1
       play(`${cur.mood.prefix}end`, p, cur.mood.volume + 0.1)
     }
-    const line = Serializer.fromJson(JSON.stringify(['', { text: '', font: 'modpack:hud', color: '#ffffff' }, { text: ' ' }]))
-    line.append(cur.comp.copy().withStyle(s => s.withColor(Java.loadClass('net.minecraft.network.chat.TextColor').parseColor(CHAT_INK))))
-    Client.player.tell(line)
+    record(cur.comp)
   }
 
   function step() {
+    if (Client.player == null) return
+    // Sneak skips on the press only, so sneaking along an edge keeps her typing.
+    const wasSneaking = sneaking
+    sneaking = Client.player.isShiftKeyDown()
+    if (hidden()) return
     if (cur == null) {
-      if (queue.length > 0 && Client.player != null) start(queue.shift())
+      if (queue.length > 0) start(queue.shift())
       return
     }
-    if (hidden()) return
     if (cur.done) {
+      // More lines waiting: a finished line steps aside sooner (a set hold stays).
+      if (queue.length > 0 && !cur.held && cur.hold > BACKLOG_HOLD) cur.hold = BACKLOG_HOLD
       if (cur.hold > 0) cur.hold--
       else if (++cur.fade >= FADE) cur = null
       return
     }
-    if (Client.player.isShiftKeyDown() && cur.shown > 2) {
+    if (sneaking && !wasSneaking && cur.shown > 2) {
       cur.shown = cur.text.length
       finish()
       return
@@ -281,16 +308,26 @@
   }
 
   NetworkEvents.dataReceived('modpack_star', event => {
-    const d = event.data
-    const args = []
-    const list = d.getList('args', 8)
-    for (let i = 0; i < list.size(); i++) args.push(String(list.getString(i)))
-    const voice = String(d.getString('voice'))
-    queue.push({
-      key: String(d.getString('key')), args: args, mood: String(d.getString('mood')), voice: voice == '' ? 'full' : voice,
-      jingle: d.getBoolean('jingle'), hold: d.getInt('hold'),
-      sticker: String(d.getString('sticker')), icon: String(d.getString('icon'))
-    })
+    try {
+      const d = event.data
+      const args = []
+      const list = d.getList('args', 8)
+      for (let i = 0; i < list.size(); i++) args.push(String(list.getString(i)))
+      const voice = String(d.getString('voice'))
+      queue.push({
+        key: String(d.getString('key')), args: args, mood: String(d.getString('mood')), voice: voice == '' ? 'full' : voice,
+        jingle: d.getBoolean('jingle'), hold: d.getInt('hold'),
+        sticker: String(d.getString('sticker')), icon: String(d.getString('icon'))
+      })
+      // Too many waiting: the oldest go to chat (and their sticker card) without the bubble.
+      while (queue.length > MAX_QUEUE && Client.player != null) {
+        const old = queue.shift()
+        record(componentOf(old))
+        if (old.sticker) toasts.push({ icon: old.icon, title: titleOf(old.sticker), t0: 0 })
+      }
+    } catch (err) {
+      console.error(`little_star: line received badly: ${err}`)
+    }
   })
 
   ClientEvents.tick(event => {
