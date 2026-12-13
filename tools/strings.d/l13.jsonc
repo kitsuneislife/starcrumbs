@@ -17,7 +17,7 @@
 
   // Purpose tooltips (kubejs/client_scripts/act3_purpose.js).
   "modpack.tip.act3.track": {
-    "en": "Act 3: living-rock slab (pure daisy), then a pig iron nugget and an iron or zinc nugget in a deployer, then a press.",
+    "en": "Act 3: livingrock slab (pure daisy), then a pig iron nugget and an iron or zinc nugget in a deployer, then a press.",
     "pt": "Ato 3: laje de rocha viva (margarida pura), depois uma pepita de ferro-porco e uma de ferro ou zinco no implantador, depois a prensa."
   },
   "modpack.tip.act3.precision_mechanism": {

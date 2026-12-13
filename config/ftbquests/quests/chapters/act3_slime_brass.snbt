@@ -180,10 +180,10 @@
 			y: 5.0d
 			icon: "botania:livingrock"
 			title: "{modpack.quest.act3_slime_brass.pure_daisy.title}"
-			description: ["{modpack.quest.act3_slime_brass.pure_daisy.desc0}"]
+			description: ["{modpack.quest.act3_slime_brass.pure_daisy.desc0}", "{modpack.quest.act3_slime_brass.pure_daisy.desc1}"]
 			dependencies: ["5EC906018BFF94D1"]
 			tasks: [{ id: "5524478EFCAD530C", type: "item", item: "botania:livingrock", count: 16L }]
-			rewards: [{ id: "707FA8A30B7BD448", type: "xp", xp: 40 }]
+			rewards: [{ id: "707FA8A30B7BD448", type: "item", item: "botania:twig_wand", count: 1 }, { id: "791D3C4E93CDC615", type: "xp", xp: 40 }]
 		}
 		{
 			id: "4EE08569D6C1F602"
@@ -207,7 +207,7 @@
 			description: ["{modpack.quest.act3_slime_brass.manasteel.desc0}"]
 			dependencies: ["4EE08569D6C1F602"]
 			tasks: [{ id: "4C2A6EC084D2BCBF", type: "item", item: "botania:manasteel_ingot", count: 4L }]
-			rewards: [{ id: "0A0278B476711944", type: "xp", xp: 50 }]
+			rewards: [{ id: "0A0278B476711944", type: "item", item: "botania:mana_powder", count: 4 }, { id: "1E5B1798C3CA5C14", type: "xp", xp: 50 }]
 		}
 		{
 			id: "649564A8EE9B66A8"
@@ -386,10 +386,10 @@
 			y: 10.0d
 			icon: "create:deployer"
 			title: "{modpack.quest.act3_slime_brass.deployer.title}"
-			description: ["{modpack.quest.act3_slime_brass.deployer.desc0}"]
+			description: ["{modpack.quest.act3_slime_brass.deployer.desc0}", "{modpack.quest.act3_slime_brass.deployer.desc1}", "", "{modpack.quest.act3_slime_brass.deployer.desc3}"]
 			dependencies: ["49FC6F220A5B0C86"]
 			tasks: [{ id: "5D84FD26F6C954A1", type: "item", item: "create:deployer", count: 1L }]
-			rewards: [{ id: "6391F6CF435C28ED", type: "xp", xp: 50 }]
+			rewards: [{ id: "6391F6CF435C28ED", type: "item", item: "create:golden_sheet", count: 4 }, { id: "34A3125E039E9BAD", type: "xp", xp: 50 }]
 		}
 		{
 			id: "743FD48109D13AAB"
