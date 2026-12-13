@@ -62,7 +62,7 @@
 			size: 1.25d
 			icon: "tconstruct:pickaxe"
 			title: "{modpack.quest.act1_spark.first_tool.title}"
-			description: ["{modpack.quest.act1_spark.first_tool.desc0}", "{modpack.quest.act1_spark.first_tool.desc1}"]
+			description: ["{modpack.quest.act1_spark.first_tool.desc0}", "{modpack.quest.act1_spark.first_tool.desc1}", "{modpack.quest.act1_spark.first_tool.desc2}"]
 			dependencies: ["40EB9C568E35D405"]
 			tasks: [{ id: "13667D46445B5E1E", type: "item", item: "tconstruct:tinker_station", count: 1L }, { id: "2AEDB294371E8F3A", type: "item", item: "tconstruct:pickaxe", count: 1L, match_nbt: false }]
 			rewards: [{ id: "5212857806171BE9", type: "xp_levels", xp_levels: 2 }]
@@ -97,7 +97,7 @@
 			y: 2.5d
 			icon: "minecraft:stonecutter"
 			title: "{modpack.quest.act1_spark.stonecutter.title}"
-			description: ["{modpack.quest.act1_spark.stonecutter.desc0}", "{modpack.quest.act1_spark.stonecutter.desc1}"]
+			description: ["{modpack.quest.act1_spark.stonecutter.desc0}", "{modpack.quest.act1_spark.stonecutter.desc1}", "", "{modpack.quest.act1_spark.stonecutter.desc3}"]
 			dependencies: ["7AFB9C218F5D1125"]
 			tasks: [{ id: "5D6C29B94D30671B", type: "item", item: "minecraft:stonecutter", count: 1L }]
 			rewards: [{ id: "6D5ACD499AF06D7B", type: "item", item: "minecraft:flint", count: 4 }]
@@ -212,9 +212,9 @@
 			icon: "tconstruct:seared_drain"
 			title: "{modpack.quest.act1_spark.smeltery.title}"
 			subtitle: "{modpack.quest.act1_spark.smeltery.subtitle}"
-			description: ["{modpack.quest.act1_spark.smeltery.desc0}", "", "{modpack.quest.act1_spark.smeltery.desc2}"]
+			description: ["{modpack.quest.act1_spark.smeltery.desc0}", "{modpack.quest.act1_spark.smeltery.desc1}", "", "{modpack.quest.act1_spark.smeltery.desc3}"]
 			dependencies: ["1244032429BDCE3E"]
-			tasks: [{ id: "5AC85DF8C0A485FA", type: "item", item: "tconstruct:seared_drain", count: 1L }, { id: "5336A3B1B60C1596", type: "item", item: "tconstruct:seared_fuel_tank", count: 1L }, { id: "31504C23366EBC91", type: "checkmark" }]
+			tasks: [{ id: "5AC85DF8C0A485FA", type: "item", item: "tconstruct:seared_drain", count: 1L }, { id: "5336A3B1B60C1596", type: "item", item: "tconstruct:seared_fuel_tank", count: 1L }, { id: "31504C23366EBC91", type: "advancement", advancement: "tconstruct:smeltery/structure", criterion: "" }]
 			rewards: [{ id: "504AD63635A59CD3", type: "xp_levels", xp_levels: 5 }, { id: "4E4DF757EF7D9DD7", type: "item", item: "minecraft:lava_bucket", count: 1 }]
 		}
 		{
@@ -237,10 +237,10 @@
 			shape: "circle"
 			icon: "minecraft:wheat"
 			title: "{modpack.quest.act1_spark.farm.title}"
-			description: ["{modpack.quest.act1_spark.farm.desc0}"]
+			description: ["{modpack.quest.act1_spark.farm.desc0}", "{modpack.quest.act1_spark.farm.desc1}"]
 			dependencies: ["55A9E4E2ABDA0B46"]
 			optional: true
-			tasks: [{ id: "106ECF27A5B30C58", type: "item", item: "minecraft:wheat", count: 16L }]
+			tasks: [{ id: "106ECF27A5B30C58", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:crops)" } }, count: 16L }]
 			rewards: [{ id: "5B32C54505006CAB", type: "item", item: "minecraft:carrot", count: 2 }, { id: "02C52D9F485BE87D", type: "item", item: "minecraft:potato", count: 2 }]
 		}
 		{
@@ -302,7 +302,7 @@
 			shape: "circle"
 			icon: "minecraft:red_bed"
 			title: "{modpack.quest.act1_spark.bed.title}"
-			description: ["{modpack.quest.act1_spark.bed.desc0}"]
+			description: ["{modpack.quest.act1_spark.bed.desc0}", "{modpack.quest.act1_spark.bed.desc1}"]
 			dependencies: ["2BE7AEC574DB6898"]
 			optional: true
 			tasks: [{ id: "4128E323C4FF3F26", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)" } }, count: 1L }]

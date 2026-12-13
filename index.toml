@@ -38,7 +38,7 @@ hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "c721b6855c5bd1108ce620e09aed93f339abc613a68bbd41a4d0d27c852d3cc2"
+hash = "b3002813b393fcca27179caa493d65f5453afcc73280b658d124c7b4cc2849dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7c3f9452f7e14db77b21be776996f299f2ac4d35e70efc020a1eed651fb75ef6"
+hash = "afd5cff08d6a24b1e97407ebe52d760cf5d2d1570702c1d11b93703bd020f674"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d73e1e3ed9add468294af50e61de30734966d3a9d6ec4ffeb7e64b58bc43553f"
+hash = "c820aebdd5417b9447033a3030e0a08fca2142052eca91299a3c91b4fda42349"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -394,7 +394,7 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "99394c096a6207b727efacc6f92330f13f56967dd639c2192a616e64dd8c3c26"
+hash = "042b47f95b0409d73ec17875e23ea4ad6dcbc8274c61e1600c2a878708b228f6"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"

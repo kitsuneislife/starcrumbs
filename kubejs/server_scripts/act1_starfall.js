@@ -146,6 +146,8 @@
     // Tinkers modifier recipes keep their inputs outside getIngredients(); the
     // audit dump shows three bottles o' enchanting, so presence is checked here.
     check('experienced modifier recipe is loaded', () => has('tconstruct:tools/modifiers/upgrade/experienced'))
+    // P11-L17 (D-164): the Act 1 gate quest waits on this Tinkers advancement.
+    check('smeltery gate advancement exists', () => server.getAdvancements().getAdvancement(new ResourceLocation('tconstruct:smeltery/structure')) != null)
     return results
   }
 
