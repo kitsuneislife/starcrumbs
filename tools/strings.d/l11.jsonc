@@ -38,7 +38,7 @@
   "modpack.purpose.act1.tree_bark": { "en": "Used for: organic compost, paper", "pt": "Serve para: adubo orgânico, papel" },
   "modpack.purpose.act1.organic_compost": { "en": "Used for: rich soil (leave it placed; it ripens)", "pt": "Serve para: solo rico (deixe no chão; ele amadurece)" },
   "modpack.purpose.act1.rich_soil": { "en": "Used for: crops that grow faster, mushroom colonies", "pt": "Serve para: plantas que crescem mais rápido, colônias de cogumelo" },
-  "modpack.purpose.act1.fish_bones": { "en": "Used for: bone meal", "pt": "Serve para: farinha de osso" },
+  "modpack.purpose.act1.fish_bones": { "en": "Used for: bone meal, Tinkers bone parts (light handles)", "pt": "Serve para: farinha de osso, peças de osso do Tinkers (cabos leves)" },
   "modpack.purpose.act1.algae": { "en": "Used for: organic compost (4 algae, straw, bone meal, dirt)", "pt": "Serve para: adubo orgânico (4 algas, palha, farinha de osso, terra)" },
   "modpack.purpose.act1.driftwood": { "en": "Used for: planks", "pt": "Serve para: tábuas" },
   "modpack.purpose.act1.worm": { "en": "Used for: bait in iron and better rods (Act 2)", "pt": "Serve para: isca nas varas de ferro em diante (Ato 2)" },
@@ -64,8 +64,8 @@
     "pt": "Lava sem fim: uma fonte de lava em cima de um bloco de espeleotema, uma ponta embaixo dele e um caldeirão abaixo. De vez em quando cai uma gota; um caldeirão cheio enche um balde. Aqui o caldeirão é de pedra lisa."
   },
   "modpack.jei.act1.straw": {
-    "en": "Break grass, wheat or rice with a knife in your hand (a fillet knife or a Tinkers dagger) to gather straw. Straw becomes rope, canvas and compost, and in Act 2 the sails and pulleys of Create.",
-    "pt": "Quebre grama, trigo ou arroz com uma faca na mão (faca de filé ou adaga do Tinkers) para juntar palha. Palha vira corda, lona e adubo, e no Ato 2 as velas e polias do Create."
+    "en": "Break grass, wheat or rice with a knife in your hand (a fillet knife or a Tinkers dagger) to gather straw; a Tinkers kama gathers a whole patch at once. Straw becomes rope, canvas and compost, and in Act 2 the sails and pulleys of Create.",
+    "pt": "Quebre grama, trigo ou arroz com uma faca na mão (faca de filé ou adaga do Tinkers) para juntar palha; uma kama do Tinkers junta um canteiro inteiro de uma vez. Palha vira corda, lona e adubo, e no Ato 2 as velas e polias do Create."
   },
   "modpack.jei.act1.seeds": {
     "en": "There are no wild crops in the sky. Breaking grass sometimes drops carrots, potatoes, beetroot, cabbage, tomato, onion or rice; fishing boxes and the Seasons & Kitchen quests give more. Each crop grows fast only in its own seasons.",

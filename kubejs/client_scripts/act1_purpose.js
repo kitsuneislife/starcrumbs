@@ -42,6 +42,8 @@
     'minecraft:experience_bottle': 'experience_bottle',
     'modpack:fallen_star': 'fallen_star',
     'tconstruct:dagger': 'dagger',
+    // P11-L17 (D-167): the kama gathers straw in an area.
+    'tconstruct:kama': 'kama',
     'aquaculture:wooden_fillet_knife': 'fillet_knife',
     'aquaculture:stone_fillet_knife': 'fillet_knife',
     'farmersdelight:cutting_board': 'cutting_board',

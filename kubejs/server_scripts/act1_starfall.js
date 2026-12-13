@@ -138,6 +138,7 @@
       recipes.byKey(new ResourceLocation(id)).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
       return found
     }
+    let inTag = (tag, item) => Ingredient.of(`#${tag}`).test(Item.of(item))
     check('white sail takes canvas, not wool', () => uses('create:crafting/kinetics/white_sail', 'farmersdelight:canvas') && !uses('create:crafting/kinetics/white_sail', 'minecraft:white_wool'))
     check('rope pulley takes rope, not wool', () => uses('create:crafting/kinetics/rope_pulley', 'farmersdelight:rope') && !uses('create:crafting/kinetics/rope_pulley', 'minecraft:white_wool'))
     check('hose pulley takes canvas, not kelp', () => uses('create:crafting/kinetics/hose_pulley', 'farmersdelight:canvas') && !uses('create:crafting/kinetics/hose_pulley', 'minecraft:dried_kelp_block'))
@@ -150,6 +151,10 @@
     check('smeltery gate advancement exists', () => server.getAdvancements().getAdvancement(new ResourceLocation('tconstruct:smeltery/structure')) != null)
     // P11-L17 (D-165): beetroot cuts into sugar on the board, with a knife.
     check('beetroot cuts into sugar', () => has('modpack:seasons/sugar_from_beetroot') && uses('modpack:seasons/sugar_from_beetroot', 'minecraft:beetroot'))
+    // P11-L17 (D-166, D-167): fish bones are Tinkers bones; the kama gathers
+    // straw (FD knife tag) but is no cutting-board knife.
+    check('fish bones are tinkers bones', () => inTag('tconstruct:bones', 'aquaculture:fish_bones'))
+    check('kama gathers straw but is no board knife', () => inTag('farmersdelight:tools/knives', 'tconstruct:kama') && !inTag('forge:tools/knives', 'tconstruct:kama'))
     return results
   }
 

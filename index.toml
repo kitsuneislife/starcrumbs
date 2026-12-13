@@ -86,7 +86,7 @@ hash = "63e664560027b444034e483cf6292efb3816ebc6bf66b84ffc4278a21303ddd5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
-hash = "09e386c7f1ae1533de19c4d1b843cccc1f3646037c653356cb544b9b71ec5b48"
+hash = "22b0bd7f4ade019b4d84604c7ce6c47bca52b5be6a8d1f2ff3bcf756ac8656ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "19fdbaefeefea2d72eb2453f5f6c414f0ccf960dea9e79b45968e57978c996e3"
+hash = "71eda8a6c4d4a5fcf143733e697629097e05e483c718b922dd86161c1a957027"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "aebf287aa83c07f425c231e37baf5f3c0e1bc56b76f09e7da0a8cc323c288954"
+hash = "d0d56baabf305cf0e402748eb8175eb0782a9ea316c7db5daa07cbbaeaaede0b"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -206,7 +206,7 @@ hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
-hash = "74785d10e9b25c4fc1b34d1371cc9e32adefb51bfc7d454d510dec79ad771ff8"
+hash = "eee7a6b37185f58f8962603529d1db6ed7074546e77dc39845cee49a2c3d7cf5"
 
 [[files]]
 file = "kubejs/client_scripts/act2_automation.js"
@@ -394,7 +394,7 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "8a4f4c40c512dce3dc85cbe780e2271a7ac5cfbb275d604ce24f16a695b397ef"
+hash = "df050ea8f96b88cb909144708f56732a1091e29e4a465aa22ae457d67340b09a"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
@@ -506,7 +506,7 @@ hash = "ab14b373239f28d626b58842b7bf481c860fdf3da9193b8eb3a17f3bf19e03c8"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_kitchen.js"
-hash = "c9e7938bc198013cb9330c54c3825d46c73c7671cf5c4f28e7b0ec03d77cf80c"
+hash = "cef297b5126562461076cc4b4cab34581136ed21b1980d2e48333538692fd6c5"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"

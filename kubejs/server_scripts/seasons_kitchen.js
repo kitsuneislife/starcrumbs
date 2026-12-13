@@ -17,6 +17,17 @@ ServerEvents.tags('item', event => {
     'aquaculture:neptunium_fillet_knife']
   event.remove('forge:tools/knives', gone)
   event.remove('farmersdelight:tools/knives', gone)
+  // P11-L17 (D-167): the Tinkers kama is a sickle. It gathers straw from a
+  // whole patch of grass at once (FD loot modifiers check this tag), but it is
+  // not a cutting-board knife, so it stays out of #forge:tools/knives.
+  event.add('farmersdelight:tools/knives', 'tconstruct:kama')
+})
+
+// P11-L17 (D-166): fish bones are bones to the part builder, so the pond pays
+// into light Tinkers handles before the first night. Only the Tinkers tag:
+// #forge:bones also feeds Iron's frozen bone and FD bone broth.
+ServerEvents.tags('item', event => {
+  event.add('tconstruct:bones', 'aquaculture:fish_bones')
 })
 
 ServerEvents.recipes(event => {

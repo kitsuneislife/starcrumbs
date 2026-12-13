@@ -1,0 +1,6 @@
+// Lote L17 (P11, Act 1 review): purpose lines and Star Shower text added by
+// the review (kubejs/client_scripts/act1_purpose.js, act1_starfall.js).
+// Same shape as tools/strings.jsonc. Design: docs/knowledge/act1-spark.md#review-p11-l17.
+{
+  "modpack.purpose.act1.kama": { "en": "Used for: area harvest; on grass it gathers straw by the armful", "pt": "Serve para: colheita em área; na grama junta palha aos montes" }
+}

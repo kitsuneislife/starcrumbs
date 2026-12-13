@@ -420,8 +420,8 @@
       "deps": ["first_tool"],
       "title": { "en": "Night Shift", "pt": "Turno da Noite" },
       "description": {
-        "en": ["Monsters spawn in the dark parts of your island. Their bones make light tool handles and their string makes rods and bows."],
-        "pt": ["Monstros nascem nas partes escuras da ilha. Os ossos viram cabos leves de ferramenta e as teias viram varas e arcos."]
+        "en": ["Monsters spawn in the dark parts of your island. Their bones make light tool handles and their string makes rods and bows. &7Fish bones from the pond work as bone in the part builder too.&r"],
+        "pt": ["Monstros nascem nas partes escuras da ilha. Os ossos viram cabos leves de ferramenta e as teias viram varas e arcos. &7Os ossos de peixe do lago também servem de osso no construtor de peças.&r"]
       },
       "tasks": [
         { "type": "kill", "entity": "minecraft:zombie", "value": 3 },

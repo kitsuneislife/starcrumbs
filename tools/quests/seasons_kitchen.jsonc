@@ -282,11 +282,13 @@
       "description": {
         "en": [
           "There are no metal kitchen knives here: a &6Tinkers' dagger&r is the knife. It works on the cutting board, in the slicer and for straw, and it takes modifiers like any tool.",
-          "Fillet knives stay for one job a dagger cannot do: filleting fish."
+          "Fillet knives stay for one job a dagger cannot do: filleting fish.",
+          "&7Need straw by the armful? A Tinkers &ekama&r (a sickle) gathers it from a whole patch of grass at once.&r"
         ],
         "pt": [
           "Aqui não existem facas de cozinha de metal: a &6adaga do Tinkers&r é a faca. Ela serve na tábua de corte, na fatiadora e para palha, e aceita modificadores como qualquer ferramenta.",
-          "A faca de filé fica para o único serviço que a adaga não faz: filetar peixe."
+          "A faca de filé fica para o único serviço que a adaga não faz: filetar peixe.",
+          "&7Precisa de palha aos montes? Uma &ekama&r do Tinkers (uma foice) junta palha de um canteiro inteiro de grama de uma vez.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:dagger" } ],
