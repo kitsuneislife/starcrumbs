@@ -5,8 +5,8 @@
 {
   "item.modpack.fallen_star": { "en": "Fallen Star", "pt": "Estrela Cadente" },
   "modpack.act1.starfall.chat": {
-    "en": "A star is falling near %s! Look up, and catch it before it fades.",
-    "pt": "Uma estrela está caindo perto de %s! Olhe para o céu e pegue antes que ela se apague."
+    "en": "A star falls near %s! Catch it before it fades!",
+    "pt": "Uma estrela cai perto de %s! Pegue antes que apague!"
   },
 
   "modpack.purpose.act1.locked_iron": { "en": "Act 2: needs iron, melted from zombies in the smeltery", "pt": "Ato 2: precisa de ferro, derretido de zumbis na fundição" },

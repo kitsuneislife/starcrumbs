@@ -6,8 +6,8 @@
     "pt": "O portal não acende. O Nether fica selado até um Sigilo do Nether romper o selo (Ato III)."
   },
   "modpack.nether.unsealed": {
-    "en": "The seal breaks. The Nether is open to your island.",
-    "pt": "O selo se rompe. O Nether está aberto para a sua ilha."
+    "en": "The seal breaks. The Nether is open to your island!",
+    "pt": "O selo se rompeu. O Nether está aberto para a ilha!"
   },
   "modpack.nether.frame": {
     "en": "The sigil needs a complete obsidian frame.",
@@ -51,8 +51,8 @@
     "pt": "Os blazes agora carregam o coração"
   },
   "modpack.act4.wakes.member": {
-    "en": "Your island woke the Nether: the blazes you kill drop blazing hearts.",
-    "pt": "A sua ilha despertou o Nether: os blazes que você mata deixam corações flamejantes."
+    "en": "Your island woke the Nether! Blazes drop blazing hearts.",
+    "pt": "A ilha acordou o Nether! Blazes soltam corações flamejantes."
   },
   "modpack.end.eye_refused": {
     "en": "The eye will not seat. The frame waits for the end of Act V.",
@@ -63,8 +63,8 @@
     "pt": "O portal não te leva. O Fim fica selado até o fim do Ato V."
   },
   "modpack.end.opened": {
-    "en": "Your island has earned the End. The eyes will seat now.",
-    "pt": "Sua ilha conquistou o Fim. Agora os olhos encaixam."
+    "en": "Your island earned the End! The eyes will seat now.",
+    "pt": "Sua ilha conquistou o Fim! Agora os olhos encaixam."
   },
   // Titles shown by Act V quest rewards (tools/quests/act5_blaze.jsonc).
   "modpack.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
@@ -94,14 +94,14 @@
   "modpack.legend.tool.title": { "en": "A Legendary Tool", "pt": "Uma Ferramenta Lendária" },
   "modpack.legend.tool.subtitle": { "en": "It will never break.", "pt": "Ela nunca vai quebrar." },
   "modpack.legend.tool.broadcast": {
-    "en": "%s has forged a tool that will never break.",
-    "pt": "%s forjou uma ferramenta que nunca vai quebrar."
+    "en": "%s forged a tool that will never break!",
+    "pt": "%s forjou uma ferramenta que nunca quebra!"
   },
   "modpack.legend.armor.title": { "en": "Legendary Armor", "pt": "Armadura Lendária" },
   "modpack.legend.armor.subtitle": { "en": "Dragon scale and shulker shell, with wings.", "pt": "Escama de dragão e casco de shulker, com asas." },
   "modpack.legend.armor.broadcast": {
-    "en": "%s now wears the armor of the End.",
-    "pt": "%s agora veste a armadura do Fim."
+    "en": "%s now wears the armor of the End!",
+    "pt": "%s agora veste a armadura do Fim!"
   },
   "modpack.legend.crowned.title": { "en": "Crowned a Legend", "pt": "Coroado uma Lenda" },
   "modpack.legend.crowned.subtitle": { "en": "The Last Gate will remember you.", "pt": "O Último Portal vai se lembrar de você." },
@@ -126,5 +126,5 @@
   "modpack.credits.thanks": { "en": "Thank you for playing, together.", "pt": "Obrigado por jogarem, juntos." },
   "modpack.victory.title": { "en": "Victory", "pt": "Vitória" },
   "modpack.victory.subtitle": { "en": "The Last Gate is closed.", "pt": "O Último Portal está fechado." },
-  "modpack.victory.broadcast": { "en": "%s closed the Last Gate. Their story is told.", "pt": "%s fechou o Último Portal. A história está contada." }
+  "modpack.victory.broadcast": { "en": "%s closed the Last Gate. Their story is told!", "pt": "%s fechou o Último Portal. A história está contada!" }
 }

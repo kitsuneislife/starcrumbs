@@ -104,7 +104,7 @@ function wokenIslands(server) {
 function grantBlaze(player) {
   if (player.stages.has(BLAZE_STAGE)) return
   player.stages.add(BLAZE_STAGE)
-  player.tell(Text.translate('modpack.act4.wakes.member').gold())
+  global.littleStar.say(player, 'modpack.act4.wakes.member')
 }
 
 BlockEvents.rightClicked('minecraft:spawner', event => {

@@ -151,7 +151,8 @@
     }
     let name = team == null ? summoner.getName().getString() : c.teamName(team)
     let spot = placeMonument(server, level, x, y, z, name, c.dayOf(server))
-    summoner.tell(Text.translate(spot == null ? 'modpack.monument.blocked' : 'modpack.monument.raised').gold())
+    if (spot == null) summoner.tell(Text.translate('modpack.monument.blocked').gold())
+    else global.littleStar.say(summoner, 'modpack.monument.raised')
     return spot
   }
 
@@ -171,7 +172,7 @@
       c.title(server, member, { translate: 'modpack.ascension.title', with: [String(state.run)], color: 'light_purple', bold: true },
         { translate: 'modpack.ascension.subtitle', with: [String(state.run * WAVES_PER_TIER)], color: 'yellow' })
     })
-    if (state.run == state.best) server.tell(Text.translate('modpack.ascension.broadcast', name, String(state.run)).lightPurple())
+    if (state.run == state.best) server.players.forEach(p => global.littleStar.say(p, 'modpack.ascension.broadcast', [name, String(state.run)]))
     return state
   }
 

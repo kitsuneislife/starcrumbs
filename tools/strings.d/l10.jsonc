@@ -10,8 +10,8 @@
   "modpack.ascension.title": { "en": "Ascension %s", "pt": "Ascensão %s" },
   "modpack.ascension.subtitle": { "en": "%s waves held, and still standing.", "pt": "%s ondas aguentadas, e ainda de pé." },
   "modpack.ascension.broadcast": {
-    "en": "%s reached Ascension %s, their best yet.",
-    "pt": "%s chegou à Ascensão %s, a melhor até agora."
+    "en": "%s reached Ascension %s, their best yet!",
+    "pt": "%s chegou à Ascensão %s, a melhor até agora!"
   },
   "modpack.ascension.line": {
     "en": "Ascension: best run tier %s, %s tiers in all.",
@@ -27,8 +27,8 @@
   "modpack.monument.sign.won": { "en": "closed the Last Gate", "pt": "fechou o Último Portal" },
   "modpack.monument.sign.day": { "en": "on day %s", "pt": "no dia %s" },
   "modpack.monument.raised": {
-    "en": "Where the gate stood, the island raised a monument to you.",
-    "pt": "Onde o portal estava, a ilha ergueu um monumento a vocês."
+    "en": "Where the gate stood, the island raised a monument!",
+    "pt": "Onde o portal estava, a ilha ergueu um monumento!"
   },
   "modpack.monument.blocked": {
     "en": "The island wanted to raise a monument here, but there was no room. Clear a spot and ask a server operator for /act6 monument.",

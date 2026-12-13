@@ -20,7 +20,7 @@
   "modpack.birthday.title": { "en": "Happy island birthday!", "pt": "Feliz aniversário, ilha!" },
   "modpack.birthday.age.one": { "en": "%s is one season old", "pt": "%s faz uma estação" },
   "modpack.birthday.age.many": { "en": "%s is %s seasons old", "pt": "%s faz %s estações" },
-  "modpack.birthday.gift": { "en": "Your island turned another season older. Here, have a cake!", "pt": "Sua ilha fez mais uma estação. Toma, um bolo!" },
+  "modpack.birthday.gift": { "en": "Your island is a season older. Have some cake!", "pt": "Sua ilha ficou uma estação mais velha. Toma um bolo!" },
   "modpack.hud.season.0": { "en": "Spring %s", "pt": "Primavera, dia %s" },
   "modpack.hud.season.1": { "en": "Summer %s", "pt": "Verão, dia %s" },
   "modpack.hud.season.2": { "en": "Autumn %s", "pt": "Outono, dia %s" },

@@ -237,7 +237,7 @@ function cometFor(server, player) {
   const key = islandKey(server, player)
   cometLog(server).putLong(key, cometClock(server))
   islandMembers(server, key).forEach(p => {
-    p.tell(Text.translate('modpack.act5.comet.incoming').lightPurple())
+    global.littleStar.say(p, 'modpack.act5.comet.incoming')
     server.runCommandSilent(`title ${p.username} title {"translate":"modpack.act5.comet.title","color":"light_purple"}`)
     server.runCommandSilent(`title ${p.username} subtitle {"translate":"modpack.act5.comet.subtitle","color":"gray"}`)
   })
@@ -276,7 +276,7 @@ function cometCheck(server) {
   const seen = {}
   server.players.forEach(p => {
     if (!p.stages.has('blaze') || p.isSpectator()) return
-    if (announce) p.tell(Text.translate('modpack.act5.comet.night').lightPurple())
+    if (announce) global.littleStar.say(p, 'modpack.act5.comet.night')
     if (!p.onGround() || String(p.level.dimension) != 'minecraft:overworld') return
     const key = islandKey(server, p)
     if (seen[key]) return
@@ -319,7 +319,7 @@ EntityEvents.death('minecraft:magma_cube', event => {
   comet.block.popItem(Item.of('draconicevolution:draconium_dust', 8 + Math.floor(Math.random() * 5)))
   comet.block.popItem(Item.of('minecraft:magma_cream', 4))
   islandMembers(server, islandKey(server, player)).forEach(p => {
-    p.tell(Text.translate('modpack.act5.comet.slain', player.username).lightPurple())
+    global.littleStar.say(p, 'modpack.act5.comet.slain', [player.username])
     if (p.stages.has(COMET_STAGE)) return
     p.stages.add(COMET_STAGE)
     // Let FTB Quests see the new stage now (as act2_island_life.js does).

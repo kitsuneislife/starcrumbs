@@ -22,7 +22,7 @@ function act5SyncEndStage(server, player) {
     if (!opened.contains(id)) opened.putBoolean(id, true)
   } else if (opened.contains(id)) {
     player.stages.add(ACT5_END_STAGE)
-    player.tell(Text.translate('modpack.end.opened').gold())
+    global.littleStar.say(player, 'modpack.end.opened')
   }
 }
 

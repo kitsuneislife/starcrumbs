@@ -209,7 +209,7 @@ function a3SyncSeal(server, player) {
   let island = a3IslandId(server, player)
   if (island != null && a3UnsealedIslands(server).contains(island)) {
     player.stages.add(A3_NETHER_STAGE)
-    player.tell(Text.translate('modpack.nether.unsealed').gold())
+    global.littleStar.say(player, 'modpack.nether.unsealed')
   }
 }
 
@@ -240,7 +240,7 @@ function a3BreakSeal(server, level, fire, player) {
   server.players.forEach(member => {
     if (member.uuid.equals(player.uuid) || (island != null && a3IslandId(server, member) == island)) {
       if (!member.stages.has(A3_NETHER_STAGE)) member.stages.add(A3_NETHER_STAGE)
-      member.tell(Text.translate('modpack.nether.unsealed').gold())
+      global.littleStar.say(member, 'modpack.nether.unsealed')
     }
   })
   let dim = level.dimension

@@ -3,16 +3,16 @@
   // The Slime Moon (kubejs/server_scripts/act3_slime_moon.js).
   "modpack.act3.slime_moon.king": { "en": "King Slime", "pt": "Rei Slime" },
   "modpack.act3.slime_moon.rise": {
-    "en": "The Slime Moon rises: tonight a King Slime wakes on every island slime farm.",
-    "pt": "A Lua de Slime nasce: esta noite um Rei Slime acorda em cada fazenda de slime das ilhas."
+    "en": "The Slime Moon rises! A King Slime wakes on every farm.",
+    "pt": "A Lua de Slime nasceu! Um Rei Slime acorda em cada fazenda."
   },
   "modpack.act3.slime_moon.near": {
-    "en": "The slimy grass trembles. Something big is coming up.",
-    "pt": "A grama de slime treme. Algo grande está subindo."
+    "en": "The slimy grass trembles. Something big is coming!",
+    "pt": "A grama de slime treme. Algo grande vem aí!"
   },
   "modpack.act3.slime_moon.fallen": {
-    "en": "%s brought down a King Slime under the Slime Moon.",
-    "pt": "%s derrubou um Rei Slime sob a Lua de Slime."
+    "en": "%s brought down a King Slime!",
+    "pt": "%s derrubou um Rei Slime!"
   },
 
   // Purpose tooltips (kubejs/client_scripts/act3_purpose.js).

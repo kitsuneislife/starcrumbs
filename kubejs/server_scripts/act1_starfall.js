@@ -103,7 +103,7 @@
     if (player == null || String(player.level.dimension) != 'minecraft:overworld') return
     if (!isStarNight(player.level)) return
     server.getPlayerList().getPlayers().forEach(member => {
-      if (teamId(member) == team) member.tell(Text.translate('modpack.act1.starfall.chat', player.getName().getString()).gold())
+      if (teamId(member) == team) global.littleStar.say(member, 'modpack.act1.starfall.chat', [player.getName().getString()])
     })
     const spot = landingSpot(player)
     starfallAt(server, spot[0], spot[1], spot[2])
@@ -120,7 +120,7 @@
     // Morning warning on a shower day (P11-L17), once per day.
     if (level.getMoonPhase() == SHOWER_PHASE && level.getDayTime() % 24000 < 12000 && state.getInt('warned') != day + 1) {
       state.putInt('warned', day + 1)
-      overworldPlayers(server).forEach(p => p.tell(Text.translate('modpack.act1.shower.warn').aqua()))
+      overworldPlayers(server).forEach(p => global.littleStar.say(p, 'modpack.act1.shower.warn'))
     }
     if (!starNight) return
     const night = day + 1
@@ -131,7 +131,7 @@
       const team = teamId(player)
       if (!teams[team]) teams[team] = []
       teams[team].push(player.getUUID())
-      if (shower) player.tell(Text.translate('modpack.act1.shower.start').aqua())
+      if (shower) global.littleStar.say(player, 'modpack.act1.shower.start')
     })
     Object.keys(teams).forEach(team => {
       if (!shower && Math.random() >= CHANCE) return

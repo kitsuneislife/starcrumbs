@@ -39,7 +39,7 @@
     }
     player.give(Item.of('minecraft:cake'))
     global.littleStar.album.award(player, 'birthday')
-    player.tell(Text.translate('modpack.birthday.gift').color('#ffb0d0'))
+    global.littleStar.say(player, 'modpack.birthday.gift')
   }
 
   function check(server) {

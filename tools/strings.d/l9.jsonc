@@ -8,8 +8,8 @@
     "pt": "Nenhuma ilha venceu o Mestre da Forja ainda."
   },
   "modpack.act5.board.win": {
-    "en": "%s beat the Ancient Forge. Island %s now has %s wins.",
-    "pt": "%s venceu a Forja Ancestral. A ilha %s agora tem %s vitórias."
+    "en": "%s beat the Ancient Forge! Island %s has %s wins.",
+    "pt": "%s venceu a Forja Ancestral! A ilha %s tem %s vitórias."
   },
   "modpack.act5.board.no_island": {
     "en": "Only players with an island count on the Debris Board.",

@@ -48,8 +48,8 @@
   },
   // The Long Burn and the meltdown (chat and action bar).
   "modpack.reactor.lit": {
-    "en": "%s lit a draconic reactor. Keep it hot, with two of you beside it, for ten minutes: the Long Burn.",
-    "pt": "%s acendeu um reator dracônico. Mantenham-no quente, com dois de vocês ao lado, por dez minutos: a Longa Queima."
+    "en": "%s lit a reactor! Two of you, ten minutes, keep it hot.",
+    "pt": "%s acendeu um reator! Dois de vocês, dez minutos, quentinho."
   },
   "modpack.reactor.burn.start": {
     "en": "The Long Burn begins: hold the reactor at 5,000 °C or more, shield above 10%%, for %s minutes.",
@@ -65,8 +65,8 @@
     "pt": "A Longa Queima quebrou: o reator esfriou ou o escudo caiu. Comecem de novo."
   },
   "modpack.reactor.burn.done": {
-    "en": "%s held a draconic reactor through the Long Burn (burn %s).",
-    "pt": "%s segurou um reator dracônico pela Longa Queima (queima %s)."
+    "en": "%s held the reactor through the Long Burn (burn %s)!",
+    "pt": "%s segurou o reator na Longa Queima (queima %s)!"
   },
   "modpack.reactor.warn.shield": { "en": "Reactor shield at %s%%! Feed the injector.", "pt": "Escudo do reator em %s%%! Alimentem o injetor." },
   "modpack.reactor.meltdown": {
@@ -75,10 +75,10 @@
   },
   "modpack.reactor.meltdown.bar": { "en": "Containment in %s s", "pt": "Contenção em %s s" },
   "modpack.reactor.contained": {
-    "en": "%s lost a draconic reactor. The island guard held: the core is gone, the island stands.",
-    "pt": "%s perdeu um reator dracônico. A guarda da ilha aguentou: o núcleo se foi, a ilha está de pé."
+    "en": "%s lost a reactor, but the island stands.",
+    "pt": "%s perdeu um reator, mas a ilha segue de pé."
   },
-  "modpack.chaos.slain": { "en": "The Chaos Guardian fell to %s.", "pt": "O Guardião do Caos caiu diante de %s." },
+  "modpack.chaos.slain": { "en": "The Chaos Guardian fell to %s!", "pt": "O Guardião do Caos caiu diante de %s!" },
   // Chronicle lines (act6_end.js MILESTONES).
   "modpack.chronicle.awakened": { "en": "Day %1$s · %2$s awakened draconium.", "pt": "Dia %1$s · %2$s despertou o draconium." },
   "modpack.chronicle.chaos": { "en": "Day %1$s · %2$s broke the Chaos Guardian.", "pt": "Dia %1$s · %2$s quebrou o Guardião do Caos." },

@@ -44,7 +44,7 @@ function l14Announce(server, key, color) {
   server.runCommandSilent('title @a times 10 70 20')
   server.runCommandSilent(`title @a title {"translate":"${key}.title","color":"${color}"}`)
   server.runCommandSilent(`title @a subtitle {"translate":"${key}.subtitle","color":"gray"}`)
-  server.players.forEach(p => p.tell(Text.translate(`${key}.chat`).color(color)))
+  server.players.forEach(p => global.littleStar.say(p, `${key}.chat`))
 }
 
 function l14Stage(player, open) {
@@ -69,7 +69,7 @@ function l14ConvTick(server) {
     conv.putInt('serial', conv.getInt('serial') + 1)
     l14Announce(server, 'modpack.act4.convergence', 'light_purple')
   } else if (!active && was) {
-    server.players.forEach(p => p.tell(Text.translate('modpack.act4.convergence.end').gray()))
+    server.players.forEach(p => global.littleStar.say(p, 'modpack.act4.convergence.end', [], { mood: 'sleepy' }))
   }
   conv.putBoolean('active', active)
   server.runCommandSilent(`scoreboard players set #active modpack_convergence ${active ? 1 : 0}`)
