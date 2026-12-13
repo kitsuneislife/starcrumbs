@@ -70,6 +70,17 @@ function Get-AlbumChapter($album) {
       }
     }
   }
+  # The cover above the pages: red until the album is complete, then gold. The
+  # stage album_complete is given by little_star/rewards.js at the last sticker.
+  $coverX = $AlbumPageW / 2 + 1.5 * $AlbumSlot; $coverY = -1.9
+  $images += [pscustomobject]@{ image = "$tex/cover.png"; x = $coverX; y = $coverY; width = 1.6; height = 2.0; order = -3; hover = 'modpack.album.cover' }
+  $images += [pscustomobject]@{ image = "$tex/cover_gold.png"; x = $coverX; y = $coverY; width = 1.6; height = 2.0; order = -2; hover = 'modpack.album.cover.gold'; dependency = 'album_complete' }
+  $quests += [pscustomobject]@{
+    key = 'album_complete'; x = $coverX; y = $coverY; shape = 'none'; size = 1; icon = 'modpack:fallen_star'; invisible = $true
+    title = [pscustomobject]@{ en = 'The album, complete'; pt = 'O álbum completo' }
+    description = [pscustomobject]@{ en = @('&6Every sticker. The cover turned gold.'); pt = @('&6Todas as figurinhas. A capa ficou dourada.') }
+    tasks = @([pscustomobject]@{ type = 'gamestage'; stage = 'album_complete' })
+  }
   foreach ($k in $album.lines.PSObject.Properties) { [void](Add-Text "modpack.album.line.$($k.Name)" $k.Value "album line $($k.Name)") }
   return [pscustomobject]@{
     key = 'album'; order = 26; icon = 'modpack:fallen_star'; _file = 'album/album.jsonc'
