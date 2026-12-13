@@ -1,7 +1,12 @@
 // Workshop hub (P10, owned by L12): the automation chapter. One row of
-// milestones per act, each a goal that is only practical with machines.
-// Stub by the orchestrator; L12 fills it. Other lotes add quests by fragment
-// in their bands (docs/knowledge/expansion-p10.md).
+// milestones per act, each a goal that is only practical with machines; the
+// act chapters teach the machine, this chapter asks for its throughput.
+// Layout (docs/knowledge/hub-workshop.md): the entry and the Act II row sit in
+// y 0 to 8 (L12); other lotes add their act's row by fragment
+// (tools/quests/workshop.l<n>.jsonc, "extends": "workshop") in the bands of
+// docs/knowledge/expansion-p10.md: L11 y 30-32, L13 y 37-39, L14 y 40.5-42.5,
+// L15 y 44-46, L16 y 47.5-49.5. Repeatable bulk orders live in the Market's
+// Island Contracts, not here.
 {
   "key": "workshop",
   "order": 25,
@@ -16,11 +21,89 @@
       "deps": ["act2_smeltery/water_wheel"],
       "title": { "en": "The Workshop", "pt": "A Oficina" },
       "description": {
-        "en": ["Every act has a goal that hands are too slow for. This chapter collects them: build the machine, and the island works while you explore."],
-        "pt": ["Todo ato tem uma meta lenta demais para fazer na mão. Este capítulo reúne essas metas: construa a máquina e a ilha trabalha enquanto você explora."]
+        "en": [
+          "Every act has a goal that hands are too slow for. This chapter collects them: build the machine, and the island works while you explore.",
+          "Each row is one act. The act chapter teaches the machine; the milestone here asks for what only a running line can deliver. When your factory also wants a customer, the Market's &6Island Contracts&r buy in bulk."
+        ],
+        "pt": [
+          "Todo ato tem uma meta lenta demais para fazer na mão. Este capítulo reúne essas metas: construa a máquina e a ilha trabalha enquanto você explora.",
+          "Cada linha é um ato. O capítulo do ato ensina a máquina; o marco aqui pede o que só uma linha funcionando entrega. Quando a sua fábrica também quiser um cliente, os &6Contratos da Ilha&r do Mercado compram no atacado."
+        ]
       },
       "tasks": [ { "type": "checkmark" } ],
       "rewards": [ { "type": "xp", "value": 20 } ]
+    },
+    // ------------------------------------------------------- Act II (L12)
+    // Create feeds Tinkers: the andesite engine, the poured armory, the tide.
+    {
+      "key": "w2_andesite_engine",
+      "x": 2.5, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "create:andesite_alloy",
+      "deps": ["workshop_open", "act2_smeltery/drill_bits", "act2_smeltery/spout_line"],
+      "title": { "en": "The Andesite Engine", "pt": "O Motor de Andesito" },
+      "subtitle": { "en": "Act II", "pt": "Ato II" },
+      "description": {
+        "en": [
+          "Every machine starts with andesite alloy, and a full island wants hundreds. Build the engine: a &6drill&r on a cobblestone generator, a &6saw&r for gravel, a &6mixer&r for andesite, and a &6spout&r fed from the smeltery pouring iron onto it.",
+          "Hold &b256 andesite alloy&r at once. By hand that is an afternoon of crafting; the engine does it while you sleep."
+        ],
+        "pt": [
+          "Toda máquina começa com liga de andesito, e uma ilha completa quer centenas. Construa o motor: uma &6broca&r num gerador de pedregulho, uma &6serra&r para o cascalho, um &6misturador&r para o andesito e um &6bico&r alimentado pela fundição derramando ferro sobre ele.",
+          "Tenha &b256 ligas de andesito&r de uma vez. Na mão é uma tarde inteira de trabalho; o motor faz isso enquanto você dorme."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:andesite_alloy", "count": 256 } ],
+      "rewards": [
+        { "type": "item", "item": "create:large_water_wheel", "count": 1 },
+        { "type": "xp_levels", "value": 5 }
+      ]
+    },
+    {
+      "key": "w2_armory",
+      "x": 5, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "tconstruct:iron_reinforcement",
+      "deps": ["workshop_open", "act2_smeltery/reinforcements"],
+      "title": { "en": "The Poured Armory", "pt": "O Arsenal Derramado" },
+      "subtitle": { "en": "Act II", "pt": "Ato II" },
+      "description": {
+        "en": [
+          "Protection grows five reinforcements at a time, and only a spout can pour them. Run patterns along a belt under the spout and collect &b20 iron reinforcements&r: four levels of projectile protection for the suit that guards your farm.",
+          "&7Tip: a funnel at the end of the belt sorts the finished pieces into a chest.&r"
+        ],
+        "pt": [
+          "A proteção cresce de cinco em cinco reforços, e só um bico consegue derramá-los. Passe moldes numa esteira embaixo do bico e junte &b20 reforços de ferro&r: quatro níveis de proteção contra projéteis para a armadura que guarda a sua fazenda.",
+          "&7Dica: um funil no fim da esteira separa as peças prontas num baú.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:iron_reinforcement", "count": 20 } ],
+      "rewards": [
+        { "type": "item", "item": "tconstruct:obsidian_pane", "count": 8 },
+        { "type": "xp_levels", "value": 5 }
+      ]
+    },
+    {
+      "key": "w2_tide_rider",
+      "x": 7.5, "y": 0, "shape": "gear", "size": 1.5,
+      "icon": "minecraft:zombie_head",
+      "deps": ["workshop_open", "act2_smeltery/iron_tide"],
+      "title": { "en": "Ride the Iron Tide", "pt": "Surfe a Maré de Ferro" },
+      "subtitle": { "en": "Act II · event", "pt": "Ato II · evento" },
+      "description": {
+        "en": [
+          "Melt &b32 monsters in a single Iron Tide&r. Swinging a sword won't do it: the packs rise all night, all over the dark ground, and only a farm that walks them into the smeltery keeps up.",
+          "Wide dark platforms, water streams to one drop, a smeltery under it with its drain on a pump: that is a tide farm."
+        ],
+        "pt": [
+          "Derreta &b32 monstros numa única Maré de Ferro&r. Espada não resolve: os bandos surgem a noite toda, em todo o chão escuro, e só uma fazenda que leva todos para a fundição dá conta.",
+          "Plataformas escuras e largas, correntes de água até uma queda, uma fundição embaixo com o dreno ligado a uma bomba: isso é uma fazenda de maré."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "act2_tide_rider" } ],
+      "rewards": [
+        { "type": "item", "item": "createaddition:copper_spool", "count": 2 },
+        { "type": "item", "item": "createaddition:iron_rod", "count": 2 },
+        { "type": "xp_levels", "value": 8 }
+      ]
     }
   ]
 }

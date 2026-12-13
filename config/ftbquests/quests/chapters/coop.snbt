@@ -103,6 +103,19 @@
 			rewards: [{ id: "4AA6BBDDEC20F2C0", type: "xp_levels", xp_levels: 5 }, { id: "7BE913B43C747F5E", type: "item", item: "minecraft:golden_carrot", count: 8 }]
 		}
 		{
+			id: "64E8D0E0F570C475"
+			x: 4.0d
+			y: 4.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:zombie_head"
+			title: "{modpack.quest.coop.tide_watch.title}"
+			description: ["{modpack.quest.coop.tide_watch.desc0}", "{modpack.quest.coop.tide_watch.desc1}"]
+			dependencies: ["226CFD803F92ABAB", "79DF3CE8E9F9241B"]
+			tasks: [{ id: "6B4F349E17F86247", type: "gamestage", stage: "coop_tide_watch" }]
+			rewards: [{ id: "564DCBA4B2483BF7", type: "xp_levels", xp_levels: 5 }, { id: "366B2EACB9FC5A4C", type: "item", item: "minecraft:cooked_beef", count: 16 }]
+		}
+		{
 			id: "1D24DB22844691E4"
 			x: 8.0d
 			y: -2.0d

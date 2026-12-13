@@ -16,10 +16,52 @@
 			size: 1.5d
 			icon: "create:cogwheel"
 			title: "{modpack.quest.workshop.workshop_open.title}"
-			description: ["{modpack.quest.workshop.workshop_open.desc0}"]
+			description: ["{modpack.quest.workshop.workshop_open.desc0}", "{modpack.quest.workshop.workshop_open.desc1}"]
 			dependencies: ["1D68028561D1FDE3"]
 			tasks: [{ id: "21531F65D6334A55", type: "checkmark" }]
 			rewards: [{ id: "36291E3022D777BB", type: "xp", xp: 20 }]
+		}
+		{
+			id: "3278F65387E8E3BB"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "create:andesite_alloy"
+			title: "{modpack.quest.workshop.w2_andesite_engine.title}"
+			subtitle: "{modpack.quest.workshop.w2_andesite_engine.subtitle}"
+			description: ["{modpack.quest.workshop.w2_andesite_engine.desc0}", "{modpack.quest.workshop.w2_andesite_engine.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "29F518CD8993C476", "424A428D66263F80"]
+			tasks: [{ id: "75682C18C82E22BD", type: "item", item: "create:andesite_alloy", count: 256L }]
+			rewards: [{ id: "0510A407D5221434", type: "item", item: "create:large_water_wheel", count: 1 }, { id: "52DC5194649DDDF8", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "013CE235DE3CB0E5"
+			x: 5.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "tconstruct:iron_reinforcement"
+			title: "{modpack.quest.workshop.w2_armory.title}"
+			subtitle: "{modpack.quest.workshop.w2_armory.subtitle}"
+			description: ["{modpack.quest.workshop.w2_armory.desc0}", "{modpack.quest.workshop.w2_armory.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "420971E5E9E85B67"]
+			tasks: [{ id: "4460D86DCECE7218", type: "item", item: "tconstruct:iron_reinforcement", count: 20L }]
+			rewards: [{ id: "016CB4DCDE66CC32", type: "item", item: "tconstruct:obsidian_pane", count: 8 }, { id: "0143D5AE9FB09A50", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "7758968C08813992"
+			x: 7.5d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			icon: "minecraft:zombie_head"
+			title: "{modpack.quest.workshop.w2_tide_rider.title}"
+			subtitle: "{modpack.quest.workshop.w2_tide_rider.subtitle}"
+			description: ["{modpack.quest.workshop.w2_tide_rider.desc0}", "{modpack.quest.workshop.w2_tide_rider.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "79DF3CE8E9F9241B"]
+			tasks: [{ id: "141E40CC02D0E15D", type: "gamestage", stage: "act2_tide_rider" }]
+			rewards: [{ id: "20FD409964305FCF", type: "item", item: "createaddition:copper_spool", count: 2 }, { id: "1531B2F7D158195E", type: "item", item: "createaddition:iron_rod", count: 2 }, { id: "5F977F651E67DB2B", type: "xp_levels", xp_levels: 8 }]
 		}
 	]
 	quest_links: [ ]
