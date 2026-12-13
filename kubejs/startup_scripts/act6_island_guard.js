@@ -41,3 +41,32 @@ ForgeEvents.onEvent('net.minecraftforge.event.level.ExplosionEvent$Detonate', ev
     console.error(`act6_island_guard: explosion check failed: ${err}`)
   }
 })
+
+// Draconic reactors (P10 L16, kubejs/server_scripts/act6_draconic.js keeps the
+// list in global.act6Reactors): a reactor past saving throws block-breaking
+// explosions with no source entity at its components, and a broken warm
+// stabilizer one more at the core. Near a tracked core, in any dimension,
+// those explosions keep their damage but lose the blocks.
+const ACT6_REACTOR_RADIUS = 24
+
+function act6NearReactor(level, pos) {
+  let dim = String(level.dimension)
+  let reactors = global.act6Reactors || []
+  for (let i = 0; i < reactors.length; i++) {
+    let r = reactors[i]
+    if (r.dim != dim) continue
+    let dx = r.x + 0.5 - pos.x(), dy = r.y + 0.5 - pos.y(), dz = r.z + 0.5 - pos.z()
+    if (dx * dx + dy * dy + dz * dz <= ACT6_REACTOR_RADIUS * ACT6_REACTOR_RADIUS) return true
+  }
+  return false
+}
+
+ForgeEvents.onEvent('net.minecraftforge.event.level.ExplosionEvent$Detonate', event => {
+  try {
+    let explosion = event.getExplosion()
+    if (explosion.getExploder() != null || explosion.getIndirectSourceEntity() != null) return
+    if (act6NearReactor(event.getLevel(), explosion.getPosition())) event.getAffectedBlocks().clear()
+  } catch (err) {
+    console.error(`act6_island_guard: reactor explosion check failed: ${err}`)
+  }
+})

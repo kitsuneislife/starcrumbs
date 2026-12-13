@@ -39,6 +39,12 @@
       ]
     },
     {
+      "application_mode": { "type": "gateways:only_on_every_n_waves", "waves": 10 },
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "item": "draconicevolution:medium_chaos_frag", "count": 4 } }
+      ]
+    },
+    {
       "application_mode": { "type": "gateways:only_on_wave", "wave": 5 },
       "entities": [
         {
