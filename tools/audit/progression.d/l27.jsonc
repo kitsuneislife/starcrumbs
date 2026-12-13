@@ -1,0 +1,10 @@
+// Lote L27 (P13, the Wilds loot): docs/knowledge/hub-wilds.md.
+// The wild loot tables themselves are read by audit.ps1 as sources of their
+// act (kubejs/data/modpack/loot_tables/wilds/<tier>_act<N>.json).
+{
+  // D-277: a wayfinder turns into a lodestone compass, which is iron; it
+  // rolls only in Act II+ tables and is sold at the Market (Act II).
+  "expect": {
+    "modpack:wayfinder_village": 2, "modpack:wayfinder_dungeon": 2
+  }
+}

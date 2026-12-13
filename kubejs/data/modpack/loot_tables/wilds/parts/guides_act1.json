@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "modpack:wilds/guides_act1",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "modpack:wild_chart", "weight": 1 }
+      ]
+    }
+  ]
+}

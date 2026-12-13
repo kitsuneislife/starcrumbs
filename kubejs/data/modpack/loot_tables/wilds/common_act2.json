@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "modpack:wilds/common_act2/supplies",
+      "rolls": { "min": 2, "max": 3 },
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/supplies_act2", "weight": 1 }
+      ]
+    },
+    {
+      "name": "modpack:wilds/common_act2/goods",
+      "rolls": { "min": 1, "max": 2 },
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/garden", "weight": 4 },
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/pantry", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/decor", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/curios", "weight": 1 }
+      ]
+    },
+    {
+      "name": "modpack:wilds/common_act2/relic",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/relic_common", "weight": 8 },
+        { "type": "minecraft:empty", "weight": 92 }
+      ]
+    },
+    {
+      "name": "modpack:wilds/common_act2/guide",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "modpack:wilds/parts/guides", "weight": 4 },
+        { "type": "minecraft:empty", "weight": 96 }
+      ]
+    }
+  ]
+}

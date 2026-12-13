@@ -597,6 +597,154 @@ file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
 hash = "522691a4017b331332266548c3561a977d170983b8fa30167017b8b6fdc409ed"
 
 [[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/common_act1.json"
+hash = "a7544e52c470cf27993f153907dff682b39a69019b4096af5723655c065feed8"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/common_act2.json"
+hash = "e6b896a5f055e96ba4c23b928cfe7da249f5f425037a0ee0ed67d2d2aa99bd2e"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/common_act3.json"
+hash = "afb8ac1a37d566a5e60469a2d2e165189d47c4d596e00dc25ed9edef74d15362"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/common_act4.json"
+hash = "26439d2cbc5782a037d4eb7c944902efb39a9cbebc3b8c2f711d37ded4f1f835"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/common_act5.json"
+hash = "ad16275abdad47f59673d62622e7448b193e7f1a50ee95618b911665b40c7ec5"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/common_act6.json"
+hash = "910d497041e1ddc0d494df2ec5a463d63afa0d26323d5b1616f7a63edd9586b7"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/dig.json"
+hash = "93cc89d118bb8f3e94b152a3f8575d85230d8d5141aa13829573d2b75444cadf"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/epic_act1.json"
+hash = "5fbae8561931d5738b2dd4bf03b72fed844ac299076c90896f88fc90f3716cb3"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/epic_act2.json"
+hash = "a485bd95c8f7a5599342e56eefd5f3cd2e20536d71ee9ceb15f1fe9bfceff2d7"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/epic_act3.json"
+hash = "b80b1c1539c480d5a2bbb31b03513522b68126d4e0247e84b841a43c6768e7b1"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/epic_act4.json"
+hash = "54e427ac5885825cf2098da0ada23c2ca3b40950aeceb762a21aa5addc85d14b"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/epic_act5.json"
+hash = "7f7be03767b306825da26a65758ead78d3fb61b5135b293d0552e02f0da13bdf"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/epic_act6.json"
+hash = "e2e5758f170bb83e644ef9b3b48ef9238c7e6de11ffcefd2a4e1991f521eb160"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/curios.json"
+hash = "1cd85efc5cfa3700c5b4a95fffa5d32d9f02ccb02d0a523d15bba49d939f7b02"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/decor.json"
+hash = "d71fa7f76bd15d93d58e9b8f1e1c370721ca2ffc1849513e252c087cbf671d95"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/garden.json"
+hash = "a71dd4e8cc3cc9b615596663a79fb253cdc22f00003dd0a362eab0212d31c1ca"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/guides.json"
+hash = "9a0b8e5ff4be833be5e3deae9fd0ce461cfb3eff91238da79b68f2c8d19b3028"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/guides_act1.json"
+hash = "902b2c55befa5d96028c56db33474d8dce545bc87797a5fd03f370efa4afa316"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/pantry.json"
+hash = "a5941734b2ac6a25309650b8511e73f9ebb4db96bd3fee3e4bea199c4c1c5006"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/relic_common.json"
+hash = "1bc10638da860f8e4f47b039d3258d76fc53a94a256cc52fcdfd2efed82663a1"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/relic_rare.json"
+hash = "f704caee396263b39dc0a3d1f6d9012ed47f893f50bc3615bc4615ef06cc2dfc"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act1.json"
+hash = "51574106f3a2a33417ca44fe0ad0c4053ac12ba75c011d5d5dc24ac1d69443ad"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act2.json"
+hash = "71b17d02a15d9b39b673592359c714affafe1de6cdbf2dd0365f61bbed5c8e56"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act3.json"
+hash = "c7cc8f20f756b8b97facdeb572beca0b521bfa635c9188f0fd5f24c67888b37c"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act4.json"
+hash = "7ffaecdfbeec2cff09dc4ba4b68b601af5184ded781ea56275625b4311302965"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act5.json"
+hash = "bb6d29a82e3fe2009d10c1f286908e5991d1a411e203514f8efcb939f30342a9"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act6.json"
+hash = "970900954925d2b0a02f28d5014b041a15c1557fc748d9250b7e155b843032eb"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/parts/trims.json"
+hash = "16690e77707613c2607488a37b13a5d7a48d7d6cbf79938bc59d57392031738d"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/rare_act1.json"
+hash = "5769850672e624206b29a85bc5a7845c754cc06915c4cf0180ce76e7004e42de"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/rare_act2.json"
+hash = "46f125b1aa820cefb53504007debfb8fbc64551b47b73e68c5a2fd8d7dbafebe"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/rare_act3.json"
+hash = "a5fa6693d685048fe0d43a22a006e7044f242e5ef9d91ce7254a6880f7c86f33"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/rare_act4.json"
+hash = "6815facc2acac1189fa24811158db042d3c47a13c4a8d313b875ac26c291fbf9"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/rare_act5.json"
+hash = "0b660711c7b1ae81895058b3b2b0bff38ebb0cd59c1aa3c5b918b11a9015f18a"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/wilds/rare_act6.json"
+hash = "ae8ce6b4b9bfee646513a0c4c180522d38aac6ba5c0fa5ed444f3b47c0613ea1"
+
+[[files]]
+file = "kubejs/data/modpack/tags/items/wilds/decor.json"
+hash = "5af20b1f36e7c3a32da421de3396b20ec47b600face0eb0e1b21fb341315af9f"
+
+[[files]]
+file = "kubejs/data/modpack/tags/items/wilds/garden.json"
+hash = "23fc26864401a6d66d889aa33e24f78bf84611e0332aa63fdf28a6c239830da7"
+
+[[files]]
+file = "kubejs/data/modpack/tags/items/wilds/pantry.json"
+hash = "f998ca561a35363e5c87357cbbc46a338447b1d37c97ac7de411b4ca613aecd5"
+
+[[files]]
 file = "kubejs/data/modpack/tinkering/materials/definition/awakened_draconium.json"
 hash = "b1e66624683cf801a65ca72706dbf2089067d85ba403a5b79030a54b200948a5"
 
