@@ -1,0 +1,33 @@
+# P13 L26 checks (Wilds structures), run by: pwsh tools/smoke-server.ps1 -Tests
+# Design: docs/knowledge/wilds-structures.md. The overworld is void until L24
+# ships terrain, so /locate is left to L29 (see that doc, "What L29 checks").
+forceload add 0 0 48 48
+
+# Registration, the disabled list, every villager and wandering trade, golem
+# melting (kubejs/server_scripts/wilds_structures.js).
+structures selftest
+
+# Quark runs with every module off (D-266); its blocks still exist, because
+# IDAS and Integrated Villages templates place them.
+setblock 30 200 30 quark:iron_plate
+execute if block 30 200 30 quark:iron_plate run say TEST PASS structures quark blocks stay registered with every module off
+execute unless block 30 200 30 quark:iron_plate run say TEST FAIL structures quark:iron_plate could not be placed
+setblock 30 200 30 minecraft:air
+
+# A village iron golem drops poppies only (D-271).
+setblock 32 199 32 minecraft:stone
+summon minecraft:iron_golem 32 200 32 {Tags:["l26golem"],Health:1f}
+kill @e[type=minecraft:iron_golem,tag=l26golem]
+@wait 5
+execute if entity @e[type=minecraft:item,distance=..6,x=32,y=200,z=32,nbt={Item:{id:"minecraft:iron_ingot"}}] run say TEST FAIL structures an iron golem dropped iron
+execute unless entity @e[type=minecraft:item,distance=..6,x=32,y=200,z=32,nbt={Item:{id:"minecraft:iron_ingot"}}] run say TEST PASS structures an iron golem drops no iron
+kill @e[type=minecraft:item,distance=..6,x=32,y=200,z=32]
+
+# Iron's Spells priests from village houses become clerics (D-271).
+setblock 34 199 34 minecraft:stone
+summon irons_spellbooks:priest 34 200 34
+@wait 10
+execute if entity @e[type=irons_spellbooks:priest,distance=..4,x=34,y=200,z=34] run say TEST FAIL structures a priest was not replaced
+execute if entity @e[type=minecraft:villager,distance=..4,x=34,y=200,z=34,nbt={VillagerData:{profession:"minecraft:cleric"}}] run say TEST PASS structures a priest becomes a cleric
+execute unless entity @e[type=minecraft:villager,distance=..4,x=34,y=200,z=34,nbt={VillagerData:{profession:"minecraft:cleric"}}] run say TEST FAIL structures no cleric took the priest's place
+kill @e[type=minecraft:villager,distance=..4,x=34,y=200,z=34]
