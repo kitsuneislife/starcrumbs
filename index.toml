@@ -506,7 +506,7 @@ hash = "efaa1a574a543a2b7c51b34501e38dd741c7ac3b397bbeb9d720bdb7f1df78a8"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
-hash = "b07a145092b207a0762c700c951443306b39352a529f9e397c2268502f5a512e"
+hash = "2bbb239085c25b33f2f08219307de9ab918670785f23a489f9e843bcbbca4063"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_almanac.js"
