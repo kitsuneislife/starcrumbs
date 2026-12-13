@@ -145,3 +145,9 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider: comet showers.** During a Serene Seasons winter, or after an Ancient Forge win, a short window of more frequent comets, announced to the whole server [unverified balance].
 - **To consider: a draconium modifier.** Draconium blocks as a Tinkers ability modifier (for example "Dragonsight": glowing on hit) once Act VI decides its own draconic modifiers, so the two lotes do not collide.
 - **To consider: fused Tinkers upgrades.** A fusion craft that turns a Tinkers tool with five modifiers into one with an extra slot, paid in FE: the altar becoming Tinkers' late-game workbench.
+
+## Act 3 review (P11 L19, see [act3-slime-brass.md](act3-slime-brass.md#review-p11-l19))
+- **Built: the sigil on a belt.** The Nether gate is a sequenced assembly of rune, slimesteel and brass. D-184
+- **To consider: an Act III capstone page.** A bestiary page (band y 58 to 60) that waits for every Act 3 creature page and the seal, and pays a basic dungeon key or a gate pearl [unverified balance].
+- **To consider: a Munchdew slime farm.** Botania's Munchdew eats leaves; a quest pairing it with the slime tree farm (slime leaves into mana) would teach a second generating flower in Act 3 [unverified: whether slime leaves count as leaves for it].
+- **To consider: brass funnels and tunnels.** An optional quest after brass casing that teaches filtered funnels and a tunnel splitting a belt, the pieces of Create's second tier no quest shows yet.

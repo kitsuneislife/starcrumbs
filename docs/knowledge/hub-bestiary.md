@@ -43,3 +43,10 @@ Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpa
 - `/creatures selftest` (in `tools/tests/act3.txt`) checks the spawn rule, every melting recipe, the two gate pearl recipes, the removed armor recipes and both gateways [measured by the smoke test].
 - Console tests: an iceologer survives only in winter; an endersoul hand item becomes 4 pearls; both bosses keep `active` from the gateway NBT; both boss loot tables drop the helm and iron, or blue ice, and never the axe or the crystal [measured by the smoke test].
 - Needs a client: the gateway fights, the lantern's look at night, an iceologer patrol in a real winter, the hulk hammer's power, the quest book layout.
+
+## Review (P11, L19)
+
+The Act 3 pages after the L19 review (2026-12-13, [notes](research/notes/2026-12-13-p11-l19-act3-review.md)):
+- The blaze page depends on `act3_slime_brass/seal`, like the other Act IV creatures (D-188).
+- Boss pages pay items that feed the act: the Ferrous Wroughtnaut gives a precision mechanism, the Frostmaw 16 zinc ingots, the King Slime 2 sky slime crystals (each with its 3 levels).
+- The King Slime rises only near islanders at home (D-187), so its page is earned on the player's own farm.
