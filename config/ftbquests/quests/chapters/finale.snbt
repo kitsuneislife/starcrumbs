@@ -42,7 +42,7 @@
 			icon: "cataclysm:the_harbinger_spawn_egg"
 			title: "{modpack.quest.finale.last_gate.title}"
 			subtitle: "{modpack.quest.finale.last_gate.subtitle}"
-			description: ["{modpack.quest.finale.last_gate.desc0}", "{modpack.quest.finale.last_gate.desc1}", "", "{modpack.quest.finale.last_gate.desc3}"]
+			description: ["{modpack.quest.finale.last_gate.desc0}", "{modpack.quest.finale.last_gate.desc1}", "", "{modpack.quest.finale.last_gate.desc3}", "", "{modpack.quest.finale.last_gate.desc5}"]
 			dependencies: ["1EB3B689AF713330"]
 			tasks: [{ id: "7EB81DA1A3E4CE1F", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
 			rewards: [{ id: "0433FE62F984A630", type: "xp_levels", xp_levels: 20 }]
@@ -55,7 +55,7 @@
 			size: 2.0d
 			icon: "minecraft:written_book"
 			title: "{modpack.quest.finale.epilogue.title}"
-			description: ["{modpack.quest.finale.epilogue.desc0}"]
+			description: ["{modpack.quest.finale.epilogue.desc0}", "", "{modpack.quest.finale.epilogue.desc2}"]
 			dependencies: ["17A48DF805A809FD"]
 			tasks: [{ id: "73F85AD2A1BC714D", type: "gamestage", stage: "victor" }]
 			rewards: [{ id: "445CEA752BB454DC", type: "command", command: "/act6 credits {p}", elevate_perms: true, team_reward: false, silent: true }]
@@ -66,7 +66,7 @@
 			y: 0.0d
 			icon: "minecraft:oak_sapling"
 			title: "{modpack.quest.finale.after.title}"
-			description: ["{modpack.quest.finale.after.desc0}", "", "{modpack.quest.finale.after.desc2}"]
+			description: ["{modpack.quest.finale.after.desc0}", "", "{modpack.quest.finale.after.desc2}", "{modpack.quest.finale.after.desc3}", "", "{modpack.quest.finale.after.desc5}"]
 			dependencies: ["00A39F4799EACBBB"]
 			optional: true
 			tasks: [{ id: "1B4FD90C042A38B6", type: "checkmark" }]

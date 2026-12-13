@@ -25,5 +25,36 @@ execute if entity @e[type=cataclysm:wither_missile] run say TEST FAIL harbinger 
 execute unless entity @e[type=cataclysm:wither_missile] if block 24 199 24 minecraft:stone run say TEST PASS cataclysm explosion spares island blocks
 execute unless entity @e[type=cataclysm:wither_missile] unless block 24 199 24 minecraft:stone run say TEST FAIL cataclysm explosion broke an island block
 setblock 24 199 24 minecraft:air
+
+# Post-game (kubejs/server_scripts/act6_postgame.js, P9 lote L10). The selftest
+# above also covers the party factor, the Ascension counters and leaderboard,
+# the monument and that the Ascension gate and its recipe loaded.
+scoreboard objectives add act6 dummy
+
+# Fair fights: a gate boss scales to the players around it (none online, so
+# solo: 60 % health) and is tagged so a chunk reload does not scale it again.
+summon cataclysm:the_harbinger 8 200 8 {Is_Act:1b,NoAI:1b,Tags:["modpack_last_gate"]}
+execute if entity @e[type=cataclysm:the_harbinger,tag=modpack_scaled] run say TEST PASS the last gate harbinger scales to the party
+execute unless entity @e[type=cataclysm:the_harbinger,tag=modpack_scaled] run say TEST FAIL the last gate harbinger was not scaled
+kill @e[type=cataclysm:the_harbinger]
+summon cataclysm:ignis 8 200 8 {NoAI:1b,Tags:["modpack_ascension"]}
+execute if entity @e[type=cataclysm:ignis,tag=modpack_scaled] run say TEST PASS an ascension ignis scales to the party
+execute unless entity @e[type=cataclysm:ignis,tag=modpack_scaled] run say TEST FAIL an ascension ignis was not scaled
+kill @e[type=cataclysm:ignis]
+summon cataclysm:the_harbinger 8 200 8 {NoAI:1b}
+execute if entity @e[type=cataclysm:the_harbinger,tag=!modpack_scaled] run say TEST PASS a wild harbinger keeps its strength
+execute unless entity @e[type=cataclysm:the_harbinger,tag=!modpack_scaled] run say TEST FAIL a wild harbinger was scaled
+kill @e[type=cataclysm:the_harbinger]
+
+# Player commands: the board prints to the console; the chronicle needs a
+# player and does nothing from the console. Neither may throw.
+act6 ascensions
+act6 chronicle
+
+# End structures: Moog's End Structures generate in the shared End.
+execute in minecraft:the_end store success score #mes act6 run locate structure mes:enderwatch_tower
+execute if score #mes act6 matches 1 run say TEST PASS the End has Moog's End structures
+execute unless score #mes act6 matches 1 run say TEST FAIL no Moog's End structure in the End
+scoreboard objectives remove act6
 kill @e[type=item]
 forceload remove 0 0 32 32

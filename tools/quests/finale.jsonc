@@ -69,13 +69,17 @@
           "Use the pearl on the ground. The Spark, the Smeltery, the Slime, the Nether and the End send their monsters through, one wave each.",
           "Then the &5Harbinger&r: a war machine of the End that no island has ever seen. It heals by hurting you, its missiles burn, and its laser cuts.",
           "",
-          "Its explosions cannot break your island; only you can lose here. If the gate closes on you, rest, and open another."
+          "Its explosions cannot break your island; only you can lose here. If the gate closes on you, rest, and open another.",
+          "",
+          "&7The Harbinger measures you: alone it comes with 60% of its strength, with two of you 80%, and every player past three makes it tougher.&r"
         ],
         "pt": [
           "Usem a pérola no chão. A Faísca, a Fundição, o Slime, o Nether e o Fim mandam os seus monstros, uma onda cada.",
           "Depois o &5Arauto&r: uma máquina de guerra do Fim que nenhuma ilha jamais viu. Ele se cura ferindo vocês, os mísseis queimam e o laser corta.",
           "",
-          "As explosões dele não quebram a ilha; só vocês podem perder aqui. Se o portal fechar, descansem e abram outro."
+          "As explosões dele não quebram a ilha; só vocês podem perder aqui. Se o portal fechar, descansem e abram outro.",
+          "",
+          "&7O Arauto mede vocês: contra uma pessoa só ele vem com 60% da força, contra duas com 80%, e cada pessoa além de três o deixa mais duro.&r"
         ]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:the_harbinger", "value": 1 } ],
@@ -89,10 +93,14 @@
       "title": { "en": "Epilogue", "pt": "Epílogo" },
       "description": {
         "en": [
-          "The gate is closed. Claim this reward when you are ready, ideally together: the island will tell its story, day by day, and hand each of you its chronicle."
+          "The gate is closed, and where it stood the island raised a &5monument&r with your names.",
+          "",
+          "Claim this reward when you are ready, ideally together: the island will tell its story, day by day, and hand each of you its chronicle."
         ],
         "pt": [
-          "O portal está fechado. Peguem esta recompensa quando estiverem prontos, de preferência juntos: a ilha vai contar a sua história, dia a dia, e entregar a crônica para cada um."
+          "O portal está fechado, e onde ele estava a ilha ergueu um &5monumento&r com os nomes de vocês.",
+          "",
+          "Peguem esta recompensa quando estiverem prontos, de preferência juntos: a ilha vai contar a sua história, dia a dia, e entregar a crônica para cada um."
         ]
       },
       "tasks": [ { "type": "gamestage", "stage": "victor" } ],
@@ -108,10 +116,16 @@
         "en": [
           "The story is told, and the island is still yours. Build the thing you never had time for, help a slower island catch up, or open the Last Gate again for the fight.",
           "",
+          "For a harder fight, the &dAscension&r chapter waits: an endless gate where the bosses of every act come back, stronger each round.",
+          "Type &e/act6 chronicle&r any time to show your island's story in the chat.",
+          "",
           "&7Thank you for playing, together.&r"
         ],
         "pt": [
           "A história está contada, e a ilha continua de vocês. Construam aquilo para o que nunca houve tempo, ajudem uma ilha mais lenta a alcançar, ou abram o Último Portal de novo pela luta.",
+          "",
+          "Para uma luta mais dura, o capítulo &dAscensão&r espera: um portal sem fim onde os chefes de cada ato voltam, mais fortes a cada rodada.",
+          "Digitem &e/act6 chronicle&r quando quiserem para mostrar a história da ilha no chat.",
           "",
           "&7Obrigado por jogarem, juntos.&r"
         ]

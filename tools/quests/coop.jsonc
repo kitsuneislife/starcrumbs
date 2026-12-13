@@ -1,0 +1,194 @@
+// Co-op hub (P9-L6): goals for two or more players. Visits between islands,
+// waystones and sharestones that link them, the storm night, and going further
+// together. Stages come from kubejs/startup_scripts/coop_events.js and
+// kubejs/server_scripts/coop_hub.js. Design: docs/knowledge/hub-coop.md.
+// Layout: x 0 to 8 here; other lotes add co-op quests by fragment in the
+// bands listed in hub-coop.md.
+{
+  "key": "coop",
+  "order": 23,
+  "icon": "waystones:warp_stone",
+  "title": { "en": "Co-op", "pt": "Cooperativa" },
+  "subtitle": { "en": "Islands are better together", "pt": "Ilhas são melhores juntas" },
+  "quests": [
+    {
+      "key": "together",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:cake",
+      "deps": ["act2_smeltery/hungry"],
+      "title": { "en": "Better Together", "pt": "Melhor Juntos" },
+      "description": {
+        "en": [
+          "Each island is a team. Invite a friend with &e/skyblock team invite <player>&r; your quest progress is shared with everyone on your island.",
+          "Other islands are a visit away: this chapter rewards the things only two or more players can do."
+        ],
+        "pt": [
+          "Cada ilha é um time. Convide um amigo com &e/skyblock team invite <jogador>&r; o progresso das missões é dividido com todos da sua ilha.",
+          "As outras ilhas estão a uma visita de distância: este capítulo premia o que só dois ou mais jogadores conseguem fazer."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 20 } ]
+    },
+    {
+      "key": "open_house",
+      "x": 2, "y": -2,
+      "icon": "minecraft:oak_door",
+      "deps": ["together"],
+      "title": { "en": "Open House", "pt": "Casa Aberta" },
+      "description": {
+        "en": [
+          "Islands are closed to visitors until their team opens them. Claiming this quest runs &e/skyblock team allowVisit true&r for your island; &e/skyblock team allowVisit false&r closes it again.",
+          "Visit another open island with &e/skyblock visit <team>&r (once every few minutes)."
+        ],
+        "pt": [
+          "As ilhas ficam fechadas para visitas até o time abri-las. Resgatar esta missão roda &e/skyblock team allowVisit true&r para a sua ilha; &e/skyblock team allowVisit false&r fecha de novo.",
+          "Visite outra ilha aberta com &e/skyblock visit <time>&r (uma vez a cada poucos minutos)."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "command", "command": "/skyblock team allowVisit true", "team": true } ]
+    },
+    {
+      "key": "guest",
+      "x": 4, "y": -2,
+      "icon": "minecraft:leather_boots",
+      "deps": ["open_house"],
+      "title": { "en": "Guest", "pt": "Visita" },
+      "description": {
+        "en": ["Visit another island. Bring a gift, take an idea home."],
+        "pt": ["Visite outra ilha. Leve um presente, traga uma ideia para casa."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_visitor" } ],
+      "rewards": [ { "type": "item", "item": "waystones:warp_scroll", "count": 2 } ]
+    },
+    {
+      "key": "host",
+      "x": 4, "y": 0,
+      "icon": "minecraft:campfire",
+      "deps": ["open_house"],
+      "title": { "en": "Host", "pt": "Anfitrião" },
+      "description": {
+        "en": ["Have someone from another island visit yours. Show them the smeltery."],
+        "pt": ["Receba alguém de outra ilha na sua. Mostre a fundição."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_host" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:cake", "count": 1 } ]
+    },
+    {
+      "key": "warp_stone",
+      "x": 2, "y": 2,
+      "icon": "waystones:warp_stone",
+      "deps": ["together"],
+      "title": { "en": "A Stone That Remembers", "pt": "Uma Pedra que Lembra" },
+      "description": {
+        "en": [
+          "A &dwarp stone&r is the heart of every waystone: storm gold, a witch's emerald and four ender pearls.",
+          "Hold it to travel to any waystone you have touched."
+        ],
+        "pt": [
+          "Uma &dPedra de Teleporte&r é o coração de todo obelisco: ouro da tempestade, a esmeralda de uma bruxa e quatro pérolas do fim.",
+          "Segure-a para viajar até qualquer obelisco que você já tocou."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "waystones:warp_stone" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 4 } ]
+    },
+    {
+      "key": "waystone",
+      "x": 4, "y": 2,
+      "icon": "waystones:waystone",
+      "deps": ["warp_stone"],
+      "title": { "en": "Waystone", "pt": "Obelisco" },
+      "description": {
+        "en": [
+          "Set a waystone on your island and name it. Anyone who touches it can come back from any other waystone in the same dimension.",
+          "&7Waystones do not cross dimensions: the seals of the Nether and the End still hold.&r"
+        ],
+        "pt": [
+          "Coloque um obelisco na sua ilha e dê um nome a ele. Quem tocar nele pode voltar de qualquer outro obelisco na mesma dimensão.",
+          "&7Os obeliscos não atravessam dimensões: os selos do Nether e do End continuam valendo.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "waystones:waystone" } ],
+      "rewards": [ { "type": "item", "item": "waystones:warp_scroll", "count": 3 } ]
+    },
+    {
+      "key": "twin_stones",
+      "x": 6, "y": 0, "shape": "rsquare", "size": 1.25,
+      "icon": "waystones:sharestone",
+      "deps": ["guest", "waystone"],
+      "title": { "en": "Twin Stones", "pt": "Pedras Gêmeas" },
+      "description": {
+        "en": [
+          "Sharestones of the same color link to each other for everyone, no touching needed. Dye a pair, keep one at home and set the other on a friend's island.",
+          "Two islands, one step apart."
+        ],
+        "pt": [
+          "Pedras compartilhadas da mesma cor se ligam umas às outras para todo mundo, sem precisar tocar. Tinja um par, deixe uma em casa e coloque a outra na ilha de um amigo.",
+          "Duas ilhas, a um passo de distância."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "waystones:sharestone", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 }, { "type": "item", "item": "minecraft:emerald", "count": 4 } ]
+    },
+    {
+      "key": "storm_night",
+      "x": 2, "y": 4.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:lightning_rod",
+      "deps": ["together", "act2_smeltery/storm_chaser"],
+      "title": { "en": "Storm Night", "pt": "Noite de Tempestade" },
+      "description": {
+        "en": [
+          "A two-player job: one islander keeps the pig pen under the lightning rod while another stands at the smeltery controller.",
+          "When lightning makes a zombified piglin with both at their posts, the storm night is yours."
+        ],
+        "pt": [
+          "Um trabalho para dois: um da ilha cuida do curral de porcos embaixo do para-raios enquanto outro fica no controlador da fundição.",
+          "Quando um raio criar um piglin zumbificado com os dois nos seus postos, a noite de tempestade é de vocês."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_storm_night" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 }, { "type": "item", "item": "minecraft:golden_carrot", "count": 8 } ]
+    },
+    {
+      "key": "nether_pair",
+      "x": 8, "y": -2,
+      "icon": "minecraft:netherrack",
+      "deps": ["together", "act4_nether/crossing"],
+      "title": { "en": "Into the Fire, Together", "pt": "No Fogo, Juntos" },
+      "description": {
+        "en": ["Stand with an islander in the Nether, within 32 blocks of each other. Nobody crosses alone."],
+        "pt": ["Fique com alguém da sua ilha no Nether, a até 32 blocos um do outro. Ninguém atravessa sozinho."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_together_nether" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:potion{Potion:\"minecraft:long_fire_resistance\"}", "count": 2 } ]
+    },
+    {
+      "key": "dungeon_pair",
+      "x": 8, "y": 0,
+      "icon": "dimdungeons:item_portal_key",
+      "deps": ["together", "act3_slime_brass/dungeon_run"],
+      "title": { "en": "Party of Two", "pt": "Grupo de Dois" },
+      "description": {
+        "en": ["Explore a pocket dungeon with an islander, within 32 blocks of each other. Someone has to hold the torch."],
+        "pt": ["Explore uma masmorra de bolso com alguém da sua ilha, a até 32 blocos um do outro. Alguém precisa segurar a tocha."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_together_dungeon" } ],
+      "rewards": [ { "type": "item", "item": "dimdungeons:item_homeward_pearl", "count": 2 } ]
+    },
+    {
+      "key": "end_pair",
+      "x": 8, "y": 2,
+      "icon": "minecraft:end_stone",
+      "deps": ["together", "act5_blaze/gate"],
+      "title": { "en": "The Far Shore", "pt": "A Margem Distante" },
+      "description": {
+        "en": ["Stand with an islander in the End, within 32 blocks of each other. The dragon is a team fight."],
+        "pt": ["Fique com alguém da sua ilha no End, a até 32 blocos um do outro. O dragão é luta de equipe."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_together_end" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:golden_apple", "count": 2 } ]
+    }
+  ]
+}

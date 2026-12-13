@@ -1,0 +1,42 @@
+> **Summary.** The Co-op hub chapter (P9-L6, order 23, 2026-12-12): quests only two or more players can finish, visits between islands, waystones and sharestones that link them, the storm night and going further together. Covers the stages, the scripts that grant them, the layout bands for other lotes and what was tested. Decision D-059; mods D-055.
+
+# Co-op hub
+
+## Why
+Every island is a team (Skyblock Builder team mirrored into an FTB Teams party by `kubejs/server_scripts/island_teams.js`), and the act chapters already share progress. This chapter rewards what a solo player cannot do: hosting and visiting, linking islands, splitting a job during a storm, and crossing into new dimensions side by side.
+
+## Quests (`tools/quests/coop.jsonc`)
+| Quest | Task | Stage source |
+|---|---|---|
+| Better Together | checkmark, after Act II's Hungry Smeltery | - |
+| Open House | checkmark; the reward runs `/skyblock team allowVisit true` | - |
+| Guest | visit another island with `/skyblock visit <team>` | `coop_visitor` |
+| Host | someone from another island visits yours | `coop_host` |
+| A Stone That Remembers, Waystone | craft a warp stone, then a waystone | - |
+| Twin Stones (signature) | two sharestones: one at home, one on a friend's island | - |
+| Storm Night | a pig turns into a zombified piglin while one islander is within 48 blocks of it and another stands within 5 blocks of a smeltery controller | `coop_storm_night` |
+| Into the Fire, Party of Two, The Far Shore | two islanders within 32 blocks in the Nether, a pocket dungeon, the End | `coop_together_nether`, `_dungeon`, `_end` |
+
+Rewards are time savers (warp scrolls, ender pearls, homeward pearls, fire resistance), never raw power.
+
+## Scripts
+- `kubejs/startup_scripts/coop_events.js`: `SkyblockVisitEvent` (Skyblock Builder fires it before its own checks, so the handler skips own-team visits and closed islands unless the visitor is op, like the command does) and `LivingConversionEvent$Post` (pig to zombified piglin). The conversion handler also adds 1 to `#storm_gold` on the `modpack_l6` scoreboard, which the console test reads.
+- `kubejs/server_scripts/coop_hub.js`: every 100 ticks, pairs players of the same island in the three dimensions above.
+- Each stage add calls FTB Quests' `StageTask.checkStages` so the quest completes at once.
+
+## Travel between islands
+Islands sit 8192 blocks apart (`world.json5`), so walking is not an option. `/skyblock visit` has a 3600-tick cooldown and only reaches islands whose team opened visits. Waystones (D-055) are the lasting link: a waystone you touched on a friend's island brings you back any time, and same-colored sharestones link for everyone. Waystones never cross dimensions, so the Nether and End seals still hold.
+
+## Layout for other lotes
+This file uses x 0 to 8, y -2 to 4.5. Other lotes add co-op quests with a fragment `{ "extends": "coop", ... }` in their own band, with `deps` on `together`:
+| Band (y) | Lote |
+|---|---|
+| 6.5 to 8 | L5 (seasons, kitchen) |
+| 9.5 to 11 | L7 (creatures) |
+| 12.5 to 14 | L8 (dungeons, magic) |
+| 15.5 to 17 | L9 (power) |
+| 18.5 to 20 | L10 (AE2) |
+
+## How it was checked
+- `tools/tests/act2.txt`: the conversion handler counts a lightning-made zombified piglin [console-tested].
+- Not tested in a console: the visit handler and the storm night itself (both need real players), the together checks, the Open House command as a player. They need a two-player client session [unverified in game].

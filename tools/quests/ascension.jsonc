@@ -1,0 +1,238 @@
+// Ascension (P9 lote L10): the post-game after the Finale. The monument, the
+// endless Ascension gate (kubejs/data/modpack/gateways/ascension.json), its
+// tiers as stages, chronicle sharing and the AE2 megaprojects. Stages and
+// commands come from kubejs/server_scripts/act6_postgame.js.
+// Design: docs/knowledge/hub-endgame.md.
+{
+  "key": "ascension",
+  "order": 8,
+  "icon": "gateways:gate_pearl{gateway:\"modpack:ascension\"}",
+  "title": { "en": "Ascension", "pt": "Ascensão" },
+  "subtitle": { "en": "After the story, the climb", "pt": "Depois da história, a escalada" },
+  "quests": [
+    {
+      "key": "monument",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "minecraft:dragon_head",
+      "deps": ["finale/epilogue"],
+      "title": { "en": "The Monument", "pt": "O Monumento" },
+      "description": {
+        "en": [
+          "Where you closed the Last Gate, the island raised a purpur pillar crowned with a dragon's head, and a sign with your island's name and the day you won.",
+          "",
+          "Visit it, decorate around it, and check this off. Every island that wins gets its own."
+        ],
+        "pt": [
+          "Onde vocês fecharam o Último Portal, a ilha ergueu um pilar de púrpura coroado com uma cabeça de dragão, e uma placa com o nome da ilha e o dia da vitória.",
+          "",
+          "Visitem, decorem em volta e marquem isto. Cada ilha que vence ganha o seu."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:purpur_block", "count": 32 } ]
+    },
+    {
+      "key": "key",
+      "x": 2.5, "y": 0,
+      "icon": "gateways:gate_pearl{gateway:\"modpack:ascension\"}",
+      "deps": ["monument"],
+      "title": { "en": "The Key That Comes Back", "pt": "A Chave Que Volta" },
+      "description": {
+        "en": [
+          "The &dAscension&r pearl: dragon's breath on top, two &5void cores&r at the sides, a &8witherite ingot&r in the middle and an &6ignitium ingot&r below.",
+          "The Harbinger's block of witherite gives nine ingots, Ignis gives ignitium, and the ender golems of the citadel give void cores. A good run drops enough to pay for the next one.",
+          "",
+          "Like the Last Gate, it opens only when every online member of your island is crowned and close by."
+        ],
+        "pt": [
+          "A pérola da &dAscensão&r: bafo de dragão em cima, dois &5núcleos do vazio&r dos lados, um &8lingote de witherita&r no meio e um &6lingote de ignitium&r embaixo.",
+          "O bloco de witherita do Arauto dá nove lingotes, o Ignis dá ignitium, e os golens do Fim da cidadela dão núcleos do vazio. Uma boa corrida rende o bastante para pagar a próxima.",
+          "",
+          "Como o Último Portal, ela só abre quando todas as pessoas online da ilha estão coroadas e por perto."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl{gateway:\"modpack:ascension\"}", "match_nbt": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:golden_apple", "count": 4 } ]
+    },
+    {
+      "key": "tier1",
+      "x": 5, "y": 0, "shape": "gear", "size": 1.5,
+      "icon": "cataclysm:ignis_spawn_egg",
+      "deps": ["key"],
+      "title": { "en": "Ascension I", "pt": "Ascensão I" },
+      "subtitle": { "en": "Team goal", "pt": "Meta do time" },
+      "description": {
+        "en": [
+          "The gate never closes on its own: wave after wave, the monsters get tougher. Every fifth wave cleared is one &dtier&r of Ascension for your team.",
+          "",
+          "Wave 5 brings &6Ignis&r back, wave 10 the &cNetherite Monstrosity&r, wave 15 the &5Harbinger&r. Bosses measure the party, like the Last Gate did.",
+          "&7If you fall, the run ends; your best tier stays.&r"
+        ],
+        "pt": [
+          "O portal nunca fecha sozinho: onda após onda, os monstros ficam mais fortes. Cada quinta onda vencida é um &dnível&r de Ascensão para o time.",
+          "",
+          "A onda 5 traz o &6Ignis&r de volta, a onda 10 a &cMonstruosidade de Netherite&r, a onda 15 o &5Arauto&r. Os chefes medem o grupo, como no Último Portal.",
+          "&7Se vocês caírem, a corrida acaba; o melhor nível fica.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "ascended_1" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "tier2",
+      "x": 7.5, "y": 0,
+      "icon": "cataclysm:netherite_monstrosity_spawn_egg",
+      "deps": ["tier1"],
+      "title": { "en": "Ascension II", "pt": "Ascensão II" },
+      "description": {
+        "en": [ "Ten waves in one run, through the Netherite Monstrosity. Its lava does not care about your island: fight it where you can dodge." ],
+        "pt": [ "Dez ondas numa corrida só, passando pela Monstruosidade de Netherite. A lava dela não liga para a ilha: lutem onde dá para desviar." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "ascended_2" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:totem_of_undying", "count": 2 } ]
+    },
+    {
+      "key": "tier3",
+      "x": 10, "y": 0,
+      "icon": "cataclysm:the_harbinger_spawn_egg",
+      "deps": ["tier2"],
+      "title": { "en": "Ascension III", "pt": "Ascensão III" },
+      "description": {
+        "en": [ "Fifteen waves, and the Harbinger again, now with everything before it stacked on top. Few islands get here." ],
+        "pt": [ "Quinze ondas, e o Arauto de novo, agora com tudo o que veio antes empilhado em cima. Poucas ilhas chegam aqui." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "ascended_3" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:enchanted_golden_apple", "count": 1 } ]
+    },
+    {
+      "key": "tier4",
+      "x": 12.5, "y": 0, "shape": "gear", "size": 2,
+      "icon": "minecraft:dragon_egg",
+      "deps": ["tier3"],
+      "title": { "en": "Ascension IV", "pt": "Ascensão IV" },
+      "subtitle": { "en": "The summit", "pt": "O cume" },
+      "description": {
+        "en": [
+          "Twenty waves in one run. The island gives you its rarest trophy: a dragon egg of your own, for the top of the monument.",
+          "",
+          "&7The gate goes on past this. Nobody knows how far.&r"
+        ],
+        "pt": [
+          "Vinte ondas numa corrida só. A ilha entrega o seu troféu mais raro: um ovo de dragão só de vocês, para o topo do monumento.",
+          "",
+          "&7O portal continua depois disso. Ninguém sabe até onde.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "ascended_4" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:dragon_egg", "count": 1 } ]
+    },
+    {
+      "key": "chronicle",
+      "x": 0, "y": 2.5, "optional": true,
+      "icon": "minecraft:written_book",
+      "deps": ["monument"],
+      "title": { "en": "Tell the Others", "pt": "Contem para os Outros" },
+      "description": {
+        "en": [
+          "Type &e/act6 chronicle&r to show your island's chronicle in the chat, or &e/act6 chronicle <player>&r for someone else's.",
+          "Every island on the server lived a different story. Compare the days."
+        ],
+        "pt": [
+          "Digitem &e/act6 chronicle&r para mostrar a crônica da ilha no chat, ou &e/act6 chronicle <jogador>&r para a de outra pessoa.",
+          "Cada ilha do servidor viveu uma história diferente. Comparem os dias."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "leaderboard",
+      "x": 2.5, "y": 2.5, "optional": true,
+      "icon": "minecraft:lectern",
+      "deps": ["tier1"],
+      "title": { "en": "The Board", "pt": "O Placar" },
+      "description": {
+        "en": [
+          "Type &e/act6 ascensions&r to see every island ranked by its best run. A new best is announced to the whole server."
+        ],
+        "pt": [
+          "Digitem &e/act6 ascensions&r para ver todas as ilhas pela melhor corrida. Um novo recorde é anunciado para o servidor inteiro."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "matrix",
+      "x": 5, "y": 2.5, "optional": true,
+      "icon": "expatternprovider:assembler_matrix_crafter",
+      "deps": ["monument", "act6_end/ex_provider"],
+      "title": { "en": "The Assembler Matrix", "pt": "A Matriz de Montagem" },
+      "subtitle": { "en": "Megaproject", "pt": "Megaprojeto" },
+      "description": {
+        "en": [
+          "A multiblock of frames, walls and glass, with crafter, pattern and speed cores inside: hundreds of crafting jobs at once, in one room.",
+          "Build it big enough and the network will never wait for an assembler again."
+        ],
+        "pt": [
+          "Uma estrutura de molduras, paredes e vidro, com núcleos de montagem, de padrões e de velocidade dentro: centenas de fabricações ao mesmo tempo, numa sala só.",
+          "Construam grande o bastante e a rede nunca mais espera por um montador."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "expatternprovider:assembler_matrix_crafter" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "bulk_cell",
+      "x": 7.5, "y": 2.5, "optional": true,
+      "icon": "megacells:bulk_item_cell",
+      "deps": ["monument", "act6_end/mega_cell"],
+      "title": { "en": "Endless Cobblestone", "pt": "Pedregulho Sem Fim" },
+      "subtitle": { "en": "Megaproject", "pt": "Megaprojeto" },
+      "description": {
+        "en": [
+          "A &bbulk cell&r holds one single item with no limit at all. Point the cobblestone generator, the mob farm or the shulker farm at it and stop counting."
+        ],
+        "pt": [
+          "Uma &bcélula a granel&r guarda um único item sem limite nenhum. Apontem o gerador de pedregulho, a fazenda de monstros ou a de shulkers para ela e parem de contar."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "megacells:bulk_item_cell" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "cell_256m",
+      "x": 10, "y": 2.5, "optional": true,
+      "icon": "megacells:item_storage_cell_256m",
+      "deps": ["bulk_cell"],
+      "title": { "en": "256 Million", "pt": "256 Milhões" },
+      "subtitle": { "en": "Megaproject", "pt": "Megaprojeto" },
+      "description": {
+        "en": [ "The largest cell there is. When it is in your drive, the island has stored more than any island before it." ],
+        "pt": [ "A maior célula que existe. Quando ela estiver no drive, a ilha terá guardado mais do que qualquer ilha antes dela." ]
+      },
+      "tasks": [ { "type": "item", "item": "megacells:item_storage_cell_256m" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "shulker_farm",
+      "x": 12.5, "y": 2.5, "optional": true,
+      "icon": "minecraft:shulker_box",
+      "deps": ["monument"],
+      "title": { "en": "A Shell Farm", "pt": "Uma Fazenda de Cascos" },
+      "subtitle": { "en": "Megaproject", "pt": "Megaprojeto" },
+      "description": {
+        "en": [
+          "Shulkers split when another shulker's bullet hits them. Bring two home in boats or minecarts, wall them in, and let them shoot each other.",
+          "Every island that builds one makes the End a little less crowded."
+        ],
+        "pt": [
+          "Shulkers se dividem quando o projétil de outro shulker os acerta. Tragam dois para casa em barcos ou carrinhos, cerquem e deixem que atirem um no outro.",
+          "Cada ilha que monta uma deixa o Fim um pouco menos disputado."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:shulker_shell", "count": 64 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:shulker_box", "count": 2 } ]
+    }
+  ]
+}
