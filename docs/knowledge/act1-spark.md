@@ -1,4 +1,4 @@
-> **Summary.** Act 1 "Spark" as built (2026-12-12): what a new player meets from the spawn hub to the first smeltery. Covers the hub, the island, the kit, the sieve-free resource loop, the quest chapters and the act gate. The design intent is in [progression.md](progression.md) and the rules that keep it honest are in [progression-audit.md](progression-audit.md). Not yet playtested by kitsuneislife [unverified in game].
+> **Summary.** Act 1 "Spark" as built (2026-12-12): what a new player meets from the spawn hub to the first smeltery. Covers the hub, the island, the kit, the sieve-free resource loop, the quest chapters and the act gate. The design intent is in [progression.md](progression.md) and the rules that keep it honest are in [progression-audit.md](progression-audit.md). Reviewed in P11 L17 (2026-12-13, [review](#review-p11-l17)). Not yet playtested by kitsuneislife [unverified in game].
 
 # Act 1 "Spark" (as built)
 
@@ -122,7 +122,28 @@ Enforced by the recipes above, checked by `tools/audit/progression.d/l11.jsonc` 
 ### Tests
 `tools/tests/act1.txt`: 48 junk rolls without tin can or goldfish, `/act1 starfall` drops a star and counts it, the night flag follows a clear night and the day, and `/act1 selftest` (sail, pulleys, star bottling, algae compost, the Experienced recipe). [measured 2026-12-12: 12 new checks, 143 of 143 console tests pass, audit 0/0/0, 0 ERROR/FATAL.] The tooltip and JEI maps were run once on the server with fake events: every item id exists and every line resolves [measured]; how they look needs a client launch.
 
+## Review (P11, L17)
+The P11 review of Act 1 and its hubs (2026-12-13). Findings, the depth check and sources: [research note](research/notes/2026-12-13-p11-l17-act1-review.md). Decisions D-164 to D-170. No new mod (D-170).
+
+### What changed
+- **The act gate is real.** *smeltery* waits on the Tinkers advancement `tconstruct:smeltery/structure` (right-click a formed controller) instead of a checkmark (D-164).
+- **Honest budgets.** *melter* says six of the eight copper ingots are spoken for (four into the controller, two into the drain); *bricks* gives the real count, about 50 seared bricks for the machines before any wall.
+- **First-hour hints.** *stonecutter* teaches the gravel re-place trick for flint (the island has one gravel block); *first_tool* says how to repair; *farm* takes any 16 crops, since wheat crawls in the spring the game starts in, and says bone meal on grass grows fresh grass (D-169); *bed* warns that sleeping skips the stars.
+- **Beet sugar (D-165).** Beetroot cuts into sugar on the cutting board with a knife or the Tinkers dagger (`modpack:seasons/sugar_from_beetroot`); fishing boxes roll apples; the Harvest Supper is now reachable in Act 1. Details in [hub-seasons-kitchen.md](hub-seasons-kitchen.md#review-p11-l17).
+- **Fish bones and the kama (D-166, D-167).** Fish bones join `tconstruct:bones` (bone tool parts); the kama joins `farmersdelight:tools/knives`, so it gathers straw from a patch of grass, and stays out of `forge:tools/knives`, so it is no cutting-board knife.
+- **Star Shower (D-168).** On moon phase 1 a clear night drops three stars on every overworld team, spread over the first half of the night, instead of the coin flip. The morning warns (`modpack.act1.shower.warn`), the dusk calls it (`modpack.act1.shower.start`); `#shower` in `modpack_l11` is 1 while it lasts. New optional quest *shower* (act1 8,-5, after *starfall*, three stars for six bottles and a level). Moon calendar: 0 Slime Moon, 1 Star Shower, 2 Iron Tide, 4 Arcane Convergence.
+- **Purpose lines (D-106).** "Used for" on gravel, flint, smooth stone, beetroot and the kama; fish bones add Tinkers bone parts; gold "Act 3" on sugar cane pointing at beet sugar. Strings in `tools/strings.d/l17.jsonc`.
+
+### Progression chains
+- Aquaculture fish bones → Tinkers bone parts (light handles).
+- Serene Seasons autumn beetroot → FD cutting board (knife or Tinkers dagger) → sugar → Harvest Supper; the Slice & Dice slicer automates it in Act 2.
+- Tinkers kama → FD straw by the patch → canvas and rope → Create sails and pulleys.
+- Moon phase 1 Star Shower → fallen stars → bottles o' enchanting → Tinkers Experienced.
+
+### Tests
+`tools/tests/act1.txt`: `#shower` stays 0 on a phase-0 clear night and turns 1 on the day-1 night (`time set 37000`). `/act1 selftest` adds the smeltery advancement, beet sugar, fish bones in `tconstruct:bones`, and the kama in the FD knife tag but not the forge one. The kama's area straw is [inferred] from the FD loot modifiers (`farmersdelight:straw_harvesters` holds the FD knife tag) and needs a client check.
+
 ## Gate
-- **Act 1 is done when** the team has a working smeltery (controller, drain, fuel tank).
+- **Act 1 is done when** the team has a working smeltery (controller, drain, fuel tank) and has opened it: the *smeltery* quest waits on the Tinkers advancement `tconstruct:smeltery/structure` (D-164).
 - The progression audit shows no skips up to Act 1 [measured 2026-12-12].
 - The P2 gate also needs kitsuneislife's playtest: a fresh world from the hub to the smeltery, ideally with a friend ([roadmap.md](../roadmap.md)).

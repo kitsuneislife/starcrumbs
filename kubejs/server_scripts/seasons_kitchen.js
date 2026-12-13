@@ -18,7 +18,8 @@ ServerEvents.tags('item', event => {
   event.remove('forge:tools/knives', gone)
   event.remove('farmersdelight:tools/knives', gone)
   // P11-L17 (D-167): the Tinkers kama is a sickle. It gathers straw from a
-  // whole patch of grass at once (FD loot modifiers check this tag), but it is
+  // whole patch of grass at once (FD straw loot modifiers match
+  // #farmersdelight:straw_harvesters, which holds this tag), but it is
   // not a cutting-board knife, so it stays out of #forge:tools/knives.
   event.add('farmersdelight:tools/knives', 'tconstruct:kama')
 })

@@ -506,7 +506,7 @@ hash = "ab14b373239f28d626b58842b7bf481c860fdf3da9193b8eb3a17f3bf19e03c8"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_kitchen.js"
-hash = "cef297b5126562461076cc4b4cab34581136ed21b1980d2e48333538692fd6c5"
+hash = "58774fbb54302841c7f68cb566c01e053412a1e259ed81eb7ee0e04657c103c6"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
