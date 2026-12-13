@@ -50,7 +50,11 @@ hash = "5484de8d26457edd48270db5cf9a22a2e70dd774c220af6c6bd8aa435395ffdd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "4f51e84a0f6de98ad6e37b2a412e87d72e2a2a5916d048271eb34c7608a0b9d9"
+hash = "321375e8e758259b5fc36582e16cc95374eabdf607ad71798beff544beb4de4b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeons.snbt"
+hash = "1a1064626c97f42a90d9aa3bcea450ec8d6c0ac9d96852f2139fda3a3721b8d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
@@ -118,11 +122,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "bc8423c592ea2f07f1ec71860a1eb5760f471cb6395bd7696903c85926f455f2"
+hash = "4edc5671465c53e8a6c644c827ca942ada06df3247be951bd00b0adffe22eb20"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "7183ad32e0e486f9a0ddc185ac5efaccf11f99779e0391af936f5b2cc511a716"
+hash = "0585775b9349d399625c67d190fd63ae295e82d45e340c799443a046777faf3d"
 
 [[files]]
 file = "kubejs/config/common.properties"

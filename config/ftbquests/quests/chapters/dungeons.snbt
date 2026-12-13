@@ -1,0 +1,165 @@
+{
+	id: "04077275EF5259DF"
+	filename: "dungeons"
+	group: ""
+	order_index: 24
+	icon: "dimdungeons:item_portal_key"
+	title: "{modpack.chapter.dungeons.title}"
+	subtitle: ["{modpack.chapter.dungeons.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "727DF61F60A8C93C"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "dimdungeons:block_portal_keyhole"
+			title: "{modpack.quest.dungeons.intro.title}"
+			description: ["{modpack.quest.dungeons.intro.desc0}", "{modpack.quest.dungeons.intro.desc1}", "{modpack.quest.dungeons.intro.desc2}", "{modpack.quest.dungeons.intro.desc3}", "{modpack.quest.dungeons.intro.desc4}", "{modpack.quest.dungeons.intro.desc5}"]
+			dependencies: ["7541C0EDC1B12F04"]
+			tasks: [{ id: "2D0CBD4446C83841", type: "checkmark" }]
+			rewards: [{ id: "1ABFA410ED87C3EA", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5F3519649C2FE6BA"
+			x: 2.0d
+			y: -2.0d
+			shape: "circle"
+			icon: "dimdungeons:item_homeward_pearl"
+			title: "{modpack.quest.dungeons.basic_delve.title}"
+			description: ["{modpack.quest.dungeons.basic_delve.desc0}"]
+			dependencies: ["727DF61F60A8C93C", "25FD4C3FB47BAFDB"]
+			can_repeat: true
+			tasks: [{ id: "65E0295DADFABE10", type: "item", item: "dimdungeons:item_homeward_pearl", count: 2L, consume_items: true }]
+			rewards: [{ id: "009CE615A9BE7739", type: "command", command: "/dimdungeons givekey basic {p}", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "3351ABA0CFD46C86"
+			x: 4.0d
+			y: -2.0d
+			shape: "circle"
+			icon: "minecraft:chest"
+			title: "{modpack.quest.dungeons.mimic.title}"
+			description: ["{modpack.quest.dungeons.mimic.desc0}", "{modpack.quest.dungeons.mimic.desc1}"]
+			dependencies: ["727DF61F60A8C93C"]
+			optional: true
+			tasks: [{ id: "088383D44032FC14", type: "kill", entity: "artifacts:mimic", value: 1L }]
+			rewards: [{ id: "362A2ED74BA41A0B", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "0C312BE0068081B5"
+			x: 2.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "dimdungeons:item_secret_bell"
+			title: "{modpack.quest.dungeons.advanced_delve.title}"
+			description: ["{modpack.quest.dungeons.advanced_delve.desc0}", "{modpack.quest.dungeons.advanced_delve.desc1}"]
+			dependencies: ["727DF61F60A8C93C", "6FCDD7CCD758072D"]
+			can_repeat: true
+			tasks: [{ id: "1944326898C832A7", type: "item", item: "dimdungeons:item_secret_bell", count: 1L, consume_items: true }, { id: "3D7D70CF656A9BF1", type: "item", item: "dimdungeons:item_homeward_pearl", count: 2L, consume_items: true }]
+			rewards: [{ id: "1C967691948DD0EE", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "5CF596A6A8194996"
+			x: 4.0d
+			y: 0.0d
+			icon: "apotheosis:salvaging_table"
+			title: "{modpack.quest.dungeons.salvage.title}"
+			description: ["{modpack.quest.dungeons.salvage.desc0}", "{modpack.quest.dungeons.salvage.desc1}"]
+			dependencies: ["0C312BE0068081B5"]
+			tasks: [{ id: "75DD18815AFD6006", type: "item", item: "apotheosis:uncommon_material", count: 1L }]
+			rewards: [{ id: "549F8D29780911A0", type: "item", item: "apotheosis:gem_dust", count: 8 }]
+		}
+		{
+			id: "7F741D39BFC4CC43"
+			x: 6.0d
+			y: 0.0d
+			icon: "apotheosis:simple_reforging_table"
+			title: "{modpack.quest.dungeons.reforge.title}"
+			description: ["{modpack.quest.dungeons.reforge.desc0}", "{modpack.quest.dungeons.reforge.desc1}"]
+			dependencies: ["5CF596A6A8194996"]
+			tasks: [{ id: "11606975EB65E64B", type: "item", item: "apotheosis:simple_reforging_table", count: 1L }]
+			rewards: [{ id: "2CCF6C6ED8E58866", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "6A68837B91EC76C1"
+			x: 2.0d
+			y: 2.0d
+			shape: "hexagon"
+			icon: "cataclysm:ignitium_ingot"
+			title: "{modpack.quest.dungeons.ignis_rekindled.title}"
+			description: ["{modpack.quest.dungeons.ignis_rekindled.desc0}", "{modpack.quest.dungeons.ignis_rekindled.desc1}"]
+			dependencies: ["727DF61F60A8C93C", "5F19AE3F441A8708"]
+			can_repeat: true
+			tasks: [{ id: "46BAED2C8611C2E8", type: "kill", entity: "cataclysm:ignis", value: 1L }]
+			rewards: [{ id: "0D2BD2A7BD1E1052", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "3FD268CB690FBCD1"
+			x: 4.0d
+			y: 2.0d
+			shape: "circle"
+			icon: "cataclysm_spellbooks:ignis_spell_book"
+			title: "{modpack.quest.dungeons.ignis_book.title}"
+			description: ["{modpack.quest.dungeons.ignis_book.desc0}", "{modpack.quest.dungeons.ignis_book.desc1}"]
+			dependencies: ["6A68837B91EC76C1", "7A6DEE345EDDB68B"]
+			optional: true
+			tasks: [{ id: "79241B6876FD7E2F", type: "item", item: "cataclysm_spellbooks:ignis_spell_book", count: 1L }]
+			rewards: [{ id: "048F1D2F963FFC92", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "58E34C24EE9F0BD0"
+			x: 6.0d
+			y: 2.0d
+			shape: "hexagon"
+			icon: "cataclysm:monstrous_horn"
+			title: "{modpack.quest.dungeons.monstrosity_rematch.title}"
+			description: ["{modpack.quest.dungeons.monstrosity_rematch.desc0}"]
+			dependencies: ["727DF61F60A8C93C", "55D0E2A8A0E73530"]
+			can_repeat: true
+			tasks: [{ id: "7E74EA1FABEF2189", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
+			rewards: [{ id: "1D0AD4366D64571B", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "5F451ED912967438"
+			x: 8.0d
+			y: 2.0d
+			shape: "circle"
+			icon: "cataclysm_spellbooks:monstrous_wizard_hat"
+			title: "{modpack.quest.dungeons.monstrous_hat.title}"
+			description: ["{modpack.quest.dungeons.monstrous_hat.desc0}"]
+			dependencies: ["58E34C24EE9F0BD0", "7866490FF9944F72"]
+			optional: true
+			tasks: [{ id: "50C32B2D4EBC5BC0", type: "item", item: "cataclysm_spellbooks:monstrous_wizard_hat", count: 1L }]
+			rewards: [{ id: "1793A899192BA055", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "520BAF1F61753D2A"
+			x: 2.0d
+			y: 4.0d
+			shape: "circle"
+			icon: "minecraft:blaze_powder"
+			title: "{modpack.quest.dungeons.burning_delve.title}"
+			description: ["{modpack.quest.dungeons.burning_delve.desc0}", "{modpack.quest.dungeons.burning_delve.desc1}"]
+			dependencies: ["727DF61F60A8C93C", "3984B1C18246478F"]
+			can_repeat: true
+			tasks: [{ id: "4D1D9B2681F2A8CE", type: "item", item: "dimdungeons:item_secret_bell", count: 1L, consume_items: true }, { id: "7238BC86745C1AFB", type: "item", item: "dimdungeons:item_homeward_pearl", count: 2L, consume_items: true }, { id: "4206634FFA44459D", type: "item", item: "minecraft:blaze_rod", count: 4L, consume_items: true }]
+			rewards: [{ id: "721D52898C08F702", type: "command", command: "/dimdungeons givekey basic {p} 1", elevate_perms: true, team_reward: true }]
+		}
+		{
+			id: "0E528DCE879205AD"
+			x: 2.0d
+			y: 6.0d
+			shape: "hexagon"
+			icon: "cataclysm:gauntlet_of_guard"
+			title: "{modpack.quest.dungeons.guardian.title}"
+			description: ["{modpack.quest.dungeons.guardian.desc0}"]
+			dependencies: ["727DF61F60A8C93C", "43F1B686FE52F89C"]
+			optional: true
+			tasks: [{ id: "6866F28EB4EBB2DA", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
+			rewards: [{ id: "43830A9C1464F597", type: "xp_levels", xp_levels: 5 }]
+		}
+	]
+	quest_links: [ ]
+}

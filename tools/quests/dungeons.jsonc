@@ -1,0 +1,235 @@
+// Dungeons hub (P9 lote L8): the dungeon tiers, the bosses and the delves,
+// one row per act. Optional and parallel to the acts; each row opens with the
+// act quest that hands out its first key. A delve is a repeatable quest that
+// spends what a dungeon gave (homeward pearls, secret bells) or a boss kill
+// for the next key, so the loop runs without the Market.
+// Rows: y -2 basic (act 3), y 0 advanced (act 4), y 2 Nether bosses (act 4),
+// y 4 burning (act 5), y 6 End (act 6). Design: docs/knowledge/hub-dungeons.md.
+{
+  "key": "dungeons",
+  "order": 24,
+  "icon": "dimdungeons:item_portal_key",
+  "title": { "en": "Dungeons", "pt": "Masmorras" },
+  "subtitle": { "en": "Keys, bosses and loot worth the fight", "pt": "Chaves, chefes e saque que vale a luta" },
+  "quests": [
+    {
+      "key": "intro",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "dimdungeons:block_portal_keyhole",
+      "deps": ["act3_slime_brass/dungeon_portal"],
+      "title": { "en": "The Dungeon Ledger", "pt": "O Livro das Masmorras" },
+      "description": {
+        "en": [
+          "Every act opens a harder dungeon, and each tier keeps loot of its own act only:",
+          "&a· Basic&r (act III): slime, brass, gold and enchanted books.",
+          "&5· Advanced&r (act IV): cobalt, quartz, ghast tears, arcane essence, &6affixed gear&r, gems and &dartifacts&r.",
+          "&6· Burning&r (act V): blazes, brutes and wither skeletons.",
+          "Chests are per player: everyone loots their own copy. Some lucky chests are not chests at all.",
+          "&7Delves below trade dungeon spoils for the next key.&r"
+        ],
+        "pt": [
+          "Cada ato abre uma masmorra mais difícil, e cada nível guarda só o saque do próprio ato:",
+          "&a· Básica&r (ato III): slime, latão, ouro e livros encantados.",
+          "&5· Avançada&r (ato IV): cobalto, quartzo, lágrimas de ghast, essência arcana, &6equipamento com afixos&r, gemas e &dartefatos&r.",
+          "&6· Ardente&r (ato V): blazes, brutos e esqueletos wither.",
+          "Os baús são por jogador: cada um saqueia a própria cópia. Alguns baús da sorte nem são baús.",
+          "&7As incursões abaixo trocam o saque das masmorras pela próxima chave.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 20 } ]
+    },
+    {
+      "key": "basic_delve",
+      "x": 2, "y": -2, "shape": "circle", "repeatable": true,
+      "icon": "dimdungeons:item_homeward_pearl",
+      "deps": ["intro", "act3_slime_brass/dungeon_run"],
+      "title": { "en": "Basic Delve", "pt": "Incursão Básica" },
+      "description": {
+        "en": [ "Two homeward pearls from basic chests buy the next basic key for each of you. Repeat as often as you like." ],
+        "pt": [ "Duas pérolas de retorno dos baús básicos compram a próxima chave básica para cada um de vocês. Repita quantas vezes quiser." ]
+      },
+      "tasks": [ { "type": "item", "item": "dimdungeons:item_homeward_pearl", "count": 2, "consume": true } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "mimic",
+      "x": 4, "y": -2, "shape": "circle", "optional": true,
+      "icon": "minecraft:chest",
+      "deps": ["intro"],
+      "title": { "en": "Not a Chest", "pt": "Não É um Baú" },
+      "description": {
+        "en": [
+          "Where a lucky chest should be, a &cmimic&r sometimes waits instead. It bites hard and hops fast.",
+          "Beat one: it always drops an &dartifact&r, a curio for your belt, hands, neck, head or feet."
+        ],
+        "pt": [
+          "Onde deveria haver um baú da sorte, às vezes espera um &cmímico&r. Ele morde forte e pula rápido.",
+          "Vença um: ele sempre deixa um &dartefato&r, um acessório para cinto, mãos, pescoço, cabeça ou pés."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "artifacts:mimic", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "advanced_delve",
+      "x": 2, "y": 0, "shape": "circle", "repeatable": true,
+      "icon": "dimdungeons:item_secret_bell",
+      "deps": ["intro", "act4_nether/advanced_key"],
+      "title": { "en": "Advanced Delve", "pt": "Incursão Avançada" },
+      "description": {
+        "en": [
+          "A secret bell and two homeward pearls buy the next &5advanced key&r for each of you.",
+          "&7Advanced chests hold the act's Nether spoils, affixed gear, gems and artifacts; their lucky chests are the richest.&r"
+        ],
+        "pt": [
+          "Um sino secreto e duas pérolas de retorno compram a próxima &5chave avançada&r para cada um de vocês.",
+          "&7Os baús avançados guardam o saque do Nether do ato, equipamento com afixos, gemas e artefatos; os baús da sorte são os mais ricos.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "dimdungeons:item_secret_bell", "consume": true },
+        { "type": "item", "item": "dimdungeons:item_homeward_pearl", "count": 2, "consume": true }
+      ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "salvage",
+      "x": 4, "y": 0,
+      "icon": "apotheosis:salvaging_table",
+      "deps": ["advanced_delve"],
+      "title": { "en": "Scrap for the Forge", "pt": "Sucata para a Forja" },
+      "description": {
+        "en": [
+          "Affixed iron, gold and diamond gear from advanced chests is not for wearing: Tinkers is your forge.",
+          "Break it down at a &6salvaging table&r into Apotheosis materials. Those reforge the affixes on your &6Tinkers&r tools."
+        ],
+        "pt": [
+          "Equipamento de ferro, ouro e diamante com afixos dos baús avançados não é para vestir: o Tinkers é a sua forja.",
+          "Desmonte-o numa &6mesa de recuperação&r em materiais do Apotheosis. Eles reforjam os afixos das suas ferramentas do &6Tinkers&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:uncommon_material" } ],
+      "rewards": [ { "type": "item", "item": "apotheosis:gem_dust", "count": 8 } ]
+    },
+    {
+      "key": "reforge",
+      "x": 6, "y": 0,
+      "icon": "apotheosis:simple_reforging_table",
+      "deps": ["salvage"],
+      "title": { "en": "Affixes on Tinkers", "pt": "Afixos no Tinkers" },
+      "description": {
+        "en": [
+          "A &6simple reforging table&r rolls new affixes on a Tinkers tool or armor piece, paid in materials and gem dust.",
+          "&7Affixes stay when you add modifiers or swap parts; reforge again to reroll.&r"
+        ],
+        "pt": [
+          "Uma &6mesa de reforja simples&r sorteia novos afixos numa ferramenta ou armadura do Tinkers, paga com materiais e pó de gema.",
+          "&7Os afixos ficam quando você adiciona modificadores ou troca peças; reforje de novo para sortear outra vez.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:simple_reforging_table" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "ignis_rekindled",
+      "x": 2, "y": 2, "shape": "hexagon", "repeatable": true,
+      "icon": "cataclysm:ignitium_ingot",
+      "deps": ["intro", "act4_nether/ignis"],
+      "title": { "en": "Ignis Rekindled", "pt": "Ignis Reaceso" },
+      "description": {
+        "en": [
+          "Burning ashes from ignited revenants, laid on the arena's altar, call Ignis back. Each victory pays an &5advanced key&r for each of you.",
+          "&7He also drops burning knowledge fragments: the way to his spell book.&r"
+        ],
+        "pt": [
+          "Cinzas ardentes dos revenants incendiados, postas no altar da arena, chamam Ignis de volta. Cada vitória paga uma &5chave avançada&r para cada um de vocês.",
+          "&7Ele também deixa fragmentos de conhecimento ardente: o caminho para o grimório dele.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ignis", "value": 1 } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "ignis_book",
+      "x": 4, "y": 2, "shape": "circle", "optional": true,
+      "icon": "cataclysm_spellbooks:ignis_spell_book",
+      "deps": ["ignis_rekindled", "act4_nether/scroll_forge"],
+      "title": { "en": "The Burning Grimoire", "pt": "O Grimório Ardente" },
+      "description": {
+        "en": [
+          "Three burning knowledge fragments, an ignitium ingot and netherrack make an &6ignitium upgrade template&r.",
+          "On a smithing table, with one more ignitium, it turns a blaze spell book into the &6Ignis spell book&r. Later, netherite mage armor (act V) becomes Ignis wizard armor the same way. Mage gear only: blades and wings stay with Tinkers."
+        ],
+        "pt": [
+          "Três fragmentos de conhecimento ardente, um lingote de ignítio e netherrack fazem um &6molde de melhoria de ignítio&r.",
+          "Na mesa de ferraria, com mais um ignítio, ele transforma um grimório de blaze no &6grimório de Ignis&r. Depois, a armadura de mago de netherita (ato V) vira armadura de mago de Ignis do mesmo jeito. Só equipamento de mago: lâminas e asas ficam com o Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "cataclysm_spellbooks:ignis_spell_book" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "monstrosity_rematch",
+      "x": 6, "y": 2, "shape": "hexagon", "repeatable": true,
+      "icon": "cataclysm:monstrous_horn",
+      "deps": ["intro", "act4_nether/monstrosity"],
+      "title": { "en": "Forge Rematch", "pt": "Revanche na Forja" },
+      "description": {
+        "en": [ "The Netherite Monstrosity again. Each victory pays an &5advanced key&r for each of you, and another horn for the shelf." ],
+        "pt": [ "A Monstruosidade de Netherita de novo. Cada vitória paga uma &5chave avançada&r para cada um de vocês, e outro chifre para a estante." ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:netherite_monstrosity", "value": 1 } ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "monstrous_hat",
+      "x": 8, "y": 2, "shape": "circle", "optional": true,
+      "icon": "cataclysm_spellbooks:monstrous_wizard_hat",
+      "deps": ["monstrosity_rematch", "act5_blaze/netherite"],
+      "title": { "en": "A Horned Hat", "pt": "Um Chapéu com Chifre" },
+      "description": {
+        "en": [ "A monstrous horn on a netherite mage helmet (smithing table, netherite template) makes the &4monstrous wizard hat&r." ],
+        "pt": [ "Um chifre monstruoso num elmo de mago de netherita (mesa de ferraria, molde de netherita) faz o &4chapéu de mago monstruoso&r." ]
+      },
+      "tasks": [ { "type": "item", "item": "cataclysm_spellbooks:monstrous_wizard_hat" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "burning_delve",
+      "x": 2, "y": 4, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:blaze_powder",
+      "deps": ["intro", "act5_blaze/deep_key"],
+      "title": { "en": "Burning Delve", "pt": "Incursão Ardente" },
+      "description": {
+        "en": [
+          "A secret bell, two homeward pearls and four blaze rods buy a key to a &6burning dungeon&r for each of you.",
+          "&7Burning dungeons are themed: their mobs are the act's, their chests still the basic ones.&r"
+        ],
+        "pt": [
+          "Um sino secreto, duas pérolas de retorno e quatro varas de blaze compram uma chave de &6masmorra ardente&r para cada um de vocês.",
+          "&7As masmorras ardentes são temáticas: os monstros são do ato, os baús ainda são os básicos.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "dimdungeons:item_secret_bell", "consume": true },
+        { "type": "item", "item": "dimdungeons:item_homeward_pearl", "count": 2, "consume": true },
+        { "type": "item", "item": "minecraft:blaze_rod", "count": 4, "consume": true }
+      ],
+      "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p} 1", "elevate": true, "team": true } ]
+    },
+    {
+      "key": "guardian",
+      "x": 2, "y": 6, "shape": "hexagon", "optional": true,
+      "icon": "cataclysm:gauntlet_of_guard",
+      "deps": ["intro", "act6_end/guardian"],
+      "title": { "en": "The Last Boss Before the Gate", "pt": "O Último Chefe Antes do Portal" },
+      "description": {
+        "en": [ "The Ender Guardian holds the Gauntlet of Guard, which goes into the key to the Last Gate. The dungeons have nothing harder: the finale waits." ],
+        "pt": [ "O Guardião do Ender guarda a Manopla da Guarda, que vai na chave do Último Portal. As masmorras não têm nada mais difícil: o final espera." ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ender_guardian", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    }
+  ]
+}
