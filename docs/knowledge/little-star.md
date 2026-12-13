@@ -182,6 +182,21 @@ All three lotes are merged; the server loads all 45 scripts clean [measured]. No
 - **Rewards** (`rewards.js`): the HUD pennant gets a star at 18 stickers; each member gets a star lamp at 27; the cover turns gold and a constellation of the team's initials appears at 36; the HUD counter shows her sleepy face once all three secrets are found.
 - Open: the `SKY` table in `guide.js` copies `sky_hud.js` `EVENTS`; Ascension tiers past IV have no line.
 
+### Verification pass (2026-12-13)
+Every API the scripts call was checked against the real jars (vanilla mojmap, KubeJS, ftb-xmod-compat, FTB Quests, Skyblock Builder, Brigadier 1.1.8); the list is in [the log](../log/2026-12-13.md#littlestar-verification-pass) [measured]. The five `Commands.literal('littlestar')` registrations merge, because Brigadier's `addChild` merges same-named literals recursively [measured]. What the pass changed:
+- **Pacing.** `core.js` records when each player last heard her; `global.littleStar.quietFor(player)` returns the ms since. The tour steps and the stall hints wait for 2 quiet minutes of *any* line of hers, not only their own. The voice tip moved from her 3rd to her 8th line, so it no longer lands inside the hub greeting.
+- **No double lines.** The album milestones are only `[9]`: at 18 and 27 the pennant and lamp lines speak. The act III journey line no longer repeats the Nether seal line said at the same moment.
+- **Client** (`little_star.js`):
+  - the chat record shows her face glyph (it was empty);
+  - a skip happens only on the sneak press, not while sneak is held;
+  - no line starts while a screen is open or the HUD is hidden;
+  - with lines waiting, an unheld line shortens its hold;
+  - past 8 queued lines the oldest goes straight to chat;
+  - incoming data is wrapped in try/catch.
+- **Robustness.** The quest-completed and inventory triggers in `album.js` are wrapped; `rewards.js` looks up `global.littleStar.album` at call time, so `/reload` order cannot leave it holding a stale album.
+- **Reset scope.** `/littlestar reset` also clears the island's feast and pantry progress. Stage-trigger stickers come back on the next 5 s sweep, with their lines, while the condition still holds; offline members keep their `album_` stages until they log in.
+- Accepted, by design: big moments queue several distinct lines in a row (act III and IV openings, 36 stickers, the third secret, the finale); the client's backlog speedup keeps them short. Journey beats that a member missed while offline are not replayed.
+
 ## 9. Commands and the in-game test
 
 ### Commands
@@ -192,7 +207,7 @@ All three lotes are merged; the server loads all 45 scripts clean [measured]. No
 | `/littlestar award <key>` · `list` · `reset` · `say <key>` | op | Album: award a sticker, list them, reset the island's album, test a line |
 | `/littlestar tour reset` | op | Replays the onboarding for this player |
 | `/littlestar guide reset` | op | Clears the stall hint and first-death state |
-| `/littlestar rewards reset` · `night` | op | Clears the given rewards; plays the 36-sticker constellation now |
+| `/littlestar rewards reset` · `night` | op | Clears the given rewards; queues the 36-sticker constellation, which draws at the next night (now, if it is night) while members stand on the island |
 
 ### Checklist for the first client test (screenshot each)
 1. Fresh world, first join at the hub: the greeting bubble types, her voice plays, and it pauses while a screen is open.
@@ -204,3 +219,6 @@ All three lotes are merged; the server loads all 45 scripts clean [measured]. No
 7. Award 18, 27 and 36 stickers (`award` in a loop or `/littlestar list`): the pennant star, the star lamp in each member's inventory (place it: light, look, the night chime), the gold cover, and `/littlestar rewards night` for the constellation.
 8. Die once by falling: comfort line plus the edge tip after the respawn.
 9. Portuguese client: every line reads in pt_br.
+10. Pacing and the client queue: `/littlestar say` five times quickly. The lines speed up while others wait, one sneak press skips exactly one line, an open inventory holds the next line, and each finished line lands in chat with her face.
+11. Sound: the voice blips, the sticker and reward chimes, and the lamp's night chime are audible and not too loud.
+12. Things only a client shows: the Painter bubble and toast (blit, item render), `withStyle` on the chat record, and the constellation particles over the island.
