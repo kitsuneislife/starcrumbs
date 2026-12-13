@@ -164,12 +164,12 @@ def cover(gold):
     w, h, ax = 33, 40, 16
     if gold:
         foil = ("fff0a0", "ffe070", "ffd23a", "f4bc38", "e09a1c")
-        seal, seal_lo, edge, star_line = "ffe98a", "e8b030", "a8680c", "8a5208"
+        seal, seal_lo, edge, star_line = "ffe98a", "fbd860", "a8680c", "8a5208"
         stars = ("ffffff", "fffbe0", "fff4c0", "ffeaa0", "ffe08a")
         band, band_ink = "fff8dc", "e09a1c"
     else:
         foil = ("ff9fb0", "f27a90", "e8607a", "d9506a", "c4485f")
-        seal, seal_lo, edge, star_line = "ffb8c4", "e07890", "7a2638", "b86a10"
+        seal, seal_lo, edge, star_line = "ffb8c4", "f7a4b4", "7a2638", "b86a10"
         stars = ("ffe98a", "ffe070", "ffd755", "fbcb42", "f4bc38")
         band, band_ink = "fbf1da", "c4485f"
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -179,8 +179,8 @@ def cover(gold):
         for x in range(left, right + 1):
             sealed = y < crimp or y >= h - crimp
             if sealed:
-                # Ridged seal; the outer row is a zigzag cut.
-                if (y == 0 or y == h - 1) and (x - ax) % 2 == 1:
+                # Soft ridged seal with rounded corners, no zigzag.
+                if (y == 0 or y == h - 1) and x in (left, right):
                     continue
                 tone = seal if (x - ax) % 2 == 0 else seal_lo
             else:
@@ -199,11 +199,11 @@ def cover(gold):
         img.putpixel((x, h - crimp), hexc(edge))
     # The big star, centred in the art area (rows 4..28).
     cx, cy = ax + 0.5, 16.6
-    star = album_art.star_shape(40, 10.6, 5.4, cx, cy)
+    star = album_art.star_shape(40, 10.0, 6.4, cx, cy)
     for (x, y) in album_art.grow(star, 1) - star:
         img.putpixel((x, y), hexc(star_line))
     for (x, y) in star:
-        t = min(1.0, max(0.0, (y + 0.5 - (cy - 10.6)) / 18.0))
+        t = min(1.0, max(0.0, (y + 0.5 - (cy - 10.0)) / 17.0))
         img.putpixel((x, y), hexc(stars[min(4, int(t * 5))]))
     for (x, y) in ((ax, 10), (ax - 1, 11), (ax, 11), (ax + 1, 11), (ax, 12)):
         img.putpixel((x, y), hexc("ffffff"))
