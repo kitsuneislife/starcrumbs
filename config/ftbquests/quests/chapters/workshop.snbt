@@ -21,6 +21,29 @@
 			tasks: [{ id: "21531F65D6334A55", type: "checkmark" }]
 			rewards: [{ id: "36291E3022D777BB", type: "xp", xp: 20 }]
 		}
+		{
+			id: "1F0972645232A481"
+			x: 0.0d
+			y: 48.0d
+			icon: "draconicevolution:crafting_core"
+			title: "{modpack.quest.workshop.l16_fusion_line.title}"
+			subtitle: "{modpack.quest.workshop.l16_fusion_line.subtitle}"
+			description: ["{modpack.quest.workshop.l16_fusion_line.desc0}", "", "{modpack.quest.workshop.l16_fusion_line.desc2}", "", "{modpack.quest.workshop.l16_fusion_line.desc4}"]
+			dependencies: ["0A06AEEFA74CFAD8", "16454CD0A492DD8C"]
+			tasks: [{ id: "5F5BCDCE16E321EE", type: "item", item: "draconicevolution:awakened_core", count: 16L }]
+			rewards: [{ id: "5F80F8898A7B5D26", type: "item", item: "draconicevolution:wyvern_core", count: 4 }, { id: "29870E3EE130DB33", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "7E2638E57F507C90"
+			x: 2.5d
+			y: 48.0d
+			icon: "draconicevolution:energy_core"
+			title: "{modpack.quest.workshop.l16_reactor_grid.title}"
+			description: ["{modpack.quest.workshop.l16_reactor_grid.desc0}"]
+			dependencies: ["1F0972645232A481", "2C2653E94CFA71CE"]
+			tasks: [{ id: "560593251EE5AE90", type: "forge_energy", value: 100000000L }]
+			rewards: [{ id: "27226DE56D1D0D2B", type: "item", item: "draconicevolution:large_chaos_frag", count: 2 }, { id: "35D598935E4721E7", type: "xp_levels", xp_levels: 10 }]
+		}
 	]
 	quest_links: [ ]
 }

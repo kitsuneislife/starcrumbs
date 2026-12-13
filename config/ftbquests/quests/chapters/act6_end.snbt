@@ -464,6 +464,159 @@
 			rewards: [{ id: "01E176BFD517172B", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
+			id: "0A00958A74917C09"
+			x: 0.0d
+			y: 18.0d
+			shape: "hexagon"
+			icon: "draconicevolution:dragon_heart"
+			title: "{modpack.quest.act6_end.heart.title}"
+			description: ["{modpack.quest.act6_end.heart.desc0}", "", "{modpack.quest.act6_end.heart.desc2}"]
+			dependencies: ["188D02F5A61C3003"]
+			tasks: [{ id: "5E0690F6CBEDBB8E", type: "item", item: "draconicevolution:dragon_heart", count: 1L }]
+			rewards: [{ id: "55DFCBF90E49EE01", type: "xp", xp: 100 }]
+		}
+		{
+			id: "48D6CDB5A8C09F4A"
+			x: 2.0d
+			y: 18.0d
+			icon: "draconicevolution:wyvern_crafting_injector"
+			title: "{modpack.quest.act6_end.wyvern.title}"
+			description: ["{modpack.quest.act6_end.wyvern.desc0}", "", "{modpack.quest.act6_end.wyvern.desc2}"]
+			dependencies: ["0A00958A74917C09", "0297F537A3D4DD70"]
+			tasks: [{ id: "3398A2FAA63D11E9", type: "item", item: "draconicevolution:wyvern_crafting_injector", count: 1L }]
+			rewards: [{ id: "13BACA1BF98E1F45", type: "xp", xp: 100 }]
+		}
+		{
+			id: "77D86E3E46119203"
+			x: 4.0d
+			y: 18.0d
+			shape: "gear"
+			size: 1.5d
+			icon: "draconicevolution:awakened_draconium_block"
+			title: "{modpack.quest.act6_end.awakening.title}"
+			description: ["{modpack.quest.act6_end.awakening.desc0}", "", "{modpack.quest.act6_end.awakening.desc2}"]
+			dependencies: ["48D6CDB5A8C09F4A", "44EE96DB15786CAA"]
+			tasks: [{ id: "5DBD34427779376D", type: "item", item: "draconicevolution:awakened_draconium_block", count: 1L }]
+			rewards: [{ id: "282A256A58F4EA6C", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "7542080F8830BD8B"
+			x: 6.0d
+			y: 17.0d
+			icon: "tconstruct:cleaver"
+			title: "{modpack.quest.act6_end.awakened_tool.title}"
+			description: ["{modpack.quest.act6_end.awakened_tool.desc0}"]
+			dependencies: ["77D86E3E46119203"]
+			tasks: [{ id: "3F8081347C323672", type: "gamestage", stage: "draconic_tool" }]
+			rewards: [{ id: "5D4B9618FCB2408D", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "16454CD0A492DD8C"
+			x: 6.0d
+			y: 19.0d
+			icon: "draconicevolution:awakened_core"
+			title: "{modpack.quest.act6_end.awakened_core.title}"
+			description: ["{modpack.quest.act6_end.awakened_core.desc0}", "", "{modpack.quest.act6_end.awakened_core.desc2}"]
+			dependencies: ["77D86E3E46119203", "3437A42811D5605F"]
+			tasks: [{ id: "5138C9279F92C8A9", type: "item", item: "draconicevolution:awakened_core", count: 1L }]
+			rewards: [{ id: "5A97FAE7A1A3645A", type: "xp", xp: 200 }]
+		}
+		{
+			id: "7A24A7802A0860EC"
+			x: 0.0d
+			y: 21.0d
+			shape: "gear"
+			size: 1.5d
+			icon: "draconicevolution:chaos_shard"
+			title: "{modpack.quest.act6_end.chaos.title}"
+			description: ["{modpack.quest.act6_end.chaos.desc0}", "", "{modpack.quest.act6_end.chaos.desc2}"]
+			dependencies: ["26CACB38330AB1A2", "3C431F7C913E7083"]
+			tasks: [{ id: "699900B88F1E3E8A", type: "kill", entity: "draconicevolution:draconic_guardian", value: 1L }]
+			rewards: [{ id: "77DD6D517DC72F99", type: "xp_levels", xp_levels: 15 }]
+		}
+		{
+			id: "4CD451EAAD855309"
+			x: 2.0d
+			y: 21.0d
+			icon: "draconicevolution:chaotic_crafting_injector"
+			title: "{modpack.quest.act6_end.chaotic_injector.title}"
+			description: ["{modpack.quest.act6_end.chaotic_injector.desc0}"]
+			dependencies: ["7A24A7802A0860EC", "77D86E3E46119203"]
+			tasks: [{ id: "66BC1265A5E372E1", type: "item", item: "draconicevolution:chaotic_crafting_injector", count: 1L }]
+			rewards: [{ id: "1E999A00DD3C585C", type: "xp", xp: 200 }]
+		}
+		{
+			id: "56F9C7FF4773ACAE"
+			x: 8.0d
+			y: 19.0d
+			icon: "draconicevolution:chaotic_core"
+			title: "{modpack.quest.act6_end.chaotic_core.title}"
+			description: ["{modpack.quest.act6_end.chaotic_core.desc0}"]
+			dependencies: ["16454CD0A492DD8C", "4CD451EAAD855309"]
+			tasks: [{ id: "234B209E0AC196D3", type: "item", item: "draconicevolution:chaotic_core", count: 1L }]
+			rewards: [{ id: "27168DEBC9202D5B", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "59B30387D5744A95"
+			x: 10.0d
+			y: 19.0d
+			icon: "draconicevolution:chaos_shard"
+			title: "{modpack.quest.act6_end.chaotic_tool.title}"
+			description: ["{modpack.quest.act6_end.chaotic_tool.desc0}"]
+			dependencies: ["56F9C7FF4773ACAE", "7542080F8830BD8B"]
+			optional: true
+			tasks: [{ id: "22CD66501B1449D2", type: "gamestage", stage: "draconic_chaotic" }]
+			rewards: [{ id: "70B7C17C2B648BC5", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "3BAF53B721EFF5E0"
+			x: 2.0d
+			y: 23.5d
+			icon: "draconicevolution:reactor_core"
+			title: "{modpack.quest.act6_end.reactor.title}"
+			description: ["{modpack.quest.act6_end.reactor.desc0}", "", "{modpack.quest.act6_end.reactor.desc2}"]
+			dependencies: ["56F9C7FF4773ACAE"]
+			tasks: [{ id: "40023C0939FD2C58", type: "item", item: "draconicevolution:reactor_core", count: 1L }, { id: "4EC83C154DA783FC", type: "item", item: "draconicevolution:reactor_stabilizer", count: 4L }, { id: "7F3477A457D12F32", type: "item", item: "draconicevolution:reactor_injector", count: 1L }]
+			rewards: [{ id: "3886280119361620", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "2C2653E94CFA71CE"
+			x: 4.0d
+			y: 23.5d
+			icon: "draconicevolution:reactor_stabilizer"
+			title: "{modpack.quest.act6_end.reactor_lit.title}"
+			description: ["{modpack.quest.act6_end.reactor_lit.desc0}"]
+			dependencies: ["3BAF53B721EFF5E0"]
+			tasks: [{ id: "0FBD315FDF61285D", type: "gamestage", stage: "reactor_lit" }]
+			rewards: [{ id: "0E55961BD3357026", type: "xp", xp: 300 }]
+		}
+		{
+			id: "19EEE56D9785E697"
+			x: 6.5d
+			y: 23.5d
+			shape: "gear"
+			size: 1.5d
+			icon: "draconicevolution:chaotic_energy_core"
+			title: "{modpack.quest.act6_end.long_burn.title}"
+			subtitle: "{modpack.quest.act6_end.long_burn.subtitle}"
+			description: ["{modpack.quest.act6_end.long_burn.desc0}", "", "{modpack.quest.act6_end.long_burn.desc2}"]
+			dependencies: ["2C2653E94CFA71CE"]
+			tasks: [{ id: "30909C98B000EF74", type: "gamestage", stage: "reactor_stable" }]
+			rewards: [{ id: "37B25CD2C852BAAC", type: "xp_levels", xp_levels: 20 }]
+		}
+		{
+			id: "0835CCDA9F1F3CC3"
+			x: 6.5d
+			y: 25.5d
+			icon: "minecraft:tnt"
+			title: "{modpack.quest.act6_end.meltdown.title}"
+			description: ["{modpack.quest.act6_end.meltdown.desc0}"]
+			dependencies: ["2C2653E94CFA71CE"]
+			optional: true
+			tasks: [{ id: "780DD90BA2539D9A", type: "gamestage", stage: "reactor_meltdown" }]
+			rewards: [{ id: "3A692573375437E8", type: "xp", xp: 50 }]
+		}
+		{
 			id: "0835626128FFEF9C"
 			x: 16.5d
 			y: 6.5d
@@ -473,7 +626,7 @@
 			title: "{modpack.quest.act6_end.last_gate.title}"
 			subtitle: "{modpack.quest.act6_end.last_gate.subtitle}"
 			description: ["{modpack.quest.act6_end.last_gate.desc0}", "", "{modpack.quest.act6_end.last_gate.desc2}"]
-			dependencies: ["3C431F7C913E7083", "3A5D4E5A3CBFE568", "43F1B686FE52F89C", "38CEED5055AB17E3", "3708EE6673453F5B"]
+			dependencies: ["3C431F7C913E7083", "3A5D4E5A3CBFE568", "43F1B686FE52F89C", "38CEED5055AB17E3", "3708EE6673453F5B", "77D86E3E46119203"]
 			tasks: [{ id: "386A4CC21194034E", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:last_gate"} }, count: 1L, match_nbt: true }]
 			rewards: [{ id: "78901B9C19A6171E", type: "xp_levels", xp_levels: 10 }]
 		}

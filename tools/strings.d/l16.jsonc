@@ -1,0 +1,104 @@
+// Lote L16 (P10, Act 6 Draconic): text shown by kubejs/server_scripts/act6_draconic.js,
+// kubejs/client_scripts/act6_draconic.js and the Tinkers data in kubejs/data/modpack/tinkering.
+// Design: docs/knowledge/act6-end.md (Expansion, P10 L16).
+{
+  // Tooltips: how each item is unlocked (Act 6) and what it is for.
+  "modpack.tip.l16.dragon_heart": {
+    "en": "Act 6: floats over the portal each time the dragon dies. Used for: awakening draconium, the chaotic injector.",
+    "pt": "Ato 6: flutua sobre o portal a cada vez que o dragão morre. Usado para: despertar o dracônio, o injetor caótico."
+  },
+  "modpack.tip.l16.awakened": {
+    "en": "Act 6: fuse 4 draconium blocks around a dragon heart on wyvern injectors. Used for: Tinkers tools, reactor fuel, the Last Gate key.",
+    "pt": "Ato 6: funda 4 blocos de dracônio em volta de um coração de dragão em injetores wyvern. Usado para: ferramentas Tinkers, combustível do reator, a chave do Último Portal."
+  },
+  "modpack.tip.l16.wyvern_core": {
+    "en": "Act 6: a shulker shell holds it together. Used for: wyvern injectors, draconic cores, reactor parts.",
+    "pt": "Ato 6: uma concha de shulker o mantém inteiro. Usado para: injetores wyvern, núcleos dracônicos, peças do reator."
+  },
+  "modpack.tip.l16.awakened_core": {
+    "en": "Act 6: fused on an end crystal from 4 wyvern cores. Used for: chaotic cores. Best made by an ME pattern.",
+    "pt": "Ato 6: fundido sobre um cristal do Fim com 4 núcleos wyvern. Usado para: núcleos caóticos. Melhor feito por um padrão ME."
+  },
+  "modpack.tip.l16.chaotic_core": {
+    "en": "Act 6: fused from draconic cores and chaos. Used for: reactor stabilizers, the Chaotic modifier.",
+    "pt": "Ato 6: fundido de núcleos dracônicos e caos. Usado para: estabilizadores do reator, o modificador Caótico."
+  },
+  "modpack.tip.l16.chaos": {
+    "en": "Act 6: the Chaos Guardian guards it on islands every 10,000 blocks in the End; a running reactor turns fuel back into it. Used for: chaotic cores, the reactor, the Chaotic modifier.",
+    "pt": "Ato 6: o Guardião do Caos o guarda em ilhas a cada 10.000 blocos no Fim; um reator ligado devolve o combustível como caos. Usado para: núcleos caóticos, o reator, o modificador Caótico."
+  },
+  "modpack.tip.l16.injector": {
+    "en": "Act 6: higher fusion tiers. Used for: awakened draconium and the draconic cores.",
+    "pt": "Ato 6: níveis maiores de fusão. Usado para: dracônio desperto e os núcleos dracônicos."
+  },
+  "modpack.tip.l16.chaotic_injector": {
+    "en": "Act 6: takes a dragon heart, not the egg. Used for: the reactor core and stabilizers.",
+    "pt": "Ato 6: leva um coração de dragão, não o ovo. Usado para: o núcleo e os estabilizadores do reator."
+  },
+  "modpack.tip.l16.reactor": {
+    "en": "Act 6: the draconic reactor. Keep it hot with two islanders beside it for ten minutes: the Long Burn. A meltdown is contained by the island guard, but the core is lost.",
+    "pt": "Ato 6: o reator dracônico. Mantenham-no quente com dois da ilha ao lado por dez minutos: a Longa Queima. Um derretimento é contido pela guarda da ilha, mas o núcleo se perde."
+  },
+  "modpack.tip.l16.reactor_part": {
+    "en": "Act 6: a part of the draconic reactor's stabilizers and injector.",
+    "pt": "Ato 6: uma peça dos estabilizadores e do injetor do reator dracônico."
+  },
+  "modpack.tip.l16.molten": {
+    "en": "Act 6: melts only over blazing blood. Used for: casting awakened draconium tool parts.",
+    "pt": "Ato 6: só derrete sobre sangue flamejante. Usado para: fundir peças de ferramenta de dracônio desperto."
+  },
+  // The molten fluid (KubeJS names the fluid type, its block and its bucket).
+  "fluid_type.modpack.molten_awakened_draconium": { "en": "Molten Awakened Draconium", "pt": "Dracônio Desperto Derretido" },
+  "block.modpack.molten_awakened_draconium": { "en": "Molten Awakened Draconium", "pt": "Dracônio Desperto Derretido" },
+  "item.modpack.molten_awakened_draconium_bucket": { "en": "Molten Awakened Draconium Bucket", "pt": "Balde de Dracônio Desperto Derretido" },
+  // Tinkers material and modifier.
+  "material.modpack.awakened_draconium": { "en": "Awakened Draconium", "pt": "Dracônio Desperto" },
+  "material.modpack.awakened_draconium.flavor": { "en": "The dragon's heart, beaten into metal", "pt": "O coração do dragão, batido em metal" },
+  "material.modpack.awakened_draconium.encyclopedia": {
+    "en": "Fused from draconium around a dragon heart. Tools keep their speed while hitting (Momentum) and stop enderman teleports (Enderference); armor slips projectiles (Enderdodging).",
+    "pt": "Fundido de dracônio em volta de um coração de dragão. Ferramentas ganham velocidade ao golpear (Momentum) e impedem o teleporte dos endermen (Enderference); armaduras escapam de projéteis (Enderdodging)."
+  },
+  "modifier.modpack.chaotic": { "en": "Chaotic", "pt": "Caótico" },
+  "modifier.modpack.chaotic.flavor": { "en": "A shard of chaos in the handle", "pt": "Um estilhaço de caos no cabo" },
+  "modifier.modpack.chaotic.description": {
+    "en": "Ability: +25% attack damage and +25% mining speed. Takes a chaos shard and a chaotic core.",
+    "pt": "Habilidade: +25% de dano de ataque e +25% de velocidade de mineração. Leva um estilhaço do caos e um núcleo caótico."
+  },
+  // The Long Burn and the meltdown (chat and action bar).
+  "modpack.reactor.lit": {
+    "en": "%s lit a draconic reactor. Keep it hot, with two of you beside it, for ten minutes: the Long Burn.",
+    "pt": "%s acendeu um reator dracônico. Mantenham-no quente, com dois de vocês ao lado, por dez minutos: a Longa Queima."
+  },
+  "modpack.reactor.burn.start": {
+    "en": "The Long Burn begins: hold the reactor at 5,000 °C or more, shield above 10%%, for %s minutes.",
+    "pt": "A Longa Queima começou: segurem o reator a 5.000 °C ou mais, escudo acima de 10%%, por %s minutos."
+  },
+  "modpack.reactor.burn.progress": { "en": "Long Burn: %s of %s minutes", "pt": "Longa Queima: %s de %s minutos" },
+  "modpack.reactor.burn.alone": {
+    "en": "The Long Burn needs two islanders within 48 blocks of the core.",
+    "pt": "A Longa Queima precisa de dois da ilha a até 48 blocos do núcleo."
+  },
+  "modpack.reactor.burn.broken": {
+    "en": "The Long Burn broke: the reactor cooled or its shield fell. Start again.",
+    "pt": "A Longa Queima quebrou: o reator esfriou ou o escudo caiu. Comecem de novo."
+  },
+  "modpack.reactor.burn.done": {
+    "en": "%s held a draconic reactor through the Long Burn (burn %s).",
+    "pt": "%s segurou um reator dracônico pela Longa Queima (queima %s)."
+  },
+  "modpack.reactor.warn.shield": { "en": "Reactor shield at %s%%! Feed the injector.", "pt": "Escudo do reator em %s%%! Alimentem o injetor." },
+  "modpack.reactor.meltdown": {
+    "en": "MELTDOWN. The reactor is past saving. The island guard shuts it down in %s seconds: get clear of the core!",
+    "pt": "DERRETIMENTO. O reator não tem mais salvação. A guarda da ilha o desliga em %s segundos: afastem-se do núcleo!"
+  },
+  "modpack.reactor.meltdown.bar": { "en": "Containment in %s s", "pt": "Contenção em %s s" },
+  "modpack.reactor.contained": {
+    "en": "%s lost a draconic reactor. The island guard held: the core is gone, the island stands.",
+    "pt": "%s perdeu um reator dracônico. A guarda da ilha aguentou: o núcleo se foi, a ilha está de pé."
+  },
+  "modpack.chaos.slain": { "en": "The Chaos Guardian fell to %s.", "pt": "O Guardião do Caos caiu diante de %s." },
+  // Chronicle lines (act6_end.js MILESTONES).
+  "modpack.chronicle.awakened": { "en": "Day %1$s · %2$s awakened draconium.", "pt": "Dia %1$s · %2$s despertou o dracônio." },
+  "modpack.chronicle.chaos": { "en": "Day %1$s · %2$s broke the Chaos Guardian.", "pt": "Dia %1$s · %2$s quebrou o Guardião do Caos." },
+  "modpack.chronicle.reactor": { "en": "Day %1$s · %2$s held a reactor through the Long Burn.", "pt": "Dia %1$s · %2$s segurou um reator pela Longa Queima." }
+}

@@ -1,6 +1,7 @@
 // Act VI "End" (P7): the End as content, the legendary set, the ME network,
 // and the key to the Last Gate. Rows: y 0 the dragon, y 3 the outer islands,
-// y 6.5 the legend, y 10.5 the ME network, y 15 the Ruined Citadel; the gate
+// y 6.5 the legend, y 10.5 the ME network, y 15 the Ruined Citadel, y 18
+// to 25.5 the Draconic tier (P10 L16); the gate
 // on the right. Optional quests are side paths. Design and numbers:
 // docs/knowledge/act6-end.md.
 // Entry: depends on the Act II gate for now; the orchestrator relinks it to the
@@ -779,21 +780,277 @@
       "tasks": [ { "type": "item", "item": "cataclysm:gauntlet_of_guard" } ],
       "rewards": [ { "type": "xp_levels", "value": 10 } ]
     },
+    // The Draconic tier (P10 L16, kubejs/server_scripts/act6_draconic.js):
+    // y 18 awakening, y 21 chaos, y 23.5 the reactor.
+    {
+      "key": "heart",
+      "x": 0, "y": 18, "shape": "hexagon",
+      "icon": "draconicevolution:dragon_heart",
+      "deps": ["dragon"],
+      "title": { "en": "The Dragon's Heart", "pt": "O Coração do Dragão" },
+      "description": {
+        "en": [
+          "Each time the dragon dies, its heart floats above the exit portal, and its body leaves a pile of draconium dust.",
+          "",
+          "The heart is the spark of the Draconic tier: fused with draconium, it &6awakens&r it. Respawn the dragon with four end crystals whenever you need another."
+        ],
+        "pt": [
+          "Toda vez que o dragão morre, o coração dele flutua sobre o portal de saída, e o corpo deixa um monte de pó de dracônio.",
+          "",
+          "O coração é a faísca do nível Dracônico: fundido com dracônio, ele o &6desperta&r. Renasçam o dragão com quatro cristais do Fim sempre que precisarem de outro."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:dragon_heart" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "wyvern",
+      "x": 2, "y": 18,
+      "icon": "draconicevolution:wyvern_crafting_injector",
+      "deps": ["heart", "shulker"],
+      "title": { "en": "Wyvern Fusion", "pt": "Fusão Wyvern" },
+      "description": {
+        "en": [
+          "Awakening needs fusion at the &5wyvern&r tier. A wyvern core takes four draconium ingots, four draconium cores and a shulker shell where other worlds used a nether star.",
+          "",
+          "Upgrade your injectors around the fusion core. Every injector needs Forge Energy: run alternators or an energy core into them."
+        ],
+        "pt": [
+          "Despertar precisa de fusão no nível &5wyvern&r. Um núcleo wyvern leva quatro lingotes de dracônio, quatro núcleos de dracônio e uma concha de shulker onde outros mundos usavam uma estrela do Nether.",
+          "",
+          "Melhorem os injetores em volta do núcleo de fusão. Todo injetor precisa de Forge Energy: liguem alternadores ou um núcleo de energia neles."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:wyvern_crafting_injector" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "awakening",
+      "x": 4, "y": 18, "shape": "gear", "size": 1.5,
+      "icon": "draconicevolution:awakened_draconium_block",
+      "deps": ["wyvern", "ender_slime"],
+      "title": { "en": "The Awakening", "pt": "O Despertar" },
+      "description": {
+        "en": [
+          "Four draconium blocks on the core; around them the dragon's heart, two shulker shells, two ender slime crystals and two draconium cores, on wyvern injectors. 24 million FE later: four blocks of &6awakened draconium&r.",
+          "",
+          "Awakened draconium is a Tinkers material, the reactor's fuel, and one block of the key to the Last Gate."
+        ],
+        "pt": [
+          "Quatro blocos de dracônio no núcleo; em volta, o coração do dragão, duas conchas de shulker, dois cristais de slime do Ender e dois núcleos de dracônio, em injetores wyvern. 24 milhões de FE depois: quatro blocos de &6dracônio desperto&r.",
+          "",
+          "O dracônio desperto é um material do Tinkers, o combustível do reator e um bloco da chave do Último Portal."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:awakened_draconium_block" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "awakened_tool",
+      "x": 6, "y": 17,
+      "icon": "tconstruct:cleaver",
+      "deps": ["awakening"],
+      "title": { "en": "Awakened Steel", "pt": "Aço Desperto" },
+      "description": {
+        "en": [
+          "Awakened draconium melts only over &6blazing blood&r (1,500 °C). Cast it into a tool part and build anything with it: tier 4, faster and tougher than manyullyn, with Momentum and Enderference; as armor it slips projectiles."
+        ],
+        "pt": [
+          "O dracônio desperto só derrete sobre &6sangue flamejante&r (1.500 °C). Fundam uma peça de ferramenta e montem o que quiserem: nível 4, mais rápido e resistente que o manyullyn, com Momentum e Enderference; como armadura, escapa de projéteis."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "draconic_tool" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "awakened_core",
+      "x": 6, "y": 19,
+      "icon": "draconicevolution:awakened_core",
+      "deps": ["awakening", "autocrafting"],
+      "title": { "en": "Draconic Cores", "pt": "Núcleos Dracônicos" },
+      "description": {
+        "en": [
+          "An end crystal on the core, four wyvern cores and four awakened ingots around it. A reactor needs sixteen of these, and each needs four wyvern cores: teach the ME network the patterns and let it count.",
+          "",
+          "&7The Workshop chapter shows a fusion line an ME system can feed.&r"
+        ],
+        "pt": [
+          "Um cristal do Fim no núcleo, quatro núcleos wyvern e quatro lingotes despertos em volta. Um reator precisa de dezesseis destes, e cada um precisa de quatro núcleos wyvern: ensinem os padrões à rede ME e deixem que ela conte.",
+          "",
+          "&7O capítulo Oficina mostra uma linha de fusão que um sistema ME consegue alimentar.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:awakened_core" } ],
+      "rewards": [ { "type": "xp", "value": 200 } ]
+    },
+    {
+      "key": "chaos",
+      "x": 0, "y": 21, "shape": "gear", "size": 1.5,
+      "icon": "draconicevolution:chaos_shard",
+      "deps": ["elytra", "crowned"],
+      "title": { "en": "The Chaos Guardian", "pt": "O Guardião do Caos" },
+      "description": {
+        "en": [
+          "Far out in the End, where both coordinates are multiples of 10,000 (start at 10000, 0), an island of obsidian holds a chaos crystal and the dragon's darker sibling.",
+          "",
+          "Fly there together, break its crystals, and bring it down. It leaves five &5chaos shards&r, once per island."
+        ],
+        "pt": [
+          "Longe no Fim, onde as duas coordenadas são múltiplos de 10.000 (comecem em 10000, 0), uma ilha de obsidiana guarda um cristal do caos e o irmão sombrio do dragão.",
+          "",
+          "Voem juntos até lá, quebrem os cristais dele e derrubem-no. Ele deixa cinco &5estilhaços do caos&r, uma vez por ilha."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "draconicevolution:draconic_guardian", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 15 } ]
+    },
+    {
+      "key": "chaotic_injector",
+      "x": 2, "y": 21,
+      "icon": "draconicevolution:chaotic_crafting_injector",
+      "deps": ["chaos", "awakening"],
+      "title": { "en": "Chaotic Fusion", "pt": "Fusão Caótica" },
+      "description": {
+        "en": [
+          "The last tier of injectors: an awakened injector, four diamonds, four large chaos fragments and a dragon heart (the egg stays on its pedestal)."
+        ],
+        "pt": [
+          "O último nível de injetores: um injetor desperto, quatro diamantes, quatro fragmentos grandes do caos e um coração de dragão (o ovo fica no pedestal)."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:chaotic_crafting_injector" } ],
+      "rewards": [ { "type": "xp", "value": 200 } ]
+    },
+    {
+      "key": "chaotic_core",
+      "x": 8, "y": 19,
+      "icon": "draconicevolution:chaotic_core",
+      "deps": ["awakened_core", "chaotic_injector"],
+      "title": { "en": "A Core of Chaos", "pt": "Um Núcleo de Caos" },
+      "description": {
+        "en": [
+          "Four draconic cores, four awakened ingots and four large chaos fragments around a fifth. Each reactor stabilizer needs one; so does the Chaotic modifier."
+        ],
+        "pt": [
+          "Quatro núcleos dracônicos, quatro lingotes despertos e quatro fragmentos grandes do caos em volta de um quinto. Cada estabilizador do reator precisa de um; o modificador Caótico também."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:chaotic_core" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "chaotic_tool",
+      "x": 10, "y": 19, "optional": true,
+      "icon": "draconicevolution:chaos_shard",
+      "deps": ["chaotic_core", "awakened_tool"],
+      "title": { "en": "Chaotic", "pt": "Caótico" },
+      "description": {
+        "en": [
+          "At the Tinker Station: a chaos shard, two awakened ingots, a chaotic core and a dragon's breath. One ability slot for +25% damage and +25% mining speed."
+        ],
+        "pt": [
+          "Na Estação do Construtor: um estilhaço do caos, dois lingotes despertos, um núcleo caótico e um sopro de dragão. Um espaço de habilidade por +25% de dano e +25% de velocidade de mineração."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "draconic_chaotic" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "reactor",
+      "x": 2, "y": 23.5,
+      "icon": "draconicevolution:reactor_core",
+      "deps": ["chaotic_core"],
+      "title": { "en": "The Draconic Reactor", "pt": "O Reator Dracônico" },
+      "description": {
+        "en": [
+          "A core, four stabilizers around it in a cross, and an injector on the sixth side. Fuel it with awakened draconium; feed the injector power to raise its shield, then draw much more out of the stabilizers.",
+          "",
+          "&cIf the shield falls while it burns, the reactor is lost.&r The island guard contains the blast, but the core and its fuel go with it."
+        ],
+        "pt": [
+          "Um núcleo, quatro estabilizadores em cruz em volta e um injetor no sexto lado. Abasteçam com dracônio desperto; alimentem o injetor para erguer o escudo, depois tirem muito mais energia dos estabilizadores.",
+          "",
+          "&cSe o escudo cair enquanto ele queima, o reator está perdido.&r A guarda da ilha contém a explosão, mas o núcleo e o combustível vão junto."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "draconicevolution:reactor_core" },
+        { "type": "item", "item": "draconicevolution:reactor_stabilizer", "count": 4 },
+        { "type": "item", "item": "draconicevolution:reactor_injector" }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "reactor_lit",
+      "x": 4, "y": 23.5,
+      "icon": "draconicevolution:reactor_stabilizer",
+      "deps": ["reactor"],
+      "title": { "en": "Ignition", "pt": "Ignição" },
+      "description": {
+        "en": [
+          "Charge it, then press Activate. The whole server hears when an island lights a reactor."
+        ],
+        "pt": [
+          "Carreguem e apertem Ativar. O servidor inteiro fica sabendo quando uma ilha acende um reator."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "reactor_lit" } ],
+      "rewards": [ { "type": "xp", "value": 300 } ]
+    },
+    {
+      "key": "long_burn",
+      "x": 6.5, "y": 23.5, "shape": "gear", "size": 1.5,
+      "icon": "draconicevolution:chaotic_energy_core",
+      "deps": ["reactor_lit"],
+      "title": { "en": "The Long Burn", "pt": "A Longa Queima" },
+      "subtitle": { "en": "Team goal · repeatable event", "pt": "Meta do time · evento repetível" },
+      "description": {
+        "en": [
+          "Keep the reactor running at &65,000 °C or more&r with its shield above 10% for &6ten minutes straight&r, with two islanders within 48 blocks of the core (one, if you play alone).",
+          "",
+          "One watches the gauges, one feeds the injector. Each burn is announced to the server and pays two chaos fragments to each of you there."
+        ],
+        "pt": [
+          "Mantenham o reator ligado a &65.000 °C ou mais&r com o escudo acima de 10% por &6dez minutos seguidos&r, com dois da ilha a até 48 blocos do núcleo (um, se jogar sozinho).",
+          "",
+          "Um vigia os medidores, o outro alimenta o injetor. Cada queima é anunciada ao servidor e paga dois fragmentos do caos a cada um de vocês ali."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "reactor_stable" } ],
+      "rewards": [ { "type": "xp_levels", "value": 20 } ]
+    },
+    {
+      "key": "meltdown",
+      "x": 6.5, "y": 25.5, "optional": true,
+      "icon": "minecraft:tnt",
+      "deps": ["reactor_lit"],
+      "title": { "en": "Contained", "pt": "Contido" },
+      "description": {
+        "en": [
+          "Lose a reactor and live: thirty seconds after it passes hope, the island guard pulls the core out of the world. Your island survives; your pride may not."
+        ],
+        "pt": [
+          "Percam um reator e sobrevivam: trinta segundos depois que ele perde a salvação, a guarda da ilha arranca o núcleo do mundo. A ilha sobrevive; o orgulho talvez não."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "reactor_meltdown" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
     {
       "key": "last_gate",
       "x": 16.5, "y": 6.5, "shape": "gear", "size": 2,
       "icon": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}",
-      "deps": ["crowned", "island_runs", "guardian", "void_core", "dragon_head"],
+      "deps": ["crowned", "island_runs", "guardian", "void_core", "dragon_head", "awakening"],
       "title": { "en": "The Key of Six Acts", "pt": "A Chave dos Seis Atos" },
       "subtitle": { "en": "Team goal · ends Act VI", "pt": "Meta do time · fecha o Ato VI" },
       "description": {
         "en": [
-          "One piece of every act: a campfire for the Spark, a gold block for the storm, slimesteel, cobalt and manyullyn for the slime, the Nether and the foundry, around the Gauntlet of Guard, two void cores and the dragon's head.",
+          "One piece of every act: a campfire for the Spark, a gold block for the storm, slimesteel, cobalt and manyullyn for the slime, the Nether and the foundry, around the Gauntlet of Guard, a void core, a block of awakened draconium and the dragon's head.",
           "",
           "Craft the &5Last Gate&r pearl. Then turn to the &6Finale&r chapter."
         ],
         "pt": [
-          "Uma peça de cada ato: uma fogueira pela Faísca, um bloco de ouro pela tempestade, aço-slime, cobalto e manyullyn pelo slime, pelo Nether e pela fundição de liga, em volta da Manopla da Guarda, de dois núcleos do vazio e da cabeça do dragão.",
+          "Uma peça de cada ato: uma fogueira pela Faísca, um bloco de ouro pela tempestade, aço-slime, cobalto e manyullyn pelo slime, pelo Nether e pela fundição de liga, em volta da Manopla da Guarda, de um núcleo do vazio, de um bloco de dracônio desperto e da cabeça do dragão.",
           "",
           "Fabriquem a pérola do &5Último Portal&r. Depois sigam para o capítulo &6Final&r."
         ]
