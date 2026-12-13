@@ -1425,6 +1425,22 @@ file = "kubejs/data/modpack/default_villager_trades/weaponsmith.json"
 hash = "5a6991f89e53915b3cf7b8e68b6fc00045be6f259b28e8e2ea9f36510086093e"
 
 [[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_dry.json"
+hash = "bcfd23f62b209355d3920ee71a08bfe9c050bfecdafbb19ce98dc063633d6d73"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_meadow.json"
+hash = "f51ede7ca5c3566acee7c8257bff3e09ca332a9f7ab681762daf74fe240c5242"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_wet.json"
+hash = "f3ea9d1a5c33877f89a6874fe166297ecfe9f8cfb261b973359b990ed651f2ec"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_woodland.json"
+hash = "4541a6c805be1eec29e797c9218d9c10c8dd8c5aa022e779b5a91ba25dde441c"
+
+[[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/l24_dark_forest_trees.json"
 hash = "fb68656ec2a92ce0d05dd3ff99e46d85116746308455012806844e3623ca8aa2"
 
@@ -1657,6 +1673,22 @@ file = "kubejs/data/modpack/tags/worldgen/biome/open_sky.json"
 hash = "05a0d91e3f2dcd4a39622026b83fda3b82a559a33157c644386ccb5bf18bc126"
 
 [[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/dry.json"
+hash = "370937b0f65247a672e7523c7534570019bba1dcff433af29c0f5bb57ad7d2f1"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/meadow.json"
+hash = "a3ff511515e2171075851a7576723d5fef550dedb566087995533c0614002f41"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/wet.json"
+hash = "0247be6f77f563e6eda7a2b7e67e5f7b7622d0429445ac62a52e67845a607ca3"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/woodland.json"
+hash = "b2f68be6b1f1afae4cac365397b56b952258f589c4a04d2c38050fb91bd8efb7"
+
+[[files]]
 file = "kubejs/data/modpack/tags/worldgen/biome/wilds.json"
 hash = "71069eecb7f58686b281e50a7e5684781c9b57346250c00d233e4b4a9c01e9f4"
 
@@ -1711,6 +1743,22 @@ hash = "ed93867eebb04484443054a0231639f8ae0f1b6e9e1fd86ec4afdbeb6e0d690f"
 [[files]]
 file = "kubejs/data/modpack/worldgen/configured_feature/wilds/pond.json"
 hash = "4acd1bc2134a57a394afee69b2c0fbbb600abda917c44b7236474cde2c22b82a"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_dry.json"
+hash = "f410bf24830b7136783f2cb9af9f420017bd31d350222893f6914f3144968363"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_meadow.json"
+hash = "7d6fc9f0d02332f30523c48c4f1f04470dc4f1978ab03ae97ed2381ba68382af"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_wet.json"
+hash = "7aa94ffe67bed5ffe7549ff77ba7981e5f95a9561a15b42f6e57b26e1ac01309"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_woodland.json"
+hash = "5e619a91b031d2d65aef07a1f5ccf1b6880ab7ade736ab2846af412704179e60"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/configured_feature/wilds/sky_spring.json"
@@ -1791,6 +1839,22 @@ hash = "bb22ba29a6731d2a54562c354441cf014dd8bc149f4a69bf3b7ae9f1e54ad5f7"
 [[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/pond.json"
 hash = "b8c33b59eee0936a359e7f080a0a8f438e554c09840318220e801014e39c2531"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_dry.json"
+hash = "7e33e16ec417d8bbdaac0fe1a3f538bc44d06f387e75ea1a6045f814f1420154"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_meadow.json"
+hash = "e56070000c45feced2ef2f8d80d281245058326dee332bfece114bcfbd2a7a7f"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_wet.json"
+hash = "8a891dd10be9bf646bae0a6b96e50fdeb8ef4438e7a8f77192048dff3b6293e9"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_woodland.json"
+hash = "30620bfee6499da9313a287f60c5b5ec4be3ea8a2851d09e4e989b0cf3746282"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/sky_spring.json"

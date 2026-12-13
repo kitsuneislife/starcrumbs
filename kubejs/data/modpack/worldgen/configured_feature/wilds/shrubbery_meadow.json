@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      { "feature": "serene_shrubbery:lupine_patch", "placement": [] },
+      { "feature": "serene_shrubbery:pink_lupine_patch", "placement": [] },
+      { "feature": "serene_shrubbery:white_lupine_patch", "placement": [] },
+      { "feature": "serene_shrubbery:fireweed_patch", "placement": [] },
+      { "feature": "serene_shrubbery:butterfly_bush", "placement": [] },
+      { "feature": "serene_shrubbery:pink_butterfly_bush", "placement": [] },
+      { "feature": "serene_shrubbery:white_butterfly_bush", "placement": [] },
+      { "feature": "serene_shrubbery:indigo_butterfly_bush", "placement": [] },
+      { "feature": "serene_shrubbery:purple_pansy_patch", "placement": [] },
+      { "feature": "serene_shrubbery:red_pansy_patch", "placement": [] },
+      { "feature": "serene_shrubbery:white_pansy_patch", "placement": [] },
+      { "feature": "serene_shrubbery:yellow_pansy_patch", "placement": [] }
+    ]
+  }
+}

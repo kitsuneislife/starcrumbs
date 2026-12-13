@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      { "feature": "serene_shrubbery:blue_liverwort_patch", "placement": [] },
+      { "feature": "serene_shrubbery:pink_liverwort_patch", "placement": [] },
+      { "feature": "serene_shrubbery:purple_liverwort_patch", "placement": [] },
+      { "feature": "serene_shrubbery:twinflower_patch", "placement": [] },
+      { "feature": "serene_shrubbery:peach_foxglove", "placement": [] },
+      { "feature": "serene_shrubbery:purple_foxglove", "placement": [] },
+      { "feature": "serene_shrubbery:white_foxglove", "placement": [] },
+      { "feature": "serene_shrubbery:white_pansy_patch", "placement": [] },
+      { "feature": "serene_shrubbery:yellow_pansy_patch", "placement": [] },
+      { "feature": "serene_shrubbery:fireweed_patch", "placement": [] }
+    ]
+  }
+}

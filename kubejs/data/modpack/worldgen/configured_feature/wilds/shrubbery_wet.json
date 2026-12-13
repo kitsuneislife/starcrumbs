@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      { "feature": "serene_shrubbery:hydrangea", "placement": [] },
+      { "feature": "serene_shrubbery:red_hydrangea", "placement": [] },
+      { "feature": "serene_shrubbery:white_hydrangea", "placement": [] }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      { "feature": "serene_shrubbery:blanketflower_1_flower", "placement": [] },
+      { "feature": "serene_shrubbery:blanketflower_double", "placement": [] },
+      { "feature": "serene_shrubbery:blanketflower_triple", "placement": [] },
+      { "feature": "serene_shrubbery:blanketflower_quad", "placement": [] },
+      { "feature": "serene_shrubbery:orange_crown_cactus", "placement": [] },
+      { "feature": "serene_shrubbery:pink_crown_cactus", "placement": [] }
+    ]
+  }
+}
