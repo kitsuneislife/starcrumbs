@@ -14,7 +14,7 @@
 // straight to chat. A line that is not a key moment (quiet) skips the bubble
 // and the voice and goes straight to chat.
 // A line that earns a sticker also slides a small card in at the top right,
-// under the emerald and star counter (server_scripts/sky_hud.js).
+// under the coin and star counter (server_scripts/sky_hud.js).
 // The bubble and the card pause while a screen is open or the HUD is hidden.
 // Sounds play in the Voice/Speech category, so that slider is her volume.
 // Sounds: kubejs/assets/modpack/sounds.json, rendered by tools/sound/build.sh.
@@ -44,7 +44,7 @@
   let X = 4, Y = 56, MAX_W = 170, PAD = 5, FACE_W = 22
   let INK = 0x4a2a10, PAPER = 0xfff6e4, EDGE = 0x6b3a0c, NAME_INK = 0xffd23a
   let CHAT_INK = '#ffe9a0'
-  // Sticker card: top right, under the emerald and star counter (y 4..40).
+  // Sticker card: top right, under the coin and star counter (y 4..40).
   let TOAST_W = 134, TOAST_H = 28, TOAST_Y = 44, TOAST_MS = 4000, TOAST_SLIDE_MS = 350
 
   let sounds = {}

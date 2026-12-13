@@ -133,7 +133,7 @@ def bunting_star():
 
 def star_sleepy():
     """Her sleepy face: closed eyes, cheeks, a tiny mouth and a z by her head
-    (HUD font U+E004; the counter texture under the emerald)."""
+    (HUD font U+E004; the counter texture under the coin)."""
     fill = lambda x, y: 0 <= y < 9 and 0 <= x < 9 and sky_art.STAR_FILL[y][x] == "#"
     img = Image.new("RGBA", (11, 11), (0, 0, 0, 0))
     face = {(2, 5): "ff9a8a", (6, 5): "ff9a8a",           # cheeks
