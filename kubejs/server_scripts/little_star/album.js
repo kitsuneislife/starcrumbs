@@ -186,7 +186,7 @@
         })))
       .then(Commands.literal('say').requires(op)
         .then(Commands.argument('key', Arguments.STRING.create(event)).executes(ctx => {
-          global.littleStar.say(ctx.source.getPlayerOrException(), Arguments.STRING.getResult(ctx, 'key'))
+          global.littleStar.say(ctx.source.getPlayerOrException(), Arguments.STRING.getResult(ctx, 'key'), [], { moment: true })
           return 1
         })))
       // Test only: empties the island's album and the trigger state of its

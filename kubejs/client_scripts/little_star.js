@@ -11,7 +11,8 @@
 // sneak shows the whole line at once (holding it, as when bridging, does not).
 // Finished lines are kept in chat with her face. When lines pile up, a finished
 // line steps aside sooner, and past MAX_QUEUE waiting lines the oldest go
-// straight to chat.
+// straight to chat. A line that is not a key moment (quiet) skips the bubble
+// and the voice and goes straight to chat.
 // A line that earns a sticker also slides a small card in at the top right,
 // under the coin and star counter (server_scripts/sky_hud.js).
 // The bubble and the card pause while a screen is open or the HUD is hidden.
@@ -313,6 +314,11 @@
       const args = []
       const list = d.getList('args', 8)
       for (let i = 0; i < list.size(); i++) args.push(String(list.getString(i)))
+      // Not a key moment: straight to chat, no bubble or voice (core.js isMoment).
+      if (d.getBoolean('quiet')) {
+        if (Client.player != null) record(componentOf({ key: String(d.getString('key')), args: args }))
+        return
+      }
       const voice = String(d.getString('voice'))
       queue.push({
         key: String(d.getString('key')), args: args, mood: String(d.getString('mood')), voice: voice == '' ? 'full' : voice,
