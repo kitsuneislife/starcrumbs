@@ -14,7 +14,7 @@ hash = "9c693a64785db62ec782a0170cedc0f59ab6ffbc7b6b74884228614d0447fc33"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "1d41de79d8c2c58f75b31207f6d7577d4e3481a9533d605056ecd675fcaf80b1"
+hash = "4e3d96667a2e88c9798dba0f0bc78af879b1aa8d1cd8f5494cf9e81173548c51"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
