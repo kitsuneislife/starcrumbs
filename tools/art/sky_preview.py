@@ -1,11 +1,11 @@
 """Mock-up renders of the P12 sky and corner HUD, one per moon phase.
 
 Not a game screenshot: it composites the committed textures (kubejs/assets),
-the vanilla font and the emerald item the way sky_hud.js lays them out, so
+the vanilla font and the HUD art the way sky_hud.js lays them out, so
 the art can be judged without launching a client.
   uv run --with pillow tools/art/sky_preview.py <repo_root> <ref_assets_dir>
 <ref_assets_dir> holds vanilla assets extracted from the client jar
-(minecraft/textures/font/ascii.png, minecraft/textures/item/emerald.png).
+(minecraft/textures/font/ascii.png).
 Output: tools/art/out/preview_phase<N>.png (1920x1080, GUI scale 4).
 """
 import json
@@ -146,16 +146,28 @@ def shadow_text(img, text, gx, gy, color):
     draw_text(img, text, gx * S, gy * S, color, S)
 
 
-def hud(img, icon, season, sday, weekday, clock, cash, event):
-    """sky_hud.js layout: icon 32x32 at (4,4), text column at x 40, event line under."""
-    X, Y, TX = 4, 4, 40
-    gui_blit(img, load(A / f"modpack/textures/gui/sky/{icon}.png"), X, Y, 32, 32)
-    shadow_text(img, LANG[f"modpack.hud.season.{season}"] % sday, TX, Y + 3, SEASON_INK[season])
-    shadow_text(img, LANG[f"modpack.hud.weekday.{weekday}"] % clock, TX, Y + 14, "#f4ead8")
-    gui_blit(img, load(REF / "minecraft/textures/item/emerald.png"), TX - 1, Y + 24, 10, 10)
-    shadow_text(img, str(cash), TX + 11, Y + 25, "#7ee08a")
+def text_width(text):
+    return sum(glyph(ch)[1] for ch in text)
+
+
+def tinted(tex, color):
+    k = rgb(color)
+    bands = tex.split()
+    return Image.merge("RGBA", (*[bands[i].point(lambda v, m=k[i]: v * m // 255) for i in range(3)], bands[3]))
+
+
+def hud(img, icon, sky, night, season, sday, weekday, clock, cash, event):
+    """sky_hud.js layout: sky window 40x40 at (4,4), text at x 48, coin top right."""
+    X, Y, TX = 4, 4, 48
+    gui_blit(img, tinted(load(A / "modpack/textures/gui/sky/window_sky.png"), sky), X, Y, 40, 40)
+    gui_blit(img, load(A / f"modpack/textures/gui/sky/{icon}.png"), X + 8, Y + 8, 24, 24)
+    gui_blit(img, load(A / f"modpack/textures/gui/sky/window_{'night' if night else 'day'}.png"), X, Y, 40, 40)
+    shadow_text(img, LANG[f"modpack.hud.season.{season}"] % sday, TX, Y + 6, SEASON_INK[season])
+    shadow_text(img, LANG[f"modpack.hud.weekday.{weekday}"] % clock, TX, Y + 17, "#f4ead8")
     if event:
-        shadow_text(img, event[0], X, Y + 36, event[1])
+        shadow_text(img, event[0], TX, Y + 28, event[1])
+    gui_blit(img, load(A / "modpack/textures/gui/coin.png"), W - 4 - 12, Y, 12, 12)
+    shadow_text(img, str(cash), W - 19 - text_width(str(cash)), Y + 2, "#ffe9a0")
 
 
 def event_line(phase, night, locked=False, clouded=False):
@@ -167,14 +179,20 @@ def event_line(phase, night, locked=False, clouded=False):
     return LANG[f"modpack.sky.status.{status}"] % LANG[f"modpack.sky.moon.{phase}"], EVENT_INK[phase]
 
 
-def render(name, phase, night=True, icon=None, locked=False, clouded=False, season=2, sday=9, weekday=4, clock="21:30", cash=42):
+def render(name, phase, night=True, icon=None, locked=False, clouded=False, season=2, sday=9, weekday=4,
+           clock="21:30", cash=42, sky_color=None):
     img = sky(phase, night, seed=phase + 3)
-    hud(img, icon or (f"moon_{phase}" if night else "sun"), season, sday, weekday, clock, cash,
+    sky_color = sky_color or ("#2a3566" if night else "#7ab8f0")
+    hud(img, icon or (f"moon_{phase}" if night else "sun"), sky_color, night, season, sday, weekday, clock, cash,
         event_line(phase, night, locked, clouded))
     OUT.mkdir(exist_ok=True)
     img.convert("RGB").save(OUT / name)
-    # A 2x crop of the corner, to judge the pixels.
-    img.crop((0, 0, 640, 280)).resize((1280, 560), Image.NEAREST).convert("RGB").save(OUT / name.replace(".png", "_hud.png"))
+    # Both top corners side by side at 2x, to judge the pixels.
+    left, right = img.crop((0, 0, 760, 200)), img.crop((W * S - 280, 0, W * S, 200))
+    both = Image.new("RGBA", (1060, 200), (30, 30, 30, 255))
+    both.paste(left, (0, 0))
+    both.paste(right, (780, 0))
+    both.resize((2120, 400), Image.NEAREST).convert("RGB").save(OUT / name.replace(".png", "_hud.png"))
     print(OUT / name)
 
 
@@ -183,5 +201,6 @@ if __name__ == "__main__":
         render(f"preview_phase{ph}.png", ph, season=ph % 4, sday=3 + ph * 2, weekday=ph % 7)
     render("preview_locked.png", 4, locked=True)
     render("preview_day.png", 0, night=False, season=1, sday=18, clock="15:20", cash=307)
-    render("preview_rain.png", 1, night=False, icon="rain", season=0, sday=5, weekday=2, clock="09:40", cash=12)
-    render("preview_clouded.png", 1, icon="moon_1", clouded=True, season=0, sday=5, weekday=2, clock="22:10", cash=12)
+    render("preview_sunset.png", 0, night=False, season=1, sday=18, clock="17:40", cash=307, sky_color="#d88aa8")
+    render("preview_rain.png", 1, night=False, icon="rain", season=0, sday=5, weekday=2, clock="09:40", cash=12, sky_color="#8a9ab0")
+    render("preview_clouded.png", 1, icon="moon_1", clouded=True, season=0, sday=5, weekday=2, clock="22:10", cash=12, sky_color="#232a40")
