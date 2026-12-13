@@ -34,7 +34,8 @@
     global.littleStar.say(player, `modpack.onboarding.${key}`, args || [], opts || {})
   }
 
-  function now(server) { return server.overworld().getGameTime() }
+  // Level.getGameTime() is not reachable from Rhino at runtime; LevelData is.
+  function now(server) { return server.overworld().getLevelData().getGameTime() }
 
   function tourOf(player) {
     let pd = player.persistentData

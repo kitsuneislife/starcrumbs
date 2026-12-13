@@ -158,7 +158,7 @@
   function createFor(server, player) {
     if (islandOf(server, player) != null) return born(server, player)
     let name = String(player.getName().getString())
-    let arg = data(server).teamExists(name) ? '' : ` "${name}"`
+    let arg = data(server)['teamExists(java.lang.String)'](name) ? '' : ` "${name}"`
     server.runCommandSilent(`execute as ${player.getUuid()} in minecraft:overworld run skyblock create${arg}`)
     if (islandOf(server, player) == null) return false
     return born(server, player)

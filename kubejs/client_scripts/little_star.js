@@ -22,10 +22,8 @@
   let SoundEvent = Java.loadClass('net.minecraft.sounds.SoundEvent')
   let SoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  let Serializer = Java.loadClass('net.minecraft.network.chat.Component$Serializer')
   let Minecraft = Java.loadClass('net.minecraft.client.Minecraft')
   let I18n = Java.loadClass('net.minecraft.client.resources.language.I18n')
-  let TextColor = Java.loadClass('net.minecraft.network.chat.TextColor')
   let FACE = new ResourceLocation('modpack', 'textures/font/star_face.png')
   let STICKER = new ResourceLocation('modpack', 'textures/gui/album/sticker.png')
 
@@ -109,8 +107,8 @@
   // Her line in chat, after her face glyph; plain if the styled copy fails.
   function record(comp) {
     try {
-      let line = Serializer.fromJson(JSON.stringify(['', { text: '\ue002', font: 'modpack:hud', color: '#ffffff' }, { text: ' ' }]))
-      line.append(comp.copy().withStyle(s => s.withColor(TextColor.parseColor(CHAT_INK))))
+      let line = Text.of('').append(Text.of({ text: '\ue002', font: 'modpack:hud', color: '#ffffff' })).append(Text.of(' '))
+      line.append(comp.copy().color(parseInt(CHAT_INK.substring(1), 16)))
       Client.player.tell(line)
     } catch (err) {
       console.error(`little_star: chat record failed: ${err}`)
@@ -211,6 +209,12 @@
     return ((Math.round(alpha * 255) & 0xff) << 24) | rgb
   }
 
+  // GuiGraphics.drawString has String/int, String/float and Component/int
+  // overloads that JS numbers cannot pick between; name the float one.
+  function drawText(g, str, x, y, color) {
+    g['drawString(net.minecraft.client.gui.Font,java.lang.String,float,float,int,boolean)'](Client.font, String(str), x, y, color, false)
+  }
+
   function draw(g) {
     let alpha0 = cur.done && cur.fade > 0 ? 1 - cur.fade / FADE : 1
     if (cur.t0 == 0) cur.t0 = Date.now()
@@ -251,14 +255,14 @@
     for (let i = 0; i < cur.lines.length && left > 0; i++) {
       let l = cur.lines[i]
       let part = l.substring(0, Math.min(l.length, left))
-      g.drawString(Client.font, part, tx, ty + i * lineH, argb(INK, alpha), false)
+      drawText(g, part, tx, ty + i * lineH, argb(INK, alpha))
       left -= l.length + 1
     }
     // Her name on a small tab above the bubble.
     let name = Text.translate('modpack.littlestar.name').getString()
     let nw = Client.font.width(name) + 6
     g.fill(x + w - nw - 6, y - 9, x + w - 6, y + 1, edge)
-    g.drawString(Client.font, name, x + w - nw - 3, y - 7, argb(NAME_INK, alpha), false)
+    drawText(g, name, x + w - nw - 3, y - 7, argb(NAME_INK, alpha))
     pose.popPose()
   }
 
@@ -303,9 +307,9 @@
     pose.popPose()
     g.renderItem(Item.of(toast.icon), x + 8, y + 6)
     let tx = x + 32
-    g.drawString(Client.font, Text.translate('modpack.littlestar.toast').getString(), tx, y + 6, argb(EDGE, 1), false)
+    drawText(g, Text.translate('modpack.littlestar.toast').getString(), tx, y + 6, argb(EDGE, 1))
     let title = Client.font.plainSubstrByWidth(toast.title, w - 32 - 6)
-    g.drawString(Client.font, title, tx, y + 16, argb(INK, 1), false)
+    drawText(g, title, tx, y + 16, argb(INK, 1))
   }
 
   NetworkEvents.dataReceived('modpack_star', event => {

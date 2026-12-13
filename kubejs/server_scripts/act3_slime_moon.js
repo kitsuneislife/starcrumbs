@@ -24,9 +24,11 @@
   let DROPS = [['tconstruct:earth_slime_crystal', 4], ['tconstruct:sky_slime_crystal', 2], ['minecraft:slime_ball', 8]]
   let ticks = 0
 
-  // Full moon: moon phase 0, i.e. day number divisible by 8 (vanilla).
+  // Full moon: moon phase 0, i.e. day number divisible by 8 (vanilla). Day 0
+  // is skipped: a new world's first night stays quiet (sky_hud.js agrees).
   function isSlimeMoon(dayTime) {
-    return Math.floor(dayTime / 24000) % 8 == 0
+    let day = Math.floor(dayTime / 24000)
+    return day > 0 && day % 8 == 0
   }
   function isNight(dayTime) {
     let t = dayTime % 24000
@@ -142,7 +144,7 @@
       results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act3 ${name}`)
     }
     let recipe = id => server.getRecipeManager().byKey(new ResourceLocation(id)).isPresent()
-    check('the Slime Moon is the full moon (day 0 and day 8)', () => isSlimeMoon(13000) && isSlimeMoon(8 * 24000 + 14000))
+    check('the Slime Moon is the full moon (day 8 and 16), never the first night', () => !isSlimeMoon(13000) && isSlimeMoon(8 * 24000 + 14000) && isSlimeMoon(16 * 24000 + 14000))
     check('no Slime Moon on the other seven nights', () => [1, 2, 3, 4, 5, 6, 7].every(d => !isSlimeMoon(d * 24000 + 14000)))
     check('the Slime Moon waits for the night', () => !isNight(6000) && isNight(13000) && !isNight(23500))
     check('track uses the living-rock recipe', () => recipe('modpack:sequenced_assembly/track') && !recipe('create:sequenced_assembly/track'))

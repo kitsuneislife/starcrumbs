@@ -78,7 +78,7 @@
   function progressOf(player) {
     let file = ServerQuestFile.INSTANCE
     if (file == null) return null
-    let data = file.getOrCreateTeamData(player)
+    let data = file['getOrCreateTeamData(net.minecraft.world.entity.Entity)'](player)
     let chapters = {}
     file.getAllChapters().forEach(ch => { chapters[String(ch.getFilename())] = ch })
     for (let i = 0; i < CHAIN.length; i++) {
@@ -111,7 +111,8 @@
     if (String(level.dimension) != 'minecraft:overworld') return null
     // From dawn on, "tonight" is the coming night (sky_hud.js).
     let phase = Math.floor((level.getDayTime() + 1000) / 24000) % 8
-    let ev = SKY[phase]
+    // The first night of a world is quiet (sky_hud.js).
+    let ev = Math.floor((level.getDayTime() + 1000) / 24000) == 0 ? null : SKY[phase]
     if (ev == null) return { key: `${KEY}.sky.quiet`, args: [] }
     if (ev.stage != null && !player.stages.has(ev.stage)) return { key: `${KEY}.sky.mystery`, args: [] }
     if (ev.clear && level.isRaining()) return { key: `${KEY}.sky.clouded`, args: [] }

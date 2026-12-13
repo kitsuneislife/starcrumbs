@@ -135,7 +135,7 @@
       let file = ServerQuestFile.INSTANCE
       let ids = global.littleStarQuestIds || {}
       if (file != null) {
-        let data = file.getOrCreateTeamData(player)
+        let data = file['getOrCreateTeamData(net.minecraft.world.entity.Entity)'](player)
         let want = {}
         GATES.forEach((k, i) => { if (ids[k]) want[String(ids[k]).toUpperCase()] = i })
         let done = [false, false, false, false, false]
