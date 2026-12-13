@@ -43,6 +43,10 @@
     { key: 'dragon', adv: 'minecraft:end/kill_dragon' },
     { key: 'network', adv: 'ae2:main/controller' },
     { key: 'guardian', adv: 'cataclysm:kill_ender_guardian' },
+    // The Draconic tier (act6_draconic.js, P10 L16).
+    { key: 'awakened' },
+    { key: 'chaos' },
+    { key: 'reactor' },
     { key: 'legend' },
     { key: 'victory' },
     { key: 'ascension' }
@@ -427,6 +431,8 @@
     teamName: teamName,
     dayOf: dayOf,
     recordMilestone: recordMilestone,
+    recordFor: recordFor,
+    fireworks: fireworks,
     chronicleOf: chronicleOf,
     giveStage: giveStage,
     title: title
@@ -438,7 +444,7 @@
     // The key of six acts: one block per act around the boss trophies.
     event.custom({
       type: 'gateways:gate_recipe',
-      pattern: ['CGS', 'KEO', 'VHV'],
+      pattern: ['CGS', 'KEO', 'VHA'],
       key: {
         C: { item: 'minecraft:campfire' },
         G: { item: 'minecraft:gold_block' },
@@ -447,7 +453,9 @@
         O: { item: 'tconstruct:manyullyn_block' },
         E: { item: 'cataclysm:gauntlet_of_guard' },
         V: { item: 'cataclysm:void_core' },
-        H: { item: 'minecraft:dragon_head' }
+        H: { item: 'minecraft:dragon_head' },
+        // Act 6 Draconic (P10 L16): the awakened tier replaces one void core.
+        A: { item: 'draconicevolution:awakened_draconium_block' }
       },
       result: { item: 'gateways:gate_pearl' },
       gateway: LAST_GATE

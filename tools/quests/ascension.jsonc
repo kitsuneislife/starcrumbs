@@ -233,6 +233,42 @@
       },
       "tasks": [ { "type": "item", "item": "minecraft:shulker_shell", "count": 64 } ],
       "rewards": [ { "type": "item", "item": "minecraft:shulker_box", "count": 2 } ]
+    },
+    // The Draconic tier after the story (P10 L16): row y 5.
+    {
+      "key": "chaos_tithe",
+      "x": 5, "y": 5, "optional": true,
+      "icon": "draconicevolution:medium_chaos_frag",
+      "deps": ["tier2", "act6_end/chaos"],
+      "title": { "en": "Chaos Tithe", "pt": "Dízimo do Caos" },
+      "description": {
+        "en": [
+          "From wave 10 on, every tenth wave of the Ascension gate also pays four medium chaos fragments: a second source of chaos, for islands that have already broken their nearest guardian."
+        ],
+        "pt": [
+          "A partir da onda 10, cada décima onda do portal da Ascensão também paga quatro fragmentos médios do caos: uma segunda fonte de caos, para ilhas que já quebraram o guardião mais próximo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:medium_chaos_frag", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "heart_of_island",
+      "x": 7.5, "y": 5, "optional": true,
+      "icon": "draconicevolution:reactor_core",
+      "deps": ["monument", "act6_end/long_burn"],
+      "title": { "en": "The Heart of the Island", "pt": "O Coração da Ilha" },
+      "subtitle": { "en": "Megaproject", "pt": "Megaprojeto" },
+      "description": {
+        "en": [
+          "One billion FE into a Task Screen. Alternators would take weeks; a reactor held hot does it in an afternoon, if the team keeps its shield up the whole time."
+        ],
+        "pt": [
+          "Um bilhão de FE numa Tela de Tarefa. Alternadores levariam semanas; um reator mantido quente faz isso numa tarde, se o time mantiver o escudo de pé o tempo todo."
+        ]
+      },
+      "tasks": [ { "type": "forge_energy", "value": 1000000000 } ],
+      "rewards": [ { "type": "item", "item": "draconicevolution:chaos_shard", "count": 1 }, { "type": "xp_levels", "value": 20 } ]
     }
   ]
 }

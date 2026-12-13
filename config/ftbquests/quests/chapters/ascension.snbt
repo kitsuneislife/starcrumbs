@@ -158,6 +158,31 @@
 			tasks: [{ id: "75DB71C34C759B7F", type: "item", item: "minecraft:shulker_shell", count: 64L }]
 			rewards: [{ id: "1CD06176E8AEDB1D", type: "item", item: "minecraft:shulker_box", count: 2 }]
 		}
+		{
+			id: "394D28938284CCF1"
+			x: 5.0d
+			y: 5.0d
+			icon: "draconicevolution:medium_chaos_frag"
+			title: "{modpack.quest.ascension.chaos_tithe.title}"
+			description: ["{modpack.quest.ascension.chaos_tithe.desc0}"]
+			dependencies: ["5676417099B7630F", "7A24A7802A0860EC"]
+			optional: true
+			tasks: [{ id: "1F430AB8C5F419EB", type: "item", item: "draconicevolution:medium_chaos_frag", count: 4L }]
+			rewards: [{ id: "305D8DCF1662A09B", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "477B5634027549FF"
+			x: 7.5d
+			y: 5.0d
+			icon: "draconicevolution:reactor_core"
+			title: "{modpack.quest.ascension.heart_of_island.title}"
+			subtitle: "{modpack.quest.ascension.heart_of_island.subtitle}"
+			description: ["{modpack.quest.ascension.heart_of_island.desc0}"]
+			dependencies: ["6A912DA6C8B2A716", "19EEE56D9785E697"]
+			optional: true
+			tasks: [{ id: "3938EF6239626551", type: "forge_energy", value: 1000000000L }]
+			rewards: [{ id: "5663817A3F70C10E", type: "item", item: "draconicevolution:chaos_shard", count: 1 }, { id: "38AFA7B5392EBA14", type: "xp_levels", xp_levels: 20 }]
+		}
 	]
 	quest_links: [ ]
 }

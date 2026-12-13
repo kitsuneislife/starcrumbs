@@ -1,0 +1,50 @@
+// Workshop quests from P10 lote L16 (band y 47.5 to 49.5): the Act 6 fusion
+// line and the reactor grid. Design: docs/knowledge/act6-end.md (Expansion, L16).
+{
+  "extends": "workshop",
+  "quests": [
+    {
+      "key": "l16_fusion_line",
+      "x": 0, "y": 48,
+      "icon": "draconicevolution:crafting_core",
+      "deps": ["workshop_open", "act6_end/awakened_core"],
+      "title": { "en": "The Fusion Line", "pt": "A Linha de Fusão" },
+      "subtitle": { "en": "Act VI automation", "pt": "Automação do Ato VI" },
+      "description": {
+        "en": [
+          "A reactor eats sixteen draconic cores, and each takes four wyvern cores. Nobody places that by hand twice.",
+          "",
+          "An ME &6pattern provider&r in blocking mode pushes one fusion's items into a chest; a Create &6mechanical arm&r hands one item to each injector and the catalyst to the core; a redstone pulse starts the craft; an import bus takes the result back to the network. Molecular assemblers make the wyvern cores in between.",
+          "",
+          "Ask the network for sixteen draconic cores and walk away."
+        ],
+        "pt": [
+          "Um reator come dezesseis núcleos dracônicos, e cada um leva quatro núcleos wyvern. Ninguém coloca isso à mão duas vezes.",
+          "",
+          "Um &6fornecedor de padrões&r ME em modo bloqueio empurra os itens de uma fusão para um baú; um &6braço mecânico&r do Create entrega um item a cada injetor e o catalisador ao núcleo; um pulso de redstone começa a fusão; um barramento de importação devolve o resultado à rede. Montadores moleculares fazem os núcleos wyvern no meio do caminho.",
+          "",
+          "Peçam dezesseis núcleos dracônicos à rede e vão embora."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:awakened_core", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "draconicevolution:wyvern_core", "count": 4 }, { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "l16_reactor_grid",
+      "x": 2.5, "y": 48,
+      "icon": "draconicevolution:energy_core",
+      "deps": ["l16_fusion_line", "act6_end/reactor_lit"],
+      "title": { "en": "The Reactor Grid", "pt": "A Rede do Reator" },
+      "description": {
+        "en": [
+          "A reactor makes more power than any alternator field. Send 100 million FE from its stabilizers into a Task Screen, and keep feeding the injector first: a reactor that starves its shield is a reactor lost."
+        ],
+        "pt": [
+          "Um reator gera mais energia que qualquer campo de alternadores. Mandem 100 milhões de FE dos estabilizadores para uma Tela de Tarefa, e alimentem o injetor primeiro: um reator que deixa o escudo com fome é um reator perdido."
+        ]
+      },
+      "tasks": [ { "type": "forge_energy", "value": 100000000 } ],
+      "rewards": [ { "type": "item", "item": "draconicevolution:large_chaos_frag", "count": 2 }, { "type": "xp_levels", "value": 10 } ]
+    }
+  ]
+}
