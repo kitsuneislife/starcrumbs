@@ -115,8 +115,8 @@ ServerEvents.recipes(event => {
 })
 
 // ------------------------------------------------------- Breaking the Seal
-// The act gate (D-010). Brass cast over a rune of summer makes the Nether
-// sigil; used on a complete obsidian frame it lights the portal and gives the
+// The act gate (D-010). A rune of summer fitted with slimesteel and brass on
+// a Create belt makes the Nether sigil; used on a complete obsidian frame it lights the portal and gives the
 // "nether" stage to every member of the island, now and at their next login.
 // The seal itself is kubejs/startup_scripts/nether_seal.js.
 const A3_SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
@@ -125,15 +125,49 @@ const A3_SIGIL = 'modpack:nether_sigil'
 // Server flag nether_seal.js reads: a sigil is lighting a frame right now.
 const A3_SIGIL_LIGHTING = 'netherSigilLighting'
 
+// P11 L19 (D-184): the sigil is assembled on a Create belt, so the gate asks
+// for all three pillars at once: a Botania rune, a Tinkers slimesteel ingot
+// pressed in by a deployer, and molten brass poured by a spout.
 ServerEvents.recipes(event => {
+  let part = 'modpack:incomplete_nether_sigil'
   event.custom({
-    type: 'tconstruct:casting_table',
-    cast: { item: 'botania:rune_summer' },
-    cast_consumed: true,
-    fluid: { tag: 'forge:molten_brass', amount: 360 },
-    result: A3_SIGIL,
-    cooling_time: 120
-  }).id('modpack:casting/nether_sigil')
+    type: 'create:sequenced_assembly',
+    ingredient: { item: 'botania:rune_summer' },
+    transitionalItem: { item: part },
+    loops: 1,
+    results: [{ item: A3_SIGIL }],
+    sequence: [
+      {
+        type: 'create:deploying',
+        ingredients: [{ item: part }, { tag: 'forge:ingots/slimesteel' }],
+        results: [{ item: part }]
+      },
+      {
+        type: 'create:filling',
+        ingredients: [{ item: part }, { fluidTag: 'forge:molten_brass', amount: 360 }],
+        results: [{ item: part }]
+      },
+      {
+        type: 'create:pressing',
+        ingredients: [{ item: part }],
+        results: [{ item: part }]
+      }
+    ]
+  }).id('modpack:sequenced_assembly/nether_sigil')
+
+  // Slime flux reaches Create's mixer too (it is an Act 4 machine, heated by
+  // a blaze burner): brass from copper and zinc always takes a splash of slime.
+  event.remove({ id: 'create:mixing/brass_ingot' })
+  event.custom({
+    type: 'create:mixing',
+    heatRequirement: 'heated',
+    ingredients: [
+      { tag: 'forge:ingots/copper' },
+      { tag: 'forge:ingots/zinc' },
+      { fluidTag: 'forge:slime', amount: 25 }
+    ],
+    results: [{ item: 'create:brass_ingot', count: 2 }]
+  }).id('modpack:mixing/brass_with_slime_flux')
 })
 
 // Island id of a player, or null when they have none (the spawn team).

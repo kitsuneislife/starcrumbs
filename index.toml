@@ -46,7 +46,7 @@ hash = "8f4e75fedb88cce7b9a80dfcb494417b4cbbd2d2746171684a04452ba1604e05"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
-hash = "228aa6ea9b46de82d19c7f3e5b51c8dabab6dd2fc1878d09bc064b2aaed1f965"
+hash = "3058f21954438ed85868fa162291cc5e41248105035a5169daa560cd78cae076"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7c3f9452f7e14db77b21be776996f299f2ac4d35e70efc020a1eed651fb75ef6"
+hash = "435cec8d92e26d985740e4b65b5e180c59e560e7f0ed9b0131f9ed6b8619c5e7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d73e1e3ed9add468294af50e61de30734966d3a9d6ec4ffeb7e64b58bc43553f"
+hash = "6aee4bfbb7b983e47367b1703e5fa153fcb51b9c59b0e31bc173cb23f14e4fa7"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -214,7 +214,7 @@ hash = "136283324f11bf01aace964d67cfd98e54651521c384e8a5be7901b071b5200d"
 
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
-hash = "a67b1e8241de77af0665a4e50a89382588de9eec0d44a4a60b4b69db2683c351"
+hash = "829c08153f8248a76915a90c855d602610fa4bb31598ab4abf884f2fdb3b9c0e"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
@@ -414,11 +414,11 @@ hash = "10e9f37f7207bbca8ade3a0cfbbedae974005dddac65446cdf8368c654aecc33"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
-hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
+hash = "f62321463647fe1b91c70ef19be9b2b500811a43454fa2dbda06f889d6fa69d0"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "faa7e7a8aa925330c092e37b8a5d70a94f1305408f6ce69be9fdae2dafc10990"
+hash = "458fd6bcd272766151924a849e08d1f67d86b8875225ce40c814f4ac3f7c9ef5"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
@@ -514,7 +514,7 @@ hash = "53d8db2d6fd88667a23ea1373e48e5a718997e5a5e953fa12da662a19d70fa74"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_items.js"
-hash = "6b3285479ec9115621a5a3a9fb532563c19340075aacb650d7b342f1856f10a1"
+hash = "587a78589b9d9fd5a3dcc19a0dff2c374416ea8449aea79c177775b9cff87e14"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_trades.js"
@@ -550,7 +550,7 @@ hash = "286f0b1e43512f9c094b5562eec45d788155cd671f9b76ba10bc9cd41f543537"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
-hash = "da58c379941764c38328082458590342193b0ccca4663ed899061de2c5332fdc"
+hash = "18b1927ad1f58766346c72ca645bd427e4f4e617716ac699a50c5ffe105ebace"
 
 [[files]]
 file = "mods/ae2.pw.toml"

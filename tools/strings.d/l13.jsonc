@@ -18,15 +18,15 @@
   // Purpose tooltips (kubejs/client_scripts/act3_purpose.js).
   "modpack.tip.act3.track": {
     "en": "Act 3: living-rock slab (pure daisy), then a pig iron nugget and an iron or zinc nugget in a deployer, then a press.",
-    "pt": "Ato 3: laje de rocha viva (margarida pura), depois uma pepita de ferro-gusa e uma de ferro ou zinco no implantador, depois a prensa."
+    "pt": "Ato 3: laje de rocha viva (margarida pura), depois uma pepita de ferro-porco e uma de ferro ou zinco no implantador, depois a prensa."
   },
   "modpack.tip.act3.precision_mechanism": {
     "en": "Act 3: its last deployer step takes a manasteel nugget (Botania mana pool).",
-    "pt": "Ato 3: o último passo no implantador pede uma pepita de aço de mana (piscina de mana do Botania)."
+    "pt": "Ato 3: o último passo no implantador pede uma pepita de aço-mana (poço de mana do Botania)."
   },
   "modpack.tip.act3.runic_altar": {
     "en": "Act 3: wired with a Create electron tube (rose quartz from the mana pool).",
-    "pt": "Ato 3: ligado com um tubo de elétrons do Create (quartzo rosa da piscina de mana)."
+    "pt": "Ato 3: ligado com um tubo de elétron do Create (quartzo rosa do poço de mana)."
   },
   "modpack.tip.act3.pig_iron_nugget": {
     "en": "Used for: train track (one nugget per track).",
@@ -34,7 +34,7 @@
   },
   "modpack.tip.act3.manasteel_nugget": {
     "en": "Used for: precision mechanisms (train controls, factory gauge, mechanical arm).",
-    "pt": "Serve para: mecanismos de precisão (controles de trem, medidor de fábrica, braço mecânico)."
+    "pt": "Serve para: mecanismos de precisão (controles de trem, controlador de estoque, braço mecânico)."
   },
   "modpack.tip.act3.livingrock_slab": {
     "en": "Used for: train track sleepers.",
@@ -42,7 +42,7 @@
   },
   "modpack.tip.act3.electron_tube": {
     "en": "Used for: the runic altar, track signals, brass machines.",
-    "pt": "Serve para: o altar rúnico, sinais de trilho, máquinas de latão."
+    "pt": "Serve para: o altar rúnico, sinais de trem, máquinas de latão."
   },
   "modpack.tip.act3.slime_crystal": {
     "en": "Used for: earthslime and skyslime Tinkers materials, the sky staff",

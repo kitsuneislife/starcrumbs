@@ -644,16 +644,22 @@
       "key": "sigil",
       "x": 18.5, "y": 5, "shape": "rsquare", "size": 1.25,
       "icon": "modpack:nether_sigil",
-      "deps": ["rune_summer", "brass", "slimesteel"],
+      "deps": ["rune_summer", "brass", "slimesteel", "deployer"],
       "title": { "en": "The Nether Sigil", "pt": "O Sigilo do Nether" },
       "description": {
         "en": [
-          "The Nether is sealed: no portal takes without a key. Pour &a360 mB of molten brass&r over a &erune of summer&r on a casting table, and the rune becomes the &6Nether Sigil&r.",
-          "Brass from Create, slime from Tinkers, a rune from Botania: the whole act in one item."
+          "The Nether is sealed: no portal takes without a key, and the key is built on a belt.",
+          "Put a &erune of summer&r on a Create belt. A &adeployer&r presses in a &aslimesteel ingot&r, a &aspout&r pours &a360 mB of molten brass&r over it, and a &apress&r seals it into the &6Nether Sigil&r.",
+          "A rune from Botania, slime from Tinkers, brass and machines from Create: the whole act in one item.",
+          "",
+          "&7Look up the sigil in JEI to see the steps. A fluid pipe from a smeltery drain (with a pump) feeds the spout.&r"
         ],
         "pt": [
-          "O Nether está selado: nenhum portal acende sem uma chave. Despeje &a360 mB de latão derretido&r sobre uma &eruna do verão&r numa mesa de fundição, e a runa vira o &6Sigilo do Nether&r.",
-          "Latão do Create, slime do Tinkers, uma runa do Botania: o ato inteiro num item."
+          "O Nether está selado: nenhum portal acende sem uma chave, e a chave se monta numa esteira.",
+          "Ponha uma &eruna do verão&r numa esteira do Create. Um &aimplantador&r põe um &alingote de aço-de-slime&r, uma &abica&r despeja &a360 mB de latão derretido&r por cima, e uma &aprensa&r fecha tudo no &6Sigilo do Nether&r.",
+          "Uma runa do Botania, slime do Tinkers, latão e máquinas do Create: o ato inteiro num item.",
+          "",
+          "&7Veja os passos do sigilo no JEI. Um cano de fluido saindo de um dreno da fundição (com bomba) alimenta a bica.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "modpack:nether_sigil" } ],

@@ -447,8 +447,8 @@
 			size: 1.25d
 			icon: "modpack:nether_sigil"
 			title: "{modpack.quest.act3_slime_brass.sigil.title}"
-			description: ["{modpack.quest.act3_slime_brass.sigil.desc0}", "{modpack.quest.act3_slime_brass.sigil.desc1}"]
-			dependencies: ["68F781EDF78452DE", "2D1F5F2D79176014", "1EB7D1313447F24F"]
+			description: ["{modpack.quest.act3_slime_brass.sigil.desc0}", "{modpack.quest.act3_slime_brass.sigil.desc1}", "{modpack.quest.act3_slime_brass.sigil.desc2}", "", "{modpack.quest.act3_slime_brass.sigil.desc4}"]
+			dependencies: ["68F781EDF78452DE", "2D1F5F2D79176014", "1EB7D1313447F24F", "0BF1AADBCFA28AE1"]
 			tasks: [{ id: "2065069BA44EB052", type: "item", item: "modpack:nether_sigil", count: 1L }]
 			rewards: [{ id: "628140B41438F892", type: "xp_levels", xp_levels: 5 }]
 		}

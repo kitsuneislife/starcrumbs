@@ -149,6 +149,12 @@
     check('runic altar needs an electron tube', () =>
       recipe('modpack:crafting/runic_altar') && recipe('modpack:crafting/runic_altar_alt') &&
       !recipe('botania:runic_altar') && !recipe('botania:runic_altar_alt'))
+    // P11 L19: the act gate and the slime flux in Create's mixer.
+    check('the Nether sigil is a sequenced assembly, not a cast', () =>
+      recipe('modpack:sequenced_assembly/nether_sigil') && !recipe('modpack:casting/nether_sigil'))
+    check('mixer brass takes slime flux', () =>
+      recipe('modpack:mixing/brass_with_slime_flux') && !recipe('create:mixing/brass_ingot'))
+    check('the sigil lighting flag is clear', () => !server.persistentData.getBoolean(A3_SIGIL_LIGHTING))
     check('sleepers are living-rock slabs', () =>
       Ingredient.of('#create:sleepers').test(Item.of('botania:livingrock_slab')) &&
       !Ingredient.of('#create:sleepers').test(Item.of('minecraft:stone_slab')))
