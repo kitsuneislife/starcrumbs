@@ -13,26 +13,26 @@
 // scripts (KubeJS shares one scope between server scripts).
 // Rhino rejects `const` declared again on a second loop pass, so locals use `let`.
 ;(() => {
-  const FTBTeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
-  const TeamProperties = Java.loadClass('dev.ftb.mods.ftbteams.api.property.TeamProperties')
-  const EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
-  const ListTag = Java.loadClass('net.minecraft.nbt.ListTag')
-  const StringTag = Java.loadClass('net.minecraft.nbt.StringTag')
+  let FTBTeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
+  let TeamProperties = Java.loadClass('dev.ftb.mods.ftbteams.api.property.TeamProperties')
+  let EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
+  let ListTag = Java.loadClass('net.minecraft.nbt.ListTag')
+  let StringTag = Java.loadClass('net.minecraft.nbt.StringTag')
 
-  const LAST_GATE = 'modpack:last_gate'
+  let LAST_GATE = 'modpack:last_gate'
   // The post-game trial (act6_postgame.js); both pearls need the Fellowship.
-  const ASCENSION_GATE = 'modpack:ascension'
-  const CHECK_INTERVAL_TICKS = 100
-  const FELLOWSHIP_RADIUS = 24
-  const ARMOR_TAG = 'tconstruct:modifiable/armor'
-  const MYTHIC = ['apotheosis:mythic', 'apotheosis:ancient']
+  let ASCENSION_GATE = 'modpack:ascension'
+  let CHECK_INTERVAL_TICKS = 100
+  let FELLOWSHIP_RADIUS = 24
+  let ARMOR_TAG = 'tconstruct:modifiable/armor'
+  let MYTHIC = ['apotheosis:mythic', 'apotheosis:ancient']
 
   // Milestones of the chronicle, in story order. `adv` is the advancement that
   // records it, `stage` the act gate stage polled with the legend check (P11
   // L22: the Act IV and Act V gates); the others are recorded by this script.
-  const MILESTONES = [
+  let MILESTONES = [
     { key: 'arrival' },
     { key: 'first_tool', adv: 'tconstruct:tools/tinker_tool' },
     { key: 'smeltery', adv: 'tconstruct:smeltery/structure' },
@@ -125,7 +125,7 @@
   }
 
   function teamOf(player) {
-    return FTBTeamsAPI.api().getManager().getTeamForPlayerID(player.getUUID()).orElse(null)
+    return FTBTeamsAPI.api().getManager().getTeamForPlayerID(player.getUuid()).orElse(null)
   }
 
   function teamName(team) {
@@ -279,7 +279,7 @@
       if (isLegendaryArmor(pieces)) { giveStage(player, 'legend_armor'); crown(server, player, 'armor', pieces[1]); changed = true }
     }
     if (player.stages.has('legend_tool') && player.stages.has('legend_armor') && giveStage(player, 'legend')) {
-      child(act6Data(server), 'legends').putInt(String(player.getUUID()), dayOf(server))
+      child(act6Data(server), 'legends').putInt(String(player.getUuid()), dayOf(server))
       recordFor(player, 'legend')
       title(server, player, { translate: 'modpack.legend.crowned.title', color: 'light_purple', bold: true },
         { translate: 'modpack.legend.crowned.subtitle', color: 'yellow' })
@@ -401,7 +401,7 @@
     let far = []
     let members = team == null ? [player] : team.getOnlineMembers()
     members.forEach(member => {
-      if (!isCrowned(server, member.getUUID())) missing.push(member.getName().getString())
+      if (!isCrowned(server, member.getUuid())) missing.push(member.getName().getString())
       else if (dim(member.level) != dim(player.level) || member.distanceTo(player) > FELLOWSHIP_RADIUS) far.push(member.getName().getString())
     })
     if (missing.length > 0) return Text.translate('modpack.last_gate.uncrowned', missing.join(', '))
@@ -422,7 +422,7 @@
     // Ascension run starts (kubejs/server_scripts/act6_postgame.js).
     try {
       let team = teamOf(event.player)
-      let id = team == null ? String(event.player.getUUID()) : String(team.getId())
+      let id = team == null ? String(event.player.getUuid()) : String(team.getId())
       global.act6Postgame.onGateOpened(event.server, id, gate, event.block.x, event.block.y, event.block.z)
     } catch (err) {
       console.error(`act6: gate position not kept: ${err}`)

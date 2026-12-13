@@ -12,7 +12,7 @@
 //   Botania mana (Act 3)         -> infused breath, so the End shelves of Apotheosis are reachable
 ;(function () {
   // [removed recipe id, new id, result, pattern, key, the linked part]
-  const LINKS = [
+  let LINKS = [
     ['ae2:network/blocks/controller', 'modpack:act6/links/controller', 'ae2:controller',
       ['aba', 'bcb', 'ada'],
       { a: 'ae2:smooth_sky_stone_block', b: 'ae2:fluix_crystal', c: 'ae2:engineering_processor', d: 'draconicevolution:draconium_core' }, 'draconicevolution:draconium_core'],
@@ -35,7 +35,7 @@
   // warden lives here), so the End shelves were out of reach. Botania's
   // alchemy catalyst infuses one bottle per 20,000 mana; the table recipe
   // stays for islands that do reach 40.
-  const INFUSED_BREATH = 'modpack:act6/links/infused_breath'
+  let INFUSED_BREATH = 'modpack:act6/links/infused_breath'
 
   ServerEvents.recipes(event => {
     LINKS.forEach(link => {

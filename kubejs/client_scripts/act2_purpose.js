@@ -9,10 +9,10 @@
 // tooltip lines, modpack.jei.act2.<key> for JEI pages. Several items may share
 // one key. Recipes: kubejs/server_scripts/act2_automation.js and act2_links.js.
 ;(function () {
-  const REINFORCEMENTS = ['tconstruct:iron_reinforcement', 'tconstruct:gold_reinforcement',
+  let REINFORCEMENTS = ['tconstruct:iron_reinforcement', 'tconstruct:gold_reinforcement',
     'tconstruct:obsidian_reinforcement', 'tconstruct:seared_reinforcement']
   // Item -> key of its "Used for: ..." line.
-  const USED_FOR = {
+  let USED_FOR = {
     'tconstruct:emerald_reinforcement': 'emerald_reinforcement',
     'tconstruct:pattern': 'pattern',
     'create:spout': 'spout',
@@ -30,7 +30,7 @@
   }
   REINFORCEMENTS.forEach(item => { USED_FOR[item] = 'reinforcement' })
   // Item -> key of its gray "how it is made now" line.
-  const HOW = {
+  let HOW = {
     'tconstruct:emerald_reinforcement': 'emerald_reinforcement.how',
     'create:spout': 'spout.how',
     'create:mechanical_drill': 'machine_bits',
@@ -43,7 +43,7 @@
   }
   REINFORCEMENTS.forEach(item => { HOW[item] = 'reinforcement.how' })
   // JEI page key -> items it is shown on.
-  const INFO = {
+  let INFO = {
     mob_metal: ['minecraft:iron_ingot', 'minecraft:copper_ingot', 'minecraft:gold_ingot', 'minecraft:emerald',
       'tconstruct:smeltery_controller'],
     storm_gold: ['minecraft:lightning_rod', 'minecraft:gold_ingot', 'minecraft:pig_spawn_egg'],

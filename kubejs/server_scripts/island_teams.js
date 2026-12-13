@@ -6,25 +6,25 @@
 // the party that mirrors their island, or back to their personal team when
 // they have no island. Changes made while a player was offline apply on login.
 
-const SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const FTBTeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
-const TeamProperties = Java.loadClass('dev.ftb.mods.ftbteams.api.property.TeamProperties')
-const GameProfile = Java.loadClass('com.mojang.authlib.GameProfile')
-const UUID = Java.loadClass('java.util.UUID')
+let SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let FTBTeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
+let TeamProperties = Java.loadClass('dev.ftb.mods.ftbteams.api.property.TeamProperties')
+let GameProfile = Java.loadClass('com.mojang.authlib.GameProfile')
+let UUID = Java.loadClass('java.util.UUID')
 
-const SYNC_INTERVAL_TICKS = 40
+let SYNC_INTERVAL_TICKS = 40
 let tickCounter = 0
 
 // island team id -> FTB party id, saved with the world.
 function partyMap(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('islandParties')) data.put('islandParties', {})
   return data.getCompound('islandParties')
 }
 
 function findParty(manager, map, islandId) {
   if (!map.contains(islandId)) return null
-  const team = manager.getTeamByID(UUID.fromString(map.getString(islandId))).orElse(null)
+  let team = manager.getTeamByID(UUID.fromString(map.getString(islandId))).orElse(null)
   return team != null && team.isPartyTeam() ? team : null
 }
 
@@ -38,18 +38,18 @@ function leaveParty(server, party, playerId) {
 }
 
 function syncPlayer(server, player) {
-  const manager = FTBTeamsAPI.api().getManager()
-  const map = partyMap(server)
-  const playerId = player.getUUID()
+  let manager = FTBTeamsAPI.api().getManager()
+  let map = partyMap(server)
+  let playerId = player.getUuid()
 
-  const island = SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(playerId)
-  const hasIsland = island != null && !island.isSpawn()
-  const islandId = hasIsland ? island.getId().toString() : null
-  const wanted = hasIsland ? findParty(manager, map, islandId) : null
+  let island = SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(playerId)
+  let hasIsland = island != null && !island.isSpawn()
+  let islandId = hasIsland ? island.getId().toString() : null
+  let wanted = hasIsland ? findParty(manager, map, islandId) : null
 
-  const current = manager.getTeamForPlayerID(playerId).orElse(null)
+  let current = manager.getTeamForPlayerID(playerId).orElse(null)
   if (current == null) return
-  const inParty = current.isPartyTeam()
+  let inParty = current.isPartyTeam()
 
   if (inParty && wanted != null && current.getId().equals(wanted.getId())) {
     if (current.getProperty(TeamProperties.DISPLAY_NAME) != island.getName()) {

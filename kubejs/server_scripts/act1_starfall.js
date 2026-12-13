@@ -22,19 +22,19 @@
 // modpack_l11 is 1 while a shower night is on; state.warned holds the last
 // warned day + 1.
 ;(function () {
-  const SFTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
-  const SFHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
-  const CHECK_TICKS = 100
-  const CHANCE = 0.5
-  const NIGHT_FROM = 13000
-  const NIGHT_TO = 22000
-  const STAR_TAG = 'modpack_fallen_star'
-  const SHOWER_PHASE = 1
-  const SHOWER_STARS = 3
+  let SFTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
+  let SFHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
+  let CHECK_TICKS = 100
+  let CHANCE = 0.5
+  let NIGHT_FROM = 13000
+  let NIGHT_TO = 22000
+  let STAR_TAG = 'modpack_fallen_star'
+  let SHOWER_PHASE = 1
+  let SHOWER_STARS = 3
   let ticks = 0
 
   function data(server) {
-    const root = server.persistentData
+    let root = server.persistentData
     if (!root.contains('starfall')) root.put('starfall', {})
     return root.getCompound('starfall')
   }
@@ -45,7 +45,7 @@
   }
 
   function isStarNight(level) {
-    const time = level.getDayTime() % 24000
+    let time = level.getDayTime() % 24000
     return time >= NIGHT_FROM && time <= NIGHT_TO && !level.isRaining()
   }
 
@@ -54,21 +54,21 @@
   }
 
   function overworldPlayers(server) {
-    const found = []
+    let found = []
     server.getPlayerList().getPlayers().forEach(p => { if (String(p.level.dimension) == 'minecraft:overworld') found.push(p) })
     return found
   }
 
   function teamId(player) {
-    const team = SFTeams.api().getManager().getTeamForPlayerID(player.getUUID()).orElse(null)
-    return team == null ? player.getUUID().toString() : team.getId().toString()
+    let team = SFTeams.api().getManager().getTeamForPlayerID(player.getUuid()).orElse(null)
+    return team == null ? player.getUuid().toString() : team.getId().toString()
   }
 
   // Trail, flash, sound and the star itself; x y z are block coordinates.
   function starfallAt(server, x, y, z) {
-    const run = cmd => server.runCommandSilent(`execute in minecraft:overworld run ${cmd}`)
-    const cx = x + 0.5
-    const cz = z + 0.5
+    let run = cmd => server.runCommandSilent(`execute in minecraft:overworld run ${cmd}`)
+    let cx = x + 0.5
+    let cz = z + 0.5
     for (let i = 0; i < 10; i++) {
       server.scheduleInTicks(i * 2, () => run(`particle minecraft:end_rod ${cx} ${y + 40 - i * 4} ${cz} 0.15 0.15 0.15 0.01 8 force`))
     }
@@ -78,7 +78,7 @@
       run(`playsound minecraft:entity.firework_rocket.twinkle_far ambient @a ${cx} ${y + 1} ${cz} 2 1.2`)
       run(`playsound minecraft:block.amethyst_block.chime ambient @a ${cx} ${y + 1} ${cz} 2 0.8`)
       run(`summon minecraft:item ${cx} ${y + 1} ${cz} {Item:{id:"modpack:fallen_star",Count:1b},Glowing:1b,PickupDelay:20,Age:-12000s,Tags:["${STAR_TAG}"]}`)
-      const stars = data(server)
+      let stars = data(server)
       stars.putInt('stars', stars.getInt('stars') + 1)
       score(server, '#stars', stars.getInt('stars'))
     })
@@ -87,56 +87,56 @@
   // Where a star falls near a player: the top of the ground a few blocks
   // away, or the player's own feet when that column is void or far off.
   function landingSpot(player) {
-    const level = player.level
-    const px = Math.floor(player.x)
-    const py = Math.floor(player.y)
-    const pz = Math.floor(player.z)
-    const x = px + Math.floor(Math.random() * 9) - 4
-    const z = pz + Math.floor(Math.random() * 9) - 4
-    const top = level.getHeight(SFHeightmap.MOTION_BLOCKING, x, z)
+    let level = player.level
+    let px = Math.floor(player.x)
+    let py = Math.floor(player.y)
+    let pz = Math.floor(player.z)
+    let x = px + Math.floor(Math.random() * 9) - 4
+    let z = pz + Math.floor(Math.random() * 9) - 4
+    let top = level.getHeight(SFHeightmap.MOTION_BLOCKING, x, z)
     if (top <= level.getMinBuildHeight() + 1 || Math.abs(top - py) > 12) return [px, py, pz]
     return [x, top, z]
   }
 
   function fallFor(server, uuid, team) {
-    const player = server.getPlayerList().getPlayer(uuid)
+    let player = server.getPlayerList().getPlayer(uuid)
     if (player == null || String(player.level.dimension) != 'minecraft:overworld') return
     if (!isStarNight(player.level)) return
     server.getPlayerList().getPlayers().forEach(member => {
       if (teamId(member) == team) global.littleStar.say(member, 'modpack.act1.starfall.chat', [player.getName().getString()])
     })
-    const spot = landingSpot(player)
+    let spot = landingSpot(player)
     starfallAt(server, spot[0], spot[1], spot[2])
   }
 
   function tick(server) {
-    const level = server.overworld()
-    const starNight = isStarNight(level)
-    const shower = isShowerNight(level)
-    const state = data(server)
+    let level = server.overworld()
+    let starNight = isStarNight(level)
+    let shower = isShowerNight(level)
+    let state = data(server)
     score(server, '#night', starNight ? 1 : 0)
     score(server, '#shower', shower ? 1 : 0)
-    const day = Math.floor(level.getDayTime() / 24000)
+    let day = Math.floor(level.getDayTime() / 24000)
     // Morning warning on a shower day (P11-L17), once per day.
     if (level.getMoonPhase() == SHOWER_PHASE && level.getDayTime() % 24000 < 12000 && state.getInt('warned') != day + 1) {
       state.putInt('warned', day + 1)
       overworldPlayers(server).forEach(p => global.littleStar.say(p, 'modpack.act1.shower.warn'))
     }
     if (!starNight) return
-    const night = day + 1
+    let night = day + 1
     if (state.getInt('night') == night) return
     state.putInt('night', night)
-    const teams = {}
+    let teams = {}
     overworldPlayers(server).forEach(player => {
-      const team = teamId(player)
+      let team = teamId(player)
       if (!teams[team]) teams[team] = []
-      teams[team].push(player.getUUID())
+      teams[team].push(player.getUuid())
       if (shower) global.littleStar.say(player, 'modpack.act1.shower.start')
     })
     Object.keys(teams).forEach(team => {
       if (!shower && Math.random() >= CHANCE) return
-      const members = teams[team]
-      const count = shower ? SHOWER_STARS : 1
+      let members = teams[team]
+      let count = shower ? SHOWER_STARS : 1
       for (let i = 0; i < count; i++) {
         // A shower spreads its stars over the first half of the night.
         let uuid = members[Math.floor(Math.random() * members.length)]
@@ -156,15 +156,15 @@
 
   // Console checks for tools/tests/act1.txt: the L11 recipes as loaded.
   function selftest(server) {
-    const results = []
-    const check = (name, test) => {
+    let results = []
+    let check = (name, test) => {
       let ok = false
       try { ok = test() } catch (err) { name = `${name} (threw ${err})` }
       results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act1 ${name}`)
     }
-    const recipes = server.getRecipeManager()
-    const has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
-    const uses = (id, item) => {
+    let recipes = server.getRecipeManager()
+    let has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
+    let uses = (id, item) => {
       let found = false
       recipes.byKey(new ResourceLocation(id)).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
       return found
@@ -190,8 +190,8 @@
   }
 
   ServerEvents.commandRegistry(event => {
-    const Commands = event.commands
-    const Arguments = event.arguments
+    let Commands = event.commands
+    let Arguments = event.arguments
     event.register(Commands.literal('act1')
       .requires(source => source.hasPermission(2))
       .then(Commands.literal('starfall')
@@ -203,7 +203,7 @@
               return 1
             })))))
       .then(Commands.literal('selftest').executes(ctx => {
-        const server = ctx.source.getServer()
+        let server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act1 selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))

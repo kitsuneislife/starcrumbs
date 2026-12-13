@@ -9,9 +9,9 @@
 //    - chat notes when summer, late autumn and winter begin.
 // The loop also writes the sub-season and the summer count to the scoreboard
 // objective modpack_l6, which tools/tests/act2.txt reads.
-const A2L_SeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
-const A2L_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const A2L_INTERVAL = 100
+let A2L_SeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
+let A2L_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let A2L_INTERVAL = 100
 let a2lTicks = 0
 
 ServerEvents.recipes(event => {
@@ -55,7 +55,7 @@ ServerEvents.recipes(event => {
   // ------------------------------------------------------- Create Connected
   // The control chip assembly drops nether quartz (act 4) as a salvage
   // output; the same recipe without it.
-  const chip = 'create_connected:incomplete_control_chip'
+  let chip = 'create_connected:incomplete_control_chip'
   event.remove({ id: 'create_connected:sequenced_assembly/control_chip' })
   event.custom({
     type: 'create:sequenced_assembly',
@@ -85,7 +85,7 @@ ServerEvents.loaded(event => {
 })
 
 function a2lIsland(server, player) {
-  const team = A2L_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = A2L_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
@@ -101,17 +101,17 @@ function a2lStage(player, stage) {
 
 // island id -> the summer number in which it last claimed the rush.
 function a2lRushClaims(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('act2RushClaims')) data.put('act2RushClaims', {})
   return data.getCompound('act2RushClaims')
 }
 
 function a2lSeasonTick(server) {
-  const data = server.persistentData
-  const sub = A2L_SeasonHelper.getSeasonState(server.overworld()).getSubSeason()
-  const subName = String(sub.name())
-  const summer = subName.endsWith('_SUMMER')
-  const last = data.contains('act2SubSeason') ? data.getString('act2SubSeason') : ''
+  let data = server.persistentData
+  let sub = A2L_SeasonHelper.getSeasonState(server.overworld()).getSubSeason()
+  let subName = String(sub.name())
+  let summer = subName.endsWith('_SUMMER')
+  let last = data.contains('act2SubSeason') ? data.getString('act2SubSeason') : ''
 
   // Count summers: a new one starts on the change into summer (or on the
   // first look, if the world starts in summer).
@@ -133,11 +133,11 @@ function a2lSeasonTick(server) {
   server.runCommandSilent(`scoreboard players set #subseason modpack_l6 ${sub.ordinal()}`)
   server.runCommandSilent(`scoreboard players set #summers modpack_l6 ${serial}`)
 
-  const claims = a2lRushClaims(server)
+  let claims = a2lRushClaims(server)
   server.players.forEach(p => {
     if (subName == 'LATE_AUTUMN') a2lStage(p, 'act2_frost')
-    const island = a2lIsland(server, p)
-    const open = summer && island != null && claims.getInt(island) != serial
+    let island = a2lIsland(server, p)
+    let open = summer && island != null && claims.getInt(island) != serial
     if (open) a2lStage(p, 'act2_summer_rush')
     else if (p.stages.has('act2_summer_rush')) p.stages.remove('act2_summer_rush')
   })
@@ -147,18 +147,18 @@ function a2lSeasonTick(server) {
 // for the claimer's whole island at once, before the repeatable quest resets,
 // so the stage task cannot complete again in the same summer.
 function a2lClaimRush(server, player) {
-  const island = a2lIsland(server, player)
+  let island = a2lIsland(server, player)
   if (island != null) a2lRushClaims(server).putInt(island, server.persistentData.getInt('act2Summer'))
   server.players.forEach(p => {
-    if (p.getUUID().equals(player.getUUID()) || (island != null && a2lIsland(server, p) == island)) {
+    if (p.getUuid().equals(player.getUuid()) || (island != null && a2lIsland(server, p) == island)) {
       p.stages.remove('act2_summer_rush')
     }
   })
 }
 
 ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
-  const Arguments = event.arguments
+  let Commands = event.commands
+  let Arguments = event.arguments
   event.register(Commands.literal('act2')
     .then(Commands.literal('rush_claim').requires(source => source.hasPermission(2))
       .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {

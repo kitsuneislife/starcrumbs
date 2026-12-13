@@ -13,7 +13,7 @@ ServerEvents.recipes(event => {
   // ------------------------------------------------- Crafts & Additions gates
   // replaceInput does not reach create:mechanical_crafting here, so the three
   // recipes are rewritten whole (patterns as in Crafts & Additions 1.3.3).
-  const machines = {
+  let machines = {
     alternator: {
       pattern: ['  A  ', ' ISI ', 'ISRSI', ' ICI '],
       key: { C: { item: 'createaddition:capacitor' }, I: { tag: 'forge:plates/iron' }, R: { tag: 'forge:rods/iron' }, S: { item: 'createaddition:copper_spool' } }
@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
     }
   }
   Object.keys(machines).forEach(machine => {
-    const recipe = machines[machine]
+    let recipe = machines[machine]
     recipe.key.A = { item: 'tconstruct:manyullyn_ingot' }
     event.remove({ id: `createaddition:mechanical_crafting/${machine}` })
     event.custom({

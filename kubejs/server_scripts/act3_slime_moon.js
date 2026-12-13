@@ -11,17 +11,17 @@
 // Console: /act3 slime_moon start | spawn | claim <player>, /act3 selftest,
 // /act3 sigil (lights the frame at the position, act3_slime_brass.js).
 ;(() => {
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
 
-  const KING_TAG = 'modpack_king_slime'
-  const STAGE = 'act3_slime_king'
-  const SEEN = 'act3SlimeMoonSeen'      // player data: night served (day + 1)
-  const TOLD = 'act3SlimeMoonTold'      // server data: night announced (day + 1)
-  const INTERVAL = 200                  // ticks between checks (10 s)
-  const NIGHT_START = 13000, NIGHT_END = 23000
-  const SEARCH_RADIUS = 16, SEARCH_TRIES = 64, KING_SPACING = 48
-  const DROPS = [['tconstruct:earth_slime_crystal', 4], ['tconstruct:sky_slime_crystal', 2], ['minecraft:slime_ball', 8]]
+  let KING_TAG = 'modpack_king_slime'
+  let STAGE = 'act3_slime_king'
+  let SEEN = 'act3SlimeMoonSeen'      // player data: night served (day + 1)
+  let TOLD = 'act3SlimeMoonTold'      // server data: night announced (day + 1)
+  let INTERVAL = 200                  // ticks between checks (10 s)
+  let NIGHT_START = 13000, NIGHT_END = 23000
+  let SEARCH_RADIUS = 16, SEARCH_TRIES = 64, KING_SPACING = 48
+  let DROPS = [['tconstruct:earth_slime_crystal', 4], ['tconstruct:sky_slime_crystal', 2], ['minecraft:slime_ball', 8]]
   let ticks = 0
 
   // Full moon: moon phase 0, i.e. day number divisible by 8 (vanilla).
@@ -115,7 +115,7 @@
       let server = king.getServer()
       let island = a3IslandId(server, player)
       server.players.forEach(p => {
-        if (p.getUUID().equals(player.getUUID()) || (island != null && a3IslandId(server, p) == island)) p.stages.add(STAGE)
+        if (p.getUuid().equals(player.getUuid()) || (island != null && a3IslandId(server, p) == island)) p.stages.add(STAGE)
       })
       // The stage is taken back when the quest is claimed; award the sticker now.
       global.littleStar.album.award(player, 'slime_moon')
@@ -130,7 +130,7 @@
   function claim(server, player) {
     let island = a3IslandId(server, player)
     server.players.forEach(p => {
-      if (p.getUUID().equals(player.getUUID()) || (island != null && a3IslandId(server, p) == island)) p.stages.remove(STAGE)
+      if (p.getUuid().equals(player.getUuid()) || (island != null && a3IslandId(server, p) == island)) p.stages.remove(STAGE)
     })
   }
 

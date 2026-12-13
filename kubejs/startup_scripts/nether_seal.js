@@ -3,8 +3,8 @@
 // could light a portal and skip Acts 3 and 4. A portal frame only lights when a
 // player within 8 blocks has the "nether" stage, which the Act III Nether sigil
 // grants (act3_slime_brass.js). Admins can open it by hand: /kubejs stages add <player> nether
-const NETHER_STAGE = 'nether'
-const SEAL_RADIUS_SQ = 8 * 8
+let NETHER_STAGE = 'nether'
+let SEAL_RADIUS_SQ = 8 * 8
 
 ForgeEvents.onEvent('net.minecraftforge.event.level.BlockEvent$PortalSpawnEvent', event => {
   let level = event.getLevel()

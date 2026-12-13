@@ -158,7 +158,7 @@ hash = "842543ffe1a60af8eaa16f03710fc63e79391356f8f3108e40c0481657991363"
 
 [[files]]
 file = "config/skyblockbuilder/templates/hub.snbt"
-hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
+hash = "47d6418e72a235153804597c6946607291989cb5dd47dd80f5dd41b2d26bbfd4"
 
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
@@ -422,11 +422,11 @@ hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
-hash = "7fb51af8f19d5cf9874b967a83328a91db33b7a97a9faf46c2ed5a3a6f07021c"
+hash = "5a4280d6d021079654278076b0499d68217d5e24a1a1d6e8e3447c2e99dea61d"
 
 [[files]]
 file = "kubejs/client_scripts/act2_purpose.js"
-hash = "92f2466aed2a92f86e0c7a2dd1b498576d456e1a1ba181a27f05e41b29310cc7"
+hash = "39368961de688de53b7c5681ef4cfb80eb1558b860b7e0dac315c0bd192430ed"
 
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
@@ -434,19 +434,19 @@ hash = "389c48e4a3cf8b21cc4341b935bc0e6427a89936613ca661203c3997a21f3aa2"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
-hash = "423ca21c9d1157640865f9646f0a34b30aeb0221c46e403dcc61b372c9f0c5e7"
+hash = "427b1c76a35ff9b363595b972a93d05db554d20a631bf72582fe3244215d4e7c"
 
 [[files]]
 file = "kubejs/client_scripts/act5_purpose.js"
-hash = "08744a4145a7620622f9f59a81d76683f49571110cec48514612258529632595"
+hash = "d8c9622e0d9c1b98d7c0c27bc10ff855ff6f91d213d0e87dc0aa2e2c8ea34462"
 
 [[files]]
 file = "kubejs/client_scripts/act6_purpose.js"
-hash = "71e6cad5936f38b6efd06a310aa1c1e7fa0c994065abd15c0caf5d905a1d6625"
+hash = "6091712712abe604d6dbcd55c8dc8d8de1053bd7cdcb96bc75cf4cad88a40c86"
 
 [[files]]
 file = "kubejs/client_scripts/little_star.js"
-hash = "01a8844f9f68ff74d2470258bb0c3793f924cc96366cb995847b50e43c7351e2"
+hash = "4597cfe4cf832d42dd0be0ba238b54ae1ed3f0a8ccc47431cbf29014f34ee5a8"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -614,15 +614,15 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "8704ac1a4e1ba8475f768222f5acc903c623494666f3594617302a26dfb32170"
+hash = "45d977d894934922a3f8f7278819e12fc81fac1e229a3e2ad1b0a7d8a878ed5a"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
-hash = "1092ddadd4c6572f6a941d5c376f50ead9f2283c6bdd4954ffb38e3e87799135"
+hash = "a9d0b533ac66e2a266f1095ab9c4701f5660f59ee81a2d5b3757d280e3b10258"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"
-hash = "11cb9eae91da99dad5fcffe4b681956c6e793aac847f94dd02e1b41c034a3b47"
+hash = "98dafab3e18b3839f9bafcf0925524047c3695d1bee2f7e46cab0b3ef2a97d37"
 
 [[files]]
 file = "kubejs/server_scripts/act2_links.js"
@@ -638,15 +638,15 @@ hash = "f0a871418220c75317928af3f12005655ad99cdaeec6c7e3ba2830934f4f6b3b"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
-hash = "1c8e25903e19aff97efec6978c2a997277270c13d8ab35aee7bca1b67353bc5c"
+hash = "e2733bb8e01b7e76bc986276d03f3f83368e86ccd1d97ecfd8a35c917c8fa81c"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "3ff76e03ebe444a438a7c324da299f9e5cc4bb224604788c148f96bde1abe7ed"
+hash = "4211dfd8a9491103637fa0ff083f1e1b0ca72fad490cffbb3e29ccfcb0fb5e44"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "be5c015ce69b89940308892da6f183dfdaa66521f44a0fd6674c4f9ad0f3a969"
+hash = "4d02f7fe20e5fd807608436bfaab55b93c2696d239fc271c61dbe806559c27a5"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
@@ -654,71 +654,71 @@ hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic_tech.js"
-hash = "6cbde285c30673c821985482a30225b49e03249781b55c47800c33dea7501bfb"
+hash = "7da6d1ba31165c29939bd0564912f913e0dc55990cdcba78a50596db7cc899d1"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "05d1dac76e3ebb1ea9a0bca819b2d2b54ef432f357223ae0422b0dfc8b14d736"
+hash = "d5f10f1aa6ed4152a45851ced3cf743e459aff532b495ae6f521ac201a35421c"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
-hash = "d00595c40fdf535bd428073b1a7969a53391a6695b2942250130a50f8ceb4311"
+hash = "2c0a4b5d15b79c2e237299da91391df4f3ff34f8fa3a68722042bd8a02c0ce05"
 
 [[files]]
 file = "kubejs/server_scripts/act5_draconic.js"
-hash = "a12398d3777074b59159081cee5b1fa998c2e1be548714785d8f3092d0fa6b6f"
+hash = "0e1038b1017afaa8c32e9608d8ce021e16158033c720fce79880d09f40dea146"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
-hash = "8f9b8167bec77686ab7cee55c596af16bf9ea46227ac7cc1eb513a954fd85b67"
+hash = "7055552adb7639c13e3f27a51c4dfc839c02fbf22fc5bc0e2cc278f5c86c3fdc"
 
 [[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "b8ef07da7dd26924554bd11ad28816ffaaa40691df263f4330c060916e8561c8"
+hash = "86a2cf53dd1adb57bf6e743debfdb47708448ac2c68ab857adb05a7b662b688d"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"
-hash = "864ec0095dd718efe50b6066f90678257d48b79b3602129531a553faa4c25f8a"
+hash = "8d63e3e74edf31fac52e471aed59fb427de0052b7e4f7fd270b2a6fe7fab7fd2"
 
 [[files]]
 file = "kubejs/server_scripts/act6_draconic.js"
-hash = "d9ffb71d705b0bb9e82f003de628c7d6d463e55da07c60f3d0c6eb1e078347b0"
+hash = "0f3eed1b47bc28273d7548750ab0fd1fb9d8faf363cd2cafc1b134d27cb157ea"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
-hash = "4765fb271e806fe930f5dfaec5ef7cd295af57e2ff057a33a4d6c4e2e1e31fff"
+hash = "186d7ac464b6b403d814fee07d07be94ee537b1b7188930fe97dd62bbe7d9609"
 
 [[files]]
 file = "kubejs/server_scripts/act6_links.js"
-hash = "64ebc0c02b111f707547a8ad699d4ba065ec0d09523f898fcea86bdc4fc12dc4"
+hash = "f48f37d5f44c213c733de3aa214227f2756ad879d1797ea879d80979559a0ac2"
 
 [[files]]
 file = "kubejs/server_scripts/act6_postgame.js"
-hash = "f2304971bb520b7cf7a07c2d99867aea8ab785fa2718443ea0161c960c54e73b"
+hash = "51d6a425f4851f5171f8699ce86fff1bbebba4ed89df47928cf93c9ccfa4a407"
 
 [[files]]
 file = "kubejs/server_scripts/coop_hub.js"
-hash = "6dcbf4820de5ca5f5380cbfe71f16c16bdf1b14f5e7e15549239e4a2f3a79d9d"
+hash = "d43dc10a0c572706a22c81509794d0f3bb0e120acd295ff69ae8f7e218883cb2"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_gates.js"
-hash = "aa467c1d9565262be59c052f0861c3ae2b2bcd14be361c077c94793a505f53c5"
+hash = "5eba8a859c4ba943eeefb96d5ae26e6f7a6c37ad106ddd1cda38008c7b2ea126"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
-hash = "6d9f52e70caa22f29932a828e8785da184a5b088736182447b499c5a879effe3"
+hash = "280f54256f6774cc75f12461b28a32c1bb973e6e634cecd3e2160aeabc1aaa3e"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "068f2a3862be7faf61c85ab1e85d29ff1a2436d2b7ec34d939022faf387eec4f"
+hash = "728377baaaace2de0c8d1775b60bfca0e898601d62416994f3c7bcf4b62128c1"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
-hash = "7dd67f290e3ea21c927529b81cc473f1825633a0ef60bdce731b0549d34d3ffd"
+hash = "160a8e7cd01799572d6a049aefddf3be97cea90354272ba5f10627a1d1c6c57d"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
-hash = "986380746be07d51f13561065d245495478b7192bc8a8b939b8825750e485764"
+hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
 
 [[files]]
 file = "kubejs/server_scripts/integration_review.js"
@@ -726,15 +726,15 @@ hash = "3b9e6b1634da2e8430788be44fba3d88115811c14bf829463f143bf444ee358b"
 
 [[files]]
 file = "kubejs/server_scripts/island_birthday.js"
-hash = "a13d426e08a146dc8be20bdd7c9ed82ab5143bc156e65854da5580078bb3ab7a"
+hash = "aaa2af844fdd53b9421ef0a067690cad01c74df269ffde199cf2e9b3e352e627"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
-hash = "efaa1a574a543a2b7c51b34501e38dd741c7ac3b397bbeb9d720bdb7f1df78a8"
+hash = "4890227b275e305a6356b7092cd71ee074f4ddb36df100adfb72527ac875a201"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
-hash = "d63de1a23a34374dc2078c8fc73b0996905be859af1af80cd1aab618a571e6d8"
+hash = "6b41bfe87bc8c103979c60031eef4da547029d9b1f368ed44466727076135ba2"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
@@ -742,19 +742,19 @@ hash = "e2b126b76327daaa0d008a5606fd9a077288a79e53b20a1df1f0da5c46dfdace"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"
-hash = "aa658ac239e74f79f0ffccee3b57fd83132dd39b4ec1d9c8346ebdfeaa8336ef"
+hash = "2c3777eaa1a2714030992cf9ebebbf56bfd2a59ce2e7e07324488ecb82d28593"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/guide.js"
-hash = "3a016f9774b9d0c6d116425ce218fe508df7b12c6add917015758e13f15031c5"
+hash = "b049a7c247e882a2f421bae3b69b35a7893e0c4838ede9997eb5cecfcbb4139b"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/journey.js"
-hash = "d31c5613a0aa5b3bfe1fcc5e114389d4caca5d36eb43a49c4d41da29b5467105"
+hash = "e85ec0b58a028e4db499966b2bdf98300a50ba08fb5234baa50654017ab065c9"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/onboarding.js"
-hash = "dc06f9f12455267b5bcea0055ae90f753a51b4c89d37ec0b0be84d5df7ecd355"
+hash = "d1f23ffda13b643eaa1623205d2da28037dae04d5808b4570e710417117fb5c1"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
@@ -762,27 +762,27 @@ hash = "07053e5803c224af02704829b459aa9ff64b2dcb5e7b8e95e2d5f36abd7b0625"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
-hash = "0e124aa10adc07e342bb6e973febdc2c400ad5c6eb8fd4e08ed8af43a307b39f"
+hash = "78d2930ed38b32cf6e606fca821a641059b0f73e893033397e1f6fbd82c6bf8d"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/triggers.js"
-hash = "1a978d18c10e70027f6a394928afd1f3497ff5404759ed77914c0bb4b73ac19b"
+hash = "72a1c010597a9f66564b4f52a12c536c259d388dece9ab2ccc9fb4687e7beb1e"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
-hash = "2bbb239085c25b33f2f08219307de9ab918670785f23a489f9e843bcbbca4063"
+hash = "ab5eb8cc818f6da3abeafbb524dcc95975aa36631f2e970d7edf8abc1ffa3a37"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_almanac.js"
-hash = "7aa3ce8afa38a95436c1c57dc1788b241130a06126d9d2421ede4da547274b98"
+hash = "84e16e65fa14f955510ecf26f740ca10e1d3ba1172b0cbb2cca70c8487a5415b"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_kitchen.js"
-hash = "58774fbb54302841c7f68cb566c01e053412a1e259ed81eb7ee0e04657c103c6"
+hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "189b914ba2a770f71839b47ad5a8f05f9ce130febfde550583aa25db80490492"
+hash = "088082201aee4f17de19d1a20b38a4a28424bad5a4624f3750641b34141408ea"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
@@ -798,7 +798,7 @@ hash = "587a78589b9d9fd5a3dcc19a0dff2c374416ea8449aea79c177775b9cff87e14"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_trades.js"
-hash = "f3334969724b6ab7f7d64ee20cb0750cd9c0943ac06e8e093249d76ce14125bf"
+hash = "7c147517e7278917bf847bff1612777e832998779e449100ad3af3c477780faf"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
@@ -806,7 +806,7 @@ hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
-hash = "9932fef75d4eddd9f135b46993692a7c523e2069d9c9cfc50f69e08f917173e9"
+hash = "586b701d9272105c15cf6a3f55fa9ed688ed548502fd8a1246a5036c4feb8ea6"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_botania_gear.js"
@@ -818,7 +818,7 @@ hash = "edfa007a340fa3eccdc3b2bce9c3d7613a43676caf8a98f0d1959d415cc38cb0"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
-hash = "a01e497124d152b0c82ba33ed0c7c6bf3048cb87069304444a8e9cfc1b275222"
+hash = "9583195bb7d094a0f56700de1c6374c1f062c9cefc2a014e31acb67528d30874"
 
 [[files]]
 file = "kubejs/startup_scripts/act6_draconic.js"
@@ -826,19 +826,19 @@ hash = "489bc54e1e73385012ce10a37094ef051c05d19de1a065aaed42b8f7800d4d3a"
 
 [[files]]
 file = "kubejs/startup_scripts/act6_island_guard.js"
-hash = "9c39c79d3c873cd5f6e271f1702c2dcdf69668fb915e80c4b151671c75730310"
+hash = "dfe3527919effea6791ffb15adc909ac42a4df402309a47605cc330da43755da"
 
 [[files]]
 file = "kubejs/startup_scripts/coop_events.js"
-hash = "286f0b1e43512f9c094b5562eec45d788155cd671f9b76ba10bc9cd41f543537"
+hash = "e294848b84a1955c9f7e913e0d9764f5656891793decd6638eb024652cee7e08"
 
 [[files]]
 file = "kubejs/startup_scripts/little_star_blocks.js"
-hash = "89b6ae862df4d6e400579f906ef569a6df0e7351e30aa47c9203dbd7dea7a448"
+hash = "75b84df6ba2c3bcc192d43bfc73bde98e63c60526b724e8e7993474dbaa63288"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
-hash = "18b1927ad1f58766346c72ca645bd427e4f4e617716ac699a50c5ffe105ebace"
+hash = "7899550b05efb6dd7197c3c3231eea9b12ef1fde6b49dc218e9063696f17deee"
 
 [[files]]
 file = "mods/ae2.pw.toml"

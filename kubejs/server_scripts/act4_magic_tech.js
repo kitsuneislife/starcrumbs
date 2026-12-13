@@ -13,8 +13,8 @@
 // P11 L20 adds three station links (section 4, D-196) and a netherite fix.
 // `/act4 selftest` checks all of it from the console (tools/tests/act4.txt).
 
-const L14_MA_GEAR = /^mysticalagriculture:(gear|augment)\//
-const L14_IRONS_MELEE = [
+let L14_MA_GEAR = /^mysticalagriculture:(gear|augment)\//
+let L14_IRONS_MELEE = [
   'irons_spellbooks:amethyst_rapier', 'irons_spellbooks:boreal_blade', 'irons_spellbooks:spellbreaker',
   'irons_spellbooks:twilight_gale', 'irons_spellbooks:frosted_helve', 'irons_spellbooks:autoloader_crossbow',
   'irons_spellbooks:legionnaire_flamberge', 'irons_spellbooks:hellrazor',
@@ -23,7 +23,7 @@ const L14_IRONS_MELEE = [
 ]
 // P11 L20 (D-194): the diamond sickle and scythe outlived the gear removal,
 // and the unattuned augment only made augments, which are gone.
-const L20_MA_LEFTOVERS = ['mysticalagriculture:diamond_sickle', 'mysticalagriculture:diamond_scythe',
+let L20_MA_LEFTOVERS = ['mysticalagriculture:diamond_sickle', 'mysticalagriculture:diamond_scythe',
   'mysticalagriculture:unattuned_augment']
 
 ServerEvents.recipes(event => {

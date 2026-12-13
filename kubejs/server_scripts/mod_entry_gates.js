@@ -144,9 +144,9 @@ ServerEvents.recipes(event => {
   // Only the four elements and the smeltery metals keep seed recipes, and
   // metal and quartz essence melt into half an ingot (or half a quartz)
   // instead of crafting into ingots (8 essence made 6 ingots).
-  const keptCrops = ['air', 'earth', 'water', 'fire', 'iron', 'copper', 'gold', 'nether_quartz']
+  let keptCrops = ['air', 'earth', 'water', 'fire', 'iron', 'copper', 'gold', 'nether_quartz']
   event.remove({ id: new RegExp('^mysticalagriculture:seed/infusion/(?!(' + keptCrops.join('|') + ')$)') })
-  const essenceMelting = {
+  let essenceMelting = {
     iron: { result: { tag: 'forge:molten_iron', amount: 45 }, temperature: 800 },
     copper: { result: { tag: 'forge:molten_copper', amount: 45 }, temperature: 500 },
     gold: { result: { tag: 'forge:molten_gold', amount: 45 }, temperature: 700 },
@@ -178,7 +178,7 @@ ServerEvents.recipes(event => {
     .id('modpack:gates/ae2/certus_quartz_crystal')
   event.shapeless('ae2:sky_stone_block', ['minecraft:obsidian', 'minecraft:end_stone'])
     .id('modpack:gates/ae2/sky_stone_block')
-  const presses = {
+  let presses = {
     silicon_press: 'ae2:silicon',
     calculation_processor_press: 'ae2:certus_quartz_crystal',
     engineering_processor_press: 'minecraft:diamond',

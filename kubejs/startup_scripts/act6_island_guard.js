@@ -6,14 +6,14 @@
 // "ignore_mobgriefing" is false in that config, so it asks the event below.
 // Any other mob a gate brings (blazes, wither skeletons) is covered the same way.
 // A script error inside a Forge event crashes the server, hence the try/catch.
-const ACT6_EVENT_RESULT = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
-const ACT6_OVERWORLD = 'minecraft:overworld'
+let ACT6_EVENT_RESULT = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
+let ACT6_OVERWORLD = 'minecraft:overworld'
 
 // P11 L22: every mob a Gateways trial brings in counts too. Gateways marks its
 // wave mobs with the persistent key "gateways.owner" (the gate's UUID); the
 // Last Gate and the Ascension bring blazes, whose fireballs set the island on
 // fire through the same mob griefing rule.
-const ACT6_GATE_OWNER = 'gateways.owner'
+let ACT6_GATE_OWNER = 'gateways.owner'
 
 function act6IsGateMonster(entity) {
   if (entity == null) return false
@@ -59,7 +59,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.level.ExplosionEvent$Detonate', ev
 // explosions with no source entity at its components, and a broken warm
 // stabilizer one more at the core. Near a tracked core, in any dimension,
 // those explosions keep their damage but lose the blocks.
-const ACT6_REACTOR_RADIUS = 24
+let ACT6_REACTOR_RADIUS = 24
 
 function act6NearReactor(level, pos) {
   let dim = String(level.dimension)

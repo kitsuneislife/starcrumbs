@@ -5,7 +5,7 @@
 // act6_draconic.js in P11 L23 (D-224: one purpose script per act).
 ;(function () {
   // item -> key of its gold "Act 6:" line
-  const LOCKED = {
+  let LOCKED = {
     'cataclysm:void_core': 'void_core',
     'cataclysm:gauntlet_of_guard': 'gauntlet',
     'tconstruct:dragon_scale': 'dragon_scale',
@@ -16,7 +16,7 @@
     'apotheosis:infused_breath': 'infused_breath'
   }
   // item -> key of its dark aqua "Used for:" line
-  const USED_FOR = {
+  let USED_FOR = {
     'cataclysm:void_core': 'void_core.use',
     'cataclysm:gauntlet_of_guard': 'gauntlet.use',
     'tconstruct:dragon_scale': 'dragon_scale.use',
@@ -28,14 +28,14 @@
     'tconstruct:ender_slime_crystal': 'ender_slime_crystal.use'
   }
   // JEI page key -> items it is shown on.
-  const INFO = {
+  let INFO = {
     bed_bombing: ['tconstruct:dragon_scale'],
     shulker_split: ['minecraft:shulker_shell'],
     void_core: ['cataclysm:void_core']
   }
   // Draconic tier (P10 L16): [items, key, has .use, has .how]. The key's line
   // is gold, "<key>.use" dark aqua and "<key>.how" gray.
-  const DRACONIC = [
+  let DRACONIC = [
     ['draconicevolution:dragon_heart', 'dragon_heart', true, false],
     [['draconicevolution:awakened_draconium_ingot', 'draconicevolution:awakened_draconium_block',
       'draconicevolution:awakened_draconium_nugget', 'draconicevolution:awakened_draconium_dust'], 'awakened', true, false],
@@ -49,10 +49,10 @@
     [['draconicevolution:reactor_core', 'draconicevolution:reactor_stabilizer', 'draconicevolution:reactor_injector'], 'reactor', false, true],
     ['modpack:molten_awakened_draconium_bucket', 'molten', true, false]
   ]
-  const REACTOR_PARTS = ['draconicevolution:reactor_prt_stab_frame', 'draconicevolution:reactor_prt_in_rotor',
+  let REACTOR_PARTS = ['draconicevolution:reactor_prt_stab_frame', 'draconicevolution:reactor_prt_in_rotor',
     'draconicevolution:reactor_prt_out_rotor', 'draconicevolution:reactor_prt_rotor_full', 'draconicevolution:reactor_prt_focus_ring']
   // The two finale pearls: a gray line with the Fellowship rule.
-  const FINALE_GATES = ['modpack:last_gate', 'modpack:ascension']
+  let FINALE_GATES = ['modpack:last_gate', 'modpack:ascension']
 
   ItemEvents.tooltip(event => {
     Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`modpack.purpose.act6.${LOCKED[item]}`).gold()))

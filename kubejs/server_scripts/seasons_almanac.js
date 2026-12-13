@@ -19,14 +19,14 @@
 // scoreboard modpack_almanac mirrors the state for console tests
 // (tools/tests/act1.txt): #season 0-3, #sub 0-11, #serial.
 
-const AlmanacSeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
-const AlmanacTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
-const ALMANAC_TICKS = 100
-const ALMANAC_SEASONS = ['spring', 'summer', 'autumn', 'winter']
+let AlmanacSeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
+let AlmanacTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
+let ALMANAC_TICKS = 100
+let ALMANAC_SEASONS = ['spring', 'summer', 'autumn', 'winter']
 // Quest ids that tools/build-quests.ps1 derives from "seasons_kitchen/<key>"
 // (SHA-256 of "modpack:quest/<chapter>/<key>"); they never change while the
 // keys stay the same.
-const ALMANAC_FESTIVALS = {
+let ALMANAC_FESTIVALS = {
   '4DAA30C3B0A63EC9': 'spring',
   '3C3C42F8C1D52801': 'summer',
   '27ED857FF5D071F9': 'autumn',
@@ -35,30 +35,30 @@ const ALMANAC_FESTIVALS = {
 let almanacTicks = 0
 
 function almanacData(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('almanac')) data.put('almanac', {})
-  const almanac = data.getCompound('almanac')
+  let almanac = data.getCompound('almanac')
   if (!almanac.contains('festivals')) almanac.put('festivals', {})
   return almanac
 }
 
 function almanacTeamId(player) {
-  const team = AlmanacTeams.api().getManager().getTeamForPlayerID(player.getUUID()).orElse(null)
-  return team == null ? player.getUUID().toString() : team.getId().toString()
+  let team = AlmanacTeams.api().getManager().getTeamForPlayerID(player.getUuid()).orElse(null)
+  return team == null ? player.getUuid().toString() : team.getId().toString()
 }
 
 // Puts the player's season and festival stages in step with the world.
 function almanacSyncPlayer(server, player, almanac) {
-  const season = ALMANAC_SEASONS[almanac.getInt('season')]
-  const serial = almanac.getInt('serial')
-  const held = almanac.getCompound('festivals')
-  const team = almanacTeamId(player)
-  const festivalDone = held.contains(team) && held.getInt(team) == serial
+  let season = ALMANAC_SEASONS[almanac.getInt('season')]
+  let serial = almanac.getInt('serial')
+  let held = almanac.getCompound('festivals')
+  let team = almanacTeamId(player)
+  let festivalDone = held.contains(team) && held.getInt(team) == serial
   ALMANAC_SEASONS.forEach(s => {
-    const seasonStage = `season_${s}`
-    const festivalStage = `festival_${s}`
-    const wantSeason = s == season
-    const wantFestival = wantSeason && !festivalDone
+    let seasonStage = `season_${s}`
+    let festivalStage = `festival_${s}`
+    let wantSeason = s == season
+    let wantFestival = wantSeason && !festivalDone
     if (wantSeason && !player.stages.has(seasonStage)) player.stages.add(seasonStage)
     if (!wantSeason && player.stages.has(seasonStage)) player.stages.remove(seasonStage)
     if (wantFestival && !player.stages.has(festivalStage)) player.stages.add(festivalStage)
@@ -74,11 +74,11 @@ function almanacAnnounce(server, key, color) {
 }
 
 function almanacTick(server) {
-  const state = AlmanacSeasonHelper.getSeasonState(server.overworld())
-  const season = state.getSeason().ordinal()
-  const sub = state.getSubSeason().ordinal()
-  const almanac = almanacData(server)
-  const known = almanac.contains('season')
+  let state = AlmanacSeasonHelper.getSeasonState(server.overworld())
+  let season = state.getSeason().ordinal()
+  let sub = state.getSubSeason().ordinal()
+  let almanac = almanacData(server)
+  let known = almanac.contains('season')
   if (!known || almanac.getInt('season') != season) {
     almanac.putInt('serial', known ? almanac.getInt('serial') + 1 : 0)
     almanac.putInt('season', season)
@@ -126,11 +126,11 @@ ServerEvents.tick(event => {
 // stage back from every online member, so the repeatable quest stays done
 // until the same season comes round again.
 FTBQuestsEvents.completed(event => {
-  const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
-  const season = ALMANAC_FESTIVALS[code]
+  let code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
+  let season = ALMANAC_FESTIVALS[code]
   if (!season) return
-  const almanac = almanacData(event.server)
-  const held = almanac.getCompound('festivals')
+  let almanac = almanacData(event.server)
+  let held = almanac.getCompound('festivals')
   event.onlineMembers.forEach(player => {
     held.putInt(almanacTeamId(player), almanac.getInt('serial'))
     player.stages.remove(`festival_${season}`)

@@ -1,9 +1,9 @@
 // Slime is the Act 3 resource (docs/knowledge/act3-slime-brass.md). The
 // wandering trader sells slime balls for emeralds, and witch emeralds arrive
 // in Act 2, so its slime offer is removed. Every other offer stays.
-const A3_RandomSource = Java.loadClass('net.minecraft.util.RandomSource')
-const A3_ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
-const A3_BLOCKED_TRADES = ['minecraft:slime_ball']
+let A3_RandomSource = Java.loadClass('net.minecraft.util.RandomSource')
+let A3_ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+let A3_BLOCKED_TRADES = ['minecraft:slime_ball']
 
 ForgeEvents.onEvent('net.minecraftforge.event.village.WandererTradesEvent', event => {
   let random = A3_RandomSource.create()

@@ -6,13 +6,13 @@
 //   coop_storm_night  lightning made gold on your island while one islander
 //                     stood near the pig pen and another at the smeltery
 // Server-side state and the season loop live in kubejs/server_scripts/act2_island_life.js.
-const COOP_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const COOP_PEN_RADIUS_SQ = 48 * 48
-const COOP_SMELTERY_REACH = 5
+let COOP_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let COOP_PEN_RADIUS_SQ = 48 * 48
+let COOP_SMELTERY_REACH = 5
 
 // Island of a player, or null for the spawn team or none.
 function coopIsland(server, player) {
-  let team = COOP_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = COOP_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   return team != null && !team.isSpawn() ? team : null
 }
 
@@ -85,7 +85,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingConversionEven
       if (island == null) return
       let smelter = null
       players.forEach(member => {
-        if (smelter == null && !member.getUUID().equals(keeper.getUUID()) && island.hasPlayer(member) && coopNearSmeltery(member)) smelter = member
+        if (smelter == null && !member.getUuid().equals(keeper.getUuid()) && island.hasPlayer(member) && coopNearSmeltery(member)) smelter = member
       })
       if (smelter == null) return
       players.forEach(member => {

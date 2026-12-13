@@ -4,7 +4,7 @@
 // "Used for: ..." line why an intermediate exists, and a JEI page explains a
 // mechanic no recipe shows.
 ;(() => {
-  const LOCKED = {
+  let LOCKED = {
     'irons_spellbooks:mithril_ingot': 'mithril',
     'irons_spellbooks:upgrade_orb': 'upgrade_orb',
     'mysticalagriculture:imperium_essence': 'imperium',
@@ -12,7 +12,7 @@
     'tconstruct:cobalt_ingot': 'cobalt',
     'minecraft:budding_amethyst': 'budding_amethyst'
   }
-  const USED_FOR = {
+  let USED_FOR = {
     'irons_spellbooks:mithril_ingot': 'mithril_use',
     'mysticalagriculture:imperium_essence': 'imperium_use',
     'botania:mana_powder': 'mana_powder',
@@ -28,7 +28,7 @@
   }
   // Mechanics no JEI recipe shows: a stage-gated drop, a block ritual, a
   // night event.
-  const INFO = {
+  let INFO = {
     blazing_heart: 'modpack:blazing_heart',
     wakening_ember: 'modpack:wakening_ember',
     convergence: ['irons_spellbooks:arcane_essence', 'irons_spellbooks:arcane_salvage']

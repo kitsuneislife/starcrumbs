@@ -12,28 +12,28 @@
 // Everything sits in one function scope so names never clash with other
 // scripts.
 ;(function () {
-  const DungeonData = Java.loadClass('com.catastrophe573.dimdungeons.dimension.DungeonData')
-  const DungeonUtils = Java.loadClass('com.catastrophe573.dimdungeons.utils.DungeonUtils')
-  const ChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')
-  const BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  const LootParams = Java.loadClass('net.minecraft.world.level.storage.loot.LootParams')
-  const LootContextParamSets = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParamSets')
-  const LootContextParams = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParams')
-  const Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
-  const BURNING_THEME = 1
-  const SWAP = {
+  let DungeonData = Java.loadClass('com.catastrophe573.dimdungeons.dimension.DungeonData')
+  let DungeonUtils = Java.loadClass('com.catastrophe573.dimdungeons.utils.DungeonUtils')
+  let ChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')
+  let BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let LootParams = Java.loadClass('net.minecraft.world.level.storage.loot.LootParams')
+  let LootContextParamSets = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParamSets')
+  let LootContextParams = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParams')
+  let Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
+  let BURNING_THEME = 1
+  let SWAP = {
     'dimdungeons:chests/chestloot_basic_easy': 'modpack:chests/act5_burning_easy',
     'dimdungeons:chests/chestloot_basic_hard': 'modpack:chests/act5_burning_hard'
   }
   // Act 6 items (and gate skips) that must never come out of these chests.
-  const FORBIDDEN = [
+  let FORBIDDEN = [
     'minecraft:shulker_box', 'minecraft:shulker_shell', 'minecraft:dragon_breath', 'minecraft:elytra',
     'minecraft:nether_star', 'minecraft:beacon', 'minecraft:end_crystal', 'minecraft:end_portal_frame',
     'minecraft:ender_eye', 'minecraft:netherite_ingot', 'minecraft:netherite_upgrade_smithing_template',
     'dimdungeons:item_blank_teleporter_key'
   ]
-  const ROLLS = 200
+  let ROLLS = 200
 
   // Theme of the dungeon room at a block position, or -1 outside a room.
   function themeAt(level, pos) {
@@ -95,7 +95,7 @@
   }
 
   ServerEvents.commandRegistry(event => {
-    const { commands: Commands } = event
+    let { commands: Commands } = event
     event.register(Commands.literal('act5')
       .then(Commands.literal('dungeon_selftest').requires(source => source.hasPermission(2)).executes(ctx => {
         let server = ctx.source.getServer()

@@ -13,14 +13,14 @@
 // with /littlestar voice <mode> (any player), kept in player.persistentData.
 // Every new line the pack speaks to the player should go through say().
 ;(() => {
-  const CHANNEL = 'modpack_star'
-  const MODES = ['full', 'simple', 'off']
-  const TELL_AT = 8   // her line count at which she mentions the voice setting, once (after the hub greeting)
+  let CHANNEL = 'modpack_star'
+  let MODES = ['full', 'simple', 'off']
+  let TELL_AT = 8   // her line count at which she mentions the voice setting, once (after the hub greeting)
   // Only key moments get her bubble and voice: her own lines (onboarding, journey,
   // guide, rewards), stickers, and calls that pass opts.moment. Every other line
   // (the act and hub scripts: event follow-ups, broadcasts, season notes) is a
   // quiet chat line with her face, so hours of play never feel chatty.
-  const MOMENT_PREFIXES = ['modpack.onboarding.', 'modpack.littlestar.', 'modpack.rewards.']
+  let MOMENT_PREFIXES = ['modpack.onboarding.', 'modpack.littlestar.', 'modpack.rewards.']
 
   function isMoment(key, o) {
     if (o.moment || o.sticker) return true
@@ -29,27 +29,27 @@
   }
 
   // Pacing shared by every unprompted line (tour steps, stall hints): when she last spoke to each player.
-  const lastLine = {}   // player uuid -> epoch ms
+  let lastLine = {}   // player uuid -> epoch ms
 
   function quietFor(player) {
-    const t = lastLine[String(player.getUUID())]
+    let t = lastLine[String(player.getUuid())]
     return t == null ? Infinity : Date.now() - t
   }
 
   function voiceOf(player) {
-    const v = String(player.persistentData.getString('littleStarVoice'))
+    let v = String(player.persistentData.getString('littleStarVoice'))
     return MODES.indexOf(v) >= 0 ? v : 'full'
   }
 
   function stickerInfo(key) {
-    const data = global.littleStarAlbumData
-    const list = data && data.stickers ? data.stickers : []
+    let data = global.littleStarAlbumData
+    let list = data && data.stickers ? data.stickers : []
     for (let i = 0; i < list.length; i++) if (list[i].key == key) return list[i]
     return null
   }
 
   function send(player, key, args, o) {
-    const msg = {
+    let msg = {
       key: String(key),
       args: (args || []).map(a => String(a)),
       mood: o.mood || 'happy',
@@ -59,16 +59,16 @@
       quiet: !!o.quiet
     }
     if (o.sticker) {
-      const s = stickerInfo(String(o.sticker))
+      let s = stickerInfo(String(o.sticker))
       msg.sticker = String(o.sticker)
       msg.icon = s ? String(s.icon) : 'modpack:fallen_star'
     }
     player.sendData(CHANNEL, msg)
-    if (!o.quiet) lastLine[String(player.getUUID())] = Date.now()
+    if (!o.quiet) lastLine[String(player.getUuid())] = Date.now()
   }
 
   function say(player, key, args, opts) {
-    const o = opts || {}
+    let o = opts || {}
     try {
       if (!isMoment(String(key), o)) {
         send(player, key, args, { quiet: true })
@@ -76,8 +76,8 @@
       }
       send(player, key, args, o)
       // Once, a few lines in, she tells the player the voice can be changed.
-      const pd = player.persistentData
-      const said = pd.getInt('littleStarSaid') + 1
+      let pd = player.persistentData
+      let said = pd.getInt('littleStarSaid') + 1
       if (!pd.getBoolean('littleStarVoiceTold')) {
         pd.putInt('littleStarSaid', said)
         if (said >= TELL_AT) {
@@ -93,11 +93,11 @@
   // /littlestar voice full|simple|off: any player. The album registers the
   // other /littlestar subcommands; Brigadier merges same-named literals.
   ServerEvents.commandRegistry(event => {
-    const Commands = event.commands
-    const voice = Commands.literal('voice')
+    let Commands = event.commands
+    let voice = Commands.literal('voice')
     MODES.forEach(mode => {
       voice.then(Commands.literal(mode).executes(ctx => {
-        const player = ctx.source.getPlayerOrException()
+        let player = ctx.source.getPlayerOrException()
         player.persistentData.putString('littleStarVoice', mode)
         player.persistentData.putBoolean('littleStarVoiceTold', true)
         say(player, `modpack.littlestar.voice.${mode}`)

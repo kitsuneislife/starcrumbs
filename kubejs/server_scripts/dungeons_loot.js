@@ -8,14 +8,14 @@
 // Everything sits in one function scope so names never clash with other
 // scripts (KubeJS shares one scope between server scripts).
 ;(() => {
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  const LootParams = Java.loadClass('net.minecraft.world.level.storage.loot.LootParams')
-  const LootContextParamSets = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParamSets')
-  const LootContextParams = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParams')
-  const Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let LootParams = Java.loadClass('net.minecraft.world.level.storage.loot.LootParams')
+  let LootContextParamSets = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParamSets')
+  let LootContextParams = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParams')
+  let Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
 
   // Artifacts 9.x keeps its balance in game rules ("artifacts.<item>.<rule>").
-  const ARTIFACT_RULES = {
+  let ARTIFACT_RULES = {
     'artifacts.powerGlove.attackDamageBonus': 2,
     'artifacts.feralClaws.attackSpeedBonus': 20,
     'artifacts.crystalHeart.healthBonus': 4,
@@ -27,7 +27,7 @@
 
   // Items that belong to acts 5 and 6 (or that skip a gate) and must never
   // come out of an act 4 dungeon chest.
-  const FORBIDDEN = [
+  let FORBIDDEN = [
     'minecraft:shulker_box', 'minecraft:shulker_shell', 'minecraft:dragon_breath', 'minecraft:totem_of_undying',
     'minecraft:elytra', 'minecraft:nether_star', 'minecraft:beacon', 'minecraft:end_crystal',
     'minecraft:end_portal_frame', 'minecraft:ender_eye', 'minecraft:enchanted_golden_apple', 'minecraft:trident',
@@ -35,8 +35,8 @@
     'dimdungeons:item_portal_key', 'dimdungeons:item_blank_advanced_key', 'dimdungeons:block_key_charger',
     'dimdungeons:item_blank_teleporter_key', 'artifacts:everlasting_beef', 'artifacts:eternal_steak', 'artifacts:rooted_boots'
   ]
-  const TABLES = ['chestloot_advanced_easy', 'chestloot_advanced_hard', 'chestloot_crazy']
-  const ROLLS = 200
+  let TABLES = ['chestloot_advanced_easy', 'chestloot_advanced_hard', 'chestloot_crazy']
+  let ROLLS = 200
 
   ServerEvents.loaded(event => {
     Object.keys(ARTIFACT_RULES).forEach(rule => event.server.runCommandSilent(`gamerule ${rule} ${ARTIFACT_RULES[rule]}`))

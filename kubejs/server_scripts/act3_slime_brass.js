@@ -119,11 +119,11 @@ ServerEvents.recipes(event => {
 // a Create belt makes the Nether sigil; used on a complete obsidian frame it lights the portal and gives the
 // "nether" stage to every member of the island, now and at their next login.
 // The seal itself is kubejs/startup_scripts/nether_seal.js.
-const A3_SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const A3_NETHER_STAGE = 'nether'
-const A3_SIGIL = 'modpack:nether_sigil'
+let A3_SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let A3_NETHER_STAGE = 'nether'
+let A3_SIGIL = 'modpack:nether_sigil'
 // Server flag nether_seal.js reads: a sigil is lighting a frame right now.
-const A3_SIGIL_LIGHTING = 'netherSigilLighting'
+let A3_SIGIL_LIGHTING = 'netherSigilLighting'
 
 // P11 L19 (D-184): the sigil is assembled on a Create belt, so the gate asks
 // for all three pillars at once: a Botania rune, a Tinkers slimesteel ingot
@@ -182,7 +182,7 @@ function act3BotaniaGear() {
 
 // Island id of a player, or null when they have none (the spawn team).
 function a3IslandId(server, player) {
-  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
@@ -190,7 +190,7 @@ function a3IslandId(server, player) {
 // (islands sit 8192 apart), so a visitor is never taken for an islander
 // (P11 L19, the Slime Moon).
 function a3OnOwnIsland(server, player) {
-  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   if (team == null || team.isSpawn()) return false
   let center = team.getIsland().getCenter()
   let dx = player.x - center.getX(), dz = player.z - center.getZ()

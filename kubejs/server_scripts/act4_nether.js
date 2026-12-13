@@ -5,7 +5,7 @@
 // queen's slime. Its only source is the blazing heart, which a blaze drops
 // only when a player of a woken island (stage "blaze", granted by the Act 4
 // gate below) kills it. Tinkers' blaze melting and blaze head melting go.
-const BLAZE_STAGE = 'blaze'
+let BLAZE_STAGE = 'blaze'
 
 ServerEvents.recipes(event => {
   event.remove({ id: 'tconstruct:smeltery/entity_melting/blaze' })
@@ -76,7 +76,7 @@ ServerEvents.recipes(event => {
 // spoils) and uses it on a blaze spawner in the Nether. Every member of the
 // island gets the "blaze" stage, now or at their next login; from then on
 // their blaze kills drop blazing hearts (above). Act 5 builds on that stage.
-const A4Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let A4Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 
 ServerEvents.recipes(event => {
   event.shaped('modpack:wakening_ember', ['BIB', 'CTC', 'BOB'], {
@@ -90,9 +90,9 @@ ServerEvents.recipes(event => {
 
 // Island id of a player ("player:<uuid>" when they have no island).
 function wakeKey(server, player) {
-  let island = A4Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let island = A4Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   if (island != null && !island.isSpawn()) return `island:${island.getId()}`
-  return `player:${player.getUUID()}`
+  return `player:${player.getUuid()}`
 }
 
 function wokenIslands(server) {

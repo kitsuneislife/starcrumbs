@@ -11,7 +11,7 @@ ServerEvents.tags('item', event => {
   event.add('farmersdelight:tools/knives', 'tconstruct:dagger')
   event.add('farmersdelight:tools/knives', ['aquaculture:wooden_fillet_knife', 'aquaculture:stone_fillet_knife'])
   // Removed knives must not keep counting as knives anywhere.
-  const gone = ['farmersdelight:flint_knife', 'farmersdelight:iron_knife', 'farmersdelight:golden_knife',
+  let gone = ['farmersdelight:flint_knife', 'farmersdelight:iron_knife', 'farmersdelight:golden_knife',
     'farmersdelight:diamond_knife', 'farmersdelight:netherite_knife',
     'aquaculture:iron_fillet_knife', 'aquaculture:gold_fillet_knife', 'aquaculture:diamond_fillet_knife',
     'aquaculture:neptunium_fillet_knife']

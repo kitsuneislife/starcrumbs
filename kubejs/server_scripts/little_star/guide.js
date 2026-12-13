@@ -16,23 +16,23 @@
 // done, since, hintDay, hints<act>}. Admin: /littlestar guide reset (test only).
 // Text: tools/strings.d/littlestar_guide.jsonc.
 ;(() => {
-  const ServerQuestFile = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
-  const FALLEN_STAR = 'modpack:fallen_star'
-  const STALL_DAYS = 3          // in-game days without a completed quest of the act
-  const CHECK_TICKS = 400       // stall check period
-  const ASK_COOLDOWN_MS = 3000
-  const TALK_GAP_MS = 600000    // a hint waits for 10 minutes without any line of hers (core.js quietFor)
-  const DAY_FROM = 1000, DAY_TO = 10000   // a calm hint falls in this part of the day
-  const DEATH_LINES = 3
-  const KEY = 'modpack.littlestar.guide'
+  let ServerQuestFile = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
+  let FALLEN_STAR = 'modpack:fallen_star'
+  let STALL_DAYS = 3          // in-game days without a completed quest of the act
+  let CHECK_TICKS = 400       // stall check period
+  let ASK_COOLDOWN_MS = 3000
+  let TALK_GAP_MS = 600000    // a hint waits for 10 minutes without any line of hers (core.js quietFor)
+  let DAY_FROM = 1000, DAY_TO = 10000   // a calm hint falls in this part of the day
+  let DEATH_LINES = 3
+  let KEY = 'modpack.littlestar.guide'
   // Quest chapters in play order; index 0 has no hints, 1 to 7 are the acts and the finale.
-  const CHAIN = ['welcome', 'act1_spark', 'act2_smeltery', 'act3_slime_brass', 'act4_nether', 'act5_blaze', 'act6_end', 'finale']
-  const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI']
-  const HINTS = [0, 4, 3, 2, 3, 3, 2, 2]   // hints per CHAIN index (lang keys hint.<index>.<n>)
+  let CHAIN = ['welcome', 'act1_spark', 'act2_smeltery', 'act3_slime_brass', 'act4_nether', 'act5_blaze', 'act6_end', 'finale']
+  let ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI']
+  let HINTS = [0, 4, 3, 2, 3, 3, 2, 2]   // hints per CHAIN index (lang keys hint.<index>.<n>)
   // Event nights as the sky HUD knows them (sky_hud.js EVENTS): the stage that
   // unlocks the name (null = always known) and whether rain hides it.
-  const SKY = { 0: { stage: null }, 1: { stage: null, clear: true }, 2: { stage: 'act2_iron_tide' }, 4: { stage: 'nether' }, 7: { stage: 'blaze' } }
-  const lastAsk = {}   // player uuid -> ms of the last answer
+  let SKY = { 0: { stage: null }, 1: { stage: null, clear: true }, 2: { stage: 'act2_iron_tide' }, 4: { stage: 'nether' }, 7: { stage: 'blaze' } }
+  let lastAsk = {}   // player uuid -> ms of the last answer
 
   function star() {
     return global.littleStar
@@ -151,7 +151,7 @@
   // for), then tonight's event if the island knows it, else the album count.
   // A failing source is skipped, so she always has something to say.
   function ask(player) {
-    let id = String(player.getUUID())
+    let id = String(player.getUuid())
     let now = Date.now()
     if (lastAsk[id] != null && now - lastAsk[id] < ASK_COOLDOWN_MS) return false
     lastAsk[id] = now
@@ -283,7 +283,7 @@
       st.putInt('pendingDeath', 0)
       st.putInt('pendingTip', 0)
       let server = player.server
-      let uuid = player.getUUID()
+      let uuid = player.getUuid()
       server.scheduleInTicks(60, () => {
         let p = server.getPlayerList().getPlayer(uuid)
         if (p == null) return
@@ -307,7 +307,7 @@
         .then(Commands.literal('reset').requires(op).executes(ctx => {
           let player = ctx.source.getPlayerOrException()
           player.persistentData.put('littleStarGuide', {})
-          delete lastAsk[String(player.getUUID())]
+          delete lastAsk[String(player.getUuid())]
           let album = star().album
           let island = album == null ? null : album.islandOf(player)
           if (island != null) islandsOf(player.server).put(island, {})

@@ -15,62 +15,62 @@
 // true when the sticker is new) and .count(player) (-1 without an island).
 // Admin: /littlestar award|list|reset|say (the tour reset is in onboarding.js).
 ;(() => {
-  const Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-  const DATA = global.littleStarAlbumData
-  const SWEEP_TICKS = 100
-  const FALLEN_STAR = 'modpack:fallen_star'
-  const HER_NAMES = ['littlestar', 'little star', 'estrelinha']
-  const BY_KEY = {}
-  const BY_STAGE = []
-  const BY_QUEST = {}
+  let Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+  let DATA = global.littleStarAlbumData
+  let SWEEP_TICKS = 100
+  let FALLEN_STAR = 'modpack:fallen_star'
+  let HER_NAMES = ['littlestar', 'little star', 'estrelinha']
+  let BY_KEY = {}
+  let BY_STAGE = []
+  let BY_QUEST = {}
   DATA.stickers.forEach(s => {
     BY_KEY[s.key] = s
     if (s.trigger.stage) BY_STAGE.push(s)
     ;(s.trigger.quests || []).forEach(id => { BY_QUEST[String(id).toUpperCase()] = s.key })
   })
-  const TOTAL = DATA.stickers.length
+  let TOTAL = DATA.stickers.length
 
   function root(server) {
-    const data = server.persistentData
+    let data = server.persistentData
     if (!data.contains('littleStar')) data.put('littleStar', {})
-    const ls = data.getCompound('littleStar')
+    let ls = data.getCompound('littleStar')
     if (!ls.contains('album')) ls.put('album', {})
     if (!ls.contains('moons')) ls.put('moons', {})
     return ls
   }
 
   function islandOf(player) {
-    const team = Skyblock.get(player.server.overworld()).getTeamFromPlayer(player.getUUID())
+    let team = Skyblock.get(player.server.overworld()).getTeamFromPlayer(player.getUuid())
     return team == null || team.isSpawn() ? null : String(team.getId())
   }
 
   function book(server, island) {
-    const album = root(server).getCompound('album')
+    let album = root(server).getCompound('album')
     if (!album.contains(island)) album.put(island, {})
     return album.getCompound(island)
   }
 
   // Other scripts react to a new sticker with album.onAward(fn): fn(player, key, n, island).
-  const listeners = []
+  let listeners = []
 
   function has(player, key) {
-    const island = islandOf(player)
+    let island = islandOf(player)
     return island != null && book(player.server, island).contains(key)
   }
 
   function count(player) {
-    const island = islandOf(player)
+    let island = islandOf(player)
     return island == null ? -1 : book(player.server, island).size()
   }
 
   function giveStage(player, key) {
-    const stage = `album_${key}`
+    let stage = `album_${key}`
     if (player.stages.has(stage)) return
     player.stages.add(stage)
   }
 
   function membersOnline(server, island) {
-    const out = []
+    let out = []
     server.players.forEach(p => { if (islandOf(p) == island) out.push(p) })
     return out
   }
@@ -81,13 +81,13 @@
         console.warn(`little_star: unknown sticker ${key}`)
         return false
       }
-      const server = player.server
-      const island = islandOf(player)
+      let server = player.server
+      let island = islandOf(player)
       if (island == null) return false
-      const b = book(server, island)
+      let b = book(server, island)
       if (b.contains(key)) return false
       b.put(key, { day: Math.floor(player.level.getDayTime() / 24000) + 1, who: String(player.getName().getString()) })
-      const n = b.size()
+      let n = b.size()
       membersOnline(server, island).forEach(p => {
         giveStage(p, key)
         global.littleStar.say(p, `modpack.album.${key}.line`, [], { jingle: true, sticker: key })
@@ -107,13 +107,13 @@
 
   // Moon phases seen at midnight on the overworld; all eight make "A Whole Moon".
   function noteMoon(player, island) {
-    const level = player.level
+    let level = player.level
     if (String(level.dimension) != 'minecraft:overworld') return
-    const dayTime = level.getDayTime()
-    const tod = dayTime % 24000
+    let dayTime = level.getDayTime()
+    let tod = dayTime % 24000
     if (tod < 17000 || tod >= 19000) return
-    const moons = root(player.server).getCompound('moons')
-    const mask = moons.getInt(island) | (1 << (Math.floor(dayTime / 24000) % 8))
+    let moons = root(player.server).getCompound('moons')
+    let mask = moons.getInt(island) | (1 << (Math.floor(dayTime / 24000) % 8))
     moons.putInt(island, mask)
     if (mask == 255) award(player, 'whole_moon')
   }
@@ -121,7 +121,7 @@
   function sweep(server) {
     server.players.forEach(player => {
       try {
-        const island = islandOf(player)
+        let island = islandOf(player)
         if (island == null) return
         // Members who were away get the island's stickers now.
         book(server, island).getAllKeys().forEach(key => giveStage(player, String(key)))
@@ -143,8 +143,8 @@
   // Quest triggers: a quest from the album's list completed by the island.
   FTBQuestsEvents.completed(event => {
     try {
-      const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
-      const key = BY_QUEST[code]
+      let code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
+      let key = BY_QUEST[code]
       if (!key) return
       event.onlineMembers.forEach(p => award(p, key))
     } catch (err) {
@@ -155,11 +155,11 @@
   // A fallen star in the inventory: the first wish; renamed after her: a secret.
   PlayerEvents.inventoryChanged(event => {
     try {
-      const item = event.item
+      let item = event.item
       if (item == null || String(item.id) != FALLEN_STAR) return
       award(event.player, 'wish_caught')
       if (item.hasCustomHoverName()) {
-        const name = String(item.getHoverName().getString()).trim().toLowerCase()
+        let name = String(item.getHoverName().getString()).trim().toLowerCase()
         if (HER_NAMES.indexOf(name) >= 0) award(event.player, 'her_name')
       }
     } catch (err) {
@@ -168,15 +168,15 @@
   })
 
   ServerEvents.commandRegistry(event => {
-    const Commands = event.commands
-    const Arguments = event.arguments
-    const op = source => source.hasPermission(2)
+    let Commands = event.commands
+    let Arguments = event.arguments
+    let op = source => source.hasPermission(2)
     event.register(Commands.literal('littlestar')
       .then(Commands.literal('list').executes(ctx => {
-        const player = ctx.source.getPlayerOrException()
-        const island = islandOf(player)
+        let player = ctx.source.getPlayerOrException()
+        let island = islandOf(player)
         if (island == null) return 0
-        const b = book(player.server, island)
+        let b = book(player.server, island)
         player.tell(`Album ${b.size()}/${TOTAL}: ${DATA.stickers.map(s => (b.contains(s.key) ? '+' : '-') + s.key).join(' ')}`)
         return 1
       }))
@@ -195,10 +195,10 @@
       // member still holds come back on the next sweep (5 s), lines included;
       // members offline keep their album_ stages.
       .then(Commands.literal('reset').requires(op).executes(ctx => {
-        const player = ctx.source.getPlayerOrException()
-        const island = islandOf(player)
+        let player = ctx.source.getPlayerOrException()
+        let island = islandOf(player)
         if (island == null) return 0
-        const ls = root(player.server)
+        let ls = root(player.server)
         ls.getCompound('album').put(island, {})
         ls.getCompound('moons').putInt(island, 0)
         ;['feasts', 'pantry'].forEach(name => { if (ls.contains(name)) ls.getCompound(name).remove(island) })

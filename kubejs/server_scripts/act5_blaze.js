@@ -6,18 +6,18 @@
 // The Act V gate quest grants the "end" stage to whoever claims it. The stage
 // belongs to the island: once one member has it, every member gets it, now or
 // at their next login (kubejs/startup_scripts/act5_end_seal.js reads it).
-const ACT5_END_STAGE = 'end'
-const ACT5_SYNC_TICKS = 100
-const Act5Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let ACT5_END_STAGE = 'end'
+let ACT5_SYNC_TICKS = 100
+let Act5Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 let act5Ticks = 0
 
 function act5SyncEndStage(server, player) {
-  const island = Act5Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let island = Act5Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   if (island == null || island.isSpawn()) return
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('act5EndIslands')) data.put('act5EndIslands', {})
-  const opened = data.getCompound('act5EndIslands')
-  const id = island.getId().toString()
+  let opened = data.getCompound('act5EndIslands')
+  let id = island.getId().toString()
   if (player.stages.has(ACT5_END_STAGE)) {
     if (!opened.contains(id)) opened.putBoolean(id, true)
   } else if (opened.contains(id)) {
@@ -149,32 +149,32 @@ function act5BotaniaGear() {
 // `/act5 review_selftest` (tools/tests/act5.txt): the P11-L21 review changes
 // as loaded (Botania gear gone, the cross-mod Draconic parts).
 ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
+  let Commands = event.commands
   event.register(Commands.literal('act5')
     .then(Commands.literal('review_selftest').requires(source => source.hasPermission(2)).executes(ctx => {
-      const server = ctx.source.getServer()
-      const results = []
-      const check = (name, test) => {
+      let server = ctx.source.getServer()
+      let results = []
+      let check = (name, test) => {
         let ok = false
         try { ok = test() } catch (err) { name = `${name} (threw ${err})` }
         results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act5 ${name}`)
       }
-      const recipes = server.getRecipeManager()
-      const byId = id => recipes.byKey(new ResourceLocation(id))
-      const has = id => byId(id).isPresent()
+      let recipes = server.getRecipeManager()
+      let byId = id => recipes.byKey(new ResourceLocation(id))
+      let has = id => byId(id).isPresent()
       // Walk recipe ids and read the stack id (pitfalls.md: getRecipes() and
       // getItem() are unreliable from Rhino).
-      const outputs = []
+      let outputs = []
       recipes.getRecipeIds().forEach(rid => {
         try { outputs.push(String(recipes.byKey(rid).get().getResultItem(server.registryAccess()).getId())) } catch (err) { /* special recipes */ }
       })
-      const gear = act5BotaniaGear()
+      let gear = act5BotaniaGear()
       check(`no recipe makes botania terrasteel or elementium gear (${outputs.length} outputs)`, () => outputs.length > 1000 &&
         outputs.every(out => !gear.some(p => typeof p == 'string' ? out == p : p.test(out))))
       check('terrasteel itself still forms on the terra plate', () => has('botania:terra_plate/terrasteel_ingot'))
       check('the tinkers terrestrial and terra modifiers stay', () => has('tcintegrations:tools/modifiers/compat/terrestrial_boots') &&
         has('tcintegrations:tools/modifiers/compat/terra') && has('tcintegrations:tools/modifiers/compat/great_fairy'))
-      const holds = (id, item) => {
+      let holds = (id, item) => {
         let found = false
         byId(id).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
         return found

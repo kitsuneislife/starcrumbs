@@ -16,24 +16,24 @@
 // tide counts for their island. 32 melts in one tide grant act2_tide_rider
 // (Workshop); with two islanders nearby also coop_tide_watch (Co-op).
 // Text: tools/strings.d/l12.jsonc. Tests: tools/tests/act2.txt.
-const A2A_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const A2A_Monster = Java.loadClass('net.minecraft.world.entity.monster.Monster')
-const A2A_EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
-const A2A_MobSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
-const A2A_BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
-const A2A_AABB = Java.loadClass('net.minecraft.world.phys.AABB')
-const A2A_Zombie = Java.loadClass('net.minecraft.world.entity.monster.Zombie')
+let A2A_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let A2A_Monster = Java.loadClass('net.minecraft.world.entity.monster.Monster')
+let A2A_EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
+let A2A_MobSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
+let A2A_BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+let A2A_AABB = Java.loadClass('net.minecraft.world.phys.AABB')
+let A2A_Zombie = Java.loadClass('net.minecraft.world.entity.monster.Zombie')
 
-const A2A_INTERVAL = 100          // loop every 5 s
-const A2A_PULSE_EVERY = 2         // a spawn pulse every second loop (10 s)
-const A2A_PACK = 2                // zombies per pulse and player
-const A2A_CAP = 16                // tide zombies alive near one player
-const A2A_RIDER = 32              // melts in one tide for act2_tide_rider
-const A2A_WATCH_RANGE_SQ = 64 * 64
-const A2A_HOME_RANGE_SQ = 512 * 512 // P11-L18: tide packs only near the player's own island
-const A2A_TIDE_STAGE = 'act2_iron_tide'
-const A2A_TAG = 'modpack_tide'
-const A2A_MOON_PHASE = 2         // third quarter (see a2aNatural)
+let A2A_INTERVAL = 100          // loop every 5 s
+let A2A_PULSE_EVERY = 2         // a spawn pulse every second loop (10 s)
+let A2A_PACK = 2                // zombies per pulse and player
+let A2A_CAP = 16                // tide zombies alive near one player
+let A2A_RIDER = 32              // melts in one tide for act2_tide_rider
+let A2A_WATCH_RANGE_SQ = 64 * 64
+let A2A_HOME_RANGE_SQ = 512 * 512 // P11-L18: tide packs only near the player's own island
+let A2A_TIDE_STAGE = 'act2_iron_tide'
+let A2A_TAG = 'modpack_tide'
+let A2A_MOON_PHASE = 2         // third quarter (see a2aNatural)
 let a2aTicks = 0
 let a2aLoops = 0
 
@@ -118,7 +118,7 @@ ServerEvents.loaded(event => {
 })
 
 function a2aIsland(server, player) {
-  let team = A2A_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = A2A_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
@@ -247,7 +247,7 @@ function a2aTideTick(server) {
 // apart, so 512 blocks from the island centre is home and nobody else's.
 function a2aAtHome(server, player) {
   try {
-    let team = A2A_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+    let team = A2A_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
     if (team == null || team.isSpawn() || team.getIsland() == null) return false
     let center = team.getIsland().getCenter()
     let dx = Number(player.getX()) - center.getX()

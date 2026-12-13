@@ -10,7 +10,7 @@
 // (startup_scripts/act5_draconic.js) and Botania's terrasteel and elementium
 // gear of D-204 (startup_scripts/act5_botania_gear.js).
 ;(function () {
-  const pattern = list => String(list || '').split('\n').filter(s => s.length)
+  let pattern = list => String(list || '').split('\n').filter(s => s.length)
     .map(s => s.startsWith('^') ? new RegExp(s) : s)
 
   JEIEvents.hideItems(event => {
@@ -19,7 +19,7 @@
   })
 
   // Item -> key of its "Act 5: ..." line.
-  const LOCKED = {
+  let LOCKED = {
     'createaddition:alternator': 'locked_manyullyn_machine',
     'createaddition:electric_motor': 'locked_manyullyn_machine',
     'createaddition:tesla_coil': 'locked_manyullyn_machine',
@@ -34,7 +34,7 @@
     'tconstruct:blood_slime_grass_seeds': 'locked_bloodshroom'
   }
   // Item -> key of its "Used for: ..." line.
-  const USED_FOR = {
+  let USED_FOR = {
     'tconstruct:hepatizon_ingot': 'hepatizon',
     'tconstruct:manyullyn_ingot': 'manyullyn',
     'tconstruct:queens_slime_ingot': 'queens_slime',
@@ -58,14 +58,14 @@
     'draconicevolution:energy_core_stabilizer': 'energy_core_part'
   }
   // Item -> key of its gray how-it-works line.
-  const WORKS = {
+  let WORKS = {
     'draconicevolution:crafting_core': 'crafting_core',
     'draconicevolution:basic_crafting_injector': 'injector',
     'draconicevolution:energy_core': 'energy_core',
     'draconicevolution:energy_pylon': 'energy_pylon'
   }
   // JEI page key -> items it is shown on.
-  const INFO = {
+  let INFO = {
     comet: ['draconicevolution:draconium_dust'],
     end_seal: ['minecraft:end_portal_frame', 'minecraft:ender_eye'],
     debris: ['minecraft:ancient_debris'],

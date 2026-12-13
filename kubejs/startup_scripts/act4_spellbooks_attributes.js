@@ -5,10 +5,10 @@
 // behaviour: the beams never read attributes. Remove once the mod fixes it.
 // Design: docs/knowledge/act4-nether.md, section "Expansion (P9, L8)".
 ;(() => {
-  const LivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  const ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
-  const BEAMS = ['cataclysm_spellbooks:extended_laser_beam', 'cataclysm_spellbooks:extended_death_laser_beam']
+  let LivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+  let BEAMS = ['cataclysm_spellbooks:extended_laser_beam', 'cataclysm_spellbooks:extended_death_laser_beam']
 
   ForgeModEvents.onEvent('net.minecraftforge.event.entity.EntityAttributeCreationEvent', event => {
     BEAMS.forEach(id => {

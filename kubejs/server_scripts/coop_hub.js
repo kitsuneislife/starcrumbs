@@ -3,10 +3,10 @@
 // other in the Nether, a pocket dungeon or the End earn a stage for both; the
 // Co-op chapter (tools/quests/coop.jsonc) turns each stage into a quest.
 // Visit and storm-night stages come from kubejs/startup_scripts/coop_events.js.
-const COOPH_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const COOPH_INTERVAL = 100
-const COOPH_RANGE_SQ = 32 * 32
-const COOPH_TOGETHER = {
+let COOPH_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let COOPH_INTERVAL = 100
+let COOPH_RANGE_SQ = 32 * 32
+let COOPH_TOGETHER = {
   'minecraft:the_nether': 'coop_together_nether',
   'dimdungeons:dungeon_dimension': 'coop_together_dungeon',
   'minecraft:the_end': 'coop_together_end'
@@ -14,7 +14,7 @@ const COOPH_TOGETHER = {
 let coophTicks = 0
 
 function coophIsland(server, player) {
-  const team = COOPH_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = COOPH_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
@@ -30,11 +30,11 @@ function coophStage(player, stage) {
 }
 
 function coophTogether(server) {
-  const seen = []
+  let seen = []
   server.players.forEach(p => {
-    const stage = COOPH_TOGETHER[String(p.level.dimension)]
+    let stage = COOPH_TOGETHER[String(p.level.dimension)]
     if (stage == null) return
-    const island = coophIsland(server, p)
+    let island = coophIsland(server, p)
     if (island == null) return
     seen.forEach(o => {
       if (o.stage != stage || o.island != island) return

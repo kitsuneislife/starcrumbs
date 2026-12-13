@@ -13,17 +13,17 @@
 // which loads first); this file exposes its own to it as global.act6Postgame.
 // Rhino rejects `const` declared again on a second loop pass, so locals use `let`.
 ;(() => {
-  const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-  const Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+  let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 
-  const ASCENSION_GATE = 'modpack:ascension'
-  const WAVES_PER_TIER = 5
-  const MAX_STAGE_TIER = 4
-  const BOSS_TAGS = ['modpack_last_gate', 'modpack_ascension']
-  const BOSS_TYPES = ['cataclysm:the_harbinger', 'cataclysm:ignis', 'cataclysm:netherite_monstrosity']
-  const SCALED_TAG = 'modpack_scaled'
-  const PARTY_RADIUS = 48
+  let ASCENSION_GATE = 'modpack:ascension'
+  let WAVES_PER_TIER = 5
+  let MAX_STAGE_TIER = 4
+  let BOSS_TAGS = ['modpack_last_gate', 'modpack_ascension']
+  let BOSS_TYPES = ['cataclysm:the_harbinger', 'cataclysm:ignis', 'cataclysm:netherite_monstrosity']
+  let SCALED_TAG = 'modpack_scaled'
+  let PARTY_RADIUS = 48
 
   let core = () => global.act6Core
 
@@ -161,7 +161,7 @@
   function ascend(server, summoner) {
     let c = core()
     let team = c.teamOf(summoner)
-    let teamId = team == null ? String(summoner.getUUID()) : String(team.getId())
+    let teamId = team == null ? String(summoner.getUuid()) : String(team.getId())
     let name = team == null ? summoner.getName().getString() : c.teamName(team)
     teamData(server, 'ascension', teamId).putString('name', name)
     let state = addTier(server, teamId)

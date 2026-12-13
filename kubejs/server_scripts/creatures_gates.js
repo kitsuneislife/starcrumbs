@@ -46,7 +46,7 @@ ServerEvents.recipes(event => {
 // Create's super glue is in the off hand (Fuzss/mutantmonsters#125, reported
 // on exactly our Create 6.0.8). The hand never enters the world: a dropped
 // hand becomes four ender pearls (the mutant enderman also melts into ender).
-const CREATURES_ENDERSOUL_HAND = 'mutantmonsters:endersoul_hand'
+let CREATURES_ENDERSOUL_HAND = 'mutantmonsters:endersoul_hand'
 
 function creaturesReplaceEndersoulHand(itemEntity) {
   let stack = itemEntity.item

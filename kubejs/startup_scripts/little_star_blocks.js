@@ -25,9 +25,9 @@ StartupEvents.registry('block', event => {
     })
     .randomTick(tick => {
       try {
-        const block = tick.block
-        const level = block.level
-        const timeOfDay = level.getDayTime() % 24000
+        let block = tick.block
+        let level = block.level
+        let timeOfDay = level.getDayTime() % 24000
         if (timeOfDay < 13500 || timeOfDay > 22500 || Math.random() > 0.5) return
         level.server.runCommandSilent(`execute in ${level.dimension} run playsound modpack:star.end ambient @a ${block.x + 0.5} ${block.y + 0.5} ${block.z + 0.5} 0.25 1.5`)
       } catch (err) {

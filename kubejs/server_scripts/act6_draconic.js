@@ -18,25 +18,25 @@
 // so it is read when needed). Rhino rejects `const` declared again on a second
 // loop pass, so locals use `let`.
 ;(() => {
-  const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
-  const BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+  let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
+  let BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 
-  const REACTOR = 'draconicevolution:reactor_core'
-  const GUARDIAN = 'draconicevolution:draconic_guardian'
-  const AWAKENED_MATERIAL = 'modpack:awakened_draconium'
-  const CHAOTIC_MODIFIER = 'modpack:chaotic'
-  const POLL_TICKS = 20
+  let REACTOR = 'draconicevolution:reactor_core'
+  let GUARDIAN = 'draconicevolution:draconic_guardian'
+  let AWAKENED_MATERIAL = 'modpack:awakened_draconium'
+  let CHAOTIC_MODIFIER = 'modpack:chaotic'
+  let POLL_TICKS = 20
   // The Long Burn: ten minutes running at or above HOT degrees with the shield
   // at or above SHIELD_MIN of its maximum, two islanders within NEAR blocks.
-  const BURN_TICKS = 12000
-  const HOT = 5000
-  const SHIELD_MIN = 0.10
-  const SHIELD_WARN = 0.20
-  const NEAR = 48
+  let BURN_TICKS = 12000
+  let HOT = 5000
+  let SHIELD_MIN = 0.10
+  let SHIELD_WARN = 0.20
+  let NEAR = 48
   // Meltdown: the guard steps in after this many ticks past hope.
-  const CONTAIN_TICKS = 600
-  const BLAST_RADIUS = 24
-  const WARN_EVERY = 200
+  let CONTAIN_TICKS = 600
+  let BLAST_RADIUS = 24
+  let WARN_EVERY = 200
 
   let core = () => global.act6Core
 
@@ -225,7 +225,7 @@
 
   function teamIdOf(player) {
     let team = core().teamOf(player)
-    return team == null ? String(player.getUUID()) : String(team.getId())
+    return team == null ? String(player.getUuid()) : String(team.getId())
   }
 
   function placedBy(event) {

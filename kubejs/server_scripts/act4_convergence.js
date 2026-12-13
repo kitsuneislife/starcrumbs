@@ -14,9 +14,9 @@
 // guard. Sleeping through the night ends it early, which is the players' call.
 // The scoreboard modpack_convergence mirrors the state for the console test
 // in tools/tests/act4.txt: #active 0 or 1, #serial (convergences so far).
-const L14_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-const L14_CONV_STAGE = 'arcane_convergence'
-const L14_CONV_INTERVAL = 100
+let L14_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+let L14_CONV_STAGE = 'arcane_convergence'
+let L14_CONV_INTERVAL = 100
 let l14ConvTicks = 0
 
 function l14ConvData(server) {
@@ -36,8 +36,8 @@ function l14NewMoonNight(dayTime) {
 }
 
 function l14Island(server, player) {
-  let team = L14_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
-  return team != null && !team.isSpawn() ? String(team.getId()) : String(player.getUUID())
+  let team = L14_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
+  return team != null && !team.isSpawn() ? String(team.getId()) : String(player.getUuid())
 }
 
 function l14Announce(server, key, color) {
@@ -104,7 +104,7 @@ ServerEvents.tick(event => {
 })
 
 // Monsters killed by a player during a convergence drop arcane essence.
-// P11 L20: `let`, not `const`, inside the try (a const there throws
+// P11 L20: `let`, not `const`, inside the try (a let there throws
 // "redeclaration" from the second kill on), and `isMonster()`, since
 // EntityType.getCategory() is not reachable from scripts (pitfalls.md).
 EntityEvents.death(event => {

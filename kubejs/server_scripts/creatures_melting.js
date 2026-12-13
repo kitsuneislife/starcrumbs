@@ -4,7 +4,7 @@
 // 50 mB glass per 2. Bosses that come only from gateways (the wroughtnaut,
 // the frostmaw) do not melt; their gate rewards stand in.
 
-const CREATURES_MELTING = [
+let CREATURES_MELTING = [
   // Act 1: lanterns drift over the islands on dark nights; like bats and
   // glow squid they melt into night vision.
   { id: 'lantern', entity: 'mowziesmobs:lantern', result: { tag: 'forge:potion', amount: 50, nbt: { Potion: 'minecraft:night_vision' } }, damage: 2 },

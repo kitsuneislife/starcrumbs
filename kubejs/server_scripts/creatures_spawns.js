@@ -3,11 +3,11 @@
 // friendsandfoes.json, config/mowziesmobs-common.toml); the rules here are
 // the ones a config cannot say.
 
-const CreaturesSeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
+let CreaturesSeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
 
 // Spawn types that come from the world itself; eggs, spawners, commands,
 // gateways and Chemical X conversions are left alone.
-const CREATURES_WORLD_SPAWNS = ['NATURAL', 'CHUNK_GENERATION', 'PATROL', 'EVENT', 'REINFORCEMENT']
+let CREATURES_WORLD_SPAWNS = ['NATURAL', 'CHUNK_GENERATION', 'PATROL', 'EVENT', 'REINFORCEMENT']
 
 function creaturesIsWinter(level) {
   return String(CreaturesSeasonHelper.getSeasonState(level).getSeason()) == 'WINTER'
@@ -31,7 +31,7 @@ EntityEvents.checkSpawn(event => {
 // outside winter is turned away, whatever spawned it (Friends & Foes has its
 // own spawner, which may not fire Forge's spawn check). One that arrived in
 // winter keeps a mark and stays after the thaw.
-const CREATURES_SEASON_MARK = 'modpackWinterBorn'
+let CREATURES_SEASON_MARK = 'modpackWinterBorn'
 
 function creaturesIceologerMayJoin(entity, winter) {
   if (entity.persistentData.getBoolean(CREATURES_SEASON_MARK)) return true

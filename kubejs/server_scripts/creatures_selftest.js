@@ -2,7 +2,7 @@
 // cannot reach through play (natural spawns need a player nearby). Run by
 // tools/tests/act3.txt; every line ends in TEST PASS or TEST FAIL.
 ;(() => {
-  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
   function selftest(server) {
     let results = []

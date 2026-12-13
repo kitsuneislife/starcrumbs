@@ -13,22 +13,22 @@
 // littleStarHello flag) gets every day-one step marked done: no repeats.
 // Admin: /littlestar tour reset (op, test only).
 ;(() => {
-  const Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-  const KEY = 'littleStarTour'
-  const SWEEP_TICKS = 20
-  const LOGIN_WAIT = 100      // let the client settle before the hub greeting
-  const GAP = 12000           // at most one tip per 10 minutes
-  const QUIET_MS = 600000     // and only after 10 minutes without any line of hers
-  const COBBLE_FALLBACK = 4800
-  const DUSK_FROM = 11000, NIGHT_TO = 23000
-  const STEPS = ['hub', 'act1', 'cobble', 'album', 'dusk', 'sky', 'stirs']
+  let Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+  let KEY = 'littleStarTour'
+  let SWEEP_TICKS = 20
+  let LOGIN_WAIT = 100      // let the client settle before the hub greeting
+  let GAP = 12000           // at most one tip per 10 minutes
+  let QUIET_MS = 600000     // and only after 10 minutes without any line of hers
+  let COBBLE_FALLBACK = 4800
+  let DUSK_FROM = 11000, NIGHT_TO = 23000
+  let STEPS = ['hub', 'act1', 'cobble', 'album', 'dusk', 'sky', 'stirs']
   // Welcome quest ids: SHA-256 of "modpack:quest/welcome/<key>", see
   // Get-QuestId in tools/build-quests.ps1. Keys never change, so these stay.
-  const QUEST_KEYS = {
+  let QUEST_KEYS = {
     // Only the claim is a key moment; the other welcome quests speak for themselves.
     '14687BAD28151243': 'claim'
   }
-  const loginAt = {}   // player uuid -> game time of the login
+  let loginAt = {}   // player uuid -> game time of the login
 
   function say(player, key, args, opts) {
     global.littleStar.say(player, `modpack.onboarding.${key}`, args || [], opts || {})
@@ -37,18 +37,18 @@
   function now(server) { return server.overworld().getGameTime() }
 
   function tourOf(player) {
-    const pd = player.persistentData
+    let pd = player.persistentData
     if (!pd.contains(KEY)) pd.put(KEY, {})
     return pd.getCompound(KEY)
   }
 
   function islandTeam(player) {
-    const team = Skyblock.get(player.server.overworld()).getTeamFromPlayer(player.getUUID())
+    let team = Skyblock.get(player.server.overworld()).getTeamFromPlayer(player.getUuid())
     return team == null || team.isSpawn() ? null : team
   }
 
   function islandId(player) {
-    const team = islandTeam(player)
+    let team = islandTeam(player)
     return team == null ? '' : String(team.getId())
   }
 
@@ -86,23 +86,23 @@
   }
 
   function loginReady(player) {
-    const t = loginAt[String(player.getUUID())]
+    let t = loginAt[String(player.getUuid())]
     return t == null || now(player.server) - t >= LOGIN_WAIT
   }
 
   // One day-one step on the island, if its event happened and the gap passed.
   function tourStep(player, tour) {
-    const level = player.level
+    let level = player.level
     if (String(level.dimension) != 'minecraft:overworld') return
-    const t = now(player.server)
+    let t = now(player.server)
     if (t - tour.getLong('last') < GAP) return
     // Any other line of hers (an event, a sticker, a hint) earns ten quiet minutes.
     if (global.littleStar.quietFor(player) < QUIET_MS) return
-    const dayTime = level.getDayTime()
-    const tod = dayTime % 24000
-    const night = tod >= DUSK_FROM && tod < NIGHT_TO
-    const done = s => tour.getBoolean(s)
-    const fire = (step, key) => { say(player, key); mark(player, tour, step) }
+    let dayTime = level.getDayTime()
+    let tod = dayTime % 24000
+    let night = tod >= DUSK_FROM && tod < NIGHT_TO
+    let done = s => tour.getBoolean(s)
+    let fire = (step, key) => { say(player, key); mark(player, tour, step) }
 
     if (!done('dusk') && night) return fire('dusk', 'tour.dusk')
     if (!done('cobble') && (holdingLava(player) || (t - tour.getLong('arrived') >= COBBLE_FALLBACK && carriesLava(player)))) return fire('cobble', 'tour.cobble')
@@ -110,12 +110,12 @@
 
   // A friend moved in: the newcomer is greeted, the island hears the name.
   function moved(player, tour, id) {
-    const team = islandTeam(player)
+    let team = islandTeam(player)
     let size = 1
     try { size = team.getPlayers().size() } catch (err) { console.error(`little_star: onboarding team size failed: ${err}`) }
     if (size < 2) return
     say(player, 'join.hello')
-    const name = String(player.getName().getString())
+    let name = String(player.getName().getString())
     player.server.players.forEach(p => {
       if (p != player && sameIsland(p, id)) say(p, 'join.moved_in', [name])
     })
@@ -125,13 +125,13 @@
   function sweep(server) {
     server.players.forEach(player => {
       try {
-        const tour = tourOf(player)
+        let tour = tourOf(player)
         if (!tour.contains('island')) {
           init(player, tour)
           if (tour.getString('island') != '') tour.putLong('arrived', now(server))
         }
-        const id = islandId(player)
-        const was = String(tour.getString('island'))
+        let id = islandId(player)
+        let was = String(tour.getString('island'))
         if (id == '') {
           tour.putString('island', '')
           atHub(player, tour)
@@ -159,17 +159,17 @@
   })
 
   PlayerEvents.loggedIn(event => {
-    try { loginAt[String(event.player.getUUID())] = now(event.server) } catch (err) { console.error(`little_star: onboarding login failed: ${err}`) }
+    try { loginAt[String(event.player.getUuid())] = now(event.server) } catch (err) { console.error(`little_star: onboarding login failed: ${err}`) }
   })
 
   // A warm line when each welcome quest completes.
   FTBQuestsEvents.completed(event => {
     try {
-      const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
-      const quest = QUEST_KEYS[code]
+      let code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
+      let quest = QUEST_KEYS[code]
       if (!quest) return
       event.onlineMembers.forEach(p => {
-        const tour = tourOf(p)
+        let tour = tourOf(p)
         if (tour.getBoolean(`q_${quest}`)) return
         tour.putBoolean(`q_${quest}`, true)
         tour.putLong('last', now(p.server))
@@ -181,11 +181,11 @@
   })
 
   ServerEvents.commandRegistry(event => {
-    const Commands = event.commands
+    let Commands = event.commands
     event.register(Commands.literal('littlestar')
       .then(Commands.literal('tour').requires(s => s.hasPermission(2))
         .then(Commands.literal('reset').executes(ctx => {
-          const player = ctx.source.getPlayerOrException()
+          let player = ctx.source.getPlayerOrException()
           player.persistentData.remove(KEY)
           player.persistentData.putBoolean('littleStarHello', false)
           return 1

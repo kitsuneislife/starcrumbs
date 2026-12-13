@@ -11,7 +11,7 @@
 // item, the merge keeps one.
 ;(function () {
   // Item -> key of its "Act N: ..." line.
-  const LOCKED = {
+  let LOCKED = {
     'farmersdelight:cooking_pot': 'locked_iron',
     'farmersdelight:stove': 'locked_iron',
     'farmersdelight:skillet': 'locked_iron',
@@ -31,7 +31,7 @@
     'minecraft:sugar_cane': 'locked_sugar_cane'
   }
   // Item -> key of its "Used for: ..." line.
-  const USED_FOR = {
+  let USED_FOR = {
     'minecraft:lava_bucket': 'lava_bucket',
     // P11-L17: the first-hour materials whose use is not obvious.
     'minecraft:gravel': 'gravel',
@@ -72,7 +72,7 @@
     'solcarrot:food_book': 'food_book'
   }
   // JEI page key -> items it is shown on.
-  const INFO = {
+  let INFO = {
     cobblestone: ['minecraft:cobblestone'],
     mud: ['minecraft:mud'],
     clay: ['minecraft:clay_ball', 'minecraft:clay'],

@@ -7,8 +7,8 @@
 //    mob or item with such a player within 8 blocks (a portal made by other
 //    means stays shut too).
 // Admins can open it by hand: /kubejs stages add <player> end
-const END_STAGE = 'end'
-const END_SEAL_RADIUS_SQ = 8 * 8
+let END_STAGE = 'end'
+let END_SEAL_RADIUS_SQ = 8 * 8
 
 ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerInteractEvent$RightClickBlock', event => {
   let level = event.getLevel()

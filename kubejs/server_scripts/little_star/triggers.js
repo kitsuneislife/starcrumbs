@@ -13,27 +13,27 @@
 // The Star Shower walk and the stargazer counters live in memory only: a
 // restart in the middle of a shower or a stare simply starts that deed over.
 ;(() => {
-  const CHECK_TICKS = 20
+  let CHECK_TICKS = 20
   // Same night window and phase as act1_starfall.js (isShowerNight); that file
   // keeps no start or end signal, so the shower is derived from the same rules.
-  const SHOWER_PHASE = 1
-  const SHOWER_FROM = 13000
-  const SHOWER_TO = 22000
+  let SHOWER_PHASE = 1
+  let SHOWER_FROM = 13000
+  let SHOWER_TO = 22000
   // Joining within this many ticks of dusk still counts as being there at the start.
-  const SHOWER_GRACE = 400
+  let SHOWER_GRACE = 400
   // Quiet moon phases (no event) and midnight, as in album.js noteMoon.
-  const QUIET_PHASES = [3, 5, 6]
-  const MIDNIGHT_FROM = 17000
-  const MIDNIGHT_TO = 19000
+  let QUIET_PHASES = [3, 5, 6]
+  let MIDNIGHT_FROM = 17000
+  let MIDNIGHT_TO = 19000
   // A look straight up is pitch -90; -80 leaves some slack. Samples are one second apart.
-  const GAZE_PITCH = -80
-  const GAZE_SAMPLES = 11
-  const DAY_END = 12000
+  let GAZE_PITCH = -80
+  let GAZE_SAMPLES = 11
+  let DAY_END = 12000
 
-  const FESTIVAL_SEASONS = ['spring', 'summer', 'autumn', 'winter']
+  let FESTIVAL_SEASONS = ['spring', 'summer', 'autumn', 'winter']
   // Quest ids of the four festival quests; the same table as seasons_almanac.js
   // (SHA-256 of "modpack:quest/seasons_kitchen/<key>", stable while the keys are).
-  const FESTIVAL_QUESTS = {
+  let FESTIVAL_QUESTS = {
     '4DAA30C3B0A63EC9': 'spring',
     '3C3C42F8C1D52801': 'summer',
     '27ED857FF5D071F9': 'autumn',
@@ -45,7 +45,7 @@
   // are everywhere) and say nothing of Farmer's Delight crops, so this short list
   // follows the Seeds table in docs/knowledge/hub-seasons-kitchen.md. age is the
   // fully grown value of the block's age property; null means the block itself is the fruit.
-  const PANTRY_CROPS = {
+  let PANTRY_CROPS = {
     'minecraft:potatoes': { season: 'spring', age: 7 },
     'minecraft:carrots': { season: 'spring', age: 7 },
     'farmersdelight:onions': { season: 'spring', age: 7 },
@@ -63,15 +63,15 @@
   }
 
   function root(server) {
-    const data = server.persistentData
+    let data = server.persistentData
     if (!data.contains('littleStar')) data.put('littleStar', {})
     return data.getCompound('littleStar')
   }
 
   function island(server, name, id) {
-    const ls = root(server)
+    let ls = root(server)
     if (!ls.contains(name)) ls.put(name, {})
-    const all = ls.getCompound(name)
+    let all = ls.getCompound(name)
     if (!all.contains(id)) all.put(id, {})
     return all.getCompound(id)
   }
@@ -91,18 +91,18 @@
   let cand = {}
 
   function checkShower(server, level, tod) {
-    const day = Math.floor(level.getDayTime() / 24000)
-    const on = level.getMoonPhase() == SHOWER_PHASE && tod >= SHOWER_FROM && tod <= SHOWER_TO && !level.isRaining()
+    let day = Math.floor(level.getDayTime() / 24000)
+    let on = level.getMoonPhase() == SHOWER_PHASE && tod >= SHOWER_FROM && tod <= SHOWER_TO && !level.isRaining()
     if (on) {
       if (showerNight != day) {
         showerNight = day
         cand = {}
       }
-      const online = {}
+      let online = {}
       server.players.forEach(p => {
-        const key = String(p.getUUID())
+        let key = String(p.getUuid())
         online[key] = true
-        const ok = inOverworld(p) && seesSky(p)
+        let ok = inOverworld(p) && seesSky(p)
         if (tod <= SHOWER_FROM + SHOWER_GRACE) {
           if (ok) cand[key] = true
         } else if (cand[key] && !ok) {
@@ -119,7 +119,7 @@
     // It ended with the night (past SHOWER_TO, same day), not by rain or by sleeping through it.
     if (level.getMoonPhase() == SHOWER_PHASE && tod > SHOWER_TO && tod < 24000 && showerNight == day) {
       server.players.forEach(p => {
-        if (cand[String(p.getUUID())] && inOverworld(p) && seesSky(p)) album().award(p, 'star_shower')
+        if (cand[String(p.getUuid())] && inOverworld(p) && seesSky(p)) album().award(p, 'star_shower')
       })
     }
     cand = {}
@@ -127,13 +127,13 @@
 
   // ------------------------------------------------------------ Stargazer
   // gaze: uuid -> consecutive one-second samples looking straight up.
-  const gaze = {}
+  let gaze = {}
 
   function checkStargazer(server, level, tod) {
-    const phase = Math.floor((level.getDayTime() + 1000) / 24000) % 8
-    const inWindow = tod >= MIDNIGHT_FROM && tod < MIDNIGHT_TO && QUIET_PHASES.indexOf(phase) >= 0 && !level.isRaining()
+    let phase = Math.floor((level.getDayTime() + 1000) / 24000) % 8
+    let inWindow = tod >= MIDNIGHT_FROM && tod < MIDNIGHT_TO && QUIET_PHASES.indexOf(phase) >= 0 && !level.isRaining()
     server.players.forEach(p => {
-      const key = String(p.getUUID())
+      let key = String(p.getUuid())
       if (inWindow && inOverworld(p) && p.getXRot() <= GAZE_PITCH && seesSky(p)) {
         gaze[key] = (gaze[key] || 0) + 1
         if (gaze[key] == GAZE_SAMPLES) album().award(p, 'stargazer')
@@ -147,7 +147,7 @@
   let wasRaining = false
 
   function checkRain(server, level, tod) {
-    const raining = level.isRaining()
+    let raining = level.isRaining()
     if (wasRaining && !raining && tod < DAY_END) {
       server.players.forEach(p => {
         if (inOverworld(p) && seesSky(p)) album().award(p, 'after_rain')
@@ -162,9 +162,9 @@
     if (++ticks < CHECK_TICKS) return
     ticks = 0
     try {
-      const server = event.server
-      const level = server.overworld()
-      const tod = level.getDayTime() % 24000
+      let server = event.server
+      let level = server.overworld()
+      let tod = level.getDayTime() % 24000
       checkRain(server, level, tod)
       if (server.players.isEmpty()) return
       checkShower(server, level, tod)
@@ -179,20 +179,20 @@
   // history is kept here. A year is any four seasons in a row, each festival held.
   FTBQuestsEvents.completed(event => {
     try {
-      const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
-      const season = FESTIVAL_QUESTS[code]
+      let code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
+      let season = FESTIVAL_QUESTS[code]
       if (!season) return
-      const almanac = event.server.persistentData.getCompound('almanac')
-      const serial = almanac.getInt('serial')
+      let almanac = event.server.persistentData.getCompound('almanac')
+      let serial = almanac.getInt('serial')
       event.onlineMembers.forEach(p => {
-        const id = album().islandOf(p)
+        let id = album().islandOf(p)
         if (id == null) return
-        const held = island(event.server, 'feasts', id)
+        let held = island(event.server, 'feasts', id)
         held.putInt(season, serial)
         let min = serial
         let max = serial
         for (let i = 0; i < FESTIVAL_SEASONS.length; i++) {
-          const s = FESTIVAL_SEASONS[i]
+          let s = FESTIVAL_SEASONS[i]
           if (!held.contains(s)) return
           min = Math.min(min, held.getInt(s))
           max = Math.max(max, held.getInt(s))
@@ -208,18 +208,18 @@
   // --------------------------------------------------------------- Pantry
   BlockEvents.broken(event => {
     try {
-      const crop = PANTRY_CROPS[String(event.block.id)]
+      let crop = PANTRY_CROPS[String(event.block.id)]
       if (!crop) return
-      const player = event.player
+      let player = event.player
       if (player == null) return
       if (crop.age != null) {
-        const props = event.block.properties
-        const age = props == null ? null : props.get('age')
+        let props = event.block.properties
+        let age = props == null ? null : props.get('age')
         if (age == null || Number(String(age)) < crop.age) return
       }
-      const id = album().islandOf(player)
+      let id = album().islandOf(player)
       if (id == null) return
-      const pantry = island(player.server, 'pantry', id)
+      let pantry = island(player.server, 'pantry', id)
       if (pantry.contains(crop.season)) return
       pantry.putBoolean(crop.season, true)
       if (FESTIVAL_SEASONS.every(s => pantry.contains(s))) album().award(player, 'pantry')
