@@ -32,6 +32,14 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Diamonds from cobalt.** Cobalt ore leaves molten diamond in the smeltery; the gem cast quest reward turns the act's mining into diamonds. [Tinkers default, measured in the dump]
 - **Boss trophies.** Ignis' ignitium goes into the Wakening Ember instead of a weapon that would outclass Tinkers. [built]
 - **To consider:** Ignis re-summoned with burning ashes on its altar as a repeatable team fight [unverified]; a Bestiary tier for Cataclysm bosses.
+- **Built in P9 L8:** fortresses rebuilt by YUNG's (blaze spawner kept), Ignis fragments into the Ignis spell book, Create: Wizardry for spell automation, Ignis and Monstrosity rematches as repeatable key quests. See [act4-nether.md](act4-nether.md), "Expansion (P9, L8)".
+- **To consider (L8):** a blaze spell book quest row that walks inks, the scroll forge and Create: Wizardry's mana as one automation line; a Blaze Caster that fires a fire spell at a blaze spawner farm.
+
+## Dungeons (built in P9 L8, see [hub-dungeons.md](hub-dungeons.md))
+- **Built:** act-bound advanced loot, Artifacts as dungeon curios and mimics, affixed gear as Tinkers salvage, delves that pay the next key, boss rematches.
+- **Affixed Tinkers tools as rare loot.** A loot function in a KubeJS loot modifier that builds a random-material Tinkers tool and gives it affixes (the selftest already does both) for the hard advanced chest: a Tinkers reward from a dungeon instead of vanilla gear.
+- **Burning dungeon tables.** Theme dungeons use the basic tables; a KubeJS loot modifier keyed on the dungeon's theme could give the act 5 burning theme its own table (L9).
+- **Dungeon depth record.** A scoreboard of keys spent per team, shown at the spawn hub.
 
 ## Act 5 "Blaze" (built in P6, see [act5-blaze.md](act5-blaze.md))
 - **Built:** Blood Calls Blood (superheated mixing multiplies blazing blood from lava), Magma Tide (a gateway of magma cubes that may melt in the smeltery), The Ancient Forge (a boss gateway that pays in debris and the netherite template), the Twelve-Eyed Gate (crafted End portal frames, eyes sealed until the act gate), ichor from blood, knightslime before the End, and the emerald Market (D-033).

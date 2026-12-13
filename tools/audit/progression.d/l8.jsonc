@@ -1,0 +1,34 @@
+// P9 lote L8: act 4 dungeons and magic (docs/knowledge/hub-dungeons.md).
+{
+  "sources": {
+    "4": [
+      // Advanced dungeon chests (kubejs/data/dimdungeons/loot_tables/chests,
+      // the advanced key is an act 4 quest reward). Only act 4 loot (D-075).
+      "tconstruct:raw_cobalt", "tconstruct:cobalt_ingot", "tconstruct:necrotic_bone", "minecraft:diamond",
+      "irons_spellbooks:arcane_essence", "mysticalagriculture:prosperity_shard",
+      "dimdungeons:item_homeward_pearl", "dimdungeons:item_secret_bell", "dimdungeons:item_trophy_1",
+      "entity:artifacts:mimic",
+      // Ignis drops burning knowledge fragments (Cataclysm: Spellbooks loot modifier).
+      "cataclysm_spellbooks:burning_knowledge_fragment",
+      // Create: Wizardry assembles the blaze spell book from an enchanted book,
+      // netherite scrap, blaze powder and lava (all act 4); its recipe is in
+      // ignore_recipes because the audit cannot read sequence steps.
+      "irons_spellbooks:blaze_spell_book"
+    ]
+  },
+  "ignore_recipes": {
+    // Create: Wizardry sequenced assembly: the audit reads only the base
+    // ingredient, not the deploying and filling steps. Failure outputs return
+    // inputs the steps consume, so they are not sources.
+    "irons_spellbooks:sequenced_assembly/alchemist_cauldron": "Create: Wizardry; its steps deploy cinder essence and fill 250 mB mana (arcane essence), both act 4",
+    "irons_spellbooks:sequenced_assembly/hither_thither_wand": "Create: Wizardry; the amethyst shard and ender pearl outputs are failure returns of what its steps deploy",
+    "irons_spellbooks:sequenced_assembly/blaze_spell_book": "Create: Wizardry; the netherite scrap output is a failure return of the scrap its first step deploys"
+  },
+  "expect": {
+    // The Ignis spell path (kubejs/server_scripts/act4_magic.js, D-078); the
+    // monstrous hat needs a netherite mage helmet, so the act 5 template.
+    "cataclysm:ignitium_upgrade_smithing_template": 4,
+    "cataclysm_spellbooks:ignis_spell_book": 4,
+    "cataclysm_spellbooks:monstrous_wizard_hat": 5
+  }
+}
