@@ -6,6 +6,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ### Added
 - Littlestar (Estrelinha), base: her typed speech bubble with a synthesized chime voice, and a 36-sticker island album chapter of the pack's events and cozy deeds, with its count on the HUD. One source in `tools/album/album.jsonc`.
+- Littlestar as a companion: a first-day tour, lines at every act and hub milestone, "ask her" with a fallen star or `/littlestar ask`, gentle hints after a stall, comfort on the first deaths, a goodbye in the credits; album rewards (HUD pennant star, star lamp block, gold booster-pack cover, constellation of initials, sleepy face).
 - Pack base: Minecraft 1.20.1, Forge 47.4.29, managed with packwiz.
 - Performance: Embeddium, Entity Culling (client), FerriteCore, ModernFix, ServerCore, spark.
 - Core: Tinkers' Construct 3.12.1.231 (+ Mantle), Skyblock Builder (+ LibX), Serene Seasons (+ GlitchCore), JEI (+ MezzConfig), Jade.

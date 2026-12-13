@@ -155,11 +155,12 @@ Built as the base of S0–S2; nothing below is seen in a client yet [unverified 
 - Team album with offline members: the award must land on the island, not on the online players.
 - Translating lines: English and Portuguese lengths differ; the 60-character cap applies to both.
 
-## 7. Open decisions (D-241)
-1. Names: decided, "Littlestar" (one word) and "Estrelinha".
-2. Is the Legends page in the album, or does the album stay cozy only (pages 1–4 and secrets, 30 stickers)?
-3. Voice: our synthesized chime (recommended) or kitsuneislife's own recorded syllables, pitched up.
-4. Is the star lamp block worth a new block (KubeJS startup), or is the reward only visual?
+## 7. Decisions (D-241)
+1. Names: decided by kitsuneislife, "Littlestar" (one word) and "Estrelinha".
+2. The Legends page stays (36 stickers) [taken from the study, kitsuneislife may still drop it].
+3. The voice stays synthesized: `/littlestar voice full|simple|off` lets each player tone it down.
+4. The star lamp is a real block (`kubejs/startup_scripts/little_star_blocks.js`), given at 27 stickers.
+5. The album cover is a sticker booster pack: pink while the album fills, gold foil once complete (kitsuneislife, 2026-12-13). Art is mirrored on its axis and checked pixel by pixel; the pack star is drawn by hand so its legs spread outward.
 
 ## 8. Littlestar as a companion (planned 2026-12-13, IDs LS-20+)
 
@@ -170,3 +171,13 @@ kitsuneislife asked for her to walk with the player through the whole pack: onbo
 | E onboarding (LS-20..23) | Greets on first join at the hub (before the island), points at the quest book and "Claim an island"; on the island: a 4-step first-day tour (quests, cobble loop, first night, the sky window and "something stirs"); a hello to a friend who joins an island | `little_star/onboarding.js`, `tools/strings.d/littlestar_onboarding.jsonc` |
 | F journey (LS-24..27) | A line when each act gate quest completes (act ends, next begins), on chapter finals, on the Last Gate and in the credits roll (her goodbye, then the team's sticker counts); postgame Ascension lines | `little_star/journey.js`, `act6_end.js` credits only, `tools/strings.d/littlestar_journey.jsonc` |
 | G guide (LS-28..31) | "Ask Littlestar": use a fallen star (right-click air) or `/littlestar ask` and she answers from context: the next open quest of the current act, tonight's sky event, the album count; gentle hints after long stalls in an act; a comfort line with a tip on the first deaths | `little_star/guide.js`, `tools/strings.d/littlestar_guide.jsonc` |
+
+### As built (2026-12-13)
+All three lotes are merged; the server loads all 45 scripts clean [measured]. Nothing has run with a player [unverified].
+- **Onboarding** (`onboarding.js`): a hub greeting 5 s after the first login; the island tour in six steps, 2 minutes apart; a line on welcome quests; and a hello when someone moves into an island. `/littlestar tour reset` (op). Players who already saw the old hello skip it all.
+- **Journey** (`journey.js`): two lines per act gate, one per hub opening and capstone, plus the finale beats and Ascension tiers 1–4. Each beat plays once per island. Chapter lines wait for 2 quiet minutes. Quest ids come from the generated `quest_ids.js`. In the credits she says goodbye, the last line sleepy, then each member's own sticker count (`rewards.memberCounts`).
+- **Guide** (`guide.js`): "ask her" by right-clicking a fallen star or with `/littlestar ask`. She names the next open quest by its title, then says tonight's event if the island knows it, else the album count. The client translates `{lang.key}` arguments, behind the flag `global.littleStar.keyArgs`.
+  - A stall hint comes after 3 in-game days without progress in an act, at a calm moment, at most once per hint.
+  - On deaths 1–3 she says a comfort line plus a tip. `/littlestar guide reset` (op).
+- **Rewards** (`rewards.js`): the HUD pennant gets a star at 18 stickers; each member gets a star lamp at 27; the cover turns gold and a constellation of the team's initials appears at 36; the HUD counter shows her sleepy face once all three secrets are found.
+- Open: the `SKY` table in `guide.js` copies `sky_hud.js` `EVENTS`; Ascension tiers past IV have no line.

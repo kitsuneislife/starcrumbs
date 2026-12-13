@@ -4,7 +4,7 @@
 
 ## Open
 - **D-003 Distribution.** Private (friends, git + packwiz URL) or public (Modrinth/CurseForge). Decides how strict we are about mod licenses.
-- **D-241 Littlestar's voice and album.** Built as a base (see [little-star.md](little-star.md) section 4): a synthesized chime blip voice and a 36-sticker island album (5 pages and secrets), cosmetic only. Decided by kitsuneislife: the names Littlestar (one word) and Estrelinha. Open: whether the Legends page stays, synthesized or recorded voice, whether the star lamp is a new block; the client test is still to run.
+- **D-241 Littlestar: voice, album and companion.** A synthesized chime voice, a 36-sticker island album with cosmetic rewards, and a companion who greets, guides and closes the story (see [little-star.md](little-star.md) sections 4, 7 and 8). Decided by kitsuneislife: the names Littlestar and Estrelinha, and the booster-pack cover. Taken from the study, open to his veto: the Legends page stays, the voice stays synthesized, the star lamp is a block. The client test is still to run.
 
 ## Decided
 - **D-240 (2026-12-13) Four small touches on top of the HUD.** Event title cards at dusk (not for the Convergence, which has its own), a countdown to the next known event on quiet nights, festival pennant after the date as a font glyph, and an island birthday each season (title, fireworks, cake). Reason: kitsuneislife picked these from the P12 ideas; each reads a system the pack already has (moon calendar, act stages, Almanac festivals and seasons, Skyblock Builder islands).
