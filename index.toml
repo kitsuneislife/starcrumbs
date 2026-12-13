@@ -37,6 +37,10 @@ file = "config/dimdungeons-common-r207.toml"
 hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
+file = "config/farmersdelight-common.toml"
+hash = "bc6f1081c7f27d982905884380ac22e4c61832dd469563c4993cf40d69cfa169"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
@@ -705,6 +709,70 @@ file = "kubejs/data/minecraft/loot_tables/blocks/grass.json"
 hash = "57740a64dc00d5fa874b1df5ef8c2d3cde944b5f0f39cfe969f7f08f143d25f3"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_tables/entities/iron_golem.json"
+hash = "ab073b93b45facdbdb517d64a71c61c5f3ba04ae863a41898eb4373b50699c05"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/armorer.json"
+hash = "20c0f27bd87409a267bee6efbd02f9f7d94aa67523450f31bca54989530cce47"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/beekeeper.json"
+hash = "d0220df788e5b7b027b5f6125fe701c593ca8a8042e69bcb25ac22bd39d1061d"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/butcher.json"
+hash = "0f3f36fa57edb5416bf4f865c64268942df5732721ec3b0afe43459c7e12ea7e"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/cartographer.json"
+hash = "a7b39f86f3d99138fbac6a49bfbe95468c9173a6e1218e374600f2354c825de4"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/cleric.json"
+hash = "2986e9f285453a4b54292d842544e18c27fe3e46353cdb7223786996631ebb60"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/farmer.json"
+hash = "cfb1e0baf32c86062a33383ba3db18b44d3af62df757ecee623ff9a0d17a13b6"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/fisherman.json"
+hash = "cf2069c0cdb66879f5276792d77f3e6d1a338b6ff83c6084bec4716f5db6a9f2"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/fletcher.json"
+hash = "778d30f6edd81b176c7633d7f08cf9968e9ce168d230c7039c5f2602d8d486eb"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/fluix_researcher.json"
+hash = "3ec16d280de1322d5a4713ca6385f7fef0a043edd1121f8341382004f9a7f49e"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/leatherworker.json"
+hash = "18e32bbc391eda21c1ae57de00fc0480b27a28e971c613ded0a251a596b4ac03"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/librarian.json"
+hash = "2a22688011186374882a7053440e9e428f1118544a139b80774c14909dfd24d4"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/mason.json"
+hash = "553b2c79718eae588ac872d74b2f12fd8ac311698b2fca4ae8d9ff7807cac833"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/shepherd.json"
+hash = "0d6887d16c04ca1cc248884f9893c001c2c00a7000f13dfdf57c6fa1b73620be"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/toolsmith.json"
+hash = "29cccc51e75c1da66761133f454aefc18cb284cdfe5607f8f27e33733de90036"
+
+[[files]]
+file = "kubejs/data/modpack/default_villager_trades/weaponsmith.json"
+hash = "5a6991f89e53915b3cf7b8e68b6fc00045be6f259b28e8e2ea9f36510086093e"
+
+[[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
@@ -743,6 +811,10 @@ hash = "f9505d2710597f56094378ccfd6c566438bafb0d55c491f466f7b5bf9c796f49"
 [[files]]
 file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
 hash = "522691a4017b331332266548c3561a977d170983b8fa30167017b8b6fdc409ed"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/structure/wilds/map_villages.json"
+hash = "f6037dd1b3c8b9f551d19004a5e5cdf6746221fe2ab70795f54b5054426860f8"
 
 [[files]]
 file = "kubejs/data/modpack/tinkering/materials/definition/awakened_draconium.json"
@@ -963,6 +1035,10 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
 hash = "088082201aee4f17de19d1a20b38a4a28424bad5a4624f3750641b34141408ea"
+
+[[files]]
+file = "kubejs/server_scripts/wilds_structures.js"
+hash = "f368abb45bf00a556dc5a8666ab3695c4abfa072566a5e48883588e702e637f6"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
@@ -1508,6 +1584,11 @@ metafile = true
 [[files]]
 file = "mods/trashslot.pw.toml"
 hash = "4d18e1f93525f313ccba193e0600373f4c117616fda26dcb33bf3361d106dca0"
+metafile = true
+
+[[files]]
+file = "mods/villagerstradingplus.pw.toml"
+hash = "fb50e9b1f925453bbbaed3fb99eaba22fcd490822da9c9a142e9aa3f1a6c1a67"
 metafile = true
 
 [[files]]
