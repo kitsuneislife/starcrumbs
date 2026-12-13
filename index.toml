@@ -26,7 +26,7 @@ hash = "ec3aeb833f6cc85bb56af922b86d18a333533285f61da216ee8678e1ae302b1e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
-hash = "6a2dd9a2dac86734bd8d5d491cc164310841519df5bfa9a974c666ef55840fe0"
+hash = "9547edab4f0b8748bac772db52759dc1eb1ca6a708183696874ccf570ecb98a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
@@ -46,7 +46,11 @@ hash = "5484de8d26457edd48270db5cf9a22a2e70dd774c220af6c6bd8aa435395ffdd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "4f51e84a0f6de98ad6e37b2a412e87d72e2a2a5916d048271eb34c7608a0b9d9"
+hash = "819ed8e2536a61c8b91203399dba7b9b85959ddef23f02f339c288af339c146e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/coop.snbt"
+hash = "991875d6d8c9608a3137e8204de2ef305e5d065f305964e310d62ce6141357fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
@@ -105,6 +109,10 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "config/waystones-common.toml"
+hash = "3b467c33b4a2d3538f865137b083f34b644074099773ebe08ac6f88c4eaeb075"
+
+[[files]]
 file = "defaultconfigs/dimdungeons-server.toml"
 hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
 
@@ -113,12 +121,20 @@ file = "defaultconfigs/irons_spellbooks-server.toml"
 hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
+file = "defaultconfigs/sophisticatedbackpacks-server.toml"
+hash = "add95b0b8a3779ba84b5f5c631a24d0ac895cce27a00a9fa9183fa19923194ba"
+
+[[files]]
+file = "defaultconfigs/tinkerslevellingaddon-server.toml"
+hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
+
+[[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "de19946541c9ac1a7e56aedf09e940d31ca47d6a52ca6561214453a34e47b775"
+hash = "9c93e94499bce0f92e5017332d381e1c5b3505c826a0b76eca11ac5439abaaa7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "7ee761d7090b5d350d429ded768379d0464c46247b127c56f896375f9de211ff"
+hash = "2c82bdf587e5733a6010daf6024fafd53b808cdc04a257a18fd7e1a759291eef"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -165,6 +181,10 @@ file = "kubejs/server_scripts/act1_resources.js"
 hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
+file = "kubejs/server_scripts/act2_island_life.js"
+hash = "8db3d563d34ecdc246c8d2efdb0005a8d8d44f98479a11b45bb15dc192a354b0"
+
+[[files]]
 file = "kubejs/server_scripts/act2_smeltery.js"
 hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 
@@ -183,6 +203,10 @@ hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
 hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
+
+[[files]]
+file = "kubejs/server_scripts/coop_hub.js"
+hash = "94f152ce95f1686ae0f77be67e83adbd87e9955c295f74b33dbe0e643063fc97"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
@@ -211,6 +235,10 @@ hash = "a01e497124d152b0c82ba33ed0c7c6bf3048cb87069304444a8e9cfc1b275222"
 [[files]]
 file = "kubejs/startup_scripts/act6_island_guard.js"
 hash = "82f459a548c75cf1e15f792c8f89b2d3693d300c43f3d1b08b9c170efb7a14de"
+
+[[files]]
+file = "kubejs/startup_scripts/coop_events.js"
+hash = "286f0b1e43512f9c094b5562eec45d788155cd671f9b76ba10bc9cd41f543537"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
@@ -284,6 +312,11 @@ metafile = true
 [[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "8dd23156830a68809e6449dbd64b83a47de1b1fa36c95785662ce5d04b39102b"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "d74c24dc8f27226c5aafecf82718dbc03f261d4ddbc2008ba388120a152753bb"
 metafile = true
 
 [[files]]
@@ -379,6 +412,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "6fc7f6ca09b034c81402321a7d8439e4233741d3d04673060e9ab15ca715f668"
+metafile = true
+
+[[files]]
+file = "mods/jade-addons-forge.pw.toml"
+hash = "2e88de6ccb041493cc6fa75ce102892ddb88529d5c380ba288c7b5f928a4f998"
 metafile = true
 
 [[files]]
@@ -487,6 +525,16 @@ hash = "24a6f971c37b4d8c0649bdc76758e0a65ee7306961697adc031d0519e0283dcd"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "86a8342a11a6d7a0d5333ea6a2c80ff3d6aafc61ac4c950ba8313f950f74bf42"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "be28847a25d31cddc4bf0ab97d1495178e91c15b2c713f8cd365f60ca450fd0d"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "0be4976227df8e261fd362889bf8e85b93e224d1b1c3cd2a11b73a9de3b64083"
 metafile = true
@@ -507,6 +555,11 @@ hash = "9307e6dd4d1703a5bcf1353f7fde2f6ab17ef4f9b05f9fd6698b7fd2a15a031b"
 metafile = true
 
 [[files]]
+file = "mods/tinkers-levelling-addon.pw.toml"
+hash = "9a999e8eba22d2fd0d007efd92b16d74f568c671925c3cca542f060b43b72250"
+metafile = true
+
+[[files]]
 file = "mods/tinkers-with-enchants.pw.toml"
 hash = "c49cdb921c1759fb6b25748ddbd7aff7e3f8c45a4e14618a7a1a50a97e7eaf67"
 metafile = true
@@ -514,4 +567,9 @@ metafile = true
 [[files]]
 file = "mods/trashslot.pw.toml"
 hash = "4d18e1f93525f313ccba193e0600373f4c117616fda26dcb33bf3361d106dca0"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "1dc6ca31c7b6912c494caa2a4f5f9f7250af50fbeb9ce9141ae9b741f9861987"
 metafile = true
