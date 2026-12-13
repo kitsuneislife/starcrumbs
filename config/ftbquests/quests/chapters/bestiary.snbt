@@ -598,6 +598,30 @@
 			rewards: [{ id: "6E0D9C2D0F951A9F", type: "xp", xp: 300 }]
 		}
 		{
+			id: "637E67C2AC40DA73"
+			x: 0.0d
+			y: 69.0d
+			shape: "circle"
+			icon: "cataclysm:gauntlet_of_guard"
+			title: "{modpack.quest.bestiary.l22_ender_guardian.title}"
+			description: ["{modpack.quest.bestiary.l22_ender_guardian.desc0}"]
+			dependencies: ["12F209DAA290594D"]
+			tasks: [{ id: "04412F4239F7790D", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
+			rewards: [{ id: "37A7B6E9009D6B20", type: "xp", xp: 200 }]
+		}
+		{
+			id: "1CECED8DEEFA046A"
+			x: 2.0d
+			y: 69.0d
+			shape: "circle"
+			icon: "draconicevolution:chaos_shard"
+			title: "{modpack.quest.bestiary.l22_chaos_guardian.title}"
+			description: ["{modpack.quest.bestiary.l22_chaos_guardian.desc0}"]
+			dependencies: ["637E67C2AC40DA73"]
+			tasks: [{ id: "18172FA183CAEEFD", type: "kill", entity: "draconicevolution:draconic_guardian", value: 1L }]
+			rewards: [{ id: "76B933631B242984", type: "xp", xp: 400 }]
+		}
+		{
 			id: "66F1D4758CC65B8C"
 			x: 2.0d
 			y: 8.0d

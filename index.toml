@@ -58,7 +58,7 @@ hash = "03f8f46e11792bdcfaa9ebf96a27ab7a3f8e4edfdba3f60ba4695672e297ee4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
-hash = "aea9d46300cf2c8050722e061d6103a645788c8146ad2d3567eaa40125ad5bf7"
+hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -66,7 +66,7 @@ hash = "f63d56a9eef61d83b1e53dd70231e749afcdd9a7fdcc277c81f23bfdf606b70a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "b54b6a2cca4b0bcdbf3581711dc0b0fd21c4893295523c66b7fcbfc6edae9c3e"
+hash = "077bbac38759d8ef554e27d302dd7ab02b3e17f1617b529a8678ac5c6f4e9d77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7c3f9452f7e14db77b21be776996f299f2ac4d35e70efc020a1eed651fb75ef6"
+hash = "b33c19d8741f809464dc8b62668fd8ac73c609d4fdbd987b1f90c296d2bfcb36"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d73e1e3ed9add468294af50e61de30734966d3a9d6ec4ffeb7e64b58bc43553f"
+hash = "023da5da7841bdc46251aebc49069e7137b718171e6a7a9ce47d8ce45eb9d22d"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -227,6 +227,10 @@ hash = "a3fd1ce0ed78504a3a2681d64a923fa27d595148c8002683207c99681000057a"
 [[files]]
 file = "kubejs/client_scripts/act6_draconic.js"
 hash = "d8cb8d913b25203cf4ec6324b40a4c91ad81c2f6eb204d9903984297e0dbae70"
+
+[[files]]
+file = "kubejs/client_scripts/act6_purpose.js"
+hash = "5e022e12068cba9bf59b341c0f9ede1e8b58ae223b811173880bda714f750ac1"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -314,7 +318,7 @@ hash = "655e63031867d6ba6b7f40f4f5afb20073d2813bcd4a694da78f42dbae95c806"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
-hash = "c4a9680edf38896abfd190d3e28c838660b5fd6a7cbea21972a2e66d35ed9a00"
+hash = "cd28fd9ac7456fec9d4c4c74ea6604761f88bda484aee37c9089be193f8295ef"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/frozen_throne.json"
@@ -322,7 +326,7 @@ hash = "847a885c9e01d8719e3166ff1f24187e34aec7dbc3d306c0ae1de9d6d2e5b6dd"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
-hash = "dbad70e8cff26fc6a96e5da15bc14ffdc124015451d92fd91afe800cecbfc591"
+hash = "ed7744773682e46d2496337f28dca69ad53f359f3b6dfddc7b27304e9bdb6276"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/magma_tide.json"
@@ -462,7 +466,11 @@ hash = "6d6e27a5248ce1b5e48a2a69afa8474c14f902a64eff064493fb2d5f4a4e308a"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
-hash = "b35bf1695ce2abc8d0cf700f47987faec7530f5a4e093519ca67015cc46ad92c"
+hash = "cb5b9920f9981cbed3419c9424b2aa1c853a96ceadaaab14238509dfc1208386"
+
+[[files]]
+file = "kubejs/server_scripts/act6_links.js"
+hash = "64ebc0c02b111f707547a8ad699d4ba065ec0d09523f898fcea86bdc4fc12dc4"
 
 [[files]]
 file = "kubejs/server_scripts/act6_postgame.js"
@@ -542,7 +550,7 @@ hash = "489bc54e1e73385012ce10a37094ef051c05d19de1a065aaed42b8f7800d4d3a"
 
 [[files]]
 file = "kubejs/startup_scripts/act6_island_guard.js"
-hash = "6b6a983ee305398b697f4d3b1fe3a6712282eac934c987f8cc03cad6b05ff717"
+hash = "9c39c79d3c873cd5f6e271f1702c2dcdf69668fb915e80c4b151671c75730310"
 
 [[files]]
 file = "kubejs/startup_scripts/coop_events.js"

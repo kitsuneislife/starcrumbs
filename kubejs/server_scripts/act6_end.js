@@ -30,7 +30,8 @@
   const MYTHIC = ['apotheosis:mythic', 'apotheosis:ancient']
 
   // Milestones of the chronicle, in story order. `adv` is the advancement that
-  // records it; the others are recorded by this script.
+  // records it, `stage` the act gate stage polled with the legend check (P11
+  // L22: the Act IV and Act V gates); the others are recorded by this script.
   const MILESTONES = [
     { key: 'arrival' },
     { key: 'first_tool', adv: 'tconstruct:tools/tinker_tool' },
@@ -39,6 +40,8 @@
     { key: 'brass', adv: 'create:brass' },
     { key: 'nether', adv: 'minecraft:story/enter_the_nether' },
     { key: 'foundry', adv: 'tconstruct:foundry/structure' },
+    { key: 'ember', stage: 'blaze' },
+    { key: 'portal', stage: 'end' },
     { key: 'end', adv: 'minecraft:story/enter_the_end' },
     { key: 'dragon', adv: 'minecraft:end/kill_dragon' },
     { key: 'network', adv: 'ae2:main/controller' },
@@ -144,6 +147,20 @@
     let team = teamOf(player)
     if (team == null) return false
     return recordMilestone(player.getServer(), team.getId(), key, player.getName().getString())
+  }
+
+  // Records the gate milestones a player's stages show. A gate passed before
+  // this check existed is skipped once a later milestone is in the chronicle,
+  // so an old world never writes a late day out of story order.
+  function recordStageMilestones(server, player) {
+    let team = teamOf(player)
+    if (team == null) return
+    let chronicle = child(child(act6Data(server), 'chronicle'), String(team.getId()))
+    MILESTONES.forEach((m, i) => {
+      if (m.stage == null || chronicle.contains(m.key) || !player.stages.has(m.stage)) return
+      let later = MILESTONES.slice(i + 1).some(n => chronicle.contains(n.key))
+      if (!later) recordFor(player, m.key)
+    })
   }
 
   function isCrowned(server, uuid) {
@@ -286,6 +303,7 @@
     event.server.getPlayerList().getPlayers().forEach(player => {
       try {
         checkPlayer(event.server, player)
+        recordStageMilestones(event.server, player)
       } catch (err) {
         console.error(`act6: legend check failed for ${player.getName().getString()}: ${err}`)
       }
@@ -500,6 +518,11 @@
     check('chronicle keeps story order and first entry', () => lines.length == 2 && lines[0].key == 'arrival' && lines[1].who == 'A')
     act6Data(server).getCompound('chronicle').remove(fake)
 
+    check('act gates sit between the foundry and the end', () => {
+      let keys = MILESTONES.map(m => m.key)
+      return keys.indexOf('foundry') < keys.indexOf('ember') && keys.indexOf('ember') < keys.indexOf('portal') &&
+        keys.indexOf('portal') < keys.indexOf('end')
+    })
     check('chronicle book has cover, pages and thanks', () => chronicleBook(server, null, lines).nbt.getList('pages', 8).size() == 3)
     check('engraving adds a lore line', () => {
       let stack = tool(['unbreakable'])
@@ -507,11 +530,37 @@
       return stack.nbt.getCompound('display').getList('Lore', 8).size() == 1
     })
 
+    // Recipe links (act6_links.js, P11 L22): the new recipe holds the linked
+    // part and the default it replaces is gone.
+    let recipes = server.getRecipeManager()
+    ;(global.act6Links || []).forEach(link => {
+      check(`link ${link.part} -> ${link.id}`, () => {
+        let made = recipes.byKey(new ResourceLocation(link.id))
+        if (!made.isPresent() || recipes.byKey(new ResourceLocation(link.removed)).isPresent()) return false
+        let part = Item.of(link.part)
+        let found = false
+        made.get().getIngredients().forEach(ing => { if (ing.test(part)) found = true })
+        return found
+      })
+    })
+    check('five recipe links are declared', () => (global.act6Links || []).length == 5)
+    check('infused breath comes from a mana pool', () => global.act6InfusedBreath != null &&
+      recipes.byKey(new ResourceLocation(global.act6InfusedBreath)).isPresent())
+
     let gateId = new ResourceLocation('modpack', 'last_gate')
     check('last gate recipe is loaded', () => server.getRecipeManager().byKey(gateId).isPresent())
     try {
       let GatewayRegistry = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')
       check('last gate gateway is loaded', () => GatewayRegistry.INSTANCE.getValue(gateId) != null)
+      check('last gate has a wave per act and the harbinger', () => GatewayRegistry.INSTANCE.getValue(gateId).waves().size() == 7)
+      // The island guard (startup act6_island_guard.js) covers every gate mob,
+      // not only Cataclysm ones: a gate blaze may not set the island on fire.
+      check('island guard knows a gate blaze from a wild one', () => {
+        let wild = server.overworld().createEntity('minecraft:blaze')
+        let gated = server.overworld().createEntity('minecraft:blaze')
+        gated.getPersistentData().putString('gateways.owner', 'selftest')
+        return !global.act6IsGateMonster(wild) && global.act6IsGateMonster(gated)
+      })
     } catch (err) {
       check(`last gate gateway lookup (${err})`, () => false)
     }

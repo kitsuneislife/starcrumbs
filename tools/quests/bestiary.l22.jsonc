@@ -1,0 +1,35 @@
+// Bestiary pages for the two End guardians (P11 lote L22), in the band
+// y 68.5 to 70.5 reserved for this lote (docs/knowledge/expansion-p11.md).
+// Loot from the Cataclysm jar (loot_tables/entities/ender_guardian.json) and
+// the Draconic config (chaos islands, config/brandon3055/DraconicEvolution.cfg).
+{
+  "extends": "bestiary",
+  "quests": [
+    {
+      "key": "l22_ender_guardian",
+      "x": 0, "y": 69, "shape": "circle",
+      "icon": "cataclysm:gauntlet_of_guard",
+      "deps": ["ender_golem"],
+      "title": { "en": "The Ender Guardian", "pt": "O Guardião do Ender" },
+      "description": {
+        "en": ["It sleeps in the heart of the Ruined Citadel until a &bvoid eye&r wakes it. Its fists pull you in and its void runes rise from the floor: keep moving. It drops the &bGauntlet of Guard&r, which the Last Gate key consumes."],
+        "pt": ["Ele dorme no coração da Cidadela Arruinada até um &bolho do vazio&r acordá-lo. Os punhos puxam vocês e as runas do vazio sobem do chão: continuem se movendo. Ele derruba a &bManopla da Guarda&r, que a chave do Último Portal consome."]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ender_guardian", "value": 1 } ],
+      "rewards": [ { "type": "xp", "value": 200 } ]
+    },
+    {
+      "key": "l22_chaos_guardian",
+      "x": 2, "y": 69, "shape": "circle",
+      "icon": "draconicevolution:chaos_shard",
+      "deps": ["l22_ender_guardian"],
+      "title": { "en": "The Chaos Guardian", "pt": "O Guardião do Caos" },
+      "description": {
+        "en": ["The dragon's darker sibling guards the chaos islands, at y 80 every 10,000 blocks out in the End. Its chaos crystals shield and heal it: break them first. It leaves chaos shards, the last material of the Draconic tier."],
+        "pt": ["O irmão mais sombrio do dragão guarda as ilhas do caos, em y 80 a cada 10.000 blocos no Fim. Os cristais do caos o protegem e o curam: quebrem-nos primeiro. Ele deixa fragmentos do caos, o último material do nível draconium."]
+      },
+      "tasks": [ { "type": "kill", "entity": "draconicevolution:draconic_guardian", "value": 1 } ],
+      "rewards": [ { "type": "xp", "value": 400 } ]
+    }
+  ]
+}
