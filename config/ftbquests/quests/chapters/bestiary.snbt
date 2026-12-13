@@ -213,6 +213,18 @@
 			tasks: [{ id: "65A3A057EA18C042", type: "kill", entity: "minecraft:ghast", value: 2L }]
 			rewards: [{ id: "3874C8A85E2E9B49", type: "item", item: "minecraft:ghast_tear", count: 2 }]
 		}
+		{
+			id: "459F33CA251C7169"
+			x: 2.0d
+			y: 16.5d
+			shape: "circle"
+			icon: "minecraft:chest"
+			title: "{modpack.quest.bestiary.l8_mimic.title}"
+			description: ["{modpack.quest.bestiary.l8_mimic.desc0}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			tasks: [{ id: "4BE7242C55AD8A7B", type: "kill", entity: "artifacts:mimic", value: 1L }]
+			rewards: [{ id: "16740E0AFD45DC05", type: "item", item: "dimdungeons:item_homeward_pearl", count: 1 }]
+		}
 	]
 	quest_links: [ ]
 }

@@ -10,7 +10,7 @@ The act starts when the act 3 gate unseals the portal (D-010). The Nether is rea
 | Cobalt ore | `#minecraft:is_nether` (Tinkers) | console test: ore in 2 chunks [measured] |
 | Nether quartz | vanilla ore | console test [measured] |
 | Soulstone | Mystical Agriculture ore in the Nether | console test [measured] |
-| Fortress, bastion | vanilla structures | `locate` tests [measured] |
+| Fortress, bastion | YUNG's Better Nether Fortresses (D-076), vanilla bastion | `locate` tests [measured] |
 | Burning arena (Ignis), soul black smith (netherite monstrosity) | Cataclysm structures | `locate` tests [measured] |
 | Crying obsidian | piglin bartering, ruined portals | vanilla [inferred] |
 | Diamonds | cobalt ore byproduct in the smeltery (25 mB per raw ore, 100 mB per gem) | Tinkers default recipe, read in the dump [measured] |
@@ -43,7 +43,7 @@ The team forges a **Wakening Ember** (shaped: ignitium ingot from Ignis, four am
 | Gateways | basic gates (blaze, enderman, slime), emerald grove, overworldian nights: each needs blaze rods, an eye of ender or magma cream | the slime gate takes magma cream in place of an ender pearl, since its other inputs are act 2-3; other recipes kept; rewards are entity loot, none holds blazing blood or the heart. Endless blaze and hellish fortress stay act 5 (L3) |
 | Cataclysm | Ignis, netherite monstrosity | gear recipes removed, infernal forge drop removed; ignitium feeds the ember (D-027) |
 | Create | blaze burner | caught in an empty blaze burner; it heats the compacting basin |
-| Dimensional Dungeons | advanced key | quest reward `/dimdungeons givekey advanced`; the advanced loot holds diamond gear, ancient debris, ghast tears and shulker boxes (see risks) |
+| Dimensional Dungeons | advanced key | quest reward `/dimdungeons givekey advanced`; act 4 loot tables and room pools since P9 L8 (D-075, [hub-dungeons.md](hub-dungeons.md)) |
 
 ## Quests
 Chapter `tools/quests/act4_nether.jsonc` (order 4, bilingual, 32 quests): crossing, Nether trade and fortress, cobalt and the gem cast, the living geode and amethyst bronze, the blaze burner and deep stone, Iron's Spells, Apotheosis, Mystical Agriculture, the bosses, the ember and the gate. The first quest depends on the act 3 gate `act3_slime_brass/seal`. New task types in `tools/build-quests.ps1`: `dimension`, `structure`, `gamestage`. The Bestiary gains an act 4 row (`a4_` keys): blaze, wither skeleton, piglin, magma cube, ghast.
@@ -53,3 +53,17 @@ Chapter `tools/quests/act4_nether.jsonc` (order 4, bilingual, 32 quests): crossi
 - `tools/tests/act4.txt`: portal seal, structures located, ores counted without changing the world (`clone ... filtered` into the empty space above the roof), no heart without the stage, items registered.
 - `pwsh tools/audit/audit.ps1`: 0 skips [measured]. After the merge with act 3 (sugar cane, so books) and soul-stained lapis (D-044), the enchanting table and simple reforging table are reachable in act 4: the audit shows 0 late or unreachable [measured].
 - Not testable from the console: the positive heart drop (needs a player with the stage), the ember ritual, boss fights and Apotheosis affixes on Tinkers tools [unverified in game].
+
+## Expansion (P9, L8)
+Lote L8 of P9 ([expansion-p9.md](expansion-p9.md)) gave act 4 a real fortress, magic that feeds on boss trophies, Create automation for spells and act-bound dungeon loot. Research: [research/notes/2026-12-12-p9-l8-act4-dungeons-magic.md](research/notes/2026-12-12-p9-l8-act4-dungeons-magic.md). The dungeon side is in [hub-dungeons.md](hub-dungeons.md).
+
+| Mod (version, side) | Role | Pack changes |
+|---|---|---|
+| YUNG's Better Nether Fortresses 1.20-Forge-2.0.6 + YUNG's API 4.0.6 (both) | replaces vanilla fortresses; each has a forced blaze spawner, fortress spawns and nether wart (D-076) | quest `fortress` and `act4.txt` locate `betterfortresses:fortress`; Apotheosis affix (35%) and gem (25%) rules for `betterfortresses:chests/*` in `config/apotheosis/adventure.cfg` |
+| Artifacts 9.5.20 + Cloth Config 11.1.136 (both) | curios from dungeons only (D-077) | `config/artifacts/common.json5` (world chests, mobs, cows, archaeology, campsites off); `kubejs/data/artifacts/loot_tables/artifact.json` (no infinite food, strongest rarer); game rules in `kubejs/server_scripts/dungeons_loot.js` |
+| Cataclysm: Spellbooks 1.2.9 + AzureLib 3.2.13 (both) | Ignis fragments, Ignis spell book and wizard armor, monstrous wizard hat (D-078) | `kubejs/server_scripts/act4_magic.js`: blades and elytra chestplates removed, ignitium template from 3 fragments + ignitium + netherrack; `kubejs/startup_scripts/act4_spellbooks_attributes.js` silences its laser beam attribute errors |
+| Create: Wizardry 0.4.2 (both) | Create recipes for inks, runes, scrolls, mana and the Blaze Caster (D-079) | none; its Enchantment Industry recipes stay inactive unless that mod is added |
+
+Quests: the act 4 fortress and boss texts now name the new fortress, the burning fragments and the horn's later use; the Dungeons hub (order 24) holds the delves, boss rematches and spell gear; the Bestiary gains the mimic.
+
+Checked (2026-12-12): `/dungeons selftest` in `tools/tests/act4.txt` rolls each advanced table 200 times (items, no act 5+ item, an artifact), puts rare affixes on a random Tinkers pickaxe and rebuilds its stats, checks the spell recipes and the Artifacts game rules. Gate: `build-quests` 11 chapters, 236 quests; smoke `-Fresh -Dump -Tests` Done, 0 crashes, 0 ERROR/FATAL, 55 TEST PASS, 0 fail; audit 0 skips, 0 late or unreachable, 0 unmapped [measured]. The audit cannot read Create sequenced assembly steps, so three Create: Wizardry recipes are in `tools/audit/progression.d/l8.jsonc` ignore_recipes with their real inputs noted. Not testable from the console: Artifacts curios rendering, fortress visuals, AzureLib models, Create: Wizardry blocks in use, boss drops in a real fight [unverified in game].

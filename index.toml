@@ -2,11 +2,15 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/apotheosis/adventure.cfg"
-hash = "93599383c980967112b9bdbb0d416f10cb71cea89b0740aec4e7cf1c4f90314f"
+hash = "4d4fdc4902ce260d572dc300d5ed0cde07821abd78712de6b411d5b02df512dd"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
 hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
+
+[[files]]
+file = "config/artifacts/common.json5"
+hash = "9c693a64785db62ec782a0170cedc0f59ab6ffbc7b6b74884228614d0447fc33"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -18,7 +22,7 @@ hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
 [[files]]
 file = "config/dimdungeons-common-r207.toml"
-hash = "a236995ddc55a0e85ca8141816a50b3266118f14fa7b0eb7c90666a2edf37725"
+hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
@@ -34,7 +38,7 @@ hash = "5c1b442f578e5c4fab8b4c6b89570a767e02346983b620aa36705f68fdf8ce21"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "5cc89090d738f9e4cdba60d2725e5ed7c8264634f0e1447602b7ea686a1961fd"
+hash = "f80883a2cb322ad6f059df93d6d2ae4cecbab187fc4c2f441172723ba17eb2ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -46,7 +50,11 @@ hash = "5484de8d26457edd48270db5cf9a22a2e70dd774c220af6c6bd8aa435395ffdd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "4f51e84a0f6de98ad6e37b2a412e87d72e2a2a5916d048271eb34c7608a0b9d9"
+hash = "321375e8e758259b5fc36582e16cc95374eabdf607ad71798beff544beb4de4b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeons.snbt"
+hash = "1a1064626c97f42a90d9aa3bcea450ec8d6c0ac9d96852f2139fda3a3721b8d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
@@ -114,19 +122,31 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "de19946541c9ac1a7e56aedf09e940d31ca47d6a52ca6561214453a34e47b775"
+hash = "4edc5671465c53e8a6c644c827ca942ada06df3247be951bd00b0adffe22eb20"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "7ee761d7090b5d350d429ded768379d0464c46247b127c56f896375f9de211ff"
+hash = "0585775b9349d399625c67d190fd63ae295e82d45e340c799443a046777faf3d"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
 
 [[files]]
+file = "kubejs/data/artifacts/loot_tables/artifact.json"
+hash = "763895ce310c2980b8a7ef12397bed4a69e25409d0821e500559e8b5ceaedec8"
+
+[[files]]
 file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
 hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_easy.json"
+hash = "02679a6bb773bc6491074ab818f3f56f874c302ce57c595e39d7e1822871e437"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_hard.json"
+hash = "ea4b5c554e587c9e7c2922ec72787d9ad266318c48967abbf24749d533407301"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json"
@@ -135,6 +155,10 @@ hash = "8e6cce09453fe28a7656cd9b4b412284159d785a8e46bd55e7cb53bd1861fb7b"
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_hard.json"
 hash = "203f86e57df166e62781547087958f0d16ce13c95841f3cd3b749b3c9f9529d3"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_crazy.json"
+hash = "841b505d9179aacd269480ae081d3180d1e706db3842a16f611269a94ad2bdbb"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_lucky.json"
@@ -173,6 +197,10 @@ file = "kubejs/server_scripts/act3_slime_brass.js"
 hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
 
 [[files]]
+file = "kubejs/server_scripts/act4_magic.js"
+hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
+
+[[files]]
 file = "kubejs/server_scripts/act4_nether.js"
 hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 
@@ -183,6 +211,10 @@ hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
 hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
+
+[[files]]
+file = "kubejs/server_scripts/dungeons_loot.js"
+hash = "986380746be07d51f13561065d245495478b7192bc8a8b939b8825750e485764"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
@@ -203,6 +235,10 @@ hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
 hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
+
+[[files]]
+file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
+hash = "9932fef75d4eddd9f135b46993692a7c523e2069d9c9cfc50f69e08f917173e9"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
@@ -242,6 +278,16 @@ hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
+file = "mods/artifacts.pw.toml"
+hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
+metafile = true
+
+[[files]]
+file = "mods/azurelib.pw.toml"
+hash = "bc506bb9fa72f56d089e1abcab0e18f31722be4b511bc57ae14b100b8da591c0"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
@@ -252,8 +298,18 @@ hash = "ff2aa5045d98d0303e288dd37a1613c6376d8cfe2c829219e6e7283fb86008bb"
 metafile = true
 
 [[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "46d7e45a470ab4280c68c2d435214ee63a1c016c426d889d9deee049c6f39a08"
+metafile = true
+
+[[files]]
 file = "mods/catalogue.pw.toml"
 hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
@@ -284,6 +340,11 @@ metafile = true
 [[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "8dd23156830a68809e6449dbd64b83a47de1b1fa36c95785662ce5d04b39102b"
+metafile = true
+
+[[files]]
+file = "mods/create-wizardry.pw.toml"
+hash = "39bb49bbc9d9dae23c1d5313b52b9faeb36dcc0e08bfb56b2d109d5fb32a20eb"
 metafile = true
 
 [[files]]
@@ -514,4 +575,14 @@ metafile = true
 [[files]]
 file = "mods/trashslot.pw.toml"
 hash = "4d18e1f93525f313ccba193e0600373f4c117616fda26dcb33bf3361d106dca0"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "152c6732da180e958fb29f492bae2e468d4dfd423ce4d3d0d31ef31c2eec6c61"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "3ca605850961bbfb53cd2737349acb6cff01e452cce9f32c2da6c0593d89eda7"
 metafile = true

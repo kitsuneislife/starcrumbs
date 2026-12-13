@@ -6,7 +6,7 @@ scoreboard objectives add a4 dummy
 # A real Nether (config/skyblockbuilder/dimensions.json5): its structures exist.
 # `locate` stores 0 or more on success and leaves the score alone on failure.
 scoreboard players set #fortress a4 -1
-execute in minecraft:the_nether store result score #fortress a4 run locate structure minecraft:fortress
+execute in minecraft:the_nether store result score #fortress a4 run locate structure betterfortresses:fortress
 execute if score #fortress a4 matches 0.. run say TEST PASS nether fortress located
 execute unless score #fortress a4 matches 0.. run say TEST FAIL no nether fortress
 scoreboard players set #bastion a4 -1
@@ -78,3 +78,14 @@ execute unless entity @e[type=minecraft:item,x=4,y=222,z=4,distance=..1,nbt={Ite
 kill @e[type=minecraft:item,x=4,y=222,z=4,distance=..1]
 fill 2 220 2 6 224 6 minecraft:air
 forceload remove 0 0 15 15
+
+# P9 L8 (docs/knowledge/hub-dungeons.md). Pure checks inside
+# kubejs/server_scripts/dungeons_loot.js: 200 rolls of each advanced dungeon
+# table give items and an artifact but nothing from acts 5 and 6; Apotheosis
+# puts affixes on a random-material Tinkers pickaxe and they survive a stat
+# rebuild; the Artifacts game rules are applied on server start.
+dungeons selftest
+scoreboard players set #rule a4 -1
+execute store result score #rule a4 run gamerule artifacts.everlastingBeef.enabled
+execute if score #rule a4 matches 0 run say TEST PASS everlasting beef is disabled
+execute unless score #rule a4 matches 0 run say TEST FAIL everlasting beef is enabled
