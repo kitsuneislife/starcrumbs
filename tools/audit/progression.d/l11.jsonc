@@ -1,0 +1,21 @@
+// Lote L11 (P10, Act 1 purpose): sources and expectations for the Act 1
+// links into Create and Tinkers and the Starfall event.
+// Design: docs/knowledge/act1-spark.md#expansion-p10-l11 (D-105 to D-110).
+{
+  "sources": {
+    "1": [
+      // Starfall drops a fallen star on clear nights (act1_starfall.js).
+      "modpack:fallen_star",
+      // Placed organic compost ripens into rich soil in the world.
+      "farmersdelight:rich_soil"
+    ]
+  },
+  "expect": {
+    // Act 1: straw goods, compost and the Experienced modifier (D-107).
+    "farmersdelight:canvas": 1, "farmersdelight:rope": 1, "farmersdelight:organic_compost": 1,
+    "minecraft:experience_bottle": 1, "modifier:tconstruct:experienced": 1,
+    // Act 2: the Create machines that canvas and rope feed (D-105).
+    "create:white_sail": 2, "create:windmill_bearing": 2, "create:rope_pulley": 2, "create:hose_pulley": 2,
+    "create:mechanical_harvester": 2
+  }
+}
