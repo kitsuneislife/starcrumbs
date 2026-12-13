@@ -542,28 +542,27 @@ def rain_icon():
     return outline(img, hexc("4a5268"))
 
 
-# A snowflake: one arm (2 px stem, a V at the tip) turned four times about the
-# icon centre, so it stays symmetric; a drop shadow to the bottom right keeps it
-# clear on the grey snow sky (a full outline filled the gaps between the arms).
-SNOW_ARM = ((5, 0, "w"), (6, 0, "w"), (3, 1, "w"), (8, 1, "w"), (4, 2, "l"), (7, 2, "l"),
-            *((x, y, "l") for y in range(1, 5) for x in (5, 6)))
+# Snow is a little snowman (kitsuneislife found every snowflake too busy at 12 px):
+# coal eyes, a carrot nose, a red scarf with a hanging tail, lit from the top left.
+SNOW_MAP = (
+    "............",
+    "....hhhh....",
+    "...hehhem...",
+    "...hhhoom...",
+    "....hhmm....",
+    "...rrrrrr...",
+    "..hhhhhRhm..",
+    "..hhhhhRhm..",
+    "..hhhehhhm..",
+    "..hhhhhhmm..",
+    "...mmmmmm...",
+    "............",
+)
+SNOW_TONES = {"h": "f4f8ff", "m": "c8d4e8", "e": "2a2a3a", "o": "ff8a2a", "r": "e8403a", "R": "b02a2a"}
 
 
 def snow_icon():
-    img = Image.new("RGBA", (12, 12), (0, 0, 0, 0))
-    tones = {"w": hexc("ffffff"), "l": hexc("d4f0ff")}
-    for (x, y, t) in SNOW_ARM:
-        for _ in range(4):
-            img.putpixel((x, y), tones[t])
-            x, y = 11 - y, x
-    put_all(img, ((5, 5), (6, 5), (5, 6), (6, 6)), "ffffff")
-    shadow = Image.new("RGBA", (12, 12), (0, 0, 0, 0))
-    for y in range(11):
-        for x in range(11):
-            if img.getpixel((x, y))[3] and not img.getpixel((x + 1, y + 1))[3]:
-                shadow.putpixel((x + 1, y + 1), hexc("3a5f94"))
-    shadow.alpha_composite(img)
-    return shadow
+    return outline(paint(SNOW_MAP, SNOW_TONES), hexc("4a5268"))
 
 
 
