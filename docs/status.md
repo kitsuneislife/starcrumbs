@@ -18,7 +18,7 @@
 1. Launch Prism (it syncs) and screenshot the P12 sky and corner HUD for all 8 phases, locked and unlocked, by day and in rain (`/time set`, `/kubejs stages add`); check the Painter text and emerald icon, Better Clouds with Embeddium, and the quest book, hub, island, tooltips and HUD.
 2. Playtest from the hub, ideally with a friend; each act doc and research note lists its open risks.
 3. kitsuneislife reviews the P11 calls that change how the game feels: D-164 smeltery gate, D-184 the Nether Sigil on a Create line, D-195 wizard armor to act 5, D-204 and D-225 Botania gear removed for Tinkers, D-214 the 7-wave Last Gate, D-216 infused breath mana cost, D-227 the Wither as the nether star source, D-210 and D-232 Market prices. The P10 calls (D-116, D-122, D-126, D-138, D-145–163) are still open.
-4. P13 The Archipelago is being built in parallel lotes ([expansion-p13.md](knowledge/expansion-p13.md)).
+4. P13 The Archipelago is built and merged (not playtested): run the screenshot checklist in [integration-review.md](knowledge/integration-review.md#screenshot-checklist-for-kitsuneislife-needs-a-client) on a fresh world; P13 needs a new world.
 5. P8 polish: balance from the playtest, branding, a performance pass with spark, then the first release (D-003 decides public or private).
 
 ## Open risks

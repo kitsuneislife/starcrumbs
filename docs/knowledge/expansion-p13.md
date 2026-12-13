@@ -50,3 +50,6 @@
 
 ## Gates
 `pwsh tools/build-quests.ps1`, `packwiz refresh`, `pwsh tools/smoke-server.ps1 -AcceptEula -Fresh -Dump -Tests` (one server at a time on this PC; the script waits on a mutex), then `pwsh tools/audit/audit.ps1`: 0 crashes, 0 ERROR/FATAL lines from pack scripts, all tests pass, 0 skips, 0 late or unreachable items. A worktree copies `run/cache` from the main checkout before its first smoke run. Terrain changes need `-Fresh`.
+
+## Outcome (2026-12-13)
+All six lotes merged into main; the merged gate passed (smoke 358 tests, 0 fail, 0 errors; audit 0 skips) [measured]. Results, measurements and the screenshot checklist: [integration-review.md](integration-review.md) section "P13 integration (L29)". Dynamic Waters was tried and dropped (L24, [world-terrain.md](world-terrain.md): it needs ground that drains to a sea); Integrated Dungeons Arise, Amendments and Integrated Catalcysm were dropped (L26, D-267).
