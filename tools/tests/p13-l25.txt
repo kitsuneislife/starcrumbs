@@ -1,0 +1,103 @@
+# P13 L25 The Commons (docs/knowledge/world-commons.md), run by:
+# pwsh tools/smoke-server.ps1 -Tests. Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`.
+
+# Island spacing, home radius, raids, plains on new islands (kubejs/server_scripts/commons.js).
+# Two islands made by an operator get plains from the reconcile pass (one per 100 ticks).
+commons island "l25 test a"
+commons island "l25 test b"
+
+# Wither neighbour guard (kubejs/startup_scripts/commons_guard.js, D-257): a
+# Wither born in cell (1,0) may not break blocks in cell (2,0); the self-test
+# asks the guard about its own cell, the next cell and a cell in the Wilds.
+forceload add 256 0 272 16
+summon minecraft:wither 262 200 6 {NoAI:1b,Silent:1b,Tags:["l25w"]}
+@wait 220
+commons selftest
+kill @e[tag=l25w]
+kill @e[type=minecraft:item,x=240,y=-80,z=-16,dx=48,dy=400,dz=48]
+
+# Home climate (D-255): /commons plains turns a 96-block square around a
+# template origin into plains at every height and leaves the outside alone.
+forceload add -672 544 -528 656
+fillbiome -604 60 596 -596 67 604 minecraft:desert
+fillbiome -660 60 596 -652 67 604 minecraft:desert
+commons plains -600 600
+execute if biome -600 64 600 minecraft:plains run say TEST PASS commons plains reach the island middle
+execute unless biome -600 64 600 minecraft:plains run say TEST FAIL commons plains missed the island middle
+execute if biome -560 -60 640 minecraft:plains if biome -640 316 560 minecraft:plains run say TEST PASS commons plains reach floor and ceiling at the square's edges
+execute unless biome -560 -60 640 minecraft:plains run say TEST FAIL commons plains missed the floor at the edge
+execute unless biome -640 316 560 minecraft:plains run say TEST FAIL commons plains missed the ceiling at the edge
+execute if biome -656 64 600 minecraft:desert run say TEST PASS commons plains leave the outside alone
+execute unless biome -656 64 600 minecraft:desert run say TEST FAIL commons plains spilled outside the square
+
+# Nether link (D-258). Neighbours' island centres sit 256 blocks apart, 32 in
+# the Nether. Going in, vanilla takes an existing portal within 16 blocks
+# (a square) of x/8, z/8; pigs only travel to an existing portal, so each case
+# builds the neighbour's Nether portal and sends a pig through the other
+# island's overworld portal.
+
+# Case 1: portals at the island middles (A at x -250, B at x 6, z -768). From B
+# the target is x 0 in the Nether; A's Nether portal at x -32 is out of reach,
+# so the pig does not travel (a player would get a new portal of their own).
+forceload add -272 -784 16 -752
+execute in minecraft:the_nether run forceload add -48 -112 16 -80
+fill -251 150 -768 -248 154 -768 minecraft:obsidian
+fill -250 151 -768 -249 153 -768 minecraft:nether_portal[axis=x]
+fill 5 150 -768 8 154 -768 minecraft:obsidian
+execute in minecraft:the_nether run fill -35 69 -98 -28 75 -94 minecraft:air
+execute in minecraft:the_nether run fill -35 69 -98 -28 69 -94 minecraft:obsidian
+execute in minecraft:the_nether run fill -33 70 -96 -30 74 -96 minecraft:obsidian
+execute in minecraft:the_nether run fill -32 71 -96 -31 73 -96 minecraft:nether_portal[axis=x]
+fill 6 151 -768 7 153 -768 minecraft:nether_portal[axis=x]
+summon minecraft:pig 7.0 151 -767.5 {Silent:1b,PersistenceRequired:1b,Attributes:[{Name:"minecraft:generic.movement_speed",Base:0.0d}],Tags:["l25p1"]}
+@wait 60
+execute if entity @e[tag=l25p1,x=0,y=140,z=-776,dx=14,dy=20,dz=16] run say TEST PASS commons a centred portal does not reach the neighbour's Nether portal
+execute unless entity @e[tag=l25p1,x=0,y=140,z=-776,dx=14,dy=20,dz=16] run say TEST FAIL commons a centred portal reached the neighbour's Nether portal
+kill @e[tag=l25p1]
+
+# Case 2: both overworld portals built 64 blocks toward each other (A' x -186,
+# B' x -58, z 768): B's target x -8 is 15 blocks from A's Nether portal, so
+# vanilla would land the pig there. commons_guard.js opens a portal at the
+# true target instead (a clear floor waits there, so it is the nearest spot).
+forceload add -208 752 -32 784
+execute in minecraft:the_nether run forceload add -48 80 16 112
+fill -187 150 768 -184 154 768 minecraft:obsidian
+fill -186 151 768 -185 153 768 minecraft:nether_portal[axis=x]
+execute in minecraft:the_nether run fill -27 69 94 -20 75 98 minecraft:air
+execute in minecraft:the_nether run fill -27 69 94 -20 69 98 minecraft:obsidian
+execute in minecraft:the_nether run fill -25 70 96 -22 74 96 minecraft:obsidian
+execute in minecraft:the_nether run fill -24 71 96 -23 73 96 minecraft:nether_portal[axis=x]
+execute in minecraft:the_nether run fill -13 69 92 -3 76 100 minecraft:air
+execute in minecraft:the_nether run fill -13 69 92 -3 69 100 minecraft:obsidian
+fill -59 150 768 -56 154 768 minecraft:obsidian
+fill -58 151 768 -57 153 768 minecraft:nether_portal[axis=x]
+summon minecraft:pig -57.0 151 768.5 {Silent:1b,PersistenceRequired:1b,Attributes:[{Name:"minecraft:generic.movement_speed",Base:0.0d}],Tags:["l25p2"]}
+@wait 60
+execute in minecraft:the_nether if entity @e[tag=l25p2,x=-15,y=0,z=88,dx=14,dy=128,dz=16] run say TEST PASS commons the traveller gets a Nether portal of their own
+execute in minecraft:the_nether if entity @e[tag=l25p2,x=-27,y=60,z=92,dx=6,dy=20,dz=8] run say TEST FAIL commons the traveller came out of the neighbour's Nether portal
+execute in minecraft:the_nether unless entity @e[tag=l25p2,x=-64,y=0,z=48,dx=128,dy=128,dz=96] run say TEST FAIL commons the case 2 pig never reached the Nether
+# The way back from that portal leads to B's island, not A's.
+execute in minecraft:the_nether at @e[tag=l25p2,x=-64,y=0,z=48,dx=128,dy=128,dz=96,limit=1] run summon minecraft:pig ~ ~ ~ {Silent:1b,PersistenceRequired:1b,Attributes:[{Name:"minecraft:generic.movement_speed",Base:0.0d}],Tags:["l25p2r"]}
+@wait 60
+execute if entity @e[tag=l25p2r,x=-66,y=140,z=760,dx=16,dy=20,dz=16] run say TEST PASS commons the way back leads home
+execute unless entity @e[tag=l25p2r,x=-66,y=140,z=760,dx=16,dy=20,dz=16] run say TEST FAIL commons the way back did not lead home
+execute in minecraft:the_nether run kill @e[tag=l25p2]
+kill @e[tag=l25p2r]
+
+# Case 2 in the Wilds (x + 3072): the fix only acts in the Commons, so this
+# measures vanilla: the pig comes out of the neighbour's Nether portal.
+forceload add 2864 752 3040 784
+execute in minecraft:the_nether run forceload add 344 80 392 112
+fill 2885 150 768 2888 154 768 minecraft:obsidian
+fill 2886 151 768 2887 153 768 minecraft:nether_portal[axis=x]
+execute in minecraft:the_nether run fill 357 69 94 364 75 98 minecraft:air
+execute in minecraft:the_nether run fill 357 69 94 364 69 98 minecraft:obsidian
+execute in minecraft:the_nether run fill 359 70 96 362 74 96 minecraft:obsidian
+execute in minecraft:the_nether run fill 360 71 96 361 73 96 minecraft:nether_portal[axis=x]
+fill 3013 150 768 3016 154 768 minecraft:obsidian
+fill 3014 151 768 3015 153 768 minecraft:nether_portal[axis=x]
+summon minecraft:pig 3015.0 151 768.5 {Silent:1b,PersistenceRequired:1b,Attributes:[{Name:"minecraft:generic.movement_speed",Base:0.0d}],Tags:["l25p3"]}
+@wait 60
+execute in minecraft:the_nether if entity @e[tag=l25p3,x=357,y=60,z=92,dx=8,dy=20,dz=8] run say TEST PASS commons vanilla links a far-out portal to the neighbour's (measured)
+execute in minecraft:the_nether unless entity @e[tag=l25p3,x=357,y=60,z=92,dx=8,dy=20,dz=8] run say TEST FAIL commons vanilla did not link to the neighbour's portal as measured
+execute in minecraft:the_nether run kill @e[tag=l25p3]
