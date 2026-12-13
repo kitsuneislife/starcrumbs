@@ -282,8 +282,9 @@
     players.forEach(p => server.runCommandSilent(`tellraw ${p.getName().getString()} ${JSON.stringify(component)}`))
   }
 
-  function broadcast(server, component) {
-    server.runCommandSilent(`tellraw @a ${JSON.stringify(component)}`)
+  // Her voice: one line to every player online.
+  function broadcast(server, key, args) {
+    server.players.forEach(p => global.littleStar.say(p, key, args))
   }
 
   function finishBurn(server, level, key, r, near) {
@@ -297,11 +298,7 @@
       core().fireworks(server, p, 3)
     })
     if (near.length > 0) core().recordFor(near[0], 'reactor')
-    broadcast(server, {
-      translate: 'modpack.reactor.burn.done',
-      with: [teamLabel(server, teamId, near.length > 0 ? near[0].getName().getString() : '?'), String(count)],
-      color: 'gold'
-    })
+    broadcast(server, 'modpack.reactor.burn.done', [teamLabel(server, teamId, near.length > 0 ? near[0].getName().getString() : '?'), String(count)])
   }
 
   function contain(server, level, key, r) {
@@ -317,11 +314,7 @@
     server.runCommandSilent(`${at} effect give @a[distance=..${BLAST_RADIUS}] minecraft:wither 10 1`)
     near.forEach(p => core().giveStage(p, 'reactor_meltdown'))
     let teamId = String(r.getString('team'))
-    broadcast(server, {
-      translate: 'modpack.reactor.contained',
-      with: [teamLabel(server, teamId, `${x} ${y} ${z}`)],
-      color: 'red'
-    })
+    broadcast(server, 'modpack.reactor.contained', [teamLabel(server, teamId, `${x} ${y} ${z}`)])
     untrack(server, key)
   }
 
@@ -363,7 +356,7 @@
     if (r.getInt('lit') == 0 && near.length > 0) {
       r.putInt('lit', 1)
       near.forEach(p => core().giveStage(p, 'reactor_lit'))
-      broadcast(server, { translate: 'modpack.reactor.lit', with: [teamLabel(server, String(r.getString('team')), near[0].getName().getString())], color: 'light_purple' })
+      broadcast(server, 'modpack.reactor.lit', [teamLabel(server, String(r.getString('team')), near[0].getName().getString())])
     }
 
     let temp = be.temperature.get()
