@@ -1,0 +1,44 @@
+// Workshop quests from P10 lote L14 (band y 40.5 to 42.5): the Act 4
+// automation pull. Liquid mana comes only from a heated Create mixer, and
+// mithril drinks half a bucket per ingot (kubejs/server_scripts/act4_magic_tech.js).
+{
+  "extends": "workshop",
+  "quests": [
+    {
+      "key": "l14_mana_works",
+      "x": 0, "y": 41.5, "shape": "rsquare", "size": 1.25,
+      "icon": "create:mechanical_mixer",
+      "deps": ["workshop_open", "act4_nether/liquid_mana"],
+      "title": { "en": "Mana Works", "pt": "Usina de Mana" },
+      "description": {
+        "en": [
+          "Act 4's machine goal: a mana line. A mana pool infuses powder, a mixer over a heated basin turns it into &dliquid mana&r, and pipes carry it to the smeltery drain and the spouts.",
+          "Pipe &d16 buckets&r into a &6Task Screen&r. Every mithril ingot drinks half a bucket and every spout-filled arcane ingot a whole one, so hands will not keep up."
+        ],
+        "pt": [
+          "A meta de máquina do Ato 4: uma linha de mana. Uma piscina de mana infunde o pó, um misturador sobre uma bacia aquecida o transforma em &dmana líquida&r, e canos levam a mana até o dreno da fundição e os bicos.",
+          "Mande &d16 baldes&r por cano para uma &6Tela de Tarefa&r. Cada lingote de mitrilo bebe meio balde e cada lingote arcano feito no bico, um inteiro, então as mãos não dão conta."
+        ]
+      },
+      "tasks": [ { "type": "fluid", "fluid": "create_wizardry:mana", "amount": 16000 } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:mithril_ingot", "count": 2 }, { "type": "xp", "value": 200 } ]
+    },
+    {
+      "key": "l14_mithril_line",
+      "x": 2, "y": 41.5, "optional": true,
+      "icon": "irons_spellbooks:mithril_ingot",
+      "deps": ["l14_mana_works", "act4_nether/mithril"],
+      "title": { "en": "Mithril Line", "pt": "Linha de Mitrilo" },
+      "description": {
+        "en": [
+          "Close the loop: cobalt and arcanium melt in, mana flows in, a faucet casts &bmithril&r onto a table and a mechanical arm takes it away. Hold a stack of 16."
+        ],
+        "pt": [
+          "Feche o ciclo: cobalto e arcânio derretem, a mana entra, uma torneira funde &bmitrilo&r na mesa e um braço mecânico o retira. Tenha uma pilha de 16."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:mithril_ingot", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:upgrade_orb" }, { "type": "xp", "value": 200 } ]
+    }
+  ]
+}

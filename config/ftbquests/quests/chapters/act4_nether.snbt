@@ -382,6 +382,113 @@
 			tasks: [{ id: "2A4061D8403AF144", type: "gamestage", stage: "blaze" }]
 			rewards: [{ id: "34B101A4B7113489", type: "xp_levels", xp_levels: 15 }]
 		}
+		{
+			id: "35548100AC8C48D5"
+			x: 2.0d
+			y: 14.5d
+			icon: "botania:mana_powder"
+			title: "{modpack.quest.act4_nether.mana_powder.title}"
+			description: ["{modpack.quest.act4_nether.mana_powder.desc0}", "{modpack.quest.act4_nether.mana_powder.desc1}"]
+			dependencies: ["1F3AB45910BF370B"]
+			tasks: [{ id: "6570FE7AC014F16F", type: "item", item: "botania:mana_powder", count: 8L }]
+			rewards: [{ id: "11C915020B59380F", type: "item", item: "irons_spellbooks:arcane_essence", count: 8 }]
+		}
+		{
+			id: "129E54BC16FB1F8C"
+			x: 4.0d
+			y: 14.5d
+			icon: "create:mechanical_mixer"
+			title: "{modpack.quest.act4_nether.liquid_mana.title}"
+			description: ["{modpack.quest.act4_nether.liquid_mana.desc0}", "{modpack.quest.act4_nether.liquid_mana.desc1}"]
+			dependencies: ["35548100AC8C48D5", "7A43A4FF5A1A6EE5"]
+			tasks: [{ id: "3DD0A4200183DE45", type: "fluid", fluid: "create_wizardry:mana", amount: 1000L }]
+			rewards: [{ id: "0D4D58F837BD33EB", type: "item", item: "botania:mana_powder", count: 16 }, { id: "7C8FBB713F986C6A", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "189E4A7947AE0532"
+			x: 6.0d
+			y: 14.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "irons_spellbooks:mithril_ingot"
+			title: "{modpack.quest.act4_nether.mithril.title}"
+			description: ["{modpack.quest.act4_nether.mithril.desc0}", "{modpack.quest.act4_nether.mithril.desc1}"]
+			dependencies: ["129E54BC16FB1F8C", "29D3B68FEF9263A1"]
+			tasks: [{ id: "1D2C6817B41EC795", type: "item", item: "irons_spellbooks:mithril_ingot", count: 2L }]
+			rewards: [{ id: "110CC1A6FFC5A0D9", type: "item", item: "tconstruct:cobalt_ingot", count: 4 }, { id: "29748147DB2E598C", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "437DAB25965AA076"
+			x: 8.0d
+			y: 14.5d
+			icon: "irons_spellbooks:upgrade_orb"
+			title: "{modpack.quest.act4_nether.upgrade_orb.title}"
+			description: ["{modpack.quest.act4_nether.upgrade_orb.desc0}", "{modpack.quest.act4_nether.upgrade_orb.desc1}"]
+			dependencies: ["189E4A7947AE0532", "578F2DC6FF385246"]
+			tasks: [{ id: "2AE6D9B0B207A60E", type: "item", item: "irons_spellbooks:upgrade_orb", count: 1L }]
+			rewards: [{ id: "1E937F2CE52AFBAD", type: "item", item: "irons_spellbooks:cinder_essence", count: 4 }]
+		}
+		{
+			id: "541282E8AC0BCD7D"
+			x: 10.0d
+			y: 14.5d
+			icon: "tconstruct:pick_head"
+			title: "{modpack.quest.act4_nether.mithril_tools.title}"
+			description: ["{modpack.quest.act4_nether.mithril_tools.desc0}"]
+			dependencies: ["189E4A7947AE0532", "7BBE84CAD0E70BC8"]
+			optional: true
+			tasks: [{ id: "4DC492CA0BBC007D", type: "item", item: { Count: 1b, id: "tconstruct:pick_head", tag: {Material:"constructs_casting:mithril"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "63DEAA4C157EF3F4", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "0428B7CAA8833AED"
+			x: 2.0d
+			y: 16.0d
+			icon: "apotheosis:rare_material"
+			title: "{modpack.quest.act4_nether.rare_salvage.title}"
+			description: ["{modpack.quest.act4_nether.rare_salvage.desc0}", "{modpack.quest.act4_nether.rare_salvage.desc1}"]
+			dependencies: ["7A23F3478EF50A8E", "5CF596A6A8194996"]
+			tasks: [{ id: "05C05B27CB12004D", type: "item", item: "apotheosis:rare_material", count: 1L }]
+			rewards: [{ id: "194A1232C2708807", type: "item", item: "mysticalagriculture:tertium_essence", count: 8 }]
+		}
+		{
+			id: "14B320B2FF7DE1A0"
+			x: 4.0d
+			y: 16.0d
+			icon: "mysticalagriculture:imperium_essence"
+			title: "{modpack.quest.act4_nether.imperium.title}"
+			description: ["{modpack.quest.act4_nether.imperium.desc0}"]
+			dependencies: ["0428B7CAA8833AED"]
+			tasks: [{ id: "63E9F53F79D4CAA0", type: "item", item: "mysticalagriculture:imperium_essence", count: 4L }]
+			rewards: [{ id: "48EA87BB4BB4FE09", type: "item", item: "minecraft:gold_ingot", count: 8 }]
+		}
+		{
+			id: "126021A32D9AB5CB"
+			x: 6.0d
+			y: 16.0d
+			icon: "mysticalagriculture:supremium_essence"
+			title: "{modpack.quest.act4_nether.supremium.title}"
+			description: ["{modpack.quest.act4_nether.supremium.desc0}", "{modpack.quest.act4_nether.supremium.desc1}"]
+			dependencies: ["14B320B2FF7DE1A0", "2F2AB43CEF3512ED"]
+			optional: true
+			tasks: [{ id: "7B31FD2CC060B7B1", type: "item", item: "mysticalagriculture:supremium_essence", count: 1L }]
+			rewards: [{ id: "03D0765378F0658A", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "66BA08852CDF5507"
+			x: 9.0d
+			y: 16.0d
+			shape: "hexagon"
+			size: 1.25d
+			icon: "irons_spellbooks:arcane_salvage"
+			title: "{modpack.quest.act4_nether.convergence.title}"
+			description: ["{modpack.quest.act4_nether.convergence.desc0}", "{modpack.quest.act4_nether.convergence.desc1}"]
+			dependencies: ["1F3AB45910BF370B"]
+			optional: true
+			can_repeat: true
+			tasks: [{ id: "21519F48667740FB", type: "gamestage", stage: "arcane_convergence" }]
+			rewards: [{ id: "046C916B66496F43", type: "item", item: "irons_spellbooks:arcane_salvage", count: 4 }, { id: "22BA1958235E38E6", type: "item", item: "irons_spellbooks:arcane_essence", count: 8 }, { id: "0227394E155848BB", type: "command", command: "/act4 convergence_claim {p}", elevate_perms: true, team_reward: true, silent: true }]
+		}
 	]
 	quest_links: [ ]
 }

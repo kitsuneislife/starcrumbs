@@ -21,6 +21,31 @@
 			tasks: [{ id: "21531F65D6334A55", type: "checkmark" }]
 			rewards: [{ id: "36291E3022D777BB", type: "xp", xp: 20 }]
 		}
+		{
+			id: "23E665F8ACF03485"
+			x: 0.0d
+			y: 41.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "create:mechanical_mixer"
+			title: "{modpack.quest.workshop.l14_mana_works.title}"
+			description: ["{modpack.quest.workshop.l14_mana_works.desc0}", "{modpack.quest.workshop.l14_mana_works.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "129E54BC16FB1F8C"]
+			tasks: [{ id: "0B70834BA9FFC0BD", type: "fluid", fluid: "create_wizardry:mana", amount: 16000L }]
+			rewards: [{ id: "24C04CF99D114BE7", type: "item", item: "irons_spellbooks:mithril_ingot", count: 2 }, { id: "5696AC40559B51B4", type: "xp", xp: 200 }]
+		}
+		{
+			id: "5210607499F00307"
+			x: 2.0d
+			y: 41.5d
+			icon: "irons_spellbooks:mithril_ingot"
+			title: "{modpack.quest.workshop.l14_mithril_line.title}"
+			description: ["{modpack.quest.workshop.l14_mithril_line.desc0}"]
+			dependencies: ["23E665F8ACF03485", "189E4A7947AE0532"]
+			optional: true
+			tasks: [{ id: "5D81704404C3761E", type: "item", item: "irons_spellbooks:mithril_ingot", count: 16L }]
+			rewards: [{ id: "14A0B0ED5B0EDFD8", type: "item", item: "irons_spellbooks:upgrade_orb", count: 1 }, { id: "7C8BDFAD498EB912", type: "xp", xp: 200 }]
+		}
 	]
 	quest_links: [ ]
 }

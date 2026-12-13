@@ -83,6 +83,18 @@
 			rewards: [{ id: "2CCF6C6ED8E58866", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
+			id: "2F2AB43CEF3512ED"
+			x: 8.0d
+			y: 0.0d
+			icon: "apotheosis:epic_material"
+			title: "{modpack.quest.dungeons.epic_salvage.title}"
+			description: ["{modpack.quest.dungeons.epic_salvage.desc0}"]
+			dependencies: ["5CF596A6A8194996"]
+			optional: true
+			tasks: [{ id: "45BC95F20439850E", type: "item", item: "apotheosis:epic_material", count: 1L }]
+			rewards: [{ id: "69CD11BDAF14190F", type: "item", item: "apotheosis:gem_dust", count: 16 }]
+		}
+		{
 			id: "6A68837B91EC76C1"
 			x: 2.0d
 			y: 2.0d
