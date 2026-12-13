@@ -134,6 +134,27 @@ execute unless entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={I
 execute unless entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"minecraft:blue_ice"}}] run say TEST FAIL the frostmaw blue ice is missing
 kill @e[type=minecraft:item,x=42,y=201,z=12,distance=..3]
 fill 39 200 5 46 200 20 minecraft:air
+# P10 L13 (docs/knowledge/act3-slime-brass.md, "Expansion (P10, L13)"): the
+# Botania-Create-Tinkers recipes and the Slime Moon logic, as loaded.
+act3 selftest
+# The Slime Moon: a King Slime raised by the console carries its tag and name,
+# and its death drops the slime crystals (the split children drop none).
+fill 30 200 6 37 200 14 minecraft:stone
+execute positioned 33.5 201 10.5 run act3 slime_moon spawn
+execute if entity @e[type=minecraft:slime,tag=modpack_king_slime,nbt={Size:4}] run say TEST PASS the console raises a King Slime
+execute unless entity @e[type=minecraft:slime,tag=modpack_king_slime,nbt={Size:4}] run say TEST FAIL no King Slime was raised
+execute if entity @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..4] run say TEST PASS sky slimes come with the King Slime
+execute unless entity @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..4] run say TEST FAIL the King Slime came alone
+kill @e[type=minecraft:slime,tag=modpack_king_slime]
+@wait 30
+execute if entity @e[type=minecraft:item,x=33,y=201,z=10,distance=..6,nbt={Item:{id:"tconstruct:earth_slime_crystal"}}] run say TEST PASS a King Slime drops earth slime crystals
+execute unless entity @e[type=minecraft:item,x=33,y=201,z=10,distance=..6,nbt={Item:{id:"tconstruct:earth_slime_crystal"}}] run say TEST FAIL a King Slime dropped no earth slime crystals
+execute if entity @e[type=minecraft:slime,tag=modpack_king_slime] run say TEST FAIL a King Slime survived or passed on its tag
+execute unless entity @e[type=minecraft:slime,tag=modpack_king_slime] run say TEST PASS the split slimes are not kings
+kill @e[type=minecraft:slime,x=33,y=201,z=10,distance=..12]
+kill @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..12]
+kill @e[type=minecraft:item,x=33,y=201,z=10,distance=..12]
+fill 30 200 6 37 200 14 minecraft:air
 # The Freezing Pit, checked after the skeleton spent the steps above in the snow.
 # Vanilla: 140 ticks to freeze, then 300 to convert; wait the rest of it here.
 @wait 460
