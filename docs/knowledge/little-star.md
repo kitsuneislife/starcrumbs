@@ -164,7 +164,7 @@ Built as the base of S0–S2; nothing below is seen in a client yet [unverified 
 
 ## 8. Littlestar as a companion (planned 2026-12-13, IDs LS-20+)
 
-kitsuneislife asked for her to walk with the player through the whole pack: onboarding, tutorial, acts, quests, events, help, finale. Map of the touchpoints: [research note](research/notes/2026-12-13-little-star-album-voice.md) plus the inventory below. Rules: she speaks through `global.littleStar.say` only; one fact has one home (quest text keeps the detail, she gives the warm nudge); never more than one unprompted line every ~2 minutes outside events; everything works the same for a team.
+kitsuneislife asked for her to walk with the player through the whole pack: onboarding, tutorial, acts, quests, events, help, finale. Map of the touchpoints: [research note](research/notes/2026-12-13-little-star-album-voice.md) plus the inventory below. Rules: she speaks through `global.littleStar.say` only; one fact has one home (quest text keeps the detail, she gives the warm nudge); she speaks only at key moments (see "When she speaks" below); everything works the same for a team.
 
 | Lote | What she does | Where |
 |---|---|---|
@@ -174,17 +174,17 @@ kitsuneislife asked for her to walk with the player through the whole pack: onbo
 
 ### As built (2026-12-13)
 All three lotes are merged; the server loads all 45 scripts clean [measured]. Nothing has run with a player [unverified].
-- **Onboarding** (`onboarding.js`): a hub greeting 5 s after the first login; the island tour in six steps, 2 minutes apart; a line on welcome quests; and a hello when someone moves into an island. `/littlestar tour reset` (op). Players who already saw the old hello skip it all.
-- **Journey** (`journey.js`): two lines per act gate, one per hub opening and capstone, plus the finale beats and Ascension tiers 1–4. Each beat plays once per island. Chapter lines wait for 2 quiet minutes. Quest ids come from the generated `quest_ids.js`. In the credits she says goodbye, the last line sleepy, then each member's own sticker count (`rewards.memberCounts`).
+- **Onboarding** (`onboarding.js`): a hub greeting 5 s after the first login; two first-day tips (cobble, dusk) at least 10 quiet minutes apart; a line when the island is claimed; and a hello when someone moves into an island. `/littlestar tour reset` (op). Players who already saw the old hello skip it all.
+- **Journey** (`journey.js`): one line per act gate, the Key, the Fellowship, the walk home, the victory and the Ascension summit (tier IV). Each beat plays once per island. Quest ids come from the generated `quest_ids.js`. In the credits she says goodbye, the last line sleepy, then each member's own sticker count (`rewards.memberCounts`).
 - **Guide** (`guide.js`): "ask her" by right-clicking a fallen star or with `/littlestar ask`. She names the next open quest by its title, then says tonight's event if the island knows it, else the album count. The client translates `{lang.key}` arguments, behind the flag `global.littleStar.keyArgs`.
   - A stall hint comes after 3 in-game days without progress in an act, at a calm moment, at most once per hint.
-  - On deaths 1–3 she says a comfort line plus a tip. `/littlestar guide reset` (op).
+  - On deaths 1–3 she says one line: a tip if one fits, else comfort. `/littlestar guide reset` (op).
 - **Rewards** (`rewards.js`): the HUD pennant gets a star at 18 stickers; each member gets a star lamp at 27; the cover turns gold and a constellation of the team's initials appears at 36; the HUD counter shows her sleepy face once all three secrets are found.
 - Open: the `SKY` table in `guide.js` copies `sky_hud.js` `EVENTS`; Ascension tiers past IV have no line.
 
 ### Verification pass (2026-12-13)
 Every API the scripts call was checked against the real jars (vanilla mojmap, KubeJS, ftb-xmod-compat, FTB Quests, Skyblock Builder, Brigadier 1.1.8); the list is in [the log](../log/2026-12-13.md#littlestar-verification-pass) [measured]. The five `Commands.literal('littlestar')` registrations merge, because Brigadier's `addChild` merges same-named literals recursively [measured]. What the pass changed:
-- **Pacing.** `core.js` records when each player last heard her; `global.littleStar.quietFor(player)` returns the ms since. The tour steps and the stall hints wait for 2 quiet minutes of *any* line of hers, not only their own. The voice tip moved from her 3rd to her 8th line, so it no longer lands inside the hub greeting.
+- **Pacing.** `core.js` records when each player last heard her; `global.littleStar.quietFor(player)` returns the ms since. The tour tips and the stall hints wait for 10 quiet minutes of *any* key-moment line of hers (raised from 2 after kitsuneislife found 2 too chatty), not only their own. The voice tip moved from her 3rd to her 8th line, so it no longer lands inside the hub greeting.
 - **No double lines.** The album milestones are only `[9]`: at 18 and 27 the pennant and lamp lines speak. The act III journey line no longer repeats the Nether seal line said at the same moment.
 - **Client** (`little_star.js`):
   - the chat record shows her face glyph (it was empty);
@@ -211,7 +211,7 @@ Every API the scripts call was checked against the real jars (vanilla mojmap, Ku
 
 ### Checklist for the first client test (screenshot each)
 1. Fresh world, first join at the hub: the greeting bubble types, her voice plays, and it pauses while a screen is open.
-2. Claim an island: the move-in line, then the tour steps 2 minutes apart.
+2. Claim an island: the claim line, then the cobble and dusk tips.
 3. `/littlestar award star_shower`: the sticker toast at top right, the HUD counter, and the sticker on the album chapter page.
 4. Open the quest book on the Album chapter: the pages, the ribbon, the empty dashed slots and the pink booster cover.
 5. Right-click a fallen star in the air and at a block: the next quest's title is translated, not shown as `{modpack.quest...}`.
@@ -222,3 +222,10 @@ Every API the scripts call was checked against the real jars (vanilla mojmap, Ku
 10. Pacing and the client queue: `/littlestar say` five times quickly. The lines speed up while others wait, one sneak press skips exactly one line, an open inventory holds the next line, and each finished line lands in chat with her face.
 11. Sound: the voice blips, the sticker and reward chimes, and the lamp's night chime are audible and not too loud.
 12. Things only a client shows: the Painter bubble and toast (blit, item render), `withStyle` on the chat record, and the constellation particles over the island.
+
+### When she speaks (2026-12-13, kitsuneislife's rule)
+Hours of play must never feel chatty: she speaks in her bubble, with her voice, only at key moments, and every line is short, direct and playful (50 characters or fewer; one line per moment, never a paragraph).
+- **Bubble and voice:** her first hello and the island claim; two first-day tips; each sticker; each reward; each act gate and the finale beats; her goodbye in the credits; a stall hint (after 3 in-game days stuck); one line on deaths 1–3; and anything the player asks (`/littlestar ask`, the fallen star, `/littlestar voice`).
+- **Quiet chat line** (her face, no bubble, no voice): every other line the pack sends through `say()`. That covers event follow-ups, broadcasts, season notes and the album milestone and complete lines, which a reward line already covers.
+- **How:** `core.js` `isMoment()` decides it. A line is a moment if its key starts with one of `MOMENT_PREFIXES` (`modpack.onboarding.`, `modpack.littlestar.`, `modpack.rewards.`), if it carries a sticker, or if the caller passes `opts.moment`. Quiet lines do not count for the quiet gate.
+- To promote a line to a key moment, pass `{ moment: true }`; think twice first.

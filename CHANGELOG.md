@@ -7,6 +7,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ### Added
 - Littlestar (Estrelinha), base: her typed speech bubble with a synthesized chime voice, and a 36-sticker island album chapter of the pack's events and cozy deeds, with its count on the HUD. One source in `tools/album/album.jsonc`.
 - Littlestar as a companion: a first-day tour, lines at every act and hub milestone, "ask her" with a fallen star or `/littlestar ask`, gentle hints after a stall, comfort on the first deaths, a goodbye in the credits; album rewards (HUD pennant star, star lamp block, gold booster-pack cover, constellation of initials, sleepy face).
+- Littlestar speaks less: her bubble and voice only at key moments, one short line each (50 characters or fewer); every other line is a quiet chat line. The tour is two tips, the act beats are one line, and side chapters no longer speak.
 - Littlestar hardening:
   - She keeps to one unprompted line per two quiet minutes, and no moment gets two lines of hers.
   - Her chat record shows her face.
