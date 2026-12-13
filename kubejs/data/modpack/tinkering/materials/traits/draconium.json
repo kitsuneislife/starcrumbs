@@ -1,0 +1,6 @@
+{
+  "default": [ { "name": "tconstruct:enderference", "level": 1 } ],
+  "perStat": {
+    "tconstruct:armor": [ { "name": "tconstruct:enderference", "level": 1 } ]
+  }
+}
