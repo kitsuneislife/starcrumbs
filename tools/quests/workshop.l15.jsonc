@@ -1,0 +1,29 @@
+// Workshop milestone from P10 lote L15 (band y 44 to 46, docs/knowledge/expansion-p10.md):
+// the Act V power goal. Twenty-five million FE in one delivery is only
+// practical from an alternator bank charging a Draconic energy core
+// (kubejs/server_scripts/act5_draconic.js).
+{
+  "extends": "workshop",
+  "quests": [
+    {
+      "key": "l15_power_bank",
+      "x": 0, "y": 44, "shape": "rsquare", "size": 1.25,
+      "icon": "draconicevolution:energy_core",
+      "deps": ["workshop_open", "act5_blaze/energy_core"],
+      "title": { "en": "Power Bank", "pt": "Banco de Energia" },
+      "subtitle": { "en": "Act V · power", "pt": "Ato V · energia" },
+      "description": {
+        "en": [
+          "Charge your &6energy core&r from a line of alternators over a night, then pour &625,000,000 FE&r into this screen through a connector, the way a fusion craft drinks it.",
+          "&7No one turns a crank for this. Rotation from water, wind or steam, alternators, connectors and the core do it all.&r"
+        ],
+        "pt": [
+          "Carregue seu &6núcleo de energia&r com uma fileira de alternadores durante uma noite, depois despeje &625.000.000 FE&r nesta tela por um conector, como uma fusão bebe.",
+          "&7Ninguém gira manivela para isto. Rotação de água, vento ou vapor, alternadores, conectores e o núcleo fazem tudo.&r"
+        ]
+      },
+      "tasks": [ { "type": "forge_energy", "value": 25000000 } ],
+      "rewards": [ { "type": "item", "item": "createaddition:modular_accumulator", "count": 4 }, { "type": "xp_levels", "value": 5 } ]
+    }
+  ]
+}

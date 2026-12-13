@@ -370,7 +370,7 @@
 			icon: "minecraft:end_portal_frame"
 			title: "{modpack.quest.act5_blaze.frames.title}"
 			description: ["{modpack.quest.act5_blaze.frames.desc0}", "{modpack.quest.act5_blaze.frames.desc1}"]
-			dependencies: ["3AEAC2261004FC11", "7866490FF9944F72"]
+			dependencies: ["3AEAC2261004FC11", "7866490FF9944F72", "7F998FE925AA09C8"]
 			tasks: [{ id: "4ED695B7D0F4382A", type: "item", item: "minecraft:end_portal_frame", count: 12L }]
 			rewards: [{ id: "5DD1D3B8728E8868", type: "xp_levels", xp_levels: 3 }]
 		}
@@ -448,6 +448,105 @@
 			dependencies: ["769F200CFCCFAC42"]
 			tasks: [{ id: "174EBC6C7D108C23", type: "item", item: "create_enchantment_industry:blaze_enchanter", count: 1L }]
 			rewards: [{ id: "2D9C2E9524CE54F9", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "59E170E971DEDAFA"
+			x: 2.0d
+			y: 17.5d
+			shape: "circle"
+			icon: "draconicevolution:draconium_dust"
+			title: "{modpack.quest.act5_blaze.draconium_dust.title}"
+			description: ["{modpack.quest.act5_blaze.draconium_dust.desc0}", "{modpack.quest.act5_blaze.draconium_dust.desc1}", "{modpack.quest.act5_blaze.draconium_dust.desc2}"]
+			dependencies: ["724E2D550882B051"]
+			tasks: [{ id: "04E1E7FE4FA5AFC5", type: "item", item: "draconicevolution:draconium_dust", count: 8L }]
+			rewards: [{ id: "0208754B2040DD2F", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "5E08286403C30530"
+			x: 4.0d
+			y: 17.5d
+			icon: "draconicevolution:draconium_ingot"
+			title: "{modpack.quest.act5_blaze.draconium_ingot.title}"
+			description: ["{modpack.quest.act5_blaze.draconium_ingot.desc0}", "{modpack.quest.act5_blaze.draconium_ingot.desc1}"]
+			dependencies: ["59E170E971DEDAFA", "78324A4A1E088168"]
+			tasks: [{ id: "3AEFC427649899FB", type: "item", item: "draconicevolution:draconium_ingot", count: 4L }]
+			rewards: [{ id: "6D3E3A14A652AA0B", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "075D46F8723FE160"
+			x: 6.0d
+			y: 17.5d
+			icon: "tconstruct:pick_head"
+			title: "{modpack.quest.act5_blaze.draconium_part.title}"
+			description: ["{modpack.quest.act5_blaze.draconium_part.desc0}", "{modpack.quest.act5_blaze.draconium_part.desc1}", "{modpack.quest.act5_blaze.draconium_part.desc2}"]
+			dependencies: ["5E08286403C30530"]
+			tasks: [{ id: "3CFDA90D2E5C421F", type: "item", item: { Count: 1b, id: "tconstruct:pick_head", tag: {Material:"modpack:draconium"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "6B5F0E16C55D667E", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "1A9E71086269E496"
+			x: 4.0d
+			y: 20.0d
+			shape: "circle"
+			icon: "tconstruct:manyullyn_ingot"
+			title: "{modpack.quest.act5_blaze.draconium_manyullyn.title}"
+			description: ["{modpack.quest.act5_blaze.draconium_manyullyn.desc0}", "{modpack.quest.act5_blaze.draconium_manyullyn.desc1}"]
+			dependencies: ["5E08286403C30530", "6F80E66CAEE2EB87"]
+			optional: true
+			tasks: [{ id: "6DE73458AF112D6A", type: "checkmark" }]
+			rewards: [{ id: "5CBC08E35B07601B", type: "xp_levels", xp_levels: 1 }]
+		}
+		{
+			id: "55E920CB3C3EA5BE"
+			x: 2.0d
+			y: 20.0d
+			shape: "hexagon"
+			icon: "minecraft:magma_cream"
+			title: "{modpack.quest.act5_blaze.draconic_comet.title}"
+			subtitle: "{modpack.quest.act5_blaze.draconic_comet.subtitle}"
+			description: ["{modpack.quest.act5_blaze.draconic_comet.desc0}", "{modpack.quest.act5_blaze.draconic_comet.desc1}", "{modpack.quest.act5_blaze.draconic_comet.desc2}"]
+			dependencies: ["59E170E971DEDAFA"]
+			tasks: [{ id: "64D175426818206A", type: "gamestage", stage: "act5_comet_slain" }]
+			rewards: [{ id: "0064C25C957A3502", type: "item", item: "draconicevolution:draconium_dust", count: 4 }, { id: "7934E13CFB4C47C5", type: "xp_levels", xp_levels: 4 }]
+		}
+		{
+			id: "7F998FE925AA09C8"
+			x: 8.0d
+			y: 17.5d
+			shape: "rsquare"
+			size: 1.5d
+			icon: "draconicevolution:crafting_core"
+			title: "{modpack.quest.act5_blaze.fusion_altar.title}"
+			description: ["{modpack.quest.act5_blaze.fusion_altar.desc0}", "{modpack.quest.act5_blaze.fusion_altar.desc1}", "{modpack.quest.act5_blaze.fusion_altar.desc2}"]
+			dependencies: ["5E08286403C30530", "0E1D809590CF5A08", "3270B3FDB0B452ED"]
+			tasks: [{ id: "324889D3C676AFC0", type: "item", item: "draconicevolution:crafting_core", count: 1L }, { id: "086C5D4093C61467", type: "item", item: "draconicevolution:basic_crafting_injector", count: 8L }]
+			rewards: [{ id: "0DB827FE4AE65171", type: "item", item: "createaddition:connector", count: 8 }, { id: "47AE8251A8548633", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "41505536947E4204"
+			x: 10.0d
+			y: 17.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "draconicevolution:energy_core"
+			title: "{modpack.quest.act5_blaze.energy_core.title}"
+			description: ["{modpack.quest.act5_blaze.energy_core.desc0}", "{modpack.quest.act5_blaze.energy_core.desc1}", "{modpack.quest.act5_blaze.energy_core.desc2}"]
+			dependencies: ["7F998FE925AA09C8"]
+			tasks: [{ id: "5100C2F17ADDE3A6", type: "item", item: "draconicevolution:energy_core", count: 1L }, { id: "3CD4BCE53489A816", type: "item", item: "draconicevolution:energy_core_stabilizer", count: 4L }, { id: "59BD990135EA196B", type: "item", item: "draconicevolution:energy_pylon", count: 1L }]
+			rewards: [{ id: "14B1290AE4845508", type: "item", item: "createaddition:capacitor", count: 4 }, { id: "01A29574555AAF7B", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "4F0BBE789DB61FD3"
+			x: 12.0d
+			y: 17.5d
+			shape: "circle"
+			icon: "draconicevolution:wyvern_core"
+			title: "{modpack.quest.act5_blaze.wyvern_teaser.title}"
+			description: ["{modpack.quest.act5_blaze.wyvern_teaser.desc0}", "{modpack.quest.act5_blaze.wyvern_teaser.desc1}"]
+			dependencies: ["41505536947E4204"]
+			optional: true
+			tasks: [{ id: "689AEFAD5072CE53", type: "checkmark" }]
+			rewards: [{ id: "08CA8971412BC88C", type: "xp_levels", xp_levels: 1 }]
 		}
 	]
 	quest_links: [ ]

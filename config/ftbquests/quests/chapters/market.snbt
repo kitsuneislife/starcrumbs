@@ -359,6 +359,20 @@
 			rewards: [{ id: "5FB1B182B7AC1A79", type: "item", item: "minecraft:emerald", count: 20 }, { id: "2DC8E35D425935C3", type: "item", item: "createaddition:copper_spool", count: 4 }]
 		}
 		{
+			id: "39F93552B2584041"
+			x: 5.0d
+			y: 12.5d
+			shape: "rsquare"
+			icon: "draconicevolution:energy_core"
+			title: "{modpack.quest.market.c_core.title}"
+			description: ["{modpack.quest.market.c_core.desc0}", "{modpack.quest.market.c_core.desc1}"]
+			dependencies: ["1EDC58741B425F32", "41505536947E4204"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "6345A4FE5CEC4241", type: "forge_energy", value: 100000000L }]
+			rewards: [{ id: "13589B1D0140BDD1", type: "item", item: "minecraft:emerald", count: 28 }, { id: "568E6FB2C0D913CA", type: "item", item: "createaddition:capacitor", count: 4 }]
+		}
+		{
 			id: "3221A37A09879490"
 			x: 2.0d
 			y: 14.0d

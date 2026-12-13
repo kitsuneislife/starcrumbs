@@ -443,6 +443,27 @@
       "tasks": [ { "type": "forge_energy", "value": 10000000 } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 20 }, { "type": "item", "item": "createaddition:copper_spool", "count": 4 } ]
     },
+    // P10-L15: the Draconic energy core gives the power contract a second, much
+    // bigger tier that only a bank of alternators or a core can fill in an hour.
+    {
+      "key": "c_core",
+      "x": 5, "y": 12.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "draconicevolution:energy_core",
+      "deps": ["contracts", "act5_blaze/energy_core"],
+      "title": { "en": "Contract · 100,000,000 FE", "pt": "Contrato · 100.000.000 FE" },
+      "description": {
+        "en": [
+          "The hub wants to bank power for the winter. Ten times the power contract: point an energy pylon or a bank of alternators at a connector beside the screen.",
+          "&7Four alternators at full speed fill it in about 45 minutes; a charged energy core, in moments. Pays in emeralds and capacitors for more injectors.&r"
+        ],
+        "pt": [
+          "O hub quer guardar energia para o inverno. Dez vezes o contrato de energia: aponte um pilão de energia ou um banco de alternadores para um conector ao lado da tela.",
+          "&7Quatro alternadores a toda velocidade enchem em uns 45 minutos; um núcleo de energia carregado, num instante. Paga em esmeraldas e capacitores para mais injetores.&r"
+        ]
+      },
+      "tasks": [ { "type": "forge_energy", "value": 100000000 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 28 }, { "type": "item", "item": "createaddition:capacitor", "count": 4 } ]
+    },
     {
       "key": "c_fluix",
       "x": 2, "y": 14, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
