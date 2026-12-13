@@ -46,7 +46,7 @@ hash = "8f4e75fedb88cce7b9a80dfcb494417b4cbbd2d2746171684a04452ba1604e05"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
-hash = "3058f21954438ed85868fa162291cc5e41248105035a5169daa560cd78cae076"
+hash = "1289cdf2ca646548567b2e8ac963cbdece7c0b9baf57068b3944f28933bbee17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
@@ -66,7 +66,7 @@ hash = "f63d56a9eef61d83b1e53dd70231e749afcdd9a7fdcc277c81f23bfdf606b70a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "b54b6a2cca4b0bcdbf3581711dc0b0fd21c4893295523c66b7fcbfc6edae9c3e"
+hash = "25b1c55d61537a5f8787dff80cbbd47f68532fd250ef584bc87aa8103010e6fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "435cec8d92e26d985740e4b65b5e180c59e560e7f0ed9b0131f9ed6b8619c5e7"
+hash = "65236d69aa7bb81301a205fa700e2ee4e9714a689692bc8fc90062c8a6c3b3e7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "6aee4bfbb7b983e47367b1703e5fa153fcb51b9c59b0e31bc173cb23f14e4fa7"
+hash = "1ede4769520df1dc8f21e8e4f1cee914d5aaf35a1112e0009dc97867c2dacbaa"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -410,15 +410,15 @@ hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 
 [[files]]
 file = "kubejs/server_scripts/act3_logistics.js"
-hash = "10e9f37f7207bbca8ade3a0cfbbedae974005dddac65446cdf8368c654aecc33"
+hash = "f0a871418220c75317928af3f12005655ad99cdaeec6c7e3ba2830934f4f6b3b"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
-hash = "f62321463647fe1b91c70ef19be9b2b500811a43454fa2dbda06f889d6fa69d0"
+hash = "21f53ec57b3dc0d84ec69bd197b0e636614926784cf3550ba101af9ad120a199"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "458fd6bcd272766151924a849e08d1f67d86b8875225ce40c814f4ac3f7c9ef5"
+hash = "c631935643aa067fe094d3e85b693d162df05907f22831916cc2dcf364202b71"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
@@ -474,7 +474,7 @@ hash = "94f152ce95f1686ae0f77be67e83adbd87e9955c295f74b33dbe0e643063fc97"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_gates.js"
-hash = "efd6c7027c6cd303ae689806c7e5d7b51b6db748e49238ba71dacb0205600b76"
+hash = "aa467c1d9565262be59c052f0861c3ae2b2bcd14be361c077c94793a505f53c5"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
@@ -482,11 +482,11 @@ hash = "6d9f52e70caa22f29932a828e8785da184a5b088736182447b499c5a879effe3"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "2b6de316f22f6428605af65da1921f120ece4286f3511d64226798e44c7737c2"
+hash = "068f2a3862be7faf61c85ab1e85d29ff1a2436d2b7ec34d939022faf387eec4f"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
-hash = "4039d212233d312c9a63381a8ffbca1c15f4e15402ca9985edd50f8f5bd6bbd6"
+hash = "7dd67f290e3ea21c927529b81cc473f1825633a0ef60bdce731b0549d34d3ffd"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
@@ -518,7 +518,7 @@ hash = "587a78589b9d9fd5a3dcc19a0dff2c374416ea8449aea79c177775b9cff87e14"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_trades.js"
-hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
+hash = "f3334969724b6ab7f7d64ee20cb0750cd9c0943ac06e8e093249d76ce14125bf"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
