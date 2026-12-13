@@ -1,5 +1,8 @@
-# P13 L28 (D-288): resource packs enabled once on the first run of an instance.
-# Keep these file names in step with resourcepacks/*.pw.toml after a packwiz update.
+# P13 L28 (D-288, D-309): resource packs enabled once on the first run of an instance.
+# Order is bottom to top: Fresh Animations sits below its extensions, the player
+# extension is on top. Keep these file names in step with resourcepacks/*.pw.toml
+# after a packwiz update. Default Options records "resource-packs" in
+# defaultoptions.journal.json, so an instance that already ran once keeps its list.
 defaultDifficulty = "NORMAL"
 lockDifficulty = false
-defaultResourcePacks = ["file/Simple Grass Flowers v2.0.0.zip", "file/FreshAnimations_v1.11.2_1.20+.zip"]
+defaultResourcePacks = ["file/Simple Grass Flowers v2.0.0.zip", "file/Better-Leaves-9.6.zip", "file/FreshAnimations_v1.11.2_1.20+.zip", "file/FA+All_Extensions-v1.10.2.zip", "file/FA+Player-v1.1.zip"]

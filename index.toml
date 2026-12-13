@@ -38,7 +38,7 @@ hash = "e3741388f9627a902f5ac9f3cd57bb7236535ac13c6a8a065951ff0f3720ac2b"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "fcea5d346eabaa46befc49d66d6ad24fe68bfc13aeb675743188d5cb3de5c504"
+hash = "cc270d432bc013d1c342e786438ea1367cd824cb255e9f0838b346d822ac97c8"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -2719,6 +2719,21 @@ metafile = true
 [[files]]
 file = "mods/zeta.pw.toml"
 hash = "b43f507cffbcc7178b184fa63b2d74fc6b2b8103c4d299ec5633ccf1f5abdafb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-leaves.pw.toml"
+hash = "eb0b5f269171cd5b891d9bdf2c5da89698e21a71ffec1172ead75bc19411cbdc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-player-extension.pw.toml"
+hash = "2e1a6866e4366cebe200dcf71ab52923b7653f76dc48741b93411ee3bf77372a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-extensions.pw.toml"
+hash = "2b8b43669c6d339c8835f6e4e790eaa5342c35f765399f3bcca5ffbaa9b14cdc"
 metafile = true
 
 [[files]]
