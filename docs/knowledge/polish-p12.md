@@ -45,10 +45,12 @@ Each Botania planet is an act, so the sky is a map of the climb: planet0 the hom
 |---|---|---|
 | Event title card | At dusk of an event night the player knows (and a clear sky for the Star Shower), a title in the event's ink, a one-line subtitle and an amethyst chime. The Convergence keeps its own title (act4_convergence.js). Only a dusk the check sees counts, not a login at night | `sky_hud.js` `eventCard` |
 | Event countdown | On a night without an event the HUD event line names the next event the player knows: "Slime Moon tomorrow night", "Iron Tide in 3 nights". The Slime Moon is known to all, so the line is always there | `sky_hud.js` `countdown` |
-| Festival pennant | While the team still has this season's festival to hold (stage `festival_<season>`), one red swallowtail pennant (9x9, the height of a text line, a dark outline and a cream heart, no string) follows the date. It is a glyph (U+E000) of the font `modpack:hud`, coloured white so the text colour does not tint it | `sky_hud.js`, `kubejs/assets/modpack/font/hud.json`, `textures/font/bunting.png` |
+| Festival pennant | While the team still has this season's festival to hold (stage `festival_<season>`), one red swallowtail pennant (9x9, the height of a text line, a dark outline, plain red, no string) follows the date. It is a glyph (U+E000) of the font `modpack:hud`, coloured white so the text colour does not tint it | `sky_hud.js`, `kubejs/assets/modpack/font/hud.json`, `textures/font/bunting.png` |
 | Island birthday | Each Almanac season since an island was first seen: a pink title "Happy island birthday!" with the island's age in seasons, three fireworks over the member and a cake. It waits 7 s after the season title; a member away gets it on the next check in the overworld | `island_birthday.js` |
 
 A three-colour bunting (11x8) came first; kitsuneislife found it too small to read as "festival" and asked for one simple red hanging flag.
+
+The sky window rim is drawn from the sky disc (every pixel touching it), so it has no gaps; pixels that touch it only at a corner take a softer slate (4a4660) next to the main 2a2438, which smooths the circle. kitsuneislife found the all-black rim harsh.
 
 Not yet seen in a client [unverified]: the title commands with a UUID target, the font glyph inside a Painter text, the scheduled card after a season turn, `hasDisconnected`.
 

@@ -226,7 +226,7 @@ hash = "add0bb6e790624938be16728c87dfe5d12bf2626e2cc734b1ab1a60212a2acb7"
 
 [[files]]
 file = "kubejs/assets/modpack/font/hud.json"
-hash = "c0454e9fb2a599079793933c72d7f575bff906e374e4935650cb76336233cb15"
+hash = "e0cedc2745b56487d23f6965218c835e692d082b2b06f5d5ced20c5471f210e6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
@@ -238,7 +238,15 @@ hash = "06e1d09713b51bfc8a87b90faa79f151e56b5085976a18ebadfbaf37bf77ed24"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/font/bunting.png"
-hash = "c516f9eefb7973518c20de8d63bcd958f4be67960e0c6bb4f3bc36f82283e331"
+hash = "1dc4cd03cb2ecc0a097d88b552fe4624e44925e99d7ba1f7761f553ebaa6e4f0"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/font/star.png"
+hash = "90e9f31afc5193b9d06be7707220615bc27ca2dd02fe19aa2fb7fb0e26b6a45a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/font/star_face.png"
+hash = "485504d4e4234e73531f949a7f0c01bf21373fc62961e54d9627e6731695d34f"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/coin.png"
@@ -294,11 +302,11 @@ hash = "25befacf63148f683a2e90ba04ac385835d9101732d45455624c09757e1f7054"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_day.png"
-hash = "01ff1d0dde12ee4349bebafe23f312b4a82f30fc977025d4eab7200b1a0b103c"
+hash = "023e20a943adee4d448769f32af7d0be4d63f8f0f5baa632acfaa474cf2bd9c1"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_night.png"
-hash = "1534140577ffd2a8695276b1a1a6e2e0e5190e3b60dbf5531d5b726efe21fa1f"
+hash = "f503803dd6aaa49aa0f18bbe2d6c7b1cefb6b00c985c96772699f7a3a3f97719"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_sky.png"
