@@ -27,7 +27,7 @@
 			y: 0.0d
 			icon: "minecraft:slime_spawn_egg"
 			title: "{modpack.quest.act3_slime_brass.slime_hunt.title}"
-			description: ["{modpack.quest.act3_slime_brass.slime_hunt.desc0}", "{modpack.quest.act3_slime_brass.slime_hunt.desc1}"]
+			description: ["{modpack.quest.act3_slime_brass.slime_hunt.desc0}", "{modpack.quest.act3_slime_brass.slime_hunt.desc1}", "", "{modpack.quest.act3_slime_brass.slime_hunt.desc3}"]
 			dependencies: ["72D53321A6CFAE26"]
 			tasks: [{ id: "042BD94C91FFDF3E", type: "kill", entity: "minecraft:slime", value: 10L }]
 			rewards: [{ id: "4033E7F446985C81", type: "xp_levels", xp_levels: 2 }]
@@ -464,6 +464,89 @@
 			dependencies: ["762625B9D7913E4C"]
 			tasks: [{ id: "492319451B206FFE", type: "gamestage", stage: "nether" }]
 			rewards: [{ id: "4EFFB34122A918CD", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "5E7CFBFA9F55A9B6"
+			x: 16.0d
+			y: 2.5d
+			shape: "circle"
+			icon: "mowziesmobs:wrought_helmet"
+			title: "{modpack.quest.act3_slime_brass.wrought_gate.title}"
+			description: ["{modpack.quest.act3_slime_brass.wrought_gate.desc0}", "{modpack.quest.act3_slime_brass.wrought_gate.desc1}", "", "{modpack.quest.act3_slime_brass.wrought_gate.desc3}"]
+			dependencies: ["1EB7D1313447F24F"]
+			optional: true
+			tasks: [{ id: "295DA535506171B4", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:wrought_chamber"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "0F20BFB980FD378B", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "0D526E4CA5BBCEA0"
+			x: 2.0d
+			y: 10.0d
+			shape: "circle"
+			icon: "minecraft:blue_ice"
+			title: "{modpack.quest.act3_slime_brass.frozen_gate.title}"
+			description: ["{modpack.quest.act3_slime_brass.frozen_gate.desc0}", "{modpack.quest.act3_slime_brass.frozen_gate.desc1}", "", "{modpack.quest.act3_slime_brass.frozen_gate.desc3}"]
+			dependencies: ["495F91094B6F7EC3"]
+			optional: true
+			tasks: [{ id: "67D788ABECBF5D21", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:frozen_throne"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "6D5163A2CA929DB2", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "678686CC50CBEF6A"
+			x: 10.0d
+			y: 12.5d
+			icon: "create:packager"
+			title: "{modpack.quest.act3_slime_brass.packager.title}"
+			description: ["{modpack.quest.act3_slime_brass.packager.desc0}", "{modpack.quest.act3_slime_brass.packager.desc1}"]
+			dependencies: ["1C8BF453241A9A81"]
+			tasks: [{ id: "1DEDC883F1218FDA", type: "item", item: "create:packager", count: 2L }]
+			rewards: [{ id: "4C4B6DAA882390F3", type: "item", item: "create:cardboard", count: 16 }]
+		}
+		{
+			id: "40421FE53ABE3E37"
+			x: 12.0d
+			y: 12.5d
+			icon: "create:package_frogport"
+			title: "{modpack.quest.act3_slime_brass.frogport.title}"
+			description: ["{modpack.quest.act3_slime_brass.frogport.desc0}", "{modpack.quest.act3_slime_brass.frogport.desc1}"]
+			dependencies: ["678686CC50CBEF6A", "3890249409B6B67C"]
+			tasks: [{ id: "286BA7A6A97FFCE0", type: "item", item: "create:package_frogport", count: 2L }]
+			rewards: [{ id: "5F3B5DE8AA4BFEE9", type: "item", item: "create:chain_conveyor", count: 4 }]
+		}
+		{
+			id: "18D23A7F69CE2512"
+			x: 14.0d
+			y: 12.5d
+			icon: "create:stock_link"
+			title: "{modpack.quest.act3_slime_brass.stock_link.title}"
+			description: ["{modpack.quest.act3_slime_brass.stock_link.desc0}"]
+			dependencies: ["40421FE53ABE3E37"]
+			tasks: [{ id: "1D0F4DA02D7688C5", type: "item", item: "create:stock_link", count: 1L }]
+			rewards: [{ id: "5C4EA61100FCB580", type: "xp", xp: 50 }]
+		}
+		{
+			id: "099E1FD67C8831BF"
+			x: 16.0d
+			y: 12.5d
+			icon: "create:stock_ticker"
+			title: "{modpack.quest.act3_slime_brass.stock_ticker.title}"
+			description: ["{modpack.quest.act3_slime_brass.stock_ticker.desc0}"]
+			dependencies: ["18D23A7F69CE2512"]
+			tasks: [{ id: "653C2B39F1CD4D65", type: "item", item: "create:stock_ticker", count: 1L }]
+			rewards: [{ id: "5ABD6F9D3CE81AFA", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "66B061D44F98028D"
+			x: 18.0d
+			y: 12.5d
+			shape: "circle"
+			icon: "create:factory_gauge"
+			title: "{modpack.quest.act3_slime_brass.factory_gauge.title}"
+			description: ["{modpack.quest.act3_slime_brass.factory_gauge.desc0}"]
+			dependencies: ["099E1FD67C8831BF", "0BF1AADBCFA28AE1"]
+			optional: true
+			tasks: [{ id: "119419CCE0953B97", type: "item", item: "create:factory_gauge", count: 1L }]
+			rewards: [{ id: "275937BD05B391B5", type: "xp_levels", xp_levels: 3 }]
 		}
 	]
 	quest_links: [ ]

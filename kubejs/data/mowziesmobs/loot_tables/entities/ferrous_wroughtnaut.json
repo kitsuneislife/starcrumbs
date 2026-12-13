@@ -1,0 +1,20 @@
+{
+  "pools": [
+    {
+      "name": "ferrous_wroughtnaut_helmet",
+      "rolls": 1,
+      "entries": [ { "type": "minecraft:item", "name": "mowziesmobs:wrought_helmet" } ]
+    },
+    {
+      "name": "ferrous_wroughtnaut_iron",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_block",
+          "functions": [ { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 5 } } ]
+        }
+      ]
+    }
+  ]
+}

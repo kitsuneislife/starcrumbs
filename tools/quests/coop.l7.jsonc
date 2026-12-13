@@ -1,0 +1,45 @@
+// Co-op quests added by P9 lote L7 (rows y 9.5 to 11): the Act 3 boss gates
+// are built for two (docs/knowledge/hub-bestiary.md).
+{
+  "extends": "coop",
+  "quests": [
+    {
+      "key": "l7_back_to_back",
+      "x": 2, "y": 9.5, "shape": "circle",
+      "icon": "mowziesmobs:wrought_helmet",
+      "deps": ["together", "act3_slime_brass/wrought_gate"],
+      "title": { "en": "Back to Back", "pt": "Costas com Costas" },
+      "description": {
+        "en": [
+          "The Ferrous Wroughtnaut only bleeds from behind, after its axe bites the ground. One islander draws the swing, the other circles to its back.",
+          "Open the Wrought Chamber together and bring it down."
+        ],
+        "pt": [
+          "O Cavaleiro de Ferro Forjado só sangra pelas costas, depois que o machado crava no chão. Um ilhéu atrai o golpe, o outro dá a volta.",
+          "Abram a Câmara Forjada juntos e derrubem ele."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:ferrous_wroughtnaut", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "create:brass_ingot", "count": 8 } ]
+    },
+    {
+      "key": "l7_cold_shoulder",
+      "x": 4, "y": 9.5, "shape": "circle",
+      "icon": "minecraft:blue_ice",
+      "deps": ["together", "act3_slime_brass/frozen_gate"],
+      "title": { "en": "Cold Shoulder", "pt": "Ombro Gelado" },
+      "description": {
+        "en": [
+          "The Frozen Throne sends strays first, then the Frostmaw. One islander keeps the strays off, the other keeps the ape busy and out of its frost.",
+          "Win the throne together."
+        ],
+        "pt": [
+          "O Trono Congelado manda errantes primeiro, depois a Geada. Um ilhéu segura os errantes, o outro ocupa o macaco e foge da geada dele.",
+          "Conquistem o trono juntos."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:frostmaw", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:powder_snow_bucket" } ]
+    }
+  ]
+}

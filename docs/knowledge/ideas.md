@@ -24,6 +24,22 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **Tools that grow.** Tinkers' Levelling Addon's Improvable modifier from two emeralds and two rose gold: tools level to 6 and gain slots. [built; levelling unverified in game] D-056
 - **To consider:** a "Gold Rush, year N" title in the claim message; a summer leaderboard of gold per island at the spawn hub.
 
+## Act 3 "Slime & Brass" (built in P4, expanded in P9 L7)
+See [act3-slime-brass.md](act3-slime-brass.md).
+- **Built: Winter visitors.** Iceologers come to the islands only in winter; they melt into powder snow and drop the totem that keys the Frozen Throne. Serene Seasons and a KubeJS spawn check carry it. [console-tested; a real winter night needs a playtest] D-069
+- **Built: Boss gates of the brass tier.** The Wrought Chamber (Wroughtnaut, hit it from behind) and the Frozen Throne (strays, then the Frostmaw) are skill checks that pay in brass, iron, blue ice and powder snow, never in gear that beats Tinkers. [gate data loads; fights need a client] D-067
+- **Built: Frog mail.** Create 6 packages and frogports carry items between farms; the frogport needs slime. [quests only] D-072
+- **Proposed: Frozen pit by design.** A quest that asks for a stray made in a pit where the powder snow came from an iceologer melt, tying the winter visitor to zinc. Risk: no task type sees the source of the snow, so it would be wording only.
+- **Proposed: Wroughtnaut duel for two.** A co-op tip or quest: one player draws the axe, the other strikes the back. It needs no code, only a test that the timing works with two players [unverified].
+
+## Bestiary (hub)
+See [hub-bestiary.md](hub-bestiary.md).
+- **Built: Kill tiers.** Tier II (50) and tier III (250) for the farm mobs, opening with Act 3 when machines run the farms. Rewards are the mob's own materials, so they never skip an act. [built in quests]
+- **Built: Creature pages.** One page per new creature, saying where it lives and what it melts into; act 4 pages wait for the seal. [built in quests]
+- **Built: Chemical X at home.** Wild mutants live only in the Nether; brewing Chemical X lets a team pick the place and build the pit before the fight. [inferred from Mutant Monsters; brewing needs a playtest] D-068
+- **Proposed: Mutant trophies on the wall.** A quest asking for each mutant's trophy (skull, hammer, shard) as decorations; the endersoul hand is out because it turns into pearls.
+- **Proposed: Wildfire crown as a Tinkers rival check.** The Wildfire Crown is a helmet; check in play that it does not outclass act 4 Tinkers armor [unverified].
+
 ## Act 4 "Nether" (built, P5)
 The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits for the blazing heart and the `blaze` stage (D-021, D-022). Details: [act4-nether.md](act4-nether.md).
 - **The Nether wakes.** A team ritual: a Wakening Ember used on a fortress blaze spawner grants `blaze` to the whole island, with lightning, a title and a ring of blazes. Rooted in a vanilla spawner and KubeJS stages. [built; ritual unverified in game]

@@ -29,6 +29,10 @@ file = "config/dimdungeons-common-r207.toml"
 hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
+file = "config/friendsandfoes.json"
+hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
 hash = "76b67c172e01e1053df1b9413c3b18793e6222da2da44603d6777cb067f6a0e9"
 
@@ -38,7 +42,7 @@ hash = "9547edab4f0b8748bac772db52759dc1eb1ca6a708183696874ccf570ecb98a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
-hash = "5c1b442f578e5c4fab8b4c6b89570a767e02346983b620aa36705f68fdf8ce21"
+hash = "54f78dddb12b76bc036ad76fcabfec8d77fc6b4ca24480c6a302d50c26c100ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
@@ -58,11 +62,11 @@ hash = "f55692894e9f8fdbc44010f2da29d7059d4ca2faa61790da99b6e159d2a1c834"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "6030d0281212508e9dcba5c6248e1ef6d866567cf74e79a4b062de778a334f0e"
+hash = "b9bce1472dfae2f86730886321f79f9e5c9f414c746beebf0d267b5f6eecaaed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "047d9d5c2c3f29421864c25da6c5ea12db2fc849bc20fb4f9465bdcf6f94d1c2"
+hash = "1882e2eeebea907000022324ed1b79fcf9db9a0438e7c7f9b953dc575f09933c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
@@ -87,6 +91,18 @@ hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
+
+[[files]]
+file = "config/mowziesmobs-common.toml"
+hash = "e0c4ce436083f0580a34b5526bb98ecd2e0ed5bc56050850406fe6143641d3b9"
+
+[[files]]
+file = "config/mutantmonsters-common.toml"
+hash = "0e1662186bcba15036ebe5a8ce282bc9128b34602a7d07897244bbbd18c34962"
+
+[[files]]
+file = "config/mutantmonsters-server.toml"
+hash = "e392c33b7f08309120bc31ad5e63f47ed45085ba35d009ad06ed072bd32ecb10"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
@@ -166,11 +182,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "e066ba318ceab097599762df3cc83724da7cd23351e0fc3682d033c7d764021d"
+hash = "e833024bffa5872f7b9f50036e555db4769b8572016b0bc89948b635c55dee7d"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "e86b8e7516960bd4a54b894abc20824d7ad93f4f58885786c1bcc6af696b4a40"
+hash = "0ec2d1721c05715fc9ec44869b53bf4861fff74bbc8e35f24db5737207fb351f"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -229,6 +245,10 @@ file = "kubejs/data/expatternprovider/loot_tables/blocks/ex_emc_interface.json"
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
+file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_iceologer.json"
+hash = "63c7eb1171d7eb248b14bedc55b5ec49a87fac5a3d3951d7ddae025f6b4445cf"
+
+[[files]]
 file = "kubejs/data/megacells/loot_tables/blocks/mega_emc_interface.json"
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
@@ -249,6 +269,10 @@ file = "kubejs/data/modpack/gateways/ascension.json"
 hash = "e4141165c10495dee6efdcf610e81dba6b8a753f0b8d9f8b4116ff6515309b1a"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/frozen_throne.json"
+hash = "847a885c9e01d8719e3166ff1f24187e34aec7dbc3d306c0ae1de9d6d2e5b6dd"
+
+[[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
 hash = "dbad70e8cff26fc6a96e5da15bc14ffdc124015451d92fd91afe800cecbfc591"
 
@@ -257,12 +281,24 @@ file = "kubejs/data/modpack/gateways/magma_tide.json"
 hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/wrought_chamber.json"
+hash = "3b175f6a518b6ae38dfdccc3ed8c135dce018683911c31b97ad31f83fb71edd3"
+
+[[files]]
 file = "kubejs/data/modpack/loot_tables/chests/act5_burning_easy.json"
 hash = "f9505d2710597f56094378ccfd6c566438bafb0d55c491f466f7b5bf9c796f49"
 
 [[files]]
 file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
 hash = "ea7e8db6132db9a12b0ba46a78889300dad0c2dd60d3b7598b24c4a60695e1ca"
+
+[[files]]
+file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
+hash = "20766dc9886a4e129f8053cb1b39c1bb42a56ca57ac83bd464478f186a502360"
+
+[[files]]
+file = "kubejs/data/mowziesmobs/loot_tables/entities/frostmaw.json"
+hash = "91238b666fb2431beb687e1eef2dde50a5851df38ecff421ef62c717c89393e9"
 
 [[files]]
 file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
@@ -319,6 +355,22 @@ hash = "792b859299cd95208db0f9de30fd15a62a5123103ac098843aa6f03e7287e51f"
 [[files]]
 file = "kubejs/server_scripts/coop_hub.js"
 hash = "94f152ce95f1686ae0f77be67e83adbd87e9955c295f74b33dbe0e643063fc97"
+
+[[files]]
+file = "kubejs/server_scripts/creatures_gates.js"
+hash = "efd6c7027c6cd303ae689806c7e5d7b51b6db748e49238ba71dacb0205600b76"
+
+[[files]]
+file = "kubejs/server_scripts/creatures_melting.js"
+hash = "6d9f52e70caa22f29932a828e8785da184a5b088736182447b499c5a879effe3"
+
+[[files]]
+file = "kubejs/server_scripts/creatures_selftest.js"
+hash = "2b6de316f22f6428605af65da1921f120ece4286f3511d64226798e44c7737c2"
+
+[[files]]
+file = "kubejs/server_scripts/creatures_spawns.js"
+hash = "4039d212233d312c9a63381a8ffbca1c15f4e15402ca9985edd50f8f5bd6bbd6"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
@@ -548,6 +600,11 @@ hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
 metafile = true
 
 [[files]]
+file = "mods/friends-and-foes-forge.pw.toml"
+hash = "01eb0f86cfd5aabede980df14b7eb80518d6cecd0113eae1e0caeffd62b74141"
+metafile = true
+
+[[files]]
 file = "mods/ftb-filter-system.pw.toml"
 hash = "306994966b56905bb3468a0a9abb5bbcef853d4b1081526e62143c86fe473932"
 metafile = true
@@ -688,6 +745,16 @@ hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
 metafile = true
 
 [[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "0e6b04ea03c95a193b564aee5c67b8912c52c1de61cd2bd43222c494e26bbbe9"
+metafile = true
+
+[[files]]
+file = "mods/mutant-monsters.pw.toml"
+hash = "2b8f42e2738eee168da78318c19249f78a546dd3f0a08084afcb7ddacc0144b4"
+metafile = true
+
+[[files]]
 file = "mods/mystical-agriculture.pw.toml"
 hash = "2993c750abc8c7fda26fe8ec2be8692e041dd2bdf1a002d67bbc08e5f3058d1b"
 metafile = true
@@ -710,6 +777,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "ea8571ba9dc8e74bad5e4257d50e9bb80d02be8f3d5de7fe3dede969e26fa15c"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
 metafile = true
 
 [[files]]
