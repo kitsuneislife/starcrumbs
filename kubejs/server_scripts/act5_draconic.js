@@ -118,7 +118,7 @@ ServerEvents.recipes(event => {
   }).id('modpack:act5/basic_crafting_injector')
 
   // The island power bank: an accumulator reforged on the altar (1 M FE).
-  // It needs no nether star (the wyvern core stays Act VI).
+  // It needs no wyvern core (that stays Act VI).
   event.remove({ id: 'draconicevolution:machines/energy_core' })
   event.custom({
     type: ACT5_FUSION,
@@ -185,29 +185,38 @@ function islandMembers(server, key) {
   return members
 }
 
-// A comet core above (x, z) of the overworld; returns the entity.
+// A comet core above (x, z) of the overworld. The entity is set up through
+// commands on a one-shot tag: KubeJS does not expose every entity method.
 function spawnComet(server, x, y, z) {
   const level = server.overworld()
   const comet = level.createEntity('minecraft:magma_cube')
   comet.mergeNbt({
     Size: 5,
-    Tags: [COMET_TAG],
+    Tags: [COMET_TAG, 'act5_comet_new'],
     CustomName: '{"translate":"modpack.act5.comet.name","color":"light_purple"}',
     CustomNameVisible: true,
     PersistenceRequired: true
   })
   comet.setPosition(x, y, z)
   comet.spawn()
-  const id = String(comet.getUUID())
+  const sel = '@e[type=minecraft:magma_cube,tag=act5_comet_new,limit=1]'
   // A modifier, not the base value: a slime resets its base health from its
-  // size whenever its chunk reloads.
-  server.runCommandSilent(`attribute ${id} minecraft:generic.max_health modifier add 5a1c0e75-0000-4c3a-9d1e-ac7500000001 act5_comet ${COMET_HEALTH - 36} add`)
-  comet.setHealth(COMET_HEALTH)
-  server.runCommandSilent(`effect give ${id} minecraft:slow_falling 40 0 true`)
-  server.runCommandSilent(`effect give ${id} minecraft:glowing 120 0 true`)
+  // size whenever its NBT reloads. The health merge comes after it for that
+  // reason.
+  server.runCommandSilent(`attribute ${sel} minecraft:generic.max_health modifier add 5a1c0e75-0000-4c3a-9d1e-ac7500000001 act5_comet ${COMET_HEALTH - 36} add`)
+  server.runCommandSilent(`data merge entity ${sel} {Health:${COMET_HEALTH}f}`)
+  server.runCommandSilent(`effect give ${sel} minecraft:slow_falling 40 0 true`)
+  server.runCommandSilent(`effect give ${sel} minecraft:glowing 120 0 true`)
+  server.runCommandSilent(`tag ${sel} remove act5_comet_new`)
   server.runCommandSilent(`execute in minecraft:overworld run particle minecraft:dragon_breath ${x} ${y} ${z} 1 1 1 0.02 120 force`)
   server.runCommandSilent(`execute in minecraft:overworld run playsound minecraft:entity.ender_dragon.growl hostile @a ${x} ${y} ${z} 3 1.4`)
   return comet
+}
+
+// Overworld day time: it only moves forward (sleeping skips ahead), unless an
+// operator sets it back, which cometReady treats as ready.
+function cometClock(server) {
+  return Number(server.overworld().getDayTime())
 }
 
 // Drops a comet over a player: above solid ground under their feet, close
@@ -216,7 +225,7 @@ function cometFor(server, player) {
   const x = Math.floor(player.x) + 0.5, z = Math.floor(player.z) + 0.5
   const comet = spawnComet(server, x, Math.floor(player.y) + 24, z)
   const key = islandKey(server, player)
-  cometLog(server).putLong(key, server.overworld().getGameTime())
+  cometLog(server).putLong(key, cometClock(server))
   islandMembers(server, key).forEach(p => {
     p.tell(Text.translate('modpack.act5.comet.incoming').lightPurple())
     server.runCommandSilent(`title ${p.username} title {"translate":"modpack.act5.comet.title","color":"light_purple"}`)
@@ -228,26 +237,32 @@ function cometFor(server, player) {
 
 function cometReady(server, key) {
   const log = cometLog(server)
-  return !log.contains(key) || server.overworld().getGameTime() - log.getLong(key) >= COMET_COOLDOWN
+  if (!log.contains(key)) return true
+  const elapsed = cometClock(server) - Number(log.getLong(key))
+  return elapsed < 0 || elapsed >= COMET_COOLDOWN
+}
+
+// One check per minute of night: each island at most once.
+function cometCheck(server) {
+  const dayTime = cometClock(server) % 24000
+  if (dayTime < 13000 || dayTime > 23000) return
+  const seen = {}
+  server.players.forEach(p => {
+    if (!p.stages.has('blaze') || p.isSpectator() || !p.onGround()) return
+    if (String(p.level.dimension) != 'minecraft:overworld') return
+    const key = islandKey(server, p)
+    if (seen[key]) return
+    seen[key] = true
+    if (cometReady(server, key) && Math.random() < COMET_CHANCE) cometFor(server, p)
+  })
 }
 
 let cometTicks = 0
 ServerEvents.tick(event => {
   if (++cometTicks < COMET_CHECK_TICKS) return
   cometTicks = 0
-  const server = event.server
   try {
-    const time = server.overworld().getDayTime() % 24000
-    if (time < 13000 || time > 23000) return
-    const seen = {}
-    server.players.forEach(p => {
-      if (!p.stages.has('blaze') || p.isSpectator() || !p.onGround()) return
-      if (String(p.level.dimension) != 'minecraft:overworld') return
-      const key = islandKey(server, p)
-      if (seen[key]) return
-      seen[key] = true
-      if (cometReady(server, key) && Math.random() < COMET_CHANCE) cometFor(server, p)
-    })
+    cometCheck(event.server)
   } catch (err) {
     console.error(`act5_draconic: comet check failed: ${err}`)
   }
@@ -255,7 +270,7 @@ ServerEvents.tick(event => {
 
 EntityEvents.death('minecraft:magma_cube', event => {
   const comet = event.entity
-  if (!comet.getTags().contains(COMET_TAG)) return
+  if (String(comet.getNbt().get('Tags')).indexOf(COMET_TAG) < 0) return
   const player = event.source.player
   if (!player) return
   const server = event.server
@@ -279,6 +294,7 @@ EntityEvents.death('minecraft:magma_cube', event => {
 // fluid and material match the design above.
 ServerEvents.commandRegistry(event => {
   const Commands = event.commands
+  const Arguments = event.arguments
   event.register(Commands.literal('act5')
     .requires(source => source.hasPermission(2))
     .then(Commands.literal('draconic_selftest').executes(ctx => {
@@ -294,12 +310,15 @@ ServerEvents.commandRegistry(event => {
       const has = id => byId(id).isPresent()
       const outputs = []
       recipes.getRecipes().forEach(r => {
-        try { outputs.push(String(r.getResultItem(server.registryAccess()).getItem().builtInRegistryHolder().key().location())) } catch (err) { }
+        // The stack id, not getItem(): wrapping every Item class makes Rhino
+        // reflect client-only signatures (Iron's Spellbooks), which logs errors.
+        try { outputs.push(String(r.getResultItem(server.registryAccess()).getId())) } catch (err) { }
       })
       const removed = act5DraconicRemovedPatterns()
       check('no recipe makes a removed draconic item', () => outputs.every(out =>
         !removed.some(p => typeof p == 'string' ? out == p : p.test(out))))
-      check('draconic gear really is gone', () => outputs.indexOf('draconicevolution:wyvern_pickaxe') < 0 && outputs.indexOf('draconicevolution:dislocator') < 0)
+      // The draconium core proves the output list is real, not empty.
+      check('draconic gear really is gone', () => outputs.indexOf('draconicevolution:draconium_core') >= 0 && outputs.indexOf('draconicevolution:wyvern_pickaxe') < 0 && outputs.indexOf('draconicevolution:dislocator') < 0)
       check('act 6 draconic recipes stay for L16', () => has('draconicevolution:machines/reactor_core') && has('draconicevolution:components/awakened_core'))
       check('no furnace makes draconium ingots', () => !has('draconicevolution:components/draconium_ingot_from_dust') && !has('draconicevolution:components/draconium_ingot_from_ore'))
       check('draconium melts at blood heat', () => has('modpack:act5/draconium/melting/dust') && has('modpack:act5/draconium/casting/ingot_gold_cast'))
@@ -342,17 +361,27 @@ ServerEvents.commandRegistry(event => {
       // A comet core over the test area (forceloaded by tools/tests/act5.txt).
       check('a draconic comet falls with its full health', () => {
         const comet = spawnComet(server, 48.5, 230, 48.5)
-        const ok = comet.getTags().contains(COMET_TAG) && comet.getSize() == 6 &&
-          comet.getMaxHealth() == COMET_HEALTH && comet.getHealth() == COMET_HEALTH
+        const sel = '@e[type=minecraft:magma_cube,tag=act5_comet,x=48,y=225,z=48,distance=..10,limit=1]'
+        // execute store reads the live entity: size index 5 and 120 health.
+        server.runCommandSilent('scoreboard objectives add act5_l15 dummy')
+        server.runCommandSilent(`execute store result score #size act5_l15 run data get entity ${sel} Size`)
+        server.runCommandSilent(`execute store result score #health act5_l15 run data get entity ${sel} Health`)
+        server.runCommandSilent(`execute store result score #max act5_l15 run attribute ${sel} minecraft:generic.max_health get`)
+        const is = (name, value) => server.runCommandSilent(`execute if score ${name} act5_l15 matches ${value}`) > 0
+        const ok = is('#size', 5) && is('#health', COMET_HEALTH) && is('#max', COMET_HEALTH)
+        // Discarded, not killed: no death, so no split and no comet loot.
         comet.discard()
+        server.runCommandSilent('scoreboard objectives remove act5_l15')
         return ok
       })
       check('comets wait two days per island', () => {
         const key = 'island:act5-selftest'
-        cometLog(server).putLong(key, server.overworld().getGameTime())
+        cometLog(server).putLong(key, cometClock(server))
         const waits = !cometReady(server, key)
+        cometLog(server).putLong(key, cometClock(server) - COMET_COOLDOWN)
+        const ready = cometReady(server, key)
         cometLog(server).remove(key)
-        return waits && cometReady(server, key)
+        return waits && ready && cometReady(server, key)
       })
       results.forEach(line => server.runCommandSilent(`say ${line}`))
       return 1
