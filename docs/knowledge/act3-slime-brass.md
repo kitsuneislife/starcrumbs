@@ -66,3 +66,20 @@ New creatures, two boss gateways and brass-era logistics (2026-12-12). Decisions
 - **Tests.** `tools/tests/act3.txt` runs `/creatures selftest` and checks the iceologer across seasons, the endersoul hand turning into pearls, the bosses keeping their gateway NBT, and both boss loot tables.
 
 Act 3 now has 46 quests (8 optional) [counted from the JSONC]. Still open from the original act: slimes on slimy grass, cauldrons filling with powder snow in a plains winter, and the sigil on a real frame need a playtest; so do both gateway fights and an iceologer night in winter.
+
+## Expansion (P10, L13)
+Brass logistics, trains and cross-mod links (2026-12-12). Decisions D-125 to D-130 in [decisions.md](decisions.md); research and the depth audit in [the L13 notes](research/notes/2026-12-12-p10-l13-act3-logistics.md). No new mods.
+
+- **Progression chains** (`kubejs/server_scripts/act3_logistics.js`, expectations in `tools/audit/progression.d/l13.jsonc`):
+  - Botania livingrock slab (pure daisy) → Create train track: `#create:sleepers` holds only livingrock slabs.
+  - Tinkers pig iron nugget → Create train track: the first deployer step of every track.
+  - Botania manasteel nugget → Create precision mechanism → train controls, factory gauge, mechanical arm, and the Tinkers Mechanical Arm ability.
+  - Create electron tube → Botania runic altar → the runes → the Nether Sigil.
+- **Rails row** (y 15): *Pig Iron Rails* (32 track), *The Station*, *All Aboard* (`create:train`), *The Conductor* (`create:conductor`), optional *Traffic Control* (`create:track_signal`), *Parcel Train* (postboxes on a schedule with Deliver and Retrieve Package), and the optional *Nether Line* (`create:train_portal`, after the seal). Islands are 8192 blocks apart in the overworld and 1024 in the Nether, so lines between islands run through the Nether (D-126).
+- **Tinkers links taught**: *Mana-Mended Steel* (TCIntegrations manasteel material, repaired from a mana tablet) after manasteel; *Mana-Tuned Mechanism* after the deployer and manasteel; *A Third Hand* (the Mechanical Arm ability, and engineer's goggles on a Tinkers helmet). The runic altar quest now also needs the electron tube, and the factory gauge quest needs the precision mechanism.
+- **The Slime Moon** (D-130, `kubejs/server_scripts/act3_slime_moon.js`): every full moon the chat announces it, and a King Slime with two sky slimes rises near each islander on their own slime farm. The king drops earth and sky slime crystals and slime balls, and gives the killer's island the stage of the repeatable *The Slime Moon* quest (next to *Slimewood*); its reward clears the stage. Console: `/act3 slime_moon start | spawn | claim <player>`.
+- **Hub fragments**: Workshop *Track Factory* (`create:track_crafting_factory`, 1000 tracks from one press, a machine-only goal) and *High Logistics* (`create:factory_gauge` advancement) in `tools/quests/workshop.l13.jsonc`; co-op *The Neighbour Line* and *Open for Business* (`create:table_cloth_shop`) in `tools/quests/coop.l13.jsonc`; the bestiary page *King Slime*.
+- **Purpose tooltips** (`kubejs/client_scripts/act3_purpose.js`, text in `tools/strings.d/l13.jsonc`): how track, the precision mechanism and the runic altar unlock, and what pig iron nuggets, manasteel nuggets, livingrock slabs, electron tubes, slime crystals and postboxes are used for.
+- **Tests**: `tools/tests/act3.txt` runs `/act3 selftest` (moon phase logic, the four recipe swaps, the sleeper tag) and raises a King Slime by console, then checks its sky slimes, its crystal drop and that split slimes are not kings.
+
+Act 3 now has 57 quests (13 optional) [counted from the JSONC]. Open: a full moon night with a player on a slime farm, a train through a portal and a postbox delivery need a playtest.
