@@ -1,4 +1,4 @@
-> **Summary.** The hub Market (`tools/quests/market.jsonc`, order 22) as of P9 lote L9: emerald shop offers by act, and the Island Contracts, repeatable bulk orders that pay emeralds and time savers once per team per real hour. Prices, income bounds and reasons are here; decisions D-033 (shop) and D-087 (contracts). Balanced on paper, not playtested [unverified in game].
+> **Summary.** The hub Market (`tools/quests/market.jsonc`, order 22) as of P10 lote L15: emerald shop offers by act, and the Island Contracts, repeatable bulk orders that pay emeralds and time savers once per team per real hour. Prices, income bounds and reasons are here; decisions D-033 (shop) and D-087 (contracts). Balanced on paper, not playtested [unverified in game].
 
 # Hub Market
 
@@ -37,14 +37,15 @@ Repeatable quests with `cooldown: 3600` (FTB Quests `repeat_cooldown`, seconds, 
 | Manyullyn | 64 ingots | 32 emeralds, netherite upgrade template | `act5_blaze/manyullyn` | act 5, y 12.5 |
 | Blazing blood | 32,000 mb (fluid task) | 24 emeralds, 4 blaze cakes | `act5_blaze/blood_calls_blood` | act 5 |
 | Power | 10,000,000 FE (energy task) | 20 emeralds, 4 copper spools | `act5_blaze/alternator` | act 5 |
+| Power bank (P10-L15) | 100,000,000 FE (energy task) | 28 emeralds, 4 capacitors | `act5_blaze/energy_core` | act 5, x 5 |
 | Fluix | 256 fluix crystals | 32 emeralds, 8 charged certus | `act6_end/fluix` | act 6, y 14 |
 
 Food uses vanilla food only: farmer's food belongs to lote L5 and is not on main.
 
 ### Bounds
-- **Income cap.** With every contract open and filled each hour a team earns at most 230 emeralds per hour, about five netherite templates' worth; a team in act 2 can reach 42. Emeralds buy only the shop above, so the cap bounds the whole economy [inferred from the tables].
+- **Income cap.** With every contract open and filled each hour a team earns at most 258 emeralds per hour (230 before P10-L15 added the power bank contract), about five netherite templates' worth; a team in act 2 can reach 42. Emeralds buy only the shop above, so the cap bounds the whole economy [inferred from the tables].
 - **No metal printing.** Contracts consume goods; no reward is a metal the team could not already make, except the netherite template, which the Ancient Forge also gives and smithing copies.
-- **Effort.** Each order is sized at about one hour of an act-appropriate machine: a mixer on a cobblestone generator, a press at the end of a brass line, one alternator at full speed (480 FE/t at max RPM gives 10 M FE in about 17 minutes) [inferred from mod defaults; untested in game].
+- **Effort.** Each order is sized at about one hour of an act-appropriate machine: a mixer on a cobblestone generator, a press at the end of a brass line, one alternator at full speed (480 FE/t at max RPM gives 10 M FE in about 17 minutes); the power bank contract asks for four alternators (100 M FE in about 43 minutes) or a Draconic energy core charged in advance [inferred from mod defaults; untested in game].
 - **Teams.** Repeatables are per team; members share progress and the cooldown.
 
 ## Open risks
