@@ -13,7 +13,15 @@
 ;(() => {
   const CHANNEL = 'modpack_star'
   const MODES = ['full', 'simple', 'off']
-  const TELL_AT = 3   // her line count at which she mentions the voice setting, once
+  const TELL_AT = 8   // her line count at which she mentions the voice setting, once (after the hub greeting)
+
+  // Pacing shared by every unprompted line (tour steps, stall hints): when she last spoke to each player.
+  const lastLine = {}   // player uuid -> epoch ms
+
+  function quietFor(player) {
+    const t = lastLine[String(player.getUUID())]
+    return t == null ? Infinity : Date.now() - t
+  }
 
   function voiceOf(player) {
     const v = String(player.persistentData.getString('littleStarVoice'))
@@ -42,6 +50,7 @@
       msg.icon = s ? String(s.icon) : 'modpack:fallen_star'
     }
     player.sendData(CHANNEL, msg)
+    lastLine[String(player.getUUID())] = Date.now()
   }
 
   function say(player, key, args, opts) {
@@ -82,6 +91,8 @@
 
   global.littleStar = global.littleStar || {}
   global.littleStar.say = say
+  // ms since her last line to this player (Infinity if none since the last load).
+  global.littleStar.quietFor = quietFor
   // The client translates "{lang.key}" arguments (quest titles, item names).
   global.littleStar.keyArgs = true
 })()

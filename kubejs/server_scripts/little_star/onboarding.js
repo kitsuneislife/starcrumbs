@@ -18,6 +18,7 @@
   const SWEEP_TICKS = 20
   const LOGIN_WAIT = 100      // let the client settle before the hub greeting
   const GAP = 2400            // at most one tour line per 2 minutes
+  const QUIET_MS = 120000     // and only after 2 minutes without any line of hers
   const COBBLE_FALLBACK = 4800
   const DUSK_FROM = 11000, NIGHT_TO = 23000, NIGHT_FROM = 13000
   const STEPS = ['hub', 'act1', 'cobble', 'album', 'dusk', 'sky', 'stirs']
@@ -101,6 +102,8 @@
     if (String(level.dimension) != 'minecraft:overworld') return
     const t = now(player.server)
     if (t - tour.getLong('last') < GAP) return
+    // Any other line of hers (an event, a sticker, a hint) also earns two quiet minutes.
+    if (global.littleStar.quietFor(player) < QUIET_MS) return
     const dayTime = level.getDayTime()
     const tod = dayTime % 24000
     const night = tod >= DUSK_FROM && tod < NIGHT_TO

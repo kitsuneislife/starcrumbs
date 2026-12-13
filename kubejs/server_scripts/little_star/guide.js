@@ -2,12 +2,13 @@
 // Littlestar as a guide (docs/knowledge/little-star.md section 8, lote G).
 // Three things, all spoken through global.littleStar.say, never bossy:
 //  1. Ask her: right-click in the air holding a fallen star, or /littlestar ask.
-//     She answers with at most two lines, in this order: tonight's sky (an
-//     event night the player knows, or a quiet night), a nudge toward the next
-//     open quest of the current act, the album count.
+//     She answers with two lines: a nudge toward the next open quest of the
+//     current act, then tonight's event if the player knows it, else the album
+//     count (at the hub, with no album: tonight's sky).
 //  2. Gentle hints: when an island completes no quest of its current act for
 //     STALL_DAYS in-game days, she offers one hint of that act (once each), on
-//     a calm day, at most one per in-game day.
+//     a calm day, at most one per in-game day, and only to members she has not
+//     spoken to for 2 minutes (global.littleStar.quietFor).
 //  3. First deaths: on each of the first three deaths, a comfort line and one
 //     tip, once each, when the player has respawned.
 // State: player.persistentData.littleStarGuide {deaths, tips, pendingDeath,
@@ -20,7 +21,7 @@
   const STALL_DAYS = 3          // in-game days without a completed quest of the act
   const CHECK_TICKS = 400       // stall check period
   const ASK_COOLDOWN_MS = 3000
-  const TALK_GAP_MS = 120000    // at most one unprompted hint per player per ~2 minutes
+  const TALK_GAP_MS = 120000    // a hint waits for 2 minutes without any line of hers (core.js quietFor)
   const DAY_FROM = 1000, DAY_TO = 10000   // a calm hint falls in this part of the day
   const DEATH_LINES = 3
   const KEY = 'modpack.littlestar.guide'
@@ -32,7 +33,6 @@
   // unlocks the name (null = always known) and whether rain hides it.
   const SKY = { 0: { stage: null }, 1: { stage: null, clear: true }, 2: { stage: 'act2_iron_tide' }, 4: { stage: 'nether' }, 7: { stage: 'blaze' } }
   const lastAsk = {}   // player uuid -> ms of the last answer
-  const lastTalk = {}  // player uuid -> ms of the last unprompted hint
 
   function star() {
     return global.littleStar
@@ -124,7 +124,7 @@
     if (p.index < 0) return { key: `${KEY}.nudge.done`, args: [] }
     // The quest title is a lang key; the client translates "{key}" arguments
     // once it supports that (global.littleStar.keyArgs), else she stays general.
-    if (p.open != null && star().keyArgs === true) return { key: `${KEY}.nudge.try`, args: [String(p.open.getRawTitle())] }
+    if (p.open != null && star().keyArgs === true && /^\{[a-z0-9_.]+\}$/.test(String(p.open.getRawTitle()))) return { key: `${KEY}.nudge.try`, args: [String(p.open.getRawTitle())] }
     if (p.index == 0) return { key: `${KEY}.nudge.welcome`, args: [] }
     if (p.index >= ROMAN.length) return { key: `${KEY}.nudge.finale`, args: [] }
     return { key: `${KEY}.nudge.act`, args: [ROMAN[p.index]] }
@@ -214,18 +214,16 @@
           if ((mask & (1 << i)) == 0) { n = i; break }
         }
         if (n == 0) return
-        let now = Date.now()
         let listeners = []
         server.players.forEach(m => {
           if (album.islandOf(m) != island || !isCalm(m)) return
-          if (lastTalk[String(m.getUUID())] != null && now - lastTalk[String(m.getUUID())] < TALK_GAP_MS) return
+          if (star().quietFor(m) < TALK_GAP_MS) return
           listeners.push(m)
         })
         if (listeners.length == 0) return
         st.putInt(`hints${p.index}`, mask | (1 << n))
         st.putInt('hintDay', day)
         listeners.forEach(m => {
-          lastTalk[String(m.getUUID())] = now
           star().say(m, `${KEY}.hint.${p.index}.${n}`)
         })
         console.info(`little_star: island ${island} got hint ${p.index}.${n}`)
@@ -310,7 +308,6 @@
           let player = ctx.source.getPlayerOrException()
           player.persistentData.put('littleStarGuide', {})
           delete lastAsk[String(player.getUUID())]
-          delete lastTalk[String(player.getUUID())]
           let album = star().album
           let island = album == null ? null : album.islandOf(player)
           if (island != null) islandsOf(player.server).put(island, {})
