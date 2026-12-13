@@ -38,25 +38,26 @@
       "x": 3, "y": 0, "shape": "hexagon", "size": 1.5,
       "icon": "minecraft:grass_block",
       "deps": ["hello"],
-      // P13 L25 (D-254): every new player wakes on their own island in the
-      // Commons (kubejs/server_scripts/commons.js); the reward stays as a silent
-      // fallback for anyone who left their island and wants a fresh one.
+      // P13 L25 (D-254, D-322): every new player touches the hub waystone and
+      // Littlestar takes them to their own island in the Commons
+      // (kubejs/server_scripts/commons.js); the reward stays as a silent
+      // fallback for anyone without an island (it does nothing for one who has).
       "title": { "en": "Your Own Island", "pt": "Sua Própria Ilha" },
       "subtitle": { "en": "Or share a friend's", "pt": "Ou divida a de um amigo" },
       "description": {
         "en": [
-          "You woke up on your own island in &bthe Commons&r, a ring of islands around the hub. Your neighbours are about 256 blocks away: close enough to see their lights, and one day to build a bridge.",
+          "Touch the &bwaystone&r in the middle of the hub: it remembers you, and Littlestar takes you to your own island in &bthe Commons&r, a ring of islands around the hub. Your neighbours are about 256 blocks away: close enough to see their lights, and one day to build a bridge.",
           "",
           "&ePlaying with friends on one island?&r The owner runs &b/skyblock invite <name>&r. The friend runs &b/skyblock leave&r (what they carry drops on their old island) and then &b/skyblock accept <island>&r. Island-mates share quest progress.",
           "",
-          "&7Lost? &b/skyblock home&7 takes you back. No island? Claim this quest for a new one."
+          "&7Back to the hub: any waystone, warp stone or scroll knows &bThe Commons&7. Lost? &b/skyblock home&7 takes you home. No island? Claim this quest for a new one."
         ],
         "pt": [
-          "Você acordou na sua própria ilha nos &bComuns&r, um anel de ilhas ao redor do hub. Seus vizinhos estão a uns 256 blocos: perto o bastante para ver as luzes deles e, um dia, construir uma ponte.",
+          "Toque na &bpedra-guia&r no meio do hub: ela lembra de você, e a Estrelinha te leva para a sua própria ilha nos &bComuns&r, um anel de ilhas ao redor do hub. Seus vizinhos estão a uns 256 blocos: perto o bastante para ver as luzes deles e, um dia, construir uma ponte.",
           "",
           "&eJogando com amigos numa ilha só?&r O dono usa &b/skyblock invite <nome>&r. O amigo usa &b/skyblock leave&r (o que ele carrega cai na ilha antiga) e depois &b/skyblock accept <ilha>&r. Quem divide a ilha divide o progresso das quests.",
           "",
-          "&7Perdido? &b/skyblock home&7 te leva de volta. Sem ilha? Resgate esta quest para ganhar uma nova."
+          "&7Voltar ao hub: toda pedra-guia, pedra de teletransporte ou pergaminho conhece &bThe Commons&7. Perdido? &b/skyblock home&7 te leva para casa. Sem ilha? Resgate esta quest para ganhar uma nova."
         ]
       },
       "tasks": [ { "type": "checkmark" } ],

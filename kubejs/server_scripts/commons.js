@@ -1,9 +1,13 @@
 // priority: 90
 // The Commons (P13 L25, docs/knowledge/world-commons.md): own islands close to
 // the hub, 256 blocks apart (config/skyblockbuilder/world.json5, D-253).
-// - First join (D-254): a player with no Skyblock Builder island gets their own
-//   about 15 s after their first login, after Littlestar's hub greeting. Friends
-//   still share one island through /skyblock invite and /skyblock accept.
+// - First join (D-254, D-322): a new player stays at the hub until they touch
+//   its waystone (Littlestar points at it); then she says they are off, and a
+//   few seconds later they get their own island. After 2 minutes without a
+//   touch she takes them anyway. Either way the hub waystone is activated for
+//   them, so they can come back. A player who got an island another way (the
+//   Welcome quest, a friend's invite) is only settled, with no trip and no
+//   line. Friends still share one island through /skyblock invite and accept.
 // - Home climate (D-255): every island gets plains in a 96-block square at all
 //   heights (vanilla /fillbiome), once, so seasons and crops match for every
 //   team (D-007) whatever biome the terrain gives.
@@ -20,9 +24,13 @@
   let UUID = Java.loadClass('java.util.UUID')
   let AABB = Java.loadClass('net.minecraft.world.phys.AABB')
   let WitherBoss = Java.loadClass('net.minecraft.world.entity.boss.wither.WitherBoss')
+  let PlayerWaystones = Java.loadClass('net.blay09.mods.waystones.core.PlayerWaystoneManager')
 
   let BORN_KEY = 'commonsBorn'    // player flag: the first-join island was handled
-  let BORN_DELAY = 300            // ticks at the hub first (Littlestar greets at 100)
+  let LEAVING_KEY = 'commonsLeaving'  // player flag: on the way from the hub (onboarding.js reads it)
+  let HUB_WAIT = 2400             // ticks at the hub before Littlestar takes a new player home anyway
+  let GO_DELAY = 80               // ticks from her "off to your island" line to the trip
+  let RETRY_DELAY = 300           // ticks between failed tries
   let BORN_TRIES = 3
   let LOOP = 20
   let PLAINS_EVERY = 100
@@ -38,7 +46,7 @@
   let LIGHT_MIN = 10              // block light on a lit bridge
   let NIGHT_FROM = 13000, NIGHT_TO = 23000
 
-  let pending = {}   // player uuid -> { due: game time, tries }
+  let pending = {}   // player uuid -> { due: game time, tries, going: the trip is set }
   let ticks = 0
 
   function islandDistance() { return Number(WorldConfig.islandDistance) }
@@ -137,9 +145,25 @@
 
   // ---- First join ----
 
-  function born(server, player) {
+  // The hub waystone "The Commons" (waystones.js) joins the player's list, so
+  // they can always come back, even if they never touched it.
+  function rememberHub(server, player) {
+    try {
+      let hub = global.hubWaystone(server)
+      if (hub == null || hub.waystone == null) return
+      if (!PlayerWaystones.isWaystoneActivated(player, hub.waystone)) PlayerWaystones.activateWaystone(player, hub.waystone)
+    } catch (err) {
+      console.warn(`commons: could not activate the hub waystone for ${player.getName().getString()}: ${err}`)
+    }
+  }
+
+  // speak: Littlestar welcomes the player home (only after our own trip; an
+  // island from the Welcome quest has the quest's own line).
+  function born(server, player, speak) {
     let pd = player.persistentData
     pd.putBoolean(BORN_KEY, true)
+    pd.remove(LEAVING_KEY)
+    rememberHub(server, player)
     let team = islandOf(server, player)
     if (team == null) return false
     plainsFor(server, team)
@@ -147,6 +171,7 @@
     if (Math.sqrt(c.getX() * c.getX() + c.getZ() * c.getZ()) > COMMONS_RADIUS - 64) {
       console.warn(`commons: island ${team.getName()} at ${c.getX()} ${c.getZ()} lies past the Commons (D-253: 24 to 29 teams fit)`)
     }
+    if (!speak) return true
     global.littleStar.say(player, 'modpack.commons.born')
     player.tell(Text.translate('modpack.commons.share').gray())
     return true
@@ -156,12 +181,20 @@
   // starter kit (inventory.json5: per team) and teleport all apply. The island
   // is named after the player unless that name is taken.
   function createFor(server, player) {
-    if (islandOf(server, player) != null) return born(server, player)
+    if (islandOf(server, player) != null) return born(server, player, true)
     let name = String(player.getName().getString())
     let arg = data(server)['teamExists(java.lang.String)'](name) ? '' : ` "${name}"`
     server.runCommandSilent(`execute as ${player.getUuid()} in minecraft:overworld run skyblock create${arg}`)
     if (islandOf(server, player) == null) return false
-    return born(server, player)
+    return born(server, player, true)
+  }
+
+  // The trip is set: Littlestar says so, and the island comes GO_DELAY later.
+  function leaveHub(server, player, entry) {
+    entry.going = true
+    entry.due = now(server) + GO_DELAY
+    player.persistentData.putBoolean(LEAVING_KEY, true)
+    global.littleStar.say(player, 'modpack.onboarding.hub.off')
   }
 
   PlayerEvents.loggedIn(event => {
@@ -172,9 +205,27 @@
         player.persistentData.putBoolean(BORN_KEY, true)
         return
       }
-      pending[String(player.getUuid())] = { due: now(event.server) + BORN_DELAY, tries: 0 }
+      // A player who logged out mid-trip leaves on the next login straight away.
+      let going = player.persistentData.getBoolean(LEAVING_KEY)
+      pending[String(player.getUuid())] = { due: now(event.server) + (going ? GO_DELAY : HUB_WAIT), tries: 0, going: going }
     } catch (err) {
       console.error(`commons: first-join check failed: ${err}`)
+    }
+  })
+
+  // Touching the hub waystone (Waystones activates it for the player on the
+  // same click) sets the trip home.
+  BlockEvents.rightClicked(event => {
+    try {
+      let player = event.player
+      if (player == null || event.level.isClientSide()) return
+      let entry = pending[String(player.getUuid())]
+      if (entry == null || entry.going) return
+      if (String(event.block.id) != 'waystones:waystone' || !global.commonsHub.contains(event.block.pos)) return
+      if (String(event.level.dimension) != 'minecraft:overworld') return
+      leaveHub(player.server, player, entry)
+    } catch (err) {
+      console.error(`commons: hub waystone touch failed: ${err}`)
     }
   })
 
@@ -182,19 +233,28 @@
     let t = now(server)
     Object.keys(pending).forEach(id => {
       let entry = pending[id]
-      if (t < entry.due) return
       let player = server.getPlayerList().getPlayer(UUID.fromString(id))
       // Offline: the next login tries again (the flag is still unset).
       if (player == null || player.persistentData.getBoolean(BORN_KEY)) { delete pending[id]; return }
+      // An island from elsewhere (the Welcome quest, a friend's invite): settle, no trip.
+      if (islandOf(server, player) != null) {
+        born(server, player, false)
+        delete pending[id]
+        return
+      }
+      if (t < entry.due) return
+      // The hub wait ran out with no touch: Littlestar takes them anyway.
+      if (!entry.going) return leaveHub(server, player, entry)
       try {
         if (createFor(server, player)) { delete pending[id]; return }
       } catch (err) {
         console.error(`commons: island for ${player.getName().getString()} failed: ${err}`)
       }
       entry.tries++
-      entry.due = t + BORN_DELAY
+      entry.due = t + RETRY_DELAY
       if (entry.tries >= BORN_TRIES) {
         delete pending[id]
+        player.persistentData.remove(LEAVING_KEY)
         console.error(`commons: no island for ${player.getName().getString()} after ${BORN_TRIES} tries; the Welcome claim quest still creates one`)
       }
     })
