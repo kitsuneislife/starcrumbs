@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "8ef3860c8a1ba4ad91ba3467bdff919729feb04c0e894c9cded1293512787e8b"
+hash = "5e0235249d023457eb98e8a140399b98892517dc1c601cc9827690280d836a32"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "4f919ee5f4a30223c3eb4c17ab0a81082777cc58c132f357075db21531f804bf"
+hash = "90bfc10315182ed4c73dbb5a4d7f94427b23c338e88020b2686b61f125e7752b"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -206,7 +206,7 @@ hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
-hash = "eee7a6b37185f58f8962603529d1db6ed7074546e77dc39845cee49a2c3d7cf5"
+hash = "7fb51af8f19d5cf9874b967a83328a91db33b7a97a9faf46c2ed5a3a6f07021c"
 
 [[files]]
 file = "kubejs/client_scripts/act2_automation.js"

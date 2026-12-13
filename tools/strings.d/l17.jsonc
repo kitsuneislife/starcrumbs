@@ -10,5 +10,10 @@
     "en": "Star Shower! Three stars will fall near your team tonight. Keep the sky in view.",
     "pt": "Chuva de meteoros! Três estrelas vão cair perto do seu time esta noite. Fique de olho no céu."
   },
+  "modpack.purpose.act1.locked_sugar_cane": { "en": "Act 3: a gift of the Botania apothecary quest. Until then, cut beetroot for sugar", "pt": "Ato 3: presente da missão do boticário do Botania. Até lá, corte beterraba para ter açúcar" },
+  "modpack.purpose.act1.gravel": { "en": "Used for: flint (break it, place it back, break again), sand in the stonecutter", "pt": "Serve para: pederneira (quebre, coloque de volta, quebre de novo), areia no cortador de pedras" },
+  "modpack.purpose.act1.flint": { "en": "Used for: the stonecutter, flint tool heads at the tinker station", "pt": "Serve para: o cortador de pedras, cabeças de ferramenta de pederneira na estação do ferreiro" },
+  "modpack.purpose.act1.smooth_stone": { "en": "Used for: the cauldron that catches dripstone lava", "pt": "Serve para: o caldeirão que recolhe a lava da estalactite" },
+  "modpack.purpose.act1.beetroot": { "en": "Used for: sugar on the cutting board (knife), beetroot soup", "pt": "Serve para: açúcar na tábua de corte (faca), sopa de beterraba" },
   "modpack.purpose.act1.kama": { "en": "Used for: area harvest; on grass it gathers straw by the armful", "pt": "Serve para: colheita em área; na grama junta palha aos montes" }
 }
