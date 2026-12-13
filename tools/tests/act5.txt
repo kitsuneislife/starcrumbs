@@ -36,6 +36,15 @@ title @a title {"translate":"modpack.act5.gate","color":"light_purple"}
 execute at @a run playsound minecraft:entity.blaze.death master @a ~ ~ ~ 1 0.5
 execute at @a run playsound minecraft:block.end_portal.spawn master @a ~ ~ ~ 1 1
 
+# P9-L9: the Debris Board and the power/experience recipes
+# (kubejs/server_scripts/act5_forge_board.js, act5_power.js).
+act5 selftest
+act5 forge_board
+execute if entity @e[type=minecraft:text_display,tag=modpack_forge_board] run say TEST PASS the debris board floats above the hub
+execute unless entity @e[type=minecraft:text_display,tag=modpack_forge_board] run say TEST FAIL no debris board above the hub
+# The Ancient Forge reward command: with nobody online it reports no player found.
+act5 forge_win @a
+
 # Act 5 gateways (kubejs/data/modpack/gateways) cannot be opened from the
 # console: open_gateway needs a player as placer. A clean load shows in
 # logs/latest.log as "Registered 9 gateways" (7 stock + magma_tide, ancient_forge).
