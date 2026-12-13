@@ -181,3 +181,26 @@ All three lotes are merged; the server loads all 45 scripts clean [measured]. No
   - On deaths 1–3 she says a comfort line plus a tip. `/littlestar guide reset` (op).
 - **Rewards** (`rewards.js`): the HUD pennant gets a star at 18 stickers; each member gets a star lamp at 27; the cover turns gold and a constellation of the team's initials appears at 36; the HUD counter shows her sleepy face once all three secrets are found.
 - Open: the `SKY` table in `guide.js` copies `sky_hud.js` `EVENTS`; Ascension tiers past IV have no line.
+
+## 9. Commands and the in-game test
+
+### Commands
+| Command | Who | What |
+|---|---|---|
+| `/littlestar ask` | anyone | She answers: the next quest by name, then tonight's event or the album count (same as right-clicking a fallen star) |
+| `/littlestar voice full\|simple\|off` | anyone | Her voice for this player only |
+| `/littlestar award <key>` · `list` · `reset` · `say <key>` | op | Album: award a sticker, list them, reset the island's album, test a line |
+| `/littlestar tour reset` | op | Replays the onboarding for this player |
+| `/littlestar guide reset` | op | Clears the stall hint and first-death state |
+| `/littlestar rewards reset` · `night` | op | Clears the given rewards; plays the 36-sticker constellation now |
+
+### Checklist for the first client test (screenshot each)
+1. Fresh world, first join at the hub: the greeting bubble types, her voice plays, and it pauses while a screen is open.
+2. Claim an island: the move-in line, then the tour steps 2 minutes apart.
+3. `/littlestar award star_shower`: the sticker toast at top right, the HUD counter, and the sticker on the album chapter page.
+4. Open the quest book on the Album chapter: the pages, the ribbon, the empty dashed slots and the pink booster cover.
+5. Right-click a fallen star in the air and at a block: the next quest's title is translated, not shown as `{modpack.quest...}`.
+6. `/littlestar voice simple` and `off`: the bubble keeps working.
+7. Award 18, 27 and 36 stickers (`award` in a loop or `/littlestar list`): the pennant star, the star lamp in each member's inventory (place it: light, look, the night chime), the gold cover, and `/littlestar rewards night` for the constellation.
+8. Die once by falling: comfort line plus the edge tip after the respawn.
+9. Portuguese client: every line reads in pt_br.
