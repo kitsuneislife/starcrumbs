@@ -10,7 +10,7 @@ Side: client unless noted. Sizes are the Forge 1.20.1 files [measured]. "Ties" n
 
 | Pick | Version | License | Size | Adds | Ties |
 |---|---|---|---|---|---|
-| Serene Shrubbery (D-305) | 2.4.0 | ARR (Modrinth) | 863 KB | **side both.** 28 wild flowers and flowering bushes in vanilla plains, forest, meadow, taiga, savanna and badlands; two or three flowers placed together cross-pollinate into 17 hybrid colours; bloom baskets | Commons plains and Wilds forests (worldgen); Littlestar album (`cross_pollinated` sticker); `#minecraft:flowers` (dyes, bees) |
+| Serene Shrubbery (D-305) | 2.4.0 | ARR (Modrinth) | 863 KB | **side both.** 28 wild flowers and flowering bushes in vanilla plains, forest, meadow, taiga, savanna and badlands; two or three flowers placed together cross-pollinate into 17 hybrid colours; bloom baskets. Its own placement is 1 patch in 50 chunks and vanilla biomes only, so D-310 adds four groups (meadow, woodland, dry, wet; `kubejs/data/modpack/.../wilds/shrubbery_*`, tags `#modpack:shrubbery/*`) at 1 patch in 3 to 4 chunks in matching vanilla and Regions Unexplored biomes | Commons plains and Wilds forests (worldgen); Littlestar album (`cross_pollinated` sticker); `#minecraft:flowers` (dyes, bees) |
 | Quark Fallen Logs and Fairy Rings (D-305) | (in pack) | CC-BY-NC-SA 3.0 | 0 | fallen logs in forests, mushroom rings in forests and plains; ring ores set to stone, hollow logs off | Wilds forests and Commons plains (worldgen); mushroom stew and Farmer's Delight cooking |
 | Wakes Reforged (D-305) | 1.4.1 | GPL-3.0 | 223 KB | **side both.** wakes behind boats, swimmers and mobs in water | Aquaculture fishing by boat; Wilds rivers and waterfalls |
 | Simple Grass Flowers (rp) | 2.0.0 | CC-BY-NC-ND 4.0, linked not rehosted | 203 KB | clovers, small flowers and pebbles on grass, podzol, mycelium and nylium | Wilds biomes (podzol and mushroom islands); seasons (its colormap is the base Serene Seasons tints) [inferred] |
@@ -23,12 +23,15 @@ Side: client unless noted. Sizes are the Forge 1.20.1 files [measured]. "Ties" n
 | Presence Footsteps | 1.0.0 (Forge port) | MIT | 5.4 MB | footstep sounds by material for players and mobs | Bestiary creatures (mobs step by weight); Create (metal floors ring) [inferred] |
 | EMF + ETF | 3.3.16 + 7.2.9 | LGPL-3.0 | 1.8 MB | engine for the animated models and random or emissive textures | Bestiary (every vanilla mob page now animates); Painter HUD untouched |
 | Fresh Animations (rp) | 1.11.2 | custom: modpacks may link it | 725 KB | blinking, breathing, swaying vanilla mobs | Bestiary vanilla mobs; King Slime (a named vanilla slime, D-130) wobbles too |
+| FA: Extensions (rp, D-309) | 1.10.2 | ARR, modpacks may link it | 552 KB | Details, Objects, Emissive, Quivers, Creeper and Spider edits in one pack: mob texture variants, animated chests, boats and minecarts, glowing eyes | Bestiary vanilla mobs; Aquaculture fishing by boat |
+| FA: Player Extension (rp, D-309) | 1.1.0 | ARR, modpacks may link it | 110 KB | the player idles, walks, sprints, swims, climbs, crawls, jumps and sleeps in Fresh Animations style, first-person hands too | every player in co-op; EMF resets the player model each frame (`resetPlayerModelEachRender`, its default), which should leave Iron's Spells casting poses (playerAnimator) intact [inferred; a client confirms] |
+| Motschen's Better Leaves (rp, D-309) | 9.6 | MIT | 1.9 MB | bushy 3D leaves with random rotations for vanilla, Quark and 32 Regions Unexplored leaves | Wilds forests; seasons (its leaf model keeps `tintindex`, so Serene Seasons still tints it) [measured, zip]; Particular falling leaves |
 | FWA | 1.3.10 | MIT | 405 KB | doors, trapdoors, gates, chests, levers, lecterns and bells move smoothly; lanterns and chains swing with weather | own islands (every door and chest); Lootr chests in Wilds structures |
 
 Total download about 66 MB, 52 MB of it AmbientSounds' sounds; the server gains two jars (1.7 MB) [measured].
 
 ### Rejected (D-291)
-Subtle Effects (overlaps Particular, extra library; tried again and dropped in D-305), Grassier Grass (removed in D-305 for Serene Shrubbery), Lushier Forests (D-305: built for newer versions), Polytone with Rainbow Foliage (would override the Serene Seasons leaf tint), Better Biome Reblend (Embeddium already caches biome colours), Continuity and Connected Paths (need Sinytra Connector), FA Player Extension (fights playerAnimator from Iron's Spells), 3D Decorations (alpha), Sound Physics (CPU per sound, little to echo on open sky), Wild Vanilla (no 1.20.1 build). Details in the research note.
+Subtle Effects (overlaps Particular, extra library; tried again and dropped in D-305), Grassier Grass (removed in D-305 for Serene Shrubbery), Lushier Forests (D-305: built for newer versions), Polytone with Rainbow Foliage (would override the Serene Seasons leaf tint), Better Biome Reblend (Embeddium already caches biome colours), Continuity and Connected Paths (need Sinytra Connector), FA Player Extension (taken in D-309 at kitsuneislife's request), Cull Leaves (D-309: would win back Better Leaves' GPU cost but needs MidnightLib; add only if a client measures a drop), Xali's Bushy Leaves (D-309: last updated 2023 and needs a second pack for Regions Unexplored), 3D Decorations (alpha), Sound Physics (CPU per sound, little to echo on open sky), Wild Vanilla (no 1.20.1 build). Details in the research note.
 
 ## Configs shipped
 
@@ -36,10 +39,10 @@ All in `config/`, synced by packwiz to every client (Forge fills any key we leav
 
 | File | What we set | Why |
 |---|---|---|
-| `particular-common.toml` | `rainbows = false`, `screenShake = false`, `updateNotice = false`; the rest default | Botania's GoG sky already draws a daily rainbow (P12); camera shake fights boss mods and comfort; no update chat |
+| `particular-common.toml` | `rainbows = false`, `screenShake = false`, `updateNotice = false`; falling leaves `spawnChance` 30 (default 60) and `pollenFrequency` 0.12 (default 0.05) (D-311); the rest default | Botania's GoG sky already draws a daily rainbow (P12); camera shake fights boss mods and comfort; no update chat; drifting leaves and pollen are the motion 3D grass gave before D-305 |
 | `quark-common.toml` (D-305) | `world = true` with only `Fallen Logs` and `Fairy Rings` on; `Ores = ["minecraft:stone"]`; `"Hollow Chance" = 0.0` | the rest of Quark stays a block library (D-266); fairy rings would bury emeralds and diamonds
 | `fwa-blacklist.json` | mods `create`, `create_connected`, `createaddition`, `create_dragons_plus`, `create_enchantment_industry`, `create_wizardry` | Create's sliding and train doors extend the vanilla door; Create animates them itself |
-| `defaultoptions-common.toml` | `defaultResourcePacks` = Simple Grass Flowers, then Fresh Animations | turns both packs on at the first launch of any instance, once |
+| `defaultoptions-common.toml` | `defaultResourcePacks`, bottom to top: Simple Grass Flowers, Better Leaves, Fresh Animations, FA Extensions, FA Player (D-309) | turns the packs on at the first launch of an instance, once. Default Options records one `resource-packs` entry in `defaultoptions.journal.json`, so an instance that already ran keeps its old list: enable new packs there by hand (Options, Resource Packs) or delete that entry [measured, jar strings and the dev instance] |
 | `cosycritters.json` (P13-L29, D-300) | `configVersion` 1 (the mod's own); `bird.biomeList` = the six default forest, taiga and jungle tags plus `minecraft:plains`, `minecraft:sunflower_plains`, `minecraft:meadow` | every Commons island is plains (D-255), where the defaults spawn no bird at all; birds still need leaves to land on |
 | `kubejs/client_scripts/fireflies_season.js` (P13-L29, D-299) | turns Particular's `fireflies` off from mid autumn to mid spring, on in the overworld from late spring to early autumn | Particular reads the base biome temperature, which Serene Seasons does not change, so fireflies would glow over winter snow |
 
@@ -58,7 +61,7 @@ For a weak PC, in this order, each step in game and saved per instance:
 1. Wakes: its config screen (Catalogue), turn wakes off or lower their resolution.
 2. Particle Rain: `/particlerain` screen (Mod Menu or Catalogue config), lower particle amount and distance.
 3. Particular: in `config/particular-common.toml` set `fallingLeaves`, `cascadeMist` and `pollen` to false (fireflies are cheap and worth keeping).
-4. Resource packs: disable Fresh Animations (Options, Resource Packs).
+4. Resource packs (Options, Resource Packs): disable Better Leaves first (bushy canopies are the main GPU cost now), then the FA extensions and Fresh Animations.
 5. AmbientSounds: `/cmdclientconfig` to lower its volume or turn it off.
 
 ## Compatibility checks (no client) (D-290)
@@ -75,7 +78,7 @@ For a weak PC, in this order, each step in game and saved per instance:
 
 Creative, op, on an island with grass and a few trees; Wilds checks on a forest island once L24 lands. Serene Seasons sub-season names tab-complete after `/season set` [unverified syntax].
 
-1. **First launch.** Fresh instance: Options, Resource Packs shows Simple Grass Flowers and Fresh Animations on, above vanilla. The HUD corner icon, coin and moon look as in P12.
+1. **First launch.** Fresh instance: Options, Resource Packs shows, top to bottom: FA Player, FA Extensions, Fresh Animations, Better Leaves, Simple Grass Flowers, above vanilla. Trees look bushy; F5 shows the player's own idle and walk motion; cast an Iron's Spells spell and check the cast pose. The HUD corner icon, coin and moon look as in P12.
 2. **Summer noon, clear.** `/season set mid_summer`, `/time set 6000`, `/weather clear`: Serene Shrubbery flowers and bushes, a fallen log or fairy ring in a forest, flowers and clovers on grass, birds landing on leaves (forest biome), AmbientSounds birds.
 3. **Summer night, fireflies.** `/time set 14000`: fireflies over flowers and grass, crickets; Botania planets and the moon calendar texture in the sky.
 4. **Rain.** `/weather rain`: particle rain slanting with wind, ripples on water, lanterns swinging (FWA), no rainbow from Particular after it ends (only Botania's).
@@ -84,7 +87,8 @@ Creative, op, on an island with grass and a few trees; Wilds checks on a forest 
 7. **Winter.** `/season set mid_winter`, `/weather rain`: snow particles, snow layers, footprints in snow, cold breath.
 8. **Island edge.** Stand at the edge of the island at dusk (`/time set 12500`): wind sound from the void; a waterfall off the edge shows cascades and mist.
 9. **Mobs.** `/summon minecraft:zombie`, `cow`, `sheep`, `slime`: Fresh Animations movements; open the Bestiary quest page, the HUD stays clean.
-10. **Blocks.** Open a chest, a door, a trapdoor, a lectern; a Create sliding door still uses Create's animation.
+10. **Blocks.** Open a chest, a door, a trapdoor, a lectern; a Create sliding door still uses Create's animation. FA Objects and FWA both animate chests (D-309): if a lid jitters, add the chest to `fwa-blacklist.json`.
+12. **Wilds flowers (D-310).** On a fresh world fly into a Regions Unexplored meadow, forest, savanna and bayou: Serene Shrubbery lupines, pansies, foxgloves, liverworts, blanketflowers or hydrangeas every few chunks.
 11. **Performance.** F3 at noon on the home island in summer, then in rain: note FPS before and after the low profile.
 
 ## Ideas left for later
