@@ -1,0 +1,44 @@
+// Act 2 automation (P10-L12, docs/knowledge/act2-smeltery.md#expansion-p10-l12).
+// Create feeds Tinkers and Tinkers feeds Create:
+//   1. Reinforcements are poured by a Create spout, never cast by hand
+//      (molten metal from the smeltery onto a pattern or an obsidian pane).
+//      They are the armor-protection path of Tinkers growth (D-116).
+//   4. A spout pours 10 mb of molten iron onto andesite for andesite alloy,
+//      the same ratio as the casting basin and the mixer (D-119).
+
+// ------------------------------------------------------------------ recipes
+ServerEvents.recipes(event => {
+  // 1. Reinforcements: spout only. Same metal per piece as the old casting,
+  // so their melting recipes (90 mb back) stay balanced.
+  let pattern = { item: 'tconstruct:pattern' }
+  let pane = { item: 'tconstruct:obsidian_pane' }
+  let reinforcements = [
+    ['iron', pattern, { fluidTag: 'forge:molten_iron', amount: 90 }],
+    ['gold', pattern, { fluidTag: 'forge:molten_gold', amount: 90 }],
+    ['obsidian', pattern, { fluidTag: 'tconstruct:molten_obsidian', amount: 1000 }],
+    ['emerald', pane, { fluidTag: 'tconstruct:molten_emerald', amount: 25 }],
+    ['seared', pattern, { fluidTag: 'tconstruct:seared_stone', amount: 250 }]
+  ]
+  reinforcements.forEach(r => {
+    let metal = r[0]
+    event.remove({ id: `tconstruct:tools/modifiers/${metal}_reinforcement` })
+    event.custom({
+      type: 'create:filling',
+      ingredients: [r[1], r[2]],
+      results: [{ item: `tconstruct:${metal}_reinforcement` }]
+    }).id(`modpack:act2/filling/${metal}_reinforcement`)
+  })
+  // The seared reinforcement also took scorched stone (act 4 and later).
+  event.custom({
+    type: 'create:filling',
+    ingredients: [pattern, { fluidTag: 'tconstruct:scorched_stone', amount: 250 }],
+    results: [{ item: 'tconstruct:seared_reinforcement' }]
+  }).id('modpack:act2/filling/seared_reinforcement_from_scorched')
+
+  // 4. Andesite alloy on a belt: a spout over andesite, fed from the smeltery.
+  event.custom({
+    type: 'create:filling',
+    ingredients: [{ item: 'minecraft:andesite' }, { fluidTag: 'forge:molten_iron', amount: 10 }],
+    results: [{ item: 'create:andesite_alloy' }]
+  }).id('modpack:act2/filling/andesite_alloy')
+})
