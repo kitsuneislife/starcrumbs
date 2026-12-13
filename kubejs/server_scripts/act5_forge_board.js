@@ -180,7 +180,7 @@
           return 0
         }
         const island = BoardSkyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
-        server.tell(Text.translate('modpack.act5.board.win', player.getName().getString(), islandName(island), String(wins)).gold())
+        server.players.forEach(p => global.littleStar.say(p, 'modpack.act5.board.win', [player.getName().getString(), islandName(island), String(wins)]))
         refreshBoard(server)
         forgeParty(server, player, String(island.getId()))
         return wins
