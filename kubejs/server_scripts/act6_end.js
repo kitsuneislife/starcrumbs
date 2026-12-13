@@ -263,7 +263,7 @@
       { translate: `modpack.legend.${part}.subtitle`, color: 'yellow' })
     server.runCommandSilent(`execute at ${player.getName().getString()} run playsound minecraft:ui.toast.challenge_complete player @a[distance=..32] ~ ~ ~ 1 1`)
     server.runCommandSilent(`execute at ${player.getName().getString()} run particle minecraft:totem_of_undying ~ ~1 ~ 0.6 1 0.6 0.4 120`)
-    server.tell(Text.translate(`modpack.legend.${part}.broadcast`, player.getName().getString()).gold())
+    server.players.forEach(p => global.littleStar.say(p, `modpack.legend.${part}.broadcast`, [player.getName().getString()]))
   }
 
   function checkPlayer(server, player) {
@@ -433,7 +433,7 @@
         { translate: 'modpack.victory.subtitle', color: 'yellow' })
       fireworks(server, member, 6)
     })
-    server.tell(Text.translate('modpack.victory.broadcast', teamName(team) == '' ? summoner.getName().getString() : teamName(team)).gold())
+    server.players.forEach(p => global.littleStar.say(p, 'modpack.victory.broadcast', [teamName(team) == '' ? summoner.getName().getString() : teamName(team)]))
     try {
       global.act6Postgame.raiseMonument(server, summoner, team)
     } catch (err) {

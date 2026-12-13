@@ -94,14 +94,14 @@
   "modpack.legend.tool.title": { "en": "A Legendary Tool", "pt": "Uma Ferramenta Lendária" },
   "modpack.legend.tool.subtitle": { "en": "It will never break.", "pt": "Ela nunca vai quebrar." },
   "modpack.legend.tool.broadcast": {
-    "en": "%s has forged a tool that will never break.",
-    "pt": "%s forjou uma ferramenta que nunca vai quebrar."
+    "en": "%s forged a tool that will never break!",
+    "pt": "%s forjou uma ferramenta que nunca quebra!"
   },
   "modpack.legend.armor.title": { "en": "Legendary Armor", "pt": "Armadura Lendária" },
   "modpack.legend.armor.subtitle": { "en": "Dragon scale and shulker shell, with wings.", "pt": "Escama de dragão e casco de shulker, com asas." },
   "modpack.legend.armor.broadcast": {
-    "en": "%s now wears the armor of the End.",
-    "pt": "%s agora veste a armadura do Fim."
+    "en": "%s now wears the armor of the End!",
+    "pt": "%s agora veste a armadura do Fim!"
   },
   "modpack.legend.crowned.title": { "en": "Crowned a Legend", "pt": "Coroado uma Lenda" },
   "modpack.legend.crowned.subtitle": { "en": "The Last Gate will remember you.", "pt": "O Último Portal vai se lembrar de você." },
@@ -126,5 +126,5 @@
   "modpack.credits.thanks": { "en": "Thank you for playing, together.", "pt": "Obrigado por jogarem, juntos." },
   "modpack.victory.title": { "en": "Victory", "pt": "Vitória" },
   "modpack.victory.subtitle": { "en": "The Last Gate is closed.", "pt": "O Último Portal está fechado." },
-  "modpack.victory.broadcast": { "en": "%s closed the Last Gate. Their story is told.", "pt": "%s fechou o Último Portal. A história está contada." }
+  "modpack.victory.broadcast": { "en": "%s closed the Last Gate. Their story is told!", "pt": "%s fechou o Último Portal. A história está contada!" }
 }
