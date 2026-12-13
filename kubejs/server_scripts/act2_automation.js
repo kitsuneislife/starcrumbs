@@ -3,6 +3,8 @@
 //   1. Reinforcements are poured by a Create spout, never cast by hand
 //      (molten metal from the smeltery onto a pattern or an obsidian pane).
 //      They are the armor-protection path of Tinkers growth (D-116).
+//   2. The Magnetic modifier is an electromagnet: a copper spool and an iron
+//      rod from the Crafts & Additions rolling mill replace the compass (D-117).
 //   4. A spout pours 10 mb of molten iron onto andesite for andesite alloy,
 //      the same ratio as the casting basin and the mixer (D-119).
 
@@ -34,6 +36,29 @@ ServerEvents.recipes(event => {
     ingredients: [pattern, { fluidTag: 'tconstruct:scorched_stone', amount: 250 }],
     results: [{ item: 'tconstruct:seared_reinforcement' }]
   }).id('modpack:act2/filling/seared_reinforcement_from_scorched')
+
+  // 2. Magnetic: an electromagnet instead of a compass, one per level.
+  let magnet = [{ item: 'createaddition:copper_spool' }, { tag: 'forge:rods/iron' }]
+  event.remove({ id: 'tconstruct:tools/modifiers/upgrade/magnetic' })
+  event.custom({
+    type: 'tconstruct:modifier',
+    inputs: magnet,
+    tools: [{ tag: 'tconstruct:modifiable/melee/weapon' }, { tag: 'tconstruct:modifiable/harvest' }],
+    slots: { upgrades: 1 },
+    level: { max: 5 },
+    allow_crystal: true,
+    result: 'tconstruct:magnetic'
+  }).id('modpack:act2/magnetic_electromagnet')
+  event.remove({ id: 'tconstruct:tools/modifiers/upgrade/magnetic_armor' })
+  event.custom({
+    type: 'tconstruct:modifier',
+    inputs: magnet,
+    tools: { tag: 'tconstruct:modifiable/armor/worn' },
+    slots: { upgrades: 1 },
+    level: 1,
+    allow_crystal: true,
+    result: 'tconstruct:magnetic'
+  }).id('modpack:act2/magnetic_electromagnet_armor')
 
   // 4. Andesite alloy on a belt: a spout over andesite, fed from the smeltery.
   event.custom({
