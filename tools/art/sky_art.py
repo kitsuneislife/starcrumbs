@@ -621,32 +621,35 @@ BUNTING_TONES = {"O": "6a1418", "r": "e8403a", "h": "ff8070", "d": "b02a2a"}
 # reuse (docs/knowledge/ideas.md, "The little star"); nothing shows it yet.
 # Five points in warm yellow, lit top left, shaded bottom right, with the
 # coin's brown outline so it sits beside the coin and the date alike.
-STAR_MAP = (
-    ".....O.....",
-    "....OYO....",
-    "...OYyyO...",
-    "OOOOYyyOOOO",
-    "OYYYYyyyydO",
-    ".OYyyyyyyO.",
-    "..OyyyydO..",
-    ".OyyyOyydO.",
-    ".OyyO.OydO.",
-    ".OyO...OdO.",
-    ".OO.....OO.",
+STAR_FILL = (
+    "....#....",
+    "...###...",
+    "...###...",
+    "#########",
+    ".#######.",
+    "..#####..",
+    "..#####..",
+    ".###.###.",
+    ".##...##.",
 )
-# The same star with a face (U+E002): two dark eyes and pink cheeks.
-STAR_FACE_ROWS = {5: ".OYyeyeyyO.", 6: "..OpyyypO.."}
-STAR_TONES = {"O": "6b3a0c", "Y": "fff4a0", "y": "ffd23a", "d": "e09a1c", "e": "4a2a10", "p": "ff9a8a"}
+# The face (U+E002): two dark eyes on row 4, pink cheeks on row 5.
+STAR_FACE = {(3, 4): "4a2a10", (5, 4): "4a2a10", (2, 5): "ff9a8a", (6, 5): "ff9a8a"}
 
 
 def star_glyph(face=False):
-    rows = [STAR_FACE_ROWS.get(i, r) if face else r for i, r in enumerate(STAR_MAP)]
+    """Mirror-symmetric: lit along every top edge, shaded along every bottom
+    edge, so neither side leans; the coin's brown outline around it."""
+    fill = lambda x, y: 0 <= y < 9 and 0 <= x < 9 and STAR_FILL[y][x] == "#"
     img = Image.new("RGBA", (11, 11), (0, 0, 0, 0))
-    for y, row in enumerate(rows):
-        for x, ch in enumerate(row):
-            if ch in STAR_TONES:
-                img.putpixel((x, y), hexc(STAR_TONES[ch]))
-    return img
+    for y in range(9):
+        for x in range(9):
+            if not fill(x, y):
+                continue
+            tone = "fff4a0" if not fill(x, y - 1) else "e09a1c" if not fill(x, y + 1) else "ffd23a"
+            if face and (x, y) in STAR_FACE:
+                tone = STAR_FACE[(x, y)]
+            img.putpixel((x + 1, y + 1), hexc(tone))
+    return outline(img, hexc("6b3a0c"))
 
 
 def bunting_glyph():
