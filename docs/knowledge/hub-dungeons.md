@@ -36,3 +36,8 @@ The Bestiary gains `l8_mimic` (`tools/quests/bestiary.l8.jsonc`, row 16.5).
 
 ## How it was checked
 See [act4-nether.md](act4-nether.md), "Expansion (P9, L8)".
+
+## Review (P11, L20)
+The hub held up: dependencies, rewards and acts match the loot (13 quests, no change in keys or layout). Two edits came from the act 4 review ([act4-nether.md](act4-nether.md#review-p11-l20)):
+- `monstrous_hat` and the Ignis wizard armor now truly wait for act 5: Create: Wizardry's netherite deploying recipes, which skipped the netherite template, are gone (D-195), so the quest's `act5_blaze/netherite` dependency matches the recipes.
+- `reforge` says what builds the simple reforging table, which now takes a Tinkers cobalt ingot (D-196).

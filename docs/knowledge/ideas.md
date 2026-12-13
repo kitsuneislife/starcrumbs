@@ -77,6 +77,14 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Liquid mana as Botania fuel.** A Create: Wizardry mana-to-Botania-mana bridge (a flower that drinks liquid mana) would close the loop the other way; check for a datapack-only route first.
 - **Upgrade orb contract.** A Market contract for attuned upgrade orbs once the mithril line runs.
 
+## Act 4 review (P11 L20, see [act4-nether.md](act4-nether.md#review-p11-l20))
+- **Built:** livingrock pedestals, a cobalt reforging table, a mana diamond arcane anvil, quests for writing spells, the arcane anvil and a Tinkers grimoire, JEI pages for the heart, the ember and the convergence.
+- **Ember Night (moon phase 6).** A second act 4 event on the waning crescent: blaze spawners on awake islands spawn a "cinder blaze" that melts into twice the cinder essence. Left out (D-200) until the Arcane Convergence is playtested; phase 6 stays free for it.
+- **Salvaging table from Tinkers parts.** The salvaging table (`mod_entry_gates.js`) still takes a vanilla iron pickaxe and axe; a Tinkers pick head and small axe head would say "this table takes gear apart" in Tinkers' own words.
+- **Botania runes into Iron's runes.** Iron's school runes could take the matching Botania rune (fire, water, earth, air) as their core: two rune systems that would finally meet. Costly (the runic altar per rune), so test in play first.
+- **Soulstone with a job.** With mob crops gone, soulstone only builds the awakening altar; soulstone bricks as the casing of a Gateways or Apotheosis block would give the Nether ore a reason to be mined in bulk.
+- **Spellblade contract.** A Market contract that buys a Tinkers sword carrying Construct's Casting's spellblade modifier.
+
 ## Dungeons (built in P9 L8, see [hub-dungeons.md](hub-dungeons.md))
 - **Built:** act-bound advanced loot, Artifacts as dungeon curios and mimics, affixed gear as Tinkers salvage, delves that pay the next key, boss rematches.
 - **Affixed Tinkers tools as rare loot.** A loot function in a KubeJS loot modifier that builds a random-material Tinkers tool and gives it affixes (the selftest already does both) for the hard advanced chest: a Tinkers reward from a dungeon instead of vanilla gear.
