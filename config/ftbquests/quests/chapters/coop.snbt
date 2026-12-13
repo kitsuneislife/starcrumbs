@@ -2,7 +2,7 @@
 	id: "277AF4495FD2456C"
 	filename: "coop"
 	group: ""
-	order_index: 23
+	order_index: 25
 	icon: "waystones:warp_stone"
 	title: "{modpack.chapter.coop.title}"
 	subtitle: ["{modpack.chapter.coop.subtitle}"]

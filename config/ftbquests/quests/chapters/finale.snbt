@@ -2,7 +2,7 @@
 	id: "43C5D162174F719F"
 	filename: "finale"
 	group: ""
-	order_index: 7
+	order_index: 30
 	icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:last_gate"} }
 	title: "{modpack.chapter.finale.title}"
 	subtitle: ["{modpack.chapter.finale.subtitle}"]

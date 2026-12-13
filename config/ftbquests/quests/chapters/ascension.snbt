@@ -2,7 +2,7 @@
 	id: "195D174E4E375FE3"
 	filename: "ascension"
 	group: ""
-	order_index: 8
+	order_index: 31
 	icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:ascension"} }
 	title: "{modpack.chapter.ascension.title}"
 	subtitle: ["{modpack.chapter.ascension.subtitle}"]

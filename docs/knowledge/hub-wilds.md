@@ -69,7 +69,7 @@ After FTB StoneBlock 4's dungeon compasses ([research](research/notes/2026-12-13
 - Act: a lodestone compass is iron (Act II), so the wayfinders roll only in Act II+ tables and are sold at the Market; the audit `expect`s them at Act II (`tools/audit/progression.d/l27.jsonc`). The chart becomes a filled map, which no recipe turns back into iron, so it rolls in every act [inferred from the recipe dump: no recipe takes a filled map except cloning].
 
 ## The `wilds` chapter (D-280)
-`tools/quests/wilds.jsonc`, order 26, every quest optional, rewards sideways.
+`tools/quests/wilds.jsonc`, order 20, every quest optional, rewards sideways.
 
 | Quest | Task | Reward |
 |---|---|---|

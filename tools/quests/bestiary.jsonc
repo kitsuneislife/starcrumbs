@@ -4,7 +4,7 @@
 // docs/knowledge/act2-smeltery.md); they are per hit, about 4 damage each.
 {
   "key": "bestiary",
-  "order": 20,
+  "order": 22,
   "icon": "minecraft:zombie_head",
   "title": { "en": "Bestiary", "pt": "Bestiário" },
   "subtitle": { "en": "Know what you melt", "pt": "Conheça o que você derrete" },

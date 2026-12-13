@@ -2,7 +2,7 @@
 	id: "48C1E5A06F6FB196"
 	filename: "market"
 	group: ""
-	order_index: 22
+	order_index: 23
 	icon: "minecraft:emerald"
 	title: "{modpack.chapter.market.title}"
 	subtitle: ["{modpack.chapter.market.subtitle}"]

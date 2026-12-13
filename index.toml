@@ -86,27 +86,27 @@ hash = "f8aec00e43f900685eccde7c9715f0eb1e25c8f690615020204c512248009945"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "f63d56a9eef61d83b1e53dd70231e749afcdd9a7fdcc277c81f23bfdf606b70a"
+hash = "8498e788ee181129d6c123b2b1514ea745f1defd8ec556de0326d48a12dc2698"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "ac3361a8c929a48d20fae6324f193c1c9470c06221e9560c1b23e85072f800ff"
+hash = "13098df2bd58c9f6a53a77ab88af7292c5cb87ff234b1016228806baa78ecf6e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "006f4f8396697d428ea89976909e2deccb1f240e2b75ed0c55b5d9871f3853b4"
+hash = "e0f234ba6d6384e90bbbac89577bd96083e6f216c9d822a1c0d3d494403051c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
-hash = "e6815ebad4e76b95b6c9d015d734ebe7df685d670aa4ebc443dfaa794e8c59b7"
+hash = "10e6bbad78530b76e7fe41a1f243a29a5ce8c11d5e8a56a47b74010402691b7b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
-hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
+hash = "8834d3526a766e61946a6b5ec947061e6f20fc3c78ba6e9d01354a3a620402fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "303d52f4227dd9f803f9b98356b463631ef62e7d352eb7005a3f7c5f5ce940e1"
+hash = "3f493b6ee52d2ddad754eeb293a2a54137f31ac5d3c77fb362a9fdd05d97fc9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
@@ -118,11 +118,11 @@ hash = "554851bdf1f74b3860a56e9b27ca9afb60063053bab77502c486a6efa3cc7d9f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wilds.snbt"
-hash = "2f403cd0d42ce0b8ee5a4b582990d7d8034f7da5fc9d10556cbe04cd2b9dfc47"
+hash = "20bd91a0000091343ffcb2d56efecf9909cfa44f9d6a37411ac49d04d48e02e1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "411825ca52bf6e24a629e108c3daded25b2f1d703254057ad6df4659ee86674e"
+hash = "037a137e12118d0f61425271be64fb8e5dbef4731796201d89e0396383170eab"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

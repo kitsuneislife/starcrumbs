@@ -1,4 +1,4 @@
-> **Summary.** The Co-op hub chapter (P9-L6, order 23, 2026-12-12): quests only two or more players can finish, visits between islands, waystones and sharestones that link them, the storm night and going further together. Covers the stages, the scripts that grant them, the layout bands for other lotes and what was tested. Decision D-059; mods D-055.
+> **Summary.** The Co-op hub chapter (P9-L6, order 25, 2026-12-12): quests only two or more players can finish, visits between islands, waystones and sharestones that link them, the storm night and going further together. Covers the stages, the scripts that grant them, the layout bands for other lotes and what was tested. Decision D-059; mods D-055.
 
 # Co-op hub
 

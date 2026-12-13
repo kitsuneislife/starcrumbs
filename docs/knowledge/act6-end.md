@@ -65,7 +65,7 @@ Recipes are unchanged from `mod_entry_gates.js` (inscriber, certus and sky stone
 
 ## Quests
 - `tools/quests/act6_end.jsonc`: 39 quests in five rows (dragon, outer islands, legend, ME network, Citadel), ending in "The Key of Six Acts" (craft the pearl, NBT matched).
-- `tools/quests/finale.jsonc` (order 7): The Fellowship (stage `fellowship`), Where It Began, The Last Gate (kill the Harbinger), Epilogue (stage `victor`, credits), After the End (optional).
+- `tools/quests/finale.jsonc` (order 30): The Fellowship (stage `fellowship`), Where It Began, The Last Gate (kill the Harbinger), Epilogue (stage `victor`, credits), After the End (optional).
 - Rewards save time or feed the next step (slow falling, beds for bombing, bottles, rockets, a shulker box, cables, blank patterns, coal); none is gear or raw power.
 - New task types in `tools/build-quests.ps1`: `dimension`, `structure`, `advancement`, `gamestage`; items may carry SNBT (`id{...}`); command rewards take `silent` and `auto`.
 

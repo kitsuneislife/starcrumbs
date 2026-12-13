@@ -2,7 +2,7 @@
 	id: "673D5D12567EFBF2"
 	filename: "wilds"
 	group: ""
-	order_index: 26
+	order_index: 20
 	icon: "modpack:wayfinder_village"
 	title: "{modpack.chapter.wilds.title}"
 	subtitle: ["{modpack.chapter.wilds.subtitle}"]

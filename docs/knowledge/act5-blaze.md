@@ -39,7 +39,7 @@ Fuel: blazing blood, 50 mb per burn, 1500 °C [Tinkers data, measured]. Quests c
 - The gate quest runs `/kubejs stages add {p} end` for whoever claims it. `kubejs/server_scripts/act5_blaze.js` makes the stage belong to the island: when any member has it, the island id goes into `server.persistentData.act5EndIslands`, and every other member gets the stage at login or within 5 s while online, with the message `modpack.end.opened`.
 
 ## Market (P3-T6)
-`tools/quests/market.jsonc`, order 22. Repeatable quests that take emeralds (witches melt into emerald in Act 2). Rows by act; each offer depends on the act quest that opens it.
+`tools/quests/market.jsonc`, order 23. Repeatable quests that take emeralds (witches melt into emerald in Act 2). Rows by act; each offer depends on the act quest that opens it.
 
 | Offer | Price | Opens with |
 |---|---|---|
