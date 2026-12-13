@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#integrated_villages:collections/deserts",
+      "required": false
+    }
+  ]
+}

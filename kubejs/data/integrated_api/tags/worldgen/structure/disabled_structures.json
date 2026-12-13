@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "integrated_villages:pirate_village",
+    "integrated_villages:sunken_village",
+    "integrated_villages:mangrove_village"
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Integrated Villages"
+filename = "integrated_villages-1.4.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/o1qh5qIF/versions/ontQ5D9D/integrated_villages-1.4.0%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "f7c425ede195507e2cb9e7cfd135cd4e4ff31e58f792c740b0c5b138b23985e7f88030a06f06fe76cb93a6d715be8d365d74bba49115486344b759155099a4df"
+
+[update]
+[update.modrinth]
+mod-id = "o1qh5qIF"
+version = "ontQ5D9D"

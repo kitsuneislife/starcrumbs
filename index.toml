@@ -109,6 +109,10 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 
 [[files]]
+file = "config/integrated_villages-forge-1_20.toml"
+hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
+
+[[files]]
 file = "config/mowziesmobs-common.toml"
 hash = "e0c4ce436083f0580a34b5526bb98ecd2e0ed5bc56050850406fe6143641d3b9"
 
@@ -163,6 +167,10 @@ hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "48467ef94503d1abb03009e468386726b68805067829104d3fde6f49fd893e46"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -515,6 +523,94 @@ hash = "7d10e282fb29f212f30ca550badfb73534b8aa4221c976cf8ad7ecb34f079fe8"
 [[files]]
 file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_iceologer.json"
 hash = "63c7eb1171d7eb248b14bedc55b5ec49a87fac5a3d3951d7ddae025f6b4445cf"
+
+[[files]]
+file = "kubejs/data/integrated_api/tags/worldgen/structure/disabled_structures.json"
+hash = "dcd7b1eee491b9f69cbbe1f555c5442a1c5aae618d5968394dde900859cdccaf"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/airship_village_biomes.json"
+hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/cabin_village_biomes.json"
+hash = "b07bea362a83a77d5dce8dc7032b88c2bf5b5fa8360a0499aa1740feced2ac04"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/clockwork_village_biomes.json"
+hash = "87ceb1be807a037eedac764166710a1ae8f15e4092aa5b29853c01d6847614b9"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/kutcha_village_biomes.json"
+hash = "107c89fbc6639e305869e65bf9cbec41fcbe328d05088191addeec9915d71c6d"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/mangrove_village_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/marketstead_village_biomes.json"
+hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/mediterranean_village_biomes.json"
+hash = "bb255ccaf6be470a49ae80e263e95d2448113e8764e3e09d806c4f79480b7686"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/minka_village_biomes.json"
+hash = "73810612eedc7e3689b33caa008563f4a26d86c3ba707d4d243c3728c7cf3a1b"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/mossy_mounds_biomes.json"
+hash = "b9e7bd4a2c5aecd72db11270810404f36aaf5497b929a880d9da6a8d493d155c"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/oasis_village_biomes.json"
+hash = "f9a61503c31130fbd6a234d732fef06a53893546ac47e38b4ae620a50cae449a"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/pirate_village_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/pirate_village_ocean_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/swamp_village_biomes.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/tavern_village_biomes.json"
+hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/cabin_village.json"
+hash = "7129d05defccd947aab38740e5e636369ceadbe71710167091c9678735e503af"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/kutcha_village.json"
+hash = "e2f9c10a60090b27260b132304981a296263d5f8db10653f0dd264cdb1d0d13d"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/marketstead_village.json"
+hash = "399c6b4a441612f24068a87aa77b21df630e6394bad2b23a9f7897379cf926b9"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/mediterranean_village.json"
+hash = "87a52b88e5f58457bc8b4b2a6d354828fa57d4339aebf2da9301cb382cd5ceec"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/oasis_village.json"
+hash = "19a62c02856b81144078d1c35d11921033eba882c863a97ff2de003e899c0607"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure_set/air_villages.json"
+hash = "3a2c5c0493e5b3b1cd780fdf579cdbfd6f177a07330adf68f448eb71fab5f947"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure_set/regular_villages.json"
+hash = "7dbc2bde5ec27138a4369091dcb565a86f1b56412ac51dfe6f08ed2e151b00f4"
 
 [[files]]
 file = "kubejs/data/megacells/loot_tables/blocks/mega_emc_interface.json"
@@ -1091,6 +1187,21 @@ hash = "7cbc557e23729a2ab1a0dfa8832359edb640a9c4b2f1919e7c43cd5c7ccfdf3c"
 metafile = true
 
 [[files]]
+file = "mods/integrated-api.pw.toml"
+hash = "a908fe2cad31045ceffbdc0fc3a7f0179faf404383e654def9f16d24316e8012"
+metafile = true
+
+[[files]]
+file = "mods/integrated-patches.pw.toml"
+hash = "3c0f27279bb32c76e368756ed4857645c797d30f29015a434498a96b0f00c7ad"
+metafile = true
+
+[[files]]
+file = "mods/integrated-villages.pw.toml"
+hash = "a33e5fbc4f71bdb2071fe7b610b1ed8fbcb9f332bf3849c430d5ef2af3532eeb"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "6dce06d5283be9d59bdcf6fc23f219f4e6692423d323169f15ad0847997ee4ef"
 metafile = true
@@ -1173,6 +1284,11 @@ metafile = true
 [[files]]
 file = "mods/moogs-structure-lib.pw.toml"
 hash = "a90b1a9bdd84b188637cbff88b15479c7b1b52202c0785f92a2de200da0b1ff0"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "0b3e34715f20c9f0d6d19aa043c3a53c5d3bc70a977da2fdf1651bf5c9b72fb3"
 metafile = true
 
 [[files]]
@@ -1268,6 +1384,11 @@ metafile = true
 [[files]]
 file = "mods/spice-of-life-carrot-edition.pw.toml"
 hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "7a9a3d72c52eedc45610fd4fbb62ca4081ac8fb6c421347b33587b07faf4ff69"
 metafile = true
 
 [[files]]
