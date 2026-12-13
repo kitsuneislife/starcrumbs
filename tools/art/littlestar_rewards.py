@@ -198,12 +198,18 @@ def cover(gold):
         img.putpixel((x, crimp - 1), hexc(edge))
         img.putpixel((x, h - crimp), hexc(edge))
     # The big star, centred in the art area (rows 4..28).
-    cx, cy = ax + 0.5, 17.4
-    star = album_art.star_shape(40, 10.6, 5.4, cx, cy, legs=0.8)
+    # Drawn by hand, row by row, as |dx| ranges from the axis: a rasterised
+    # polygon left the legs falling straight down. Arms flat across row 13,
+    # legs spreading outward from a notch at row 20.
+    rows = {7: (0, 0), 8: (0, 1), 9: (0, 1), 10: (0, 2), 11: (0, 2), 12: (0, 3),
+            13: (0, 9), 14: (0, 8), 15: (0, 7), 16: (0, 6), 17: (0, 5), 18: (0, 5),
+            19: (0, 6), 20: (1, 6), 21: (2, 6), 22: (3, 7), 23: (4, 7), 24: (6, 7)}
+    star = {(ax + s * d, y) for y, (a, b) in rows.items() for d in range(a, b + 1) for s in (-1, 1)}
+    cy = 7
     for (x, y) in album_art.grow(star, 1) - star:
         img.putpixel((x, y), hexc(star_line))
     for (x, y) in star:
-        t = min(1.0, max(0.0, (y + 0.5 - (cy - 10.6)) / 17.0))
+        t = min(1.0, max(0.0, (y - cy) / 18.0))
         img.putpixel((x, y), hexc(stars[min(4, int(t * 5))]))
     for (x, y) in ((ax, 10), (ax - 1, 11), (ax, 11), (ax + 1, 11), (ax, 12)):
         img.putpixel((x, y), hexc("ffffff"))
