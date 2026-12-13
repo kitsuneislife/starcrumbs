@@ -35,11 +35,12 @@ def disc(size, r, cx=None, cy=None):
     return {(x, y) for y in range(size) for x in range(size) if (x - cx) ** 2 + (y - cy) ** 2 <= r * r}
 
 
-def star_shape(n, outer, inner, cx, cy):
-    """Pixels of a chubby five-point star (point up), 4x4 supersampled."""
+def star_shape(n, outer, inner, cx, cy, legs=1.0):
+    """Pixels of a chubby five-point star (point up), 4x4 supersampled.
+    legs scales the two bottom points (1.0 keeps them as long as the rest)."""
     pts = []
     for k in range(10):
-        r = outer if k % 2 == 0 else inner
+        r = outer * (legs if k in (4, 6) else 1.0) if k % 2 == 0 else inner
         a = -math.pi / 2 + k * math.pi / 5
         pts.append((cx + r * math.cos(a), cy + r * math.sin(a)))
 

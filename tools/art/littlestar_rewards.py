@@ -198,12 +198,12 @@ def cover(gold):
         img.putpixel((x, crimp - 1), hexc(edge))
         img.putpixel((x, h - crimp), hexc(edge))
     # The big star, centred in the art area (rows 4..28).
-    cx, cy = ax + 0.5, 16.6
-    star = album_art.star_shape(40, 10.0, 6.4, cx, cy)
+    cx, cy = ax + 0.5, 17.4
+    star = album_art.star_shape(40, 10.6, 5.4, cx, cy, legs=0.8)
     for (x, y) in album_art.grow(star, 1) - star:
         img.putpixel((x, y), hexc(star_line))
     for (x, y) in star:
-        t = min(1.0, max(0.0, (y + 0.5 - (cy - 10.0)) / 17.0))
+        t = min(1.0, max(0.0, (y + 0.5 - (cy - 10.6)) / 17.0))
         img.putpixel((x, y), hexc(stars[min(4, int(t * 5))]))
     for (x, y) in ((ax, 10), (ax - 1, 11), (ax, 11), (ax + 1, 11), (ax, 12)):
         img.putpixel((x, y), hexc("ffffff"))
