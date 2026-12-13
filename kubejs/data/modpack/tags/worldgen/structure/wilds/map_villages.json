@@ -8,6 +8,8 @@
     "integrated_villages:oasis_village",
     "integrated_villages:kutcha_village",
     "integrated_villages:clockwork_village",
-    "integrated_villages:mediterranean_village"
+    "integrated_villages:mediterranean_village",
+    "integrated_villages:quark/minka_village",
+    "integrated_villages:airship_village"
   ]
 }

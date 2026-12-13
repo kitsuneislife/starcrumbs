@@ -30,7 +30,10 @@
   let KIND_OF = { 'modpack:wayfinder_village': 'village', 'modpack:wayfinder_dungeon': 'dungeon', 'modpack:wild_chart': 'landmark' }
   let KINDS = ['village', 'dungeon', 'landmark']
   let TAG_OF = { village: 'modpack:wilds/villages', dungeon: 'modpack:wilds/dungeons', landmark: 'modpack:wilds/landmarks' }
-  let SEARCH = 50      // the vanilla explorer map radius (placement cells)
+  // Placement cells around the holder (D-295): 16 cells reach 5 to 7 km. A
+  // search that finds nothing holds the server thread (4.8 s at 16 cells
+  // measured; the vanilla 50 would take most of a minute).
+  let SEARCH = 16
   let ARRIVE = 32      // blocks, horizontal
   let RADIUS = 1000    // where the wilds begin
   let EVERY = 20       // ticks between readouts
