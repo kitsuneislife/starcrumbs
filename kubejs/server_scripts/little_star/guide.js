@@ -8,7 +8,7 @@
 //  2. Gentle hints: when an island completes no quest of its current act for
 //     STALL_DAYS in-game days, she offers one hint of that act (once each), on
 //     a calm day, at most one per in-game day, and only to members she has not
-//     spoken to for 2 minutes (global.littleStar.quietFor).
+//     spoken to for 10 minutes (global.littleStar.quietFor).
 //  3. First deaths: on each of the first three deaths, a comfort line and one
 //     tip, once each, when the player has respawned.
 // State: player.persistentData.littleStarGuide {deaths, tips, pendingDeath,
@@ -21,7 +21,7 @@
   const STALL_DAYS = 3          // in-game days without a completed quest of the act
   const CHECK_TICKS = 400       // stall check period
   const ASK_COOLDOWN_MS = 3000
-  const TALK_GAP_MS = 120000    // a hint waits for 2 minutes without any line of hers (core.js quietFor)
+  const TALK_GAP_MS = 600000    // a hint waits for 10 minutes without any line of hers (core.js quietFor)
   const DAY_FROM = 1000, DAY_TO = 10000   // a calm hint falls in this part of the day
   const DEATH_LINES = 3
   const KEY = 'modpack.littlestar.guide'
@@ -287,8 +287,8 @@
       server.scheduleInTicks(60, () => {
         let p = server.getPlayerList().getPlayer(uuid)
         if (p == null) return
-        star().say(p, `${KEY}.death.${death}`)
-        if (tip > 0) star().say(p, `${KEY}.tip.${tip}`)
+        // One short line: the tip when there is one, else a comfort line.
+        star().say(p, tip > 0 ? `${KEY}.tip.${tip}` : `${KEY}.death.${death}`)
       })
     } catch (err) {
       console.error(`little_star: guide respawn failed: ${err}`)

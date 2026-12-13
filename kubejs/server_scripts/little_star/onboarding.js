@@ -1,8 +1,8 @@
 // priority: 85
 // Littlestar as the player's first friend (docs/knowledge/little-star.md,
 // section 8, lote E). She greets at the hub, reacts to the welcome quests,
-// walks the first day on the island (each step fired by a real event, said
-// once, at most one tour line every ~2 minutes) and greets a friend who moves
+// gives two first-day tips on the island (each fired by a real event, said
+// once, only when she has been quiet a while) and greets a friend who moves
 // in. Lines: tools/strings.d/littlestar_onboarding.jsonc.
 //
 // State: player.persistentData.littleStarTour (compound)
@@ -17,21 +17,16 @@
   const KEY = 'littleStarTour'
   const SWEEP_TICKS = 20
   const LOGIN_WAIT = 100      // let the client settle before the hub greeting
-  const GAP = 2400            // at most one tour line per 2 minutes
-  const QUIET_MS = 120000     // and only after 2 minutes without any line of hers
+  const GAP = 12000           // at most one tip per 10 minutes
+  const QUIET_MS = 600000     // and only after 10 minutes without any line of hers
   const COBBLE_FALLBACK = 4800
-  const DUSK_FROM = 11000, NIGHT_TO = 23000, NIGHT_FROM = 13000
+  const DUSK_FROM = 11000, NIGHT_TO = 23000
   const STEPS = ['hub', 'act1', 'cobble', 'album', 'dusk', 'sky', 'stirs']
-  // Moon phases whose event stays a mystery until the stage (sky_hud.js EVENTS).
-  const MYSTERY = { 2: 'act2_iron_tide', 4: 'nether', 7: 'blaze' }
   // Welcome quest ids: SHA-256 of "modpack:quest/welcome/<key>", see
   // Get-QuestId in tools/build-quests.ps1. Keys never change, so these stay.
   const QUEST_KEYS = {
-    '024A2ECEA2F0702B': 'hello',
-    '14687BAD28151243': 'claim',
-    '0516A7305F9CF5E3': 'tools',
-    '615E7BC6DED0C60C': 'seasons',
-    '53BDB0931BF7A52C': 'road_ahead'
+    // Only the claim is a key moment; the other welcome quests speak for themselves.
+    '14687BAD28151243': 'claim'
   }
   const loginAt = {}   // player uuid -> game time of the login
 
@@ -86,7 +81,6 @@
     if (tour.getBoolean('hub') || !loginReady(player)) return
     player.persistentData.putBoolean('littleStarHello', true)
     say(player, 'hub.hello')
-    say(player, 'hub.book')
     say(player, 'hub.claim')
     mark(player, tour, 'hub')
   }
@@ -102,24 +96,16 @@
     if (String(level.dimension) != 'minecraft:overworld') return
     const t = now(player.server)
     if (t - tour.getLong('last') < GAP) return
-    // Any other line of hers (an event, a sticker, a hint) also earns two quiet minutes.
+    // Any other line of hers (an event, a sticker, a hint) earns ten quiet minutes.
     if (global.littleStar.quietFor(player) < QUIET_MS) return
     const dayTime = level.getDayTime()
     const tod = dayTime % 24000
     const night = tod >= DUSK_FROM && tod < NIGHT_TO
-    const phase = Math.floor(dayTime / 24000) % 8
     const done = s => tour.getBoolean(s)
     const fire = (step, key) => { say(player, key); mark(player, tour, step) }
 
     if (!done('dusk') && night) return fire('dusk', 'tour.dusk')
-    if (done('dusk') && !done('sky')) return fire('sky', 'tour.sky')
-    if (!done('stirs') && tod >= NIGHT_FROM && tod < NIGHT_TO && MYSTERY[phase] && !player.stages.has(MYSTERY[phase])) return fire('stirs', 'tour.stirs')
     if (!done('cobble') && (holdingLava(player) || (t - tour.getLong('arrived') >= COBBLE_FALLBACK && carriesLava(player)))) return fire('cobble', 'tour.cobble')
-    if (!done('act1')) return fire('act1', 'tour.act1')
-    if (!done('album')) {
-      global.littleStar.say(player, 'modpack.album.line.album')
-      mark(player, tour, 'album')
-    }
   }
 
   // A friend moved in: the newcomer is greeted, the island hears the name.
