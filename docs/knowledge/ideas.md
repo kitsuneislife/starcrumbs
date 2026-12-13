@@ -214,3 +214,13 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 
 ## The Archipelago (proposed 2026-12-13, D-242)
 - **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]
+
+## P13 L28
+<!-- L28: ambience ideas (see ambience.md) -->
+- **Fireflies follow the season.** Particular reads the biome's base temperature, so plains islands get fireflies on winter nights too. A tiny client KubeJS or own-mod hook could hide them outside summer and late spring, making the first firefly night a seasonal event [inferred, needs a client check of winter nights first].
+- **Firefly jar.** Catch fireflies with a glass bottle on summer nights for a soft light block, the cozy deed for the album [inferred; needs a block, lowest rung KubeJS].
+- **Birds over plains.** Cosy Critters only puts birds over forest, taiga and jungle; once its config version is known, add `#c:is_plains` so home islands get birds too [inferred].
+- **Slime trails on the Slime Moon.** Subtle Effects had slime trail particles; a client particle under slimes during the Slime Moon would tie the event to the ambience without the mod [inferred].
+- **Connected paths.** Revisit when Fusion (Forge connected textures) has a path pack, or with our own Fusion-format pack for dirt paths and Create casings [inferred].
+- **Our own AmbientSounds region.** AmbientSounds is data-driven: a "void" region under the islands (low wind and distant chimes) and a hub region with market chatter, shipped as a resource pack [inferred, `assets/ambientsounds/basic` format].
+- **Season-tuned waterfall mist.** Particular cascades in winter could spray snow-coloured mist; config has only one mist colour today [inferred].
