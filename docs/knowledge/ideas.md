@@ -195,3 +195,11 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider: a Wither altar contract.** A Market contract that buys a nether star for a fixed emerald price, so a team that fought the Wither can sell the spare to a team that cannot.
 - **To consider: a Wither arena in the Nether.** A Dungeons or Bestiary quest that hands a small obsidian arena template, since the Wither breaks every block of a wooden island.
 - **To consider: ichor on the Slime Moon.** Ichor melts from ichor slime balls; a Slime Moon variant (phase 0) that also spawns ichor slimes near Act V players would tie the Act III event to the Act V bloodshroom tree [unverified balance].
+
+## Polish (P12)
+kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom touches a player notices. Built: the sky as the moon calendar, the act planets, the moon plaque ([polish-p12.md](polish-p12.md)). Proposed:
+- **Event title cards.** When an event night begins, a title and subtitle in the event's color with a sound (the plaque already knows the event). KubeJS `player.showTitle` [inferred].
+- **Title-screen panorama of our sky.** Six panorama shots of an island under the GoG sky replace `textures/gui/title/background/panorama_*.png` [inferred; needs a client].
+- **Comet streak on Comet Night.** A particle trail crossing the sky every few minutes during phase 7, from the server [inferred].
+- **Season card.** The first morning of a season shows its name and what grows now, with the season icon art [inferred].
+- **Plaque countdown.** On quiet days the status line says how many nights until the next unlocked event [inferred].
