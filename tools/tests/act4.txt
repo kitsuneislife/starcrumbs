@@ -100,3 +100,44 @@ scoreboard players set #rule a4 -1
 execute store result score #rule a4 run gamerule artifacts.everlastingBeef.enabled
 execute if score #rule a4 matches 0 run say TEST PASS everlasting beef is disabled
 execute unless score #rule a4 matches 0 run say TEST FAIL everlasting beef is enabled
+
+# P10 L14 (docs/knowledge/act4-nether.md#expansion-p10-l14). The selftest in
+# kubejs/server_scripts/act4_magic_tech.js reads the live recipe manager: mana
+# powder in liquid mana, the mithril alloy and part casting, the saw's ring
+# nuggets, salvage in imperium and supremium essence, and no MA gear or
+# crafted Iron's melee weapons.
+act4 selftest
+# Iron's Nether loot reaches YUNG fortress chests (kubejs/data/modpack/loot_modifiers):
+# 75% of rolls add arcane essence, so 8 rolls of the hall table all miss
+# with a chance of 0.25^8 (about 1 in 65000).
+forceload add 0 0 15 15
+fill 2 220 2 6 224 6 minecraft:glass hollow
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+loot spawn 4 221 4 loot betterfortresses:chests/hall
+execute if entity @e[type=minecraft:item,x=4,y=221,z=4,distance=..4,nbt={Item:{id:"irons_spellbooks:arcane_essence"}}] run say TEST PASS fortress chests carry Iron's nether loot
+execute unless entity @e[type=minecraft:item,x=4,y=221,z=4,distance=..4,nbt={Item:{id:"irons_spellbooks:arcane_essence"}}] run say TEST FAIL no Iron's loot in 8 fortress hall rolls
+kill @e[type=minecraft:item,x=4,y=221,z=4,distance=..4]
+fill 2 220 2 6 224 6 minecraft:air
+forceload remove 0 0 15 15
+# The Arcane Convergence (kubejs/server_scripts/act4_convergence.js) runs on
+# full-moon nights: day 0 (phase 0) at 13000 is one, day 1 is not, day 8 is
+# the next. The loop checks every 100 ticks.
+time set 13000
+@wait 120
+execute if score #active modpack_convergence matches 1 run say TEST PASS arcane convergence starts on a full-moon night
+execute unless score #active modpack_convergence matches 1 run say TEST FAIL no arcane convergence on a full-moon night
+time set 37000
+@wait 120
+execute if score #active modpack_convergence matches 0 run say TEST PASS arcane convergence ends off the full moon
+execute unless score #active modpack_convergence matches 0 run say TEST FAIL arcane convergence still active off the full moon
+time set 205000
+@wait 120
+execute if score #serial modpack_convergence matches 2.. run say TEST PASS the next full moon brings a new convergence
+execute unless score #serial modpack_convergence matches 2.. run say TEST FAIL the next full moon did not count a new convergence
+time set 1000
