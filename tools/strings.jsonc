@@ -6,8 +6,8 @@
     "pt": "O portal não acende. O Nether fica selado até um Sigilo do Nether romper o selo (Ato III)."
   },
   "modpack.nether.unsealed": {
-    "en": "The seal breaks. The Nether is open to your island.",
-    "pt": "O selo se rompe. O Nether está aberto para a sua ilha."
+    "en": "The seal breaks. The Nether is open to your island!",
+    "pt": "O selo se rompeu. O Nether está aberto para a ilha!"
   },
   "modpack.nether.frame": {
     "en": "The sigil needs a complete obsidian frame.",
