@@ -190,7 +190,7 @@ hash = "639c11db4e4e30befcf5b6d0fbcd50c07973e26bda3119c0663115356b0b8525"
 
 [[files]]
 file = "config/skyblockbuilder/spawn.json5"
-hash = "033663d9f6b0979f8a8b3a5348eadd13ae65e8110d57e23e433b814e240974be"
+hash = "4a7a48dce25bb0878cee627e39724d7b8df46ca970949eeeac094bda5b8d0949"
 
 [[files]]
 file = "config/skyblockbuilder/starter_inventory.json5"
@@ -215,6 +215,14 @@ hash = "7b4d42e220513180dd946057d9c4f773b5f922c1d6efe896c0720383e60e1e43"
 [[files]]
 file = "config/supplementaries-common.toml"
 hash = "48467ef94503d1abb03009e468386726b68805067829104d3fde6f49fd893e46"
+
+[[files]]
+file = "config/tombstone-common.toml"
+hash = "ad90a78bec26f61683317cbcc42be30275e0d8d8a1cf0e4e1b45f99806a63544"
+
+[[files]]
+file = "config/tombstone-server.toml"
+hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -535,6 +543,10 @@ hash = "6091712712abe604d6dbcd55c8dc8d8de1053bd7cdcb96bc75cf4cad88a40c86"
 [[files]]
 file = "kubejs/client_scripts/fireflies_season.js"
 hash = "0d0ce1e7ed959f452cf4f143ca8289b1e1e80e0b5fe4e30bb6ec1b9a3ffdfc1a"
+
+[[files]]
+file = "kubejs/client_scripts/graves_jei.js"
+hash = "3760e1c3fd17a81efdb22b2a8cedcc1e6ebd8226f76a83c4b088be66f6b2e60a"
 
 [[files]]
 file = "kubejs/client_scripts/little_star.js"
@@ -1833,6 +1845,14 @@ file = "kubejs/data/tconstruct/tags/worldgen/biome/islands/skyslime.json"
 hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
+file = "kubejs/data/tombstone/tags/worldgen/biome/has_structure/abandoned_grave_land.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/tombstone/tags/worldgen/biome/has_structure/abandoned_grave_ocean.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "kubejs/server_scripts/act1_links.js"
 hash = "f1c3590d4ddfd7580343bad3d087fc563213d782323f938a928707b4413ea55c"
 
@@ -1926,7 +1946,7 @@ hash = "51d6a425f4851f5171f8699ce86fff1bbebba4ed89df47928cf93c9ccfa4a407"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_checks.js"
-hash = "3171b1cb404b3006f19c464ad7c981fb1bf2765badf10bfef576af6b3ce330fb"
+hash = "d8a3079806f4ed2d6fa90f61095fd7d3834368203f85822e7a041ecd8bcee627"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_deeds.js"
@@ -1963,6 +1983,10 @@ hash = "160a8e7cd01799572d6a049aefddf3be97cea90354272ba5f10627a1d1c6c57d"
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
 hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
+
+[[files]]
+file = "kubejs/server_scripts/graves.js"
+hash = "11b225900814aad7565b060a4415cd89cb0fb1755c30c22d6ff05e1efabc139e"
 
 [[files]]
 file = "kubejs/server_scripts/integration_review.js"
@@ -2232,8 +2256,8 @@ hash = "4063abe583282834b2f78e3b3e6b9ee4d231a680f74c020e405a4ef196f21ee4"
 metafile = true
 
 [[files]]
-file = "mods/corpse.pw.toml"
-hash = "2fba2317a375669ccb1376525d4d4e0d1903cc5dc44fc70dce1d0e3dbb6aacb1"
+file = "mods/corail-tombstone.pw.toml"
+hash = "e82f9886f1d2ae2315477eb420867cf0449200c5a70b85904a3067cb2230798d"
 metafile = true
 
 [[files]]
