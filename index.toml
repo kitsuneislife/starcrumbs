@@ -965,6 +965,10 @@ file = "kubejs/server_scripts/sky_hud.js"
 hash = "088082201aee4f17de19d1a20b38a4a28424bad5a4624f3750641b34141408ea"
 
 [[files]]
+file = "kubejs/server_scripts/wilds_loot.js"
+hash = "d71d3fff861b7a256db28fed5303bc6d7fdc8e12c03521d98a3d8b55ce9f27c5"
+
+[[files]]
 file = "kubejs/startup_scripts/act1_items.js"
 hash = "53d8db2d6fd88667a23ea1373e48e5a718997e5a5e953fa12da662a19d70fa74"
 
