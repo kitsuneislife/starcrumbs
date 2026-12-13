@@ -9,6 +9,10 @@ file = "config/apotheosis/apotheosis.cfg"
 hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
 
 [[files]]
+file = "config/artifacts/common.json5"
+hash = "9c693a64785db62ec782a0170cedc0f59ab6ffbc7b6b74884228614d0447fc33"
+
+[[files]]
 file = "config/cataclysm-common.toml"
 hash = "1d41de79d8c2c58f75b31207f6d7577d4e3481a9533d605056ecd675fcaf80b1"
 
@@ -123,6 +127,10 @@ hash = "7ee761d7090b5d350d429ded768379d0464c46247b127c56f896375f9de211ff"
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/artifact.json"
+hash = "763895ce310c2980b8a7ef12397bed4a69e25409d0821e500559e8b5ceaedec8"
 
 [[files]]
 file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
@@ -242,6 +250,11 @@ hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
+file = "mods/artifacts.pw.toml"
+hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
@@ -254,6 +267,11 @@ metafile = true
 [[files]]
 file = "mods/catalogue.pw.toml"
 hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
