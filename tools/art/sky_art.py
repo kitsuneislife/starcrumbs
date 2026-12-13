@@ -602,20 +602,20 @@ def coin_icon():
 
 
 # Festival pennant, a glyph of the HUD font (kubejs/assets/modpack/font/hud.json):
-# one red swallowtail flag hanging from a string, as tall as a text line,
-# lit on its left edge and shaded on its right.
+# one red swallowtail flag, as tall as a text line: a dark outline, lit on
+# its left edge, shaded on its right, with a small cream heart on it.
 BUNTING_MAP = (
-    "sssssssss",
-    ".hrrrrrR.",
-    ".hrrrrrR.",
-    ".hrrrrrR.",
-    ".hrrrrrR.",
-    ".hrrrrrR.",
-    ".hrr.rrR.",
-    ".hr...rR.",
-    ".h.....R.",
+    "OOOOOOOOO",
+    "OhrWrwrdO",
+    "OhwwwwwdO",
+    "OhrwwwrdO",
+    "OhrrwrrdO",
+    "OhrrrrrdO",
+    "OhrrOrrdO",
+    "OhrO.OrdO",
+    "OOO...OOO",
 )
-BUNTING_TONES = {"s": "a87040", "r": "e8403a", "h": "ff7a66", "R": "b02a2a"}
+BUNTING_TONES = {"O": "6a1418", "r": "e8403a", "h": "ff8070", "d": "b02a2a", "w": "ffe8c0", "W": "fffbf0"}
 
 
 def bunting_glyph():
@@ -665,12 +665,16 @@ def build_frame(night):
     """Dark rim and a faint glass bezel; a few stars at night. Nothing inside
     competes with the icon (an island at the bottom read as clutter)."""
     img = Image.new("RGBA", (WIN, WIN), (0, 0, 0, 0))
+    inside = lambda x, y: 0 <= x < WIN and 0 <= y < WIN and win_d(x, y) <= 8.7
     for y in range(WIN):
         for x in range(WIN):
-            d = win_d(x, y)
-            if 8.7 < d <= 9.6:
+            near = [inside(x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)]
+            edge4 = [inside(x + 1, y), inside(x - 1, y), inside(x, y + 1), inside(x, y - 1)]
+            # The rim is every pixel touching the sky disc, diagonals included,
+            # so it closes with no gaps; the bezel is the disc's own edge.
+            if not inside(x, y) and any(near):
                 img.putpixel((x, y), OUTLINE_DARK)
-            elif 7.9 < d <= 8.7:
+            elif inside(x, y) and not all(edge4):
                 img.putpixel((x, y), (255, 255, 255, 70) if (x + y) < WIN - 1 else (0, 0, 0, 70))
     if night:
         for p in ((3, 7), (16, 11), (5, 14), (15, 4)):
