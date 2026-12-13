@@ -17,8 +17,8 @@
       // Aquaculture freshwater fish and junk on plains islands.
       "aquaculture:smallmouth_bass", "aquaculture:bluegill", "aquaculture:brown_trout", "aquaculture:carp",
       "aquaculture:catfish", "aquaculture:gar", "aquaculture:minnow", "aquaculture:muskellunge",
-      "aquaculture:perch", "aquaculture:driftwood", "aquaculture:fish_bones", "aquaculture:tin_can",
-      "aquaculture:goldfish", "aquaculture:message_in_a_bottle", "aquaculture:algae",
+      "aquaculture:perch", "aquaculture:driftwood", "aquaculture:fish_bones",
+      "aquaculture:message_in_a_bottle", "aquaculture:algae",
       "aquaculture:box", "aquaculture:lockbox", "aquaculture:treasure_chest",
       // The fillet recipe is a special crafting recipe (fish + fillet knife),
       // and the worm farm grows worms from scraps.
