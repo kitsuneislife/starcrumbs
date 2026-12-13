@@ -70,7 +70,15 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Built: festivals once per season.** Four repeatable quests (picnic, barbecue, harvest supper, winter feast) consume seasonal dishes; a wandering trader comes as the guest. [festival flow needs a playtest]
 - **Proposed: festival leaderboard.** Count festivals held per island on a scoreboard at the spawn hub, a friendly race like the debris leaderboard. Risk: none known [inferred].
 - **Proposed: greenhouse showcase.** A quest that checks a crop growing in winter under glass, through a KubeJS block check near the player. Risk: needs a reliable "crop is fertile" read from Serene Seasons [unverified].
+- **Built (P10 L11): straw builds machines.** Canvas sails, a canvas hose and a rope pulley tie the kitchen to Create (D-105); algae composts (D-108). [audit-checked]
 - **Proposed: the fishing derby.** Aquaculture fish weights (off by default) could drive a summer contest between teams. Risk: weights change food values and fish mounts [unverified].
+## Act 1 purpose (built in P10 L11, see [act1-spark.md](act1-spark.md#expansion-p10-l11))
+- **Built: every item says why.** Gold "Act N:" lines on locked items, aqua "Used for:" lines on intermediates, JEI pages for in-world tricks; the pattern every act can copy (D-106). [needs a client launch to see]
+- **Built: Starfall.** Clear nights can drop a Fallen Star near a team; it bottles into experience for Tinkers Experienced (D-107). [console-tested]
+- **Proposed: meteor showers.** Once a season, a whole night of stars for every island at once, announced at dusk by the Almanac. Risk: many item entities on a busy server [inferred].
+- **Proposed: wish on a star.** Right-clicking a fallen star at night grants a short buff tied to the season (spring: Luck, winter: Fire Resistance). Risk: needs a use action on a KubeJS item, untested here [unverified].
+- **Proposed: star dust for Tinkers.** Melting a fallen star in the smeltery into a little liquid experience, so a Tinkers player can bottle it by casting. Risk: a melting recipe for a custom item, check the audit fluid mapping [unverified].
+- **Proposed: purpose lines for every act.** Copy the D-106 maps for Acts 2 to 6 at the P10 merge, then a `/kubejs` check that every item in the act lists has a line. Risk: string volume [inferred].
 ## Hubs (proposed)
 - **Bestiary tiers.** Built in P9 L7 as 50 and 250 kills per mob: [hub-bestiary.md](hub-bestiary.md).
 - **Storm night (co-op).** A team quest that needs one player on the lightning pens and one running the smeltery during the same storm.

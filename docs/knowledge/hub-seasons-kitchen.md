@@ -30,6 +30,7 @@ State lives in `server.persistentData.almanac` (`season`, `sub`, `serial`, `fest
 | Kitchen | *cutting_board* → *dagger* (needs Act 1 *first_tool*) → *cooking_pot* (needs Act 2 *iron*) → *slicer* (needs Act 2 *gears*) | The pot, stove and skillet need iron, so cooked meals are Act 2 |
 | Variety | *variety* (optional) | Spice of Life: Carrot Edition milestones |
 | Fishing | *worm_farm* (needs Act 1 *fishing*) → *fillets* | Worms are bait for iron rods and better (Act 2) |
+| Straw (P10 L11) | *straw* (canvas and rope, after *cutting_board*) → *rich_soil* (optional) | Canvas and rope build Create sails and pulleys in Act 2 (D-105); algae compost (D-108) |
 
 Every festival dish can be made in Act 1 from seasonal crops, eggs and campfire cooking; none needs iron.
 
@@ -44,6 +45,7 @@ Every festival dish can be made in Act 1 from seasonal crops, eggs and campfire 
 - Plains islands get Aquaculture's freshwater fish and junk.
 - `kubejs/data/aquaculture/loot_tables/box/{box,lockbox,treasure_chest}.json` replace the stock boxes with seeds, saplings, bone meal, mob drops, xp bottles and music discs. No metal, gem, coal, slime, sugar cane or bucket.
 - Removed recipes: tin can to iron nugget, goldfish to gold nugget, jellyfish to slime ball, every neptunium recipe; `config/aquaculture-common.toml` also turns off neptunium and Neptune's Bounty.
+- P10 L11 (D-108): `kubejs/data/aquaculture/loot_tables/gameplay/fishing/junk.json` drops the tin can and the goldfish from the junk roll (both hidden in JEI); algae composts into organic compost. Every junk item has a "Used for" tooltip ([act1-spark.md](act1-spark.md#expansion-p10-l11)).
 
 ## Seeds (D-049)
 
