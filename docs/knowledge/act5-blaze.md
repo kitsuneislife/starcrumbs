@@ -230,3 +230,4 @@ A playthrough review of the act against the P11 charter ([expansion-p11.md](expa
 Cross-act fixes from [the integration review](integration-review.md) that touch this act:
 
 - **Blazewood can be made** (D-228): `modpack:act5/blood_seeds_from_ichor` and `modpack:act5/bloodshroom_from_ichor` fill earth slime seeds and saplings with 250 mB ichor in a spout. The bloodshroom tree then gives the planks that Tinkers casts into blazewood with blazing blood; before, nothing grew bloodshroom.
+- **The blaze pearl moved to Act IV** in the Market (D-232): it calls a basic blaze gateway, so live blazes arrived an act before the Nether; the foundry listing above is history ([hub-market.md](hub-market.md)).
