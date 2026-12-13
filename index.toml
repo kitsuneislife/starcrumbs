@@ -1127,7 +1127,7 @@ metafile = true
 
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
-hash = "dfdd246954f9bcfbff66668558b17ba5b3e75a12ba6031c441750a472670fbd8"
+hash = "d6e7eeda101bee330c9b5c2a052fed9d874131975abd7d44f0132e1b6e093d35"
 metafile = true
 
 [[files]]
