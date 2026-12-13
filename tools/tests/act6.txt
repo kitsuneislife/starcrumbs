@@ -55,6 +55,33 @@ act6 chronicle
 execute in minecraft:the_end store success score #mes act6 run locate structure mes:enderwatch_tower
 execute if score #mes act6 matches 1 run say TEST PASS the End has Moog's End structures
 execute unless score #mes act6 matches 1 run say TEST FAIL no Moog's End structure in the End
+
+# Draconic tier (kubejs/server_scripts/act6_draconic.js, P10 lote L16): the
+# fusion recipes that replace the defaults, the Tinkers material, fluid and
+# modifier, and the reactor list the island guard reads.
+act6 draconic selftest
+
+# Meltdown containment: a tracked reactor core forced past hope is removed by
+# the guard after 30 s (Draconic Evolution would blast no sooner than 60 s),
+# and the island block beside it stays.
+setblock 16 200 16 draconicevolution:reactor_core
+setblock 20 200 16 minecraft:stone
+act6 draconic watch 16 200 16
+act6 draconic drill 16 200 16
+@wait 700
+execute if block 16 200 16 minecraft:air run say TEST PASS a reactor past hope is contained by the island guard
+execute unless block 16 200 16 minecraft:air run say TEST FAIL the reactor core was not contained
+execute if block 20 200 16 minecraft:stone run say TEST PASS reactor containment spares island blocks
+execute unless block 20 200 16 minecraft:stone run say TEST FAIL reactor containment broke an island block
+setblock 20 200 16 minecraft:air
+
+# Chaos islands fit the shared End (D-028): the first crystal stands at
+# 10000 80 0 (chaosIslandSeparation 10000, chaosIslandYPosition 80).
+execute in minecraft:the_end run forceload add 10000 0
+@wait 300
+execute in minecraft:the_end if block 10000 80 0 draconicevolution:chaos_crystal run say TEST PASS a chaos island generates in the shared End
+execute in minecraft:the_end unless block 10000 80 0 draconicevolution:chaos_crystal run say TEST FAIL no chaos crystal at 10000 80 0 in the End
+execute in minecraft:the_end run forceload remove 10000 0
 scoreboard objectives remove act6
 kill @e[type=item]
 forceload remove 0 0 32 32

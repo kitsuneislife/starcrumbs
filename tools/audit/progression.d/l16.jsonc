@@ -1,0 +1,29 @@
+// Lote L16 (P10, Act 6 Draconic): docs/knowledge/act6-end.md (Expansion, L16).
+{
+  "sources": {
+    "6": [
+      // Draconic Evolution's loot modifier: every dragon kill drops a pile of
+      // draconium dust (dragonDustLootModifier) and leaves a dragon heart at
+      // the portal. L15 adds the Act 5 draconium source; this one stays true.
+      "draconicevolution:draconium_dust", "draconicevolution:dragon_heart",
+      // The Chaos Guardian (islands every 10,000 blocks in the shared End)
+      // drops chaos shards once per island.
+      "entity:draconicevolution:draconic_guardian", "draconicevolution:chaos_shard"
+    ]
+  },
+  "stations": {
+    // Fusion: a crafting core and injectors (tier per recipe, not modelled).
+    // L15 maps the same type for Act 5; keep one entry at the merge.
+    "draconicevolution:fusion_crafting": ["draconicevolution:crafting_core", "draconicevolution:basic_crafting_injector"]
+  },
+  "expect": {
+    // Awakening needs the dragon heart and End parts (act6_draconic.js).
+    "draconicevolution:awakened_draconium_block": 6, "draconicevolution:awakened_draconium_ingot": 6,
+    // Shulker shell in the wyvern core, end crystal in the awakened core.
+    "draconicevolution:wyvern_core": 6, "draconicevolution:wyvern_crafting_injector": 6,
+    "draconicevolution:awakened_core": 6, "draconicevolution:awakened_crafting_injector": 6,
+    // Chaos from the guardian: chaotic tier and the reactor.
+    "draconicevolution:chaotic_core": 6, "draconicevolution:chaotic_crafting_injector": 6,
+    "draconicevolution:reactor_core": 6, "draconicevolution:reactor_stabilizer": 6, "draconicevolution:reactor_injector": 6
+  }
+}
