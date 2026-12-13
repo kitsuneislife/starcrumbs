@@ -422,7 +422,7 @@ hash = "12b1023f55b88b54f31e9b55309bc5b047dd9b4f887990482582bfe69cd8ca67"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "c631935643aa067fe094d3e85b693d162df05907f22831916cc2dcf364202b71"
+hash = "4d1fefe385fcc6305997423d7514651a4118aa00f0dea65b65b3ac0b58440d31"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
