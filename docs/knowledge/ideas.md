@@ -99,10 +99,17 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 ## Act 1 purpose (built in P10 L11, see [act1-spark.md](act1-spark.md#expansion-p10-l11))
 - **Built: every item says why.** Gold "Act N:" lines on locked items, aqua "Used for:" lines on intermediates, JEI pages for in-world tricks; the pattern every act can copy (D-106). [needs a client launch to see]
 - **Built: Starfall.** Clear nights can drop a Fallen Star near a team; it bottles into experience for Tinkers Experienced (D-107). [console-tested]
-- **Proposed: meteor showers.** Once a season, a whole night of stars for every island at once, announced at dusk by the Almanac. Risk: many item entities on a busy server [inferred].
+- **Built (P11 L17): meteor showers.** Built as the Star Shower: on moon phase 1 every team gets three stars, warned in the morning and called at dusk (D-168). Kept to the moon calendar instead of once a season.
 - **Proposed: wish on a star.** Right-clicking a fallen star at night grants a short buff tied to the season (spring: Luck, winter: Fire Resistance). Risk: needs a use action on a KubeJS item, untested here [unverified].
 - **Proposed: star dust for Tinkers.** Melting a fallen star in the smeltery into a little liquid experience, so a Tinkers player can bottle it by casting. Risk: a melting recipe for a custom item, check the audit fluid mapping [unverified].
 - **Proposed: purpose lines for every act.** Copy the D-106 maps for Acts 2 to 6 at the P10 merge, then a `/kubejs` check that every item in the act lists has a line. Risk: string volume [inferred].
+
+## Act 1 review (P11 L17, see [act1-spark.md](act1-spark.md#review-p11-l17))
+- **Built: beet sugar, fish-bone handles, the straw kama, the Star Shower** (D-165 to D-168). [console-tested]
+- **Proposed: a star almanac page.** The Island Almanac shows the next Star Shower, Iron Tide and Slime Moon dates, so the moon calendar is a thing players plan around. Risk: the Almanac text is server chat today, a book page needs a client check [unverified].
+- **Proposed: festival dishes on the slicer line.** A Workshop contract in Act 2 for a crate of beet sugar, so the slicer has a cozy job beside the industrial ones. Risk: contract balance with L12's brickworks [inferred].
+- **Proposed: a flint knapping station.** Right-click gravel on a cutting board with a flint to knap a second flint, so flint is never a reroll grind. Risk: may make the gravel trick moot; only if playtests show flint friction [inferred].
+
 ## Hubs (proposed)
 - **Bestiary tiers.** Built in P9 L7 as 50 and 250 kills per mob: [hub-bestiary.md](hub-bestiary.md).
 - **Storm night (co-op).** A team quest that needs one player on the lightning pens and one running the smeltery during the same storm.

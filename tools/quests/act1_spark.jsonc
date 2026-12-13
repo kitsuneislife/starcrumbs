@@ -100,11 +100,13 @@
       "description": {
         "en": [
           "Put the parts together in a tinker station. Flint heads are sharp, stone heads are cheap, bone handles are light.",
-          "Tinker tools never break for good: at zero durability they just stop working until you repair them."
+          "Tinker tools never break for good: at zero durability they just stop working. Put the tool in the tinker station with its head material (flint, stone, planks) to repair it.",
+          "&7Hover a tool to see its traits; every material brings its own.&r"
         ],
         "pt": [
           "Junte as peças numa estação do ferreiro. Cabeças de pederneira cortam bem, de pedra são baratas, cabos de osso são leves.",
-          "Ferramentas Tinkers nunca quebram de vez: com durabilidade zero elas só param até você consertar."
+          "Ferramentas Tinkers nunca quebram de vez: com durabilidade zero elas só param. Ponha a ferramenta na estação do ferreiro com o material da cabeça (pederneira, pedra, tábuas) para consertar.",
+          "&7Passe o mouse na ferramenta para ver os traços; cada material traz os seus.&r"
         ]
       },
       "tasks": [
@@ -156,11 +158,15 @@
       "description": {
         "en": [
           "Here the stonecutter is made with &bflint&r, from the island's gravel, and it does more than cut:",
-          "cobblestone becomes &bgravel&r, gravel becomes &bsand&r. No sieves, no hammers."
+          "cobblestone becomes &bgravel&r, gravel becomes &bsand&r. No sieves, no hammers.",
+          "",
+          "&7Short of flint? Break the island's gravel, place it back and break it again: about one break in ten drops flint.&r"
         ],
         "pt": [
           "Aqui o cortador de pedra é feito com &bpederneira&r, do cascalho da ilha, e faz mais do que cortar:",
-          "pedregulho vira &bcascalho&r e cascalho vira &bareia&r. Sem peneira, sem martelo."
+          "pedregulho vira &bcascalho&r e cascalho vira &bareia&r. Sem peneira, sem martelo.",
+          "",
+          "&7Falta pederneira? Quebre o cascalho da ilha, coloque de volta e quebre de novo: mais ou menos uma quebra em dez dá pederneira.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:stonecutter" } ],
@@ -257,8 +263,8 @@
       "deps": ["grout"],
       "title": { "en": "Seared Bricks", "pt": "Tijolos Chamuscados" },
       "description": {
-        "en": ["Smelt grout into seared bricks. They hold molten metal, so you will need a lot of them."],
-        "pt": ["Derreta argamassa em tijolos chamuscados. Eles seguram metal derretido, então você vai precisar de muitos."]
+        "en": ["Smelt grout into seared bricks. They hold molten metal, so you will need a lot of them: about &e50&r for the heater, melter, fuel tank, casting table and basin, faucets, drain and the controller's block, plus more for the smeltery walls."],
+        "pt": ["Derreta argamassa em tijolos chamuscados. Eles seguram metal derretido, então você vai precisar de muitos: uns &e50&r para o aquecedor, o derretedor, o tanque de combustível, a mesa e a bacia de fundição, as torneiras, o dreno e o bloco do controlador, e mais para as paredes da fundição."]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:seared_brick", "count": 32 } ],
       "rewards": [ { "type": "item", "item": "minecraft:charcoal", "count": 16 } ]
@@ -273,12 +279,12 @@
         "en": [
           "The melter sits on a heater that burns wood or charcoal. Together they melt metal into liquid.",
           "",
-          "&6A gift from the old tinkers:&r eight copper ingots. Melt four of them for the next step and keep the rest."
+          "&6A gift from the old tinkers:&r eight copper ingots, and the only copper until Act II. Four melt into the smeltery controller and two go into the drain, so keep at least six of them for that."
         ],
         "pt": [
           "O derretedor fica em cima de um aquecedor que queima madeira ou carvão. Juntos, eles derretem metal em líquido.",
           "",
-          "&6Um presente dos antigos ferreiros:&r oito barras de cobre. Derreta quatro para o próximo passo e guarde o resto."
+          "&6Um presente dos antigos ferreiros:&r oito barras de cobre, e o único cobre até o Ato II. Quatro derretem no controlador da fundição e duas vão no dreno, então guarde pelo menos seis para isso."
         ]
       },
       "tasks": [
@@ -327,11 +333,13 @@
       "description": {
         "en": [
           "Build the smeltery together: a floor of seared bricks, walls around it, the controller in one wall, a drain to pour out and a fuel tank filled with lava.",
+          "When the controller lights up the structure is whole: &eright-click it&r to open the smeltery, and the quest completes.",
           "",
           "Once it lights up, anything can go in. &eEven monsters.&r That is Act II."
         ],
         "pt": [
           "Construam a fundição juntos: um chão de tijolos chamuscados, paredes em volta, o controlador numa parede, um dreno para escoar e um tanque de combustível cheio de lava.",
+          "Quando o controlador acende a estrutura está completa: &eclique com o direito nele&r para abrir a fundição, e a missão se completa.",
           "",
           "Quando ela acender, qualquer coisa pode entrar. &eAté monstros.&r Isso é o Ato II."
         ]
@@ -339,7 +347,8 @@
       "tasks": [
         { "type": "item", "item": "tconstruct:seared_drain" },
         { "type": "item", "item": "tconstruct:seared_fuel_tank" },
-        { "type": "checkmark" }
+        // P11-L17 (D-164): opening a formed smeltery, not a self-claimed checkmark.
+        { "type": "advancement", "advancement": "tconstruct:smeltery/structure" }
       ],
       "rewards": [
         { "type": "xp_levels", "value": 5 },
@@ -373,10 +382,16 @@
       "deps": ["home"],
       "title": { "en": "First Harvest", "pt": "Primeira Colheita" },
       "description": {
-        "en": ["Break grass for seeds and farm next to water. Watch the season in the corner HUD: wheat grows in summer and autumn and crawls in spring and winter, so in spring plant the carrots and potatoes that grass sometimes drops (the Seasons & Kitchen chapter gives a few too)."],
-        "pt": ["Quebre grama para pegar sementes e plante perto da água. Veja a estação no HUD do canto: o trigo cresce no verão e no outono e se arrasta na primavera e no inverno, então na primavera plante as cenouras e batatas que a grama às vezes dá (o capítulo Estações e Cozinha também dá algumas)."]
+        "en": [
+          "Break grass for seeds and farm next to water. Watch the season in the corner HUD: wheat grows in summer and autumn and crawls in spring and winter, so in spring plant the carrots and potatoes that grass sometimes drops (the Seasons & Kitchen chapter gives a few too).",
+          "Any sixteen crops count. &7Out of grass? Bone meal on a grass block grows fresh grass to break.&r"
+        ],
+        "pt": [
+          "Quebre grama para pegar sementes e plante perto da água. Veja a estação no HUD do canto: o trigo cresce no verão e no outono e se arrasta na primavera e no inverno, então na primavera plante as cenouras e batatas que a grama às vezes dá (o capítulo Estações e Cozinha também dá algumas).",
+          "Quaisquer dezesseis colheitas contam. &7Acabou a grama? Farinha de osso num bloco de grama faz crescer grama nova para quebrar.&r"
+        ]
       },
-      "tasks": [ { "type": "item", "item": "minecraft:wheat", "count": 16 } ],
+      "tasks": [ { "type": "item", "item": "#forge:crops", "count": 16 } ],
       "rewards": [
         { "type": "item", "item": "minecraft:carrot", "count": 2 },
         { "type": "item", "item": "minecraft:potato", "count": 2 }
@@ -405,8 +420,8 @@
       "deps": ["first_tool"],
       "title": { "en": "Night Shift", "pt": "Turno da Noite" },
       "description": {
-        "en": ["Monsters spawn in the dark parts of your island. Their bones make light tool handles and their string makes rods and bows."],
-        "pt": ["Monstros nascem nas partes escuras da ilha. Os ossos viram cabos leves de ferramenta e as teias viram varas e arcos."]
+        "en": ["Monsters spawn in the dark parts of your island. Their bones make light tool handles and their string makes rods and bows. &7Fish bones from the pond work as bone in the part builder too.&r"],
+        "pt": ["Monstros nascem nas partes escuras da ilha. Os ossos viram cabos leves de ferramenta e as teias viram varas e arcos. &7Os ossos de peixe do lago também servem de osso no construtor de peças.&r"]
       },
       "tasks": [
         { "type": "kill", "entity": "minecraft:zombie", "value": 3 },
@@ -452,8 +467,8 @@
       "deps": ["livestock"],
       "title": { "en": "A Bed of Your Own", "pt": "Uma Cama Só Sua" },
       "description": {
-        "en": ["Sleep skips the night and sets your spawn. Breed the sheep with wheat before you take their wool."],
-        "pt": ["Dormir pula a noite e marca seu ponto de renascer. Faça as ovelhas cruzarem com trigo antes de tirar a lã delas."]
+        "en": ["Sleep skips the night and sets your spawn. Breed the sheep with wheat before you take their wool.", "&7On a clear night, think twice before sleeping: stars fall.&r"],
+        "pt": ["Dormir pula a noite e marca seu ponto de renascer. Faça as ovelhas cruzarem com trigo antes de tirar a lã delas.", "&7Numa noite limpa, pense duas vezes antes de dormir: estrelas caem.&r"]
       },
       "tasks": [ { "type": "item", "item": "#minecraft:beds" } ],
       "rewards": [ { "type": "xp_levels", "value": 1 } ]
@@ -469,15 +484,38 @@
       "description": {
         "en": [
           "On a clear night, keep an eye on the sky. Now and then a &6star falls&r on an island: the chat calls it, a trail of light comes down, and a glowing star lands near one of you.",
-          "Pick it up before it fades. Crafted with three glass bottles, a star gives three &ebottles o' enchanting&r."
+          "Pick it up before it fades. Crafted with three glass bottles, a star gives three &ebottles o' enchanting&r.",
+          "&7Every eighth night the moon brings a &bStar Shower&r&7: three stars for every team.&r"
         ],
         "pt": [
           "Numa noite limpa, fique de olho no céu. De vez em quando uma &6estrela cai&r numa ilha: o chat avisa, um rastro de luz desce e uma estrela brilhante pousa perto de um de vocês.",
-          "Pegue antes que ela se apague. Com três frascos de vidro, uma estrela vira três &efrascos de experiência&r."
+          "Pegue antes que ela se apague. Com três frascos de vidro, uma estrela vira três &efrascos de experiência&r.",
+          "&7A cada oito noites a lua traz uma &bChuva de Meteoros&r&7: três estrelas para cada time.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "modpack:fallen_star" } ],
       "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 3 } ]
+    },
+    // P11-L17 (D-168): the Star Shower, moon phase 1.
+    {
+      "key": "shower",
+      "x": 8, "y": -5, "shape": "circle", "optional": true,
+      "icon": "modpack:fallen_star",
+      "deps": ["starfall"],
+      "title": { "en": "Star Shower", "pt": "Chuva de Meteoros" },
+      "subtitle": { "en": "The moon just past full", "pt": "A lua logo depois da cheia" },
+      "description": {
+        "en": [
+          "One night in eight, when the moon has just begun to wane, a clear sky &bshowers&r three stars on every team. The morning tells you it is coming and the dusk tells you it has begun.",
+          "Stay awake and in the overworld, keep the sky in view, and gather three stars. Each star bottles into three bottles o' enchanting, the stuff of the Tinkers &eExperienced&r modifier."
+        ],
+        "pt": [
+          "Uma noite em oito, quando a lua começa a minguar, um céu limpo faz &bchover&r três estrelas em cada time. A manhã avisa que vem e o anoitecer avisa que começou.",
+          "Fique acordado e no mundo normal, de olho no céu, e junte três estrelas. Cada estrela vira três frascos de experiência, a matéria do modificador &eExperiente&r do Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:fallen_star", "count": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 6 }, { "type": "xp_levels", "value": 1 } ]
     },
     {
       "key": "experienced",

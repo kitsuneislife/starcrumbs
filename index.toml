@@ -38,7 +38,7 @@ hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "c721b6855c5bd1108ce620e09aed93f339abc613a68bbd41a4d0d27c852d3cc2"
+hash = "c23145ec7aef04895e7023b24bd1d7da8410249732fe396d3e2f65f14de6fd80"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -86,7 +86,7 @@ hash = "63e664560027b444034e483cf6292efb3816ebc6bf66b84ffc4278a21303ddd5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
-hash = "1812ef98306cccda0189149fe9af5fc11b772f81e59b77028185c4fdf3d6dc08"
+hash = "22b0bd7f4ade019b4d84604c7ce6c47bca52b5be6a8d1f2ff3bcf756ac8656ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7c3f9452f7e14db77b21be776996f299f2ac4d35e70efc020a1eed651fb75ef6"
+hash = "5e0235249d023457eb98e8a140399b98892517dc1c601cc9827690280d836a32"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d73e1e3ed9add468294af50e61de30734966d3a9d6ec4ffeb7e64b58bc43553f"
+hash = "90bfc10315182ed4c73dbb5a4d7f94427b23c338e88020b2686b61f125e7752b"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -206,7 +206,7 @@ hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
-hash = "74785d10e9b25c4fc1b34d1371cc9e32adefb51bfc7d454d510dec79ad771ff8"
+hash = "7fb51af8f19d5cf9874b967a83328a91db33b7a97a9faf46c2ed5a3a6f07021c"
 
 [[files]]
 file = "kubejs/client_scripts/act2_automation.js"
@@ -238,7 +238,7 @@ hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
 
 [[files]]
 file = "kubejs/data/aquaculture/loot_tables/box/box.json"
-hash = "4921fd8edbda029c4ccaea5a09e5e3a1f3250d7e9c4a84b42d545e1b038a574c"
+hash = "a27357fe6d79e6bc9f50fa8da070ccae9bf271f41f3a8674ec6183e14e25a390"
 
 [[files]]
 file = "kubejs/data/aquaculture/loot_tables/box/lockbox.json"
@@ -394,7 +394,7 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "99394c096a6207b727efacc6f92330f13f56967dd639c2192a616e64dd8c3c26"
+hash = "a2139cc6f022626891d33059241036cee8b39cda3490699a5312337007233939"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
@@ -506,7 +506,7 @@ hash = "ab14b373239f28d626b58842b7bf481c860fdf3da9193b8eb3a17f3bf19e03c8"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_kitchen.js"
-hash = "2a50d2d8c42ff6980a7e6c3dd3fa68fd8686b344ccf10bf78c3cdd062ca8d102"
+hash = "58774fbb54302841c7f68cb566c01e053412a1e259ed81eb7ee0e04657c103c6"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"

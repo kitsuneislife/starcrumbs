@@ -26,11 +26,18 @@
     'create:rope_pulley': 'locked_rope_pulley',
     'create:hose_pulley': 'locked_hose_pulley',
     'sereneseasons:calendar': 'locked_calendar',
-    'sereneseasons:season_sensor': 'locked_season_sensor'
+    'sereneseasons:season_sensor': 'locked_season_sensor',
+    // P11-L17: sugar cane looks like a plain plant but arrives in Act 3.
+    'minecraft:sugar_cane': 'locked_sugar_cane'
   }
   // Item -> key of its "Used for: ..." line.
   const USED_FOR = {
     'minecraft:lava_bucket': 'lava_bucket',
+    // P11-L17: the first-hour materials whose use is not obvious.
+    'minecraft:gravel': 'gravel',
+    'minecraft:flint': 'flint',
+    'minecraft:smooth_stone': 'smooth_stone',
+    'minecraft:beetroot': 'beetroot',
     'minecraft:pointed_dripstone': 'dripstone',
     'minecraft:dripstone_block': 'dripstone',
     'minecraft:cauldron': 'cauldron',
@@ -42,6 +49,8 @@
     'minecraft:experience_bottle': 'experience_bottle',
     'modpack:fallen_star': 'fallen_star',
     'tconstruct:dagger': 'dagger',
+    // P11-L17 (D-167): the kama gathers straw in an area.
+    'tconstruct:kama': 'kama',
     'aquaculture:wooden_fillet_knife': 'fillet_knife',
     'aquaculture:stone_fillet_knife': 'fillet_knife',
     'farmersdelight:cutting_board': 'cutting_board',

@@ -17,6 +17,18 @@ ServerEvents.tags('item', event => {
     'aquaculture:neptunium_fillet_knife']
   event.remove('forge:tools/knives', gone)
   event.remove('farmersdelight:tools/knives', gone)
+  // P11-L17 (D-167): the Tinkers kama is a sickle. It gathers straw from a
+  // whole patch of grass at once (FD straw loot modifiers match
+  // #farmersdelight:straw_harvesters, which holds this tag), but it is
+  // not a cutting-board knife, so it stays out of #forge:tools/knives.
+  event.add('farmersdelight:tools/knives', 'tconstruct:kama')
+})
+
+// P11-L17 (D-166): fish bones are bones to the part builder, so the pond pays
+// into light Tinkers handles before the first night. Only the Tinkers tag:
+// #forge:bones also feeds Iron's frozen bone and FD bone broth.
+ServerEvents.tags('item', event => {
+  event.add('tconstruct:bones', 'aquaculture:fish_bones')
 })
 
 ServerEvents.recipes(event => {
@@ -36,6 +48,16 @@ ServerEvents.recipes(event => {
     .forEach(id => event.remove({ id: `aquaculture:${id}` }))
   event.remove({ output: /^aquaculture:neptunium_/ })
   event.remove({ id: 'aquaculture:neptunes_bounty' })
+  // P11-L17 (D-165): sugar beet. Act 1 sugar came only from witches and
+  // lockboxes (sugar cane is an Act 3 gift), yet the Harvest Supper needs
+  // four. Autumn beetroot cut on the board with a knife or the Tinkers dagger
+  // gives sugar; the Act 2 slicer runs the same recipe.
+  event.custom({
+    type: 'farmersdelight:cutting',
+    ingredients: [{ item: 'minecraft:beetroot' }],
+    tool: { tag: 'forge:tools/knives' },
+    result: [{ item: 'minecraft:sugar' }]
+  }).id('modpack:seasons/sugar_from_beetroot')
   // Slice & Dice ships its own copy of create:crafting/appliances/slime_ball
   // (dough + lime dye, slime is act 3); act2_smeltery.js already removes
   // that id, which covers both.

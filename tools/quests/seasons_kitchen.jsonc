@@ -189,8 +189,14 @@
       "title": { "en": "Harvest Supper", "pt": "Ceia da Colheita" },
       "subtitle": { "en": "Once every autumn", "pt": "Uma vez a cada outono" },
       "description": {
-        "en": ["A pie crust is wheat and milk. Bake an apple pie and two pumpkin pies for the table."],
-        "pt": ["A massa de torta é trigo e leite. Asse uma torta de maçã e duas tortas de abóbora para a mesa."]
+        "en": [
+          "A pie crust is wheat and milk. Bake an apple pie and two pumpkin pies for the table.",
+          "&7Sugar: cut autumn beetroot on the cutting board. Apples: oak leaves and fishing boxes.&r"
+        ],
+        "pt": [
+          "A massa de torta é trigo e leite. Asse uma torta de maçã e duas tortas de abóbora para a mesa.",
+          "&7Açúcar: corte beterraba de outono na tábua de corte. Maçãs: folhas de carvalho e caixas da pesca.&r"
+        ]
       },
       "tasks": [
         { "type": "gamestage", "stage": "festival_autumn" },
@@ -202,6 +208,27 @@
         { "type": "item", "item": "minecraft:bone_meal", "count": 8 },
         { "type": "xp_levels", "value": 3 }
       ]
+    },
+    // P11-L17 (D-165): sugar beet, so the first Harvest Supper is reachable.
+    {
+      "key": "sugar_beet",
+      "x": 8, "y": -4, "shape": "circle", "optional": true,
+      "icon": "minecraft:sugar",
+      "deps": ["first_autumn", "cutting_board"],
+      "title": { "en": "Sugar Beet", "pt": "Beterraba Açucareira" },
+      "subtitle": { "en": "Sweeten the Harvest Supper", "pt": "Adoce a Ceia da Colheita" },
+      "description": {
+        "en": [
+          "There is no sugar cane in the sky, and witches are rare guests. Put a &ebeetroot&r on the cutting board and use a knife or your Tinkers dagger: out comes &esugar&r.",
+          "The Harvest Supper needs four, two for the apple pie and one for each pumpkin pie. In Act II the slicer cuts beetroot for you."
+        ],
+        "pt": [
+          "Não existe cana-de-açúcar no céu, e bruxas são visitas raras. Ponha uma &ebeterraba&r na tábua de corte e use uma faca ou sua adaga do Tinkers: sai &eaçúcar&r.",
+          "A Ceia da Colheita pede quatro, dois para a torta de maçã e um para cada torta de abóbora. No Ato II a fatiadora corta beterraba por você."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:sugar", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:apple", "count": 3 } ]
     },
     {
       "key": "festival_winter",
@@ -234,11 +261,13 @@
       "description": {
         "en": [
           "Place an ingredient on the board and use a knife on it: slices, cuts and leaves.",
-          "Your first knife is a wooden or stone &efillet knife&r. A knife on grass or wheat also gathers &estraw&r for rope and canvas."
+          "Your first knife is a wooden or stone &efillet knife&r. A knife on grass or wheat also gathers &estraw&r for rope and canvas.",
+          "&7An axe on a log placed on the board strips it and peels off &etree bark&r, for compost and paper.&r"
         ],
         "pt": [
           "Coloque um ingrediente na tábua e use uma faca nele: fatias, cortes e folhas.",
-          "Sua primeira faca é uma &efaca de filé&r de madeira ou de pedra. Faca na grama ou no trigo também junta &epalha&r para corda e lona."
+          "Sua primeira faca é uma &efaca de filé&r de madeira ou de pedra. Faca na grama ou no trigo também junta &epalha&r para corda e lona.",
+          "&7Um machado numa tora colocada na tábua descasca a tora e solta &ecasca de árvore&r, para adubo e papel.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "farmersdelight:cutting_board" } ],
@@ -253,11 +282,13 @@
       "description": {
         "en": [
           "There are no metal kitchen knives here: a &6Tinkers' dagger&r is the knife. It works on the cutting board, in the slicer and for straw, and it takes modifiers like any tool.",
-          "Fillet knives stay for one job a dagger cannot do: filleting fish."
+          "Fillet knives stay for one job a dagger cannot do: filleting fish.",
+          "&7Need straw by the armful? A Tinkers &ekama&r (a sickle) gathers it from a whole patch of grass at once.&r"
         ],
         "pt": [
           "Aqui não existem facas de cozinha de metal: a &6adaga do Tinkers&r é a faca. Ela serve na tábua de corte, na fatiadora e para palha, e aceita modificadores como qualquer ferramenta.",
-          "A faca de filé fica para o único serviço que a adaga não faz: filetar peixe."
+          "A faca de filé fica para o único serviço que a adaga não faz: filetar peixe.",
+          "&7Precisa de palha aos montes? Uma &ekama&r do Tinkers (uma foice) junta palha de um canteiro inteiro de grama de uma vez.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:dagger" } ],
@@ -388,12 +419,12 @@
       "title": { "en": "Black Gold", "pt": "Ouro Preto" },
       "description": {
         "en": [
-          "Mix dirt, straw, bone meal and four tree bark (or four pond &ealgae&r from fishing) into &eorganic compost&r. Place it and wait: it slowly ripens into &erich soil&r, faster with mushrooms beside it.",
-          "Till rich soil with a hoe and crops on it grow faster; a mushroom on it spreads into a colony."
+          "Mix dirt, straw, bone meal and four tree bark (or four pond &ealgae&r from fishing) into &eorganic compost&r. Place it and wait: it slowly ripens into &erich soil&r.",
+          "Till rich soil with a hoe and crops on it grow faster. &7Mushrooms (an Act III gift) speed up the ripening and spread into colonies on it.&r"
         ],
         "pt": [
-          "Misture terra, palha, farinha de osso e quatro cascas de árvore (ou quatro &ealgas&r do lago, da pesca) em &eadubo orgânico&r. Coloque no chão e espere: ele amadurece aos poucos em &esolo rico&r, mais rápido com cogumelos ao lado.",
-          "Are o solo rico com a enxada e as plantas nele crescem mais rápido; um cogumelo nele vira uma colônia."
+          "Misture terra, palha, farinha de osso e quatro cascas de árvore (ou quatro &ealgas&r do lago, da pesca) em &eadubo orgânico&r. Coloque no chão e espere: ele amadurece aos poucos em &esolo rico&r.",
+          "Are o solo rico com a enxada e as plantas nele crescem mais rápido. &7Cogumelos (um presente do Ato III) aceleram o amadurecimento e viram colônias nele.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "farmersdelight:rich_soil", "count": 4 } ],

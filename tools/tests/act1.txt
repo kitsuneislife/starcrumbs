@@ -106,6 +106,13 @@ time set 18000
 @wait 120
 execute if score #night modpack_l11 matches 1 run say TEST PASS starfall sees a clear night
 execute unless score #night modpack_l11 matches 1 run say TEST FAIL starfall missed a clear night
+execute if score #shower modpack_l11 matches 0 run say TEST PASS star shower waits for its moon
+execute unless score #shower modpack_l11 matches 0 run say TEST FAIL star shower fell on the wrong moon
+# Star Shower (P11-L17, D-168): day 1 is moon phase 1, so its clear night is a shower.
+time set 37000
+@wait 120
+execute if score #shower modpack_l11 matches 1 run say TEST PASS star shower falls on moon phase 1
+execute unless score #shower modpack_l11 matches 1 run say TEST FAIL star shower missed moon phase 1
 time set 1000
 @wait 120
 execute if score #night modpack_l11 matches 0 run say TEST PASS starfall rests by day

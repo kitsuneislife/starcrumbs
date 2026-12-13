@@ -32,7 +32,7 @@ State lives in `server.persistentData.almanac` (`season`, `sub`, `serial`, `fest
 | Fishing | *worm_farm* (needs Act 1 *fishing*) → *fillets* | Worms are bait for iron rods and better (Act 2) |
 | Straw (P10 L11) | *straw* (canvas and rope, after *cutting_board*) → *rich_soil* (optional) | Canvas and rope build Create sails and pulleys in Act 2 (D-105); algae compost (D-108) |
 
-Every festival dish can be made in Act 1 from seasonal crops, eggs and campfire cooking; none needs iron.
+Every festival dish can be made in Act 1 from seasonal crops, eggs and campfire cooking; none needs iron. The Harvest Supper's sugar comes from beetroot on the cutting board (D-165).
 
 ## Kitchen and knives (D-046)
 
@@ -70,6 +70,14 @@ Out of season every crop still grows at one sixth of the speed (D-050); glass wi
 | `config/aquaculture-common.toml` | Neptunium off (D-048) |
 | `defaultconfigs/solcarrot-server.toml` | +1 heart at 10, 20, 35, 50, 70 foods (D-051) |
 | `config/stardewhud.json` | Emerald counter, 24-day fallback, no fortune (D-052) |
+
+## Review (P11, L17)
+Reviewed with Act 1 on 2026-12-13 ([act1-spark.md](act1-spark.md#review-p11-l17), [research note](research/notes/2026-12-13-p11-l17-act1-review.md)).
+- **The Harvest Supper was out of reach (D-165).** It needs four sugar and three apples; Act 1 sugar came only from witches and rare lockboxes, apples only from oak leaves. Now beetroot (autumn) cuts into one sugar on the cutting board with a knife or the Tinkers dagger (`modpack:seasons/sugar_from_beetroot` in `seasons_kitchen.js`; Slice & Dice copies it for the slicer), and fishing boxes roll 1 to 2 apples (weight 3). The festival text names both sources.
+- **New optional quest *sugar_beet*** (8,-4, after *first_autumn* and *cutting_board*): four sugar, rewarded with three apples.
+- **Text.** *cutting_board* names tree bark (an axe on a log placed on the board) for compost and paper; *rich_soil* no longer promises mushrooms before Act III; *dagger* mentions the kama.
+- **Tags.** The Tinkers kama joins `farmersdelight:tools/knives` for straw only (D-167); fish bones join `tconstruct:bones` (D-166).
+- **Tests.** `/act1 selftest` checks the beet sugar recipe and both tags.
 
 ## Tests
 
