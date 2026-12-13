@@ -354,6 +354,50 @@
       },
       "tasks": [ { "type": "item", "item": "aquaculture:fish_fillet_raw", "count": 8 } ],
       "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+
+    // P10-L11 (D-105, D-108): the kitchen pays into the workshop.
+    {
+      "key": "straw",
+      "x": 2, "y": 6, "shape": "circle",
+      "icon": "farmersdelight:canvas",
+      "deps": ["cutting_board"],
+      "title": { "en": "Straw into Canvas", "pt": "Palha Vira Lona" },
+      "subtitle": { "en": "The kitchen feeds the workshop", "pt": "A cozinha alimenta a oficina" },
+      "description": {
+        "en": [
+          "Break grass or wheat with a knife in hand and you gather &estraw&r. Four straw weave into &ecanvas&r, two twist into &erope&r.",
+          "They are not just farm goods: in Act 2, Create's &6windmill sails&r and &6hose pulley&r are made of canvas, and the &6rope pulley&r of rope. Start a stockpile now."
+        ],
+        "pt": [
+          "Quebre grama ou trigo com uma faca na mão e você junta &epalha&r. Quatro palhas viram &elona&r, duas viram &ecorda&r.",
+          "Não são só coisas de fazenda: no Ato 2 as &6velas de moinho&r e a &6polia de mangueira&r do Create são de lona, e a &6polia de corda&r é de corda. Comece a guardar agora."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "farmersdelight:canvas", "count": 4 },
+        { "type": "item", "item": "farmersdelight:rope", "count": 8 }
+      ],
+      "rewards": [ { "type": "item", "item": "farmersdelight:straw", "count": 16 } ]
+    },
+    {
+      "key": "rich_soil",
+      "x": 4, "y": 6, "shape": "circle", "optional": true,
+      "icon": "farmersdelight:rich_soil",
+      "deps": ["straw"],
+      "title": { "en": "Black Gold", "pt": "Ouro Preto" },
+      "description": {
+        "en": [
+          "Mix dirt, straw, bone meal and four tree bark (or four pond &ealgae&r from fishing) into &eorganic compost&r. Place it and wait: it slowly ripens into &erich soil&r, faster with mushrooms beside it.",
+          "Till rich soil with a hoe and crops on it grow faster; a mushroom on it spreads into a colony."
+        ],
+        "pt": [
+          "Misture terra, palha, farinha de osso e quatro cascas de árvore (ou quatro &ealgas&r do lago, da pesca) em &eadubo orgânico&r. Coloque no chão e espere: ele amadurece aos poucos em &esolo rico&r, mais rápido com cogumelos ao lado.",
+          "Are o solo rico com a enxada e as plantas nele crescem mais rápido; um cogumelo nele vira uma colônia."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "farmersdelight:rich_soil", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 16 } ]
     }
   ]
 }

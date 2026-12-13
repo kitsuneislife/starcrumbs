@@ -225,6 +225,32 @@
 			tasks: [{ id: "06E4F2E952A25DC7", type: "item", item: "aquaculture:fish_fillet_raw", count: 8L }]
 			rewards: [{ id: "0B75A6588E238DE8", type: "xp_levels", xp_levels: 2 }]
 		}
+		{
+			id: "4E364A33A1A5BC80"
+			x: 2.0d
+			y: 6.0d
+			shape: "circle"
+			icon: "farmersdelight:canvas"
+			title: "{modpack.quest.seasons_kitchen.straw.title}"
+			subtitle: "{modpack.quest.seasons_kitchen.straw.subtitle}"
+			description: ["{modpack.quest.seasons_kitchen.straw.desc0}", "{modpack.quest.seasons_kitchen.straw.desc1}"]
+			dependencies: ["38E8147E8977583D"]
+			tasks: [{ id: "523E9B8A4AC493CE", type: "item", item: "farmersdelight:canvas", count: 4L }, { id: "2FEEC66554C50CC2", type: "item", item: "farmersdelight:rope", count: 8L }]
+			rewards: [{ id: "0ED4C4D955D6FE66", type: "item", item: "farmersdelight:straw", count: 16 }]
+		}
+		{
+			id: "15224CB4A464EF67"
+			x: 4.0d
+			y: 6.0d
+			shape: "circle"
+			icon: "farmersdelight:rich_soil"
+			title: "{modpack.quest.seasons_kitchen.rich_soil.title}"
+			description: ["{modpack.quest.seasons_kitchen.rich_soil.desc0}", "{modpack.quest.seasons_kitchen.rich_soil.desc1}"]
+			dependencies: ["4E364A33A1A5BC80"]
+			optional: true
+			tasks: [{ id: "0C90166E21C39B1D", type: "item", item: "farmersdelight:rich_soil", count: 4L }]
+			rewards: [{ id: "4D622C4E6BB95918", type: "item", item: "minecraft:bone_meal", count: 16 }]
+		}
 	]
 	quest_links: [ ]
 }

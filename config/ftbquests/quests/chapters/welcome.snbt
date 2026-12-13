@@ -42,7 +42,7 @@
 			shape: "circle"
 			icon: "minecraft:knowledge_book"
 			title: "{modpack.quest.welcome.tools.title}"
-			description: ["{modpack.quest.welcome.tools.desc0}", "{modpack.quest.welcome.tools.desc1}", "{modpack.quest.welcome.tools.desc2}", "{modpack.quest.welcome.tools.desc3}", "{modpack.quest.welcome.tools.desc4}", "{modpack.quest.welcome.tools.desc5}"]
+			description: ["{modpack.quest.welcome.tools.desc0}", "{modpack.quest.welcome.tools.desc1}", "{modpack.quest.welcome.tools.desc2}", "{modpack.quest.welcome.tools.desc3}", "{modpack.quest.welcome.tools.desc4}", "{modpack.quest.welcome.tools.desc5}", "", "{modpack.quest.welcome.tools.desc7}"]
 			dependencies: ["14687BAD28151243"]
 			optional: true
 			tasks: [{ id: "5BBA5E84EEFBF962", type: "checkmark" }]
@@ -60,6 +60,20 @@
 			optional: true
 			tasks: [{ id: "44BFBCE84FFBE2D9", type: "checkmark" }]
 			rewards: [{ id: "6BF843638561B738", type: "item", item: "minecraft:bread", count: 4 }]
+		}
+		{
+			id: "53BDB0931BF7A52C"
+			x: 9.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "minecraft:map"
+			title: "{modpack.quest.welcome.road_ahead.title}"
+			subtitle: "{modpack.quest.welcome.road_ahead.subtitle}"
+			description: ["{modpack.quest.welcome.road_ahead.desc0}", "{modpack.quest.welcome.road_ahead.desc1}", "{modpack.quest.welcome.road_ahead.desc2}", "{modpack.quest.welcome.road_ahead.desc3}", "{modpack.quest.welcome.road_ahead.desc4}", "{modpack.quest.welcome.road_ahead.desc5}", "{modpack.quest.welcome.road_ahead.desc6}", "", "{modpack.quest.welcome.road_ahead.desc8}"]
+			dependencies: ["14687BAD28151243"]
+			optional: true
+			tasks: [{ id: "3CABFDF9AE945BAD", type: "checkmark" }]
+			rewards: [{ id: "140D1DBBE59F9AC9", type: "xp", xp: 10 }]
 		}
 	]
 	quest_links: [ ]

@@ -21,6 +21,45 @@
 			tasks: [{ id: "21531F65D6334A55", type: "checkmark" }]
 			rewards: [{ id: "36291E3022D777BB", type: "xp", xp: 20 }]
 		}
+		{
+			id: "6CF7C29B0CE073C6"
+			x: 0.0d
+			y: 30.0d
+			shape: "circle"
+			icon: "create:white_sail"
+			title: "{modpack.quest.workshop.l11_sails.title}"
+			description: ["{modpack.quest.workshop.l11_sails.desc0}", "{modpack.quest.workshop.l11_sails.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "4E364A33A1A5BC80"]
+			tasks: [{ id: "3261335147939FA2", type: "item", item: "create:windmill_bearing", count: 1L }, { id: "07EF022E8FC9FE0A", type: "item", item: "create:white_sail", count: 8L }]
+			rewards: [{ id: "2FC9332062FB7223", type: "xp", xp: 40 }]
+		}
+		{
+			id: "63DB078517232601"
+			x: 2.0d
+			y: 30.0d
+			shape: "circle"
+			icon: "create:mechanical_harvester"
+			title: "{modpack.quest.workshop.l11_autofarm.title}"
+			description: ["{modpack.quest.workshop.l11_autofarm.desc0}", "{modpack.quest.workshop.l11_autofarm.desc1}"]
+			dependencies: ["6CF7C29B0CE073C6", "38CE6792D5C400FD"]
+			tasks: [{ id: "1515638FEFCDCB6F", type: "item", item: "create:mechanical_harvester", count: 2L }, { id: "327E1F9557C16AC9", type: "item", item: "sliceanddice:sprinkler", count: 1L }]
+			rewards: [{ id: "126037616CCB08F7", type: "xp", xp: 40 }]
+		}
+		{
+			id: "54EDD9C9DD5ABE3A"
+			x: 4.0d
+			y: 30.0d
+			shape: "rsquare"
+			icon: "tconstruct:seared_brick"
+			title: "{modpack.quest.workshop.l11_brickworks.title}"
+			subtitle: "{modpack.quest.workshop.l11_brickworks.subtitle}"
+			description: ["{modpack.quest.workshop.l11_brickworks.desc0}", "{modpack.quest.workshop.l11_brickworks.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "2191F3860E403322", "0EE1EB8874AB1DBE"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "04E496AFA72E682D", type: "item", item: "tconstruct:seared_brick", count: 512L, consume_items: true }]
+			rewards: [{ id: "086B6329E170FA23", type: "item", item: "minecraft:emerald", count: 6 }, { id: "4F9574D43FE4548D", type: "xp", xp: 50 }]
+		}
 	]
 	quest_links: [ ]
 }
