@@ -141,3 +141,6 @@ time set 301000
 execute if score #serial modpack_convergence matches 2.. run say TEST PASS the next new moon brings a new convergence
 execute unless score #serial modpack_convergence matches 2.. run say TEST FAIL the next new moon did not count a new convergence
 time set 1000
+
+# P11-L23 integration review (D-226): the salvaging table takes Tinkers heads.
+act4 integration_selftest

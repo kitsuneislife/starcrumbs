@@ -1,5 +1,5 @@
-// Bestiary pages for the two End guardians (P11 lote L22), in the band
-// y 68.5 to 70.5 reserved for this lote (docs/knowledge/expansion-p11.md).
+// Bestiary pages for the two End guardians (P11 lote L22), under the Act VI
+// row (y 25.5, below the ender golem) since P11-L23 (D-229; first at y 69).
 // Loot from the Cataclysm jar (loot_tables/entities/ender_guardian.json) and
 // the Draconic config (chaos islands, config/brandon3055/DraconicEvolution.cfg).
 {
@@ -7,7 +7,7 @@
   "quests": [
     {
       "key": "l22_ender_guardian",
-      "x": 0, "y": 69, "shape": "circle",
+      "x": 6, "y": 25.5, "shape": "circle",
       "icon": "cataclysm:gauntlet_of_guard",
       "deps": ["ender_golem"],
       "title": { "en": "The Ender Guardian", "pt": "O Guardião do Ender" },
@@ -20,7 +20,7 @@
     },
     {
       "key": "l22_chaos_guardian",
-      "x": 2, "y": 69, "shape": "circle",
+      "x": 8, "y": 25.5, "shape": "circle",
       "icon": "draconicevolution:chaos_shard",
       "deps": ["l22_ender_guardian"],
       "title": { "en": "The Chaos Guardian", "pt": "O Guardião do Caos" },

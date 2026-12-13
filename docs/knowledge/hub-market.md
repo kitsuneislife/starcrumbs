@@ -11,9 +11,11 @@ Each offer is a repeatable quest that consumes emeralds. Rows by act; an offer o
 | Offer | Price | Opens with | Row |
 |---|---|---|---|
 | Name tag, saddle, globe banner pattern | 6, 10, 8 | `act2_smeltery/hungry` | y 0 |
-| Basic dungeon key (team), blaze gate pearl | 24, 16 | `act2_smeltery/foundry` | y 2 |
+| Basic dungeon key (team) | 24 | `act2_smeltery/foundry` | y 2 |
 | 2 ghast tears | 12 | `act4_nether/crossing` | y 3.5 |
-| Advanced key, burning key (team) | 32, 40 | `act5_blaze/deep_key` | y 5 |
+| Blaze gate pearl (P11-L23, D-232; was at the foundry) | 16 | `act4_nether/blaze_rods` | x 3, y 3.5 |
+| Advanced key (team; P11-L23, D-232; was at `deep_key`) | 32 | `act4_nether/advanced_key` | x 4, y 3.5 |
+| Burning key (team) | 40 | `act5_blaze/deep_key` | y 5 |
 | Netherite upgrade template | 48 | `act5_blaze/ancient_forge` | y 5 |
 | Rib armor trim, Pigstep | 16, 20 | `act5_blaze/white_hot` | y 5 |
 | 4 blaze cakes | 12 | `act5_blaze/blood_calls_blood` | x 7, y 5 |

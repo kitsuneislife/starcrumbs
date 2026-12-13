@@ -338,8 +338,7 @@ ServerEvents.commandRegistry(event => {
   const Commands = event.commands
   const Arguments = event.arguments
   event.register(Commands.literal('act5')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('draconic_selftest').executes(ctx => {
+    .then(Commands.literal('draconic_selftest').requires(source => source.hasPermission(2)).executes(ctx => {
       const server = ctx.source.getServer()
       const results = []
       const check = (name, test) => {
@@ -394,8 +393,8 @@ ServerEvents.commandRegistry(event => {
         level.setBlockAndUpdate(pos, Block.getBlock('draconicevolution:basic_crafting_injector').defaultBlockState())
         let ok = false
         try {
-          const tile = level.getBlockEntity(pos)
-          const sides = Direction.values()
+          let tile = level.getBlockEntity(pos)
+          let sides = Direction.values()
           for (let i = 0; tile != null && i < sides.length; i++) {
             if (tile.getCapability(ForgeCapabilities.ENERGY, sides[i]).isPresent()) ok = true
           }
@@ -434,12 +433,12 @@ ServerEvents.commandRegistry(event => {
       return 1
     }))
     // A comet core over the test area, for tools/tests/act5.txt (its children).
-    .then(Commands.literal('comet_test').executes(ctx => {
+    .then(Commands.literal('comet_test').requires(source => source.hasPermission(2)).executes(ctx => {
       spawnComet(ctx.source.getServer(), 48.5, 230, 48.5)
       return 1
     }))
     // A comet now, ignoring night and cooldown: for testing and for events.
-    .then(Commands.literal('comet')
+    .then(Commands.literal('comet').requires(source => source.hasPermission(2))
       .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
         const player = Arguments.PLAYER.getResult(ctx, 'player')
         cometFor(ctx.source.getServer(), player)

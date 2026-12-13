@@ -39,6 +39,8 @@ This file uses x 0 to 8, y -2 to 4.5 (*Copy That* at 6, 4.5). Other lotes add co
 | 15.5 to 17 | L9 (power) |
 | 18.5 to 20 | L10 (AE2) |
 
+Since P11-L23 (D-229) the fragments sit in rows by act instead of by lote: Act III at y 7 (L7 *Back to Back*, *Cold Shoulder*; L13 *Neighbour Line*, *Open for Business*), Act V at y 9.5 (L9 *Forge Party*). The L13 pair had been placed at y 37, far below the chapter. A new co-op quest joins its acts row; the band table above is history.
+
 ## Review (P11, L18)
 The chapter rewarded visiting and linking islands but not sharing what an island built; *Copy That* adds that with Create's schematics, already act 2 (D-179). The Iron Tide no longer follows a visitor to a host's island (D-178). The P10 fragment coop.l13 sits at y 37, far below the other bands; it belongs to its lote, so the move is left to L23. Findings in [the L18 notes](research/notes/2026-12-13-p11-l18-act2-review.md).
 

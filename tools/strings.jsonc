@@ -60,15 +60,15 @@
   },
   "modpack.end.sealed": {
     "en": "The portal will not take you. The End stays sealed until the end of Act V.",
-    "pt": "O portal não te leva. O End fica selado até o fim do Ato V."
+    "pt": "O portal não te leva. O Fim fica selado até o fim do Ato V."
   },
   "modpack.end.opened": {
     "en": "Your island has earned the End. The eyes will seat now.",
-    "pt": "Sua ilha conquistou o End. Agora os olhos encaixam."
+    "pt": "Sua ilha conquistou o Fim. Agora os olhos encaixam."
   },
   // Titles shown by Act V quest rewards (tools/quests/act5_blaze.jsonc).
   "modpack.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
-  "modpack.act5.gate": { "en": "The End is open", "pt": "O End está aberto" },
+  "modpack.act5.gate": { "en": "The End is open", "pt": "O Fim está aberto" },
   // Gateway names: Gateways to Eternity names a gate by its id with ':' as '.'.
   "modpack.magma_tide": { "en": "Magma Tide", "pt": "Maré de Magma" },
   "modpack.ancient_forge": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },

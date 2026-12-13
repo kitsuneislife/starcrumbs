@@ -83,11 +83,15 @@
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true, "team": true } ]
     },
+    // P11-L23 (D-232): the blaze pearl and the advanced key sit in the Act IV
+    // row. A basic blaze gateway sold from the foundry gave live blazes (rods,
+    // blaze burners) an act early; the advanced key opened only in Act V,
+    // though Act IV quests already hand one out.
     {
       "key": "blaze_pearl",
-      "x": 3, "y": 2, "shape": "circle", "repeatable": true,
+      "x": 3, "y": 3.5, "shape": "circle", "repeatable": true,
       "icon": "gateways:gate_pearl",
-      "deps": ["stall", "act2_smeltery/foundry"],
+      "deps": ["stall", "act4_nether/blaze_rods"],
       "title": { "en": "Blaze Gate Pearl · 16 emeralds", "pt": "Pérola de Portal de Blaze · 16 esmeraldas" },
       "description": {
         "en": [ "A small blaze gateway, ready to open. Blaze rods without the trip." ],
@@ -98,9 +102,9 @@
     },
     {
       "key": "advanced_key",
-      "x": 2, "y": 5, "shape": "circle", "repeatable": true,
+      "x": 4, "y": 3.5, "shape": "circle", "repeatable": true,
       "icon": "dimdungeons:item_portal_key",
-      "deps": ["stall", "act5_blaze/deep_key"],
+      "deps": ["stall", "act4_nether/advanced_key"],
       "title": { "en": "Advanced Key · 32 emeralds", "pt": "Chave Avançada · 32 esmeraldas" },
       "description": {
         "en": [ "A larger dungeon with harder rooms and better chests, for the team.", "&7Or earn one in the Dungeons hub: Advanced Delve, or beat Ignis again.&r" ],

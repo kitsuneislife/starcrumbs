@@ -163,8 +163,8 @@
 		}
 		{
 			id: "769461E2933961BD"
-			x: 2.0d
-			y: 37.0d
+			x: 6.0d
+			y: 7.0d
 			shape: "circle"
 			icon: "create:track_station"
 			title: "{modpack.quest.coop.l13_neighbour_line.title}"
@@ -175,8 +175,8 @@
 		}
 		{
 			id: "4C4E7652FB84FF04"
-			x: 4.0d
-			y: 37.0d
+			x: 8.0d
+			y: 7.0d
 			shape: "circle"
 			icon: "create:stock_ticker"
 			title: "{modpack.quest.coop.l13_open_for_business.title}"
@@ -188,7 +188,7 @@
 		{
 			id: "4E9105FE12F8DFC2"
 			x: 2.0d
-			y: 9.5d
+			y: 7.0d
 			shape: "circle"
 			icon: "mowziesmobs:wrought_helmet"
 			title: "{modpack.quest.coop.l7_back_to_back.title}"
@@ -200,7 +200,7 @@
 		{
 			id: "18E132F25608EB92"
 			x: 4.0d
-			y: 9.5d
+			y: 7.0d
 			shape: "circle"
 			icon: "minecraft:blue_ice"
 			title: "{modpack.quest.coop.l7_cold_shoulder.title}"
@@ -211,8 +211,8 @@
 		}
 		{
 			id: "10447DFB4B3D1BB9"
-			x: 0.0d
-			y: 15.5d
+			x: 2.0d
+			y: 9.5d
 			icon: "minecraft:ancient_debris"
 			title: "{modpack.quest.coop.l9_forge_party.title}"
 			description: ["{modpack.quest.coop.l9_forge_party.desc0}"]

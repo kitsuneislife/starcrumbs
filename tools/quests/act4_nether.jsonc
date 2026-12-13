@@ -48,7 +48,7 @@
           "Crying obsidian goes into Iron's scroll forge. A small gold farm (your storm gold) pays for a lot of bartering."
         ],
         "pt": [
-          "Piglins atacam quem não usa ouro. Use uma peça de ouro, jogue um lingote de ouro e eles fazem escambo: &dobsidiana chorona&r, pérolas do ender, quartzo, linha, resistência ao fogo.",
+          "Piglins atacam quem não usa ouro. Use uma peça de ouro, jogue um lingote de ouro e eles fazem escambo: &dobsidiana chorona&r, pérolas do Ender, quartzo, linha, resistência ao fogo.",
           "A obsidiana chorona vai na forja de pergaminhos do Iron's. Uma pequena fazenda de ouro (o ouro das tempestades) paga muito escambo."
         ]
       },
@@ -569,7 +569,7 @@
           "Hand in any gate pearl."
         ],
         "pt": [
-          "O Gateways to Eternity abre um portal que cospe ondas de monstros, com saque no fim. O portal básico de blaze (bastões de blaze, uma pérola do ender, tijolos do Nether) traz a fortaleza até a sua ilha.",
+          "O Gateways to Eternity abre um portal que cospe ondas de monstros, com saque no fim. O portal básico de blaze (bastões de blaze, uma pérola do Ender, tijolos do Nether) traz a fortaleza até a sua ilha.",
           "Entregue qualquer pérola de portal."
         ]
       },
@@ -587,7 +587,7 @@
           "Blaze powder, netherite scrap, an eye of ender and soul sand make a &6flame eye&r. Thrown, it flies toward the nearest &6Burning Arena&r, where Ignis waits."
         ],
         "pt": [
-          "Pó de blaze, sucata de netherita, um olho do ender e areia das almas fazem um &6olho da chama&r. Lançado, ele voa até a &6Arena Ardente&r mais próxima, onde Ignis espera."
+          "Pó de blaze, sucata de netherita, um olho do Ender e areia das almas fazem um &6olho da chama&r. Lançado, ele voa até a &6Arena Ardente&r mais próxima, onde Ignis espera."
         ]
       },
       "tasks": [ { "type": "item", "item": "cataclysm:flame_eye" } ],
@@ -696,7 +696,7 @@
           "&7Two powder and two arcane essence make a bucket of liquid mana.&r"
         ],
         "pt": [
-          "A mana líquida é do Create: Wizardry, mas agora o Botania paga por ela. Jogue pólvora, redstone, pó de glowstone ou açúcar numa &bpiscina de mana&r cheia e sai &6mana em pó&r.",
+          "A mana líquida é do Create: Wizardry, mas agora o Botania paga por ela. Jogue pólvora, redstone, pó de glowstone ou açúcar num &bpoço de mana&r cheio e sai &6mana em pó&r.",
           "&7Dois pós e duas essências arcanas fazem um balde de mana líquida.&r"
         ]
       },
@@ -774,7 +774,7 @@
         ],
         "pt": [
           "Blocos de ametista, ardósia polida, uma bigorna e um &bdiamante de mana&r do Botania constroem a &5bigorna arcana&r. Ela encaixa um orbe de aprimoramento na armadura de mago ou num livro de feitiços, e imbui uma arma com o feitiço de um pergaminho.",
-          "&7Infunda um diamante numa piscina de mana para o diamante de mana. O Create: Wizardry também monta a bigorna, com o mesmo diamante.&r"
+          "&7Infunda um diamante num poço de mana para o diamante de mana. O Create: Wizardry também monta a bigorna, com o mesmo diamante.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "irons_spellbooks:arcane_anvil" } ],

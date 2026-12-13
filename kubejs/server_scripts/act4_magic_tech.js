@@ -196,8 +196,7 @@ function l14Selftest(server) {
 ServerEvents.commandRegistry(event => {
   let Commands = event.commands
   event.register(Commands.literal('act4')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('selftest').executes(ctx => {
+    .then(Commands.literal('selftest').requires(source => source.hasPermission(2)).executes(ctx => {
       let server = ctx.source.getServer()
       let lines
       try { lines = l14Selftest(server) } catch (err) { lines = [`TEST FAIL act4 selftest threw ${err}`] }

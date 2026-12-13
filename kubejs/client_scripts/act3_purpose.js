@@ -1,9 +1,10 @@
 // Purpose tooltips for the P10 L13 links (docs/knowledge/act3-slime-brass.md,
 // "Expansion (P10, L13)"): how an Act 3 item is unlocked, and what the new
 // intermediates are used for, in the purpose pattern of D-106 (gold "Act 3:",
-// dark aqua "Used for:", gray for a mechanic). Text: tools/strings.d/l13.jsonc.
+// dark aqua "Used for:", gray for a mechanic). Text: tools/strings.d/l13.jsonc (keys
+// modpack.purpose.act3.*, renamed from modpack.tip.act3.* in P11 L23, D-224).
 ItemEvents.tooltip(event => {
-  let line = key => Text.translate(`modpack.tip.act3.${key}`)
+  let line = key => Text.translate(`modpack.purpose.act3.${key}`)
   let unlock = (items, key) => event.add(items, line(key).gold())
   let use = (items, key) => event.add(items, line(key).darkAqua())
   let how = (items, key) => event.add(items, line(key).gray())
@@ -18,4 +19,11 @@ ItemEvents.tooltip(event => {
   use(['tconstruct:earth_slime_crystal', 'tconstruct:sky_slime_crystal'], 'slime_crystal')
   how(['tconstruct:earth_slime_crystal', 'tconstruct:sky_slime_crystal'], 'slime_crystal.how')
   how('#create:postboxes', 'postbox')
+})
+
+// JEI hides what left the pack in Act III: Botania's manasteel gear and bows
+// (P11-L23, D-225; list in startup_scripts/act3_botania_gear.js).
+JEIEvents.hideItems(event => {
+  event.hide(String(global.act3BotaniaGearRemoved || '').split('\n').filter(s => s.length)
+    .map(s => s.startsWith('^') ? new RegExp(s) : s))
 })

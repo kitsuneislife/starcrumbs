@@ -76,25 +76,25 @@
 		{
 			id: "687CD234B7083EE9"
 			x: 3.0d
-			y: 2.0d
+			y: 3.5d
 			shape: "circle"
 			icon: "gateways:gate_pearl"
 			title: "{modpack.quest.market.blaze_pearl.title}"
 			description: ["{modpack.quest.market.blaze_pearl.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "32194F3023C25E9A"]
+			dependencies: ["26031B1CF88B3DBD", "52B3740A854544DD"]
 			can_repeat: true
 			tasks: [{ id: "4C0A782A33901EDD", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
 			rewards: [{ id: "15CAD556522DD647", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:basic/blaze"} }, count: 1 }]
 		}
 		{
 			id: "1EA3C48751371D2F"
-			x: 2.0d
-			y: 5.0d
+			x: 4.0d
+			y: 3.5d
 			shape: "circle"
 			icon: "dimdungeons:item_portal_key"
 			title: "{modpack.quest.market.advanced_key.title}"
 			description: ["{modpack.quest.market.advanced_key.desc0}", "{modpack.quest.market.advanced_key.desc1}"]
-			dependencies: ["26031B1CF88B3DBD", "3984B1C18246478F"]
+			dependencies: ["26031B1CF88B3DBD", "6FCDD7CCD758072D"]
 			can_repeat: true
 			tasks: [{ id: "6F01329AF6F4F778", type: "item", item: "minecraft:emerald", count: 32L, consume_items: true }]
 			rewards: [{ id: "2562A657ABC2019C", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]

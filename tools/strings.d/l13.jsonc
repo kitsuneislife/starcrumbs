@@ -16,43 +16,43 @@
   },
 
   // Purpose tooltips (kubejs/client_scripts/act3_purpose.js).
-  "modpack.tip.act3.track": {
+  "modpack.purpose.act3.track": {
     "en": "Act 3: livingrock slab (pure daisy), then a pig iron nugget and an iron or zinc nugget in a deployer, then a press.",
     "pt": "Ato 3: laje de rocha viva (margarida pura), depois uma pepita de ferro-porco e uma de ferro ou zinco no implantador, depois a prensa."
   },
-  "modpack.tip.act3.precision_mechanism": {
+  "modpack.purpose.act3.precision_mechanism": {
     "en": "Act 3: its last deployer step takes a manasteel nugget (Botania mana pool).",
     "pt": "Ato 3: o último passo no implantador pede uma pepita de aço-mana (poço de mana do Botania)."
   },
-  "modpack.tip.act3.runic_altar": {
+  "modpack.purpose.act3.runic_altar": {
     "en": "Act 3: wired with a Create electron tube (rose quartz from the mana pool).",
     "pt": "Ato 3: ligado com um tubo de elétron do Create (quartzo rosa do poço de mana)."
   },
-  "modpack.tip.act3.pig_iron_nugget": {
+  "modpack.purpose.act3.pig_iron_nugget": {
     "en": "Used for: train track (one nugget per track).",
     "pt": "Serve para: trilho de trem (uma pepita por trilho)."
   },
-  "modpack.tip.act3.manasteel_nugget": {
+  "modpack.purpose.act3.manasteel_nugget": {
     "en": "Used for: precision mechanisms (train controls, factory gauge, mechanical arm).",
     "pt": "Serve para: mecanismos de precisão (controles de trem, controlador de estoque, braço mecânico)."
   },
-  "modpack.tip.act3.livingrock_slab": {
+  "modpack.purpose.act3.livingrock_slab": {
     "en": "Used for: train track sleepers.",
     "pt": "Serve para: dormentes de trilho de trem."
   },
-  "modpack.tip.act3.electron_tube": {
+  "modpack.purpose.act3.electron_tube": {
     "en": "Used for: the runic altar, track signals, brass machines.",
     "pt": "Serve para: o altar rúnico, sinais de trem, máquinas de latão."
   },
-  "modpack.tip.act3.slime_crystal": {
+  "modpack.purpose.act3.slime_crystal": {
     "en": "Used for: earthslime and skyslime Tinkers materials, the sky staff",
     "pt": "Serve para: materiais slime-da-terra e slime-do-céu do Tinkers, o cajado do céu"
   },
-  "modpack.tip.act3.slime_crystal.how": {
+  "modpack.purpose.act3.slime_crystal.how": {
     "en": "A King Slime drops them under the Slime Moon.",
     "pt": "O Rei Slime deixa cair sob a Lua de Slime."
   },
-  "modpack.tip.act3.postbox": {
+  "modpack.purpose.act3.postbox": {
     "en": "Place it near a train station: trains carry packages addressed to other stations.",
     "pt": "Coloque perto de uma estação de trem: os trens levam pacotes endereçados a outras estações."
   }

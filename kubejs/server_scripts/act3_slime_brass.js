@@ -168,7 +168,17 @@ ServerEvents.recipes(event => {
     ],
     results: [{ item: 'create:brass_ingot', count: 2 }]
   }).id('modpack:mixing/brass_with_slime_flux')
+
+  // P11-L23 (D-225): Botania's manasteel gear and bows leave the pack; the
+  // list and reasons are in startup_scripts/act3_botania_gear.js.
+  act3BotaniaGear().forEach(output => event.remove({ output: output }))
 })
+
+// The Botania gear removed by D-225, as strings and regular expressions.
+function act3BotaniaGear() {
+  return String(global.act3BotaniaGearRemoved || '').split('\n').filter(s => s.length)
+    .map(s => s.startsWith('^') ? new RegExp(s) : s)
+}
 
 // Island id of a player, or null when they have none (the spawn team).
 function a3IslandId(server, player) {

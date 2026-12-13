@@ -91,12 +91,14 @@ ServerEvents.recipes(event => {
   // ------------------------------------------------------------- Apotheosis
   // Act 4. Gem dust only comes from gems (no mob drops, see
   // config/apotheosis/adventure.cfg), and its two gem tables take Nether items.
+  // The salvaging table takes a Tinkers pick head and small axe head of any
+  // material instead of vanilla iron tools (P11-L23, D-226).
   event.remove({ id: 'apotheosis:salvaging_table' })
   event.shaped('apotheosis:salvaging_table', ['CCC', 'PSA', 'GLG'], {
     C: '#forge:ingots/copper',
-    P: 'minecraft:iron_pickaxe',
+    P: 'tconstruct:pick_head',
     S: 'minecraft:smithing_table',
-    A: 'minecraft:iron_axe',
+    A: 'tconstruct:small_axe_head',
     G: 'apotheosis:gem_dust',
     L: 'minecraft:blaze_rod'
   }).id('modpack:gates/apotheosis/salvaging_table')

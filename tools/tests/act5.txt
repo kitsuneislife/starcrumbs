@@ -86,3 +86,6 @@ act5 review_selftest
 forceload remove 32 32 64 64
 # Burning-theme dungeon chests swap to act 5 tables on first open (act5_dungeon_loot.js).
 act5 dungeon_selftest
+
+# P11-L23 integration review (D-228): bloodshroom from ichor, blazewood casting.
+act5 integration_selftest

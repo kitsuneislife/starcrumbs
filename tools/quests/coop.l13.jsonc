@@ -1,11 +1,11 @@
-// Co-op quests added by P10 lote L13 (row y 37): trains and shops between
+// Co-op quests added by P10 lote L13 (Act III row, y 7 beside L7 since P11-L23, D-229): trains and shops between
 // islands (docs/knowledge/act3-slime-brass.md, "Expansion (P10, L13)").
 {
   "extends": "coop",
   "quests": [
     {
       "key": "l13_neighbour_line",
-      "x": 2, "y": 37, "shape": "circle",
+      "x": 6, "y": 7, "shape": "circle",
       "icon": "create:track_station",
       "deps": ["together", "act3_slime_brass/nether_line"],
       "title": { "en": "The Neighbour Line", "pt": "A Linha do Vizinho" },
@@ -24,7 +24,7 @@
     },
     {
       "key": "l13_open_for_business",
-      "x": 4, "y": 37, "shape": "circle",
+      "x": 8, "y": 7, "shape": "circle",
       "icon": "create:stock_ticker",
       "deps": ["together", "act3_slime_brass/stock_ticker"],
       "title": { "en": "Open for Business", "pt": "Aberto para Negócios" },

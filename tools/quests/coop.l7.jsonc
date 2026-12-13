@@ -1,11 +1,11 @@
-// Co-op quests added by P9 lote L7 (rows y 9.5 to 11): the Act 3 boss gates
-// are built for two (docs/knowledge/hub-bestiary.md).
+// Co-op quests added by P9 lote L7: the Act 3 boss gates are built for two
+// (docs/knowledge/hub-bestiary.md). Act III row, y 7 (P11-L23, D-229: rows follow act order).
 {
   "extends": "coop",
   "quests": [
     {
       "key": "l7_back_to_back",
-      "x": 2, "y": 9.5, "shape": "circle",
+      "x": 2, "y": 7, "shape": "circle",
       "icon": "mowziesmobs:wrought_helmet",
       "deps": ["together", "act3_slime_brass/wrought_gate"],
       "title": { "en": "Back to Back", "pt": "Costas com Costas" },
@@ -24,7 +24,7 @@
     },
     {
       "key": "l7_cold_shoulder",
-      "x": 4, "y": 9.5, "shape": "circle",
+      "x": 4, "y": 7, "shape": "circle",
       "icon": "minecraft:blue_ice",
       "deps": ["together", "act3_slime_brass/frozen_gate"],
       "title": { "en": "Cold Shoulder", "pt": "Ombro Gelado" },

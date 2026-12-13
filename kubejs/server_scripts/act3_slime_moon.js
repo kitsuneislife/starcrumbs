@@ -166,8 +166,7 @@
     let Commands = event.commands
     let Arguments = event.arguments
     event.register(Commands.literal('act3')
-      .requires(source => source.hasPermission(2))
-      .then(Commands.literal('selftest').executes(ctx => {
+      .then(Commands.literal('selftest').requires(source => source.hasPermission(2)).executes(ctx => {
         let server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act3 selftest threw ${err}`] }
@@ -177,14 +176,14 @@
       // P11 L19: lights the obsidian frame at the command's position as the
       // Nether sigil does (use with "execute positioned"), with no player and
       // no island to unseal; the console test of the act gate.
-      .then(Commands.literal('sigil').executes(ctx => {
+      .then(Commands.literal('sigil').requires(source => source.hasPermission(2)).executes(ctx => {
         let source = ctx.source
         let v = source.getPosition()
         let level = source.getLevel()
         let fire = level.getBlock(Math.floor(v.x()), Math.floor(v.y()), Math.floor(v.z()))
         return a3LightFrame(source.getServer(), level, fire) ? 1 : 0
       }))
-      .then(Commands.literal('slime_moon')
+      .then(Commands.literal('slime_moon').requires(source => source.hasPermission(2))
         .then(Commands.literal('start').executes(ctx => {
           slimeMoonTick(ctx.source.getServer(), true)
           return 1

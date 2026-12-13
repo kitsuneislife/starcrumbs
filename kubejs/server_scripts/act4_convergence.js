@@ -125,8 +125,7 @@ ServerEvents.commandRegistry(event => {
   let Commands = event.commands
   let Arguments = event.arguments
   event.register(Commands.literal('act4')
-    .requires(source => source.hasPermission(2))
-    .then(Commands.literal('convergence_claim')
+    .then(Commands.literal('convergence_claim').requires(source => source.hasPermission(2))
       .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
         let server = ctx.source.getServer()
         let player = Arguments.PLAYER.getResult(ctx, 'player')

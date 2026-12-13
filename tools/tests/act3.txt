@@ -185,3 +185,7 @@ kill @e[type=minecraft:stray,x=25,y=201,z=25,distance=..3]
 kill @e[type=minecraft:skeleton,x=25,y=201,z=25,distance=..3]
 fill 23 200 23 27 204 27 minecraft:air
 forceload remove 0 0 48 48
+
+# P11-L23 integration review (kubejs/server_scripts/integration_review.js, D-225):
+# Botania manasteel gear and bows have no recipe; robes and glass pick stay.
+act3 integration_selftest

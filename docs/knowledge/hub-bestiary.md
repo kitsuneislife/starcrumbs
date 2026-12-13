@@ -10,6 +10,8 @@ Quests: `tools/quests/bestiary.jsonc` ("intro" opens the chapter after the act 2
 - y 12.5: tier III (250 kills) for the same mobs, each after its tier II.
 - y 13.75: pages for the new creatures of acts 1 to 3. y 15: pages for act 4 and later.
 - Other lotes own y 8 to 9.5 (L6), 16.5 to 19 (L8), 20.5 to 22 (L9), 23.5 to 25 (L10).
+- y 6 continues with the Nether bosses: Ignis (x 12) and the Netherite Monstrosity (x 14), P11-L23 (D-230), each a second kill after its act 4 quest, so the Dungeons rematches have a page; then the Wither (x 16, D-227), the act 4 source of nether stars, with a warning to summon it in the Nether.
+- y 25.5: the Ender and Chaos Guardians (P11-L22) under the ender golem, moved from y 69 in P11-L23 (D-229).
 
 Tier rewards are raw materials of the same mob (iron, copper, bone meal, string, gunpowder, slime, zinc), and a creeper head at 250 creepers; nothing skips an act.
 
