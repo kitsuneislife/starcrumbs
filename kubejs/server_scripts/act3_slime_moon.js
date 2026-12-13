@@ -117,6 +117,8 @@
       server.players.forEach(p => {
         if (p.getUUID().equals(player.getUUID()) || (island != null && a3IslandId(server, p) == island)) p.stages.add(STAGE)
       })
+      // The stage is taken back when the quest is claimed; award the sticker now.
+      global.littleStar.album.award(player, 'slime_moon')
       server.tell(Text.translate('modpack.act3.slime_moon.fallen', player.getName().getString()).green())
     } catch (err) {
       console.error(`act3_slime_moon: king death failed: ${err}`)
