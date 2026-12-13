@@ -214,3 +214,10 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 
 ## The Archipelago (proposed 2026-12-13, D-242)
 - **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]
+
+## P13 L26
+- **Sky dungeons from Dungeons Arise.** Its heavenly challenger, conqueror and rider (y 150) and the small blimp are built for open sky; copied as our own structures with Act 1 spawners and our loot, they would be the Wilds' rare landmarks. Dropped with the mod for now (D-267). [inferred]
+- **Act-gated salvage.** A wrench or Create deployer recipe that strips a village fixture (lantern, bell, rails) only after the act its metal belongs to, instead of the finite trickle of D-269. [inferred]
+- **Way signs that point home.** A Supplementaries way sign placed on a player island could name the nearest Wilds village, so signposts become the Archipelago's road network. [inferred]
+- **Stickers for L27.** First Wilds village visited, boarding an airship, the Tinker's Workshop, the bazaar, a cartographer's map bought, a full trade level with one villager. [inferred]
+- **Village festival stalls.** On an Almanac festival day the marketstead's stalls could sell that festival's dish. [inferred]
