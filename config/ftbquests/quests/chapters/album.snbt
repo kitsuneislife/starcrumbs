@@ -99,6 +99,8 @@
 		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0B28AEA62617500C" }
 		{ image: "modpack:textures/gui/album/slot_secret.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.after_rain.hint}"] }
 		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "76E327E10BD22BB3" }
+		{ image: "modpack:textures/gui/album/cover.png", x: 7.125d, y: -1.9d, width: 1.6d, height: 2.0d, rotation: 0.0d, order: -3, hover: ["{modpack.album.cover}"] }
+		{ image: "modpack:textures/gui/album/cover_gold.png", x: 7.125d, y: -1.9d, width: 1.6d, height: 2.0d, rotation: 0.0d, order: -2, hover: ["{modpack.album.cover.gold}"], dependency: "29CDDD038229EEAA" }
 	]
 	quests: [
 		{
@@ -532,6 +534,18 @@
 			description: ["{modpack.quest.album.after_rain.desc0}"]
 			invisible: true
 			tasks: [{ id: "4C63846C2844FEEE", type: "gamestage", stage: "album_after_rain" }]
+		}
+		{
+			id: "29CDDD038229EEAA"
+			x: 7.125d
+			y: -1.9d
+			shape: "none"
+			size: 1.0d
+			icon: "modpack:fallen_star"
+			title: "{modpack.quest.album.album_complete.title}"
+			description: ["{modpack.quest.album.album_complete.desc0}"]
+			invisible: true
+			tasks: [{ id: "7BEBFC5DA8D1A3A7", type: "gamestage", stage: "album_complete" }]
 		}
 	]
 	quest_links: [ ]

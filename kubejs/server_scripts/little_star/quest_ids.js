@@ -267,6 +267,7 @@ global.littleStarQuestIds = {
   "act6_end/wireless":"6F0B984D1E9353AC",
   "act6_end/wyvern":"48D6CDB5A8C09F4A",
   "album/after_rain":"76E327E10BD22BB3",
+  "album/album_complete":"29CDDD038229EEAA",
   "album/ascended_1":"291D72821EC886C6",
   "album/ascended_4":"4E3B992726191B96",
   "album/before_frost":"1F108E8F04FC5D9C",
