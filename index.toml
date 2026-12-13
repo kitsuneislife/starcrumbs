@@ -158,11 +158,11 @@ hash = "842543ffe1a60af8eaa16f03710fc63e79391356f8f3108e40c0481657991363"
 
 [[files]]
 file = "config/skyblockbuilder/templates/hub.snbt"
-hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
+hash = "8d000a770f1a55b8d503625fdec2e1cc4e433d0f99002fe5c1160586f79db2f6"
 
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
-hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
+hash = "381eaa52477a473298f0d9469018ae175d9c8b8aa9ad5d1ffb658d2146a732cf"
 
 [[files]]
 file = "config/waystones-common.toml"
