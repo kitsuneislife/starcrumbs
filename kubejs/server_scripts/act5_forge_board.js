@@ -1,5 +1,5 @@
 // The Debris Board (P9-L9, D-089): every win at The Ancient Forge counts for the
-// winner's island, and a floating board above the spawn hub ranks the islands.
+// winner's island, and a board on the hub's west plaque ranks the islands (D-323).
 // The gateway runs `/act5 forge_win <summoner>` on completion
 // (kubejs/data/modpack/gateways/ancient_forge.json); gateways command at
 // permission level 2, like the Last Gate's `/act6 victory`.
@@ -9,10 +9,13 @@
   let BoardSkyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
   let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  let TagParser = Java.loadClass('net.minecraft.nbt.TagParser')
   let BOARD_TAG = 'modpack_forge_board'
   let BOARD_ROWS = 8
-  // Above the hub spawn point, out of the way of players' heads.
-  let BOARD_OFFSET_Y = 4
+  // On the hub's west plaque (global.commonsHub.board, D-323): flat on its face,
+  // half size, no background, seen only from about 20 blocks (view_range).
+  let BOARD_STYLE = '{billboard:"fixed",shadow:1b,line_width:200,background:0,view_range:0.3f,' +
+    'transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[0.5f,0.5f,0.5f]}}'
 
   // Co-op hub, "Forge Party" (coop.l9.jsonc): islanders within 32 blocks
   // of the summoner when the forge falls earn the stage with them.
@@ -85,7 +88,7 @@
     return rows
   }
 
-  // Replaces the floating board above the hub spawn with the current ranking.
+  // Replaces the board on the hub plaque with the current ranking.
   function refreshBoard(server) {
     let rows = ranking(server)
     let text = [{ translate: 'modpack.act5.board.title', color: 'gold', bold: true }]
@@ -93,19 +96,17 @@
     rows.slice(0, BOARD_ROWS).forEach((row, i) => {
       text.push('\n', { text: `${i + 1}. `, color: i == 0 ? 'yellow' : 'white' }, { text: row[0] }, { text: ` · ${row[1]}`, color: 'gold' })
     })
-    let spawn = server.overworld().getSharedSpawnPos()
-    let x = spawn.getX() + 0.5, y = spawn.getY() + BOARD_OFFSET_Y, z = spawn.getZ() + 0.5
+    // Not the world spawn point: it sits off the hub (-8 64 24 measured), which
+    // left the board floating in the open sky.
+    let spot = global.commonsHub.board
     server.runCommandSilent(`execute in minecraft:overworld run kill @e[type=minecraft:text_display,tag=${BOARD_TAG}]`)
     // Built as a tag, not summon SNBT: the text must reach the entity as a
     // plain string tag holding the JSON component.
-    let nbt = new CompoundTag()
+    let nbt = TagParser.parseTag(BOARD_STYLE)
     nbt.putString('text', JSON.stringify(text))
-    nbt.putString('billboard', 'center')
-    nbt.putBoolean('shadow', true)
-    nbt.putInt('line_width', 240)
-    nbt.putInt('background', 1073741824)
     let display = server.overworld().createEntity('minecraft:text_display')
-    display.setPos(x, y, z)
+    display.setPos(spot.x, spot.y, spot.z)
+    display.setYRot(spot.yaw)
     display.mergeNbt(nbt)
     display.addTag(BOARD_TAG)
     display.spawn()
