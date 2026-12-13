@@ -45,11 +45,15 @@
       "description": {
         "en": [
           "Slimy grass spreads to the dirt around it. Give it room, keep it fenced, and the slimes will come.",
-          "Big slimes split when they die, so a melting pit below catches every piece."
+          "Big slimes split when they die, so a melting pit below catches every piece.",
+          "",
+          "&7Slimes spawn on open slimy grass with two blocks of air above; slabs, carpets or full blocks over the grass keep them off.&r"
         ],
         "pt": [
           "A grama gosmenta se espalha para a terra em volta. Dê espaço, cerque, e os slimes vão aparecer.",
-          "Slimes grandes se dividem ao morrer, então um poço de fundição embaixo pega todos os pedaços."
+          "Slimes grandes se dividem ao morrer, então um poço de fundição embaixo pega todos os pedaços.",
+          "",
+          "&7Slimes nascem sobre grama gosmenta livre com dois blocos de ar em cima; lajes, tapetes ou blocos cheios sobre a grama impedem.&r"
         ]
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:slime", "value": 10 } ],
@@ -452,13 +456,13 @@
       "description": {
         "en": [
           "A skeleton that stands in &bpowder snow&r for about 20 seconds freezes into a &bstray&r. In this pack &bstrays melt into zinc&r.",
-          "Powder snow is free in &bwinter&r: a cauldron left out in the snowfall fills with it. Out of season, infuse a water bucket in a mana pool.",
+          "Powder snow is free in &bwinter&r: a cauldron left out in the snowfall fills with it. Winter also brings &biceologers&r, which melt into powder snow. Out of season, infuse a water bucket in a mana pool.",
           "",
           "&7Route the skeletons of your mob farm through a powder snow pit before they fall into the smeltery. Powder snow is never used up.&r"
         ],
         "pt": [
           "Um esqueleto que fica uns 20 segundos em &bneve fofa&r congela e vira um &berrante&r. Neste pack &berrantes derretem em zinco&r.",
-          "A neve fofa é de graça no &binverno&r: um caldeirão deixado na neve se enche dela. Fora de época, infunda um balde de água numa piscina de mana.",
+          "A neve fofa é de graça no &binverno&r: um caldeirão deixado na neve se enche dela. O inverno também traz &biceologers&r, que derretem em neve fofa. Fora de época, infunda um balde de água numa piscina de mana.",
           "",
           "&7Faça os esqueletos da sua fazenda de monstros passarem por um poço de neve fofa antes de cair na fundição. A neve fofa nunca se gasta.&r"
         ]
@@ -677,6 +681,146 @@
       },
       "tasks": [ { "type": "gamestage", "stage": "nether" } ],
       "rewards": [ { "type": "xp_levels", "value": 10 } ]
+    },
+    // P9 L7: the frozen and the wrought gate (kubejs/data/modpack/gateways,
+    // pearls in kubejs/server_scripts/creatures_gates.js).
+    {
+      "key": "wrought_gate",
+      "x": 16, "y": 2.5, "shape": "circle", "optional": true,
+      "icon": "mowziesmobs:wrought_helmet",
+      "deps": ["slimesteel"],
+      "title": { "en": "The Wrought Chamber", "pt": "A Câmara Forjada" },
+      "description": {
+        "en": [
+          "Iron blocks, brass and a slimesteel ingot make a gate pearl that calls the &6Ferrous Wroughtnaut&r, an iron knight that shrugs off every blow from the front.",
+          "Wait for its axe to bite the ground, then strike its back. Two players make it easy: one draws the swing, the other circles behind.",
+          "",
+          "&7It leaves its helm and a pile of iron; the gate adds sixteen brass ingots.&r"
+        ],
+        "pt": [
+          "Blocos de ferro, latão e um lingote de aço-slime fazem uma pérola de portal que chama o &6Cavaleiro de Ferro Forjado&r, um cavaleiro de ferro que ignora todo golpe de frente.",
+          "Espere o machado dele cravar no chão e acerte as costas. Com dois jogadores fica fácil: um atrai o golpe, o outro dá a volta.",
+          "",
+          "&7Ele deixa o elmo e uma pilha de ferro; o portal soma dezesseis lingotes de latão.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:wrought_chamber\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "frozen_gate",
+      "x": 2, "y": 10, "shape": "circle", "optional": true,
+      "icon": "minecraft:blue_ice",
+      "deps": ["freezing_pit"],
+      "title": { "en": "The Frozen Throne", "pt": "O Trono Congelado" },
+      "description": {
+        "en": [
+          "In winter, &biceologers&r come to the islands. Each leaves a &btotem of freezing&r; with blue ice and snow it makes a gate pearl.",
+          "The gate sends strays first (zinc for the smeltery), then the &6Frostmaw&r, a great ice ape. Keep moving when it breathes frost.",
+          "",
+          "&7Its reward is a ready Freezing Pit: two buckets of powder snow.&r"
+        ],
+        "pt": [
+          "No inverno, &biceologers&r chegam às ilhas. Cada um deixa um &btotem de congelamento&r; com gelo azul e neve ele vira uma pérola de portal.",
+          "O portal manda errantes primeiro (zinco para a fundição), depois a &6Geada&r (Frostmaw), um grande macaco de gelo. Continue andando quando ela soprar gelo.",
+          "",
+          "&7A recompensa é um Poço Congelante pronto: dois baldes de neve fofa.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:frozen_throne\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    // P9 L7: Create's package logistics, the brass-era answer to "bring me
+    // that from the other farm". Every part is a stock Create recipe; the
+    // frogport needs a slime ball.
+    {
+      "key": "packager",
+      "x": 10, "y": 12.5,
+      "icon": "create:packager",
+      "deps": ["brass_casing"],
+      "title": { "en": "Boxes, Not Belts", "pt": "Caixas, Não Esteiras" },
+      "description": {
+        "en": [
+          "A &apackager&r boxes what its inventory holds into a &apackage&r with an address on it, and unpacks packages sent to it.",
+          "Cardboard comes from pressed pulp. Put a packager on each farm's chest and stop running belts across the island."
+        ],
+        "pt": [
+          "Um &aempacotador&r encaixota o que o inventário dele guarda num &apacote&r com endereço, e desempacota os pacotes enviados a ele.",
+          "O papelão vem de polpa prensada. Ponha um empacotador no baú de cada fazenda e pare de puxar esteiras pela ilha."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:packager", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "create:cardboard", "count": 16 } ]
+    },
+    {
+      "key": "frogport",
+      "x": 12, "y": 12.5,
+      "icon": "create:package_frogport",
+      "deps": ["packager", "slime_ball"],
+      "title": { "en": "Frog Mail", "pt": "Correio do Sapo" },
+      "description": {
+        "en": [
+          "A &afrogport&r (vault, andesite alloy and a sticky slime ball for the tongue) catches packages off a chain conveyor and throws new ones on.",
+          "Give each frogport an address; packages ride the chains until the frogport with that address snaps them up."
+        ],
+        "pt": [
+          "Um &aporto-sapo&r (cofre, liga de andesito e uma bola de slime grudenta para a língua) pega pacotes de uma esteira de corrente e joga novos nela.",
+          "Dê um endereço a cada porto-sapo; os pacotes andam nas correntes até o porto-sapo com esse endereço abocanhá-los."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:package_frogport", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "create:chain_conveyor", "count": 4 } ]
+    },
+    {
+      "key": "stock_link",
+      "x": 14, "y": 12.5,
+      "icon": "create:stock_link",
+      "deps": ["frogport"],
+      "title": { "en": "Know Your Stock", "pt": "Conheça o Estoque" },
+      "description": {
+        "en": [
+          "A &astock link&r on a packager joins its storage to a wireless network. Every linked chest on the island counts as one."
+        ],
+        "pt": [
+          "Um &aelo de estoque&r num empacotador junta o armazenamento dele a uma rede sem fio. Todo baú ligado na ilha conta como um só."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:stock_link" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "stock_ticker",
+      "x": 16, "y": 12.5,
+      "icon": "create:stock_ticker",
+      "deps": ["stock_link"],
+      "title": { "en": "The Island Store", "pt": "A Loja da Ilha" },
+      "description": {
+        "en": [
+          "A &astock ticker&r shows the whole network and takes orders: pick what you want, and the right packager boxes it and sends it to you."
+        ],
+        "pt": [
+          "Um &aregistrador de estoque&r mostra a rede inteira e aceita pedidos: escolha o que quer, e o empacotador certo encaixota e manda para você."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:stock_ticker" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "factory_gauge",
+      "x": 18, "y": 12.5, "shape": "circle", "optional": true,
+      "icon": "create:factory_gauge",
+      "deps": ["stock_ticker", "deployer"],
+      "title": { "en": "The Factory Floor", "pt": "O Chão de Fábrica" },
+      "description": {
+        "en": [
+          "A &afactory gauge&r (stock link and precision mechanism) keeps a target count of one item and orders the ingredients when stock runs low. Chain a few and the island restocks itself."
+        ],
+        "pt": [
+          "Um &amedidor de fábrica&r (elo de estoque e mecanismo de precisão) mantém uma quantidade alvo de um item e pede os ingredientes quando o estoque baixa. Encadeie alguns e a ilha se reabastece sozinha."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:factory_gauge" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
     }
   ]
 }
