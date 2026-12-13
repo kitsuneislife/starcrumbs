@@ -123,6 +123,8 @@ foreach ($ch in $chapters) {
     }
     if ($q.optional) { $lines += 'optional: true' }
     if ($q.repeatable) { $lines += 'can_repeat: true' }
+    # Seconds between claiming a repeatable quest and starting it again (contracts).
+    if ($q.cooldown) { $lines += "repeat_cooldown: $([int]$q.cooldown)" }
 
     $i = 0
     $tasks = foreach ($t in $q.tasks) {
@@ -143,6 +145,9 @@ foreach ($ch in $chapters) {
         'gamestage' { $parts += "stage: $(ConvertTo-SnbtString $t.stage)" }
         'dimension' { $parts += "dimension: $(ConvertTo-SnbtString $t.dimension)" }
         'structure' { $parts += "structure: $(ConvertTo-SnbtString $t.structure)" }
+        # Fluid (mb) and Forge Energy tasks; a Task Screen takes both from pipes and cables.
+        'fluid' { $parts += "fluid: $(ConvertTo-SnbtString $t.fluid)", "amount: $([long]$t.amount)L" }
+        'forge_energy' { $parts += "value: $([long]$t.value)L" }
         default { throw "$qk uses unsupported task type $($t.type)" }
       }
       $i++
