@@ -50,6 +50,8 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Built: The Fellowship.** The Last Gate refuses to open until every online teammate is crowned and standing near the summoner.
 - **Built: The Last Gate.** A six-wave Gateways trial on the home island, one wave per act, ending on the Harbinger.
 - **Built: The Chronicle.** The first day of each milestone per team rolls as credits and becomes a written book.
-- **Proposed: Island monument.** On victory, place a dragon head on a purpur pillar at the island spawn, with a sign naming the day.
-- **Proposed: New Game+ gate.** A harder repeatable Last Gate (Ignis and the Netherite Monstrosity as extra waves) for teams that want more after the credits.
-- **Proposed: Chronicle sharing.** `/act6 chronicle` prints the team's chronicle in chat, so a team can compare with another island at the hub.
+- **Built (P9 L10): Island monument.** On victory, a purpur pillar with a dragon head and a sign naming the team and day rises where the gate stood. See [hub-endgame.md](hub-endgame.md).
+- **Built (P9 L10): New Game+ gate.** The Ascension: an endless gate that calls back Ignis, the Netherite Monstrosity and the Harbinger, with team tiers and a public board.
+- **Built (P9 L10): Chronicle sharing.** `/act6 chronicle [player]` prints a team's chronicle in chat.
+- **Proposed: Ascension seasons.** Reset the board on a date and keep a "hall of seasons" in the chronicle, so long servers stay competitive.
+- **Proposed: Monument upgrades.** Each Ascension tier adds a block to the monument (end rod crown, beacon at tier IV).
