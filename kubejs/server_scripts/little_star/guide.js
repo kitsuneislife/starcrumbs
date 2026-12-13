@@ -147,19 +147,21 @@
     }
   }
 
-  // At most two lines, in order: the sky, the nudge, the album. A failing
-  // source is skipped, so she always has something to say.
+  // Two lines: the nudge toward the next quest first (what players ask her
+  // for), then tonight's event if the island knows it, else the album count.
+  // A failing source is skipped, so she always has something to say.
   function ask(player) {
     let id = String(player.getUUID())
     let now = Date.now()
     if (lastAsk[id] != null && now - lastAsk[id] < ASK_COOLDOWN_MS) return false
     lastAsk[id] = now
     let lines = []
-    ;[skyLine, nudgeLine, albumLine].forEach(fn => {
-      if (lines.length >= 2) return
-      let line = candidate(fn, player)
-      if (line != null) lines.push(line)
-    })
+    let nudge = candidate(nudgeLine, player)
+    if (nudge != null) lines.push(nudge)
+    let sky = candidate(skyLine, player)
+    let event = sky != null && /\.sky\.\d$/.test(sky.key)
+    let second = event ? sky : candidate(albumLine, player) || sky
+    if (second != null) lines.push(second)
     if (lines.length == 0) lines.push({ key: `${KEY}.nudge.none`, args: [] })
     lines.forEach(l => star().say(player, l.key, l.args))
     return true
@@ -168,9 +170,8 @@
   ItemEvents.rightClicked(event => {
     try {
       if (event.item.id != FALLEN_STAR || String(event.hand) != 'MAIN_HAND') return
-      // In the air only: a click aimed at a block keeps its own meaning.
-      let target = event.target
-      if (target != null && target.block != null) return
+      // Anywhere: a fallen star has no use on a block, and the cooldown
+      // absorbs the block and item events firing for one click.
       ask(event.player)
     } catch (err) {
       console.error(`little_star: guide ask failed: ${err}`)

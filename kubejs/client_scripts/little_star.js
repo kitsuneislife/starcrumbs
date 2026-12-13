@@ -93,7 +93,9 @@
   }
 
   function start(item) {
-    const comp = Text.translate(item.key, item.args)
+    // An argument written "{lang.key}" is itself translated (quest titles).
+    const args = item.args.map(a => /^\{[a-z0-9_.]+\}$/.test(a) ? Text.translate(a.substring(1, a.length - 1)) : a)
+    const comp = Text.translate(item.key, args)
     const text = String(comp.getString())
     // Narrow windows or a large GUI scale: keep the bubble on screen.
     const screenW = Minecraft.getInstance().getWindow().getGuiScaledWidth()

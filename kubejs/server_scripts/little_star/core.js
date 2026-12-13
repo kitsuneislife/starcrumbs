@@ -82,4 +82,6 @@
 
   global.littleStar = global.littleStar || {}
   global.littleStar.say = say
+  // The client translates "{lang.key}" arguments (quest titles, item names).
+  global.littleStar.keyArgs = true
 })()
