@@ -62,4 +62,4 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Sky and HUD polish (P12): Botania's Garden of Glass sky in every overworld with the six acts as planets and a new aurora; a moon per phase that shows its night event (slime moon, star shower, iron tide, convergence ring, comet); a pixel sun; Better Clouds (client); a wooden moon plaque under the Stardew HUD with tonight's moon, its event or "???" and the 8-night calendar; pixel-exact season icons.
 
 ### Changed
-- HUD (P12): a small corner HUD of our own replaces Stardew HUD: weather or tonight's moon as a pixel icon, season and day, weekday and time, emeralds, and a coloured line on event nights ("Something stirs tonight..." until the act unlocks it).
+- HUD (P12): a small HUD of our own replaces Stardew HUD: top left a round sky window tinted by the time of day with the sun, the weather or tonight's moon in it, season and day, weekday and time, and a coloured line on event nights; top right a gold coin with the emeralds carried ("Something stirs tonight..." until the act unlocks it).
