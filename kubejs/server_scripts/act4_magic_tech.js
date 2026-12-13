@@ -98,15 +98,15 @@ ServerEvents.recipes(event => {
 // The selftest reads the live recipe manager, so it proves what the server
 // loaded, not what this file says.
 function l14Selftest(server) {
-  const results = []
-  const check = (name, fn) => {
+  let results = []
+  let check = (name, fn) => {
     let ok = false
     try { ok = !!fn() } catch (err) { console.error(`act4_magic_tech: selftest ${name} threw ${err}`) }
     results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act4 ${name}`)
   }
-  const recipes = server.getRecipeManager()
-  const has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
-  const uses = (id, item) => {
+  let recipes = server.getRecipeManager()
+  let has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
+  let uses = (id, item) => {
     let found = false
     recipes.byKey(new ResourceLocation(id)).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
     return found
@@ -127,11 +127,11 @@ function l14Selftest(server) {
 }
 
 ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
+  let Commands = event.commands
   event.register(Commands.literal('act4')
     .requires(source => source.hasPermission(2))
     .then(Commands.literal('selftest').executes(ctx => {
-      const server = ctx.source.getServer()
+      let server = ctx.source.getServer()
       let lines
       try { lines = l14Selftest(server) } catch (err) { lines = [`TEST FAIL act4 selftest threw ${err}`] }
       lines.forEach(line => server.runCommandSilent(`say ${line}`))

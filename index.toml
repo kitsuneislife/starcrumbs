@@ -422,7 +422,7 @@ hash = "faa7e7a8aa925330c092e37b8a5d70a94f1305408f6ce69be9fdae2dafc10990"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "5a7bb395e4c94c772867637482374f2a8997202bd18201c0a96c94f7e29b7a60"
+hash = "c14cd731c5a2de1f1276b2c700b3b066dbf9d3471a52d54030d4aa5f5ac540d6"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
@@ -430,11 +430,11 @@ hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic_tech.js"
-hash = "637871603506610bd059f8756c0dffccd85bfbf0ed8db73dd300ef6607faed73"
+hash = "677feaa2063e6bb38aaa0a180177173006d0c0ab22e399b9436a0f92c54c603e"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
+hash = "3d8b0fc37737fac8d6ff4cda0df81dab93328ff2a9763dc698bf85ab9c3bf186"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"

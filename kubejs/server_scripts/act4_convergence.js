@@ -20,9 +20,9 @@ const L14_CONV_INTERVAL = 100
 let l14ConvTicks = 0
 
 function l14ConvData(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('act4Convergence')) data.put('act4Convergence', {})
-  const conv = data.getCompound('act4Convergence')
+  let conv = data.getCompound('act4Convergence')
   if (!conv.contains('claims')) conv.put('claims', {})
   return conv
 }
@@ -30,13 +30,13 @@ function l14ConvData(server) {
 // Moon phase is (day % 8); phase 0 is the full moon, phase 4 the new moon.
 // The new moon keeps clear of the Slime Moon (L13), which owns the full moon.
 function l14NewMoonNight(dayTime) {
-  const day = Math.floor(dayTime / 24000)
-  const time = dayTime % 24000
+  let day = Math.floor(dayTime / 24000)
+  let time = dayTime % 24000
   return day % 8 == 4 && time >= 13000 && time < 23000
 }
 
 function l14Island(server, player) {
-  const team = L14_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = L14_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
   return team != null && !team.isSpawn() ? String(team.getId()) : String(player.getUUID())
 }
 
@@ -62,9 +62,9 @@ function l14Stage(player, open) {
 }
 
 function l14ConvTick(server) {
-  const conv = l14ConvData(server)
-  const active = l14NewMoonNight(Number(server.overworld().getDayTime()))
-  const was = conv.getBoolean('active')
+  let conv = l14ConvData(server)
+  let active = l14NewMoonNight(Number(server.overworld().getDayTime()))
+  let was = conv.getBoolean('active')
   if (active && !was) {
     conv.putInt('serial', conv.getInt('serial') + 1)
     l14Announce(server, 'modpack.act4.convergence', 'light_purple')
@@ -74,7 +74,7 @@ function l14ConvTick(server) {
   conv.putBoolean('active', active)
   server.runCommandSilent(`scoreboard players set #active modpack_convergence ${active ? 1 : 0}`)
   server.runCommandSilent(`scoreboard players set #serial modpack_convergence ${conv.getInt('serial')}`)
-  const claims = conv.getCompound('claims')
+  let claims = conv.getCompound('claims')
   server.players.forEach(p => {
     try {
       l14Stage(p, active && claims.getInt(l14Island(server, p)) != conv.getInt('serial'))
@@ -104,13 +104,15 @@ ServerEvents.tick(event => {
 })
 
 // Monsters killed by a player during a convergence drop arcane essence.
+// P11 L20: `let`, not `const`, inside the try (a const there throws
+// "redeclaration" from the second kill on), and `isMonster()`, since
+// EntityType.getCategory() is not reachable from scripts (pitfalls.md).
 EntityEvents.death(event => {
   try {
     if (!event.source.player) return
-    const entity = event.entity
-    const conv = l14ConvData(entity.getServer())
-    if (!conv.getBoolean('active')) return
-    if (String(entity.getType().getCategory().name()) != 'MONSTER') return
+    let entity = event.entity
+    if (!l14ConvData(entity.getServer()).getBoolean('active')) return
+    if (!entity.isMonster()) return
     if (Math.random() < 1 / 3) entity.block.popItem('irons_spellbooks:arcane_essence')
   } catch (err) {
     console.error(`act4_convergence: drop failed: ${err}`)
@@ -120,16 +122,16 @@ EntityEvents.death(event => {
 // The quest reward closes the convergence for the claimer's island before the
 // repeatable quest resets, so the stage task cannot complete twice in one night.
 ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
-  const Arguments = event.arguments
+  let Commands = event.commands
+  let Arguments = event.arguments
   event.register(Commands.literal('act4')
     .requires(source => source.hasPermission(2))
     .then(Commands.literal('convergence_claim')
       .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
-        const server = ctx.source.getServer()
-        const player = Arguments.PLAYER.getResult(ctx, 'player')
-        const conv = l14ConvData(server)
-        const island = l14Island(server, player)
+        let server = ctx.source.getServer()
+        let player = Arguments.PLAYER.getResult(ctx, 'player')
+        let conv = l14ConvData(server)
+        let island = l14Island(server, player)
         conv.getCompound('claims').putInt(island, conv.getInt('serial'))
         server.players.forEach(p => { if (l14Island(server, p) == island) l14Stage(p, false) })
         return 1
