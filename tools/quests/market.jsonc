@@ -197,7 +197,7 @@
       "title": { "en": "Shulker Shell · 24 emeralds", "pt": "Casco de Shulker · 24 esmeraldas" },
       "description": {
         "en": [ "One shell from the End cities, for the press you still have to make." ],
-        "pt": [ "Um casco das cidades do End, para a prensa que ainda falta fazer." ]
+        "pt": [ "Um casco das cidades do Fim, para a prensa que ainda falta fazer." ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:shulker_shell" } ]

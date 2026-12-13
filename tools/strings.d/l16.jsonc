@@ -5,11 +5,11 @@
   // Tooltips: how each item is unlocked (Act 6) and what it is for.
   "modpack.tip.l16.dragon_heart": {
     "en": "Act 6: floats over the portal each time the dragon dies. Used for: awakening draconium, the chaotic injector.",
-    "pt": "Ato 6: flutua sobre o portal a cada vez que o dragão morre. Usado para: despertar o dracônio, o injetor caótico."
+    "pt": "Ato 6: flutua sobre o portal a cada vez que o dragão morre. Usado para: despertar o draconium, o injetor caótico."
   },
   "modpack.tip.l16.awakened": {
     "en": "Act 6: fuse 4 draconium blocks around a dragon heart on wyvern injectors. Used for: Tinkers tools, reactor fuel, the Last Gate key.",
-    "pt": "Ato 6: funda 4 blocos de dracônio em volta de um coração de dragão em injetores wyvern. Usado para: ferramentas Tinkers, combustível do reator, a chave do Último Portal."
+    "pt": "Ato 6: funda 4 blocos de draconium em volta de um coração de dragão em injetores wyvern. Usado para: ferramentas Tinkers, combustível do reator, a chave do Último Portal."
   },
   "modpack.tip.l16.wyvern_core": {
     "en": "Act 6: a shulker shell holds it together. Used for: wyvern injectors, draconic cores, reactor parts.",
@@ -29,7 +29,7 @@
   },
   "modpack.tip.l16.injector": {
     "en": "Act 6: higher fusion tiers. Used for: awakened draconium and the draconic cores.",
-    "pt": "Ato 6: níveis maiores de fusão. Usado para: dracônio desperto e os núcleos dracônicos."
+    "pt": "Ato 6: níveis maiores de fusão. Usado para: draconium desperto e os núcleos dracônicos."
   },
   "modpack.tip.l16.chaotic_injector": {
     "en": "Act 6: takes a dragon heart, not the egg. Used for: the reactor core and stabilizers.",
@@ -45,18 +45,18 @@
   },
   "modpack.tip.l16.molten": {
     "en": "Act 6: melts only over blazing blood. Used for: casting awakened draconium tool parts.",
-    "pt": "Ato 6: só derrete sobre sangue flamejante. Usado para: fundir peças de ferramenta de dracônio desperto."
+    "pt": "Ato 6: só derrete sobre sangue flamejante. Usado para: fundir peças de ferramenta de draconium desperto."
   },
   // The molten fluid (KubeJS names the fluid type, its block and its bucket).
-  "fluid_type.modpack.molten_awakened_draconium": { "en": "Molten Awakened Draconium", "pt": "Dracônio Desperto Derretido" },
-  "block.modpack.molten_awakened_draconium": { "en": "Molten Awakened Draconium", "pt": "Dracônio Desperto Derretido" },
-  "item.modpack.molten_awakened_draconium_bucket": { "en": "Molten Awakened Draconium Bucket", "pt": "Balde de Dracônio Desperto Derretido" },
+  "fluid_type.modpack.molten_awakened_draconium": { "en": "Molten Awakened Draconium", "pt": "Draconium Desperto Derretido" },
+  "block.modpack.molten_awakened_draconium": { "en": "Molten Awakened Draconium", "pt": "Draconium Desperto Derretido" },
+  "item.modpack.molten_awakened_draconium_bucket": { "en": "Molten Awakened Draconium Bucket", "pt": "Balde de Draconium Desperto Derretido" },
   // Tinkers material and modifier.
-  "material.modpack.awakened_draconium": { "en": "Awakened Draconium", "pt": "Dracônio Desperto" },
+  "material.modpack.awakened_draconium": { "en": "Awakened Draconium", "pt": "Draconium Desperto" },
   "material.modpack.awakened_draconium.flavor": { "en": "The dragon's heart, beaten into metal", "pt": "O coração do dragão, batido em metal" },
   "material.modpack.awakened_draconium.encyclopedia": {
     "en": "Fused from draconium around a dragon heart. Tools keep their speed while hitting (Momentum) and stop enderman teleports (Enderference); armor slips projectiles (Enderdodging).",
-    "pt": "Fundido de dracônio em volta de um coração de dragão. Ferramentas ganham velocidade ao golpear (Momentum) e impedem o teleporte dos endermen (Enderference); armaduras escapam de projéteis (Enderdodging)."
+    "pt": "Fundido de draconium em volta de um coração de dragão. Ferramentas ganham velocidade ao golpear (Momentum) e impedem o teleporte dos endermen (Enderference); armaduras escapam de projéteis (Enderdodging)."
   },
   "modifier.modpack.chaotic": { "en": "Chaotic", "pt": "Caótico" },
   "modifier.modpack.chaotic.flavor": { "en": "A shard of chaos in the handle", "pt": "Um estilhaço de caos no cabo" },
@@ -98,7 +98,7 @@
   },
   "modpack.chaos.slain": { "en": "The Chaos Guardian fell to %s.", "pt": "O Guardião do Caos caiu diante de %s." },
   // Chronicle lines (act6_end.js MILESTONES).
-  "modpack.chronicle.awakened": { "en": "Day %1$s · %2$s awakened draconium.", "pt": "Dia %1$s · %2$s despertou o dracônio." },
+  "modpack.chronicle.awakened": { "en": "Day %1$s · %2$s awakened draconium.", "pt": "Dia %1$s · %2$s despertou o draconium." },
   "modpack.chronicle.chaos": { "en": "Day %1$s · %2$s broke the Chaos Guardian.", "pt": "Dia %1$s · %2$s quebrou o Guardião do Caos." },
   "modpack.chronicle.reactor": { "en": "Day %1$s · %2$s held a reactor through the Long Burn.", "pt": "Dia %1$s · %2$s segurou um reator pela Longa Queima." }
 }

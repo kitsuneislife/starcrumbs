@@ -116,7 +116,7 @@
         ],
         "pt": [
           "Cobre, cobalto e &6quartzo derretido&r a 1400 °C. Só o sangue queima tão quente.",
-          "Hepatizon é o metal do portão no fim deste ato: as &6molduras do portal do End&r são forjadas com ele."
+          "Hepatizon é o metal do portão no fim deste ato: as &6molduras do portal do Fim&r são forjadas com ele."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:hepatizon_ingot", "count": 4 } ],
@@ -153,8 +153,8 @@
           "&690 mb cobalt, 250 mb sky slime, 250 mb molten ender and 250 mb molten obsidian&r at 1150 °C. Ender pearls melt into molten ender."
         ],
         "pt": [
-          "Slime cavaleiro pede slime do End, e slime do End vive no End. A forja tem um atalho:",
-          "&690 mb de cobalto, 250 mb de slime celeste, 250 mb de ender derretido e 250 mb de obsidiana derretida&r a 1150 °C. Pérolas do End derretem em ender líquido."
+          "Slime cavaleiro pede slime do Fim, e slime do Fim vive no Fim. A forja tem um atalho:",
+          "&690 mb de cobalto, 250 mb de slime celeste, 250 mb de ender derretido e 250 mb de obsidiana derretida&r a 1150 °C. Pérolas do Ender derretem em ender líquido."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:knightslime_ingot", "count": 2 } ],
@@ -551,7 +551,7 @@
           "&7They will not seat in a frame until the gate quest is done.&r"
         ],
         "pt": [
-          "Um olho do End é uma pérola com pó de blaze. Vocês vão precisar de &6doze&r, um para cada moldura do portal.",
+          "Um olho do Ender é uma pérola com pó de blaze. Vocês vão precisar de &6doze&r, um para cada moldura do portal.",
           "&7Eles não encaixam numa moldura até a missão do portão estar concluída.&r"
         ]
       },
@@ -593,7 +593,7 @@
         ],
         "pt": [
           "Toda forja deste ato arde na sua ilha agora: sangue que se faz sozinho, ligas que escorrem, uma mente da Create e um jardim da Botania.",
-          "Montem juntos o anel de molduras. Quando vocês resgatarem esta missão, &6os olhos encaixam para todos da sua ilha&r e o End se abre: um dragão, ilhas distantes e cidades de shulkers.",
+          "Montem juntos o anel de molduras. Quando vocês resgatarem esta missão, &6os olhos encaixam para todos da sua ilha&r e o Fim se abre: um dragão, ilhas distantes e cidades de shulkers.",
           "",
           "&7O Ato VI espera do outro lado.&r"
         ]
@@ -774,7 +774,7 @@
         ],
         "pt": [
           "Draconium é um &6material do Tinkers&r de nível quatro: cabeças rápidas, braços firmes e placas com resistência.",
-          "Seu traço é &6Enderferência&r: o que ele acerta não consegue se teletransportar, uma boa resposta aos endermen e shulkers do End que vocês estão para abrir.",
+          "Seu traço é &6Enderferência&r: o que ele acerta não consegue se teletransportar, uma boa resposta aos endermen e shulkers do Fim que vocês estão para abrir.",
           "&7Despeje qualquer peça com draconium derretido, ou conserte com lingotes.&r"
         ]
       },
@@ -883,7 +883,7 @@
           "&7Your energy core and altar carry over: everything bigger is built on them.&r"
         ],
         "pt": [
-          "O &6núcleo de serpe&r precisa do que só o End guarda, e o End ainda não é seu. Injetores de serpe, o reator e os metais do caos esperam pelo &6Ato VI&r.",
+          "O &6núcleo de serpe&r precisa do que só o Fim guarda, e o Fim ainda não é seu. Injetores de serpe, o reator e os metais do caos esperam pelo &6Ato VI&r.",
           "&7Seu núcleo de energia e seu altar continuam: tudo maior é construído sobre eles.&r"
         ]
       },

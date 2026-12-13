@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "8edf3c9b43d3fcb4d941915fe274d386b29447b5ece776c4b9ab162c16f08d9e"
+hash = "b45b50d6474f45b8b4f9984f64dcf8c15cc26280e8b9e0f9e9efb75ba6e4e7b7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "61958d0f23f5ee5881af2cab73f6cd8d76394f16205e18666b78d206e373b786"
+hash = "f53efecaff15161d9030966a4cf72caaea80da2683077587bc064dad1b045cdb"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"

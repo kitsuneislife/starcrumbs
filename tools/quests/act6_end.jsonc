@@ -795,9 +795,9 @@
           "The heart is the spark of the Draconic tier: fused with draconium, it &6awakens&r it. Respawn the dragon with four end crystals whenever you need another."
         ],
         "pt": [
-          "Toda vez que o dragão morre, o coração dele flutua sobre o portal de saída, e o corpo deixa um monte de pó de dracônio.",
+          "Toda vez que o dragão morre, o coração dele flutua sobre o portal de saída, e o corpo deixa um monte de pó de draconium.",
           "",
-          "O coração é a faísca do nível Dracônico: fundido com dracônio, ele o &6desperta&r. Renasçam o dragão com quatro cristais do Fim sempre que precisarem de outro."
+          "O coração é a faísca do nível Dracônico: fundido com draconium, ele o &6desperta&r. Renasçam o dragão com quatro cristais do Fim sempre que precisarem de outro."
         ]
       },
       "tasks": [ { "type": "item", "item": "draconicevolution:dragon_heart" } ],
@@ -816,7 +816,7 @@
           "Upgrade your injectors around the fusion core. Every injector needs Forge Energy: run alternators or an energy core into them."
         ],
         "pt": [
-          "Despertar precisa de fusão no nível &5wyvern&r. Um núcleo wyvern leva quatro lingotes de dracônio, quatro núcleos de dracônio e uma concha de shulker onde outros mundos usavam uma estrela do Nether.",
+          "Despertar precisa de fusão no nível &5wyvern&r. Um núcleo wyvern leva quatro lingotes de draconium, quatro núcleos de draconium e uma concha de shulker onde outros mundos usavam uma estrela do Nether.",
           "",
           "Melhorem os injetores em volta do núcleo de fusão. Todo injetor precisa de Forge Energy: liguem alternadores ou um núcleo de energia neles."
         ]
@@ -837,9 +837,9 @@
           "Awakened draconium is a Tinkers material, the reactor's fuel, and one block of the key to the Last Gate."
         ],
         "pt": [
-          "Quatro blocos de dracônio no núcleo; em volta, o coração do dragão, duas conchas de shulker, dois cristais de slime do Ender e dois núcleos de dracônio, em injetores wyvern. 24 milhões de FE depois: quatro blocos de &6dracônio desperto&r.",
+          "Quatro blocos de draconium no núcleo; em volta, o coração do dragão, duas conchas de shulker, dois cristais de slime do Ender e dois núcleos de draconium, em injetores wyvern. 24 milhões de FE depois: quatro blocos de &6draconium desperto&r.",
           "",
-          "O dracônio desperto é um material do Tinkers, o combustível do reator e um bloco da chave do Último Portal."
+          "O draconium desperto é um material do Tinkers, o combustível do reator e um bloco da chave do Último Portal."
         ]
       },
       "tasks": [ { "type": "item", "item": "draconicevolution:awakened_draconium_block" } ],
@@ -856,7 +856,7 @@
           "Awakened draconium melts only over &6blazing blood&r (1,500 °C). Cast it into a tool part and build anything with it: tier 4, faster and tougher than manyullyn, with Momentum and Enderference; as armor it slips projectiles."
         ],
         "pt": [
-          "O dracônio desperto só derrete sobre &6sangue flamejante&r (1.500 °C). Fundam uma peça de ferramenta e montem o que quiserem: nível 4, mais rápido e resistente que o manyullyn, com Momentum e Enderference; como armadura, escapa de projéteis."
+          "O draconium desperto só derrete sobre &6sangue flamejante&r (1.500 °C). Fundam uma peça de ferramenta e montem o que quiserem: nível 4, mais rápido e resistente que o manyullyn, com Momentum e Enderference; como armadura, escapa de projéteis."
         ]
       },
       "tasks": [ { "type": "gamestage", "stage": "draconic_tool" } ],
@@ -968,7 +968,7 @@
           "&cIf the shield falls while it burns, the reactor is lost.&r The island guard contains the blast, but the core and its fuel go with it."
         ],
         "pt": [
-          "Um núcleo, quatro estabilizadores em cruz em volta e um injetor no sexto lado. Abasteçam com dracônio desperto; alimentem o injetor para erguer o escudo, depois tirem muito mais energia dos estabilizadores.",
+          "Um núcleo, quatro estabilizadores em cruz em volta e um injetor no sexto lado. Abasteçam com draconium desperto; alimentem o injetor para erguer o escudo, depois tirem muito mais energia dos estabilizadores.",
           "",
           "&cSe o escudo cair enquanto ele queima, o reator está perdido.&r A guarda da ilha contém a explosão, mas o núcleo e o combustível vão junto."
         ]
@@ -1050,7 +1050,7 @@
           "Craft the &5Last Gate&r pearl. Then turn to the &6Finale&r chapter."
         ],
         "pt": [
-          "Uma peça de cada ato: uma fogueira pela Faísca, um bloco de ouro pela tempestade, aço-slime, cobalto e manyullyn pelo slime, pelo Nether e pela fundição de liga, em volta da Manopla da Guarda, de um núcleo do vazio, de um bloco de dracônio desperto e da cabeça do dragão.",
+          "Uma peça de cada ato: uma fogueira pela Faísca, um bloco de ouro pela tempestade, aço-slime, cobalto e manyullyn pelo slime, pelo Nether e pela fundição de liga, em volta da Manopla da Guarda, de um núcleo do vazio, de um bloco de draconium desperto e da cabeça do dragão.",
           "",
           "Fabriquem a pérola do &5Último Portal&r. Depois sigam para o capítulo &6Final&r."
         ]

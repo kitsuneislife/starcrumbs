@@ -107,7 +107,7 @@
         ],
         "pt": [
           "Coloque um obelisco na sua ilha e dê um nome a ele. Quem tocar nele pode voltar de qualquer outro obelisco na mesma dimensão.",
-          "&7Os obeliscos não atravessam dimensões: os selos do Nether e do End continuam valendo.&r"
+          "&7Os obeliscos não atravessam dimensões: os selos do Nether e do Fim continuam valendo.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "waystones:waystone" } ],
@@ -185,7 +185,7 @@
       "title": { "en": "The Far Shore", "pt": "A Margem Distante" },
       "description": {
         "en": ["Stand with an islander in the End, within 32 blocks of each other. The dragon is a team fight."],
-        "pt": ["Fique com alguém da sua ilha no End, a até 32 blocos um do outro. O dragão é luta de equipe."]
+        "pt": ["Fique com alguém da sua ilha no Fim, a até 32 blocos um do outro. O dragão é luta de equipe."]
       },
       "tasks": [ { "type": "gamestage", "stage": "coop_together_end" } ],
       "rewards": [ { "type": "item", "item": "minecraft:golden_apple", "count": 2 } ]

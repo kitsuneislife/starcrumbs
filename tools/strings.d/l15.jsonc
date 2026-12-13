@@ -27,12 +27,12 @@
 
   // Purpose tooltips (kubejs/client_scripts/act5_draconic.js).
   "modpack.act5.tip.draconium_ore": {
-    "en": "Act V: deep Nether, y 4 to 16. Breaks into draconium dust.",
-    "pt": "Ato V: fundo do Nether, y 4 a 16. Quebra em pó de draconium."
+    "en": "Act 5: deep Nether, y 4 to 16. Breaks into draconium dust.",
+    "pt": "Ato 5: fundo do Nether, y 4 a 16. Quebra em pó de draconium."
   },
   "modpack.act5.tip.draconium_dust": {
-    "en": "Act V: melts only at blood heat (1300 C) into molten draconium.",
-    "pt": "Ato V: derrete só no calor do sangue (1300 C) em draconium derretido."
+    "en": "Act 5: melts only at blood heat (1300 C) into molten draconium.",
+    "pt": "Ato 5: derrete só no calor do sangue (1300 C) em draconium derretido."
   },
   "modpack.act5.tip.draconium_metal": {
     "en": "Used for: the Draconium Tinkers material, manyullyn without debris, fusion parts.",
@@ -40,7 +40,7 @@
   },
   "modpack.act5.tip.draconium_block": {
     "en": "Used for: the End portal frames fusion craft.",
-    "pt": "Usado em: a fusão das molduras do portal do End."
+    "pt": "Usado em: a fusão das molduras do portal do Fim."
   },
   "modpack.act5.tip.draconium_core": {
     "en": "Used for: the crafting core, injectors, the energy pylon and core parts.",
@@ -71,15 +71,15 @@
     "pt": "Põe e tira FE de um núcleo de energia."
   },
   "modpack.act5.tip.act6": {
-    "en": "Act VI: needs materials from the End.",
-    "pt": "Ato VI: precisa de materiais do End."
+    "en": "Act 6: needs materials from the End.",
+    "pt": "Ato 6: precisa de materiais do Fim."
   },
   "modpack.act5.tip.accumulator": {
     "en": "Used for: the catalyst of the Draconic energy core.",
     "pt": "Usado em: o catalisador do núcleo de energia do Draconic."
   },
   "modpack.act5.tip.end_portal_frame": {
-    "en": "Act V: twelve at once from one fusion craft.",
-    "pt": "Ato V: doze de uma vez numa só fusão."
+    "en": "Act 5: twelve at once from one fusion craft.",
+    "pt": "Ato 5: doze de uma vez numa só fusão."
   }
 }
