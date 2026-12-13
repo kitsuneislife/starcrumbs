@@ -501,6 +501,10 @@ file = "kubejs/server_scripts/dungeons_loot.js"
 hash = "986380746be07d51f13561065d245495478b7192bc8a8b939b8825750e485764"
 
 [[files]]
+file = "kubejs/server_scripts/integration_review.js"
+hash = "3b9e6b1634da2e8430788be44fba3d88115811c14bf829463f143bf444ee358b"
+
+[[files]]
 file = "kubejs/server_scripts/island_teams.js"
 hash = "efaa1a574a543a2b7c51b34501e38dd741c7ac3b397bbeb9d720bdb7f1df78a8"
 
