@@ -526,19 +526,19 @@
       "icon": "minecraft:zombie_head",
       "deps": ["lights_out"],
       "title": { "en": "The Iron Tide", "pt": "A Maré de Ferro" },
-      "subtitle": { "en": "Event · every full moon", "pt": "Evento · toda lua cheia" },
+      "subtitle": { "en": "Event · every half moon", "pt": "Evento · todo quarto minguante" },
       "description": {
         "en": [
-          "On full-moon nights the dead walk in &cpacks&r. Claim this quest to call the &6Iron Tide&r to your island: from then on, every full moon raises pairs of zombies on the dark ground around you, from dusk to dawn.",
+          "When the moon wanes to a half, the dead walk in &cpacks&r. Claim this quest to call the &6Iron Tide&r to your island: from then on, every half-moon night (two nights after the full moon) raises pairs of zombies on the dark ground around you, from dusk to dawn.",
           "Every monster your smeltery melts during the tide counts for your island, and the chat tells you the total at dawn. A farm that funnels them into the smeltery turns one night into a stack of iron.",
           "",
-          "&7You get a warning on the morning of a full moon. Light your base, keep the farm dark, and don't sleep through it. The tide brings zombies only: no creepers, no explosions.&r"
+          "&7You get a warning on the morning of a half moon. Light your base, keep the farm dark, and don't sleep through it. The tide brings zombies only: no creepers, no explosions.&r"
         ],
         "pt": [
-          "Nas noites de lua cheia os mortos andam em &cbandos&r. Resgate esta missão para chamar a &6Maré de Ferro&r para a sua ilha: daí em diante, toda lua cheia faz surgirem pares de zumbis no chão escuro à sua volta, do anoitecer ao amanhecer.",
+          "Quando a lua mingua até a metade, os mortos andam em &cbandos&r. Resgate esta missão para chamar a &6Maré de Ferro&r para a sua ilha: daí em diante, toda noite de quarto minguante (duas noites depois da lua cheia) faz surgirem pares de zumbis no chão escuro à sua volta, do anoitecer ao amanhecer.",
           "Cada monstro que a sua fundição derreter durante a maré conta para a sua ilha, e o chat diz o total ao amanhecer. Uma fazenda que leva todos para a fundição transforma uma noite numa pilha de ferro.",
           "",
-          "&7Você recebe um aviso na manhã de lua cheia. Ilumine a base, mantenha a fazenda escura e não durma a noite toda. A maré traz só zumbis: nada de creepers, nada de explosões.&r"
+          "&7Você recebe um aviso na manhã de quarto minguante. Ilumine a base, mantenha a fazenda escura e não durma a noite toda. A maré traz só zumbis: nada de creepers, nada de explosões.&r"
         ]
       },
       "tasks": [ { "type": "checkmark" } ],

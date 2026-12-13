@@ -72,4 +72,15 @@ act2 tide stop
 @wait 120
 execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide ends by day
 execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide still active by day
+# The natural tide follows the third-quarter moon (phase 2, day % 8 == 2):
+# night of day 2 rises, the full-moon night of day 0 (the Slime Moon) does not.
+time set 61000
+@wait 120
+execute if score #tide modpack_l12 matches 1 run say TEST PASS iron tide rises on the third-quarter night
+execute unless score #tide modpack_l12 matches 1 run say TEST FAIL iron tide did not rise on the third-quarter night
+time set 13000
+@wait 120
+execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide leaves the full moon to the slime moon
+execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide rose on the full moon
+time set 1000
 forceload remove 32 32 63 63

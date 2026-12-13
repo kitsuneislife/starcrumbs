@@ -2,8 +2,8 @@
 // kubejs/server_scripts/act2_automation.js and kubejs/client_scripts/act2_automation.js.
 {
   "modpack.act2.tide.warn": {
-    "en": "Full moon tonight. The Iron Tide comes at dusk: light your base, darken your farm, feed the smeltery.",
-    "pt": "Lua cheia hoje. A Maré de Ferro chega ao anoitecer: ilumine a base, escureça a fazenda, alimente a fundição."
+    "en": "Half moon tonight. The Iron Tide comes at dusk: light your base, darken your farm, feed the smeltery.",
+    "pt": "Quarto minguante hoje. A Maré de Ferro chega ao anoitecer: ilumine a base, escureça a fazenda, alimente a fundição."
   },
   "modpack.act2.tide.rise": {
     "en": "The Iron Tide rises. The dead walk in packs tonight, and every one the smeltery melts counts for your island.",

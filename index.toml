@@ -186,11 +186,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "46c22313231996e963e3c345563d711503a88c3c2d5329dc1804b5225d902534"
+hash = "d32ef013bb0a1990d4daf42c13b52c87873aef328e541ba7cf0ca0945c43c0fb"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "8bc4a74354668b7f16749f260ce9a9b55d70e1bb035a3727203c79565018b733"
+hash = "639ad21d93870d9e3f8d215b344be1d8f10428c20357751ef72bbbc485782a60"
 
 [[files]]
 file = "kubejs/client_scripts/act2_automation.js"
@@ -318,7 +318,7 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
-hash = "630411bf758cddb27f783f99a16681dc76c8ce6b2be6855085f2f5b345bcd540"
+hash = "63dcb5bad1860ce19a33c9d97f0f4390f0136712ffbfebeedc09cb07e2e0ae0a"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"

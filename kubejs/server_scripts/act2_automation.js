@@ -9,7 +9,8 @@
 //      iron small blade cast in the smeltery (D-118).
 //   4. A spout pours 10 mb of molten iron onto andesite for andesite alloy,
 //      the same ratio as the casting basin and the mixer (D-119).
-// And the act 2 event, the Iron Tide (D-120): on full-moon nights, players who
+// And the act 2 event, the Iron Tide (D-120): on third-quarter (half) moon
+// nights (moon phase 2; the full moon is act 3's Slime Moon), players who
 // called the tide (Act II quest "The Iron Tide") see zombie packs rise on the
 // dark ground around them, and every monster the smeltery melts during the
 // tide counts for their island. 32 melts in one tide grant act2_tide_rider
@@ -31,6 +32,7 @@ const A2A_RIDER = 32              // melts in one tide for act2_tide_rider
 const A2A_WATCH_RANGE_SQ = 64 * 64
 const A2A_TIDE_STAGE = 'act2_iron_tide'
 const A2A_TAG = 'modpack_tide'
+const A2A_MOON_PHASE = 2         // third quarter (see a2aNatural)
 let a2aTicks = 0
 let a2aLoops = 0
 
@@ -147,10 +149,12 @@ function a2aEligible(server) {
   return out
 }
 
-// Full moon (phase 0) from dusk to dawn, unless forced by /act2 tide.
+// Third-quarter moon (phase 2, day % 8 == 2) from dusk to dawn, unless forced
+// by /act2 tide. Full moon (0) is the Slime Moon (L13), new moon (4) the
+// Arcane Convergence (L14).
 function a2aNatural(level) {
   let tod = Number(level.getDayTime()) % 24000
-  return level.getMoonPhase() == 0 && tod >= 13000 && tod < 23000
+  return level.getMoonPhase() == A2A_MOON_PHASE && tod >= 13000 && tod < 23000
 }
 
 // Spawn up to A2A_PACK zombies on a dark, valid spot near (x, y, z), with the
@@ -222,10 +226,10 @@ function a2aTideTick(server) {
   else if (!active && wasActive) a2aEbb(server, tide)
   server.runCommandSilent(`scoreboard players set #tide modpack_l12 ${active ? 1 : 0}`)
 
-  // Morning warning on a full-moon day.
+  // Morning warning on a third-quarter-moon day.
   let day = Math.floor(Number(level.getDayTime()) / 24000)
   let tod = Number(level.getDayTime()) % 24000
-  if (level.getMoonPhase() == 0 && tod < 12000 && tide.getInt('warnedDay') != day + 1) {
+  if (level.getMoonPhase() == A2A_MOON_PHASE && tod < 12000 && tide.getInt('warnedDay') != day + 1) {
     tide.putInt('warnedDay', day + 1)
     a2aEligible(server).forEach(p => p.tell(Text.translate('modpack.act2.tide.warn').gold()))
   }

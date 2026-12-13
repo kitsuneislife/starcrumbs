@@ -44,6 +44,7 @@ Result: no new mod (D-115). Pack size unchanged.
 - **Andesite alloy** has three routes already: crafting (andesite + nuggets), mixing (andesite + nugget) and the Tinkers casting basin (`tconstruct:compat/create/andesite_alloy_iron`, 10 mb molten iron) [measured]. A spout route with 10 mb keeps the same ratio.
 - **Damage types**: Tinkers melting deals `tconstruct:smeltery_heat` (message id `tconstruct.smeltery_heat`) and `tconstruct:smeltery_magic` [measured in the jar's data].
 - **Spawn rules**: `Monster.checkMonsterSpawnRules` (vanilla) checks difficulty, darkness (sky and block light) and a valid floor; the tide uses it so a pack only rises where a natural zombie could [vanilla code, inferred].
+- **Moon phases** (vanilla `DimensionType.moonPhase`): `(dayTime / 24000) % 8`, 0 full, 2 third quarter, 4 new. P10 shares them out: the Slime Moon (L13, act 3) takes the full moon and the Arcane Convergence (L14, act 4) the new moon, so the Iron Tide moved to the third quarter, two nights after each full moon (coordinator request at merge time, 2026-12-13).
 - **Market overlap**: `tools/quests/market.jsonc` already has repeatable act 2 contracts for 256 iron and 512 andesite alloy, so the Workshop holds one-time milestones only (D-121).
 
 ## Dead ends

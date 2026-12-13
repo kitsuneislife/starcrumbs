@@ -25,7 +25,7 @@ Rules for this notebook: one idea per entry, grouped by act; say which mechanic 
 - **To consider:** a "Gold Rush, year N" title in the claim message; a summer leaderboard of gold per island at the spawn hub.
 
 ## Act 2 automation and the Workshop (built in P10-L12, see [act2-smeltery.md](act2-smeltery.md#expansion-p10-l12))
-- **Built: the Iron Tide.** Full-moon zombie packs for islands that call them; the smeltery's melts count per island. [pulse and counter console-tested; a real farm night unverified] D-120
+- **Built: the Iron Tide.** Half-moon (third-quarter) zombie packs for islands that call them; the smeltery's melts count per island. [pulse and counter console-tested; a real farm night unverified] D-120
 - **Built: Create feeds Tinkers.** Spout-poured reinforcements, an electromagnet Magnetic, drill and saw bits cast in the smeltery. D-116 to D-118
 - **To consider: andesite alloy as a Tinkers material.** A datapack material (cheap, light, "machinist" trait that repairs near a running kinetic block) would give the alloy a Tinkers use [needs a client to check renders].
 - **To consider: Tinkers' Ponder.** Ponder scenes for the smeltery, once a client session can check it and Create ships a Flywheel that matches its bundled one.
