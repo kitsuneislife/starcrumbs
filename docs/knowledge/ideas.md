@@ -128,7 +128,7 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 ## Act 6 "End" (built and proposed)
 - **Built: Crowning a Legend.** Holding an Unbreakable Tinkers tool or wearing a winged Dragonborn/Shulking set triggers a visual lightning strike, a title and a lore line with the day. See [act6-end.md](act6-end.md).
 - **Built: The Fellowship.** The Last Gate refuses to open until every online teammate is crowned and standing near the summoner.
-- **Built: The Last Gate.** A six-wave Gateways trial on the home island, one wave per act, ending on the Harbinger.
+- **Built: The Last Gate.** A seven-wave Gateways trial on the home island, one wave per act, ending on the Harbinger (seven since P11 L22).
 - **Built: The Chronicle.** The first day of each milestone per team rolls as credits and becomes a written book.
 - **Built (P9 L10): Island monument.** On victory, a purpur pillar with a dragon head and a sign naming the team and day rises where the gate stood. See [hub-endgame.md](hub-endgame.md).
 - **Built (P9 L10): New Game+ gate.** The Ascension: an endless gate that calls back Ignis, the Netherite Monstrosity and the Harbinger, with team tiers and a public board.
@@ -143,6 +143,14 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Proposed: Reactor leaderboard.** `/act6 burns` lists teams by Long Burns completed, next to the Ascension board.
 - **Proposed: Chaos expedition beacon.** A craftable compass that points to the nearest unbroken chaos island, so new teams do not fly blind to 10,000.
 - **Proposed: Overcharge night.** A server-wide event where every running reactor's output doubles for ten minutes, and so does the shield drain.
+
+## Act 6 review (P11 L22, see [act6-end.md](act6-end.md#review-p11-l22))
+- **Built: The Forgemaster returns.** The Last Gate's Blaze wave is led by the Act 5 Forgemaster, so every act sends its own monster to the finale.
+- **Built: The Dragon's Library.** Botania infuses dragon's breath, opening Apotheosis end shelves and the strongest enchantments for Tinkers tools.
+- **Built: Gate milestones in the chronicle.** The Ember and the frame of twelve get their own credit lines.
+- **Proposed: Ascension V and beyond.** A stage every ten waves past twenty (`ascended_5` at 30, `ascended_6` at 40) with a trophy block for the monument, so the best teams keep a reason to climb.
+- **Proposed: The Harbinger's echo.** After the victory, the Harbinger's music disc plays from the monument once per in-game year, the day the team won.
+- **Proposed: Guardian rematch pearl.** A Gateways pearl built from a void eye and a gauntlet that calls the Ender Guardian to the island, for teams that missed the Citadel fight in co-op.
 
 ## Co-op (hub chapter, built in P9-L6, see [hub-coop.md](hub-coop.md))
 - **Built: Guest and Host.** Visiting another island and being visited grant stages from Skyblock Builder's visit event. [needs two players to verify] D-059

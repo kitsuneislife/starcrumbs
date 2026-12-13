@@ -92,6 +92,30 @@
 			rewards: [{ id: "0A4BE871B752E88C", type: "item", item: "minecraft:glass_bottle", count: 16 }]
 		}
 		{
+			id: "507C92AA1C3A35A3"
+			x: 8.0d
+			y: 1.0d
+			icon: "apotheosis:endshelf"
+			title: "{modpack.quest.act6_end.endshelf.title}"
+			description: ["{modpack.quest.act6_end.endshelf.desc0}", "{modpack.quest.act6_end.endshelf.desc1}", "{modpack.quest.act6_end.endshelf.desc2}"]
+			dependencies: ["234140F154E731B9"]
+			optional: true
+			tasks: [{ id: "58F2D6D3EEFDEB64", type: "item", item: "apotheosis:endshelf", count: 4L }]
+			rewards: [{ id: "7B8D89C16A1DE3B8", type: "item", item: "minecraft:dragon_breath", count: 4 }]
+		}
+		{
+			id: "63718CC3E06DEE14"
+			x: 10.0d
+			y: 2.5d
+			icon: "apotheosis:draconic_endshelf"
+			title: "{modpack.quest.act6_end.draconic_endshelf.title}"
+			description: ["{modpack.quest.act6_end.draconic_endshelf.desc0}", "{modpack.quest.act6_end.draconic_endshelf.desc1}"]
+			dependencies: ["507C92AA1C3A35A3", "3708EE6673453F5B"]
+			optional: true
+			tasks: [{ id: "4A295A3BF344084A", type: "item", item: "apotheosis:draconic_endshelf", count: 1L }]
+			rewards: [{ id: "6713CCC28C18A0EE", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
 			id: "23B48D5E657A15C3"
 			x: 0.0d
 			y: 3.0d
@@ -280,12 +304,12 @@
 			id: "1841A39B197B12A7"
 			x: 4.0d
 			y: 11.5d
-			icon: "ae2:vibration_chamber"
+			icon: "ae2:energy_acceptor"
 			title: "{modpack.quest.act6_end.power.title}"
 			description: ["{modpack.quest.act6_end.power.desc0}", "{modpack.quest.act6_end.power.desc1}"]
 			dependencies: ["02F69A2C3F5BB186"]
-			tasks: [{ id: "175F534D06520900", type: "item", item: "ae2:vibration_chamber", count: 1L }, { id: "50EAE27ACCB49958", type: "item", item: "ae2:charger", count: 1L }]
-			rewards: [{ id: "59DDE04560B0CB1D", type: "item", item: "minecraft:coal_block", count: 8 }]
+			tasks: [{ id: "175F534D06520900", type: "item", item: "ae2:energy_acceptor", count: 1L }, { id: "50EAE27ACCB49958", type: "item", item: "ae2:charger", count: 1L }]
+			rewards: [{ id: "59DDE04560B0CB1D", type: "item", item: "ae2:energy_cell", count: 1 }]
 		}
 		{
 			id: "44721C251E07584D"

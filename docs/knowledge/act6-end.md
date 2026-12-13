@@ -35,24 +35,25 @@ Using a Last Gate pearl on a block is cancelled, with an action bar message nami
 Offline members do not block the gate, so a team is never locked out by someone who stopped playing; the Fellowship quest still asks for everyone.
 
 ## Mechanic 3: The Last Gate (final boss)
-`kubejs/data/modpack/gateways/last_gate.json`, a large Gateways trial, one wave per act:
+`kubejs/data/modpack/gateways/last_gate.json`, a large Gateways trial, one wave per act, then the boss (seven waves since P11 L22, D-214):
 
-| Wave | Act | Mobs |
-|---|---|---|
-| I | Spark | zombies, skeletons, spiders (doubled health) |
-| II | Smeltery | drowned, witches, zombified piglins |
-| III | Slime | big slimes and sky slimes |
-| IV | Nether | blazes, wither skeletons, magma cubes |
-| V | End | endermapteras, two ender golems (half extra health) |
-| VI | Finale | `cataclysm:the_harbinger`, already awake (`Is_Act`), named "Harbinger of the End", 5 minutes |
+| Wave | Act | Mobs | Reward |
+|---|---|---|---|
+| I | Spark | zombies, skeletons, spiders (doubled health) | 16 torches |
+| II | Smeltery | drowned, witches, zombified piglins | 4 gold ingots |
+| III | Slime | big slimes and sky slimes | 8 slime balls |
+| IV | Nether | wither skeletons, piglin brutes, hoglins (half extra health) | 2 golden apples |
+| V | Blaze | the Forgemaster (gold-geared piglin brute), blazes, magma cubes | 4 blaze rods, 300 XP |
+| VI | End | endermapteras, two ender golems (half extra health) | 8 ender pearls, 2 golden apples |
+| VII | Finale | `cataclysm:the_harbinger`, already awake (`Is_Act`), named "Harbinger of the End", 5 minutes | the victory |
 
 Rules: player damage only, leash 40, mobs removed on failure; failure gives Weakness for 2 minutes. Completion runs `/act6 victory <summoner>`: stage `victor` for the online team, titles, fireworks, the `victory` milestone and a broadcast.
 
 Why the Harbinger: it is a Cataclysm boss bound to a structure (the Ancient Factory) that a void world never generates, so no player meets it before [inferred]; it is a machine-like End/wither boss with heavy ranged attacks, built for a group (config caps per-hit damage at 22 and DPS at 14). The Ender Guardian is already the Act 6 world boss, and Ignis and the Netherite Monstrosity belong to the Nether acts.
 
-The key of six acts (`gateways:gate_recipe`, id `modpack:last_gate`): campfire (Act I), gold block (Act II storms), slimesteel block (Act III), cobalt block (Act IV), manyullyn block (Act V), the Gauntlet of Guard, two void cores and a dragon head. The gauntlet is consumed on purpose: Cataclysm weapons compete with Tinkers.
+The key of six acts (`gateways:gate_recipe`, id `modpack:last_gate`): campfire (Act I), gold block (Act II storms), slimesteel block (Act III), cobalt block (Act IV), manyullyn block (Act V), the Gauntlet of Guard, one void core, an awakened draconium block (D-161) and a dragon head. The gauntlet is consumed on purpose: Cataclysm weapons compete with Tinkers.
 
-Island guard: `kubejs/startup_scripts/act6_island_guard.js` empties the block list of any explosion caused by a Cataclysm entity in the overworld and denies their mob griefing; the Harbinger's `ignore_mobgriefing` is set to false in `config/cataclysm-common.toml` so it asks. Cataclysm mobs never spawn naturally in the overworld (their overworld spawns are off, D-011), so only gate mobs are affected. Damage to players is unchanged.
+Island guard: `kubejs/startup_scripts/act6_island_guard.js` empties the block list of any explosion caused by a Cataclysm entity or a gate mob (persistent key `gateways.owner`, D-218) in the overworld and denies their mob griefing, so gate blazes set no fires; the Harbinger's `ignore_mobgriefing` is set to false in `config/cataclysm-common.toml` so it asks. Cataclysm mobs never spawn naturally in the overworld (their overworld spawns are off, D-011), so only gate mobs are affected. Damage to players is unchanged.
 
 ## Mechanic 4: The Chronicle and the credits
 - The first in-game day (`overworld dayTime / 24000 + 1`) and the first player are kept per FTB team for: arrival (first login), first Tinkers tool, smeltery, andesite alloy, brass, the Nether, the foundry, the End, the dragon, the ME controller, the Ender Guardian, the first crowning and the victory. Advancements drive all but the first and last two.
@@ -112,3 +113,32 @@ The Draconic tier: awakened and chaotic Draconic Evolution, the draconic reactor
 **Tests.** `act6 draconic selftest` (replaced recipes present and defaults gone, Tinkers material, modifier and fluid tag, the guard's reactor list) and, in `tools/tests/act6.txt`, a reactor core forced past hope that must be removed with its neighbour block intact, and the chaos crystal at 10000 80 0 in the shared End.
 
 **Needs an in-game playtest.** Reactor numbers for the Long Burn (5,000 °C may be too easy or too hard to hold at a given output); the fusion line timing with a mechanical arm; the awakened material's look (runtime part textures from the render info); the chaos flight distance for a new team; Momentum and Enderference feel on a tier 4 tool.
+
+## Review (P11, L22)
+A playthrough review of Act 6, the finale and the Ascension, with fixes. Findings table, sources and dead ends: [research note](research/notes/2026-12-13-p11-l22-act6-finale-review.md). Decisions D-214 to D-220. No mod added.
+
+**Fixed.**
+- The Last Gate has a wave for each of the six acts, then the Harbinger (D-214, table in Mechanic 3); the Nether and End waves heal with golden apples.
+- The End shelves of Apotheosis were unreachable: infused breath needs 40 eterna, and island shelves stop at 37.5. Botania now infuses dragon's breath (D-216).
+- The island guard covers every gate mob, so gate blazes set no fires (D-218).
+- The Ascension pays two void cores back every fifth wave (D-217); hub doc updated.
+- The AE2 power quest asks for an energy acceptor built on a Create Addition capacitor (D-220).
+- The chronicle records the Act IV gate (`ember`) and the Act V gate (`portal`) (D-219).
+- Stale texts: one void core in the key, five acts in the finale.
+- The audit now counts matter balls (AE2 condenser) as an Act 6 source; the MEGA 64M and 256M components were "never reachable" before (`tools/audit/progression.d/l22.jsonc`).
+
+**Progression chains added** (D-215, `kubejs/server_scripts/act6_links.js`; inputs from Act 6 or before, audit at 0 skips):
+- Draconium core (Act 5) → ME controller → quest "The Network Wakes".
+- Create Addition capacitor → ME energy acceptor → quest "Spark of the Network".
+- Create precision mechanism (Act 3) → molecular assembler → quest "Ask and It Is Made".
+- Awakened draconium → MEGA 256M cell component → quest "A Million Bytes" (text).
+- Botania dragonstone (Act 5) → reactor focus ring → quest "The Draconic Reactor".
+- Dragon's breath + Botania mana → infused breath → end shelf → draconic end shelf → quests "The Dragon's Library" and "A Shelf with Teeth" (optional, y 1 to 2.5).
+
+**Purpose text** (D-106): `kubejs/client_scripts/act6_purpose.js` with keys `modpack.purpose.act6.*` and `modpack.jei.act6.*` in `tools/strings.d/l22.jsonc`. It covers the void core, the gauntlet, dragon scales, the dragon head, shulker shells, witherite, ignitium, certus, dragon's breath, infused breath and ender slime crystals. JEI pages explain bed bombing, shulker splitting and where void cores come from. A gray line on the Last Gate and Ascension pearls states the Fellowship rule.
+
+**Bestiary.** `tools/quests/bestiary.l22.jsonc` (y 69): the Ender Guardian and the Chaos Guardian.
+
+**Tests.** `act6 selftest` adds: gate milestones in story order, seven Last Gate waves, the guard telling a gate blaze from a wild one, the five links present with their defaults gone, the infused breath recipe.
+
+**Needs an in-game playtest.** The Forgemaster wave's difficulty for a crowned team; that a gate blaze's fireball no longer lights a wooden floor; Botania infusion of dragon's breath (a bottle item in a pool) and its mana cost; the purpose tooltips on the finale pearls.

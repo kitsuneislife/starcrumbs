@@ -14,7 +14,7 @@
 | 10 | Netherite Monstrosity, plus an elytra |
 | 15 | the Harbinger, awake, plus a dragon head |
 | 20 | a silence armor trim template |
-| every 5th | `/act6 ascend <summoner>` (one tier) and 4 shulker shells |
+| every 5th | `/act6 ascend <summoner>` (one tier), 4 shulker shells and 2 void cores (P11 L22, D-217: the key pays itself back) |
 | every 10th | 4 medium chaos fragments (P10 L16) |
 
    Rules as the Last Gate (player damage only, leash 40, mobs removed on failure); failure gives Weakness for 1 minute.

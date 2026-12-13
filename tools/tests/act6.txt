@@ -7,6 +7,10 @@ difficulty normal
 # Pure checks inside kubejs/server_scripts/act6_end.js: legendary tool and armor
 # detection, Apotheosis mythic and socket detection, the Last Gate pearl, the
 # chronicle order, the chronicle book, and that the gate and its recipe loaded.
+# P11 L22 adds: the act gate milestones sit in story order, the Last Gate has
+# seven waves, the island guard tells a gate blaze from a wild one, the five
+# recipe links (act6_links.js) replace their defaults, and infused breath
+# comes from a mana pool.
 act6 selftest
 
 # The Last Gate's final wave: the Harbinger, already awake, tagged by the gate.

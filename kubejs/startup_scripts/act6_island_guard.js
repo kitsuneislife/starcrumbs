@@ -4,15 +4,27 @@
 // (config/cataclysm-common.toml), so any of them there came through a gate:
 // they may hurt the players, never the island. The Harbinger's own
 // "ignore_mobgriefing" is false in that config, so it asks the event below.
+// Any other mob a gate brings (blazes, wither skeletons) is covered the same way.
 // A script error inside a Forge event crashes the server, hence the try/catch.
 const ACT6_EVENT_RESULT = Java.loadClass('net.minecraftforge.eventbus.api.Event$Result')
 const ACT6_OVERWORLD = 'minecraft:overworld'
 
+// P11 L22: every mob a Gateways trial brings in counts too. Gateways marks its
+// wave mobs with the persistent key "gateways.owner" (the gate's UUID); the
+// Last Gate and the Ascension bring blazes, whose fireballs set the island on
+// fire through the same mob griefing rule.
+const ACT6_GATE_OWNER = 'gateways.owner'
+
 function act6IsGateMonster(entity) {
   if (entity == null) return false
   let id = entity.getEncodeId()
-  return id != null && String(id).startsWith('cataclysm:')
+  if (id != null && String(id).startsWith('cataclysm:')) return true
+  let data = entity.getPersistentData()
+  return data != null && data.contains(ACT6_GATE_OWNER)
 }
+
+// Read by the server self-test (kubejs/server_scripts/act6_end.js).
+global.act6IsGateMonster = act6IsGateMonster
 
 // KubeJS exposes the level's dimension id as the `dimension` property.
 function act6InOverworld(level) {
