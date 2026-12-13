@@ -1,0 +1,359 @@
+// Hub chapter (P9-L5): the Island Almanac, seasonal festivals, the kitchen
+// and fishing. Design: docs/knowledge/hub-seasons-kitchen.md. The season and
+// festival stages come from kubejs/server_scripts/seasons_almanac.js, which
+// also hard-codes the festival quest ids: renaming a festival key breaks it.
+// Rewards give seeds, food and xp only, never metals (D-048).
+{
+  "key": "seasons_kitchen",
+  "order": 21,
+  "icon": "sereneseasons:calendar",
+  "title": { "en": "Seasons & Kitchen", "pt": "Estações e Cozinha" },
+  "subtitle": { "en": "The Island Almanac", "pt": "O Almanaque da Ilha" },
+  "quests": [
+    {
+      "key": "almanac",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5,
+      "icon": "sereneseasons:calendar",
+      "deps": ["welcome/seasons"],
+      "title": { "en": "The Island Almanac", "pt": "O Almanaque da Ilha" },
+      "subtitle": { "en": "Four seasons, four festivals", "pt": "Quatro estações, quatro festas" },
+      "description": {
+        "en": [
+          "Each season lasts 24 days. The Almanac announces every new season and opens that season's &6festival&r: cook its dishes and your island celebrates, once per season, every year.",
+          "",
+          "&eCrops&r grow fast in their own seasons and six times slower outside them; hover a seed to see its seasons. Glass above a field (a greenhouse) keeps it in season all year.",
+          "",
+          "&eSeeds&r: breaking grass sometimes drops carrots, potatoes, beetroot, cabbage, tomato, onion or rice, and fishing boxes hold more."
+        ],
+        "pt": [
+          "Cada estação dura 24 dias. O Almanaque anuncia cada estação nova e abre a &6festa&r dela: cozinhe os pratos da festa e sua ilha celebra, uma vez por estação, todo ano.",
+          "",
+          "As &eplantações&r crescem rápido na própria estação e seis vezes mais devagar fora dela; passe o mouse numa semente para ver as estações dela. Vidro acima de uma plantação (uma estufa) a mantém na estação o ano todo.",
+          "",
+          "&eSementes&r: quebrar grama às vezes dá cenoura, batata, beterraba, repolho, tomate, cebola ou arroz, e as caixas da pesca guardam mais."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:potato", "count": 2 },
+        { "type": "item", "item": "minecraft:beetroot_seeds", "count": 4 },
+        { "type": "item", "item": "farmersdelight:onion", "count": 2 }
+      ]
+    },
+
+    {
+      "key": "first_spring",
+      "x": 2, "y": -2, "shape": "circle",
+      "icon": "minecraft:carrot",
+      "deps": ["almanac"],
+      "title": { "en": "Spring", "pt": "Primavera" },
+      "description": {
+        "en": ["Spring crops: carrots, potatoes, onions, sweet berries. Wheat waits for summer, so plant what wakes now."],
+        "pt": ["Plantas de primavera: cenoura, batata, cebola, frutas doces. O trigo espera o verão, então plante o que acorda agora."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "season_spring" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:carrot", "count": 2 },
+        { "type": "item", "item": "farmersdelight:onion", "count": 1 }
+      ]
+    },
+    {
+      "key": "first_summer",
+      "x": 4, "y": -2, "shape": "circle",
+      "icon": "farmersdelight:tomato",
+      "deps": ["first_spring"],
+      "title": { "en": "Summer", "pt": "Verão" },
+      "description": {
+        "en": ["Summer crops: wheat, tomatoes (they climb rope), rice (plant it in shallow water). Summer storms also bring lightning, which the Smeltery act puts to use."],
+        "pt": ["Plantas de verão: trigo, tomate (sobe em corda), arroz (plante em água rasa). As tempestades de verão também trazem raios, que o ato da Fundição aproveita."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "season_summer" } ],
+      "rewards": [
+        { "type": "item", "item": "farmersdelight:tomato_seeds", "count": 2 },
+        { "type": "item", "item": "farmersdelight:rice", "count": 2 }
+      ]
+    },
+    {
+      "key": "first_autumn",
+      "x": 6, "y": -2, "shape": "circle",
+      "icon": "minecraft:pumpkin",
+      "deps": ["first_summer"],
+      "title": { "en": "Autumn", "pt": "Outono" },
+      "description": {
+        "en": ["Autumn crops: wheat, pumpkins, beetroot, carrots, cabbages, onions. Harvest more than you eat: winter is next."],
+        "pt": ["Plantas de outono: trigo, abóbora, beterraba, cenoura, repolho, cebola. Colha mais do que come: o inverno vem a seguir."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "season_autumn" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:pumpkin_seeds", "count": 2 },
+        { "type": "item", "item": "farmersdelight:cabbage_seeds", "count": 2 }
+      ]
+    },
+    {
+      "key": "before_frost",
+      "x": 8, "y": -2, "shape": "circle",
+      "icon": "farmersdelight:carrot_crate",
+      "deps": ["first_autumn"],
+      "title": { "en": "Before the Frost", "pt": "Antes da Geada" },
+      "description": {
+        "en": [
+          "The Almanac warns you when late autumn begins: eight days to winter.",
+          "Pack a larder of crates. Nine crops make one crate, and a crate breaks back into nine."
+        ],
+        "pt": [
+          "O Almanaque avisa quando começa o fim do outono: oito dias até o inverno.",
+          "Monte uma despensa de caixotes. Nove colheitas fazem um caixote, e o caixote volta a ser nove."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "farmersdelight:carrot_crate" },
+        { "type": "item", "item": "farmersdelight:potato_crate" },
+        { "type": "item", "item": "farmersdelight:beetroot_crate" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "farmersdelight:cabbage_seeds", "count": 4 },
+        { "type": "xp_levels", "value": 2 }
+      ]
+    },
+    {
+      "key": "first_winter",
+      "x": 10, "y": -2, "shape": "circle",
+      "icon": "minecraft:snowball",
+      "deps": ["before_frost"],
+      "title": { "en": "Winter", "pt": "Inverno" },
+      "description": {
+        "en": [
+          "Only cabbages grow in the open now. Under glass (any glass block up to 16 blocks above the crop) every field stays in season.",
+          "Snow piles up and water freezes: keep your pond under a roof or next to a light."
+        ],
+        "pt": [
+          "Agora só o repolho cresce a céu aberto. Sob vidro (qualquer bloco de vidro até 16 blocos acima da planta) toda plantação fica na estação.",
+          "A neve acumula e a água congela: deixe o lago sob um teto ou perto de uma luz."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "season_winter" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:bone_meal", "count": 8 },
+        { "type": "xp_levels", "value": 2 }
+      ]
+    },
+
+    {
+      "key": "festival_spring",
+      "x": 2, "y": -4, "shape": "rsquare", "repeatable": true,
+      "icon": "farmersdelight:egg_sandwich",
+      "deps": ["first_spring"],
+      "title": { "en": "Spring Picnic", "pt": "Piquenique da Primavera" },
+      "subtitle": { "en": "Once every spring", "pt": "Uma vez a cada primavera" },
+      "description": {
+        "en": ["Fried eggs come from a campfire. Bring the picnic and a traveller comes to see what smells so good."],
+        "pt": ["Ovo frito sai da fogueira. Traga o piquenique e um viajante vem ver o que cheira tão bem."]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "festival_spring" },
+        { "type": "item", "item": "farmersdelight:egg_sandwich", "count": 2, "consume": true },
+        { "type": "item", "item": "minecraft:baked_potato", "count": 4, "consume": true }
+      ],
+      "rewards": [
+        { "type": "command", "command": "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", "elevate": true },
+        { "type": "item", "item": "minecraft:bone_meal", "count": 8 },
+        { "type": "xp_levels", "value": 3 }
+      ]
+    },
+    {
+      "key": "festival_summer",
+      "x": 4, "y": -4, "shape": "rsquare", "repeatable": true,
+      "icon": "farmersdelight:barbecue_stick",
+      "deps": ["first_summer"],
+      "title": { "en": "Summer Barbecue", "pt": "Churrasco de Verão" },
+      "subtitle": { "en": "Once every summer", "pt": "Uma vez a cada verão" },
+      "description": {
+        "en": ["Tomato, onion, any cooked meat or fish and a stick make a barbecue stick. Keep a few onions from spring."],
+        "pt": ["Tomate, cebola, qualquer carne ou peixe cozido e um graveto fazem um espetinho. Guarde algumas cebolas da primavera."]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "festival_summer" },
+        { "type": "item", "item": "farmersdelight:barbecue_stick", "count": 4, "consume": true }
+      ],
+      "rewards": [
+        { "type": "command", "command": "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", "elevate": true },
+        { "type": "item", "item": "minecraft:bone_meal", "count": 8 },
+        { "type": "xp_levels", "value": 3 }
+      ]
+    },
+    {
+      "key": "festival_autumn",
+      "x": 6, "y": -4, "shape": "rsquare", "repeatable": true,
+      "icon": "farmersdelight:apple_pie",
+      "deps": ["first_autumn"],
+      "title": { "en": "Harvest Supper", "pt": "Ceia da Colheita" },
+      "subtitle": { "en": "Once every autumn", "pt": "Uma vez a cada outono" },
+      "description": {
+        "en": ["A pie crust is wheat and milk. Bake an apple pie and two pumpkin pies for the table."],
+        "pt": ["A massa de torta é trigo e leite. Asse uma torta de maçã e duas tortas de abóbora para a mesa."]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "festival_autumn" },
+        { "type": "item", "item": "farmersdelight:apple_pie", "count": 1, "consume": true },
+        { "type": "item", "item": "minecraft:pumpkin_pie", "count": 2, "consume": true }
+      ],
+      "rewards": [
+        { "type": "command", "command": "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", "elevate": true },
+        { "type": "item", "item": "minecraft:bone_meal", "count": 8 },
+        { "type": "xp_levels", "value": 3 }
+      ]
+    },
+    {
+      "key": "festival_winter",
+      "x": 10, "y": -4, "shape": "rsquare", "repeatable": true,
+      "icon": "farmersdelight:roast_chicken_block",
+      "deps": ["first_winter"],
+      "title": { "en": "Winter Feast", "pt": "Banquete de Inverno" },
+      "subtitle": { "en": "Once every winter", "pt": "Uma vez a cada inverno" },
+      "description": {
+        "en": ["A roast chicken needs carrots, potatoes, onion, egg and bread: the larder you packed in autumn. Place it and share it, one bowl at a time."],
+        "pt": ["Um frango assado pede cenoura, batata, cebola, ovo e pão: a despensa que você montou no outono. Coloque no chão e divida, uma tigela por vez."]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "festival_winter" },
+        { "type": "item", "item": "farmersdelight:roast_chicken_block", "count": 1, "consume": true }
+      ],
+      "rewards": [
+        { "type": "command", "command": "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", "elevate": true },
+        { "type": "item", "item": "minecraft:bone_meal", "count": 8 },
+        { "type": "xp_levels", "value": 3 }
+      ]
+    },
+
+    {
+      "key": "cutting_board",
+      "x": 2, "y": 2, "shape": "circle",
+      "icon": "farmersdelight:cutting_board",
+      "deps": ["almanac"],
+      "title": { "en": "The Cutting Board", "pt": "A Tábua de Corte" },
+      "description": {
+        "en": [
+          "Place an ingredient on the board and use a knife on it: slices, cuts and leaves.",
+          "Your first knife is a wooden or stone &efillet knife&r. A knife on grass or wheat also gathers &estraw&r for rope and canvas."
+        ],
+        "pt": [
+          "Coloque um ingrediente na tábua e use uma faca nele: fatias, cortes e folhas.",
+          "Sua primeira faca é uma &efaca de filé&r de madeira ou de pedra. Faca na grama ou no trigo também junta &epalha&r para corda e lona."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "farmersdelight:cutting_board" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:egg", "count": 4 } ]
+    },
+    {
+      "key": "dagger",
+      "x": 4, "y": 2, "shape": "circle",
+      "icon": "tconstruct:dagger",
+      "deps": ["cutting_board", "act1_spark/first_tool"],
+      "title": { "en": "The Chef's Dagger", "pt": "A Adaga do Chef" },
+      "description": {
+        "en": [
+          "There are no metal kitchen knives here: a &6Tinkers' dagger&r is the knife. It works on the cutting board, in the slicer and for straw, and it takes modifiers like any tool.",
+          "Fillet knives stay for one job a dagger cannot do: filleting fish."
+        ],
+        "pt": [
+          "Aqui não existem facas de cozinha de metal: a &6adaga do Tinkers&r é a faca. Ela serve na tábua de corte, na fatiadora e para palha, e aceita modificadores como qualquer ferramenta.",
+          "A faca de filé fica para o único serviço que a adaga não faz: filetar peixe."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:dagger" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "cooking_pot",
+      "x": 6, "y": 2, "shape": "circle",
+      "icon": "farmersdelight:cooking_pot",
+      "deps": ["dagger", "act2_smeltery/iron"],
+      "title": { "en": "A Pot on the Fire", "pt": "Uma Panela no Fogo" },
+      "description": {
+        "en": [
+          "Iron from the smeltery buys a cooking pot. Set it over a campfire or a stove: soups, stews and rice dishes feed for longer and give lasting effects.",
+          "Every new food you eat for the first time counts toward extra hearts."
+        ],
+        "pt": [
+          "O ferro da fundição compra uma panela. Coloque-a sobre uma fogueira ou um fogão: sopas, ensopados e pratos de arroz sustentam por mais tempo e dão efeitos duradouros.",
+          "Cada comida nova que você come pela primeira vez conta para corações extras."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "farmersdelight:cooking_pot" } ],
+      "rewards": [
+        { "type": "item", "item": "farmersdelight:rice", "count": 4 },
+        { "type": "item", "item": "farmersdelight:tomato_seeds", "count": 2 }
+      ]
+    },
+    {
+      "key": "slicer",
+      "x": 8, "y": 2, "shape": "circle",
+      "icon": "sliceanddice:slicer",
+      "deps": ["cooking_pot", "act2_smeltery/gears"],
+      "title": { "en": "The Kitchen Machine", "pt": "A Máquina da Cozinha" },
+      "description": {
+        "en": [
+          "The &bSlicer&r is a cutting board run by Create: give it a dagger and it cuts what passes under it.",
+          "Later, a heated mixer cooks cooking-pot recipes, and a sprinkler waters the fields."
+        ],
+        "pt": [
+          "A &bFatiadora&r é uma tábua de corte movida pelo Create: dê uma adaga a ela e ela corta o que passa embaixo.",
+          "Mais tarde, um misturador aquecido cozinha as receitas da panela, e um aspersor rega as plantações."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "sliceanddice:slicer" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "variety",
+      "x": 2, "y": 4, "shape": "circle", "optional": true,
+      "icon": "minecraft:cake",
+      "deps": ["almanac"],
+      "title": { "en": "Spice of Life", "pt": "O Tempero da Vida" },
+      "description": {
+        "en": [
+          "Every different food you eat for the first time is a step toward an extra heart: up to five more, at 10, 20, 35, 50 and 70 foods.",
+          "Nothing is lost by eating the same bread twice; it just does not count."
+        ],
+        "pt": [
+          "Cada comida diferente que você come pela primeira vez é um passo para um coração extra: até cinco a mais, com 10, 20, 35, 50 e 70 comidas.",
+          "Comer o mesmo pão duas vezes não tira nada; só não conta."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:cake", "count": 1 } ]
+    },
+    {
+      "key": "worm_farm",
+      "x": 4, "y": 4, "shape": "circle", "optional": true,
+      "icon": "aquaculture:worm_farm",
+      "deps": ["almanac", "act1_spark/fishing"],
+      "title": { "en": "Bait", "pt": "Isca" },
+      "description": {
+        "en": [
+          "Feed a worm farm with compostable scraps and it grows worms. Worms are bait for the iron and better fishing rods (sneak and use the rod to open its slots): fish bite sooner.",
+          "The fishing boxes you pull up hold seeds, saplings and small treasures."
+        ],
+        "pt": [
+          "Alimente uma fazenda de minhocas com restos compostáveis e ela cria minhocas. Minhoca é isca para as varas de ferro em diante (agache e use a vara para abrir os espaços): o peixe morde mais cedo.",
+          "As caixas que você pesca guardam sementes, mudas e pequenos tesouros."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "aquaculture:worm_farm" } ],
+      "rewards": [ { "type": "item", "item": "aquaculture:worm", "count": 8 } ]
+    },
+    {
+      "key": "fillets",
+      "x": 6, "y": 4, "shape": "circle", "optional": true,
+      "icon": "aquaculture:fish_fillet_raw",
+      "deps": ["worm_farm"],
+      "title": { "en": "Catch of the Day", "pt": "Pesca do Dia" },
+      "description": {
+        "en": ["Craft a big fish with a fillet knife to cut it into fillets. Cooked fillets make a quick meal."],
+        "pt": ["Junte um peixe grande e uma faca de filé na mesa de trabalho para cortar filés. Filé cozido é uma refeição rápida."]
+      },
+      "tasks": [ { "type": "item", "item": "aquaculture:fish_fillet_raw", "count": 8 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    }
+  ]
+}

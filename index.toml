@@ -9,6 +9,10 @@ file = "config/apotheosis/apotheosis.cfg"
 hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
 
 [[files]]
+file = "config/aquaculture-common.toml"
+hash = "d118905e3da367e705510cd56deb8fe6b282e68c946e2b764c6788581705a7f3"
+
+[[files]]
 file = "config/artifacts/common.json5"
 hash = "9c693a64785db62ec782a0170cedc0f59ab6ffbc7b6b74884228614d0447fc33"
 
@@ -26,7 +30,7 @@ hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "ec3aeb833f6cc85bb56af922b86d18a333533285f61da216ee8678e1ae302b1e"
+hash = "76b67c172e01e1053df1b9413c3b18793e6222da2da44603d6777cb067f6a0e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -69,6 +73,10 @@ file = "config/ftbquests/quests/chapters/market.snbt"
 hash = "e4981e7406e5661bd01f0b5b87b9c7ce1439f3ce020adc2cf208368889185f0a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
+hash = "7537eda13949abcc009340a4a621449b7c94c422f957e3d4692c2dfe3c24e691"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 
@@ -79,6 +87,10 @@ hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 [[files]]
 file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
+
+[[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "e67138d1168068fa5a5ab66f90f9583b87dea826b7e6c0bb77730fe76b275c06"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -117,6 +129,10 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "config/stardewhud.json"
+hash = "06aacd9a33068777a214dbd1f0c530cea180d762eea2a6d49e5d293d80982a2e"
+
+[[files]]
 file = "defaultconfigs/dimdungeons-server.toml"
 hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
 
@@ -125,16 +141,36 @@ file = "defaultconfigs/irons_spellbooks-server.toml"
 hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
+file = "defaultconfigs/solcarrot-server.toml"
+hash = "917b32077adff56a8798a34dafd2cd01590edbeee034b9d93430d04de93d6118"
+
+[[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "99cb12265e9b8edbf1d476afb2a18bcca254409ab89206940bd32234741fa672"
+hash = "9972020dbd0e22e16cf9aec474bea9fbbfa093441774aee679c8432764fe9058"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "0f29499cc4606ac688890b74962020d7a5f6eda7f6b2c5936951b9832a333b53"
+hash = "1e243b755e2a1185a327e02cc4c14ccd149d05f2377623a120e41746ebe1ddcb"
+
+[[files]]
+file = "kubejs/client_scripts/seasons_jei.js"
+hash = "aae8918b66ff9900552c2a583ee709a9604aa035d387e5ae1d4f7e9887d6311a"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
+
+[[files]]
+file = "kubejs/data/aquaculture/loot_tables/box/box.json"
+hash = "4921fd8edbda029c4ccaea5a09e5e3a1f3250d7e9c4a84b42d545e1b038a574c"
+
+[[files]]
+file = "kubejs/data/aquaculture/loot_tables/box/lockbox.json"
+hash = "729eb52afa54fd918d0ec0e53ed03304d289e66501c7538965a3b296214370f1"
+
+[[files]]
+file = "kubejs/data/aquaculture/loot_tables/box/treasure_chest.json"
+hash = "d2b54ace125dfbd4258df0a7d691b4dad65feaa858455ab8514cd72cb0075364"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_tables/artifact.json"
@@ -175,6 +211,10 @@ hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 [[files]]
 file = "kubejs/data/megacells/loot_tables/blocks/mega_emc_interface.json"
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/blocks/grass.json"
+hash = "57740a64dc00d5fa874b1df5ef8c2d3cde944b5f0f39cfe969f7f08f143d25f3"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
@@ -245,6 +285,14 @@ file = "kubejs/server_scripts/mod_entry_gates.js"
 hash = "b07a145092b207a0762c700c951443306b39352a529f9e397c2268502f5a512e"
 
 [[files]]
+file = "kubejs/server_scripts/seasons_almanac.js"
+hash = "ab14b373239f28d626b58842b7bf481c860fdf3da9193b8eb3a17f3bf19e03c8"
+
+[[files]]
+file = "kubejs/server_scripts/seasons_kitchen.js"
+hash = "2a50d2d8c42ff6980a7e6c3dd3fa68fd8686b344ccf10bf78c3cdd062ca8d102"
+
+[[files]]
 file = "kubejs/startup_scripts/act3_items.js"
 hash = "6b3285479ec9115621a5a3a9fb532563c19340075aacb650d7b342f1856f10a1"
 
@@ -295,6 +343,11 @@ metafile = true
 [[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "36c1d9057db42df7c2573c8673bef9a2d6ac0c43599ee0f8209573bbd3dd3bcf"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "50ef20cead6c51577f6698e6d2e63cdb11fb460d08a56517bdd99520a756a28a"
 metafile = true
 
 [[files]]
@@ -413,6 +466,11 @@ hash = "5736f5e97d55b11b47aba1ef93c9c15bfcd107223aa9026a181212d26485c80a"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
 metafile = true
@@ -485,6 +543,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "4ddbcb4b40cfb767f4b57e031c9e7c2aabd99b3ee172e9639f79367428f1fd0c"
 metafile = true
 
 [[files]]
@@ -598,8 +661,18 @@ hash = "24a6f971c37b4d8c0649bdc76758e0a65ee7306961697adc031d0519e0283dcd"
 metafile = true
 
 [[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "f49c7302f7a044aae67740fac3a7558ca2f26b3a89a69a3940d516a40e3b75b7"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "0be4976227df8e261fd362889bf8e85b93e224d1b1c3cd2a11b73a9de3b64083"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-carrot-edition.pw.toml"
+hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
 metafile = true
 
 [[files]]

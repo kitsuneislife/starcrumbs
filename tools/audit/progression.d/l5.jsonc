@@ -1,0 +1,50 @@
+// Lote L5 (Act 1 cozy, Seasons & Kitchen hub): sources, stations and
+// expectations for Farmer's Delight, Slice & Dice and Aquaculture 2.
+// Design: docs/knowledge/hub-seasons-kitchen.md (D-046 to D-049).
+{
+  "sources": {
+    "1": [
+      // Grass seed roll (kubejs/data/minecraft/loot_tables/blocks/grass.json),
+      // fishing boxes and Seasons & Kitchen quest rewards (D-049).
+      "minecraft:carrot", "minecraft:potato", "minecraft:beetroot_seeds", "minecraft:pumpkin_seeds",
+      "minecraft:sweet_berries", "farmersdelight:cabbage_seeds", "farmersdelight:tomato_seeds",
+      "farmersdelight:onion", "farmersdelight:rice",
+      // What those crops grow into.
+      "minecraft:beetroot", "minecraft:pumpkin", "farmersdelight:cabbage", "farmersdelight:tomato",
+      "farmersdelight:rice_panicle",
+      // A knife (fillet knife or Tinkers dagger) on grass or wheat gives straw.
+      "farmersdelight:straw",
+      // Aquaculture freshwater fish and junk on plains islands.
+      "aquaculture:smallmouth_bass", "aquaculture:bluegill", "aquaculture:brown_trout", "aquaculture:carp",
+      "aquaculture:catfish", "aquaculture:gar", "aquaculture:minnow", "aquaculture:muskellunge",
+      "aquaculture:perch", "aquaculture:driftwood", "aquaculture:fish_bones", "aquaculture:tin_can",
+      "aquaculture:goldfish", "aquaculture:message_in_a_bottle", "aquaculture:algae",
+      "aquaculture:box", "aquaculture:lockbox", "aquaculture:treasure_chest",
+      // The fillet recipe is a special crafting recipe (fish + fillet knife),
+      // and the worm farm grows worms from scraps.
+      "aquaculture:fish_fillet_raw", "aquaculture:worm",
+      // Box loot (kubejs/data/aquaculture/loot_tables/box, D-048).
+      "minecraft:birch_sapling", "minecraft:spruce_sapling", "minecraft:flint", "minecraft:experience_bottle",
+      "minecraft:lead", "minecraft:music_disc_cat", "minecraft:music_disc_mellohi",
+      "minecraft:music_disc_far", "minecraft:music_disc_strad"
+    ],
+    "2": [
+      // A knife kill on a pig (pigs arrive in act 2) drops ham.
+      "farmersdelight:ham"
+    ]
+  },
+  "stations": {
+    "farmersdelight:cutting": "farmersdelight:cutting_board",
+    "farmersdelight:cooking": "farmersdelight:cooking_pot",
+    "sliceanddice:cutting": "sliceanddice:slicer"
+  },
+  "expect": {
+    // Act 1: the cutting board and every festival dish.
+    "farmersdelight:cutting_board": 1, "farmersdelight:egg_sandwich": 1, "farmersdelight:barbecue_stick": 1,
+    "farmersdelight:apple_pie": 1, "minecraft:pumpkin_pie": 1, "farmersdelight:roast_chicken_block": 1,
+    "farmersdelight:carrot_crate": 1, "farmersdelight:potato_crate": 1, "farmersdelight:beetroot_crate": 1,
+    // Act 2: anything that needs iron or Create.
+    "farmersdelight:cooking_pot": 2, "farmersdelight:stove": 2, "farmersdelight:skillet": 2,
+    "sliceanddice:slicer": 2, "sliceanddice:sprinkler": 2, "aquaculture:iron_fishing_rod": 2
+  }
+}

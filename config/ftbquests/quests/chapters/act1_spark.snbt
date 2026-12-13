@@ -277,7 +277,7 @@
 			description: ["{modpack.quest.act1_spark.fishing.desc0}"]
 			dependencies: ["05319087B2F2E91E"]
 			optional: true
-			tasks: [{ id: "3A6CC6B46C9B5E57", type: "item", item: "minecraft:cod", count: 5L }]
+			tasks: [{ id: "3A6CC6B46C9B5E57", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fishes)" } }, count: 5L }]
 			rewards: [{ id: "596CF13669BFB41B", type: "item", item: "minecraft:name_tag", count: 1 }]
 		}
 		{
