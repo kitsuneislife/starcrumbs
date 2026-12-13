@@ -204,7 +204,7 @@ function a2aRise(server, tide) {
   tide.putInt('serial', tide.getInt('serial') + 1)
   tide.put('melts', {})
   tide.putBoolean('active', true)
-  a2aEligible(server).forEach(p => p.tell(Text.translate('modpack.act2.tide.rise').darkRed()))
+  a2aEligible(server).forEach(p => global.littleStar.say(p, 'modpack.act2.tide.rise'))
 }
 
 function a2aEbb(server, tide) {
@@ -213,7 +213,7 @@ function a2aEbb(server, tide) {
   a2aEligible(server).forEach(p => {
     let island = a2aIsland(server, p)
     let count = island != null ? melts.getInt(island) : 0
-    p.tell(Text.translate('modpack.act2.tide.ebb', String(count)).gold())
+    global.littleStar.say(p, 'modpack.act2.tide.ebb', [String(count)], { mood: 'sleepy' })
   })
 }
 
@@ -232,7 +232,7 @@ function a2aTideTick(server) {
   let tod = Number(level.getDayTime()) % 24000
   if (level.getMoonPhase() == A2A_MOON_PHASE && tod < 12000 && tide.getInt('warnedDay') != day + 1) {
     tide.putInt('warnedDay', day + 1)
-    a2aEligible(server).forEach(p => p.tell(Text.translate('modpack.act2.tide.warn').gold()))
+    a2aEligible(server).forEach(p => global.littleStar.say(p, 'modpack.act2.tide.warn'))
   }
 
   if (!active || ++a2aLoops % A2A_PULSE_EVERY != 0) return
@@ -297,11 +297,11 @@ EntityEvents.death(event => {
     let watchers = near.filter(p => a2aIsland(server, p) == island)
     server.players.forEach(p => {
       if (a2aIsland(server, p) != island) return
-      if (a2aStage(p, 'act2_tide_rider')) p.tell(Text.translate('modpack.act2.tide.rider', String(A2A_RIDER)).gold())
+      if (a2aStage(p, 'act2_tide_rider')) global.littleStar.say(p, 'modpack.act2.tide.rider', [String(A2A_RIDER)])
     })
     if (watchers.length >= 2) {
       watchers.forEach(p => {
-        if (a2aStage(p, 'coop_tide_watch')) p.tell(Text.translate('modpack.act2.tide.watch').gold())
+        if (a2aStage(p, 'coop_tide_watch')) global.littleStar.say(p, 'modpack.act2.tide.watch')
       })
     }
   } catch (err) {

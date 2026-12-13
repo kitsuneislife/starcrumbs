@@ -128,7 +128,7 @@ function a2lSeasonTick(server) {
       else if (subName == 'LATE_AUTUMN') note = 'modpack.act2.frost_warning'
       else if (subName == 'EARLY_WINTER') note = 'modpack.act2.winter'
     }
-    if (note != null) server.players.forEach(p => p.tell(Text.translate(note).gold()))
+    if (note != null) server.players.forEach(p => global.littleStar.say(p, note))
   }
   server.runCommandSilent(`scoreboard players set #subseason modpack_l6 ${sub.ordinal()}`)
   server.runCommandSilent(`scoreboard players set #summers modpack_l6 ${serial}`)
