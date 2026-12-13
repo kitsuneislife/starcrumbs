@@ -211,3 +211,6 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Our splash texts.** The yellow title-screen splashes become pack jokes in English and Portuguese ("Now with 100% fewer sieves!"), a resource-pack `texts/splashes.txt` [inferred].
 - **Dawn and dusk sounds.** A soft chime when the sun rises and a far-off owl as night falls, quieter than a note block, from the server at fixed ticks [inferred].
 - **Weather in the window.** Rainbow over the window after rain ends (Botania draws the sky rainbow already); fog tint on misty mornings [inferred].
+
+## The Archipelago (proposed 2026-12-13, D-242)
+- **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]

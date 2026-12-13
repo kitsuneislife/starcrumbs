@@ -4,6 +4,7 @@
 
 ## Open
 - **D-003 Distribution.** Private (friends, git + packwiz URL) or public (Modrinth/CurseForge). Decides how strict we are about mod licenses.
+- **D-242 (2026-12-13) The Archipelago.** Close player islands (about 256 apart) around the hub, wild floating islands past about 1000 blocks with Integrated Villages, IDAS and later Dungeons Arise, every wild table paying "sideways, never ahead". Proposal and phases in [world-archipelago.md](world-archipelago.md). Decide: go or no-go, island distance, and whether villagers may pay emeralds.
 - **D-241 Littlestar: voice, album and companion.** A synthesized chime voice, a 36-sticker island album with cosmetic rewards, and a companion who greets, guides and closes the story (see [little-star.md](little-star.md) sections 4, 7 and 8). Decided by kitsuneislife: the names Littlestar and Estrelinha, and the booster-pack cover. Taken from the study, open to his veto: the Legends page stays, the voice stays synthesized, the star lamp is a block. The client test is still to run.
 
 ## Decided
