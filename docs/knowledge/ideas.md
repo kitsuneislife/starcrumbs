@@ -214,3 +214,11 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 
 ## The Archipelago (proposed 2026-12-13, D-242)
 - **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]
+
+## P13 L24 (terrain, see [world-terrain.md](world-terrain.md))
+- **Rainbow over the falls.** A faint rainbow particle arc where a sky spring's waterfall catches the sun, client side (L28) [inferred].
+- **Sky whales over the void.** A rare, harmless creature drifting through Open Sky between the Commons and the Wilds, so the empty disc feels alive; Open Sky has no spawns today [inferred].
+- **Island names.** A title card with a generated name ("Maple Reach", "Bayou Drift") the first time a player lands on a wild island, from its biome and size [inferred].
+- **Season-tinted islands.** Serene Seasons already tints foliage; autumn on the maple and magnolia islands could be the screenshot moment of the pack [inferred].
+- **Underside gardens.** Glow lichen, hanging roots and spore blossoms on island undersides, as a feature on `#modpack:wilds`, so looking up from a bridge is pretty too [inferred].
+- **Wind lanes.** Elytra or glider boosts along steady winds between big islands, marked by drifting particles [unverified: needs a mod or KubeJS physics].
