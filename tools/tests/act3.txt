@@ -88,6 +88,52 @@ setblock 34 201 40 minecraft:chest{Items:[{Slot:0b,id:"modpack:nether_sigil",Cou
 execute if block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST PASS the Nether sigil item exists
 execute unless block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST FAIL the Nether sigil item is missing
 setblock 34 201 40 minecraft:air
+# Creatures (P9 L7, docs/knowledge/hub-bestiary.md). Natural spawns need a
+# player nearby, so the spawn rules run through a KubeJS self-test.
+creatures selftest
+fill 39 200 5 46 200 20 minecraft:stone
+# Iceologers join the world only in winter (kubejs/server_scripts/creatures_spawns.js).
+season set mid_summer
+summon friendsandfoes:iceologer 42 201 7 {PersistenceRequired:1b,Tags:["a3ice"]}
+execute if entity @e[tag=a3ice] run say TEST FAIL an iceologer joined the world in summer
+execute unless entity @e[tag=a3ice] run say TEST PASS no iceologer joins outside winter
+season set mid_winter
+summon friendsandfoes:iceologer 42 201 7 {PersistenceRequired:1b,Tags:["a3ice"]}
+execute if entity @e[type=friendsandfoes:iceologer,tag=a3ice] run say TEST PASS an iceologer joins in winter
+execute unless entity @e[type=friendsandfoes:iceologer,tag=a3ice] run say TEST FAIL no iceologer joined in winter
+season set mid_summer
+@wait 5
+execute if entity @e[type=friendsandfoes:iceologer,tag=a3ice] run say TEST PASS a winter iceologer stays after the thaw
+execute unless entity @e[type=friendsandfoes:iceologer,tag=a3ice] run say TEST FAIL a winter iceologer vanished after the thaw
+kill @e[tag=a3ice]
+season set early_spring
+# A dropped endersoul hand becomes four ender pearls (creatures_gates.js).
+summon minecraft:item 44 201 7 {Item:{id:"mutantmonsters:endersoul_hand",Count:1b},Tags:["a3hand"]}
+execute if entity @e[type=minecraft:item,tag=a3hand,nbt={Item:{id:"minecraft:ender_pearl",Count:4b}}] run say TEST PASS a dropped endersoul hand becomes ender pearls
+execute unless entity @e[type=minecraft:item,tag=a3hand,nbt={Item:{id:"minecraft:ender_pearl",Count:4b}}] run say TEST FAIL the endersoul hand stays in the world
+kill @e[type=minecraft:item,tag=a3hand]
+# Gate bosses spawn awake: the gateway files set these tags (kubejs/data/modpack/gateways).
+summon mowziesmobs:ferrous_wroughtnaut 41 201 16 {active:1b,alwaysActive:1b,NoAI:1b,Tags:["a3boss"]}
+summon mowziesmobs:frostmaw 45 201 16 {active:1b,alwaysActive:1b,NoAI:1b,Tags:["a3boss"]}
+execute if entity @e[type=mowziesmobs:ferrous_wroughtnaut,tag=a3boss,nbt={active:1b}] run say TEST PASS the wroughtnaut takes the active tag
+execute unless entity @e[type=mowziesmobs:ferrous_wroughtnaut,tag=a3boss,nbt={active:1b}] run say TEST FAIL the wroughtnaut ignores the active tag
+execute if entity @e[type=mowziesmobs:frostmaw,tag=a3boss,nbt={active:1b}] run say TEST PASS the frostmaw takes the active tag
+execute unless entity @e[type=mowziesmobs:frostmaw,tag=a3boss,nbt={active:1b}] run say TEST FAIL the frostmaw ignores the active tag
+tp @e[tag=a3boss] 0 -200 0
+kill @e[tag=a3boss]
+# Boss loot (kubejs/data/mowziesmobs/loot_tables): the helm stays as a trophy,
+# the axe and the ice crystal never drop.
+loot spawn 42 201 12 loot mowziesmobs:entities/ferrous_wroughtnaut
+execute if entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"mowziesmobs:wrought_axe"}}] run say TEST FAIL the wroughtnaut drops its axe
+execute unless entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"mowziesmobs:wrought_axe"}}] if entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"mowziesmobs:wrought_helmet"}}] if entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"minecraft:iron_block"}}] run say TEST PASS the wroughtnaut drops its helm and iron, no axe
+execute unless entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"mowziesmobs:wrought_helmet"}}] run say TEST FAIL the wroughtnaut helm is missing
+kill @e[type=minecraft:item,x=42,y=201,z=12,distance=..3]
+loot spawn 42 201 12 loot mowziesmobs:entities/frostmaw
+execute if entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"mowziesmobs:ice_crystal"}}] run say TEST FAIL the frostmaw drops its ice crystal
+execute unless entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"mowziesmobs:ice_crystal"}}] if entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"minecraft:blue_ice"}}] run say TEST PASS the frostmaw drops blue ice, no crystal
+execute unless entity @e[type=minecraft:item,x=42,y=201,z=12,distance=..3,nbt={Item:{id:"minecraft:blue_ice"}}] run say TEST FAIL the frostmaw blue ice is missing
+kill @e[type=minecraft:item,x=42,y=201,z=12,distance=..3]
+fill 39 200 5 46 200 20 minecraft:air
 # The Freezing Pit, checked after the skeleton spent the steps above in the snow.
 # Vanilla: 140 ticks to freeze, then 300 to convert; wait the rest of it here.
 @wait 460

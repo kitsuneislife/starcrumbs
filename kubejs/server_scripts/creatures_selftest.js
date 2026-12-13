@@ -1,0 +1,56 @@
+// `/creatures selftest`: checks the creature rules that a headless server
+// cannot reach through play (natural spawns need a player nearby). Run by
+// tools/tests/act3.txt; every line ends in TEST PASS or TEST FAIL.
+;(() => {
+  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+
+  function selftest(server) {
+    const results = []
+    const check = (name, fn) => {
+      let ok = false
+      try { ok = !!fn() } catch (err) { name = `${name} (${err})` }
+      results.push(`TEST ${ok ? 'PASS' : 'FAIL'} creatures ${name}`)
+    }
+    const recipe = id => server.getRecipeManager().byKey(new ResourceLocation(id)).isPresent()
+
+    check('a mutant does not spawn naturally in the overworld', () =>
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'NATURAL'))
+    check('a mutant does not come with an overworld patrol', () =>
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_creeper', 'minecraft:overworld', 'PATROL'))
+    check('a mutant spawns naturally in the Nether', () =>
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_skeleton', 'minecraft:the_nether', 'NATURAL'))
+    check('Chemical X and eggs still make mutants in the overworld', () =>
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'CONVERSION') &&
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'SPAWN_EGG'))
+    check('vanilla mobs keep their spawns', () =>
+      creaturesWorldSpawnAllowed('minecraft:zombie', 'minecraft:overworld', 'NATURAL'))
+
+    CREATURES_MELTING.forEach(m =>
+      check(`${m.id} melting recipe is loaded`, () => recipe(`modpack:entity_melting/creatures/${m.id}`)))
+    check('wrought chamber pearl recipe is loaded', () => recipe('modpack:act3/gate_wrought_chamber'))
+    check('frozen throne pearl recipe is loaded', () => recipe('modpack:act3/gate_frozen_throne'))
+    check('mutant skeleton armor recipes are gone', () =>
+      ['arms', 'boots', 'chestplate', 'leggings', 'rib_cage'].every(p => !recipe(`mutantmonsters:mutant_skeleton_${p}`)))
+    try {
+      let creaturesGateways = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')
+      ;['wrought_chamber', 'frozen_throne'].forEach(g =>
+        check(`${g} gateway is loaded`, () => creaturesGateways.INSTANCE.getValue(new ResourceLocation('modpack', g)) != null))
+    } catch (err) {
+      check(`gateway lookup (${err})`, () => false)
+    }
+    return results
+  }
+
+  ServerEvents.commandRegistry(event => {
+    const Commands = event.commands
+    event.register(Commands.literal('creatures')
+      .requires(source => source.hasPermission(2))
+      .then(Commands.literal('selftest').executes(ctx => {
+        const server = ctx.source.getServer()
+        let lines
+        try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL creatures selftest threw ${err}`] }
+        lines.forEach(line => server.runCommandSilent(`say ${line}`))
+        return 1
+      })))
+  })
+})()
