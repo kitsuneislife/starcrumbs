@@ -3,5 +3,8 @@
 {
   // Ignitium is an Act 4 drop (Ignis); its purpose line moved from the Act 6
   // script to the Act 4 one (D-224), text unchanged.
-  "modpack.purpose.act4.ignitium_use": { "en": "Used for: the Wakening Ember, the Ascension pearl", "pt": "Serve para: a Brasa do Despertar, a pérola da Ascensão" }
+  "modpack.purpose.act4.ignitium_use": { "en": "Used for: the Wakening Ember, the Ascension pearl", "pt": "Serve para: a Brasa do Despertar, a pérola da Ascensão" },
+  // Bloodshroom and blazewood (D-228): ichor steeps earth slime into its blood kind.
+  "modpack.purpose.act5.locked_bloodshroom": { "en": "Act 5: fill an earth slime sapling or seeds with ichor in a spout", "pt": "Ato 5: encha uma muda ou sementes de slime terrestre com ícor numa bica" },
+  "modpack.purpose.act5.blazewood": { "en": "Used for: a Tinkers wood material for tool parts", "pt": "Serve para: um material de madeira do Tinkers para peças de ferramenta" }
 }

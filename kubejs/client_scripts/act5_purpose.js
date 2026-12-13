@@ -28,7 +28,10 @@
     'draconicevolution:nether_draconium_ore': 'locked_draconium_ore',
     'draconicevolution:draconium_dust': 'locked_draconium_dust',
     'minecraft:end_portal_frame': 'locked_end_portal_frame',
-    'minecraft:ender_eye': 'locked_ender_eye'
+    'minecraft:ender_eye': 'locked_ender_eye',
+    // P11-L23 (D-228), tools/strings.d/l23.jsonc
+    'tconstruct:blood_slime_sapling': 'locked_bloodshroom',
+    'tconstruct:blood_slime_grass_seeds': 'locked_bloodshroom'
   }
   // Item -> key of its "Used for: ..." line.
   const USED_FOR = {
@@ -38,6 +41,7 @@
     'tconstruct:knightslime_ingot': 'knightslime',
     'tconstruct:cinderslime_ingot': 'cinderslime',
     'tconstruct:necrotic_bone': 'necrotic_bone',
+    'tconstruct:blazewood': 'blazewood', // P11-L23 (D-228)
     'tconstruct:blazing_bone': 'blazing_bone',
     'createaddition:straw': 'straw',
     'createaddition:large_connector': 'large_connector',

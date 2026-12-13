@@ -8,11 +8,22 @@
       // recipe looked unreachable.
       "entity:minecraft:wither", "minecraft:nether_star"
     ],
+    "5": [
+      // The bloodshroom tree grows from the sapling that ichor steeps out of an
+      // earth slime sapling (modpack:act5/bloodshroom_from_ichor, D-228).
+      "tconstruct:bloodshroom_log"
+    ],
     "6": [
       // Iron's Spells drops dragonskin from the Ender Dragon (a loot modifier,
       // no recipe); it opens the dragonskin spell book and the Tinkers dragon
       // scale material of Construct's Casting.
       "irons_spellbooks:dragonskin"
     ]
+  },
+  // D-228: blazewood (blazing blood cast on bloodshroom planks) is an Act V
+  // wood; before, nothing grew bloodshroom and it could not be made.
+  "expect": {
+    "tconstruct:blood_slime_sapling": 5, "tconstruct:blood_slime_grass_seeds": 5,
+    "tconstruct:blazewood": 5, "material:tconstruct:blazewood": 5
   }
 }

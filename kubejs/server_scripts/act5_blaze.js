@@ -76,6 +76,21 @@ ServerEvents.recipes(event => {
     results: [{ fluid: 'tconstruct:ichor', amount: 250 }]
   }).id('modpack:act5/ichor_from_blood')
 
+  // P11-L23 (D-228): bloodshroom without Nether islands, so blazewood (a
+  // Tinkers wood cast from bloodshroom planks and blazing blood) can be made.
+  // Ichor steeps earth slime seeds and saplings into their blood variants,
+  // as sky slime seeds come from mana in Act III (D-016).
+  event.custom({
+    type: 'create:filling',
+    ingredients: [{ item: 'tconstruct:earth_slime_grass_seeds' }, { fluidTag: 'tconstruct:ichor', amount: 250 }],
+    results: [{ item: 'tconstruct:blood_slime_grass_seeds' }]
+  }).id('modpack:act5/blood_seeds_from_ichor')
+  event.custom({
+    type: 'create:filling',
+    ingredients: [{ item: 'tconstruct:earth_slime_sapling' }, { fluidTag: 'tconstruct:ichor', amount: 250 }],
+    results: [{ item: 'tconstruct:blood_slime_sapling' }]
+  }).id('modpack:act5/bloodshroom_from_ichor')
+
   // Knightslime before the End: sky slime and molten ender stand in for ender
   // slime (an Act VI resource), at a hotter forge than the stock alloy.
   event.custom({
