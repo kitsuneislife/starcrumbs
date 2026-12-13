@@ -66,7 +66,7 @@ hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/album.snbt"
-hash = "780f5f8c2db35d7a359cf1e8f4a8b0c57cbff84f3a90183005e1ad359df29455"
+hash = "1b9b3aaaff2ab10ae05d8fba367be3320314bf2b18771f3a277216990b828da4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -238,11 +238,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "bd030b2ed2ef7e9aa3ef0058e9e53c6f4f48cb3c1aa5e4bed01c80c8fdc4998e"
+hash = "5ec8aa75d3a502697d4b0916726f44d2bb6fec2074d9f503e209e65aa53a9da9"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "e2da5c8fc6150591c7711ac33b78ce4567c24bc393755e26b710fc9def4715ae"
+hash = "3a88c8ca796e91a30c17582acd62ec60d0dd8ef855740f4512f82ea56cd21152"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -938,11 +938,11 @@ hash = "4890227b275e305a6356b7092cd71ee074f4ddb36df100adfb72527ac875a201"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
-hash = "6b41bfe87bc8c103979c60031eef4da547029d9b1f368ed44466727076135ba2"
+hash = "8ac357ae47ef6b2c102e570bed99250c71109332face26f21a17392fe6127f31"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
-hash = "e2b126b76327daaa0d008a5606fd9a077288a79e53b20a1df1f0da5c46dfdace"
+hash = "55ef376996760d001bfa0bc5efdc7593906d6adfb59d0f57b0ee1b6923bf0067"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"
@@ -962,7 +962,7 @@ hash = "d1f23ffda13b643eaa1623205d2da28037dae04d5808b4570e710417117fb5c1"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "9616d63165d724a266d94b457b948fb3abcb70568f53aae8ea2d01538a43e277"
+hash = "09eb0544ac0b9ff4e733a9b66fefaaa50a115ad08e409b862633bae8df358510"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
