@@ -62,7 +62,7 @@ hash = "6030d0281212508e9dcba5c6248e1ef6d866567cf74e79a4b062de778a334f0e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "991875d6d8c9608a3137e8204de2ef305e5d065f305964e310d62ce6141357fa"
+hash = "047d9d5c2c3f29421864c25da6c5ea12db2fc849bc20fb4f9465bdcf6f94d1c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
@@ -166,11 +166,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7646923884ef2dc9f84687ccc93417b205aebe7eaa1a4ce95cebcdd76d20ceb8"
+hash = "e066ba318ceab097599762df3cc83724da7cd23351e0fc3682d033c7d764021d"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "71fd2ffa5498b34aa52cf6ed1d236da95482df3ea4b26050f3832029aafd4c71"
+hash = "e86b8e7516960bd4a54b894abc20824d7ad93f4f58885786c1bcc6af696b4a40"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -302,11 +302,11 @@ hash = "b422209c012c1d2ab6f5d5aa68e25f652559afb7e01ecc7b24cbbd534431a611"
 
 [[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "069c918d95caae5f457f7f3e58c1697ef50d52a9aa175d5388b9c0de57bfd539"
+hash = "067116646b4e0d64fdb1a0d63f76cdc530d598b1000f858dae908c796f7a6a02"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"
-hash = "fc2a3ee01aeba6632a7e3891fe0852e268ba9dfc4bdda5ceac1674242cfc8791"
+hash = "864ec0095dd718efe50b6066f90678257d48b79b3602129531a553faa4c25f8a"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"

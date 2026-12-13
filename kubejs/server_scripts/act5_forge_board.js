@@ -14,6 +14,34 @@
   // Above the hub spawn point, out of the way of players' heads.
   const BOARD_OFFSET_Y = 4
 
+  // Co-op hub, "Forge Party" (coop.l9.jsonc): islanders within 32 blocks
+  // of the summoner when the forge falls earn the stage with them.
+  const PARTY_STAGE = 'coop_forge_party'
+  const PARTY_RANGE_SQ = 32 * 32
+  function forgeParty(server, summoner, islandId) {
+    const sky = BoardSkyblock.get(server.overworld())
+    const party = []
+    server.players.forEach(p => {
+      if (p.getUUID().equals(summoner.getUUID()) || String(p.level.dimension) != String(summoner.level.dimension)) return
+      const team = sky.getTeamFromPlayer(p.getUUID())
+      if (team == null || String(team.getId()) != islandId) return
+      if (p.blockPosition().distSqr(summoner.blockPosition()) > PARTY_RANGE_SQ) return
+      party.push(p)
+    })
+    if (party.length == 0) return 0
+    party.push(summoner)
+    party.forEach(p => {
+      if (p.stages.has(PARTY_STAGE)) return
+      p.stages.add(PARTY_STAGE)
+      try {
+        Java.loadClass('dev.ftb.mods.ftbquests.quest.task.StageTask').checkStages(p)
+      } catch (err) {
+        console.warn(`act5: stage task check skipped: ${err}`)
+      }
+    })
+    return party.length
+  }
+
   function boardData(server) {
     const data = server.persistentData
     if (!data.contains('act5ForgeBoard')) data.put('act5ForgeBoard', new CompoundTag())
@@ -154,6 +182,7 @@
         const island = BoardSkyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
         server.tell(Text.translate('modpack.act5.board.win', player.getName().getString(), islandName(island), String(wins)).gold())
         refreshBoard(server)
+        forgeParty(server, player, String(island.getId()))
         return wins
       })))
       .then(Commands.literal('selftest').executes(ctx => {

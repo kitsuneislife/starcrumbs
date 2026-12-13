@@ -135,6 +135,17 @@
 			tasks: [{ id: "506B64618DBAAF0D", type: "gamestage", stage: "coop_together_end" }]
 			rewards: [{ id: "0C9FE6C1F3D62371", type: "item", item: "minecraft:golden_apple", count: 2 }]
 		}
+		{
+			id: "10447DFB4B3D1BB9"
+			x: 0.0d
+			y: 15.5d
+			icon: "minecraft:ancient_debris"
+			title: "{modpack.quest.coop.l9_forge_party.title}"
+			description: ["{modpack.quest.coop.l9_forge_party.desc0}"]
+			dependencies: ["226CFD803F92ABAB", "15B7C3DD4A773B21"]
+			tasks: [{ id: "3EB9D82BB79F10D6", type: "gamestage", stage: "coop_forge_party" }]
+			rewards: [{ id: "3A1E9D5ABD560FC5", type: "item", item: "minecraft:ancient_debris", count: 2 }, { id: "32A17C609A0344E9", type: "xp_levels", xp_levels: 5 }]
+		}
 	]
 	quest_links: [ ]
 }

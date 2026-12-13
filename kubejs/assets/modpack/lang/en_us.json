@@ -687,6 +687,8 @@
   "modpack.quest.coop.dungeon_pair.desc0": "Explore a pocket dungeon with an islander, within 32 blocks of each other. Someone has to hold the torch.",
   "modpack.quest.coop.end_pair.title": "The Far Shore",
   "modpack.quest.coop.end_pair.desc0": "Stand with an islander in the End, within 32 blocks of each other. The dragon is a team fight.",
+  "modpack.quest.coop.l9_forge_party.title": "Forge Party",
+  "modpack.quest.coop.l9_forge_party.desc0": "Bring down the Ancient Forge with an islander at your side, within 32 blocks of whoever opened it. The Debris Board counts the win for your island either way; this counts the company.",
   "modpack.chapter.coop.title": "Co-op",
   "modpack.chapter.coop.subtitle": "Islands are better together",
   "modpack.quest.dungeons.intro.title": "The Dungeon Ledger",
