@@ -4,12 +4,12 @@
   "modpack.act4.convergence.title": { "en": "Arcane Convergence", "pt": "Convergência Arcana" },
   "modpack.act4.convergence.subtitle": { "en": "The new moon feeds magic", "pt": "A lua nova alimenta a magia" },
   "modpack.act4.convergence.chat": {
-    "en": "The Arcane Convergence has begun: until dawn, monsters drop arcane essence and every island can claim the Convergence quest once.",
-    "pt": "A Convergência Arcana começou: até o amanhecer, monstros deixam essência arcana e cada ilha pode resgatar a missão da Convergência uma vez."
+    "en": "Arcane Convergence! Monsters drop essence till dawn.",
+    "pt": "Convergência! Monstros soltam essência até o amanhecer."
   },
   "modpack.act4.convergence.end": {
-    "en": "Dawn breaks and the Arcane Convergence fades. It returns with the next new moon.",
-    "pt": "O dia nasce e a Convergência Arcana se desfaz. Ela volta na próxima lua nova."
+    "en": "Dawn! The Convergence fades. It will be back.",
+    "pt": "Amanheceu! A Convergência se desfaz. Ela volta."
   }
   // The act 4 purpose lines moved to l20.jsonc (P11 L20, D-197).
 }
