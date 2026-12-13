@@ -1,0 +1,7 @@
+// Lote L24 (P13, terrain): text for the world generation.
+// Design and decisions: docs/knowledge/world-terrain.md.
+{
+  // The void between islands reuses minecraft:deep_dark, overridden into an
+  // empty sky biome (D-245); its name on F3, maps and locators follows.
+  "biome.minecraft.deep_dark": { "en": "Open Sky", "pt": "Céu Aberto" }
+}

@@ -70,12 +70,17 @@ while ($queue.Count -gt 0) {
   }
 }
 
-function ConvertTo-StateSnbt([string]$spec) {
+# Skyblock Builder reads .snbt through NbtUtils.snbtToStructure, which expects the
+# vanilla text format (the one /test export writes): a palette of packed state
+# strings "name{prop:value,...}" and a "data" list whose state is that string.
+# The binary-style form (palette of {Name,Properties}, "blocks" with indices)
+# loads as an empty template, which left the hub and the islands empty (P13-L24-T1).
+function ConvertTo-PackedState([string]$spec) {
   if ($spec -notmatch '^([^\[]+)(?:\[(.*)\])?$') { throw "Bad block spec $spec" }
   $name = $Matches[1]; $props = $Matches[2]
-  if (-not $props) { return "{Name:`"$name`"}" }
-  $pairs = $props.Split(',') | ForEach-Object { $kv = $_.Split('='); "$($kv[0]):`"$($kv[1])`"" }
-  return "{Name:`"$name`",Properties:{$($pairs -join ',')}}"
+  if (-not $props) { return $name }
+  $pairs = $props.Split(',') | ForEach-Object { $kv = $_.Split('='); "$($kv[0]):$($kv[1])" } | Sort-Object
+  return "$name{$($pairs -join ',')}"
 }
 
 $palette = [System.Collections.Generic.List[string]]::new()
@@ -88,9 +93,10 @@ foreach ($k in ($grid.Keys | Sort-Object { $p = $_.Split(','); [int]$p[1] * 1e6 
     if ($d -ge 7) { Write-Warning "Leaf at $k is too far from a log and will decay" }
     $spec = $spec -replace '\[', "[distance=$d,"
   }
-  if (-not $paletteIndex.ContainsKey($spec)) { $paletteIndex[$spec] = $palette.Count; $palette.Add((ConvertTo-StateSnbt $spec)) }
+  $state = ConvertTo-PackedState $spec
+  if (-not $paletteIndex.ContainsKey($state)) { $paletteIndex[$state] = $palette.Count; $palette.Add("`"$state`"") }
   $nbt = if ($blockNbt.ContainsKey($grid[$k])) { ",nbt:$($blockNbt[$grid[$k]])" } else { '' }
-  $blocks.Add("{pos:[$k],state:$($paletteIndex[$spec])$nbt}")
+  $blocks.Add("{pos:[$k],state:`"$state`"$nbt}")
 }
 
 $snbt = @"
@@ -100,7 +106,7 @@ $snbt = @"
   palette: [
     $($palette -join ",`n    ")
   ],
-  blocks: [
+  data: [
     $($blocks -join ",`n    ")
   ],
   entities: []

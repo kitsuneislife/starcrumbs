@@ -125,6 +125,10 @@ file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
 
 [[files]]
+file = "config/regions_unexplored/ru-common.toml"
+hash = "06da9cbcaf791d122e4211a62f35551d168e3ff898d7021e62dd7ed3e4490ef9"
+
+[[files]]
 file = "config/sereneseasons/fertility.toml"
 hash = "e67138d1168068fa5a5ab66f90f9583b87dea826b7e6c0bb77730fe76b275c06"
 
@@ -134,7 +138,7 @@ hash = "3a5f963a6897a713957f26ad2ead697890d0da9bca457479957a8924abf2df45"
 
 [[files]]
 file = "config/skyblockbuilder/dimensions.json5"
-hash = "771f5ba4f6cea528474f541cc3560a4b8c6f620cdfd2ee0496f1721f2bf49247"
+hash = "47811b9c9cb2478e81d6df8907c6b0841d728f7424980d80294fa010eb18c47e"
 
 [[files]]
 file = "config/skyblockbuilder/inventory.json5"
@@ -142,7 +146,7 @@ hash = "1f01fafd32b6dfd8f354c9e29424ca30812b559b71b490d794f0979909e596c9"
 
 [[files]]
 file = "config/skyblockbuilder/permissions.json5"
-hash = "dee41fa7a95fea6db427e8409dd735ee0f9acdab9cd52cb8b720c4da884ab866"
+hash = "639c11db4e4e30befcf5b6d0fbcd50c07973e26bda3119c0663115356b0b8525"
 
 [[files]]
 file = "config/skyblockbuilder/spawn.json5"
@@ -158,11 +162,11 @@ hash = "842543ffe1a60af8eaa16f03710fc63e79391356f8f3108e40c0481657991363"
 
 [[files]]
 file = "config/skyblockbuilder/templates/hub.snbt"
-hash = "1260f3ef9a44cfb171ceb2c17f9bf04d08b71cbd6453fcebd82b35e40b63df03"
+hash = "8d000a770f1a55b8d503625fdec2e1cc4e433d0f99002fe5c1160586f79db2f6"
 
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
-hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
+hash = "381eaa52477a473298f0d9469018ae175d9c8b8aa9ad5d1ffb658d2146a732cf"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -234,11 +238,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "d5479dc67e50cd3ebe200ef6772944d0b2099aa93eb02c96ea5d75c5d486d92e"
+hash = "9eba2a433c5d9c3307ccd957439de00d1ab5d3bfad7570fc07af1976e0ffbea5"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "75cae35a776e7dddc9e8db15e295359f18f8f3d88c93ca8012910cd71076f2a5"
+hash = "1d66c50bfd6282c1d4a50e5013021d90d38df20965a2889ee36bf4dc8e9ee349"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -457,6 +461,10 @@ file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
 
 [[files]]
+file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
 file = "kubejs/data/aquaculture/loot_tables/box/box.json"
 hash = "a27357fe6d79e6bc9f50fa8da070ccae9bf271f41f3a8674ec6183e14e25a390"
 
@@ -479,6 +487,30 @@ hash = "763895ce310c2980b8a7ef12397bed4a69e25409d0821e500559e8b5ceaedec8"
 [[files]]
 file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
 hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ancient_factory_biomes.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/frosted_prison_biomes.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ruined_citadel_biomes.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/sunken_city_biomes.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_easy.json"
@@ -525,6 +557,154 @@ file = "kubejs/data/minecraft/loot_tables/blocks/grass.json"
 hash = "57740a64dc00d5fa874b1df5ef8c2d3cde944b5f0f39cfe969f7f08f143d25f3"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ancient_city.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/buried_treasure.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/desert_pyramid.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/igloo.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/jungle_temple.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/mineshaft.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/mineshaft_mesa.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ocean_monument.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ocean_ruin_cold.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ocean_ruin_warm.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_desert.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_jungle.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_mountain.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_ocean.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_standard.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/ruined_portal_swamp.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/shipwreck.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/shipwreck_beached.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/stronghold.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/swamp_hut.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/trail_ruins.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_desert.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_plains.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_savanna.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_snowy.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_taiga.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/worldgen/biome/has_structure/woodland_mansion.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/biome/deep_dark.json"
+hash = "7a1162d709751b2628358ad224c38badd6e6f615ca0ba24c1b4abc1f623891f1"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/noise_settings/overworld.json"
+hash = "eeff085fe211a6a1dba19f4bd020a0d7160b16df815a4ae66b82a3c4ecd98bd8"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_dark_forest_trees.json"
+hash = "fb68656ec2a92ce0d05dd3ff99e46d85116746308455012806844e3623ca8aa2"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_gated_plants.json"
+hash = "2dcafa2b118f40c36331d9998ac212df0501c46246da11ea60f873c52dd5b771"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_lava_and_geodes.json"
+hash = "1a953166fb85e38130c2250cef3e3260f972415885577fdec4b3d7f0437fc550"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_ores.json"
+hash = "dc226696fd860ee014e1e63ce4e6324442e84bdd65d6f1086fbc059ac91bee4a"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_spawns.json"
+hash = "418904929a5b0ce95b141aaa0c419e200304ca971faf3276c06537524e0fbf7a"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_ponds.json"
+hash = "61f991fd371f036f70155679e516424a3e5e0d7626bac5ed48cc0fc77a6ccde8"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_water.json"
+hash = "9157a6029acd012e75b76f34dd9d97a40dd1aff89f5e547580126c8ad888c1a7"
+
+[[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
@@ -565,6 +745,14 @@ file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
 hash = "522691a4017b331332266548c3561a977d170983b8fa30167017b8b6fdc409ed"
 
 [[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/open_sky.json"
+hash = "05a0d91e3f2dcd4a39622026b83fda3b82a559a33157c644386ccb5bf18bc126"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/wilds.json"
+hash = "71069eecb7f58686b281e50a7e5684781c9b57346250c00d233e4b4a9c01e9f4"
+
+[[files]]
 file = "kubejs/data/modpack/tinkering/materials/definition/awakened_draconium.json"
 hash = "b1e66624683cf801a65ca72706dbf2089067d85ba403a5b79030a54b200948a5"
 
@@ -593,6 +781,98 @@ file = "kubejs/data/modpack/tinkering/modifiers/chaotic.json"
 hash = "2b4897bc001a637159da46bb968d85696bd165f634b8b3999f146d8a7d994614"
 
 [[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/dark_forest_trees.json"
+hash = "ed93867eebb04484443054a0231639f8ae0f1b6e9e1fd86ec4afdbeb6e0d690f"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/pond.json"
+hash = "4acd1bc2134a57a394afee69b2c0fbbb600abda917c44b7236474cde2c22b82a"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/configured_feature/wilds/sky_spring.json"
+hash = "9ed9fcca77080d3afc3caafb1fe963c67a69828ff32e4eaf7930b4d049a25ba1"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/altitude.json"
+hash = "2c4eaa3960fd7cdf894d8c9abfd931e4061dc7f37fcf2d4887f03211b04c622a"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/bottom.json"
+hash = "c9d9c8eb9571f4041e9f69e167cdc8c3ef62add0bfa8fbac8d54421746159953"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/continents.json"
+hash = "57b0ec2355388e33230373da48ecc72f09656ac2067b69a7ca160bc21f9cda1a"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/depth.json"
+hash = "7a2a17950b9fafb9ec47a74dba0ebef9c8b94abdd7f5d9bd6d0bab6402fd2364"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/final_density.json"
+hash = "ecd9be52bfb81f879cd990ca11a9a785d775ca4d3a0929e7a484c8b69b770cb7"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/island_mask.json"
+hash = "2bd832e809f66520c7f767c6d2e090403263d3e610c4cbda70a423909bee4dad"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/islands.json"
+hash = "aa6b3c3422ea8fd501aa2db570946f72fb3970204a93937a11148b685beebe3c"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/land.json"
+hash = "947b5982e1489c21e022129fc020c4b411bd37ab506344fdf24f20596ad3e931"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/rocks.json"
+hash = "1d5457af16b3395dc475af749a9737e3627f280f79a43501a91d1df8cf438669"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/top.json"
+hash = "a58420697f9adf85613d23bfa5a0b2300b125cee5c6eec96a3174ecca8bd2159"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/wilds.json"
+hash = "39a5d8698a2e540b112e4768be978833b837101fa145182de1a51fe389273f4d"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/noise/archipelago/altitude.json"
+hash = "1bef817327c9a6b44aea04083416d4539d5bb262d212390c3b034dc7f6c8a6df"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/noise/archipelago/carve.json"
+hash = "3ed95415ace7d071edc9b8168f7ebf7616daf4f64be552de1b335e9578caf8c6"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/noise/archipelago/islands.json"
+hash = "98f1ceba3325170b9c5c81f0803463c3203219abe06418fe09a2211f8f9b85ea"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/noise/archipelago/relief.json"
+hash = "e14c40f3efded8aa21857e3e364f29a928d9f904f4327bf06a7d39b4b488c95e"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/noise/archipelago/rivers.json"
+hash = "3b95c22d328b4ba74299810cea4fcde43fb9121c166b02c77d8d6f288d13efc4"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/noise/archipelago/rocks.json"
+hash = "5cccd905664c921e9a7abc4d81478da873737da5142d0b136a749a5798ae2e10"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/dark_forest_trees.json"
+hash = "bb22ba29a6731d2a54562c354441cf014dd8bc149f4a69bf3b7ae9f1e54ad5f7"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/pond.json"
+hash = "b8c33b59eee0936a359e7f080a0a8f438e554c09840318220e801014e39c2531"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/sky_spring.json"
+hash = "89b463c3ed4ac692eb089de8880e192eba377d371e95d31d959c42dee3205ea7"
+
+[[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
 hash = "20766dc9886a4e129f8053cb1b39c1bb42a56ca57ac83bd464478f186a502360"
 
@@ -603,6 +883,18 @@ hash = "91238b666fb2431beb687e1eef2dde50a5851df38ecff421ef62c717c89393e9"
 [[files]]
 file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
 hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
+
+[[files]]
+file = "kubejs/data/tconstruct/tags/worldgen/biome/islands/clay.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/tconstruct/tags/worldgen/biome/islands/earthslime.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/tconstruct/tags/worldgen/biome/islands/skyslime.json"
+hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
 file = "kubejs/server_scripts/act1_links.js"
@@ -783,6 +1075,14 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
 hash = "088082201aee4f17de19d1a20b38a4a28424bad5a4624f3750641b34141408ea"
+
+[[files]]
+file = "kubejs/server_scripts/world_map.js"
+hash = "228f1c08a0a674e5cb99c9477b832a8226c71fac4a94902d9192171d9a89ce0e"
+
+[[files]]
+file = "kubejs/server_scripts/world_wilds.js"
+hash = "f4073b43df3ad3070ee07d34a87df3205b27e99694e35e84c0a2cc0593f47edd"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
@@ -1176,6 +1476,11 @@ hash = "a90b1a9bdd84b188637cbff88b15479c7b1b52202c0785f92a2de200da0b1ff0"
 metafile = true
 
 [[files]]
+file = "mods/more-density-functions.pw.toml"
+hash = "7042043e8ca1a453d31f5b8cff181ab61ee4ea680c6ebfde9b155dc8166012b1"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "679fa8f3b49b9ed3fbcb29d6ccdb99bce465faa01f9cec000464ac8d4fbe134f"
 metafile = true
@@ -1218,6 +1523,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
+metafile = true
+
+[[files]]
+file = "mods/regions-unexplored.pw.toml"
+hash = "cc64ca541c4710726dc3fa4b283b1260cfb2d3ff8d1784f80e0180d248c35688"
 metafile = true
 
 [[files]]
@@ -1273,6 +1583,11 @@ metafile = true
 [[files]]
 file = "mods/tcintegrations.pw.toml"
 hash = "64cd043e3bc8ead5b3326f25155fa70e18d0c4f9cbba2aebb913ef15818a6c3d"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "64c3a0ec2e1a1759bda925487c525944d5d3877b73710805024bca6893bab1d3"
 metafile = true
 
 [[files]]

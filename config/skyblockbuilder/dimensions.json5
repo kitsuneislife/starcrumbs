@@ -42,7 +42,13 @@
   "Overworld": {
   
     // Should overworld generate as in default world type? [default: false]
-    "Default": false,
+    // Modpack (P13-L24, D-243): true, so Skyblock Builder builds the overworld
+    // from the registry's minecraft:overworld noise settings, which our
+    // datapack replaces with the Archipelago terrain: void Commons within
+    // 1000 blocks of 0,0, wild floating islands beyond
+    // (kubejs/data/minecraft/worldgen/noise_settings/overworld.json,
+    // docs/knowledge/world-terrain.md).
+    "Default": true,
     
     // A list of biomes for each island in a circle shape around the island.
     // First entry will be first circle of that radius. Second entry will be the next ring and the radius will be added to the previous radius.
@@ -57,8 +63,9 @@
     //       "radius": 32
     //     }
     //   ]
-    // Modpack: every island (and the spawn hub) sits in the same temperate
-    // biome, so seasons, crops and night mobs are fair for every team.
+    // Modpack: ignored while "Default" is true (Skyblock Builder only reads it
+    // for its own void generator). Home islands get plains from the island
+    // creation hook instead (P13-L25); kept for a switch back to the void.
     "centeredBiomes": [
       { "id": "minecraft:plains", "radius": 128 }
     ]

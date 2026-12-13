@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": { "type": "minecraft:add", "argument1": -6.0, "argument2": "modpack:archipelago/altitude" },
+    "argument2": { "type": "minecraft:mul", "argument1": -160.0, "argument2": "modpack:archipelago/land" }
+  }
+}
