@@ -23,7 +23,8 @@
     'apotheosis:rare_material': 'rare_material',
     'apotheosis:epic_material': 'epic_material',
     'mysticalagriculture:prosperity_shard': 'prosperity_shard',
-    'mysticalagriculture:soulstone': 'soulstone'
+    'mysticalagriculture:soulstone': 'soulstone',
+    'cataclysm:ignitium_ingot': 'ignitium_use' // P11 L23 (D-224), tools/strings.d/l23.jsonc
   }
   // Mechanics no JEI recipe shows: a stage-gated drop, a block ritual, a
   // night event.

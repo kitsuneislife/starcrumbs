@@ -1,0 +1,7 @@
+// Lote L23 (P11, integration review): text for the cross-act fixes.
+// Design and decisions: docs/knowledge/integration-review.md.
+{
+  // Ignitium is an Act 4 drop (Ignis); its purpose line moved from the Act 6
+  // script to the Act 4 one (D-224), text unchanged.
+  "modpack.purpose.act4.ignitium_use": { "en": "Used for: the Wakening Ember, the Ascension pearl", "pt": "Serve para: a Brasa do Despertar, a pérola da Ascensão" }
+}

@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "59b836849d58725bf74e58a8d35a8753d9ef0a897cdcf286c656c556c0701bf0"
+hash = "4e0bfd544b50111f134ba85ced968e7785da8d6cee43f7bf78f41d8e96ee5664"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "2e577834b40eba98a0f15153af51b5f2c45d808b018093de579f8a2db2a5e050"
+hash = "8e465a6a7cfe34f6dda90b97df202cee6086201c4a28685e2fb94f2b879e09a3"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -214,23 +214,19 @@ hash = "92f2466aed2a92f86e0c7a2dd1b498576d456e1a1ba181a27f05e41b29310cc7"
 
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
-hash = "829c08153f8248a76915a90c855d602610fa4bb31598ab4abf884f2fdb3b9c0e"
+hash = "cc706c6e679d1129a1742766b1454ad468795fb5f3d83d6ce2711a43ff773cf9"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
-hash = "216ace4bd40ac07f7e1040ca170bf1543248624c4251ddc6d3747ce1dbf64768"
+hash = "423ca21c9d1157640865f9646f0a34b30aeb0221c46e403dcc61b372c9f0c5e7"
 
 [[files]]
 file = "kubejs/client_scripts/act5_purpose.js"
 hash = "115a8b510bf41ef3ac23e80b5a68510e3f66a2995bdf371a107f57628fda0c7f"
 
 [[files]]
-file = "kubejs/client_scripts/act6_draconic.js"
-hash = "d8cb8d913b25203cf4ec6324b40a4c91ad81c2f6eb204d9903984297e0dbae70"
-
-[[files]]
 file = "kubejs/client_scripts/act6_purpose.js"
-hash = "5e022e12068cba9bf59b341c0f9ede1e8b58ae223b811173880bda714f750ac1"
+hash = "71e6cad5936f38b6efd06a310aa1c1e7fa0c994065abd15c0caf5d905a1d6625"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
