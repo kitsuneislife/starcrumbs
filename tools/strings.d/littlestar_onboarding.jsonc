@@ -1,0 +1,22 @@
+// Littlestar's onboarding lines (little_star/onboarding.js, docs/knowledge/little-star.md section 8):
+// the hub greeting, the first-day tour, the welcome quests and a friend moving in.
+{
+  "modpack.onboarding.hub.hello": { "en": "Hi! I'm Littlestar. I fell from the sky, and I'm new here too.", "pt": "Oi! Sou a Estrelinha. Caí do céu e também sou nova aqui." },
+  "modpack.onboarding.hub.book": { "en": "The quest book is the button top left of your inventory.", "pt": "O livro de quests é o botão no alto à esquerda do inventário." },
+  "modpack.onboarding.hub.claim": { "en": "Find \"Claim Your Island\" in it. I'll come along.", "pt": "Procure \"Reivindique Sua Ilha\" nele. Eu vou junto." },
+
+  "modpack.onboarding.quest.hello": { "en": "That's the first page read. The next one is yours to claim.", "pt": "Primeira página lida. A próxima é você quem reivindica." },
+  "modpack.onboarding.quest.claim": { "en": "Your very own island! Take a look around, it's cozy.", "pt": "Sua ilha só sua! Dá uma olhada em volta, é aconchegante." },
+  "modpack.onboarding.quest.tools": { "en": "JEI, Jade, the trash slot... good friends to keep close.", "pt": "JEI, Jade, a lixeira... bons amigos pra ter por perto." },
+  "modpack.onboarding.quest.seasons": { "en": "Seasons turn here. I'll watch the sky, you watch the crops.", "pt": "As estações giram aqui. Eu cuido do céu, você das plantas." },
+  "modpack.onboarding.quest.road_ahead": { "en": "Six acts. A long road, but we have time.", "pt": "Seis atos. Uma estrada longa, mas a gente tem tempo." },
+
+  "modpack.onboarding.tour.act1": { "en": "Act I is waiting in the book. First stop: Home, Sweet Rock.", "pt": "O Ato I espera no livro. Primeira parada: Lar, Doce Pedra." },
+  "modpack.onboarding.tour.cobble": { "en": "Pour your lava by the pond water, and cobblestone appears.", "pt": "Derrame a lava junto da água do lago e surge pedregulho." },
+  "modpack.onboarding.tour.dusk": { "en": "Evening is coming. Make some light, the night is long.", "pt": "A noite vem vindo. Faça luz, ela é longa." },
+  "modpack.onboarding.tour.sky": { "en": "The round window top left is the sky: sun or rain, then the moon.", "pt": "A janelinha redonda no alto à esquerda é o céu: sol, chuva, lua." },
+  "modpack.onboarding.tour.stirs": { "en": "\"Something stirs\" is a moon event you'll unlock later.", "pt": "\"Algo se agita\" é um evento da lua que você vai liberar." },
+
+  "modpack.onboarding.join.hello": { "en": "Welcome to the island! I'm Littlestar, I keep its album.", "pt": "Boas-vindas à ilha! Sou a Estrelinha, guardo o álbum dela." },
+  "modpack.onboarding.join.moved_in": { "en": "%s moved in!", "pt": "%s se mudou pra cá!" }
+}

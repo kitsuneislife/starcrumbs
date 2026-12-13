@@ -123,11 +123,6 @@
       try {
         const island = islandOf(player)
         if (island == null) return
-        if (!player.persistentData.getBoolean('littleStarHello')) {
-          player.persistentData.putBoolean('littleStarHello', true)
-          global.littleStar.say(player, 'modpack.album.line.hello')
-          global.littleStar.say(player, 'modpack.album.line.album')
-        }
         // Members who were away get the island's stickers now.
         book(server, island).getAllKeys().forEach(key => giveStage(player, String(key)))
         BY_STAGE.forEach(s => { if (player.stages.has(s.trigger.stage)) award(player, s.key) })
