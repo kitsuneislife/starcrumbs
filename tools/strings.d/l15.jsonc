@@ -1,0 +1,85 @@
+// Script text of lote L15 (P10, Act V Draconic Evolution), merged by tools/build-quests.ps1.
+{
+  // Molten draconium and the Tinkers material (kubejs/startup_scripts/act5_draconic.js,
+  // kubejs/data/modpack/tinkering/materials).
+  "fluid_type.modpack.molten_draconium": { "en": "Molten Draconium", "pt": "Draconium Derretido" },
+  "fluid.modpack.molten_draconium": { "en": "Molten Draconium", "pt": "Draconium Derretido" },
+  "item.modpack.molten_draconium_bucket": { "en": "Molten Draconium Bucket", "pt": "Balde de Draconium Derretido" },
+  "material.modpack.draconium": { "en": "Draconium", "pt": "Draconium" },
+  "material.modpack.draconium.flavor": { "en": "Nothing it holds can slip away", "pt": "Nada que ele segura escapa" },
+  "material.modpack.draconium.encyclopedia": {
+    "en": "Dust from deep Nether veins and fallen comets, melted only at blood heat. Fast and tough; what it strikes cannot teleport.",
+    "pt": "Pó de veios fundos do Nether e de cometas caídos, derretido só no calor do sangue. Rápido e resistente; o que ele acerta não se teletransporta."
+  },
+
+  // Draconic Comets (kubejs/server_scripts/act5_draconic.js).
+  "modpack.act5.comet.name": { "en": "Comet Core", "pt": "Núcleo de Cometa" },
+  "modpack.act5.comet.title": { "en": "A Draconic Comet", "pt": "Um Cometa Dracônico" },
+  "modpack.act5.comet.subtitle": { "en": "falls over your island", "pt": "cai sobre a sua ilha" },
+  "modpack.act5.comet.incoming": {
+    "en": "A comet core is drifting down over your island. Kill it for draconium dust.",
+    "pt": "Um núcleo de cometa está descendo sobre a sua ilha. Mate-o para ganhar pó de draconium."
+  },
+  "modpack.act5.comet.slain": {
+    "en": "%s broke the comet core. Its draconium dust lies where it fell.",
+    "pt": "%s quebrou o núcleo do cometa. O pó de draconium ficou onde ele caiu."
+  },
+
+  // Purpose tooltips (kubejs/client_scripts/act5_draconic.js).
+  "modpack.act5.tip.draconium_ore": {
+    "en": "Act V: deep Nether, y 4 to 16. Breaks into draconium dust.",
+    "pt": "Ato V: fundo do Nether, y 4 a 16. Quebra em pó de draconium."
+  },
+  "modpack.act5.tip.draconium_dust": {
+    "en": "Act V: melts only at blood heat (1300 C) into molten draconium.",
+    "pt": "Ato V: derrete só no calor do sangue (1300 C) em draconium derretido."
+  },
+  "modpack.act5.tip.draconium_metal": {
+    "en": "Used for: the Draconium Tinkers material, manyullyn without debris, fusion parts.",
+    "pt": "Usado em: o material Draconium do Tinkers, manyullyn sem detritos, peças de fusão."
+  },
+  "modpack.act5.tip.draconium_block": {
+    "en": "Used for: the End portal frames fusion craft.",
+    "pt": "Usado em: a fusão das molduras do portal do End."
+  },
+  "modpack.act5.tip.draconium_core": {
+    "en": "Used for: the crafting core, injectors, the energy pylon and core parts.",
+    "pt": "Usado em: o núcleo de fusão, injetores, o pilão de energia e peças do núcleo."
+  },
+  "modpack.act5.tip.wyvern_energy_core": {
+    "en": "Used for: the energy core fusion craft.",
+    "pt": "Usado em: a fusão do núcleo de energia."
+  },
+  "modpack.act5.tip.crafting_core": {
+    "en": "Fusion altar: holds the catalyst; injectors around it hold the ingredients.",
+    "pt": "Altar de fusão: guarda o catalisador; os injetores em volta guardam os ingredientes."
+  },
+  "modpack.act5.tip.injector": {
+    "en": "Fusion altar: face it to the crafting core and feed it FE with a connector.",
+    "pt": "Altar de fusão: vire-o para o núcleo de fusão e alimente com FE por um conector."
+  },
+  "modpack.act5.tip.energy_core": {
+    "en": "The island's power bank: an accumulator reforged by fusion.",
+    "pt": "O banco de energia da ilha: um acumulador refeito por fusão."
+  },
+  "modpack.act5.tip.energy_core_part": {
+    "en": "Used for: the energy core multiblock (four around the core).",
+    "pt": "Usado em: a multiestrutura do núcleo de energia (quatro em volta do núcleo)."
+  },
+  "modpack.act5.tip.energy_pylon": {
+    "en": "Moves FE in and out of an energy core.",
+    "pt": "Põe e tira FE de um núcleo de energia."
+  },
+  "modpack.act5.tip.act6": {
+    "en": "Act VI: needs a nether star.",
+    "pt": "Ato VI: precisa de uma estrela do Nether."
+  },
+  "modpack.act5.tip.accumulator": {
+    "en": "Used for: the catalyst of the Draconic energy core.",
+    "pt": "Usado em: o catalisador do núcleo de energia do Draconic."
+  },
+  "modpack.act5.tip.end_portal_frame": {
+    "en": "Act V: twelve at once from one fusion craft.",
+    "pt": "Ato V: doze de uma vez numa só fusão."
+  }
+}
