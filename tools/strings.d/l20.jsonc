@@ -1,0 +1,87 @@
+// Script text of lote L20 (P11 review of Act IV), merged by tools/build-quests.ps1.
+{
+  // Purpose lines (kubejs/client_scripts/act4_purpose.js, D-106 pattern, D-197).
+  // Moved from l14.jsonc and renamed from modpack.tooltip.act4.*.
+  "modpack.purpose.act4.mithril": {
+    "en": "Act 4: alloy molten cobalt, molten arcanium and liquid mana in the smeltery",
+    "pt": "Ato 4: faça a liga de cobalto, arcânio e mana líquida na fundição"
+  },
+  "modpack.purpose.act4.mithril_use": {
+    "en": "Used for: upgrade orbs, rings and mithril Tinkers parts",
+    "pt": "Serve para: orbes de aprimoramento, anéis e peças de mitrilo do Tinkers"
+  },
+  "modpack.purpose.act4.upgrade_orb": {
+    "en": "Act 4: needs a mithril ingot from the smeltery",
+    "pt": "Ato 4: precisa de um lingote de mitrilo da fundição"
+  },
+  "modpack.purpose.act4.imperium": {
+    "en": "Act 4: needs rare material, salvaged from affixed gear",
+    "pt": "Ato 4: precisa de material raro, recuperado de equipamento com afixos"
+  },
+  "modpack.purpose.act4.imperium_use": {
+    "en": "Used for: gold seeds, imperium farmland and supremium essence",
+    "pt": "Serve para: sementes de ouro, terra imperium e essência supremium"
+  },
+  "modpack.purpose.act4.supremium": {
+    "en": "Act 4: needs epic material, salvaged from affixed gear",
+    "pt": "Ato 4: precisa de material épico, recuperado de equipamento com afixos"
+  },
+  "modpack.purpose.act4.cobalt": {
+    "en": "Act 4: cobalt ore lies in the Nether; melt it in the smeltery",
+    "pt": "Ato 4: o minério de cobalto fica no Nether; derreta na fundição"
+  },
+  "modpack.purpose.act4.budding_amethyst": {
+    "en": "Act 4: pour molten quartz over smooth basalt in a casting basin",
+    "pt": "Ato 4: despeje quartzo fundido sobre basalto liso numa bacia de fundição"
+  },
+  "modpack.purpose.act4.mana_powder": {
+    "en": "Used for: liquid mana in a heated Create mixer",
+    "pt": "Serve para: mana líquida num misturador do Create aquecido"
+  },
+  "modpack.purpose.act4.arcane_ingot": {
+    "en": "Used for: upgrade orbs, and melted into arcanium for mithril",
+    "pt": "Serve para: orbes de aprimoramento, e derretido em arcânio para o mitrilo"
+  },
+  "modpack.purpose.act4.arcane_salvage": {
+    "en": "Used for: a blast furnace turns it into mithril scrap",
+    "pt": "Serve para: um alto-forno o transforma em sucata de mitrilo"
+  },
+  "modpack.purpose.act4.mithril_scrap": {
+    "en": "Used for: rings and amulets, mithril Tinkers parts; four make an ingot",
+    "pt": "Serve para: anéis e amuletos, peças de mitrilo do Tinkers; quatro fazem um lingote"
+  },
+  "modpack.purpose.act4.cinder_essence": {
+    "en": "Used for: the alchemist cauldron, upgrade orbs and the fireward ring",
+    "pt": "Serve para: o caldeirão do alquimista, orbes de aprimoramento e o anel contra fogo"
+  },
+  "modpack.purpose.act4.rare_material": {
+    "en": "Used for: reforging, and imperium essence",
+    "pt": "Serve para: reforja, e essência imperium"
+  },
+  "modpack.purpose.act4.epic_material": {
+    "en": "Used for: reforging, and supremium essence",
+    "pt": "Serve para: reforja, e essência supremium"
+  },
+  "modpack.purpose.act4.prosperity_shard": {
+    "en": "Used for: the infusion altar and pedestals, and inferium seeds",
+    "pt": "Serve para: o altar e os pedestais de infusão, e sementes de inferium"
+  },
+  "modpack.purpose.act4.soulstone": {
+    "en": "Used for: the awakening altar, which awakens supremium",
+    "pt": "Serve para: o altar do despertar, que desperta o supremium"
+  },
+
+  // JEI pages for mechanics no recipe shows.
+  "modpack.jei.act4.blazing_heart": {
+    "en": "Blazes drop a blazing heart only when killed by a player whose island has woken the Nether (a Wakening Ember used on a fortress blaze spawner). It melts into 250 mB of blazing blood at lava heat, the way into Act 5.",
+    "pt": "Blazes deixam um coração flamejante só quando mortos por um jogador cuja ilha despertou o Nether (uma Brasa do Despertar usada num gerador de blazes de uma fortaleza). Ele derrete em 250 mB de sangue flamejante no calor da lava, a entrada do Ato 5."
+  },
+  "modpack.jei.act4.wakening_ember": {
+    "en": "Use the ember on a blaze spawner in a Nether fortress. The Nether wakes for your whole island: members online now and the others at their next login. A second ember on an awake island is refused and kept.",
+    "pt": "Use a brasa num gerador de blazes de uma fortaleza do Nether. O Nether desperta para a ilha inteira: os membros online agora e os outros no próximo login. Uma segunda brasa numa ilha já desperta é recusada e não se gasta."
+  },
+  "modpack.jei.act4.convergence": {
+    "en": "Every new moon night brings the Arcane Convergence: monsters a player kills drop arcane essence one time in three, and the Convergence quest pays arcane salvage once per island. A blast furnace turns salvage into mithril scrap.",
+    "pt": "Toda noite de lua nova traz a Convergência Arcana: monstros mortos por um jogador deixam essência arcana uma vez em três, e a missão da Convergência paga sucata arcana uma vez por ilha. Um alto-forno transforma a sucata arcana em sucata de mitrilo."
+  }
+}

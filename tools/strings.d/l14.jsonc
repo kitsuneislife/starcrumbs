@@ -10,51 +10,6 @@
   "modpack.act4.convergence.end": {
     "en": "Dawn breaks and the Arcane Convergence fades. It returns with the next new moon.",
     "pt": "O dia nasce e a Convergência Arcana se desfaz. Ela volta na próxima lua nova."
-  },
-
-  // Purpose lines (kubejs/client_scripts/act4_purpose.js).
-  "modpack.tooltip.act4.mithril_ingot.unlock": {
-    "en": "Act 4: alloy molten cobalt, molten arcanium and liquid mana in the smeltery",
-    "pt": "Ato 4: faça a liga de cobalto, arcânio e mana líquida na fundição"
-  },
-  "modpack.tooltip.act4.mithril_ingot.use": {
-    "en": "Used for: upgrade orbs, rings and mithril Tinkers parts",
-    "pt": "Serve para: orbes de aprimoramento, anéis e peças de mitrilo do Tinkers"
-  },
-  "modpack.tooltip.act4.upgrade_orb.unlock": {
-    "en": "Act 4: needs a mithril ingot from the smeltery",
-    "pt": "Ato 4: precisa de um lingote de mitrilo da fundição"
-  },
-  "modpack.tooltip.act4.imperium_essence.unlock": {
-    "en": "Act 4: needs rare material, salvaged from affixed gear",
-    "pt": "Ato 4: precisa de material raro, recuperado de equipamento com afixos"
-  },
-  "modpack.tooltip.act4.imperium_essence.use": {
-    "en": "Used for: gold seeds, imperium farmland and supremium essence",
-    "pt": "Serve para: sementes de ouro, terra imperium e essência supremium"
-  },
-  "modpack.tooltip.act4.supremium_essence.unlock": {
-    "en": "Act 4: needs epic material, salvaged from affixed gear",
-    "pt": "Ato 4: precisa de material épico, recuperado de equipamento com afixos"
-  },
-  "modpack.tooltip.act4.mana_powder.use": {
-    "en": "Used for: liquid mana in a heated Create mixer",
-    "pt": "Serve para: mana líquida num misturador do Create aquecido"
-  },
-  "modpack.tooltip.act4.arcane_ingot.use": {
-    "en": "Used for: upgrade orbs, and melted into arcanium for mithril",
-    "pt": "Serve para: orbes de aprimoramento, e derretido em arcânio para o mitrilo"
-  },
-  "modpack.tooltip.act4.arcane_salvage.use": {
-    "en": "Used for: melts into molten mithril (the Arcane Convergence pays it)",
-    "pt": "Serve para: derrete em mitrilo fundido (a Convergência Arcana paga com ele)"
-  },
-  "modpack.tooltip.act4.rare_material.use": {
-    "en": "Used for: reforging, and imperium essence",
-    "pt": "Serve para: reforja, e essência imperium"
-  },
-  "modpack.tooltip.act4.epic_material.use": {
-    "en": "Used for: reforging, and supremium essence",
-    "pt": "Serve para: reforja, e essência supremium"
   }
+  // The act 4 purpose lines moved to l20.jsonc (P11 L20, D-197).
 }
