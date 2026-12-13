@@ -46,3 +46,22 @@ P3 gate: a first Create machine feeds the smeltery, and the progression audit sh
 - `pwsh tools/smoke-server.ps1 -Dump -Tests`: Done, 0 crashes, 0 ERROR lines, KubeJS scripts load with 0 errors, both console tests pass [measured].
 - `pwsh tools/audit/audit.ps1`: 0 skips up to act 2; the 5 left are the known act 4/5 split [measured].
 - Not checked: mob melting rates in a real smeltery, drowned conversion inside a farm, client visuals.
+
+## Expansion (P9, L6)
+Island life for act 2 and the Co-op hub (2026-12-12). Decisions D-055 to D-062; research map in [the L6 notes](research/notes/2026-12-12-p9-l6-act2-island-life.md); co-op details in [hub-coop.md](hub-coop.md).
+
+| Mod | Version | Role in act 2 | Configured |
+|---|---|---|---|
+| Waystones | 14.1.21 | travel between islands; sharestones link friends | warp stone and warp dust without amethyst; no wild or village waystones; no dimensional warp (`config/waystones-common.toml`) |
+| Sophisticated Backpacks + Core | 3.26.27 / 1.5.47 | copper, iron, gold backpacks follow the act metals | mobs never spawn wearing backpacks (`defaultconfigs/sophisticatedbackpacks-server.toml`) |
+| Tinkers' Levelling Addon | 1.5.0 | tools and armor that level with use | Improvable from 2 emeralds and 2 rose gold; level 6, base 400 XP, level 2 refunds the ability slot, no PvP XP (`defaultconfigs/tinkerslevellingaddon-server.toml`) |
+| Create: Connected | 1.2.4 | gearboxes, clutches, brakes, crank wheels, item silo | control chip without its nether quartz salvage |
+| Jade Addons | 5.5.1 | Jade tooltips for the new blocks | defaults |
+
+Scripts: `kubejs/server_scripts/act2_island_life.js` (the recipes above and the season loop), `kubejs/startup_scripts/coop_events.js`, `kubejs/server_scripts/coop_hub.js`. Script text in `tools/strings.d/l6.jsonc`; audit additions in `tools/audit/progression.d/l6.jsonc`.
+
+**Season loop.** Every 100 ticks the loop reads the Serene Seasons sub-season and writes it (and the number of summers so far) to the `modpack_l6` scoreboard. Late autumn grants `act2_frost`; each summer opens `act2_summer_rush` once per island, and the Summer Rush reward runs `/act2 rush_claim <player>` to close it for that island until the next summer. Chat notes mark early summer, late autumn and early winter.
+
+**New Act II quests** (all optional): *Pack Mule* (iron backpack), *Tools That Grow* (Improvable), *Gearbox Tricks* (six-way gearbox), and the season row at y -5: *Winter Freezes the Pit*, *Summer Rush* (repeatable, 16 gold consumed), *Before the Frost*. *Storm Chaser* now points at the Co-op Storm Night, and *Rose Gold* at Tools That Grow. The Bestiary gains a trophy wall (skeleton, creeper, then all three heads), and the new Co-op chapter has 11 quests.
+
+**Checked** on the branch merged with main (L5, L8, L10), 2026-12-12: `build-quests` 14 chapters, 293 quests; `smoke-server -Fresh -Dump -Tests` Done, 0 crashes, 0 ERROR lines, 82 of 82 console tests pass (5 new in act2.txt); audit 0 skips, 0 late, 0 unmapped types [measured]. Not checked: the visit, storm-night and together stages with real players; TLA levelling in play; whether winter actually freezes the island pit; backpack and waystone screens on a client [unverified in game].
