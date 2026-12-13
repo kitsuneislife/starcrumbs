@@ -66,11 +66,10 @@ def lamp_glass():
             img.putpixel((x, y), hexc(tone))
     for i in range(n):
         for (x, y) in ((i, 0), (i, n - 1), (0, i), (n - 1, i)):
-            # Frame: light along the top and left, shaded along the bottom and right.
-            tone = FRAME_HI if (y == 0 or x == 0) and not (y == n - 1 or x == n - 1) else FRAME_LO if (y == n - 1 or x == n - 1) else FRAME
+            # Frame: light along the top, shaded along the bottom, the sides
+            # alike, so the pane reads straight on every face of the block.
+            tone = FRAME_HI if y == 0 else FRAME_LO if y == n - 1 else FRAME
             img.putpixel((x, y), hexc(tone))
-    img.putpixel((0, n - 1), hexc(FRAME))
-    img.putpixel((n - 1, 0), hexc(FRAME))
     # The star, centred on the 10x10 inside the frame (cols and rows 2..9).
     fill = lambda x, y: 0 <= x < 8 and 0 <= y < 8 and LAMP_STAR[y][x] == "#"
     for y in range(8):
@@ -79,11 +78,6 @@ def lamp_glass():
                 continue
             tone = "ffd45a" if not fill(x, y - 1) else "c47410" if not fill(x, y + 1) else "efa020"
             img.putpixel((x + 2, y + 2), hexc(tone))
-    # A soft highlight on the glass and two sparkles.
-    for (x, y) in ((2, 1), (1, 2)):
-        img.putpixel((x, y), hexc("ffffff"))
-    img.putpixel((10, 3), hexc("ffffff"))
-    img.putpixel((9, 10), hexc("fffbe0"))
     return img
 
 
@@ -155,18 +149,19 @@ def star_sleepy():
                 tone = face[(x, y)]
             img.putpixel((x + 1, y + 1), hexc(tone))
     sky_art.outline(img, hexc("6b3a0c"))
-    # A "z" in the free corner, light with a shaded lower row.
-    for (x, y, t) in ((8, 0, "e9f3ff"), (9, 0, "e9f3ff"), (10, 0, "bcd4f0"), (9, 1, "bcd4f0"),
-                      (8, 2, "e9f3ff"), (9, 2, "bcd4f0"), (10, 2, "bcd4f0")):
-        img.putpixel((x, y), hexc(t))
+    # No "z": at 11 px it read as an "I" and tipped the glyph sideways; the
+    # closed lids carry the sleep on their own.
     return img
 
 
 # -------------------------------------------------------------------- cover
 def cover(gold):
-    """The album cover, 32x40: a cloth-bound book with a spine, page edges and
-    a star on the front. Red when closed, gold once the album is complete."""
-    w, h = 32, 40
+    """The album cover, 33x40: a cloth-bound book with a spine, page edges and
+    a star on the front. Red when closed, gold once the album is complete.
+    The face right of the spine spans pixels 6..30, so its axis is x 18; the
+    patch, the star and the sparkles are all mirrored on it (pixel centres
+    are x + 0.5, the convention of album_art.star_shape)."""
+    w, h = 33, 40
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     if gold:
         base, hi, lo, edge, spine, ink = "ffd23a", "fff0a0", "e09a1c", "a8680c", "e8a622", "8a5208"
@@ -198,24 +193,26 @@ def cover(gold):
         if any((x + dx, y + dy) not in body for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
             img.putpixel((x, y), hexc(edge))
     # A star emblem on a round patch, centred on the cover face.
-    cx, cy = 19.0, 17.5
-    patch = {(x, y) for y in range(h) for x in range(7, w - 2) if (x - cx) ** 2 + (y - cy) ** 2 <= 10.5 ** 2}
+    cx, cy = 18.5, 17.5
+    dist = lambda x, y: (x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2
+    patch = {(x, y) for y in range(h) for x in range(7, w - 2) if dist(x, y) <= 10.5 ** 2}
     for (x, y) in patch:
-        ring = (x - cx) ** 2 + (y - cy) ** 2 > 9.4 ** 2
+        ring = dist(x, y) > 9.4 ** 2
         img.putpixel((x, y), hexc(ink if ring and gold else "fff8dc" if gold else "fbf1da" if not ring else "e8d8b8"))
-    star = album_art.star_shape(32, 8.4, 4.6, cx - 0.5, cy + 0.6)
+    star = album_art.star_shape(40, 8.4, 4.6, cx, cy + 0.6)
     outline = album_art.grow(star, 1) - star
     for (x, y) in outline:
         img.putpixel((x, y), hexc("b86a10" if gold else "a83a50"))
     for (x, y) in star:
-        t = min(1.0, max(0.0, ((x - cx) + (y - cy)) / 18 + 0.5))
+        # Light from above, the same on both sides, so the star sits straight.
+        t = min(1.0, max(0.0, (y + 0.5 - cy) / 16 + 0.5))
         tones = ("ffe98a", "ffd755", "fbcb42", "f4b838", "ec9f22") if gold else ("ff8fa3", "f2748c", "e8607a", "d9506a", "c4485f")
         img.putpixel((x, y), hexc(tones[min(4, int(t * 5))]))
-    for (x, y) in ((17, 12), (16, 13), (17, 13), (18, 13), (17, 14)):
+    for (x, y) in ((18, 12), (17, 13), (18, 13), (19, 13), (18, 14)):
         img.putpixel((x, y), hexc("fffbe0" if gold else "ffd0d8"))
     if gold:
-        # Sparkles at the corners of the patch.
-        for (sx, sy) in ((9, 5), (28, 9), (10, 30)):
+        # Sparkles mirrored on the face's axis.
+        for (sx, sy) in ((10, 5), (26, 5), (10, 30), (26, 30)):
             for (dx, dy, t) in ((0, 0, "ffffff"), (1, 0, "fffbe0"), (-1, 0, "fffbe0"), (0, 1, "fffbe0"), (0, -1, "fffbe0")):
                 img.putpixel((sx + dx, sy + dy), hexc(t))
     return img
@@ -232,10 +229,9 @@ def preview(parts):
         gd.ellipse((130 - r, 140 - r, 130 + r, 140 + r), fill=(255, 226, 140, a))
     big.alpha_composite(glow)
     big.alpha_composite(parts["front"].resize((16 * 8, 16 * 8), Image.NEAREST), (66, 76))
-    big.alpha_composite(parts["atlas"].resize((16 * 8, 16 * 8), Image.NEAREST), (210, 76))
-    # Covers.
-    big.alpha_composite(parts["cover"].resize((32 * 4, 40 * 4), Image.NEAREST), (380, 20))
-    big.alpha_composite(parts["gold"].resize((32 * 4, 40 * 4), Image.NEAREST), (530, 20))
+    # Covers (the lamp atlas is a texture sheet, not a look; it stays out).
+    big.alpha_composite(parts["cover"].resize((33 * 4, 40 * 4), Image.NEAREST), (380, 20))
+    big.alpha_composite(parts["gold"].resize((33 * 4, 40 * 4), Image.NEAREST), (530, 20))
     # Glyphs: the old ones beside the new ones, at 6x, as they sit in a text line.
     row = [sky_art.star_glyph(), sky_art.star_glyph(True), parts["sleepy"], sky_art.bunting_glyph(), parts["bunting"]]
     x = 380
