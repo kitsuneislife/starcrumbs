@@ -1,0 +1,209 @@
+// The Wilds (P13-L27, docs/knowledge/hub-wilds.md): the optional chapter for
+// the wild islands beyond 1000 blocks from 0,0. Nothing here gates an act;
+// rewards are sideways (decor, plants, cosmetics, xp), never a skip (D-280).
+// Stages come from kubejs/server_scripts/wilds_guides.js (wilds_far,
+// wilds_arrived, wilds_cartographer) and wilds_loot.js (wilds_chest).
+{
+  "key": "wilds",
+  "order": 26,
+  "icon": "modpack:wayfinder_village",
+  "title": { "en": "The Wilds", "pt": "As Terras Selvagens" },
+  "subtitle": { "en": "Far islands, far stories", "pt": "Ilhas distantes, histórias distantes" },
+  "quests": [
+    {
+      "key": "call",
+      "x": 0, "y": 0, "shape": "hexagon", "size": 1.5, "optional": true,
+      "icon": "modpack:wayfinder_village",
+      "title": { "en": "The Wilds", "pt": "As Terras Selvagens" },
+      "description": {
+        "en": [
+          "Past 1000 blocks from the hub, the sky is full of islands nobody claimed: villages, ruins and dungeons, each with chests no one has opened.",
+          "Nothing out there is needed for your acts. Everything out there is a story to bring home.",
+          "&7A wild chest rolls loot for your act: more of what you already use, plus plants, decor, music and relics from far away.&r"
+        ],
+        "pt": [
+          "Depois de 1000 blocos do hub, o céu está cheio de ilhas sem dono: vilas, ruínas e masmorras, cada uma com baús que ninguém abriu.",
+          "Nada lá fora é preciso para os seus atos. Tudo lá fora é uma história para trazer para casa.",
+          "&7Um baú selvagem rola saque para o seu ato: mais do que você já usa, e plantas, decoração, música e relíquias de longe.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "modpack:wild_chart" }, { "type": "xp", "value": 20 } ]
+    },
+    {
+      "key": "far",
+      "x": 2, "y": 0, "shape": "circle", "optional": true,
+      "icon": "minecraft:feather",
+      "deps": ["call"],
+      "title": { "en": "Past the Horizon", "pt": "Além do Horizonte" },
+      "description": {
+        "en": [ "Go more than 1000 blocks from 0,0 in the overworld. Look back: your island is a speck." ],
+        "pt": [ "Vá a mais de 1000 blocos de 0,0 no mundo normal. Olhe para trás: sua ilha é um pontinho." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "wilds_far" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:firework_rocket", "count": 8 }, { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "chest",
+      "x": 4, "y": 0, "shape": "circle", "optional": true,
+      "icon": "minecraft:chest",
+      "deps": ["far"],
+      "title": { "en": "Finders Keepers", "pt": "Achado Não É Roubado" },
+      "description": {
+        "en": [ "Open a chest on a wild island. Each of your friends gets their own roll from the same chest, for their own act." ],
+        "pt": [ "Abra um baú numa ilha selvagem. Cada amigo tem a própria rolagem no mesmo baú, para o próprio ato." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "wilds_chest" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "village",
+      "x": 6, "y": -1.5, "shape": "square", "optional": true,
+      "icon": "minecraft:bell",
+      "deps": ["chest"],
+      "title": { "en": "Neighbours Afar", "pt": "Vizinhos Distantes" },
+      "description": {
+        "en": [ "Walk into a wild village. A Wayfinder (Village) from the Market's curio dealer points the way." ],
+        "pt": [ "Entre numa vila selvagem. Uma Bússola Andarilha (Vila) do antiquário do Mercado aponta o caminho." ]
+      },
+      "tasks": [ { "type": "structure", "structure": "#modpack:wilds/villages" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bell" }, { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "landmark",
+      "x": 6, "y": 0, "shape": "square", "optional": true,
+      "icon": "minecraft:filled_map",
+      "deps": ["chest"],
+      "title": { "en": "X Marks the Spot", "pt": "O X Marca o Lugar" },
+      "description": {
+        "en": [ "Stand inside a wild landmark: a ruin, a camp, a tower. A Weathered Chart draws the way to one." ],
+        "pt": [ "Pise dentro de um marco selvagem: uma ruína, um acampamento, uma torre. Uma Carta Desbotada desenha o caminho até um." ]
+      },
+      "tasks": [ { "type": "structure", "structure": "#modpack:wilds/landmarks" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:globe_banner_pattern" }, { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "dungeon",
+      "x": 6, "y": 1.5, "shape": "square", "optional": true,
+      "icon": "minecraft:mossy_stone_bricks",
+      "deps": ["chest"],
+      "title": { "en": "Into the Deep", "pt": "Para as Profundezas" },
+      "description": {
+        "en": [ "Step into a wild dungeon. Bring friends, food and a way home; the best chests sit at the bottom." ],
+        "pt": [ "Entre numa masmorra selvagem. Leve amigos, comida e um jeito de voltar; os melhores baús ficam no fundo." ]
+      },
+      "tasks": [ { "type": "structure", "structure": "#modpack:wilds/dungeons" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:name_tag" }, { "type": "xp", "value": 150 } ]
+    },
+    {
+      "key": "shelf",
+      "x": 4, "y": -2, "shape": "circle", "optional": true,
+      "icon": "minecraft:item_frame",
+      "deps": ["chest"],
+      "title": { "en": "A Shelf of Souvenirs", "pt": "Uma Estante de Lembranças" },
+      "description": {
+        "en": [ "Put something from the wilds on show at home: a sherd on a pot, a disc in a frame, a sapling from elsewhere by the door. Check this when it is up." ],
+        "pt": [ "Exponha em casa algo das terras selvagens: um caco num vaso, um disco num quadro, uma muda de longe na porta. Marque quando estiver no lugar." ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:item_frame", "count": 4 }, { "type": "xp", "value": 30 } ]
+    },
+    {
+      "key": "seeds",
+      "x": 2, "y": 2, "shape": "circle", "optional": true,
+      "icon": "minecraft:cherry_sapling",
+      "deps": ["chest"],
+      "title": { "en": "Seeds of Elsewhere", "pt": "Sementes de Outro Lugar" },
+      "description": {
+        "en": [ "Bring home a sapling your island never grew: cherry, jungle, acacia, dark oak, mangrove or azalea." ],
+        "pt": [ "Traga para casa uma muda que sua ilha nunca teve: cerejeira, selva, acácia, carvalho escuro, mangue ou azaleia." ]
+      },
+      "tasks": [ { "type": "item", "item": "#modpack:wilds/far_saplings", "count": 1, "consume": false } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 16 }, { "type": "item", "item": "minecraft:flower_pot", "count": 2 } ]
+    },
+    {
+      "key": "song",
+      "x": 4, "y": 2, "shape": "circle", "optional": true,
+      "icon": "minecraft:music_disc_wait",
+      "deps": ["chest"],
+      "title": { "en": "A Song from Far Away", "pt": "Uma Canção de Longe" },
+      "description": {
+        "en": [ "Find a music disc in a wild chest and bring it home. Some songs only play out there." ],
+        "pt": [ "Ache um disco de música num baú selvagem e traga para casa. Algumas músicas só tocam lá fora." ]
+      },
+      "tasks": [ { "type": "item", "item": "#minecraft:music_discs", "count": 1, "consume": false } ],
+      "rewards": [ { "type": "item", "item": "minecraft:note_block", "count": 2 }, { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "relic",
+      "x": 8, "y": 0, "shape": "circle", "optional": true,
+      "icon": "modpack:relic_starglass",
+      "deps": ["chest"],
+      "title": { "en": "Something for the Dealer", "pt": "Algo para o Antiquário" },
+      "description": {
+        "en": [ "Find a relic: a wind feather, a starglass shard, a clockwork heart, a moon idol or, if you are very lucky, a crown. The Market's curio dealer buys them, once an hour each." ],
+        "pt": [ "Ache uma relíquia: uma pena do vento, um caco de vidro-estrela, um coração de corda, um ídolo da lua ou, com muita sorte, uma coroa. O antiquário do Mercado compra, uma vez por hora cada." ]
+      },
+      "tasks": [ { "type": "item", "item": "#modpack:wilds/relics", "count": 1, "consume": false } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "crown",
+      "x": 10, "y": 0, "shape": "gear", "optional": true,
+      "icon": "modpack:relic_drift_crown",
+      "deps": ["relic"],
+      "title": { "en": "Heavy Is the Head", "pt": "Pesada É a Cabeça" },
+      "description": {
+        "en": [ "Hold the Crown of the Drifting King. Keep it, or sell it and watch the dealer take off his hat." ],
+        "pt": [ "Segure a Coroa do Rei à Deriva. Guarde, ou venda e veja o antiquário tirar o chapéu." ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:relic_drift_crown", "count": 1, "consume": false } ],
+      "rewards": [ { "type": "item", "item": "minecraft:host_armor_trim_smithing_template" }, { "type": "xp", "value": 300 } ]
+    },
+    {
+      "key": "wayfinder",
+      "x": 8, "y": -2, "shape": "circle", "optional": true,
+      "icon": "modpack:wayfinder_dungeon",
+      "deps": ["chest"],
+      "title": { "en": "Follow the Needle", "pt": "Siga a Agulha" },
+      "description": {
+        "en": [
+          "Use a wayfinder or a weathered chart, then follow it until you stand at the spot. Hold it on the way: it counts the blocks left.",
+          "&7Each guide points at a structure no guide has shown before.&r"
+        ],
+        "pt": [
+          "Use uma bússola andarilha ou uma carta desbotada e siga até pisar no lugar. Segure no caminho: ela conta os blocos que faltam.",
+          "&7Cada guia aponta uma estrutura que nenhum guia mostrou antes.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "wilds_arrived" } ],
+      "rewards": [ { "type": "item", "item": "modpack:wild_chart" }, { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "full_map",
+      "x": 10, "y": -2, "shape": "gear", "optional": true,
+      "icon": "modpack:wild_chart",
+      "deps": ["wayfinder"],
+      "title": { "en": "A Full Map", "pt": "Um Mapa Completo" },
+      "description": {
+        "en": [ "Follow all three kinds of guide to the end: a village wayfinder, a dungeon wayfinder and a weathered chart." ],
+        "pt": [ "Siga os três tipos de guia até o fim: uma bússola de vila, uma de masmorra e uma carta desbotada." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "wilds_cartographer" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:wayfinder_armor_trim_smithing_template" }, { "type": "xp", "value": 300 } ]
+    },
+    {
+      "key": "waystone",
+      "x": 8, "y": 2, "shape": "circle", "optional": true,
+      "icon": "waystones:waystone",
+      "deps": ["far"],
+      "title": { "en": "A Stone That Remembers", "pt": "Uma Pedra Que Lembra" },
+      "description": {
+        "en": [ "Some wild islands keep an old waystone. Use one to attune it, and the trip back out is one step. Check this once you have." ],
+        "pt": [ "Algumas ilhas selvagens guardam uma pedra-guia antiga. Use uma para sintonizar, e a volta até lá vira um passo. Marque quando fizer." ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 50 } ]
+    }
+  ]
+}

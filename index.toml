@@ -101,6 +101,10 @@ file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "4c0b9ef5ae0de3f5986982324b390a5876f3e001b13118e7a794795b06f14713"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/wilds.snbt"
+hash = "e81d4b4170265c0b3f31087ac69339be2c4860c16af019be079de360e0da09c0"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
 hash = "411825ca52bf6e24a629e108c3daded25b2f1d703254057ad6df4659ee86674e"
 
@@ -234,11 +238,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "14457450c627619dbad35e094689198165f652cd3c975d399e40611446f6419e"
+hash = "bd030b2ed2ef7e9aa3ef0058e9e53c6f4f48cb3c1aa5e4bed01c80c8fdc4998e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "5db5ea0996ea29a0978137c345f6e8c808cbf6f4cf880fdbfe7a2aacb5139613"
+hash = "e2da5c8fc6150591c7711ac33b78ce4567c24bc393755e26b710fc9def4715ae"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -737,12 +741,20 @@ file = "kubejs/data/modpack/tags/items/wilds/decor.json"
 hash = "5af20b1f36e7c3a32da421de3396b20ec47b600face0eb0e1b21fb341315af9f"
 
 [[files]]
+file = "kubejs/data/modpack/tags/items/wilds/far_saplings.json"
+hash = "e67d6c147b3f036ec71f87c849796484e43aead230a4f8a741ede21a51a13694"
+
+[[files]]
 file = "kubejs/data/modpack/tags/items/wilds/garden.json"
 hash = "23fc26864401a6d66d889aa33e24f78bf84611e0332aa63fdf28a6c239830da7"
 
 [[files]]
 file = "kubejs/data/modpack/tags/items/wilds/pantry.json"
 hash = "f998ca561a35363e5c87357cbbc46a338447b1d37c97ac7de411b4ca613aecd5"
+
+[[files]]
+file = "kubejs/data/modpack/tags/items/wilds/relics.json"
+hash = "388958575733f6800c1077938dd2dc492fdd171e68f884a15c25f670a3083020"
 
 [[files]]
 file = "kubejs/data/modpack/tags/worldgen/structure/wilds/dungeons.json"
@@ -950,7 +962,7 @@ hash = "d1f23ffda13b643eaa1623205d2da28037dae04d5808b4570e710417117fb5c1"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "14f17091a38c41c7946b612b45e2c5b605e89e49f150ff8b1ffee38b0b5f30da"
+hash = "9616d63165d724a266d94b457b948fb3abcb70568f53aae8ea2d01538a43e277"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
