@@ -147,7 +147,7 @@
 
   // Comet Night (kubejs/server_scripts/act5_draconic.js).
   "modpack.act5.comet.night": {
-    "en": "Comet Night: the sky is full of draconic fire. Stay out on your island.",
-    "pt": "Noite dos Cometas: o céu está cheio de fogo dracônico. Fiquem do lado de fora na ilha."
+    "en": "Comet Night! The sky is on fire. Stay outside!",
+    "pt": "Noite dos Cometas! O céu pega fogo. Fiquem lá fora!"
   }
 }

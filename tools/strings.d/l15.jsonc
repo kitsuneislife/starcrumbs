@@ -17,12 +17,12 @@
   "modpack.act5.comet.title": { "en": "A Draconic Comet", "pt": "Um Cometa Dracônico" },
   "modpack.act5.comet.subtitle": { "en": "falls over your island", "pt": "cai sobre a sua ilha" },
   "modpack.act5.comet.incoming": {
-    "en": "A comet core is drifting down over your island. Kill it for draconium dust.",
-    "pt": "Um núcleo de cometa está descendo sobre a sua ilha. Mate-o para ganhar pó de draconium."
+    "en": "A comet core drifts down! Break it for draconium dust.",
+    "pt": "Um núcleo de cometa desce! Quebre-o por pó de draconium."
   },
   "modpack.act5.comet.slain": {
-    "en": "%s broke the comet core. Its draconium dust lies where it fell.",
-    "pt": "%s quebrou o núcleo do cometa. O pó de draconium ficou onde ele caiu."
+    "en": "%s broke the comet core! Dust lies where it fell.",
+    "pt": "%s quebrou o núcleo do cometa! O pó ficou onde caiu."
   }
 
   // The Act V purpose lines moved to l21.jsonc (P11-L21, D-106 keys).
