@@ -1,0 +1,86 @@
+// Lote L11 (P10, Act 1 purpose): the fallen star, Starfall chat, the purpose
+// tooltips (kubejs/client_scripts/act1_purpose.js, "Act N: ..." for locked
+// items, "Used for: ..." for intermediates) and the JEI information pages.
+// Same shape as tools/strings.jsonc.
+{
+  "item.modpack.fallen_star": { "en": "Fallen Star", "pt": "Estrela Cadente" },
+  "modpack.act1.starfall.chat": {
+    "en": "A star is falling near %s! Look up, and catch it before it fades.",
+    "pt": "Uma estrela está caindo perto de %s! Olhe para o céu e pegue antes que ela se apague."
+  },
+
+  "modpack.purpose.act1.locked_iron": { "en": "Act 2: needs iron, melted from zombies in the smeltery", "pt": "Ato 2: precisa de ferro, derretido de zumbis na fundição" },
+  "modpack.purpose.act1.locked_gold": { "en": "Act 2: needs storm gold (lightning on a pig)", "pt": "Ato 2: precisa de ouro da tempestade (raio num porco)" },
+  "modpack.purpose.act1.locked_bucket": { "en": "Act 2: made from iron. Until then, never lose the kit bucket", "pt": "Ato 2: feito de ferro. Até lá, nunca perca o balde do kit" },
+  "modpack.purpose.act1.locked_slicer": { "en": "Act 2: a Create machine (andesite alloy and iron)", "pt": "Ato 2: uma máquina do Create (liga de andesito e ferro)" },
+  "modpack.purpose.act1.locked_sail": { "en": "Act 2: canvas woven from straw, plus andesite alloy", "pt": "Ato 2: lona tecida de palha, mais liga de andesito" },
+  "modpack.purpose.act1.locked_rope_pulley": { "en": "Act 2: a rope of straw, an andesite casing and an iron sheet", "pt": "Ato 2: uma corda de palha, um revestimento de andesito e uma chapa de ferro" },
+  "modpack.purpose.act1.locked_hose_pulley": { "en": "Act 2: a canvas hose, a copper casing and a copper sheet", "pt": "Ato 2: uma mangueira de lona, um revestimento de cobre e uma chapa de cobre" },
+  "modpack.purpose.act1.locked_calendar": { "en": "Act 2: needs a clock (storm gold); the HUD already shows the season", "pt": "Ato 2: precisa de um relógio (ouro da tempestade); o HUD já mostra a estação" },
+  "modpack.purpose.act1.locked_season_sensor": { "en": "Act 4: needs Nether quartz", "pt": "Ato 4: precisa de quartzo do Nether" },
+
+  "modpack.purpose.act1.lava_bucket": { "en": "Used for: the cobblestone generator and smeltery fuel", "pt": "Serve para: o gerador de pedregulho e o combustível da fundição" },
+  "modpack.purpose.act1.dripstone": { "en": "Used for: dripping lava into a cauldron, drying mud into clay", "pt": "Serve para: pingar lava num caldeirão e secar lama em argila" },
+  "modpack.purpose.act1.cauldron": { "en": "Used for: catching lava from dripstone (smooth stone here)", "pt": "Serve para: pegar a lava do espeleotema (aqui é de pedra lisa)" },
+  "modpack.purpose.act1.stonecutter": { "en": "Used for: cobblestone to gravel, gravel to sand (flint here)", "pt": "Serve para: pedregulho em cascalho, cascalho em areia (aqui é de pederneira)" },
+  "modpack.purpose.act1.mud": { "en": "Used for: clay (craft with sand, or dry it on dripstone)", "pt": "Serve para: argila (com areia, ou secando no espeleotema)" },
+  "modpack.purpose.act1.clay_ball": { "en": "Used for: grout (with sand and gravel), clay blocks", "pt": "Serve para: argamassa (com areia e cascalho), blocos de argila" },
+  "modpack.purpose.act1.grout": { "en": "Used for: seared bricks (smelt it)", "pt": "Serve para: tijolos chamuscados (derreta na fornalha)" },
+  "modpack.purpose.act1.seared_brick": { "en": "Used for: the melter, the casting blocks and the smeltery", "pt": "Serve para: o derretedor, os blocos de fundição e a fundição" },
+  "modpack.purpose.act1.experience_bottle": { "en": "Used for: 3 on a tinker station add Experienced (more XP)", "pt": "Serve para: 3 na estação do ferreiro dão Experiente (mais XP)" },
+  "modpack.purpose.act1.fallen_star": { "en": "Used for: 3 bottles o' enchanting (craft with 3 glass bottles)", "pt": "Serve para: 3 frascos de experiência (com 3 frascos de vidro)" },
+  "modpack.purpose.act1.dagger": { "en": "Used for: the kitchen knife (cutting board, straw, slicer)", "pt": "Serve para: a faca da cozinha (tábua de corte, palha, fatiadora)" },
+  "modpack.purpose.act1.fillet_knife": { "en": "Used for: a first kitchen knife, and filleting fish", "pt": "Serve para: a primeira faca da cozinha, e filetar peixe" },
+  "modpack.purpose.act1.cutting_board": { "en": "Used for: cutting with a knife; the slicer runs it in Act 2", "pt": "Serve para: cortar com faca; a fatiadora faz isso no Ato 2" },
+  "modpack.purpose.act1.straw": { "en": "Used for: rope, canvas, compost; Create sails in Act 2", "pt": "Serve para: corda, lona, adubo; velas do Create no Ato 2" },
+  "modpack.purpose.act1.canvas": { "en": "Used for: windmill sails and the hose pulley (Act 2)", "pt": "Serve para: velas de moinho e a polia de mangueira (Ato 2)" },
+  "modpack.purpose.act1.rope": { "en": "Used for: climbing, tomato vines, the rope pulley (Act 2)", "pt": "Serve para: escalar, tomateiros, a polia de corda (Ato 2)" },
+  "modpack.purpose.act1.tree_bark": { "en": "Used for: organic compost, paper", "pt": "Serve para: adubo orgânico, papel" },
+  "modpack.purpose.act1.organic_compost": { "en": "Used for: rich soil (leave it placed; it ripens)", "pt": "Serve para: solo rico (deixe no chão; ele amadurece)" },
+  "modpack.purpose.act1.rich_soil": { "en": "Used for: crops that grow faster, mushroom colonies", "pt": "Serve para: plantas que crescem mais rápido, colônias de cogumelo" },
+  "modpack.purpose.act1.fish_bones": { "en": "Used for: bone meal", "pt": "Serve para: farinha de osso" },
+  "modpack.purpose.act1.algae": { "en": "Used for: organic compost (4 algae, straw, bone meal, dirt)", "pt": "Serve para: adubo orgânico (4 algas, palha, farinha de osso, terra)" },
+  "modpack.purpose.act1.driftwood": { "en": "Used for: planks", "pt": "Serve para: tábuas" },
+  "modpack.purpose.act1.worm": { "en": "Used for: bait in iron and better rods (Act 2)", "pt": "Serve para: isca nas varas de ferro em diante (Ato 2)" },
+  "modpack.purpose.act1.worm_farm": { "en": "Used for: growing worms from compostable scraps", "pt": "Serve para: criar minhocas com restos compostáveis" },
+  "modpack.purpose.act1.fishing_box": { "en": "Used for: open it for seeds, saplings and xp bottles", "pt": "Serve para: abra para ganhar sementes, mudas e frascos de experiência" },
+  "modpack.purpose.act1.message_in_a_bottle": { "en": "Used for: a note from someone at sea (use it to read)", "pt": "Serve para: um bilhete de alguém no mar (use para ler)" },
+  "modpack.purpose.act1.food_book": { "en": "Used for: the foods you have tasted, toward extra hearts", "pt": "Serve para: as comidas que você já provou, rumo a corações extras" },
+
+  "modpack.jei.act1.cobblestone": {
+    "en": "Lava flowing into water makes cobblestone, again and again. Dig a channel from the island pond, pour the kit lava one block away and mine. In Act 2 a mechanical drill mines it for you.",
+    "pt": "Lava escorrendo na água vira pedregulho, de novo e de novo. Abra um canal do lago da ilha, despeje a lava do kit a um bloco de distância e minere. No Ato 2 uma furadeira mecânica minera por você."
+  },
+  "modpack.jei.act1.mud": {
+    "en": "Use a water bottle on dirt to turn it into mud. In Act 2 an encased fan blowing through water does whole stacks.",
+    "pt": "Use um frasco de água na terra para virar lama. No Ato 2 um ventilador soprando através da água faz pilhas inteiras."
+  },
+  "modpack.jei.act1.clay": {
+    "en": "Free clay: place mud on top of a dripstone block with a pointed dripstone hanging below it. The water drips out and the mud dries into a clay block.",
+    "pt": "Argila de graça: coloque lama em cima de um bloco de espeleotema com uma ponta de espeleotema pendurada embaixo. A água pinga e a lama seca num bloco de argila."
+  },
+  "modpack.jei.act1.lava_farm": {
+    "en": "Endless lava: a lava source on top of a dripstone block, a pointed dripstone under it, a cauldron below. A drop of lava falls in now and then; a full cauldron fills a bucket. Here the cauldron is made of smooth stone.",
+    "pt": "Lava sem fim: uma fonte de lava em cima de um bloco de espeleotema, uma ponta embaixo dele e um caldeirão abaixo. De vez em quando cai uma gota; um caldeirão cheio enche um balde. Aqui o caldeirão é de pedra lisa."
+  },
+  "modpack.jei.act1.straw": {
+    "en": "Break grass, wheat or rice with a knife in your hand (a fillet knife or a Tinkers dagger) to gather straw. Straw becomes rope, canvas and compost, and in Act 2 the sails and pulleys of Create.",
+    "pt": "Quebre grama, trigo ou arroz com uma faca na mão (faca de filé ou adaga do Tinkers) para juntar palha. Palha vira corda, lona e adubo, e no Ato 2 as velas e polias do Create."
+  },
+  "modpack.jei.act1.seeds": {
+    "en": "There are no wild crops in the sky. Breaking grass sometimes drops carrots, potatoes, beetroot, cabbage, tomato, onion or rice; fishing boxes and the Seasons & Kitchen quests give more. Each crop grows fast only in its own seasons.",
+    "pt": "Não existem plantas selvagens no céu. Quebrar grama às vezes dá cenoura, batata, beterraba, repolho, tomate, cebola ou arroz; as caixas da pesca e as missões de Estações e Cozinha dão mais. Cada planta só cresce rápido nas próprias estações."
+  },
+  "modpack.jei.act1.rich_soil": {
+    "en": "Placed organic compost slowly ripens into rich soil; mushrooms or more compost next to it speed it up. Crops on rich soil (till it with a hoe) grow faster, and a mushroom on it spreads into a colony. In Act 2 a spout of fertilizer makes rich soil at once.",
+    "pt": "Adubo orgânico colocado no chão amadurece aos poucos em solo rico; cogumelos ou mais adubo ao lado aceleram. Plantas em solo rico (are com a enxada) crescem mais rápido, e um cogumelo nele vira uma colônia. No Ato 2 uma bica de fertilizante faz solo rico na hora."
+  },
+  "modpack.jei.act1.fishing_box": {
+    "en": "Fished up as junk. Use it to open: seeds, saplings, bone meal, mob drops and bottles o' enchanting. Fishing never gives metal or gems here.",
+    "pt": "Vem como tralha na pesca. Use para abrir: sementes, mudas, farinha de osso, restos de monstros e frascos de experiência. A pesca nunca dá metal nem gemas aqui."
+  },
+  "modpack.jei.act1.fallen_star": {
+    "en": "Starfall: on a clear night a star may fall on your island, once per night per team. Watch for the trail and the chat message, then pick up the glowing star before it fades (about 15 minutes).",
+    "pt": "Chuva de estrelas: numa noite limpa uma estrela pode cair na sua ilha, uma vez por noite por time. Fique de olho no rastro e na mensagem do chat, e pegue a estrela brilhante antes que ela se apague (uns 15 minutos)."
+  }
+}

@@ -1,0 +1,76 @@
+// Workshop fragment by lote L11 (P10, Act 1 purpose): band y 30-32.
+// The Act 1 cozy loop fed into the first machines: canvas sails, a farm
+// that harvests and waters itself, and a brick order that only a mixer
+// and a fan keep up with (docs/knowledge/act1-spark.md#expansion-p10-l11).
+{
+  "extends": "workshop",
+  "quests": [
+    {
+      "key": "l11_sails",
+      "x": 0, "y": 30, "shape": "circle",
+      "icon": "create:white_sail",
+      "deps": ["workshop_open", "seasons_kitchen/straw"],
+      "title": { "en": "Sails of Straw", "pt": "Velas de Palha" },
+      "description": {
+        "en": [
+          "A windmill turns the island without water: a &6windmill bearing&r with sails glued around it. Here every sail is canvas, so the straw from your fields becomes power.",
+          "&7Eight sails is the smallest windmill that drives a mill or a press; more sails, more speed.&r"
+        ],
+        "pt": [
+          "Um moinho de vento gira a ilha sem água: um &6rolamento de moinho&r com velas coladas em volta. Aqui toda vela é de lona, então a palha das suas plantações vira energia.",
+          "&7Oito velas é o menor moinho que move uma mó ou uma prensa; mais velas, mais velocidade.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "create:windmill_bearing" },
+        { "type": "item", "item": "create:white_sail", "count": 8 }
+      ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "l11_autofarm",
+      "x": 2, "y": 30, "shape": "circle",
+      "icon": "create:mechanical_harvester",
+      "deps": ["l11_sails", "seasons_kitchen/slicer"],
+      "title": { "en": "Fields on Autopilot", "pt": "Plantação no Piloto Automático" },
+      "description": {
+        "en": [
+          "Put &6mechanical harvesters&r on a moving contraption and they reap ripe crops and replant them. A &6sprinkler&r keeps the soil wet and the crops growing in their season.",
+          "&7Pair it with a belt into a slicer, and the kitchen runs itself.&r"
+        ],
+        "pt": [
+          "Coloque &6colheitadeiras mecânicas&r num mecanismo em movimento e elas colhem as plantas maduras e replantam. Um &6aspersor&r mantém o solo molhado e as plantas crescendo na estação delas.",
+          "&7Junte com uma esteira até a fatiadora e a cozinha anda sozinha.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "create:mechanical_harvester", "count": 2 },
+        { "type": "item", "item": "sliceanddice:sprinkler" }
+      ],
+      "rewards": [ { "type": "xp", "value": 40 } ]
+    },
+    {
+      "key": "l11_brickworks",
+      "x": 4, "y": 30, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "tconstruct:seared_brick",
+      "deps": ["workshop_open", "act2_smeltery/mixer", "act2_smeltery/fan"],
+      "title": { "en": "Brickworks Order", "pt": "Encomenda da Olaria" },
+      "subtitle": { "en": "Repeatable, once an hour", "pt": "Repetível, uma vez por hora" },
+      "description": {
+        "en": [
+          "A builder wants &e512 seared bricks&r. By hand that is a day of mixing grout and feeding furnaces; a &6mixer&r for the grout and an &6encased fan&r blowing through lava to bake it make it an hour of waiting.",
+          "&7The bricks are taken when you submit.&r"
+        ],
+        "pt": [
+          "Um construtor quer &e512 tijolos chamuscados&r. Na mão é um dia misturando argamassa e alimentando fornalhas; um &6misturador&r para a argamassa e um &6ventilador&r soprando através da lava para assar viram uma hora de espera.",
+          "&7Os tijolos são levados ao entregar.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:seared_brick", "count": 512, "consume": true } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:emerald", "count": 6 },
+        { "type": "xp", "value": 50 }
+      ]
+    }
+  ]
+}

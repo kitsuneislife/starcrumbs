@@ -172,6 +172,16 @@
       "icon": "minecraft:sand",
       "deps": ["stonecutter"],
       "title": { "en": "Gravel and Sand", "pt": "Cascalho e Areia" },
+      "description": {
+        "en": [
+          "Put cobblestone in the stonecutter and pick gravel; put gravel in and pick sand. You need both for glass and grout.",
+          "&7Hover any item: a gold line says which act unlocks it, an aqua line says what it is for.&r"
+        ],
+        "pt": [
+          "Coloque pedregulho no cortador e escolha cascalho; coloque cascalho e escolha areia. Você precisa dos dois para vidro e argamassa.",
+          "&7Passe o mouse em qualquer item: uma linha dourada diz qual ato libera, uma linha azul diz para que serve.&r"
+        ]
+      },
       "tasks": [
         { "type": "item", "item": "minecraft:gravel", "count": 32 },
         { "type": "item", "item": "minecraft:sand", "count": 32 }
@@ -378,6 +388,10 @@
       "icon": "minecraft:birch_sapling",
       "deps": ["timber"],
       "title": { "en": "A Little Forest", "pt": "Uma Pequena Floresta" },
+      "description": {
+        "en": ["Logs are your first fuel, your planks and your tool handles. Plant a few trees away from the edge, so saplings do not fall into the void."],
+        "pt": ["Toras são seu primeiro combustível, suas tábuas e seus cabos de ferramenta. Plante algumas árvores longe da borda, para as mudas não caírem no vazio."]
+      },
       "tasks": [ { "type": "item", "item": "minecraft:oak_sapling", "count": 8 } ],
       "rewards": [
         { "type": "item", "item": "minecraft:birch_sapling", "count": 2 },
@@ -443,6 +457,46 @@
       },
       "tasks": [ { "type": "item", "item": "#minecraft:beds" } ],
       "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    },
+
+    {
+      "key": "starfall",
+      "x": 6, "y": -5, "shape": "circle", "optional": true,
+      "icon": "modpack:fallen_star",
+      "deps": ["night_shift"],
+      "title": { "en": "Catch a Falling Star", "pt": "Pegue uma Estrela Cadente" },
+      "subtitle": { "en": "Clear nights only", "pt": "Só em noites limpas" },
+      "description": {
+        "en": [
+          "On a clear night, keep an eye on the sky. Now and then a &6star falls&r on an island: the chat calls it, a trail of light comes down, and a glowing star lands near one of you.",
+          "Pick it up before it fades. Crafted with three glass bottles, a star gives three &ebottles o' enchanting&r."
+        ],
+        "pt": [
+          "Numa noite limpa, fique de olho no céu. De vez em quando uma &6estrela cai&r numa ilha: o chat avisa, um rastro de luz desce e uma estrela brilhante pousa perto de um de vocês.",
+          "Pegue antes que ela se apague. Com três frascos de vidro, uma estrela vira três &efrascos de experiência&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:fallen_star" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 3 } ]
+    },
+    {
+      "key": "experienced",
+      "x": 10, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:experience_bottle",
+      "deps": ["fishing"],
+      "title": { "en": "Bottled Wisdom", "pt": "Sabedoria Engarrafada" },
+      "description": {
+        "en": [
+          "Bottles o' enchanting come from fishing boxes and fallen stars. Three of them on a tinker station, next to your tool, add the &6Experienced&r modifier: every block mined and every monster slain gives more XP.",
+          "&7It uses an upgrade slot and stacks up to five times.&r"
+        ],
+        "pt": [
+          "Frascos de experiência vêm das caixas da pesca e das estrelas cadentes. Três deles na estação do ferreiro, junto com a ferramenta, dão o modificador &6Experiente&r: cada bloco minerado e cada monstro abatido rende mais XP.",
+          "&7Ele usa um espaço de melhoria e acumula até cinco vezes.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:experience_bottle", "count": 3 } ],
+      "rewards": [ { "type": "xp", "value": 30 } ]
     }
   ]
 }

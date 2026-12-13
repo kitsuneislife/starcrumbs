@@ -6,6 +6,9 @@ JEIEvents.hideItems(event => {
     'farmersdelight:flint_knife', 'farmersdelight:iron_knife', 'farmersdelight:golden_knife',
     'farmersdelight:diamond_knife', 'farmersdelight:netherite_knife',
     'aquaculture:iron_fillet_knife', 'aquaculture:gold_fillet_knife', 'aquaculture:diamond_fillet_knife',
-    'aquaculture:neptunes_bounty', /^aquaculture:neptunium_/
+    'aquaculture:neptunes_bounty', /^aquaculture:neptunium_/,
+    // P10-L11 (D-108): the tin can and the goldfish only ever made metal
+    // nuggets, so they no longer come up on the line.
+    'aquaculture:tin_can', 'aquaculture:goldfish'
   ])
 })

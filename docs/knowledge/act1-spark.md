@@ -87,6 +87,41 @@ The cozy layer, 2026-12-12 (D-045 to D-052; hub design in [hub-seasons-kitchen.m
 - **Tests:** `tools/tests/act1.txt` (Almanac season reads, fishing boxes free of metal and gems) [measured 2026-12-12, all pass].
 - **Starter kit:** owned by L6 (`starter_inventory.json5`). L6 added 2 carrots and 2 potatoes, since the game starts in early spring and the kit wheat is out of season (D-063).
 
+## Expansion (P10, L11)
+Act 1 explains itself and its cozy loop pays into tech, 2026-12-12 (D-105 to D-110; research map in [research/notes/2026-12-12-p10-l11-act1-purpose.md](research/notes/2026-12-12-p10-l11-act1-purpose.md)). No new mod.
+
+### Purpose pattern (D-106, for every act)
+Every item a player meets says why it is there. One client script per lote (`kubejs/client_scripts/act<N>_purpose.js`), text in that lote's `tools/strings.d/l<NN>.jsonc`, English and Portuguese:
+
+| Case | Line | Colour | Key |
+|---|---|---|---|
+| The item exists but a later act unlocks it | `Act N: how to unlock it` (pt `Ato N: ...`) | gold | `modpack.purpose.act<N>.<key>` |
+| An intermediate, reworked or odd item | `Used for: what it feeds` (pt `Serve para: ...`) | dark aqua | `modpack.purpose.act<N>.<key>` |
+| A mechanic no recipe shows (in-world crafting, events, loot) | a JEI information page | default | `modpack.jei.act<N>.<key>` |
+
+- One line per item, under about 60 characters, naming the next concrete step ("needs iron, melted from zombies"), not a category. Several items may share a key.
+- Keys carry the act, so two lotes never define the same key (the build throws on duplicates). If two lotes give the same item a line, the merge keeps the one of the act where the player meets it.
+- The script holds two maps (item to locked key, item to used-for key) and one map of JEI pages; see `act1_purpose.js`. The Welcome *tools* quest teaches the two colours.
+
+### What L11 adds
+- **Purpose layer:** 15 gold lines (cooking pot, stove, skillet, bucket, iron and gold rods and hooks, slicer, sprinkler, white sail, rope and hose pulley, calendar, season sensor), 31 aqua lines (dripstone, cauldron, stonecutter, mud, clay, grout, seared brick, the knives, straw, canvas, rope, bark, compost, rich soil, every fishing junk item, the food book, the fallen star, bottles o' enchanting) and 9 JEI pages (cobblestone generator, mud, clay drying, dripstone lava, straw, seeds, rich soil, fishing boxes, the fallen star).
+- **Links into tech (D-105):** `kubejs/server_scripts/act1_links.js` makes Create's white sail and hose pulley take FD canvas and the rope pulley take FD rope. The hose pulley needed a dried kelp block before, which a plains island never fishes up, so it was unreachable.
+- **Starfall (D-107):** on a clear night (time 13000 to 22000, no rain) each team with a member in the overworld rolls once: half the time, 10 s to 2 min later, a star falls beside one member. The team reads it in chat, an end-rod trail comes down and a glowing Fallen Star (`modpack:fallen_star`) lands on the ground nearby, or at the player's feet over the void. It despawns after about 15 minutes. Nothing is placed or broken, so the island guard has nothing to stop. A star plus three glass bottles makes three bottles o' enchanting: one level of Tinkers *Experienced*. Scoreboard `modpack_l11` (`#night`, `#stars`); `/act1 starfall <x> <y> <z>` and `/act1 selftest` need permission 2.
+- **Fishing junk (D-108):** the junk table drops tin can and goldfish, which lost their only uses to D-048, and both are hidden in JEI; algae, the one junk with no use, composts (4 algae, 2 straw, 2 bone meal, dirt to organic compost).
+- **Quests:** Act 1 *starfall* ("Catch a Falling Star", after *night_shift*) and *experienced* ("Bottled Wisdom", after *fishing*); descriptions for *crushed* and *saplings*. Welcome: the *tools* quest explains the two tooltip colours, and *road_ahead* lists the six acts and the hubs. Seasons & Kitchen: *straw* (canvas and rope) and *rich_soil*. Workshop (band y 30): *l11_sails* (windmill bearing and 8 sails), *l11_autofarm* (harvesters and a sprinkler) and the hourly *l11_brickworks* contract (512 seared bricks for 6 emeralds, D-109).
+
+### Progression chains
+- Tinkers dagger or a fillet knife → FD straw → canvas → Create windmill sails (Act 2).
+- FD straw → rope → Create rope pulley (Act 2).
+- FD canvas → Create hose pulley (Act 2; unreachable before).
+- Starfall fallen star and fishing boxes → bottles o' enchanting → Tinkers Experienced (Act 1).
+- Aquaculture algae → FD organic compost → rich soil → faster crops for the kitchen.
+
+Enforced by the recipes above, checked by `tools/audit/progression.d/l11.jsonc` (`expect`) and `/act1 selftest`, taught by the quests named above.
+
+### Tests
+`tools/tests/act1.txt`: 48 junk rolls without tin can or goldfish, `/act1 starfall` drops a star and counts it, the night flag follows a clear night and the day, and `/act1 selftest` (sail, pulleys, star bottling, algae compost, the Experienced recipe). [measured 2026-12-12: 12 new checks, 143 of 143 console tests pass, audit 0/0/0, 0 ERROR/FATAL.] The tooltip and JEI maps were run once on the server with fake events: every item id exists and every line resolves [measured]; how they look needs a client launch.
+
 ## Gate
 - **Act 1 is done when** the team has a working smeltery (controller, drain, fuel tank).
 - The progression audit shows no skips up to Act 1 [measured 2026-12-12].

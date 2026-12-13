@@ -73,7 +73,9 @@
           "&b Jade&r: look at a block to see what it is and what it holds.",
           "&b Mouse Tweaks&r: drag to move stacks, scroll to move single items.",
           "&b Trash slot&r: next to your inventory.",
-          "&b Corpse&r: when you die, your items wait in a corpse where you fell."
+          "&b Corpse&r: when you die, your items wait in a corpse where you fell.",
+          "",
+          "&eEvery item says why it is here.&r Hover it: a &6gold line&r (\"Act 2: ...\") tells you which act unlocks it and how; an &3aqua line&r (\"Used for: ...\") tells you what it is for. In JEI, items with a hidden trick (mud, clay, lava, straw, seeds) have an &binformation&r page."
         ],
         "pt": [
           "Alguns ajudantes estão sempre ligados:",
@@ -81,7 +83,9 @@
           "&b Jade&r: olhe para um bloco para ver o que ele é e o que guarda.",
           "&b Mouse Tweaks&r: arraste para mover pilhas, role a rodinha para mover um item.",
           "&b Lixeira&r: ao lado do seu inventário.",
-          "&b Corpse&r: quando você morre, seus itens esperam num corpo onde você caiu."
+          "&b Corpse&r: quando você morre, seus itens esperam num corpo onde você caiu.",
+          "",
+          "&eTodo item diz por que está aqui.&r Passe o mouse: uma &6linha dourada&r (\"Ato 2: ...\") diz qual ato libera o item e como; uma &3linha azul&r (\"Serve para: ...\") diz para que ele serve. No JEI, itens com um truque escondido (lama, argila, lava, palha, sementes) têm uma página de &binformação&r."
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
@@ -108,6 +112,40 @@
       },
       "tasks": [ { "type": "checkmark" } ],
       "rewards": [ { "type": "item", "item": "minecraft:bread", "count": 4 } ]
+    },
+    {
+      "key": "road_ahead",
+      "x": 9, "y": 0, "shape": "circle", "optional": true,
+      "icon": "minecraft:map",
+      "deps": ["claim"],
+      "title": { "en": "The Road Ahead", "pt": "O Caminho Pela Frente" },
+      "subtitle": { "en": "Six acts and their hubs", "pt": "Seis atos e seus capítulos de apoio" },
+      "description": {
+        "en": [
+          "The pack is a story in six acts. Each one opens the next with a single item:",
+          "&6 I. Spark&r: from a bare rock to your first smeltery.",
+          "&6 II. Smeltery&r: turn monsters into metal; the first Create machines.",
+          "&6 III. Slime & Brass&r: tame slime, forge brass, break the seal.",
+          "&6 IV. Nether&r: below the sky, a world on fire.",
+          "&6 V. Blaze&r: the forge burns white-hot.",
+          "&6 VI. End&r: become a legend. Then Ascension, the climb after the story.",
+          "",
+          "Beside the acts, the hub chapters never close: &bSeasons & Kitchen&r, &bBestiary&r, &bMarket&r, &bCo-op&r, &bDungeons&r and &bWorkshop&r. Anything an act has not unlocked yet says so on its tooltip, in gold."
+        ],
+        "pt": [
+          "O pack é uma história em seis atos. Cada um abre o seguinte com um único item:",
+          "&6 I. Faísca&r: de uma pedra pelada à sua primeira fundição.",
+          "&6 II. Fundição&r: transforme monstros em metal; as primeiras máquinas do Create.",
+          "&6 III. Slime & Latão&r: dome o slime, forje latão, rompa o selo.",
+          "&6 IV. Nether&r: abaixo do céu, um mundo em chamas.",
+          "&6 V. Chama&r: a forja arde em brasa branca.",
+          "&6 VI. Fim&r: torne-se uma lenda. Depois vem a Ascensão, a escalada após a história.",
+          "",
+          "Ao lado dos atos, os capítulos de apoio nunca fecham: &bEstações e Cozinha&r, &bBestiário&r, &bMercado&r, &bCooperativa&r, &bMasmorras&r e &bOficina&r. Tudo que um ato ainda não liberou avisa na dica do item, em dourado."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp", "value": 10 } ]
     }
   ]
 }
