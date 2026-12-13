@@ -1,0 +1,33 @@
+{
+  "name": "idas:enchantingtower",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "idas:enchantingtowers/redenchantingtower",
+        "processors": "modpack:wilds/hoard_swap",
+        "projection": "rigid",
+        "element_type": "integrated_api:integrated_api_single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "idas:enchantingtowers/orangeenchantingtower",
+        "processors": "modpack:wilds/hoard_swap",
+        "projection": "rigid",
+        "element_type": "integrated_api:integrated_api_single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "idas:enchantingtowers/blueenchantingtower",
+        "processors": "modpack:wilds/hoard_swap",
+        "projection": "rigid",
+        "element_type": "integrated_api:integrated_api_single_pool_element"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#integrated_villages:collections/dark_oak_forests",
+      "required": false
+    },
+    {
+      "id": "#integrated_villages:collections/any_taiga",
+      "required": false
+    }
+  ]
+}

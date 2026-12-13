@@ -229,3 +229,9 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Bridge festival.** One day a season the Almanac calls "Bridge Day": islands linked by a lit bridge get lanterns hung on it and fireworks at its middle [inferred].
 - **Tide totem far from the centre.** With a 128-block home radius, an Iron Tide farm must sit near the island; a totem item that moves the tide's centre to where it stands, inside the home cell, would let players lay out bigger farms [inferred].
 - **Wilds waystone hunt.** The first wild waystone found by each island names itself after that island ("Oakhaven's Lookout"), so the Wilds map fills with island names [inferred].
+## P13 L26
+- **Sky dungeons from Dungeons Arise.** Its heavenly challenger, conqueror and rider (y 150) and the small blimp are built for open sky; copied as our own structures with Act 1 spawners and our loot, they would be the Wilds' rare landmarks. Dropped with the mod for now (D-267). [inferred]
+- **Act-gated salvage.** A wrench or Create deployer recipe that strips a village fixture (lantern, bell, rails) only after the act its metal belongs to, instead of the finite trickle of D-269. [inferred]
+- **Way signs that point home.** A Supplementaries way sign placed on a player island could name the nearest Wilds village, so signposts become the Archipelago's road network. [inferred]
+- **Stickers for L27.** First Wilds village visited, boarding an airship, the Tinker's Workshop, the bazaar, a cartographer's map bought, a full trade level with one villager. [inferred]
+- **Village festival stalls.** On an Almanac festival day the marketstead's stalls could sell that festival's dish. [inferred]

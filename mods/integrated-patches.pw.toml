@@ -1,0 +1,13 @@
+name = "Integrated Patches"
+filename = "integrated_patches v1.3.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yysh5NsL/versions/xquDI44k/integrated_patches%20v1.3.0-1.20.1.jar"
+hash-format = "sha512"
+hash = "96d332491f8661d25a4cf43eebd252015dc25386db5383510d646ec607cda381375fd54dd24f72e61f03f32bbaa4bdea9e722eab78db2763cafc925d9587f639"
+
+[update]
+[update.modrinth]
+mod-id = "Yysh5NsL"
+version = "xquDI44k"

@@ -47,7 +47,9 @@
     mob_metal: ['minecraft:iron_ingot', 'minecraft:copper_ingot', 'minecraft:gold_ingot', 'minecraft:emerald',
       'tconstruct:smeltery_controller'],
     storm_gold: ['minecraft:lightning_rod', 'minecraft:gold_ingot', 'minecraft:pig_spawn_egg'],
-    iron_tide: ['tconstruct:smeltery_controller', 'minecraft:zombie_head']
+    iron_tide: ['tconstruct:smeltery_controller', 'minecraft:zombie_head'],
+    // P13 L26 (Wilds structures): what Wilds villagers trade, tools/strings.d/l26.jsonc.
+    villages: ['minecraft:emerald', 'minecraft:villager_spawn_egg']
   }
 
   ItemEvents.tooltip(event => {

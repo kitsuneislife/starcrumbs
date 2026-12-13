@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "integrated_villages:tavern_village",
+    "integrated_villages:marketstead_village",
+    "integrated_villages:cabin_village",
+    "integrated_villages:mossy_mounds",
+    "integrated_villages:oasis_village",
+    "integrated_villages:kutcha_village",
+    "integrated_villages:clockwork_village",
+    "integrated_villages:mediterranean_village"
+  ]
+}

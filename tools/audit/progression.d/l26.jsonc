@@ -1,0 +1,48 @@
+// Lote L26 (P13, Wilds structures): docs/knowledge/wilds-structures.md.
+{
+  "sources": {
+    "1": [
+      // Village trades (VillagersTradingPlus, kubejs/data/modpack/default_villager_trades):
+      // novice barters need no emeralds, so an Act 1 visitor gets these.
+      "minecraft:bread", "minecraft:pumpkin_seeds", "minecraft:melon_seeds", "minecraft:cooked_porkchop",
+      "minecraft:cooked_chicken", "minecraft:cooked_cod", "minecraft:dried_kelp", "minecraft:white_wool",
+      "minecraft:white_carpet", "minecraft:flint", "minecraft:stick", "minecraft:leather", "minecraft:item_frame",
+      "minecraft:book", "minecraft:paper", "minecraft:map", "minecraft:candle", "minecraft:bone_meal",
+      "minecraft:bricks", "minecraft:stone_bricks", "minecraft:charcoal", "minecraft:campfire", "minecraft:ladder",
+      "minecraft:torch", "minecraft:arrow", "minecraft:honey_bottle", "minecraft:glass", "minecraft:glass_pane"
+    ],
+    "2": [
+      // Blocks a Wilds structure keeps after the hoard swap (D-269): the fixture
+      // trickle. The Wilds start past 1000 blocks of open void, an Act 2 trip.
+      "minecraft:lantern", "minecraft:soul_lantern", "minecraft:chain", "minecraft:iron_bars", "minecraft:rail",
+      "minecraft:powered_rail", "minecraft:bell", "minecraft:hopper", "minecraft:smithing_table",
+      "minecraft:blast_furnace", "minecraft:cauldron", "minecraft:iron_door", "minecraft:iron_trapdoor",
+      "minecraft:tripwire_hook", "minecraft:piston", "minecraft:sticky_piston",
+      "minecraft:heavy_weighted_pressure_plate", "minecraft:light_weighted_pressure_plate",
+      "create:cut_ochrum", "create:asurine_pillar", "create:crimsite_pillar", "create:veridium_pillar",
+      "create:industrial_iron_block", "create:polished_cut_ochrum", "create:polished_cut_veridium",
+      // Emerald trades (emeralds are Act 2: witch melting, the Market).
+      "farmersdelight:cabbage_seeds", "farmersdelight:tomato_seeds", "supplementaries:flax_seeds",
+      "farmersdelight:onion", "farmersdelight:rice", "minecraft:pumpkin_pie", "minecraft:cake",
+      "farmersdelight:apple_pie", "farmersdelight:rich_soil", "farmersdelight:organic_compost",
+      "minecraft:rabbit_stew", "farmersdelight:bacon", "minecraft:cooked_mutton", "minecraft:cooked_beef",
+      "farmersdelight:smoked_ham", "minecraft:sweet_berries", "farmersdelight:dumplings", "minecraft:cooked_salmon",
+      "minecraft:lily_pad", "minecraft:sea_pickle", "farmersdelight:fish_stew", "minecraft:pufferfish",
+      "minecraft:red_dye", "minecraft:yellow_dye", "minecraft:blue_dye", "minecraft:green_dye", "minecraft:purple_dye",
+      "minecraft:light_blue_dye", "minecraft:pink_dye", "minecraft:white_banner", "minecraft:red_banner",
+      "minecraft:light_blue_banner", "minecraft:painting", "supplementaries:flag_white", "minecraft:feather",
+      "minecraft:string", "minecraft:target", "minecraft:fletching_table", "farmersdelight:canvas",
+      "minecraft:leather_horse_armor", "minecraft:saddle", "minecraft:bookshelf", "minecraft:writable_book",
+      "minecraft:ink_sac", "minecraft:glow_ink_sac", "minecraft:chiseled_bookshelf", "minecraft:name_tag",
+      "supplementaries:globe", "minecraft:white_candle", "minecraft:glow_berries", "minecraft:glass_bottle", "minecraft:blackstone",
+      "minecraft:white_stained_glass", "minecraft:light_blue_stained_glass", "minecraft:glow_item_frame",
+      "supplementaries:candle_holder", "minecraft:mud_bricks", "minecraft:polished_andesite",
+      "minecraft:dripstone_block", "minecraft:terracotta", "minecraft:white_glazed_terracotta",
+      "minecraft:orange_glazed_terracotta", "minecraft:decorated_pot", "minecraft:polished_blackstone_bricks",
+      "minecraft:chiseled_polished_blackstone", "minecraft:armor_stand", "minecraft:scaffolding",
+      "farmersdelight:rope", "minecraft:grindstone", "minecraft:crafting_table", "minecraft:skeleton_skull",
+      "minecraft:honeycomb", "minecraft:honey_block", "minecraft:beehive", "farmersdelight:honey_cookie",
+      "minecraft:filled_map"
+    ]
+  }
+}

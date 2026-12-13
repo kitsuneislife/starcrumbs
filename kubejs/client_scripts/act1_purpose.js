@@ -69,7 +69,10 @@
     'aquaculture:lockbox': 'fishing_box',
     'aquaculture:treasure_chest': 'fishing_box',
     'aquaculture:message_in_a_bottle': 'message_in_a_bottle',
-    'solcarrot:food_book': 'food_book'
+    'solcarrot:food_book': 'food_book',
+    // P13 L26 (Wilds structures): flax, text in tools/strings.d/l26.jsonc.
+    'supplementaries:flax': 'flax',
+    'supplementaries:flax_seeds': 'flax_seeds'
   }
   // JEI page key -> items it is shown on.
   let INFO = {

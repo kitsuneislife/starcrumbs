@@ -1,0 +1,27 @@
+{
+  "structures": [
+    {
+      "structure": "idas:bazaar",
+      "weight": 3
+    },
+    {
+      "structure": "idas:tinkers_workshop",
+      "weight": 3
+    },
+    {
+      "structure": "idas:windswept_shrine",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "salt": 169480678,
+    "spacing": 48,
+    "separation": 24,
+    "type": "integrated_api:advanced_random_spread",
+    "super_exclusion_zone": {
+      "chunk_count": 2,
+      "other_set": "#idas:rare_avoid"
+    },
+    "min_distance_from_world_origin": 1200
+  }
+}
