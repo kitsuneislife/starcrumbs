@@ -86,7 +86,7 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 ## Act 4 review (P11 L20, see [act4-nether.md](act4-nether.md#review-p11-l20))
 - **Built:** livingrock pedestals, a cobalt reforging table, a mana diamond arcane anvil, quests for writing spells, the arcane anvil and a Tinkers grimoire, JEI pages for the heart, the ember and the convergence.
 - **Ember Night (moon phase 6).** A second act 4 event on the waning crescent: blaze spawners on awake islands spawn a "cinder blaze" that melts into twice the cinder essence. Left out (D-200) until the Arcane Convergence is playtested; phase 6 stays free for it.
-- **Salvaging table from Tinkers parts.** The salvaging table (`mod_entry_gates.js`) still takes a vanilla iron pickaxe and axe; a Tinkers pick head and small axe head would say "this table takes gear apart" in Tinkers' own words.
+- **Salvaging table from Tinkers parts** (done in P11-L23, D-226). The salvaging table (`mod_entry_gates.js`) still takes a vanilla iron pickaxe and axe; a Tinkers pick head and small axe head would say "this table takes gear apart" in Tinkers' own words.
 - **Botania runes into Iron's runes.** Iron's school runes could take the matching Botania rune (fire, water, earth, air) as their core: two rune systems that would finally meet. Costly (the runic altar per rune), so test in play first.
 - **Soulstone with a job.** With mob crops gone, soulstone only builds the awakening altar; soulstone bricks as the casing of a Gateways or Apotheosis block would give the Nether ore a reason to be mined in bulk.
 - **Spellblade contract.** A Market contract that buys a Tinkers sword carrying Construct's Casting's spellblade modifier.
@@ -188,3 +188,10 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider: an Act III capstone page.** A bestiary page (band y 58 to 60) that waits for every Act 3 creature page and the seal, and pays a basic dungeon key or a gate pearl [unverified balance].
 - **To consider: a Munchdew slime farm.** Botania's Munchdew eats leaves; a quest pairing it with the slime tree farm (slime leaves into mana) would teach a second generating flower in Act 3 [unverified: whether slime leaves count as leaves for it].
 - **To consider: brass funnels and tunnels.** An optional quest after brass casing that teaches filtered funnels and a tunnel splitting a belt, the pieces of Create's second tier no quest shows yet.
+
+## Integration review (P11 L23, see [integration-review.md](integration-review.md))
+- **Built:** one purpose script per act (D-224), Botania Act III gear retired (D-225), the salvaging table from Tinkers heads (D-226), the Wither as the Act IV nether star with a bestiary page (D-227), bloodshroom from ichor for blazewood (D-228), hub rows by act (D-229), Ignis and Monstrosity pages (D-230), the blaze pearl and advanced key in the Act IV market row (D-232).
+- **To consider: a Gaia ritual quest.** The Gaia Guardian is reachable in Act V (beacon from the Wither's star, pylons, terrasteel) but no quest names it; a Botania page in the Act V row that pays Gaia spirit toward the terrasteel tools would close the Botania line [unverified balance].
+- **To consider: a Wither altar contract.** A Market contract that buys a nether star for a fixed emerald price, so a team that fought the Wither can sell the spare to a team that cannot.
+- **To consider: a Wither arena in the Nether.** A Dungeons or Bestiary quest that hands a small obsidian arena template, since the Wither breaks every block of a wooden island.
+- **To consider: ichor on the Slime Moon.** Ichor melts from ichor slime balls; a Slime Moon variant (phase 0) that also spawns ichor slimes near Act V players would tie the Act III event to the Act V bloodshroom tree [unverified balance].
