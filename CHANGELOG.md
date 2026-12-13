@@ -76,9 +76,18 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Vertical integration review (P11 L23): blazewood is craftable (ichor turns earth slime saplings into bloodshroom); the Wither is the Act 4 nether star source; Botania Act 3 gear removed; the salvaging table takes Tinkers heads; every `/act<N>` sub-command checks operator rights; one tooltip key shape and one set of Portuguese terms across acts.
 - Sky and HUD polish (P12): Botania's Garden of Glass sky in every overworld with the six acts as planets and a new aurora; a moon per phase that shows its night event (slime moon, star shower, iron tide, convergence ring, comet); a pixel sun; Better Clouds (client); a wooden moon plaque under the Stardew HUD with tonight's moon, its event or "???" and the 8-night calendar; pixel-exact season icons.
 - Amendments (decor only): wall lanterns, skull piles and candles, carpeted stairs, hanging flower pots, items on signs and tool hooks; its lectern screen and fire tweaks are off (D-304).
+- Bushier flora (D-305): Serene Shrubbery flowers and bushes with cross-pollination into new colours, Quark fallen logs and mushroom fairy rings, and boat and swimming wakes (Wakes Reforged). A new album sticker, "A New Colour", for the first hybrid flower.
+
+### Removed
+- Grassier Grass: the flowers, bushes and logs above give the floor its life at a fraction of the GPU cost (D-305).
 
 ### Fixed
 - Creating a singleplayer world crashed: More Density Functions was server-only, so the client lacked `moredfs:radius` that the Archipelago terrain uses. It now installs on both sides.
+- Quest titles and chapters with "&" (Slime & Brass, Seasons & Kitchen) showed "Invalid formatting": the generator escapes "& " for the quest book.
+- Littlestar never greeted a new player: the onboarding, the stall guide, her bubble and her chat lines failed on Java calls that only run with a player online; the Commons island check failed the same way. All five calls fixed.
+- The first night of a new world no longer announces the Slime Moon; it is quiet, and the next event is the Star Shower.
+- The album chapter sits right after Ascension in the quest book instead of last.
+- The HUD no longer logs "Unknown Painter type" at login.
 
 ### Changed
 - Polish (P12): a title card and chime when an event night falls, a countdown to the next event on quiet nights, festival pennant next to the date while the season festival is open, and an island birthday each season with fireworks and a cake.

@@ -33,11 +33,15 @@ function ConvertTo-SnbtDouble($n) { ([double]$n).ToString('0.0###', [Globalizati
 
 $lang = @{ en = [ordered]@{}; pt = [ordered]@{} }
 $seenIds = @{}
-function Add-Text([string]$key, $text, [string]$where) {
+# FTB Quests reads & as a formatting code (&6, &r) and rejects "& " with
+# "Invalid formatting", so quest-book text escapes & before whitespace.
+# Script strings ($ftb = $false) go through vanilla translation, which would
+# show the backslash.
+function Add-Text([string]$key, $text, [string]$where, [bool]$ftb = $true) {
   if ($null -eq $text) { return $null }
   foreach ($l in 'en', 'pt') {
     if ([string]::IsNullOrEmpty($text.$l)) { throw "$where is missing '$l' text" }
-    $lang[$l][$key] = $text.$l
+    $lang[$l][$key] = if ($ftb) { $text.$l -replace '&(?=\s|$)', '\&' } else { $text.$l }
   }
   return ConvertTo-SnbtString "{$key}"
 }
@@ -246,7 +250,7 @@ foreach ($sf in $stringFiles) {
   $strings = Get-Content $sf.FullName -Raw | ConvertFrom-Json
   foreach ($p in $strings.PSObject.Properties) {
     if ($lang.en.Contains($p.Name)) { throw "$($sf.Name): string $($p.Name) is already defined" }
-    [void](Add-Text $p.Name $p.Value "$($sf.Name) $($p.Name)")
+    [void](Add-Text $p.Name $p.Value "$($sf.Name) $($p.Name)" $false)
   }
 }
 

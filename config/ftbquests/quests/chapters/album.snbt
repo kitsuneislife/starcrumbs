@@ -2,7 +2,7 @@
 	id: "5229CE88D5FE9464"
 	filename: "album"
 	group: ""
-	order_index: 26
+	order_index: 19
 	icon: "modpack:fallen_star"
 	title: "{modpack.chapter.album.title}"
 	subtitle: ["{modpack.chapter.album.subtitle}"]
@@ -60,6 +60,8 @@
 		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3E2B3618318756C4" }
 		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.storm_gold.hint}"] }
 		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1DB4B638711D8789" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.cross_pollinated.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 9.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "59B85A36E9FAD728" }
 		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 8.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
 		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 6.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.together}"] }
 		{ image: "item:minecraft:cake", x: 11.625d, y: 5.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.together}"] }
@@ -388,6 +390,18 @@
 			description: ["{modpack.quest.album.storm_gold.desc0}"]
 			invisible: true
 			tasks: [{ id: "4D1799EF3BEAAE75", type: "gamestage", stage: "album_storm_gold" }]
+		}
+		{
+			id: "59B85A36E9FAD728"
+			x: 3.5d
+			y: 9.25d
+			shape: "none"
+			size: 1.0d
+			icon: "serene_shrubbery:sunset_foxglove"
+			title: "{modpack.quest.album.cross_pollinated.title}"
+			description: ["{modpack.quest.album.cross_pollinated.desc0}"]
+			invisible: true
+			tasks: [{ id: "0B72875C1D401454", type: "gamestage", stage: "album_cross_pollinated" }]
 		}
 		{
 			id: "518A70F926289FFD"

@@ -137,6 +137,11 @@
       "title": { "en": "Storm Gold", "pt": "Ouro da Tempestade" },
       "hint": { "en": "Lightning leaves gold behind. With a friend.", "pt": "O raio deixa ouro. Com um amigo." },
       "line": { "en": "Gold from the sky! Like me, but shinier.", "pt": "Ouro do céu! Tipo eu, só que mais brilhante." } },
+    { "key": "cross_pollinated", "page": "island", "icon": "serene_shrubbery:sunset_foxglove",
+      "trigger": { "script": "little_star/album.js (first hybrid flower in the inventory)" },
+      "title": { "en": "A New Colour", "pt": "Uma Cor Nova" },
+      "hint": { "en": "Plant two flowers side by side. Wait.", "pt": "Planta duas flores lado a lado. Espera." },
+      "line": { "en": "A colour nobody planted! The flowers did it.", "pt": "Uma cor que ninguém plantou! Foram as flores." } },
 
     // ----------------------------------------------------------- together
     { "key": "guest", "page": "together", "icon": "minecraft:oak_door",

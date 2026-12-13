@@ -276,6 +276,7 @@ global.littleStarQuestIds = {
   "album/birthday":"102F246E5ED72E23",
   "album/comet":"2AEFB2451ABB9A35",
   "album/convergence":"6B2D2302BD6578C0",
+  "album/cross_pollinated":"59B85A36E9FAD728",
   "album/ember_awake":"3E2B3618318756C4",
   "album/fellowship":"20ECF035310FEE9B",
   "album/festival_autumn":"1575BA803E127653",

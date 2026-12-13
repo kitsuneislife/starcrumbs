@@ -57,7 +57,7 @@ function Get-AlbumChapter($album) {
       $s = $onPage[$i]; $pos = Get-AlbumSlot $p $i
       $hintKey = "modpack.album.$($s.key).hint"
       [void](Add-Text $hintKey $s.hint "album $($s.key) hint")
-      [void](Add-Text "modpack.album.$($s.key).line" $s.line "album $($s.key) line")
+      [void](Add-Text "modpack.album.$($s.key).line" $s.line "album $($s.key) line" $false)
       [void](Add-Text "modpack.album.$($s.key).title" $s.title "album $($s.key) title")
       $slot = if ($s.secret) { 'slot_secret' } else { 'slot' }
       $images += [pscustomobject]@{ image = "$tex/$slot.png"; x = $pos.x; y = $pos.y; width = 1.5; height = 1.5; order = -4; hover = $hintKey }
@@ -81,9 +81,9 @@ function Get-AlbumChapter($album) {
     description = [pscustomobject]@{ en = @('&6Every sticker. The cover turned gold.'); pt = @('&6Todas as figurinhas. A capa ficou dourada.') }
     tasks = @([pscustomobject]@{ type = 'gamestage'; stage = 'album_complete' })
   }
-  foreach ($k in $album.lines.PSObject.Properties) { [void](Add-Text "modpack.album.line.$($k.Name)" $k.Value "album line $($k.Name)") }
+  foreach ($k in $album.lines.PSObject.Properties) { [void](Add-Text "modpack.album.line.$($k.Name)" $k.Value "album line $($k.Name)" $false) }
   return [pscustomobject]@{
-    key = 'album'; order = 26; icon = 'modpack:fallen_star'; _file = 'album/album.jsonc'
+    key = 'album'; order = 19; icon = 'modpack:fallen_star'; _file = 'album/album.jsonc'
     title = [pscustomobject]@{ en = 'Littlestar''s Album'; pt = 'Álbum da Estrelinha' }
     subtitle = [pscustomobject]@{ en = 'The moments our island lived'; pt = 'Os momentos que nossa ilha viveu' }
     hideLines = $true

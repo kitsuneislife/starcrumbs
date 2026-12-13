@@ -20,6 +20,13 @@
   let SWEEP_TICKS = 100
   let FALLEN_STAR = 'modpack:fallen_star'
   let HER_NAMES = ['littlestar', 'little star', 'estrelinha']
+  // Serene Shrubbery's #serene_shrubbery:hybrid_flowers (2.4.0): colours that
+  // only come from cross-pollination, never from worldgen.
+  let HYBRID_FLOWERS = ['orange_pansies', 'pink_pansies', 'sunset_foxglove', 'halloween_pansies',
+    'halloween_hydrangea', 'halloween_foxglove', 'panola_pink_pansies', 'blue_frost_pansies',
+    'sunrise_pansies', 'golden_lupine', 'sky_blue_lupine', 'manhattan_lights_lupine',
+    'candy_mountain_foxglove', 'lavender_foxglove', 'pink_hydrangea', 'purple_hydrangea',
+    'green_hydrangea'].map(id => `serene_shrubbery:${id}`)
   let BY_KEY = {}
   let BY_STAGE = []
   let BY_QUEST = {}
@@ -155,10 +162,16 @@
   })
 
   // A fallen star in the inventory: the first wish; renamed after her: a secret.
+  // A hybrid flower in the inventory: the first cross-pollinated garden.
   PlayerEvents.inventoryChanged(event => {
     try {
       let item = event.item
-      if (item == null || String(item.id) != FALLEN_STAR) return
+      if (item == null) return
+      if (HYBRID_FLOWERS.indexOf(String(item.id)) >= 0) {
+        award(event.player, 'cross_pollinated')
+        return
+      }
+      if (String(item.id) != FALLEN_STAR) return
       award(event.player, 'wish_caught')
       if (item.hasCustomHoverName()) {
         let name = String(item.getHoverName().getString()).trim().toLowerCase()
