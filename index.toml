@@ -34,7 +34,7 @@ hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "76b67c172e01e1053df1b9413c3b18793e6222da2da44603d6777cb067f6a0e9"
+hash = "c721b6855c5bd1108ce620e09aed93f339abc613a68bbd41a4d0d27c852d3cc2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -82,15 +82,15 @@ hash = "ace702e839ade4585155ff55b066baab027a11219e6f8ae6596a34a9f2cac178"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
-hash = "7537eda13949abcc009340a4a621449b7c94c422f957e3d4692c2dfe3c24e691"
+hash = "1812ef98306cccda0189149fe9af5fc11b772f81e59b77028185c4fdf3d6dc08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
+hash = "4c0b9ef5ae0de3f5986982324b390a5876f3e001b13118e7a794795b06f14713"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "b570dee9be0ae571dd341f5ae23f11c95d5ac7c8c547ff37123fbc9469e95621"
+hash = "b86f031c4d2061ddbe69a3ef95e122442fd8cca0420fe29891e1279f471dce61"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -186,15 +186,19 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "1ecfb643e06c8b23e9dd108377c90ab5dec38686b32eb54cb2c24587b9adfafe"
+hash = "5adcbff364434652346c610b49dde8c427a57ef3c1100d087f90416669013acd"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d9d1f5c1fcf681d40e8571c60b6556eeb78eda37ac04bde70f777c0a0a4e0ac1"
+hash = "3abc5982a58f9e7cf1d4a2025b0b3afe1acd33cec05c8c8c97e526fb4045cba0"
+
+[[files]]
+file = "kubejs/client_scripts/act1_purpose.js"
+hash = "74785d10e9b25c4fc1b34d1371cc9e32adefb51bfc7d454d510dec79ad771ff8"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
-hash = "aae8918b66ff9900552c2a583ee709a9604aa035d387e5ae1d4f7e9887d6311a"
+hash = "6c98159e7e0d7bc9f3d012dd242020cbf0806fb2e22f14fbc054c35f94f8c51d"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -211,6 +215,10 @@ hash = "729eb52afa54fd918d0ec0e53ed03304d289e66501c7538965a3b296214370f1"
 [[files]]
 file = "kubejs/data/aquaculture/loot_tables/box/treasure_chest.json"
 hash = "d2b54ace125dfbd4258df0a7d691b4dad65feaa858455ab8514cd72cb0075364"
+
+[[files]]
+file = "kubejs/data/aquaculture/loot_tables/gameplay/fishing/junk.json"
+hash = "55516745dde5ca4e3646269c19aae6d0e57baf767984fdf02a799a2e03ed2eca"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_tables/artifact.json"
@@ -309,8 +317,16 @@ file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json
 hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 
 [[files]]
+file = "kubejs/server_scripts/act1_links.js"
+hash = "f1c3590d4ddfd7580343bad3d087fc563213d782323f938a928707b4413ea55c"
+
+[[files]]
 file = "kubejs/server_scripts/act1_resources.js"
 hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
+
+[[files]]
+file = "kubejs/server_scripts/act1_starfall.js"
+hash = "99394c096a6207b727efacc6f92330f13f56967dd639c2192a616e64dd8c3c26"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"
@@ -395,6 +411,10 @@ hash = "ab14b373239f28d626b58842b7bf481c860fdf3da9193b8eb3a17f3bf19e03c8"
 [[files]]
 file = "kubejs/server_scripts/seasons_kitchen.js"
 hash = "2a50d2d8c42ff6980a7e6c3dd3fa68fd8686b344ccf10bf78c3cdd062ca8d102"
+
+[[files]]
+file = "kubejs/startup_scripts/act1_items.js"
+hash = "53d8db2d6fd88667a23ea1373e48e5a718997e5a5e953fa12da662a19d70fa74"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_items.js"
