@@ -214,3 +214,10 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 
 ## The Archipelago (proposed 2026-12-13, D-242)
 - **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]
+
+## P13 L27 (the Wilds loot, see [hub-wilds.md](hub-wilds.md))
+- **Built:** per-opener act loot in every wild chest, five relics for a curio dealer, village and dungeon wayfinders and a weathered chart that lead to unseen structures, a Wilds chapter and album page.
+- **A relic shelf.** A display block or a Market "museum" quest line that takes one of each relic for good and gives the island a plaque; the collector's version of selling. [inferred]
+- **Rumours from the dealer.** The curio dealer sells a "rumour" once a day: a chart to an epic structure (vault, throne, treasure) instead of the nearest landmark. Needs L26's final list for the epic tags. [inferred]
+- **A drifting crown hunt.** A seasonal event where one wild island per server holds a guaranteed crown, announced at dusk with a title card; whoever finds it first gets a sticker. [inferred]
+- **Weather in the Wilds.** Storms over the far islands make wild chests roll an extra goods pool, so a thunderstorm becomes a reason to fly out. [inferred]
