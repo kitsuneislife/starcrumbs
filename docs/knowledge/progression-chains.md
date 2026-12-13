@@ -38,6 +38,9 @@ Read each line as "product of mod A → what it unlocks in mod B". The act is th
 - P11 (L20): Botania livingrock → Mystical Agriculture infusion pedestal (D-196).
 - P11 (L20): Tinkers cobalt ingot → Apotheosis simple reforging table (D-196).
 - P11 (L20): Botania mana diamond → Iron's arcane anvil (D-196).
+- P11 (L23): Tinkers pick head + small axe head → Apotheosis salvaging table (D-226).
+- P11 (L23): wither skeleton skulls + soul sand → the Wither → nether star → beacon, augmenting table, Gaia ritual (D-227).
+- P11 (L23): act 4 blaze rods and advanced key → Market act 4 row (D-232).
 
 ## Act 5: Blaze ([act5-blaze.md](act5-blaze.md#progression-chains), L15)
 - Tinkers blazing blood (1500 °C) → the only fuel that melts draconium → Tinkers material `modpack:draconium`.
@@ -48,6 +51,7 @@ Read each line as "product of mod A → what it unlocks in mod B". The act is th
 - P11 (L21): C&A large connector → Draconic energy pylon.
 - P11 (L21): Create precision line → Market precision contract; Create Enchantment Industry experience drain → Market experience contract (D-210).
 - P11 (L21): blazing blood + necrotic bone → blazing bone → Tinkers Conducting tools, bow limbs, Drill Attack.
+- P11 (L23): earth slime sapling or seeds + ichor (spout) → bloodshroom → bloodshroom planks + blazing blood → blazewood (D-228).
 
 ## Act 6: End ([act6-end.md](act6-end.md), L16)
 - Dragon kill (heart + draconium dust) → awakened draconium by fusion.

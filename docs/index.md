@@ -22,6 +22,7 @@
 - [knowledge/expansion-p9.md](knowledge/expansion-p9.md): P9 charter: six lotes expand the acts, with themes, mod ownership, file ownership and the quality bar.
 - [knowledge/expansion-p10.md](knowledge/expansion-p10.md): P10 charter: six lotes add few strong mods, cross-mod progression chains (Draconic into Tinkers), automation, one event per act, item purpose; new pillar "depth before breadth".
 - [knowledge/expansion-p11.md](knowledge/expansion-p11.md): P11 charter: six act review lotes, then one vertical integration review (L23).
+- [knowledge/integration-review.md](knowledge/integration-review.md): the climb act by act, what each act hands to the next, and the P11 L23 cross-act decisions.
 - [knowledge/hub-seasons-kitchen.md](knowledge/hub-seasons-kitchen.md): Seasons & Kitchen hub, Island Almanac, festivals, kitchen, fishing, seed sources (P9 L5).
 - [knowledge/hub-coop.md](knowledge/hub-coop.md): the Co-op hub chapter, its stages, scripts and layout bands for other lotes (P9 L6).
 - [knowledge/hub-bestiary.md](knowledge/hub-bestiary.md): Bestiary hub, kill tiers and every new creature (act, spawn rule, what it melts into) (P9 L7).
@@ -32,7 +33,7 @@
 - [knowledge/progression-chains.md](knowledge/progression-chains.md): every cross-mod progression chain, act by act, and the moon calendar of night events (P10).
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
-- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge).
+- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge and the P11 review).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.
@@ -42,3 +43,4 @@
   - `2026-12-12-resources-tinkers-tiers.md`: Tinkers tiers, sieve-free sources, tier gates.
   - `2026-12-12-p9-l5-act1-cozy.md` … `2026-12-12-p9-l10-act6-endgame.md`: one research map per P9 lote (mods checked, sources, dead ends, decisions).
   - `2026-12-12-p10-l11-act1-purpose.md` … `2026-12-12-p10-l16-act6-draconic-end.md`: one research map and depth audit per P10 lote.
+  - `2026-12-13-p11-l17-act1-review.md` … `2026-12-13-p11-l23-integration-review.md`: one findings table per P11 review lote.

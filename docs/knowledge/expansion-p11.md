@@ -50,3 +50,9 @@ Locked items: one gold line "Act N: how to unlock it". Intermediates: one dark a
 
 ## Gates
 As in P10: `pwsh tools/build-quests.ps1`, `packwiz refresh`, `pwsh tools/smoke-server.ps1 -AcceptEula -Fresh -Dump -Tests` (one server at a time; the script queues on a mutex), then `pwsh tools/audit/audit.ps1`: 0 crashes, 0 ERROR/FATAL lines, all tests pass, 0 skips, 0 late or unreachable items, 0 unmapped recipe types. In a worktree, copy `run/cache` from the main checkout before the first `-Fresh` run.
+
+## Outcome (2026-12-13)
+All seven lotes merged into main; record in [log/2026-12-13.md](../log/2026-12-13.md#p11-review), chains in [progression-chains.md](progression-chains.md), the whole climb in [integration-review.md](integration-review.md).
+- 127 findings across the seven lotes (12 break, 38 friction, 38 missed potential, 39 polish); every break and friction was fixed or recorded with its reason.
+- Every merge conflicted only in generated files and `decisions.md`; rebuilding the generated files and sorting the decisions was enough. Lesson for a next round: reserve a quests-builder rerun and a decisions sort in the merge script.
+- The act lotes' "for L23" lists worked well: the integration lote started with 14 concrete cross-act items instead of a blank review.

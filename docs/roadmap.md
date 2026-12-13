@@ -45,7 +45,7 @@ Six parallel lotes (L5–L10), one per act, each owning a theme and a hub: [know
 ## P10 Depth (built, not playtested)
 Six parallel lotes (L11–L16), one per act: cross-mod progression chains, automation pull, one event per act, purpose tooltips, and Draconic Evolution as the act 5–6 power tier. Charter in [knowledge/expansion-p10.md](knowledge/expansion-p10.md), chains in [knowledge/progression-chains.md](knowledge/progression-chains.md). Gate met on 2026-12-13: every lote merged, audit 0/0/0, 204 of 204 console tests pass.
 
-## P11 Review (in progress)
+## P11 Review (built, not playtested)
 Six parallel lotes (L17–L22) review and polish one act each, then L23 reviews the vertical integration after the merge. Charter in [knowledge/expansion-p11.md](knowledge/expansion-p11.md). Gate: every lote merged, audit 0/0/0, all console tests pass.
 
 ## P8 Polish
