@@ -145,7 +145,7 @@
 			y: 1.5d
 			shape: "none"
 			size: 1.0d
-			icon: "modpack:fallen_star"
+			icon: "minecraft:experience_bottle"
 			title: "{modpack.quest.album.wish_caught.title}"
 			description: ["{modpack.quest.album.wish_caught.desc0}"]
 			invisible: true
@@ -721,7 +721,7 @@
 			y: 19.5d
 			shape: "none"
 			size: 1.0d
-			icon: "modpack:fallen_star"
+			icon: "minecraft:name_tag"
 			title: "{modpack.quest.album.her_name.title}"
 			description: ["{modpack.quest.album.her_name.desc0}"]
 			invisible: true

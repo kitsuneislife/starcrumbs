@@ -82,7 +82,7 @@ hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/album.snbt"
-hash = "a34e9f298766525dbfa80e6a90a03fbc5fbda1e981d1b19404ee46bac6eec440"
+hash = "f8aec00e43f900685eccde7c9715f0eb1e25c8f690615020204c512248009945"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -466,7 +466,7 @@ hash = "1c4cfbdb2f47acb1190fc2119df36a43ae9b8921bfb0d0ecc42d7e6860371bba"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/item/fallen_star.png"
-hash = "e8d380d3229a72db60f109b4462b39c84df29c7c398627d93f62f28b87c08414"
+hash = "edddbced6f6a22418634dd5a1da218e6e80fcb512c20c6ac631bf1cf87fde1cd"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/item/relic_clockwork_heart.png"
@@ -1982,7 +1982,7 @@ hash = "0e097f67350f0a58383278a1eed1e1aa61beac36eb81e164f13fe579e76ef51e"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
-hash = "0ccd004887ea5ce57638c4c95fb2db1096e4213e386d2d2d29be8ff2d4ba8703"
+hash = "230b55bd7a8365a1bcaf3034b77c4f1f06ce13ee432a5248841bc2e2b5e85ab9"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"

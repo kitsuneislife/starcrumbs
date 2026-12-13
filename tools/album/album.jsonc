@@ -15,6 +15,8 @@
 // Text: "title" names the sticker, "hint" is her hint on the empty slot,
 // "line" is what she says when the island earns it. Keep each under ~60 chars.
 // Pages hold at most 8 stickers (4 x 2 slots); open a new page instead.
+// Every earned sticker is a gold star, so a sticker icon must not be a star
+// itself (no fallen or nether star): it reads as a star inside a star.
 {
   "pages": [
     { "key": "sky", "icon": "modpack:fallen_star", "title": { "en": "Sky & Stars", "pt": "Céu e Estrelas" } },
@@ -28,7 +30,7 @@
   ],
   "stickers": [
     // ---------------------------------------------------------------- sky
-    { "key": "wish_caught", "page": "sky", "icon": "modpack:fallen_star",
+    { "key": "wish_caught", "page": "sky", "icon": "minecraft:experience_bottle",
       "trigger": { "script": "little_star/album.js (first fallen star in the inventory)" },
       "title": { "en": "A Wish Caught", "pt": "Um Desejo Pego" },
       "hint": { "en": "Stars fall on clear nights. Catch one?", "pt": "Estrelas caem em noites limpas. Pega uma?" },
@@ -288,7 +290,7 @@
       "line": { "en": "Shh... crickets. Are those fireflies?", "pt": "Shh... grilos. Aquilo são vaga-lumes?" } },
 
     // ------------------------------------------------------------ secrets
-    { "key": "her_name", "page": "secrets", "icon": "modpack:fallen_star", "secret": true,
+    { "key": "her_name", "page": "secrets", "icon": "minecraft:name_tag", "secret": true,
       "trigger": { "script": "little_star/album.js (a fallen star renamed Littlestar or Estrelinha)" },
       "title": { "en": "Her Name", "pt": "O Nome Dela" },
       "hint": { "en": "Do I have a name?", "pt": "Eu tenho nome?" },
