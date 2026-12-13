@@ -1,0 +1,42 @@
+// Seasons & Kitchen glue (P9-L5): Farmer's Delight, Aquaculture 2 and
+// Slice & Dice fitted to the acts. Design: docs/knowledge/hub-seasons-kitchen.md.
+
+// D-046: the Tinkers dagger is the kitchen knife. Farmer's Delight cutting
+// recipes accept #forge:tools/knives, its loot modifiers (straw, ham,
+// leather scraps) check #farmersdelight:tools/knives, and the Slice & Dice
+// slicer accepts the latter. The Aquaculture wooden and stone fillet knives
+// stay as the cheap first knife (they are already in #forge:tools/knives).
+ServerEvents.tags('item', event => {
+  event.add('forge:tools/knives', 'tconstruct:dagger')
+  event.add('farmersdelight:tools/knives', 'tconstruct:dagger')
+  event.add('farmersdelight:tools/knives', ['aquaculture:wooden_fillet_knife', 'aquaculture:stone_fillet_knife'])
+  // Removed knives must not keep counting as knives anywhere.
+  const gone = ['farmersdelight:flint_knife', 'farmersdelight:iron_knife', 'farmersdelight:golden_knife',
+    'farmersdelight:diamond_knife', 'farmersdelight:netherite_knife',
+    'aquaculture:iron_fillet_knife', 'aquaculture:gold_fillet_knife', 'aquaculture:diamond_fillet_knife',
+    'aquaculture:neptunium_fillet_knife']
+  event.remove('forge:tools/knives', gone)
+  event.remove('farmersdelight:tools/knives', gone)
+})
+
+ServerEvents.recipes(event => {
+  // D-046: metal knives would compete with Tinkers tools; the flint knife
+  // with the Aquaculture fillet knives that already cover the first knife.
+  ;['flint_knife', 'iron_knife', 'golden_knife', 'diamond_knife', 'netherite_knife_smithing',
+    'iron_nugget_from_smelting_knife', 'iron_nugget_from_blasting_knife',
+    'gold_nugget_from_smelting_knife', 'gold_nugget_from_blasting_knife']
+    .forEach(id => event.remove({ id: `farmersdelight:${id}` }))
+  // Aquaculture: metal fillet knives (Tinkers), neptunium (beats Tinkers;
+  // also switched off in config/aquaculture-common.toml), and junk that
+  // would turn fishing into a metal or slime sieve (D-048): the tin can
+  // into iron, the goldfish into gold, the jellyfish into slime.
+  ;['iron_fillet_knife', 'gold_fillet_knife', 'diamond_fillet_knife', 'neptunium_fillet_knife',
+    'tin_can_to_iron_nugget', 'tin_can_to_iron_nugget_from_blasting', 'gold_nugget_from_gold_fish',
+    'jellyfish_to_slimeball']
+    .forEach(id => event.remove({ id: `aquaculture:${id}` }))
+  event.remove({ output: /^aquaculture:neptunium_/ })
+  event.remove({ id: 'aquaculture:neptunes_bounty' })
+  // Slice & Dice ships its own copy of create:crafting/appliances/slime_ball
+  // (dough + lime dye, slime is act 3); act2_smeltery.js already removes
+  // that id, which covers both.
+})
