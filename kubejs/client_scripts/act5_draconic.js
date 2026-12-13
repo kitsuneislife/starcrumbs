@@ -24,15 +24,23 @@
     'draconicevolution:energy_core': ['modpack.act5.tip.energy_core'],
     'draconicevolution:energy_core_stabilizer': ['modpack.act5.tip.energy_core_part'],
     'draconicevolution:energy_pylon': ['modpack.act5.tip.energy_pylon'],
-    'draconicevolution:wyvern_core': ['modpack.act5.tip.act6'],
-    'draconicevolution:wyvern_crafting_injector': ['modpack.act5.tip.act6'],
     'createaddition:modular_accumulator': ['modpack.act5.tip.accumulator'],
     'minecraft:end_portal_frame': ['modpack.act5.tip.end_portal_frame']
   }
 
+  // Purpose pattern (D-106): "Act 5:" lines gold, "Used for:" lines dark aqua,
+  // how-a-machine-works lines gray.
+  const GOLD = ['draconium_ore', 'draconium_dust', 'end_portal_frame']
+  const GRAY = ['crafting_core', 'injector', 'energy_core', 'energy_pylon']
+  const colour = key => {
+    let name = key.substring('modpack.act5.tip.'.length)
+    let text = Text.translate(key)
+    return GOLD.indexOf(name) >= 0 ? text.gold() : GRAY.indexOf(name) >= 0 ? text.gray() : text.darkAqua()
+  }
+
   ItemEvents.tooltip(event => {
     Object.keys(TIPS).forEach(id => {
-      event.add(id, TIPS[id].map(key => Text.translate(key).darkPurple()))
+      event.add(id, TIPS[id].map(colour))
     })
   })
 })()

@@ -36,19 +36,19 @@
   },
   "modpack.act5.tip.draconium_metal": {
     "en": "Used for: the Draconium Tinkers material, manyullyn without debris, fusion parts.",
-    "pt": "Usado em: o material Draconium do Tinkers, manyullyn sem detritos, peças de fusão."
+    "pt": "Serve para: o material Draconium do Tinkers, manyullyn sem detritos, peças de fusão."
   },
   "modpack.act5.tip.draconium_block": {
     "en": "Used for: the End portal frames fusion craft.",
-    "pt": "Usado em: a fusão das molduras do portal do Fim."
+    "pt": "Serve para: a fusão das molduras do portal do Fim."
   },
   "modpack.act5.tip.draconium_core": {
     "en": "Used for: the crafting core, injectors, the energy pylon and core parts.",
-    "pt": "Usado em: o núcleo de fusão, injetores, o pilão de energia e peças do núcleo."
+    "pt": "Serve para: o núcleo de fusão, injetores, o pilão de energia e peças do núcleo."
   },
   "modpack.act5.tip.wyvern_energy_core": {
     "en": "Used for: the energy core fusion craft.",
-    "pt": "Usado em: a fusão do núcleo de energia."
+    "pt": "Serve para: a fusão do núcleo de energia."
   },
   "modpack.act5.tip.crafting_core": {
     "en": "Fusion altar: holds the catalyst; injectors around it hold the ingredients.",
@@ -64,19 +64,15 @@
   },
   "modpack.act5.tip.energy_core_part": {
     "en": "Used for: the energy core multiblock (four around the core).",
-    "pt": "Usado em: a multiestrutura do núcleo de energia (quatro em volta do núcleo)."
+    "pt": "Serve para: a multiestrutura do núcleo de energia (quatro em volta do núcleo)."
   },
   "modpack.act5.tip.energy_pylon": {
     "en": "Moves FE in and out of an energy core.",
     "pt": "Põe e tira FE de um núcleo de energia."
   },
-  "modpack.act5.tip.act6": {
-    "en": "Act 6: needs materials from the End.",
-    "pt": "Ato 6: precisa de materiais do Fim."
-  },
   "modpack.act5.tip.accumulator": {
     "en": "Used for: the catalyst of the Draconic energy core.",
-    "pt": "Usado em: o catalisador do núcleo de energia do Draconic."
+    "pt": "Serve para: o catalisador do núcleo de energia do Draconic."
   },
   "modpack.act5.tip.end_portal_frame": {
     "en": "Act 5: twelve at once from one fusion craft.",

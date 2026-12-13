@@ -15,10 +15,10 @@ const L14_TOOLTIPS = {
 
 ItemEvents.tooltip(event => {
   Object.keys(L14_TOOLTIPS).forEach(item => {
-    const name = item.split(':')[1]
+    let name = item.split(':')[1]
     event.add(item, L14_TOOLTIPS[item].map(kind => kind == 'unlock'
       ? Text.translate(`modpack.tooltip.act4.${name}.unlock`).gold()
-      : Text.translate(`modpack.tooltip.act4.${name}.use`).gray()))
+      : Text.translate(`modpack.tooltip.act4.${name}.use`).darkAqua()))
   })
 })
 
