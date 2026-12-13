@@ -167,9 +167,8 @@
 			y: 3.25d
 			icon: "minecraft:netherite_scrap"
 			title: "{modpack.quest.act4_nether.netherite.title}"
-			description: ["{modpack.quest.act4_nether.netherite.desc0}"]
+			description: ["{modpack.quest.act4_nether.netherite.desc0}", "{modpack.quest.act4_nether.netherite.desc1}"]
 			dependencies: ["7BBE84CAD0E70BC8"]
-			optional: true
 			tasks: [{ id: "2CCF135D426B1A3B", type: "item", item: "minecraft:netherite_scrap", count: 2L }]
 			rewards: [{ id: "289E14C5F5E014BB", type: "xp_levels", xp_levels: 5 }]
 		}
@@ -240,6 +239,29 @@
 			rewards: [{ id: "38AE474D6FB84124", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
+			id: "1461F1496FE7FB8F"
+			x: 8.0d
+			y: 7.0d
+			icon: "irons_spellbooks:inscription_table"
+			title: "{modpack.quest.act4_nether.inscription.title}"
+			description: ["{modpack.quest.act4_nether.inscription.desc0}", "{modpack.quest.act4_nether.inscription.desc1}"]
+			dependencies: ["7A6DEE345EDDB68B"]
+			tasks: [{ id: "301AA5BF91A84C7B", type: "item", item: "irons_spellbooks:inscription_table", count: 1L }]
+			rewards: [{ id: "53C2E2C1AA93D3DF", type: "item", item: "irons_spellbooks:common_ink", count: 4 }]
+		}
+		{
+			id: "519E16F77FC87A1F"
+			x: 10.0d
+			y: 7.0d
+			icon: "constructs_casting:travellers_spellbook"
+			title: "{modpack.quest.act4_nether.spellbook.title}"
+			description: ["{modpack.quest.act4_nether.spellbook.desc0}", "{modpack.quest.act4_nether.spellbook.desc1}"]
+			dependencies: ["1461F1496FE7FB8F", "7BBE84CAD0E70BC8"]
+			optional: true
+			tasks: [{ id: "377E87B2BC269FA6", type: "item", item: "constructs_casting:travellers_spellbook", count: 1L, match_nbt: false }]
+			rewards: [{ id: "141DF3F22FF43CBE", type: "item", item: "irons_spellbooks:blank_rune", count: 4 }]
+		}
+		{
 			id: "654691C4D5600F08"
 			x: 2.0d
 			y: 8.5d
@@ -278,7 +300,7 @@
 			y: 10.0d
 			icon: "mysticalagriculture:prosperity_shard"
 			title: "{modpack.quest.act4_nether.prosperity.title}"
-			description: ["{modpack.quest.act4_nether.prosperity.desc0}"]
+			description: ["{modpack.quest.act4_nether.prosperity.desc0}", "{modpack.quest.act4_nether.prosperity.desc1}"]
 			dependencies: ["05253650B4898A85"]
 			tasks: [{ id: "042DD3D06B4ADC3F", type: "item", item: "mysticalagriculture:infusion_altar", count: 1L }, { id: "70CA43F70D507FD5", type: "item", item: "mysticalagriculture:inferium_seeds", count: 1L }]
 			rewards: [{ id: "545EE07EFD99A12B", type: "item", item: "mysticalagriculture:prosperity_shard", count: 4 }]
@@ -301,7 +323,7 @@
 			y: 10.0d
 			icon: "mysticalagriculture:soulstone"
 			title: "{modpack.quest.act4_nether.soulstone.title}"
-			description: ["{modpack.quest.act4_nether.soulstone.desc0}"]
+			description: ["{modpack.quest.act4_nether.soulstone.desc0}", "{modpack.quest.act4_nether.soulstone.desc1}"]
 			dependencies: ["44E3B4C0B9F61C9A"]
 			optional: true
 			tasks: [{ id: "465AFF8D8BA3E703", type: "item", item: "mysticalagriculture:soulstone", count: 32L }]
@@ -427,6 +449,17 @@
 			dependencies: ["189E4A7947AE0532", "578F2DC6FF385246"]
 			tasks: [{ id: "2AE6D9B0B207A60E", type: "item", item: "irons_spellbooks:upgrade_orb", count: 1L }]
 			rewards: [{ id: "1E937F2CE52AFBAD", type: "item", item: "irons_spellbooks:cinder_essence", count: 4 }]
+		}
+		{
+			id: "2AFF1E48CFBC8A9F"
+			x: 8.0d
+			y: 13.0d
+			icon: "irons_spellbooks:arcane_anvil"
+			title: "{modpack.quest.act4_nether.arcane_anvil.title}"
+			description: ["{modpack.quest.act4_nether.arcane_anvil.desc0}", "{modpack.quest.act4_nether.arcane_anvil.desc1}"]
+			dependencies: ["437DAB25965AA076"]
+			tasks: [{ id: "64AA154C29147962", type: "item", item: "irons_spellbooks:arcane_anvil", count: 1L }]
+			rewards: [{ id: "41AA3F88387124A1", type: "item", item: "irons_spellbooks:arcane_essence", count: 16 }]
 		}
 		{
 			id: "541282E8AC0BCD7D"

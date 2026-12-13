@@ -21,7 +21,7 @@ ServerEvents.recipes(event => {
 })
 
 EntityEvents.death('minecraft:blaze', event => {
-  const player = event.source.player
+  let player = event.source.player
   if (!player || !player.stages.has(BLAZE_STAGE)) return
   event.entity.block.popItem('modpack:blazing_heart')
 })
@@ -90,13 +90,13 @@ ServerEvents.recipes(event => {
 
 // Island id of a player ("player:<uuid>" when they have no island).
 function wakeKey(server, player) {
-  const island = A4Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let island = A4Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
   if (island != null && !island.isSpawn()) return `island:${island.getId()}`
   return `player:${player.getUUID()}`
 }
 
 function wokenIslands(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('blazeIslands')) data.put('blazeIslands', {})
   return data.getCompound('blazeIslands')
 }
@@ -108,20 +108,20 @@ function grantBlaze(player) {
 }
 
 BlockEvents.rightClicked('minecraft:spawner', event => {
-  const player = event.player, block = event.block, item = event.item, server = event.server, level = event.level
+  let player = event.player, block = event.block, item = event.item, server = event.server, level = event.level
   if (item.id != 'modpack:wakening_ember') return
   event.cancel()
   if (String(level.dimension) != 'minecraft:the_nether') {
     player.setStatusMessage(Text.translate('modpack.act4.wakes.not_nether').red())
     return
   }
-  const spawned = block.entityData.getCompound('SpawnData').getCompound('entity').getString('id')
+  let spawned = block.entityData.getCompound('SpawnData').getCompound('entity').getString('id')
   if (spawned != 'minecraft:blaze') {
     player.setStatusMessage(Text.translate('modpack.act4.wakes.not_blaze').red())
     return
   }
-  const key = wakeKey(server, player)
-  const woken = wokenIslands(server)
+  let key = wakeKey(server, player)
+  let woken = wokenIslands(server)
   if (woken.contains(key)) {
     player.setStatusMessage(Text.translate('modpack.act4.wakes.already').gold())
     return
@@ -129,7 +129,7 @@ BlockEvents.rightClicked('minecraft:spawner', event => {
   woken.putBoolean(key, true)
   if (!player.isCreative()) item.shrink(1)
 
-  const x = block.x, y = block.y, z = block.z
+  let x = block.x, y = block.y, z = block.z
   server.runCommandSilent(`execute in minecraft:the_nether run summon minecraft:lightning_bolt ${x} ${y + 1} ${z}`)
   server.runCommandSilent(`execute in minecraft:the_nether run playsound minecraft:entity.blaze.ambient hostile @a ${x} ${y} ${z} 4 0.5`)
   server.runCommandSilent(`execute in minecraft:the_nether run particle minecraft:flame ${x + 0.5} ${y + 0.5} ${z + 0.5} 1 1 1 0.1 200`)
@@ -147,7 +147,7 @@ BlockEvents.rightClicked('minecraft:spawner', event => {
 
 // Members who were offline (or joined the island later) wake at login.
 PlayerEvents.loggedIn(event => {
-  const player = event.player, server = event.server
+  let player = event.player, server = event.server
   if (wokenIslands(server).contains(wakeKey(server, player))) grantBlaze(player)
 })
 
@@ -157,8 +157,8 @@ let a4WakeTicks = 0
 ServerEvents.tick(event => {
   if (++a4WakeTicks < 200) return
   a4WakeTicks = 0
-  const server = event.server
-  const woken = wokenIslands(server)
+  let server = event.server
+  let woken = wokenIslands(server)
   server.players.forEach(p => {
     if (!p.stages.has(BLAZE_STAGE) && woken.contains(wakeKey(server, p))) grantBlaze(p)
   })

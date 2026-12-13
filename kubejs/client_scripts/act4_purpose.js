@@ -1,34 +1,57 @@
-// Act 4 purpose lines and JEI trims (P10 lote L14, D-138). Text lives in
-// tools/strings.d/l14.jsonc. "Act 4: ..." says how a gated item unlocks;
-// "Used for: ..." says why an intermediate exists.
-const L14_TOOLTIPS = {
-  'irons_spellbooks:mithril_ingot': ['unlock', 'use'],
-  'irons_spellbooks:upgrade_orb': ['unlock'],
-  'mysticalagriculture:imperium_essence': ['unlock', 'use'],
-  'mysticalagriculture:supremium_essence': ['unlock'],
-  'botania:mana_powder': ['use'],
-  'irons_spellbooks:arcane_ingot': ['use'],
-  'irons_spellbooks:arcane_salvage': ['use'],
-  'apotheosis:rare_material': ['use'],
-  'apotheosis:epic_material': ['use']
-}
+// Act 4 purpose lines, JEI pages and JEI trims (P10 L14, D-138; reworked to
+// the D-106 pattern in P11 L20, D-197). Text lives in tools/strings.d/l20.jsonc:
+// a gold "Act 4: ..." line says how a gated item unlocks, a dark aqua
+// "Used for: ..." line why an intermediate exists, and a JEI page explains a
+// mechanic no recipe shows.
+;(() => {
+  const LOCKED = {
+    'irons_spellbooks:mithril_ingot': 'mithril',
+    'irons_spellbooks:upgrade_orb': 'upgrade_orb',
+    'mysticalagriculture:imperium_essence': 'imperium',
+    'mysticalagriculture:supremium_essence': 'supremium',
+    'tconstruct:cobalt_ingot': 'cobalt',
+    'minecraft:budding_amethyst': 'budding_amethyst'
+  }
+  const USED_FOR = {
+    'irons_spellbooks:mithril_ingot': 'mithril_use',
+    'mysticalagriculture:imperium_essence': 'imperium_use',
+    'botania:mana_powder': 'mana_powder',
+    'irons_spellbooks:arcane_ingot': 'arcane_ingot',
+    'irons_spellbooks:arcane_salvage': 'arcane_salvage',
+    'irons_spellbooks:mithril_scrap': 'mithril_scrap',
+    'irons_spellbooks:cinder_essence': 'cinder_essence',
+    'apotheosis:rare_material': 'rare_material',
+    'apotheosis:epic_material': 'epic_material',
+    'mysticalagriculture:prosperity_shard': 'prosperity_shard',
+    'mysticalagriculture:soulstone': 'soulstone'
+  }
+  // Mechanics no JEI recipe shows: a stage-gated drop, a block ritual, a
+  // night event.
+  const INFO = {
+    blazing_heart: 'modpack:blazing_heart',
+    wakening_ember: 'modpack:wakening_ember',
+    convergence: ['irons_spellbooks:arcane_essence', 'irons_spellbooks:arcane_salvage']
+  }
 
-ItemEvents.tooltip(event => {
-  Object.keys(L14_TOOLTIPS).forEach(item => {
-    let name = item.split(':')[1]
-    event.add(item, L14_TOOLTIPS[item].map(kind => kind == 'unlock'
-      ? Text.translate(`modpack.tooltip.act4.${name}.unlock`).gold()
-      : Text.translate(`modpack.tooltip.act4.${name}.use`).darkAqua()))
+  ItemEvents.tooltip(event => {
+    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`modpack.purpose.act4.${LOCKED[item]}`).gold()))
+    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`modpack.purpose.act4.${USED_FOR[item]}`).darkAqua()))
   })
-})
 
-// Items whose recipes kubejs/server_scripts/act4_magic_tech.js removes.
-JEIEvents.hideItems(event => {
-  event.hide([
-    /^mysticalagriculture:(inferium|prudentium|tertium|imperium|supremium|awakened_supremium)_(sword|pickaxe|shovel|axe|hoe|bow|crossbow|sickle|scythe|shears|fishing_rod|helmet|chestplate|leggings|boots)$/,
-    /^mysticalagriculture:.*_augment$/,
-    'irons_spellbooks:amethyst_rapier', 'irons_spellbooks:boreal_blade', 'irons_spellbooks:spellbreaker',
-    'irons_spellbooks:twilight_gale', 'irons_spellbooks:frosted_helve', 'irons_spellbooks:autoloader_crossbow',
-    'irons_spellbooks:legionnaire_flamberge', 'irons_spellbooks:hellrazor'
-  ])
-})
+  JEIEvents.information(event => {
+    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`modpack.jei.act4.${key}`)]))
+  })
+
+  // Items whose recipes kubejs/server_scripts/act4_magic_tech.js removes.
+  JEIEvents.hideItems(event => {
+    event.hide([
+      /^mysticalagriculture:(inferium|prudentium|tertium|imperium|supremium|awakened_supremium)_(sword|pickaxe|shovel|axe|hoe|bow|crossbow|sickle|scythe|shears|fishing_rod|helmet|chestplate|leggings|boots)$/,
+      /^mysticalagriculture:.*_augment$/,
+      'mysticalagriculture:diamond_sickle', 'mysticalagriculture:diamond_scythe',
+      'irons_spellbooks:amethyst_rapier', 'irons_spellbooks:boreal_blade', 'irons_spellbooks:spellbreaker',
+      'irons_spellbooks:twilight_gale', 'irons_spellbooks:frosted_helve', 'irons_spellbooks:autoloader_crossbow',
+      'irons_spellbooks:legionnaire_flamberge', 'irons_spellbooks:hellrazor',
+      'irons_spellbooks:magehunter', 'irons_spellbooks:keeper_flamberge'
+    ])
+  })
+})()

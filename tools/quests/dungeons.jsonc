@@ -120,11 +120,11 @@
       "title": { "en": "Affixes on Tinkers", "pt": "Afixos no Tinkers" },
       "description": {
         "en": [
-          "A &6simple reforging table&r rolls new affixes on a Tinkers tool or armor piece, paid in materials and gem dust.",
+          "A &6simple reforging table&r rolls new affixes on a Tinkers tool or armor piece, paid in materials and gem dust. An enchanting table, gem dust and a Tinkers &9cobalt ingot&r build it.",
           "&7Affixes stay when you add modifiers or swap parts; reforge again to reroll.&r"
         ],
         "pt": [
-          "Uma &6mesa de reforja simples&r sorteia novos afixos numa ferramenta ou armadura do Tinkers, paga com materiais e pó de gema.",
+          "Uma &6mesa de reforja simples&r sorteia novos afixos numa ferramenta ou armadura do Tinkers, paga com materiais e pó de gema. Uma mesa de encantamento, pó de gema e um &9lingote de cobalto&r do Tinkers a constroem.",
           "&7Os afixos ficam quando você adiciona modificadores ou troca peças; reforje de novo para sortear outra vez.&r"
         ]
       },

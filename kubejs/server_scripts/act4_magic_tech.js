@@ -10,14 +10,21 @@
 // And two trims keep Tinkers the only forge of weapons, tools and armor:
 // Mystical Agriculture gear and augments, and Iron's crafted melee weapons,
 // lose their recipes (kubejs/client_scripts/act4_purpose.js hides them).
+// P11 L20 adds three station links (section 4, D-196) and a netherite fix.
 // `/act4 selftest` checks all of it from the console (tools/tests/act4.txt).
 
 const L14_MA_GEAR = /^mysticalagriculture:(gear|augment)\//
 const L14_IRONS_MELEE = [
   'irons_spellbooks:amethyst_rapier', 'irons_spellbooks:boreal_blade', 'irons_spellbooks:spellbreaker',
   'irons_spellbooks:twilight_gale', 'irons_spellbooks:frosted_helve', 'irons_spellbooks:autoloader_crossbow',
-  'irons_spellbooks:legionnaire_flamberge', 'irons_spellbooks:hellrazor'
+  'irons_spellbooks:legionnaire_flamberge', 'irons_spellbooks:hellrazor',
+  // P11 L20: two more that Create: Wizardry assembles (D-194).
+  'irons_spellbooks:magehunter', 'irons_spellbooks:keeper_flamberge'
 ]
+// P11 L20 (D-194): the diamond sickle and scythe outlived the gear removal,
+// and the unattuned augment only made augments, which are gone.
+const L20_MA_LEFTOVERS = ['mysticalagriculture:diamond_sickle', 'mysticalagriculture:diamond_scythe',
+  'mysticalagriculture:unattuned_augment']
 
 ServerEvents.recipes(event => {
   // ---------------------------------------------------------- 1. Liquid mana
@@ -93,20 +100,68 @@ ServerEvents.recipes(event => {
   // Mage armor, staffs, rings and spell books stay.
   event.remove({ id: L14_MA_GEAR })
   event.remove({ output: L14_IRONS_MELEE })
+  event.remove({ output: L20_MA_LEFTOVERS })
+  // P11 L20 (D-195): Create: Wizardry deployed a netherite ingot onto wizard
+  // armor, skipping the act 5 netherite template, so the Ignis wizard armor
+  // and the monstrous hat came an act early. The smithing table path stays.
+  event.remove({ id: /^irons_spellbooks:deploying\/netherite_mage_/ })
+
+  // ---------------------------------------------------------- 4. Links (P11 L20, D-196)
+  // Each act 4 station takes one thing from a neighbour mod in place of a
+  // vanilla filler, so the magic mods and Tinkers lean on each other.
+  // Botania livingrock (act 3) and a prosperity shard build the infusion
+  // pedestal (stock: stone and red wool).
+  event.remove({ id: 'mysticalagriculture:infusion_pedestal' })
+  event.shaped('mysticalagriculture:infusion_pedestal', ['GCG', ' S ', ' S '], {
+    G: '#forge:ingots/gold',
+    C: 'mysticalagriculture:prosperity_shard',
+    S: 'botania:livingrock'
+  }).id('modpack:act4/infusion_pedestal')
+  // Tinkers cobalt tops the simple reforging table (stock: an iron ingot).
+  event.remove({ id: 'apotheosis:simple_reforging_table' })
+  event.shaped('apotheosis:simple_reforging_table', [' N ', 'GEG', 'BBB'], {
+    N: '#forge:ingots/cobalt',
+    G: 'apotheosis:gem_dust',
+    E: 'minecraft:enchanting_table',
+    B: 'minecraft:smooth_stone'
+  }).id('modpack:act4/simple_reforging_table')
+  // A Botania mana diamond sets the arcane anvil, by hand and by Create:
+  // Wizardry's assembly (stock: a plain diamond in both).
+  event.remove({ id: 'irons_spellbooks:arcane_anvil' })
+  event.shaped('irons_spellbooks:arcane_anvil', ['AAA', ' D ', 'SVS'], {
+    A: 'minecraft:amethyst_block',
+    D: 'botania:mana_diamond',
+    V: 'minecraft:anvil',
+    S: 'minecraft:polished_deepslate'
+  }).id('modpack:act4/arcane_anvil')
+  event.remove({ id: 'irons_spellbooks:sequenced_assembly/arcane_anvil' })
+  event.custom({
+    type: 'create:sequenced_assembly',
+    ingredient: { item: 'minecraft:polished_deepslate' },
+    transitionalItem: { item: 'minecraft:anvil' },
+    loops: 1,
+    results: [{ item: 'irons_spellbooks:arcane_anvil' }],
+    sequence: [
+      { type: 'create:deploying', ingredients: [{ item: 'minecraft:anvil' }, { item: 'minecraft:anvil' }], results: [{ item: 'minecraft:anvil' }] },
+      { type: 'create:deploying', ingredients: [{ item: 'minecraft:anvil' }, { item: 'minecraft:amethyst_block' }], results: [{ item: 'minecraft:anvil' }] },
+      { type: 'create:deploying', ingredients: [{ item: 'minecraft:anvil' }, { item: 'botania:mana_diamond' }], results: [{ item: 'minecraft:anvil' }] },
+      { type: 'create:pressing', ingredients: [{ item: 'minecraft:anvil' }], results: [{ item: 'minecraft:anvil' }] }
+    ]
+  }).id('modpack:act4/arcane_anvil_assembly')
 })
 
 // The selftest reads the live recipe manager, so it proves what the server
 // loaded, not what this file says.
 function l14Selftest(server) {
-  const results = []
-  const check = (name, fn) => {
+  let results = []
+  let check = (name, fn) => {
     let ok = false
     try { ok = !!fn() } catch (err) { console.error(`act4_magic_tech: selftest ${name} threw ${err}`) }
     results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act4 ${name}`)
   }
-  const recipes = server.getRecipeManager()
-  const has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
-  const uses = (id, item) => {
+  let recipes = server.getRecipeManager()
+  let has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
+  let uses = (id, item) => {
     let found = false
     recipes.byKey(new ResourceLocation(id)).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
     return found
@@ -122,16 +177,28 @@ function l14Selftest(server) {
     'gear/awakened_supremium_pickaxe', 'augment/strength_iii', 'augment/absorption_i']
     .every(id => !has(`mysticalagriculture:${id}`)))
   check('no crafted irons melee weapons', () => !has('irons_spellbooks:boreal_blade') && !has('irons_spellbooks:autoloader_crossbow') &&
-    !has('irons_spellbooks:decrepit_scythe_repair') && has('irons_spellbooks:upgrade_orb'))
+    !has('irons_spellbooks:decrepit_scythe_repair') && has('irons_spellbooks:upgrade_orb') &&
+    !has('irons_spellbooks:sequenced_assembly/magehunter') && !has('irons_spellbooks:sequenced_assembly/keeper_flamberge'))
+  check('no diamond sickle, scythe or unattuned augment', () => !has('mysticalagriculture:diamond_sickle') &&
+    !has('mysticalagriculture:diamond_scythe') && !has('mysticalagriculture:unattuned_augment'))
+  check('netherite mage armor needs the smithing template', () =>
+    ['helmet', 'chestplate', 'leggings', 'boots'].every(p => !has('irons_spellbooks:deploying/netherite_mage_' + p)))
+  check('livingrock builds the infusion pedestal', () => !has('mysticalagriculture:infusion_pedestal') &&
+    uses('modpack:act4/infusion_pedestal', 'botania:livingrock'))
+  check('cobalt tops the simple reforging table', () => !has('apotheosis:simple_reforging_table') &&
+    uses('modpack:act4/simple_reforging_table', 'tconstruct:cobalt_ingot'))
+  check('a mana diamond sets the arcane anvil', () => !has('irons_spellbooks:arcane_anvil') &&
+    !has('irons_spellbooks:sequenced_assembly/arcane_anvil') && uses('modpack:act4/arcane_anvil', 'botania:mana_diamond') &&
+    has('modpack:act4/arcane_anvil_assembly'))
   return results
 }
 
 ServerEvents.commandRegistry(event => {
-  const Commands = event.commands
+  let Commands = event.commands
   event.register(Commands.literal('act4')
     .requires(source => source.hasPermission(2))
     .then(Commands.literal('selftest').executes(ctx => {
-      const server = ctx.source.getServer()
+      let server = ctx.source.getServer()
       let lines
       try { lines = l14Selftest(server) } catch (err) { lines = [`TEST FAIL act4 selftest threw ${err}`] }
       lines.forEach(line => server.runCommandSilent(`say ${line}`))

@@ -50,7 +50,7 @@ hash = "1289cdf2ca646548567b2e8ac963cbdece7c0b9baf57068b3944f28933bbee17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "68b4622265ef3a38ea5ce35ec93a6aaeb7f4829b88d73a11882c1dba66414255"
+hash = "a3b1c5b2c56b728d5bbaf301c6ba5a3d148b4e1f4d06a183af05280b2123ae8b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "1335734e9fc165714bdfc74e499245fc8b1f79c7962ace5c385d474cc16a797d"
+hash = "59b836849d58725bf74e58a8d35a8753d9ef0a897cdcf286c656c556c0701bf0"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "63998ebd1d5de285cd6b3616d2e4127d606beea9b71a921423e109093014bd74"
+hash = "2e577834b40eba98a0f15153af51b5f2c45d808b018093de579f8a2db2a5e050"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -218,7 +218,7 @@ hash = "829c08153f8248a76915a90c855d602610fa4bb31598ab4abf884f2fdb3b9c0e"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
-hash = "c3e6922e057cab74e2846929429ac57a35b474b7afb8d65edb1a0cab1b54f03b"
+hash = "216ace4bd40ac07f7e1040ca170bf1543248624c4251ddc6d3747ce1dbf64768"
 
 [[files]]
 file = "kubejs/client_scripts/act5_purpose.js"
@@ -430,7 +430,7 @@ hash = "c631935643aa067fe094d3e85b693d162df05907f22831916cc2dcf364202b71"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "5a7bb395e4c94c772867637482374f2a8997202bd18201c0a96c94f7e29b7a60"
+hash = "ada55d0aa8947f5cedd9bef793293de2a884d453239662cc3b1a905bdc5db884"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
@@ -438,11 +438,11 @@ hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic_tech.js"
-hash = "637871603506610bd059f8756c0dffccd85bfbf0ed8db73dd300ef6607faed73"
+hash = "11d4cc4c3170e2390889bfb124cae388afffdec21b5c7a73c7f3f4a14b16029d"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
+hash = "3d8b0fc37737fac8d6ff4cda0df81dab93328ff2a9763dc698bf85ab9c3bf186"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
