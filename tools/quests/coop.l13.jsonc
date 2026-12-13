@@ -1,0 +1,45 @@
+// Co-op quests added by P10 lote L13 (row y 37): trains and shops between
+// islands (docs/knowledge/act3-slime-brass.md, "Expansion (P10, L13)").
+{
+  "extends": "coop",
+  "quests": [
+    {
+      "key": "l13_neighbour_line",
+      "x": 2, "y": 37, "shape": "circle",
+      "icon": "create:track_station",
+      "deps": ["together", "act3_slime_brass/nether_line"],
+      "title": { "en": "The Neighbour Line", "pt": "A Linha do Vizinho" },
+      "description": {
+        "en": [
+          "Run a Nether line from your island's portal to a friend's, with a station and a postbox at each end. A package addressed to their station now rides the train there, day and night.",
+          "Check this when the first parcel has crossed between the islands."
+        ],
+        "pt": [
+          "Leve uma linha pelo Nether do portal da sua ilha até o de um amigo, com uma estação e uma caixa postal em cada ponta. Um pacote endereçado à estação dele vai de trem até lá, dia e noite.",
+          "Marque quando a primeira encomenda cruzar de uma ilha para a outra."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "create:track", "count": 64 } ]
+    },
+    {
+      "key": "l13_open_for_business",
+      "x": 4, "y": 37, "shape": "circle",
+      "icon": "create:stock_ticker",
+      "deps": ["together", "act3_slime_brass/stock_ticker"],
+      "title": { "en": "Open for Business", "pt": "Aberto para Negócios" },
+      "description": {
+        "en": [
+          "Put items up for sale on a &atable cloth&r tied to a stock ticker with a seated shopkeeper: visitors from other islands take a shopping list to the counter, pay, and the packagers fill the order from your storage.",
+          "Sell what your island makes best, and buy what it cannot."
+        ],
+        "pt": [
+          "Ponha itens à venda numa &atoalha de mesa&r ligada a um registrador de estoque com um lojista sentado: visitantes de outras ilhas levam uma lista de compras ao balcão, pagam, e os empacotadores atendem o pedido do seu estoque.",
+          "Venda o que a sua ilha faz de melhor e compre o que ela não faz."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:table_cloth_shop" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 } ]
+    }
+  ]
+}

@@ -496,6 +496,20 @@
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
     },
     {
+      // P10 L13: the Slime Moon event (kubejs/server_scripts/act3_slime_moon.js).
+      "key": "c_king_slime",
+      "x": 12, "y": 13.75, "shape": "circle",
+      "icon": "tconstruct:earth_slime_crystal",
+      "deps": ["act3_slime_brass/slimewood"],
+      "title": { "en": "King Slime", "pt": "Rei Slime" },
+      "description": {
+        "en": ["A crowned slime that rises from the slime farm under every &afull moon&r, the Slime Moon. It splits like any slime, but the king itself drops &aearth and sky slime crystals&r. It never breaks a block."],
+        "pt": ["Um slime coroado que sobe da fazenda de slime a cada &alua cheia&r, a Lua de Slime. Ele se divide como qualquer slime, mas o rei deixa &acristais de slime da terra e do céu&r. Nunca quebra um bloco."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "act3_slime_king" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
       "key": "c_wildfire",
       "x": 2, "y": 15, "shape": "circle",
       "icon": "friendsandfoes:wildfire_crown_fragment",

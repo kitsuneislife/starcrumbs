@@ -216,7 +216,7 @@
 			icon: "botania:runic_altar"
 			title: "{modpack.quest.act3_slime_brass.runic_altar.title}"
 			description: ["{modpack.quest.act3_slime_brass.runic_altar.desc0}", "{modpack.quest.act3_slime_brass.runic_altar.desc1}"]
-			dependencies: ["18DB660A3D7FAE71"]
+			dependencies: ["18DB660A3D7FAE71", "49FC6F220A5B0C86"]
 			tasks: [{ id: "211431DC75881C67", type: "item", item: "botania:runic_altar", count: 1L }]
 			rewards: [{ id: "49C22A0E01821A60", type: "xp", xp: 50 }]
 		}
@@ -543,10 +543,145 @@
 			icon: "create:factory_gauge"
 			title: "{modpack.quest.act3_slime_brass.factory_gauge.title}"
 			description: ["{modpack.quest.act3_slime_brass.factory_gauge.desc0}"]
-			dependencies: ["099E1FD67C8831BF", "0BF1AADBCFA28AE1"]
+			dependencies: ["099E1FD67C8831BF", "401F7C271074066E"]
 			optional: true
 			tasks: [{ id: "119419CCE0953B97", type: "item", item: "create:factory_gauge", count: 1L }]
 			rewards: [{ id: "275937BD05B391B5", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "404C735052A95B3F"
+			x: 11.0d
+			y: 3.75d
+			shape: "circle"
+			icon: "botania:manasteel_ingot"
+			title: "{modpack.quest.act3_slime_brass.mana_mending.title}"
+			description: ["{modpack.quest.act3_slime_brass.mana_mending.desc0}", "{modpack.quest.act3_slime_brass.mana_mending.desc1}"]
+			dependencies: ["18DB660A3D7FAE71"]
+			optional: true
+			tasks: [{ id: "694AAD06977BA8F6", type: "item", item: "botania:mana_tablet", count: 1L }]
+			rewards: [{ id: "13B5F6AAE34F86A7", type: "item", item: "botania:manasteel_ingot", count: 4 }]
+		}
+		{
+			id: "401F7C271074066E"
+			x: 18.0d
+			y: 10.0d
+			icon: "create:precision_mechanism"
+			title: "{modpack.quest.act3_slime_brass.precision.title}"
+			description: ["{modpack.quest.act3_slime_brass.precision.desc0}", "{modpack.quest.act3_slime_brass.precision.desc1}"]
+			dependencies: ["0BF1AADBCFA28AE1", "18DB660A3D7FAE71"]
+			tasks: [{ id: "0B98279857C1567F", type: "item", item: "create:precision_mechanism", count: 2L }]
+			rewards: [{ id: "2FA43942B4B5FCF4", type: "item", item: "botania:manasteel_nugget", count: 18 }]
+		}
+		{
+			id: "66F9B2C2037CA8B1"
+			x: 20.0d
+			y: 10.0d
+			shape: "circle"
+			icon: "create:mechanical_arm"
+			title: "{modpack.quest.act3_slime_brass.third_hand.title}"
+			description: ["{modpack.quest.act3_slime_brass.third_hand.desc0}", "{modpack.quest.act3_slime_brass.third_hand.desc1}"]
+			dependencies: ["401F7C271074066E"]
+			optional: true
+			tasks: [{ id: "208A8713BD4EF696", type: "item", item: "create:mechanical_arm", count: 1L }]
+			rewards: [{ id: "2435A3831D7BB3DE", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "336930F647239D2F"
+			x: 8.0d
+			y: 15.0d
+			icon: "create:track"
+			title: "{modpack.quest.act3_slime_brass.sleepers.title}"
+			description: ["{modpack.quest.act3_slime_brass.sleepers.desc0}", "{modpack.quest.act3_slime_brass.sleepers.desc1}"]
+			dependencies: ["1C52B58FD8BE1846", "21503C478122D2B7", "0BF1AADBCFA28AE1"]
+			tasks: [{ id: "646AEF093B18686C", type: "item", item: "create:track", count: 32L }]
+			rewards: [{ id: "4B9A822D92F938E8", type: "item", item: "tconstruct:pig_iron_ingot", count: 4 }]
+		}
+		{
+			id: "72D897A306FDECB3"
+			x: 10.0d
+			y: 15.0d
+			icon: "create:track_station"
+			title: "{modpack.quest.act3_slime_brass.station.title}"
+			description: ["{modpack.quest.act3_slime_brass.station.desc0}", "{modpack.quest.act3_slime_brass.station.desc1}"]
+			dependencies: ["336930F647239D2F", "1C8BF453241A9A81"]
+			tasks: [{ id: "1C150055CF25EED5", type: "item", item: "create:track_station", count: 1L }]
+			rewards: [{ id: "7F3F0956F76EBB44", type: "item", item: "create:railway_casing", count: 4 }]
+		}
+		{
+			id: "0AA92EECEE2C695E"
+			x: 12.0d
+			y: 15.0d
+			shape: "hexagon"
+			icon: "create:controls"
+			title: "{modpack.quest.act3_slime_brass.first_train.title}"
+			description: ["{modpack.quest.act3_slime_brass.first_train.desc0}", "{modpack.quest.act3_slime_brass.first_train.desc1}"]
+			dependencies: ["72D897A306FDECB3", "401F7C271074066E"]
+			tasks: [{ id: "661B4539F68A9D87", type: "advancement", advancement: "create:train", criterion: "" }]
+			rewards: [{ id: "1FBCDEB4A0776E97", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "083930DE1C02B094"
+			x: 14.0d
+			y: 15.0d
+			icon: "create:schedule"
+			title: "{modpack.quest.act3_slime_brass.schedule.title}"
+			description: ["{modpack.quest.act3_slime_brass.schedule.desc0}", "{modpack.quest.act3_slime_brass.schedule.desc1}"]
+			dependencies: ["0AA92EECEE2C695E"]
+			tasks: [{ id: "51F826250C3015A1", type: "advancement", advancement: "create:conductor", criterion: "" }]
+			rewards: [{ id: "25BCDF364F115DD5", type: "item", item: "create:schedule", count: 4 }]
+		}
+		{
+			id: "4735DDB7A7B05906"
+			x: 14.0d
+			y: 17.0d
+			shape: "circle"
+			icon: "create:track_signal"
+			title: "{modpack.quest.act3_slime_brass.signals.title}"
+			description: ["{modpack.quest.act3_slime_brass.signals.desc0}"]
+			dependencies: ["0AA92EECEE2C695E"]
+			optional: true
+			tasks: [{ id: "36F1C1396105495E", type: "advancement", advancement: "create:track_signal", criterion: "" }]
+			rewards: [{ id: "5ECCC15F0BB1C5DC", type: "xp", xp: 100 }]
+		}
+		{
+			id: "75B06805FDF1EAA8"
+			x: 16.0d
+			y: 15.0d
+			icon: "create:white_postbox"
+			title: "{modpack.quest.act3_slime_brass.parcel_train.title}"
+			description: ["{modpack.quest.act3_slime_brass.parcel_train.desc0}", "{modpack.quest.act3_slime_brass.parcel_train.desc1}"]
+			dependencies: ["083930DE1C02B094", "678686CC50CBEF6A"]
+			tasks: [{ id: "62F83096FEE56817", type: "checkmark" }]
+			rewards: [{ id: "0E09A73A5B3E4669", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "16E5B8572998A89C"
+			x: 18.0d
+			y: 15.0d
+			shape: "gear"
+			size: 1.25d
+			icon: "minecraft:obsidian"
+			title: "{modpack.quest.act3_slime_brass.nether_line.title}"
+			description: ["{modpack.quest.act3_slime_brass.nether_line.desc0}", "{modpack.quest.act3_slime_brass.nether_line.desc1}"]
+			dependencies: ["083930DE1C02B094", "57264B0D227B58CA"]
+			optional: true
+			tasks: [{ id: "790CCE0069EC5AE4", type: "advancement", advancement: "create:train_portal", criterion: "" }]
+			rewards: [{ id: "2E57DF30B5AE6D63", type: "xp_levels", xp_levels: 10 }, { id: "3611FC687AD4E9A9", type: "item", item: "create:track", count: 64 }]
+		}
+		{
+			id: "0FE73E1A211F8B34"
+			x: 12.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "tconstruct:sky_slime_crystal"
+			title: "{modpack.quest.act3_slime_brass.slime_moon.title}"
+			description: ["{modpack.quest.act3_slime_brass.slime_moon.desc0}", "{modpack.quest.act3_slime_brass.slime_moon.desc1}"]
+			dependencies: ["0B6554F04B0ECAE6"]
+			optional: true
+			can_repeat: true
+			tasks: [{ id: "265438A8B2D035F3", type: "gamestage", stage: "act3_slime_king" }]
+			rewards: [{ id: "37BBC77FC13A3907", type: "xp_levels", xp_levels: 3 }, { id: "3A67F3E5DDAAD72B", type: "item", item: "tconstruct:sky_slime_crystal", count: 2 }, { id: "218D4AE8F2359E5B", type: "command", command: "/act3 slime_moon claim {p}", elevate_perms: true, team_reward: true, silent: true }]
 		}
 	]
 	quest_links: [ ]
