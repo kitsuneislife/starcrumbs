@@ -89,6 +89,10 @@ file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/workshop.snbt"
+hash = "b570dee9be0ae571dd341f5ae23f11c95d5ac7c8c547ff37123fbc9469e95621"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 
@@ -182,11 +186,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "38118c482676d92b0cd95efb3cd147b587d1518ec90691a5bd8ecb0c9854ea86"
+hash = "1ecfb643e06c8b23e9dd108377c90ab5dec38686b32eb54cb2c24587b9adfafe"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "3ffd544847a54c51acf8dfd098c2f8e4c581bcfdcd6f85a8282df1bb00a43b34"
+hash = "d9d1f5c1fcf681d40e8571c60b6556eeb78eda37ac04bde70f777c0a0a4e0ac1"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
