@@ -161,10 +161,6 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
-file = "config/stardewhud.json"
-hash = "06aacd9a33068777a214dbd1f0c530cea180d762eea2a6d49e5d293d80982a2e"
-
-[[files]]
 file = "config/waystones-common.toml"
 hash = "3b467c33b4a2d3538f865137b083f34b644074099773ebe08ac6f88c4eaeb075"
 
@@ -230,47 +226,55 @@ hash = "add0bb6e790624938be16728c87dfe5d12bf2626e2cc734b1ab1a60212a2acb7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7b767fa2dd568c4dcad23fbe82f05c1f9d28a166134601ce5b3ada480e4dc7d4"
+hash = "a6796af27024051ab15f27bd39725655313340d92257e91387dac1e1293b6d7c"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "ee8c49cd7eee4f796ed41fe926dbb020dcdad0f7958e341dddc85d5cdf23d83d"
+hash = "416095cf707e6e8de27e5442afbbd4795b5d824a30def80f5a927641bc5f1c25"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_0.png"
-hash = "98c3b2b6beeb0eb52818aec7b800c7b528f79a2240c09f44f000f2a6daa826ef"
+hash = "1ffeaea36a207fc0d09ebe901e62c4c5cf2162932aac9212344f1ed201eba892"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_1.png"
-hash = "1daa6dda78b761b00b9284ea663fadd28d852753caff7d810857d24120013f7e"
+hash = "ba33bedbb8b401d28171f0f857a708e4f31e50ea8791a631570c889125615794"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_2.png"
-hash = "d21754c7ca02ec23dc89b1a8c2d75ab9ab7afa8a9ec07e90ff2a7ad63a504c35"
+hash = "46461f0cb65c824a67939c6471722e6c6711158929c5f6a687a0034d7b2a5cf1"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_3.png"
-hash = "5e37f61960a9e05a3dbc5851d477c971055cdd1d241c08cd2d01fd9156ef9d8a"
+hash = "dda0f3b63ee82e2db3a9fbd7ad048e0937bddcaf3fdf3d83027ac823893cb835"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_4.png"
-hash = "c3eceff694d8c1bb096133dc8ddf6d24fdee4f97c0bcfc97c58b0ef754d7ffb4"
+hash = "623ff3af8a5220a6f4da1ed15c0adff749fcb962f3e2309b1718b5d65264275e"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_5.png"
-hash = "c3accebac004072e7757d7bd146cdfdae2a9882c82ef75f7ae129d27174f4326"
+hash = "f4ca4aff04014cef357240d43ba3a200ce02a2f53701201c4949676d5561567b"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_6.png"
-hash = "2bce56991a72425c6cbffd0ddbf5373e7a8ec1538745c99577dcbbcf21af5811"
+hash = "19e66dd2a069256a3587e3e49269e8eb377ad6a8b496dbf17bab7219a67d2ee9"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_7.png"
-hash = "d1f1d9f88e3a686ed47de2690744f3a5af0f922ef5b9025ab384097156905313"
+hash = "b1ee5c148f1c147a237441db025a9b65d1b7cbd071a73d9a9fef2223ecf6e0e1"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/plaque.png"
-hash = "1e033912c25cb76a3fb4992d473a82e8496a398d7afd6aeb583bdb7998e8d994"
+file = "kubejs/assets/modpack/textures/gui/sky/rain.png"
+hash = "e6cbc9baa5ee3e4b2c3927d20699adb84edc533385fdf001403c282f42a39c81"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/sky/storm.png"
+hash = "9394a2f7480287f8c314a3764a0641df91ea40ccae8bff055268bcc3cecca61a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/sky/sun.png"
+hash = "c74b9cca768a4e881df0cfee3e72f0ddc5fbc2fe73f5d45a81791d6deffa093d"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -279,22 +283,6 @@ hash = "8ae4f81b8f2be6807aefbbebe8cb7c87cef47a5b9e6651d2742d56ca2047c97d"
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/draconium.json"
 hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
-
-[[files]]
-file = "kubejs/assets/stardewhud/textures/icons/fortune/autumn.png"
-hash = "23745649cf759c8ed79ef2a79eb2e30665153f8ccef10aaa1f856807c7c35f85"
-
-[[files]]
-file = "kubejs/assets/stardewhud/textures/icons/fortune/spring.png"
-hash = "26856c8eb8dbba58ecce78df7cb8639cfe960d5fb7f461f6acd6e4692bc3008b"
-
-[[files]]
-file = "kubejs/assets/stardewhud/textures/icons/fortune/summer.png"
-hash = "1255ae3b7af43fd372cc4fe93faeb9643beeb35b88d78d49979e574b28bb4feb"
-
-[[files]]
-file = "kubejs/assets/stardewhud/textures/icons/fortune/winter.png"
-hash = "3b4321dc98ef3287ed32942558367a1a6862ef85fa79a054a51baf1ae5dd3dd4"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
@@ -614,7 +602,7 @@ hash = "58774fbb54302841c7f68cb566c01e053412a1e259ed81eb7ee0e04657c103c6"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "14189d6c4a34875fd3b184719ae23f36722456fb66201c4c09c6b2f60dde4b1b"
+hash = "df699cb28d0d1f13256d53b2bcbd5b191f7faa67971ff90051a5ab98a1867fff"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
@@ -1096,11 +1084,6 @@ metafile = true
 [[files]]
 file = "mods/spice-of-life-carrot-edition.pw.toml"
 hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
-metafile = true
-
-[[files]]
-file = "mods/stardew-hud.pw.toml"
-hash = "1c19b2b8d62094a64abb8a262abb121d84d0d940b473543b895da87ef6b7169b"
 metafile = true
 
 [[files]]

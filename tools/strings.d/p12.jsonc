@@ -1,19 +1,25 @@
-// P12: sky and HUD polish. Text for kubejs/server_scripts/sky_hud.js, the moon
-// plaque under the Stardew HUD (docs/knowledge/polish-p12.md). Names are short:
-// the plaque's text panel is about 80 px wide at 0.75 scale.
+// P12: sky and HUD polish. Text for kubejs/server_scripts/sky_hud.js, the
+// corner HUD (docs/knowledge/polish-p12.md). Lines stay short: the HUD is a
+// small text block in the top left corner, read at a glance.
 {
   "modpack.sky.moon.0": { "en": "Slime Moon", "pt": "Lua de Slime" },
   "modpack.sky.moon.1": { "en": "Star Shower", "pt": "Chuva Estelar" },
   "modpack.sky.moon.2": { "en": "Iron Tide", "pt": "Maré de Ferro" },
-  "modpack.sky.moon.3": { "en": "Waning Moon", "pt": "Lua Minguante" },
   "modpack.sky.moon.4": { "en": "Convergence", "pt": "Convergência" },
-  "modpack.sky.moon.5": { "en": "Crescent Moon", "pt": "Lua Crescente" },
-  "modpack.sky.moon.6": { "en": "Half Moon", "pt": "Meia-lua" },
   "modpack.sky.moon.7": { "en": "Comet Night", "pt": "Noite do Cometa" },
-  "modpack.sky.locked": { "en": "???", "pt": "???" },
-  "modpack.sky.status.tonight": { "en": "tonight", "pt": "esta noite" },
-  "modpack.sky.status.now": { "en": "is rising now!", "pt": "acontecendo!" },
-  "modpack.sky.status.quiet": { "en": "a quiet night", "pt": "noite tranquila" },
-  "modpack.sky.status.mystery": { "en": "something stirs...", "pt": "algo se aproxima..." },
-  "modpack.sky.status.clouded": { "en": "hidden by clouds", "pt": "céu encoberto" }
+  "modpack.sky.status.tonight": { "en": "%s tonight", "pt": "%s esta noite" },
+  "modpack.sky.status.now": { "en": "%s is rising!", "pt": "%s no céu!" },
+  "modpack.sky.status.clouded": { "en": "%s behind the clouds", "pt": "%s atrás das nuvens" },
+  "modpack.sky.status.mystery": { "en": "Something stirs tonight...", "pt": "Algo se agita esta noite..." },
+  "modpack.hud.season.0": { "en": "Spring %s", "pt": "Primavera, dia %s" },
+  "modpack.hud.season.1": { "en": "Summer %s", "pt": "Verão, dia %s" },
+  "modpack.hud.season.2": { "en": "Autumn %s", "pt": "Outono, dia %s" },
+  "modpack.hud.season.3": { "en": "Winter %s", "pt": "Inverno, dia %s" },
+  "modpack.hud.weekday.0": { "en": "Mon %s", "pt": "Seg %s" },
+  "modpack.hud.weekday.1": { "en": "Tue %s", "pt": "Ter %s" },
+  "modpack.hud.weekday.2": { "en": "Wed %s", "pt": "Qua %s" },
+  "modpack.hud.weekday.3": { "en": "Thu %s", "pt": "Qui %s" },
+  "modpack.hud.weekday.4": { "en": "Fri %s", "pt": "Sex %s" },
+  "modpack.hud.weekday.5": { "en": "Sat %s", "pt": "Sáb %s" },
+  "modpack.hud.weekday.6": { "en": "Sun %s", "pt": "Dom %s" }
 }

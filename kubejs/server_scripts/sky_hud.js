@@ -1,100 +1,113 @@
-// P12 moon plaque (docs/knowledge/polish-p12.md, D-234 to D-237).
-// A wooden plaque hangs under the Stardew HUD (top right) and names tonight's
-// moon: its icon, the phase's event or "???" until the player unlocks it, a
-// status line, and an 8-pip strip of the moon calendar with tonight raised.
-// The sky itself shows the same moon (kubejs/assets/minecraft/.../moon_phases.png).
-// Drawn with the KubeJS Painter from the server, so it knows act stages; a
-// player's plaque is repainted only when what it shows changes.
+// P12 corner HUD (docs/knowledge/polish-p12.md, D-234 to D-238).
+// A small text block in the top left, in the spirit of the clean Harvest
+// Valley HUD: a 2x icon (sun, rain or storm by day, tonight's moon by night),
+// the season and its day, the weekday and the time, the emeralds carried, and,
+// on an event night, one coloured line naming it (or "something stirs" until
+// the player's act unlocks it). The sky shows the same moon
+// (kubejs/assets/minecraft/.../moon_phases.png).
+// Drawn with the KubeJS Painter from the server, so it knows act stages; only
+// objects whose content changed are sent again.
 // Text: tools/strings.d/p12.jsonc. Art: tools/art/sky_art.py.
 ;(() => {
   const CHECK_TICKS = 20
   const NIGHT_FROM = 13000, NIGHT_TO = 23000
-  // Stardew HUD at scale 1 is 96x76 GUI px with a 5 px margin (polish-p12.md).
-  const LEFT = '$screenW - 101'
-  const TOP = 79
-  const INK = '#5b2a0c'
-  const QUIET_PIP = '#6a7390'
-  const LOCKED_PIP = '#8a7a6a'
+  const X = 4, Y = 4, TEXT_X = X + 36
+  const EMERALD = Item.of('minecraft:emerald').getItem()
+  const SeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
+  const SEASON_INK = ['#9be36a', '#ffd75a', '#ff9a4a', '#bfe6ff']
+  const CLOCK_INK = '#f4ead8'
+  const CASH_INK = '#7ee08a'
+  const MYSTERY_INK = '#b8a8c8'
 
-  // Phase → event: which stage unlocks its name (null = always) and its colors.
+  // Phase → event: which stage unlocks its name (null = always) and its ink.
   const EVENTS = {
-    0: { stage: null, pip: '#7bd13a', ink: '#2f6a1c' },          // Slime Moon, announced to all
-    1: { stage: null, pip: '#cfd8f0', ink: '#3a4a7a', clear: true }, // Star Shower needs a clear sky
-    2: { stage: 'act2_iron_tide', pip: '#c8662a', ink: '#8a3a10' },
-    4: { stage: 'nether', pip: '#a84ae0', ink: '#5a1a8a' },        // Arcane Convergence
-    7: { stage: 'blaze', pip: '#ff8a2a', ink: '#a8400a' }          // Comet Night
+    0: { stage: null, ink: '#8fe04a' },                  // Slime Moon, announced to all
+    1: { stage: null, ink: '#ffe58a', clear: true },     // Star Shower needs a clear sky
+    2: { stage: 'act2_iron_tide', ink: '#ff9a5a' },
+    4: { stage: 'nether', ink: '#d08aff' },              // Arcane Convergence
+    7: { stage: 'blaze', ink: '#ffb050' }                // Comet Night
   }
-  const IDS = ['sky_plaque', 'sky_moon', 'sky_name', 'sky_status'].concat([0, 1, 2, 3, 4, 5, 6, 7].map(i => `sky_pip${i}`))
-  const shown = {}   // player uuid → key of what the plaque shows
-  let ticks = 0
+  const IDS = ['hud_icon', 'hud_date', 'hud_clock', 'hud_cash_icon', 'hud_cash', 'hud_event']
+  const sent = {}   // player uuid → { object id → JSON last sent }
 
-  function text(key, color) {
-    return JSON.stringify({ translate: key, color: color })
+  function text(component, x, y) {
+    return { type: 'text', x: x, y: y, z: 1, shadow: true, text: JSON.stringify(component), draw: 'ingame' }
   }
 
-  function unlocked(player, phase) {
+  function eventLine(player, phase, night, raining) {
     const ev = EVENTS[phase]
-    return ev != null && (ev.stage == null || player.stages.has(ev.stage))
+    if (ev == null) return null
+    if (ev.stage != null && !player.stages.has(ev.stage)) {
+      return { translate: 'modpack.sky.status.mystery', color: MYSTERY_INK }
+    }
+    const status = !night ? 'tonight' : ev.clear && raining ? 'clouded' : 'now'
+    return { translate: `modpack.sky.status.${status}`, with: [{ translate: `modpack.sky.moon.${phase}` }], color: ev.ink }
   }
 
-  // What the plaque should show, as a small object plus a key that changes
-  // only when the picture does.
-  function view(player) {
-    if (String(player.level.dimension) != 'minecraft:overworld') return { key: 'hidden' }
+  // Every object the HUD should show now; null means "not shown".
+  function objects(player) {
+    const all = {}
+    IDS.forEach(id => { all[id] = null })
     const level = player.level
+    if (String(level.dimension) != 'minecraft:overworld') return all
     const dayTime = level.getDayTime()
     const tod = dayTime % 24000
-    // From dawn on, "tonight" is the next night.
-    const phase = Math.floor((dayTime + 1000) / 24000) % 8
+    const day = Math.floor(dayTime / 24000)
     const night = tod >= NIGHT_FROM && tod < NIGHT_TO
-    const ev = EVENTS[phase]
-    const open = unlocked(player, phase)
-    let status = 'quiet'
-    if (ev != null && !open) status = 'mystery'
-    else if (ev != null && night && ev.clear && level.isRaining()) status = 'clouded'
-    else if (ev != null) status = night ? 'now' : 'tonight'
-    const pips = [0, 1, 2, 3, 4, 5, 6, 7].map(p => EVENTS[p] == null ? QUIET_PIP : unlocked(player, p) ? EVENTS[p].pip : LOCKED_PIP)
-    return { key: `${phase}|${status}|${pips.join('')}`, phase: phase, status: status, open: open, pips: pips }
-  }
+    // From dawn on, "tonight" is the coming night.
+    const phase = Math.floor((dayTime + 1000) / 24000) % 8
+    const raining = level.isRaining()
+    const icon = night ? `moon_${phase}` : level.isThundering() ? 'storm' : raining ? 'rain' : 'sun'
+    all.hud_icon = { type: 'rectangle', x: X, y: Y, w: 32, h: 32, texture: `modpack:textures/gui/sky/${icon}.png`, draw: 'ingame' }
 
-  function paint(player, v) {
-    if (v.key == 'hidden') {
-      const gone = {}
-      IDS.forEach(id => { gone[id] = { remove: true } })
-      player.paint(gone)
-      return
-    }
-    const ev = EVENTS[v.phase]
-    const name = ev != null && !v.open ? 'modpack.sky.locked' : `modpack.sky.moon.${v.phase}`
-    const statusInk = v.status == 'now' && ev != null ? ev.ink : '#8a5a2a'
-    const objects = {
-      sky_plaque: { type: 'rectangle', x: LEFT, y: TOP, w: 96, h: 38, texture: 'modpack:textures/gui/sky/plaque.png', draw: 'ingame' },
-      sky_moon: { type: 'rectangle', x: `${LEFT} + 7`, y: TOP + 11, z: 1, w: 16, h: 16, texture: `modpack:textures/gui/sky/moon_${v.phase}.png`, draw: 'ingame' },
-      sky_name: { type: 'text', x: `${LEFT} + 32`, y: TOP + 11, z: 1, scale: 0.75, text: text(name, ev != null && v.open ? ev.ink : INK), draw: 'ingame' },
-      sky_status: { type: 'text', x: `${LEFT} + 32`, y: TOP + 19, z: 1, scale: 0.75, text: text(`modpack.sky.status.${v.status}`, statusInk), draw: 'ingame' }
-    }
-    for (let p = 0; p < 8; p++) {
-      const now = p == v.phase
-      objects[`sky_pip${p}`] = { type: 'rectangle', x: `${LEFT} + ${31 + p * 7}`, y: TOP + (now ? 29 : 30), z: 1, w: 6, h: now ? 4 : 2, color: v.pips[p], draw: 'ingame' }
-    }
-    player.paint(objects)
+    const state = SeasonHelper.getSeasonState(level)
+    const season = state.getSeason().ordinal()
+    const seasonDays = Math.max(1, Math.floor(state.getSeasonDuration() / state.getDayDuration()))
+    const seasonDay = state.getDay() % seasonDays + 1
+    all.hud_date = text({ translate: `modpack.hud.season.${season}`, with: [String(seasonDay)], color: SEASON_INK[season] }, TEXT_X, Y + 3)
+
+    // Day starts at 06:00 (tick 0); minutes step by ten, as on a Stardew clock.
+    const hours = (Math.floor(tod / 1000) + 6) % 24
+    const minutes = Math.floor((tod % 1000) * 6 / 1000) * 10
+    const clock = `${hours < 10 ? '0' : ''}${hours}:${minutes < 10 ? '0' : ''}${minutes}`
+    all.hud_clock = text({ translate: `modpack.hud.weekday.${day % 7}`, with: [clock], color: CLOCK_INK }, TEXT_X, Y + 14)
+
+    all.hud_cash_icon = { type: 'item', x: TEXT_X - 1, y: Y + 24, w: 10, h: 10, item: 'minecraft:emerald', draw: 'ingame' }
+    all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, TEXT_X + 11, Y + 25)
+
+    const line = eventLine(player, phase, night, raining)
+    if (line != null) all.hud_event = text(line, X, Y + 36)
+    return all
   }
 
   function refresh(player, force) {
-    const v = view(player)
     const id = String(player.getUUID())
-    if (!force && shown[id] == v.key) return
-    shown[id] = v.key
+    // A fresh player gets every object (removes included); later only changes.
+    const fresh = force || sent[id] == null
+    if (fresh) sent[id] = {}
+    const last = sent[id]
     try {
-      paint(player, v)
+      const changes = {}
+      let any = false
+      const now = objects(player)
+      IDS.forEach(key => {
+        const obj = now[key]
+        const json = obj == null ? null : JSON.stringify(obj)
+        if (!fresh && last[key] === json) return
+        changes[key] = obj == null ? { remove: true } : obj
+        last[key] = json
+        any = true
+      })
+      if (any) player.paint(changes)
     } catch (err) {
       console.error(`sky_hud: paint failed for ${player.getName().getString()}: ${err}`)
     }
   }
 
   PlayerEvents.loggedIn(event => refresh(event.player, true))
-  PlayerEvents.loggedOut(event => { delete shown[String(event.player.getUUID())] })
+  PlayerEvents.loggedOut(event => { delete sent[String(event.player.getUUID())] })
 
+  let ticks = 0
   ServerEvents.tick(event => {
     if (++ticks < CHECK_TICKS) return
     ticks = 0
