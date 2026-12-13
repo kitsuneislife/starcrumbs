@@ -147,8 +147,8 @@
 			y: 5.0d
 			icon: "create:mechanical_press"
 			title: "{modpack.quest.act2_smeltery.press.title}"
-			description: ["{modpack.quest.act2_smeltery.press.desc0}"]
-			dependencies: ["1D68028561D1FDE3"]
+			description: ["{modpack.quest.act2_smeltery.press.desc0}", "{modpack.quest.act2_smeltery.press.desc1}"]
+			dependencies: ["1D68028561D1FDE3", "50A05ECB28E796E6"]
 			tasks: [{ id: "37F66B759CD85FEC", type: "item", item: "create:mechanical_press", count: 1L }]
 			rewards: [{ id: "4A9BCF68E9775D89", type: "item", item: "create:basin", count: 1 }]
 		}
@@ -263,6 +263,45 @@
 			optional: true
 			tasks: [{ id: "26EEFFFEBE7A36F5", type: "item", item: "create:millstone", count: 1L }]
 			rewards: [{ id: "29E66514D69FD04A", type: "item", item: "minecraft:bread", count: 8 }]
+		}
+		{
+			id: "22B6318EF2476EED"
+			x: 0.0d
+			y: -5.0d
+			shape: "circle"
+			icon: "tcintegrations:bronze_ingot"
+			title: "{modpack.quest.act2_smeltery.bronze.title}"
+			description: ["{modpack.quest.act2_smeltery.bronze.desc0}", "{modpack.quest.act2_smeltery.bronze.desc1}"]
+			dependencies: ["4B0B575CEFEA3DE3", "438CF9AC0F22FB31"]
+			optional: true
+			tasks: [{ id: "5A30903DD185907E", type: "item", item: "tcintegrations:bronze_ingot", count: 4L }]
+			rewards: [{ id: "004CB7DBD3FB6078", type: "item", item: "tconstruct:pick_head_cast", count: 1 }]
+		}
+		{
+			id: "3516BF73F75D2E09"
+			x: 8.0d
+			y: -2.5d
+			shape: "circle"
+			icon: "minecraft:lightning_rod"
+			title: "{modpack.quest.act2_smeltery.channeling.title}"
+			description: ["{modpack.quest.act2_smeltery.channeling.desc0}", "{modpack.quest.act2_smeltery.channeling.desc1}"]
+			dependencies: ["098DCF83357BA74D"]
+			optional: true
+			tasks: [{ id: "0B4E624AB846D88B", type: "item", item: "minecraft:creeper_head", count: 1L }, { id: "23AC8081EF7F7F88", type: "item", item: "minecraft:lightning_rod", count: 4L }]
+			rewards: [{ id: "5DD667F0CAB3B579", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "57D720EA9385371C"
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			icon: "create:goggles"
+			title: "{modpack.quest.act2_smeltery.goggles_helmet.title}"
+			description: ["{modpack.quest.act2_smeltery.goggles_helmet.desc0}", "{modpack.quest.act2_smeltery.goggles_helmet.desc1}"]
+			dependencies: ["4F8E515B479D0EC4", "1AA8E7C83F1FDAFB"]
+			optional: true
+			tasks: [{ id: "4930533E8BE5968F", type: "checkmark" }]
+			rewards: [{ id: "33A539AF982EB120", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
 			id: "230A62225E93E18F"

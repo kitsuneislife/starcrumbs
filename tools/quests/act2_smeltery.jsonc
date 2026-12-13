@@ -238,11 +238,11 @@
       "key": "press",
       "x": 8, "y": 5,
       "icon": "create:mechanical_press",
-      "deps": ["water_wheel"],
+      "deps": ["water_wheel", "sand_casts"],
       "title": { "en": "Under Pressure", "pt": "Sob Pressão" },
       "description": {
-        "en": ["The mechanical press flattens ingots into sheets on a depot or a belt. Over a basin it compacts items together."],
-        "pt": ["A prensa mecânica achata lingotes em chapas sobre um depósito ou uma esteira. Sobre uma bacia ela compacta itens."]
+        "en": ["The mechanical press flattens ingots into sheets on a depot or a belt. Over a basin it compacts items together: four rotten flesh from the farm press into one &bleather&r.", "Its ram is an &biron hammer head&r cast in the smeltery, like the drill and saw bits."],
+        "pt": ["A prensa mecânica achata lingotes em chapas sobre um depósito ou uma esteira. Sobre uma bacia ela compacta itens: quatro carnes podres da fazenda viram um &bcouro&r.", "O martelo dela é uma &bcabeça de martelo de ferro&r fundida na fundição, como as pontas da broca e da serra."]
       },
       "tasks": [ { "type": "item", "item": "create:mechanical_press" } ],
       "rewards": [ { "type": "item", "item": "create:basin", "count": 1 } ]
@@ -329,8 +329,8 @@
       "deps": ["hungry"],
       "title": { "en": "Black Glass", "pt": "Vidro Negro" },
       "description": {
-        "en": ["Water and lava in the same smeltery alloy into molten obsidian. Cast it into blocks, or onto planks for the nahuatl tool material. Obsidian plates make tools &breinforced&r."],
-        "pt": ["Água e lava na mesma fundição viram obsidiana líquida. Funda em blocos, ou sobre tábuas para o material nahuatl. Placas de obsidiana deixam ferramentas &breforçadas&r."]
+        "en": ["Water and lava in the same smeltery alloy into molten obsidian. Cast it into blocks, or onto planks for the nahuatl tool material. A whole bucket poured onto a pattern is an obsidian reinforcement (blast protection), and molten copper alloys with it into &6bronze&r."],
+        "pt": ["Água e lava na mesma fundição viram obsidiana líquida. Funda em blocos, ou sobre tábuas para o material nahuatl. Um balde inteiro derramado sobre um molde é um reforço de obsidiana (proteção contra explosões), e o cobre líquido se liga a ela em &6bronze&r."]
       },
       "tasks": [ { "type": "item", "item": "minecraft:obsidian", "count": 4 } ],
       "rewards": [ { "type": "xp_levels", "value": 1 } ]
@@ -342,8 +342,8 @@
       "deps": ["lights_out"],
       "title": { "en": "Witch Hunt", "pt": "Caça às Bruxas" },
       "description": {
-        "en": ["Witches turn up in the dark like any monster, and they melt into &aemerald&r. Emeralds buy from wandering traders and make tools last longer."],
-        "pt": ["Bruxas aparecem no escuro como qualquer monstro, e derretem em &aesmeralda&r. Esmeraldas compram dos mercadores ambulantes e fazem ferramentas durarem mais."]
+        "en": ["Witches turn up in the dark like any monster, and they melt into &aemerald&r. Emeralds buy from wandering traders, give a tool the &aImprovable&r modifier with rose gold, set warp stones, and poured onto an obsidian pane make tools Reinforced."],
+        "pt": ["Bruxas aparecem no escuro como qualquer monstro, e derretem em &aesmeralda&r. Esmeraldas compram dos mercadores ambulantes, dão a uma ferramenta o modificador &aMelhorável&r com ouro rosé, entram nas pedras de teletransporte e, derramadas sobre uma vidraça de obsidiana, deixam ferramentas Reforçadas."]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 2 } ],
       "rewards": [ { "type": "xp_levels", "value": 1 } ]
@@ -355,8 +355,8 @@
       "deps": ["storm_chaser"],
       "title": { "en": "Heads Will Roll", "pt": "Cabeças Vão Rolar" },
       "description": {
-        "en": ["Lightning also &bcharges creepers&r. A charged creeper that blows up a zombie, skeleton or creeper drops its head. Bring back a zombie's, and keep the rest: a later suit of armor wears them."],
-        "pt": ["Raios também &bcarregam creepers&r. Um creeper carregado que explode um zumbi, esqueleto ou creeper derruba a cabeça dele. Traga a de um zumbi e guarde as outras: uma armadura mais à frente usa elas."]
+        "en": ["Lightning also &bcharges creepers&r. A charged creeper that blows up a zombie, skeleton or creeper drops its head. Bring back a zombie's. Keep the creeper's: with four lightning rods it puts &aChanneling&r on a fishing rod or javelin."],
+        "pt": ["Raios também &bcarregam creepers&r. Um creeper carregado que explode um zumbi, esqueleto ou creeper derruba a cabeça dele. Traga a de um zumbi. Guarde a de creeper: com quatro para-raios ela põe &aChanneling&r numa vara de pesca ou num dardo."]
       },
       "tasks": [ { "type": "item", "item": "minecraft:zombie_head" } ],
       "rewards": [ { "type": "xp_levels", "value": 2 } ]
@@ -368,8 +368,8 @@
       "deps": ["water_wheel"],
       "title": { "en": "Leather Belts", "pt": "Esteiras de Couro" },
       "description": {
-        "en": ["There is no kelp in the sky, so belts are made of leather and string. Breed the cows."],
-        "pt": ["Não existe alga no céu, então as esteiras são de couro e linha. Faça as vacas cruzarem."]
+        "en": ["There is no kelp in the sky, so belts are made of leather and string. Breed the cows, or press the farm's rotten flesh into leather."],
+        "pt": ["Não existe alga no céu, então as esteiras são de couro e linha. Faça as vacas cruzarem, ou prense a carne podre da fazenda em couro."]
       },
       "tasks": [ { "type": "item", "item": "create:belt_connector", "count": 4 } ],
       "rewards": [ { "type": "item", "item": "minecraft:leather", "count": 6 } ]
@@ -386,6 +386,69 @@
       },
       "tasks": [ { "type": "item", "item": "create:millstone" } ],
       "rewards": [ { "type": "item", "item": "minecraft:bread", "count": 8 } ]
+    },
+    // Review (P11-L18): three optional quests that teach what the act already
+    // made reachable but never showed: bronze, Channeling and goggles on a
+    // helmet (docs/knowledge/act2-smeltery.md#review-p11-l18).
+    {
+      "key": "bronze",
+      "x": 0, "y": -5, "shape": "circle", "optional": true,
+      "icon": "tcintegrations:bronze_ingot",
+      "deps": ["obsidian", "copper"],
+      "title": { "en": "Bronze Age", "pt": "Idade do Bronze" },
+      "description": {
+        "en": [
+          "Molten copper and molten obsidian in the same smeltery alloy into &6bronze&r. Bronze is a Tinkers tool material: tougher heads than iron for the same mining tier.",
+          "Cast four ingots."
+        ],
+        "pt": [
+          "Cobre líquido e obsidiana líquida na mesma fundição viram &6bronze&r. Bronze é um material de ferramenta do Tinkers: cabeças mais resistentes que as de ferro no mesmo nível de mineração.",
+          "Funda quatro lingotes."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tcintegrations:bronze_ingot", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:pick_head_cast", "count": 1 } ]
+    },
+    {
+      "key": "channeling",
+      "x": 8, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "minecraft:lightning_rod",
+      "deps": ["heads"],
+      "title": { "en": "Call the Lightning", "pt": "Chame o Raio" },
+      "description": {
+        "en": [
+          "A creeper head and four lightning rods give a Tinkers fishing rod or javelin the &aChanneling&r modifier: in a thunderstorm, lightning strikes whatever its hook or throw hits.",
+          "Hook a pig in a storm and it becomes a zombified piglin, ready for the smeltery. No rod needed nearby."
+        ],
+        "pt": [
+          "Uma cabeça de creeper e quatro para-raios dão a uma vara de pesca ou um dardo do Tinkers o modificador &aChanneling&r: numa tempestade, o raio cai sobre o que o anzol ou o arremesso acertar.",
+          "Fisgue um porco na tempestade e ele vira um piglin zumbificado, pronto para a fundição. Sem precisar de para-raios por perto."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "minecraft:creeper_head" },
+        { "type": "item", "item": "minecraft:lightning_rod", "count": 4 }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "goggles_helmet",
+      "x": 10, "y": 0, "shape": "circle", "optional": true,
+      "icon": "create:goggles",
+      "deps": ["gears", "plate_armor"],
+      "title": { "en": "Engineer's Eye", "pt": "Olho de Engenheiro" },
+      "description": {
+        "en": [
+          "At the Tinker Station, Create's goggles go on a Tinkers helmet as the &aEngineer's Goggles&r modifier: you read stress, speed and tank contents through your armor.",
+          "Check this off when your helmet sees the machines."
+        ],
+        "pt": [
+          "Na Estação do Tinker, os óculos da Create vão num capacete do Tinkers como o modificador &aEngineer's Goggles&r: você lê estresse, velocidade e o conteúdo dos tanques pela armadura.",
+          "Marque quando o seu capacete enxergar as máquinas."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
     },
     // Island life (P9-L6): backpacks, tools that grow, Create Connected, and
     // the season row at y -5 (kubejs/server_scripts/act2_island_life.js).
