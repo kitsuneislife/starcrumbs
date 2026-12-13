@@ -242,11 +242,11 @@ hash = "1dc4cd03cb2ecc0a097d88b552fe4624e44925e99d7ba1f7761f553ebaa6e4f0"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/font/star.png"
-hash = "90e9f31afc5193b9d06be7707220615bc27ca2dd02fe19aa2fb7fb0e26b6a45a"
+hash = "de604c2a4f2a8e6210db8c9aa29d69bc098855cb97137e99fdea6231650765d0"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/font/star_face.png"
-hash = "485504d4e4234e73531f949a7f0c01bf21373fc62961e54d9627e6731695d34f"
+hash = "23dfee980ee9505350f42fd42e65aceeb975e8fb473ef91dabb2cb3ad43db66b"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/coin.png"
