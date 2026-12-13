@@ -4,6 +4,7 @@
 
 ## Open
 - **D-003 Distribution.** Private (friends, git + packwiz URL) or public (Modrinth/CurseForge). Decides how strict we are about mod licenses.
+- **D-241 The little star's voice and album.** Proposal in [little-star.md](little-star.md): she voices every pack line with a synthesized chime blip voice, and keeps a 36-sticker team album (5 pages and 3 secrets) of the pack's events and cozy deeds, cosmetic rewards only. Open: her English name, whether the Legends page stays, synthesized or recorded voice, whether the star lamp is a new block.
 
 ## Decided
 - **D-240 (2026-12-13) Four small touches on top of the HUD.** Event title cards at dusk (not for the Convergence, which has its own), a countdown to the next known event on quiet nights, festival pennant after the date as a font glyph, and an island birthday each season (title, fireworks, cake). Reason: kitsuneislife picked these from the P12 ideas; each reads a system the pack already has (moon calendar, act stages, Almanac festivals and seasons, Skyblock Builder islands).
