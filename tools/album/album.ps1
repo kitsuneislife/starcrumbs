@@ -58,6 +58,7 @@ function Get-AlbumChapter($album) {
       $hintKey = "modpack.album.$($s.key).hint"
       [void](Add-Text $hintKey $s.hint "album $($s.key) hint")
       [void](Add-Text "modpack.album.$($s.key).line" $s.line "album $($s.key) line")
+      [void](Add-Text "modpack.album.$($s.key).title" $s.title "album $($s.key) title")
       $slot = if ($s.secret) { 'slot_secret' } else { 'slot' }
       $images += [pscustomobject]@{ image = "$tex/$slot.png"; x = $pos.x; y = $pos.y; width = 1.5; height = 1.5; order = -4; hover = $hintKey }
       $images += [pscustomobject]@{ image = "$tex/sticker.png"; x = $pos.x; y = $pos.y; width = 1.5; height = 1.5; order = -3; dependency = $s.key }
