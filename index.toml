@@ -78,7 +78,7 @@ hash = "ac3361a8c929a48d20fae6324f193c1c9470c06221e9560c1b23e85072f800ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "c7165a7178eb864b8c4f1457c12f301f7815a7538ba39720c2ff2788264b93c3"
+hash = "006f4f8396697d428ea89976909e2deccb1f240e2b75ed0c55b5d9871f3853b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
@@ -98,7 +98,7 @@ hash = "22b0bd7f4ade019b4d84604c7ce6c47bca52b5be6a8d1f2ff3bcf756ac8656ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "4c0b9ef5ae0de3f5986982324b390a5876f3e001b13118e7a794795b06f14713"
+hash = "f34d4aa0f82966b260d20ad4707775c2215e365913dfc11d945e6d8dc6c4b2b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
@@ -165,8 +165,12 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "config/skyblockbuilder/world.json5"
+hash = "7b4d42e220513180dd946057d9c4f773b5f922c1d6efe896c0720383e60e1e43"
+
+[[files]]
 file = "config/waystones-common.toml"
-hash = "3b467c33b4a2d3538f865137b083f34b644074099773ebe08ac6f88c4eaeb075"
+hash = "3ee9167fc142ddfa4e898a242a9ad799e3ed6aae30d745017053b5c85fab8090"
 
 [[files]]
 file = "defaultconfigs/create_enchantment_industry-server.toml"
@@ -234,11 +238,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "d5479dc67e50cd3ebe200ef6772944d0b2099aa93eb02c96ea5d75c5d486d92e"
+hash = "2f1ac57d2d14ba69a5c00e8c2906ce001d2938821ce4f4c63b2f3845ff974314"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "75cae35a776e7dddc9e8db15e295359f18f8f3d88c93ca8012910cd71076f2a5"
+hash = "d6e25a02641e8cc73c98a5da596a576fb47b12f1d8409a630b5ab7a909cf7a73"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -525,6 +529,10 @@ file = "kubejs/data/minecraft/loot_tables/blocks/grass.json"
 hash = "57740a64dc00d5fa874b1df5ef8c2d3cde944b5f0f39cfe969f7f08f143d25f3"
 
 [[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/l25_waystones_wilds_only.json"
+hash = "8e82616fe117c58750532c0e7af6364da41e0f66f372ea46f8438d723714a35e"
+
+[[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
@@ -618,7 +626,7 @@ hash = "45d977d894934922a3f8f7278819e12fc81fac1e229a3e2ad1b0a7d8a878ed5a"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
-hash = "a9d0b533ac66e2a266f1095ab9c4701f5660f59ee81a2d5b3757d280e3b10258"
+hash = "386133859248c69aa0029b07aac4470a7fcd503580e6bb59fa71610c4f6716a9"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"
@@ -638,11 +646,11 @@ hash = "f0a871418220c75317928af3f12005655ad99cdaeec6c7e3ba2830934f4f6b3b"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
-hash = "e2733bb8e01b7e76bc986276d03f3f83368e86ccd1d97ecfd8a35c917c8fa81c"
+hash = "616ccc3edc6f45f57c85c70feadca662783afebf8df05ddb1afa54a716a01acf"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "4211dfd8a9491103637fa0ff083f1e1b0ca72fad490cffbb3e29ccfcb0fb5e44"
+hash = "94b28bb84588737754f7eea8ebe5112f2a1a4218165305588973a5e98e7ff79c"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
@@ -697,6 +705,10 @@ file = "kubejs/server_scripts/act6_postgame.js"
 hash = "51d6a425f4851f5171f8699ce86fff1bbebba4ed89df47928cf93c9ccfa4a407"
 
 [[files]]
+file = "kubejs/server_scripts/commons.js"
+hash = "7a51fd1269b8837138c5258ce79ee516febc2081b821796000ca2437ccc49ccd"
+
+[[files]]
 file = "kubejs/server_scripts/coop_hub.js"
 hash = "d43dc10a0c572706a22c81509794d0f3bb0e120acd295ff69ae8f7e218883cb2"
 
@@ -730,7 +742,7 @@ hash = "aaa2af844fdd53b9421ef0a067690cad01c74df269ffde199cf2e9b3e352e627"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
-hash = "4890227b275e305a6356b7092cd71ee074f4ddb36df100adfb72527ac875a201"
+hash = "f4199771cbb539c8eb434f624a4b1734613e795cbc7fe036a8c8e6f3070f9453"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
@@ -758,7 +770,7 @@ hash = "d1f23ffda13b643eaa1623205d2da28037dae04d5808b4570e710417117fb5c1"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "07053e5803c224af02704829b459aa9ff64b2dcb5e7b8e95e2d5f36abd7b0625"
+hash = "0ef750b3b68d0b80143999938eb1351c7e7081574dfd03b43435388982d2111b"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
@@ -827,6 +839,10 @@ hash = "489bc54e1e73385012ce10a37094ef051c05d19de1a065aaed42b8f7800d4d3a"
 [[files]]
 file = "kubejs/startup_scripts/act6_island_guard.js"
 hash = "dfe3527919effea6791ffb15adc909ac42a4df402309a47605cc330da43755da"
+
+[[files]]
+file = "kubejs/startup_scripts/commons_guard.js"
+hash = "a3bfd516565b7c4d5c707d10d9f5e130252122dcf4b71e30bfdc403b6cc51d77"
 
 [[files]]
 file = "kubejs/startup_scripts/coop_events.js"

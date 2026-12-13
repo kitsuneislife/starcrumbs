@@ -33,7 +33,7 @@
 			description: ["{modpack.quest.welcome.claim.desc0}", "", "{modpack.quest.welcome.claim.desc2}", "", "{modpack.quest.welcome.claim.desc4}"]
 			dependencies: ["024A2ECEA2F0702B"]
 			tasks: [{ id: "56DC5ACCCE131AF1", type: "checkmark" }]
-			rewards: [{ id: "7B56CA3783C5C1F1", type: "command", command: "/skyblock create", elevate_perms: false, team_reward: false }]
+			rewards: [{ id: "7B56CA3783C5C1F1", type: "command", command: "/skyblock create", elevate_perms: false, team_reward: false, silent: true }]
 		}
 		{
 			id: "0516A7305F9CF5E3"

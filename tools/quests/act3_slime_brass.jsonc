@@ -1015,14 +1015,16 @@
       "icon": "minecraft:obsidian",
       "deps": ["schedule", "seal"],
       "title": { "en": "The Nether Line", "pt": "A Linha do Nether" },
+      // P13 L25 (D-260): islands are 256 apart now, so neighbours connect across
+      // the sky; the Nether line is for reaching fortresses and bastions.
       "description": {
         "en": [
-          "Islands are 8192 blocks apart in the overworld, but only 1024 in the Nether. Lay track from your island's portal through the Nether: trains ride through nether portals.",
-          "Roof the line in glass or stone, out of reach of ghast fire. A Nether line to a neighbour's portal turns a long walk into a parcel route."
+          "Every block in the Nether is eight in the overworld. Lay track from your island's portal into the Nether: trains ride through nether portals.",
+          "Roof the line in glass or stone, out of reach of ghast fire. A Nether line to a fortress or a bastion turns a dangerous walk into a ride, and brings the loot home by train."
         ],
         "pt": [
-          "As ilhas ficam a 8192 blocos umas das outras no mundo normal, mas só a 1024 no Nether. Leve trilho do portal da sua ilha pelo Nether: trens atravessam portais do Nether.",
-          "Cubra a linha com vidro ou pedra, longe do fogo dos ghasts. Uma linha no Nether até o portal de um vizinho troca uma longa caminhada por uma rota de encomendas."
+          "Cada bloco no Nether vale oito no mundo normal. Leve trilho do portal da sua ilha para dentro do Nether: trens atravessam portais do Nether.",
+          "Cubra a linha com vidro ou pedra, longe do fogo dos ghasts. Uma linha no Nether até uma fortaleza ou um bastião troca uma caminhada perigosa por uma viagem, e traz o saque de trem."
         ]
       },
       "tasks": [ { "type": "advancement", "advancement": "create:train_portal" } ],

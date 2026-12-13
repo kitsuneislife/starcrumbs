@@ -7,15 +7,16 @@
       "key": "l13_neighbour_line",
       "x": 6, "y": 7, "shape": "circle",
       "icon": "create:track_station",
-      "deps": ["together", "act3_slime_brass/nether_line"],
+      // P13 L25 (D-260): neighbours are 256 blocks apart, so the line crosses the sky.
+      "deps": ["together", "act3_slime_brass/parcel_train"],
       "title": { "en": "The Neighbour Line", "pt": "A Linha do Vizinho" },
       "description": {
         "en": [
-          "Run a Nether line from your island's portal to a friend's, with a station and a postbox at each end. A package addressed to their station now rides the train there, day and night.",
+          "Run a train line across the sky from your island to a friend's, about 256 blocks, with a station and a postbox at each end. A package addressed to their station now rides the train there, day and night.",
           "Check this when the first parcel has crossed between the islands."
         ],
         "pt": [
-          "Leve uma linha pelo Nether do portal da sua ilha até o de um amigo, com uma estação e uma caixa postal em cada ponta. Um pacote endereçado à estação dele vai de trem até lá, dia e noite.",
+          "Leve uma linha de trem pelo céu da sua ilha até a de um amigo, uns 256 blocos, com uma estação e uma caixa postal em cada ponta. Um pacote endereçado à estação dele vai de trem até lá, dia e noite.",
           "Marque quando a primeira encomenda cruzar de uma ilha para a outra."
         ]
       },

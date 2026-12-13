@@ -1,0 +1,49 @@
+// Co-op quests from P13 lote L25, the Commons (band y 72, D-260;
+// docs/knowledge/world-commons.md). The stages come from
+// kubejs/server_scripts/commons.js: standing at another island's centre,
+// standing (or riding) on solid ground at the midpoint between your island and
+// a neighbour's, and doing that at night under block light 10 or more.
+{
+  "extends": "coop",
+  "quests": [
+    {
+      "key": "l25_neighbours",
+      "x": 2, "y": 72, "shape": "circle",
+      "icon": "minecraft:cake",
+      "deps": ["together"],
+      "title": { "en": "Neighbours", "pt": "Vizinhos" },
+      "description": {
+        "en": ["Islands in the Commons sit about 256 blocks apart, so the next one is in sight. Pay a visit: stand at the middle of another island. Bring a cake; it is only polite."],
+        "pt": ["As ilhas dos Commons ficam a uns 256 blocos umas das outras, então a próxima está à vista. Faça uma visita: fique no meio de outra ilha. Leve um bolo; é o mínimo."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_neighbours" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:cake", "count": 1 }, { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "l25_bridge_builders",
+      "x": 4, "y": 72, "shape": "circle",
+      "icon": "minecraft:scaffolding",
+      "deps": ["l25_neighbours"],
+      "title": { "en": "Bridge Builders", "pt": "Construtores de Pontes" },
+      "description": {
+        "en": ["Build the way across: a bridge, a rail line or a cable to a neighbouring island. Stand on it (or ride it) halfway between the two island centres, over open sky."],
+        "pt": ["Construa o caminho: uma ponte, um trilho ou um cabo até uma ilha vizinha. Fique de pé nele (ou passe por ele montado) no meio do caminho entre os centros das duas ilhas, sobre o céu aberto."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_bridge" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:scaffolding", "count": 32 }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "l25_lights",
+      "x": 6, "y": 72, "shape": "circle",
+      "icon": "minecraft:lantern",
+      "deps": ["l25_bridge_builders"],
+      "title": { "en": "Lights Across the Sky", "pt": "Luzes Pelo Céu" },
+      "description": {
+        "en": ["Light the bridge so both islands can see it at night. Stand at its middle after dusk with a light of 10 or more where you stand (a lantern or torch a step away will do)."],
+        "pt": ["Ilumine a ponte para as duas ilhas a verem à noite. Fique no meio dela depois do anoitecer, com luz 10 ou mais onde você está (uma lanterna ou tocha a um passo resolve)."]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "coop_lights" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:lantern", "count": 8 }, { "type": "xp_levels", "value": 3 } ]
+    }
+  ]
+}

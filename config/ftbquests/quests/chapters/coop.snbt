@@ -169,7 +169,7 @@
 			icon: "create:track_station"
 			title: "{modpack.quest.coop.l13_neighbour_line.title}"
 			description: ["{modpack.quest.coop.l13_neighbour_line.desc0}", "{modpack.quest.coop.l13_neighbour_line.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "16E5B8572998A89C"]
+			dependencies: ["226CFD803F92ABAB", "75B06805FDF1EAA8"]
 			tasks: [{ id: "5FE1F8C1D9AAB1D1", type: "checkmark" }]
 			rewards: [{ id: "2D630F0B043E0291", type: "item", item: "create:track", count: 64 }]
 		}
@@ -184,6 +184,42 @@
 			dependencies: ["226CFD803F92ABAB", "099E1FD67C8831BF"]
 			tasks: [{ id: "62C7F3B60E23C3A9", type: "advancement", advancement: "create:table_cloth_shop", criterion: "" }]
 			rewards: [{ id: "3A7B56F1E4B6B6C7", type: "item", item: "minecraft:emerald", count: 8 }]
+		}
+		{
+			id: "1362FD59CA643728"
+			x: 2.0d
+			y: 72.0d
+			shape: "circle"
+			icon: "minecraft:cake"
+			title: "{modpack.quest.coop.l25_neighbours.title}"
+			description: ["{modpack.quest.coop.l25_neighbours.desc0}"]
+			dependencies: ["226CFD803F92ABAB"]
+			tasks: [{ id: "279545C95EC4224D", type: "gamestage", stage: "coop_neighbours" }]
+			rewards: [{ id: "7913FD3070A710CE", type: "item", item: "minecraft:cake", count: 1 }, { id: "72F74D71311DF63B", type: "xp_levels", xp_levels: 2 }]
+		}
+		{
+			id: "61A0EB82394FDBE3"
+			x: 4.0d
+			y: 72.0d
+			shape: "circle"
+			icon: "minecraft:scaffolding"
+			title: "{modpack.quest.coop.l25_bridge_builders.title}"
+			description: ["{modpack.quest.coop.l25_bridge_builders.desc0}"]
+			dependencies: ["1362FD59CA643728"]
+			tasks: [{ id: "3F1F324700722B48", type: "gamestage", stage: "coop_bridge" }]
+			rewards: [{ id: "50190841117DCC7D", type: "item", item: "minecraft:scaffolding", count: 32 }, { id: "37E877C4FE5DDCF7", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "271A57EBE638B470"
+			x: 6.0d
+			y: 72.0d
+			shape: "circle"
+			icon: "minecraft:lantern"
+			title: "{modpack.quest.coop.l25_lights.title}"
+			description: ["{modpack.quest.coop.l25_lights.desc0}"]
+			dependencies: ["61A0EB82394FDBE3"]
+			tasks: [{ id: "3FD585D2A7DCD9E9", type: "gamestage", stage: "coop_lights" }]
+			rewards: [{ id: "79BA8C27C13A4F19", type: "item", item: "minecraft:lantern", count: 8 }, { id: "50FAB41ACBB3CA51", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
 			id: "4E9105FE12F8DFC2"
