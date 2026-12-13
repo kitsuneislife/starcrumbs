@@ -24,10 +24,10 @@
           "Fill a bucket with blazing blood."
         ],
         "pt": [
-          "Blazes não derretem mais: a fundição os cospe de volta. Só um &6coração ardente&r, arrancado de um blaze por quem conquistou o Nether, derrete em &6sangue ardente&r.",
+          "Blazes não derretem mais: a fundição os cospe de volta. Só um &6coração ardente&r, arrancado de um blaze por quem conquistou o Nether, derrete em &6sangue flamejante&r.",
           "O sangue queima a 1500 °C. A lava nunca conseguiu. Com ele no tanque de combustível, as ligas das profundezas finalmente escorrem.",
           "",
-          "Encha um balde com sangue ardente."
+          "Encha um balde com sangue flamejante."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:blazing_blood_bucket" } ],
@@ -52,7 +52,7 @@
         ],
         "pt": [
           "Corações são lentos. Sangue é ganancioso.",
-          "Numa bacia &6superaquecida&r (um queimador de blaze alimentado com bolo de blaze), &650 mb de sangue ardente, uma vara de blaze e 100 mb de lava&r viram &6250 mb de sangue&r. Uma vara fundida do próprio sangue fecha o ciclo: daqui em diante o combustível se faz sozinho e ninguém mais caça blazes na mão.",
+          "Numa bacia &6superaquecida&r (um queimador de blaze alimentado com bolo de blaze), &650 mb de sangue flamejante, uma vara de blaze e 100 mb de lava&r viram &6250 mb de sangue&r. Uma vara fundida do próprio sangue fecha o ciclo: daqui em diante o combustível se faz sozinho e ninguém mais caça blazes na mão.",
           "",
           "Asse um bolo de blaze para superaquecer o queimador."
         ]
@@ -96,7 +96,7 @@
           "&7Manyullyn hits hard and cuts deep. It also opens the terra plate and the endless gates.&r"
         ],
         "pt": [
-          "O segredo mais antigo do Tinkers: &6três partes de cobalto, uma de detrito derretido&r, a 1200 °C. Derreta detrito ancestral junto do cobalto e a liga roxa escorre.",
+          "O segredo mais antigo do Tinkers: &6três partes de cobalto, uma de detrito derretido&r, a 1200 °C. Derreta detritos ancestrais junto do cobalto e a liga roxa escorre.",
           "&7Manyullyn bate forte e corta fundo. Também abre a placa terrestre e os portais infinitos.&r"
         ]
       },
@@ -171,7 +171,7 @@
           "No Nether island grows ichor slime here. Steep an &6earth slime ball in 50 mb of blazing blood&r in a heated mixer and it comes out as 250 mb of &6ichor&r."
         ],
         "pt": [
-          "Nenhuma ilha do Nether cria slime de icor aqui. Mergulhe uma &6bola de slime terrestre em 50 mb de sangue ardente&r num misturador aquecido e saem 250 mb de &6icor&r."
+          "Nenhuma ilha do Nether cria slime de icor aqui. Mergulhe uma &6bola de slime terrestre em 50 mb de sangue flamejante&r num misturador aquecido e saem 250 mb de &6icor&r."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:ichor_bucket" } ],
@@ -272,12 +272,14 @@
       "title": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },
       "description": {
         "en": [
-          "There are no bastions in the sky and no sieves on your island. Debris comes from &6The Ancient Forge&r, a gateway of magma, wither skeletons and blazes, guarded by &6the Forgemaster&r.",
-          "Its pearl takes hepatizon, magma, gold and a bucket of blood. Win, and it pays in &6ancient debris&r and a &6netherite upgrade template&r. Lose, and it explodes in fire."
+          "Debris hides deep in the Nether, a few blocks at a time, and you have no sieves. The steady supply is &6The Ancient Forge&r, a gateway of magma, wither skeletons and blazes, guarded by &6the Forgemaster&r.",
+          "Its pearl takes hepatizon, magma, gold and a bucket of blood. Win, and it pays in &6ancient debris&r and a &6netherite upgrade template&r. Lose, and it explodes in fire.",
+          "&7Every win counts for your island on the &6Debris Board&7 floating above the hub.&r"
         ],
         "pt": [
-          "Não há bastiões no céu nem peneiras na sua ilha. O detrito vem da &6Forja Ancestral&r, um portal de magma, esqueletos wither e blazes, guardado pelo &6Mestre da Forja&r.",
-          "A pérola leva hepatizon, magma, ouro e um balde de sangue. Vença e ela paga em &6detrito ancestral&r e um &6molde de melhoria de netherite&r. Perca e ela explode em fogo."
+          "Os detritos se escondem no fundo do Nether, poucos blocos por vez, e vocês não têm peneiras. A fonte constante é a &6Forja Ancestral&r, um portal de magma, esqueletos wither e blazes, guardado pelo &6Mestre da Forja&r.",
+          "A pérola leva hepatizon, magma, ouro e um balde de sangue. Vença e ela paga em &6detritos ancestrais&r e um &6molde de melhoria de netherita&r. Perca e ela explode em fogo.",
+          "&7Cada vitória conta para a sua ilha no &6Placar de Detritos&7, que flutua acima do hub.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:netherite_upgrade_smithing_template" } ],
@@ -288,13 +290,13 @@
       "x": 10, "y": 5, "shape": "rsquare", "size": 1.25,
       "icon": "minecraft:netherite_ingot",
       "deps": ["ancient_forge", "cleaver"],
-      "title": { "en": "Netherite, the Last Coat", "pt": "Netherite, a Última Camada" },
+      "title": { "en": "Netherite, the Last Coat", "pt": "Netherita, a Última Camada" },
       "description": {
         "en": [
           "Melt debris with gold for &6netherite&r. On a Tinkers tool it is a modifier, not a material: &6the upgrade template plus a netherite ingot&r in the tinker station. Copy the template with diamonds and netherrack before you spend it."
         ],
         "pt": [
-          "Derreta detrito com ouro para fazer &6netherite&r. Numa ferramenta do Tinkers ela é um modificador, não um material: &6o molde de melhoria mais um lingote de netherite&r na estação de ferreiro. Copie o molde com diamantes e netherrack antes de gastá-lo."
+          "Derreta detrito com ouro para fazer &6netherita&r. Numa ferramenta do Tinkers ela é um modificador, não um material: &6o molde de melhoria mais um lingote de netherita&r na estação de ferreiro. Copie o molde com diamantes e netherrack antes de gastá-lo."
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:netherite_ingot" } ],
@@ -345,7 +347,7 @@
           "A netherite diving helmet and backtank let you &6see and breathe in lava&r. Useful near a smeltery that never cools."
         ],
         "pt": [
-          "Um capacete de mergulho e um tanque de netherite deixam você &6ver e respirar na lava&r. Útil perto de uma fundição que nunca esfria."
+          "Um capacete de mergulho e um tanque de netherita deixam você &6ver e respirar na lava&r. Útil perto de uma fundição que nunca esfria."
         ]
       },
       "tasks": [ { "type": "item", "item": "create:netherite_diving_helmet" } ],
@@ -512,38 +514,30 @@
       ]
     },
     {
+      // P9-L9: Act IV already has the first Ignis kill and the monstrosity.
+      // Here Ignis is the team's rematch, called back with burning ashes.
       "key": "ignis",
-      "x": 14, "y": -2.5, "shape": "circle", "optional": true,
-      "icon": "cataclysm:ignitium_ingot",
-      "deps": ["cleaver"],
-      "title": { "en": "Ignis", "pt": "Ignis" },
+      "x": 14, "y": -2.5, "shape": "hexagon", "optional": true,
+      "icon": "cataclysm:burning_ashes",
+      "deps": ["cleaver", "act4_nether/ignis"],
+      "title": { "en": "Ignis, Together", "pt": "Ignis, Todos Juntos" },
       "description": {
         "en": [
-          "A burning knight waits in an arena of fire somewhere in the Nether. Beat him for &6ignitium&r."
+          "Ignis comes back for anyone with &6burning ashes&r: ignited revenants drop them, and ashes on the &6Altar of Fire&r in his arena wake him again.",
+          "This time bring the whole island, in manyullyn and plate armor. One player holds his eye with a shield while the others break his armor; in his second phase he throws fire across the room, so spread out.",
+          "&7Win and your team shares a little debris from his forge.&r"
         ],
         "pt": [
-          "Um cavaleiro em chamas espera numa arena de fogo em algum lugar do Nether. Vença-o pelo &6ignitium&r."
+          "Ignis volta para quem tiver &6cinzas ardentes&r: revenants incendiados as deixam cair, e cinzas no &6Altar de Fogo&r da arena dele o acordam de novo.",
+          "Desta vez traga a ilha inteira, de manyullyn e armadura de placas. Um jogador segura a atenção dele com um escudo enquanto os outros quebram a armadura; na segunda fase ele espalha fogo pela sala, então se separem.",
+          "&7Vençam e o time divide um pouco de detritos da forja dele.&r"
         ]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:ignis", "value": 1 } ],
-      "rewards": [ { "type": "xp_levels", "value": 10 } ]
-    },
-    {
-      "key": "monstrosity",
-      "x": 14, "y": 0, "shape": "circle", "optional": true,
-      "icon": "cataclysm:monstrous_horn",
-      "deps": ["cleaver"],
-      "title": { "en": "The Netherite Monstrosity", "pt": "A Monstruosidade de Netherite" },
-      "description": {
-        "en": [
-          "A forge that walks. It drops the &6Infernal Forge&r hammer and lava power cells."
-        ],
-        "pt": [
-          "Uma forja que anda. Deixa cair o martelo &6Forja Infernal&r e células de energia de lava."
-        ]
-      },
-      "tasks": [ { "type": "kill", "entity": "cataclysm:netherite_monstrosity", "value": 1 } ],
-      "rewards": [ { "type": "xp_levels", "value": 10 } ]
+      "rewards": [
+        { "type": "item", "item": "minecraft:ancient_debris", "count": 2 },
+        { "type": "xp_levels", "value": 10 }
+      ]
     },
     {
       "key": "eyes",
@@ -611,6 +605,116 @@
         { "type": "command", "command": "/execute at {p} run playsound minecraft:block.end_portal.spawn master {p} ~ ~ ~ 1 1", "elevate": true },
         { "type": "xp_levels", "value": 10 }
       ]
+    },
+    // ------------------------------------------- Power and liquid experience (P9-L9)
+    // Row y 15. Create Crafts & Additions and Create: Enchantment Industry;
+    // each machine enters with manyullyn (kubejs/server_scripts/act5_power.js).
+    {
+      "key": "alternator",
+      "x": 2, "y": 15, "shape": "rsquare", "size": 1.25,
+      "icon": "createaddition:alternator",
+      "deps": ["manyullyn"],
+      "title": { "en": "Spin to Spark", "pt": "Do Giro à Faísca" },
+      "description": {
+        "en": [
+          "An &6alternator&r turns rotation into &6Forge Energy&r (FE); an &6electric motor&r turns it back. Both take a manyullyn core, so power waits for this act.",
+          "Run copper spools between &6connectors&r to carry it, store it in an &6accumulator&r, and send it to whatever eats FE: the tesla coil, the hub's power contract, later the ME network.",
+          "&7Nothing here makes metal: power moves work around, it never prints ingots.&r"
+        ],
+        "pt": [
+          "Um &6alternador&r transforma rotação em &6Forge Energy&r (FE); um &6motor elétrico&r faz o caminho de volta. Os dois levam um núcleo de manyullyn, então a energia espera por este ato.",
+          "Leve a energia com carretéis de cobre entre &6conectores&r, guarde num &6acumulador&r e mande para quem consome FE: a bobina de tesla, o contrato de energia do hub e, mais tarde, a rede ME.",
+          "&7Nada aqui cria metal: energia move trabalho de lugar, nunca imprime lingotes.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "createaddition:alternator" } ],
+      "rewards": [
+        { "type": "item", "item": "createaddition:copper_spool", "count": 4 },
+        { "type": "item", "item": "createaddition:connector", "count": 6 },
+        { "type": "xp_levels", "value": 3 }
+      ]
+    },
+    {
+      "key": "blood_burner",
+      "x": 4, "y": 15,
+      "icon": "createaddition:straw",
+      "deps": ["blood_calls_blood"],
+      "title": { "en": "A Burner That Drinks", "pt": "Um Queimador que Bebe" },
+      "description": {
+        "en": [
+          "Put a &6straw&r in a blaze burner and pipe &6blazing blood&r into it: one bucket keeps it &6superheated&r for ten minutes.",
+          "Feed it from the same Blood Calls Blood mixer it heats. Each cycle returns 200 mb of blood and the burner drinks far less, so the loop pays for itself and no one bakes blaze cakes again.",
+          "&7The rolling mill rolls straws from sugar cane (bamboo needs a jungle you do not have). Lava only keeps a straw burner heated, not superheated.&r"
+        ],
+        "pt": [
+          "Coloque um &6canudo&r num queimador de blaze e bombeie &6sangue flamejante&r nele: um balde o mantém &6superaquecido&r por dez minutos.",
+          "Alimente-o com o mesmo misturador do Sangue Chama Sangue que ele aquece. Cada ciclo devolve 200 mb de sangue e o queimador bebe bem menos, então o ciclo se paga e ninguém mais assa bolo de blaze.",
+          "&7A laminadora faz canudos de cana-de-açúcar (bambu precisa de uma selva que vocês não têm). Lava só deixa o queimador aquecido, não superaquecido.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "createaddition:straw" } ],
+      "rewards": [ { "type": "item", "item": "create:blaze_cake", "count": 2 }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "tesla_coil",
+      "x": 6, "y": 15, "shape": "circle", "optional": true,
+      "icon": "createaddition:tesla_coil",
+      "deps": ["alternator"],
+      "title": { "en": "Lightning on Tap", "pt": "Raio na Torneira" },
+      "description": {
+        "en": [
+          "A powered &6tesla coil&r charges whatever is on a depot or belt below it and shocks every mob that stands under it.",
+          "Put one over your mob farm's kill floor, or under the belt that brings copper back from the weather."
+        ],
+        "pt": [
+          "Uma &6bobina de tesla&r ligada carrega o que estiver num depósito ou esteira embaixo dela e dá choque em todo mob que parar sob ela.",
+          "Coloque uma sobre o chão de abate da sua fazenda de mobs, ou sob a esteira que traz o cobre de volta do tempo."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "createaddition:tesla_coil" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "liquid_xp",
+      "x": 8, "y": 15,
+      "icon": "create_enchantment_industry:mechanical_grindstone",
+      "deps": ["manyullyn"],
+      "title": { "en": "Experience, Bottled", "pt": "Experiência Engarrafada" },
+      "description": {
+        "en": [
+          "A &6mechanical grindstone&r grinds experience nuggets into &6liquid experience&r. Crushing wheels and deployers that kill mobs drop the nuggets; an &6experience hatch&r takes it straight from a player.",
+          "Pump it into tanks. Press a block of experience into an &6enchanting template&r, and a &6Blaze Enchanter&r spends the fluid to enchant on a belt.",
+          "&7Here is a blaze upgrade template. Copy it with blaze rods and netherrack before you spend it.&r"
+        ],
+        "pt": [
+          "Uma &6mó mecânica&r mói pepitas de experiência em &6experiência líquida&r. Rodas trituradoras e implantadores que matam mobs deixam as pepitas; uma &6escotilha de experiência&r tira direto de um jogador.",
+          "Bombeie para tanques. Prense um bloco de experiência num &6template de encantamento&r, e um &6Encantador Blaze&r gasta o fluido para encantar numa esteira.",
+          "&7Aqui vai um modelo de forjamento blaze. Copie-o com varas de blaze e netherrack antes de gastá-lo.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create_enchantment_industry:mechanical_grindstone" } ],
+      "rewards": [ { "type": "item", "item": "create_dragons_plus:blaze_upgrade_smithing_template" }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "blaze_enchanter",
+      "x": 10, "y": 15, "shape": "rsquare", "size": 1.25,
+      "icon": "create_enchantment_industry:blaze_enchanter",
+      "deps": ["liquid_xp"],
+      "title": { "en": "The Blaze Enchanter", "pt": "O Encantador Blaze" },
+      "description": {
+        "en": [
+          "Smith a blaze burner with an enchanting table and the template: the &6Blaze Enchanter&r. With an anvil instead you get the &6Blaze Forger&r, which merges and repairs with liquid experience.",
+          "They enchant up to the normal maximum and respect which enchantments clash. Tinkers tools take modifiers, not enchantments; this is for books and Apotheosis gear.",
+          "&7A Printer (spout, brass and a manyullyn ingot) copies enchanted books with liquid experience.&r"
+        ],
+        "pt": [
+          "Forje um queimador de blaze com uma mesa de encantamento e o modelo: o &6Encantador Blaze&r. Com uma bigorna no lugar sai o &6Forjador Blaze&r, que junta e conserta com experiência líquida.",
+          "Eles encantam até o máximo normal e respeitam quais encantamentos se anulam. Ferramentas do Tinkers usam modificadores, não encantamentos; isto é para livros e equipamento do Apotheosis.",
+          "&7Uma Impressora (bica, latão e um lingote de manyullyn) copia livros encantados com experiência líquida.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create_enchantment_industry:blaze_enchanter" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
     }
   ]
 }
