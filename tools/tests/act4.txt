@@ -27,6 +27,8 @@ execute unless score #smith a4 matches 0.. run say TEST FAIL no soul black smith
 # bedrock roof and stores how many blocks it copied (clone and fill are
 # capped at 32768 blocks: one 16x128x16 chunk column per command).
 execute in minecraft:the_nether run forceload add 64 64 111 111
+execute in minecraft:the_nether run forceload add 128 128 175 175
+@wait 40
 scoreboard players set #ores a4 0
 execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
 execute in minecraft:the_nether store result score #c a4 run clone 64 0 64 79 127 79 64 128 64 filtered tconstruct:cobalt_ore
@@ -34,8 +36,14 @@ scoreboard players operation #ores a4 += #c a4
 execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
 execute in minecraft:the_nether store result score #c a4 run clone 96 0 96 111 127 111 96 128 96 filtered tconstruct:cobalt_ore
 scoreboard players operation #ores a4 += #c a4
+execute in minecraft:the_nether run fill 128 128 128 143 255 143 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 128 0 128 143 127 143 128 128 128 filtered tconstruct:cobalt_ore
+scoreboard players operation #ores a4 += #c a4
+execute in minecraft:the_nether run fill 160 128 160 175 255 175 minecraft:air
+execute in minecraft:the_nether store result score #c a4 run clone 160 0 160 175 127 175 160 128 160 filtered tconstruct:cobalt_ore
+scoreboard players operation #ores a4 += #c a4
 execute if score #ores a4 matches 1.. run say TEST PASS cobalt ore generates in the nether
-execute unless score #ores a4 matches 1.. run say TEST FAIL no cobalt ore in 2 nether chunks
+execute unless score #ores a4 matches 1.. run say TEST FAIL no cobalt ore in 4 nether chunks
 scoreboard players set #ores a4 0
 execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
 execute in minecraft:the_nether store result score #c a4 run clone 64 0 64 79 127 79 64 128 64 filtered minecraft:nether_quartz_ore
@@ -57,6 +65,7 @@ execute unless score #ores a4 matches 1.. run say TEST FAIL no soulstone in 2 ne
 execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
 execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
 execute in minecraft:the_nether run forceload remove 64 64 111 111
+execute in minecraft:the_nether run forceload remove 128 128 175 175
 
 # Blazing heart (kubejs/server_scripts/act4_nether.js): a blaze that dies
 # without a staged player killing it drops no heart.
