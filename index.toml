@@ -38,7 +38,7 @@ hash = "5cc89090d738f9e4cdba60d2725e5ed7c8264634f0e1447602b7ea686a1961fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
-hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
+hash = "81321919dc2079f12c819a51a69e883bdeb6199d847a65ac6716331b41412240"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
@@ -54,7 +54,7 @@ hash = "e009fce24839ba27e303fa9621cb9a640b340a360e0c2151bc23d0c714bbcb25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "e4981e7406e5661bd01f0b5b87b9c7ce1439f3ce020adc2cf208368889185f0a"
+hash = "aa053e10ac44c995646016abaa7ec3e226877bd4cb4a570dedb93a274b6a3fe2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -105,6 +105,10 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "defaultconfigs/create_enchantment_industry-server.toml"
+hash = "132c7bdfcdf81179e4354c0c582de3f1720bf803d07b3e012df849fc16116ec3"
+
+[[files]]
 file = "defaultconfigs/dimdungeons-server.toml"
 hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
 
@@ -114,11 +118,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "de19946541c9ac1a7e56aedf09e940d31ca47d6a52ca6561214453a34e47b775"
+hash = "0a7bf98e1ff4ac77d39e5dc63c8415d75fe574b8c07406bb21633a2aae399562"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "7ee761d7090b5d350d429ded768379d0464c46247b127c56f896375f9de211ff"
+hash = "c6121c5382cb5a764e2d81992f199e1079327add4ec707e3eae1188bff6cec1b"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -146,7 +150,7 @@ hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
-hash = "aa8d7eb1cd6e6c7c3e9729337c5aa3ec36d1af45a56b79a8990b491fa091e9b5"
+hash = "2863c82f7571ff00e471973417db67d88bde3c14fda161e5cf20e3c9a1fcade5"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
@@ -179,6 +183,14 @@ hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
 hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
+
+[[files]]
+file = "kubejs/server_scripts/act5_forge_board.js"
+hash = "a901523ad19aa3f9426e7a66aebd1cd843f398488eb6c6ce9781b2bea2e34798"
+
+[[files]]
+file = "kubejs/server_scripts/act5_power.js"
+hash = "afdd05ef866702860f8a7562297a088c41bacdad8558e297ba71a61d5c03cf9e"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
@@ -287,8 +299,23 @@ hash = "8dd23156830a68809e6449dbd64b83a47de1b1fa36c95785662ce5d04b39102b"
 metafile = true
 
 [[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "00f734d137e718d42297cc556042b80be84d08740273fb28bbe93b91959cc300"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "76422dff09360cb077eec56dd0340b664991191f78cfcf6da3d01bf344ee9f1a"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "e6d1f36e9e0193fe410d136e0cda8a7f6dbbc809c0644f06a601bddf5b38a395"
 metafile = true
 
 [[files]]
