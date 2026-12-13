@@ -20,6 +20,12 @@
 - [knowledge/act6-end.md](knowledge/act6-end.md): Act 6 and finale as built: End content, legendary crowning, AE2 payoff, the Last Gate, chronicle and credits.
 - [knowledge/mods-acts3-6.md](knowledge/mods-acts3-6.md): mods for Acts 3-6, their entry gates, quest ids, configs and risks (contract for the act agents).
 - [knowledge/expansion-p9.md](knowledge/expansion-p9.md): P9 charter: six lotes expand the acts, with themes, mod ownership, file ownership and the quality bar.
+- [knowledge/hub-seasons-kitchen.md](knowledge/hub-seasons-kitchen.md): Seasons & Kitchen hub, Island Almanac, festivals, kitchen, fishing, seed sources (P9 L5).
+- [knowledge/hub-coop.md](knowledge/hub-coop.md): the Co-op hub chapter, its stages, scripts and layout bands for other lotes (P9 L6).
+- [knowledge/hub-bestiary.md](knowledge/hub-bestiary.md): Bestiary hub, kill tiers and every new creature (act, spawn rule, what it melts into) (P9 L7).
+- [knowledge/hub-dungeons.md](knowledge/hub-dungeons.md): dungeon tiers per act, bosses, Artifacts, affix salvage, Lootr, the Dungeons chapter (P9 L8).
+- [knowledge/hub-market.md](knowledge/hub-market.md): Market shop offers and Island Contracts, bounds and risks (P9 L9).
+- [knowledge/hub-endgame.md](knowledge/hub-endgame.md): the post-game: monument, Ascension endless gate, tiers and board, boss party scaling, AE2 megaprojects (P9 L10).
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the parallel lotes and the vertical pass).
@@ -30,3 +36,4 @@
   - `2026-12-12-seasons-economy-progression.md`: seasons and HUD, coins, magic/tech mods, performance.
   - `2026-12-12-quests-progression.md`: quest mod, gating, pack patterns, custom start, coins.
   - `2026-12-12-resources-tinkers-tiers.md`: Tinkers tiers, sieve-free sources, tier gates.
+  - `2026-12-12-p9-l5-act1-cozy.md` … `2026-12-12-p9-l10-act6-endgame.md`: one research map per P9 lote (mods checked, sources, dead ends, decisions).

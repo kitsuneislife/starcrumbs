@@ -72,7 +72,7 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Proposed: greenhouse showcase.** A quest that checks a crop growing in winter under glass, through a KubeJS block check near the player. Risk: needs a reliable "crop is fertile" read from Serene Seasons [unverified].
 - **Proposed: the fishing derby.** Aquaculture fish weights (off by default) could drive a summer contest between teams. Risk: weights change food values and fish mounts [unverified].
 ## Hubs (proposed)
-- **Bestiary tiers.** 10, 50 and 250 kills per mob, each tier with a better reward, so long-running farms keep paying off.
+- **Bestiary tiers.** Built in P9 L7 as 50 and 250 kills per mob: [hub-bestiary.md](hub-bestiary.md).
 - **Storm night (co-op).** A team quest that needs one player on the lightning pens and one running the smeltery during the same storm.
 
 ## Market
