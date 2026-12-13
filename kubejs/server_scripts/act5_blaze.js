@@ -115,4 +115,61 @@ ServerEvents.recipes(event => {
     result: { item: 'gateways:gate_pearl' },
     gateway: 'modpack:ancient_forge'
   }).id('modpack:act5/gate_ancient_forge')
+
+  // P11-L21 (D-204): Botania's terrasteel and elementium gear leaves the pack;
+  // Tinkers carries their effects as modifiers (list and reasons in
+  // startup_scripts/act5_botania_gear.js). The terra pick's tipping recipe is
+  // special, so it goes by id as well.
+  act5BotaniaGear().forEach(output => event.remove({ output: output }))
+  event.remove({ id: 'botania:dynamic/terra_pick_tipping' })
+})
+
+// The Botania gear removed by D-204, as strings and regular expressions.
+function act5BotaniaGear() {
+  return String(global.act5BotaniaGearRemoved || '').split('\n').filter(s => s.length)
+    .map(s => s.startsWith('^') ? new RegExp(s) : s)
+}
+
+// ------------------------------------------------------------- Self-test
+// `/act5 review_selftest` (tools/tests/act5.txt): the P11-L21 review changes
+// as loaded (Botania gear gone, the cross-mod Draconic parts).
+ServerEvents.commandRegistry(event => {
+  const Commands = event.commands
+  event.register(Commands.literal('act5')
+    .requires(source => source.hasPermission(2))
+    .then(Commands.literal('review_selftest').executes(ctx => {
+      const server = ctx.source.getServer()
+      const results = []
+      const check = (name, test) => {
+        let ok = false
+        try { ok = test() } catch (err) { name = `${name} (threw ${err})` }
+        results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act5 ${name}`)
+      }
+      const recipes = server.getRecipeManager()
+      const byId = id => recipes.byKey(new ResourceLocation(id))
+      const has = id => byId(id).isPresent()
+      // Walk recipe ids and read the stack id (pitfalls.md: getRecipes() and
+      // getItem() are unreliable from Rhino).
+      const outputs = []
+      recipes.getRecipeIds().forEach(rid => {
+        try { outputs.push(String(recipes.byKey(rid).get().getResultItem(server.registryAccess()).getId())) } catch (err) { /* special recipes */ }
+      })
+      const gear = act5BotaniaGear()
+      check(`no recipe makes botania terrasteel or elementium gear (${outputs.length} outputs)`, () => outputs.length > 1000 &&
+        outputs.every(out => !gear.some(p => typeof p == 'string' ? out == p : p.test(out))))
+      check('terrasteel itself still forms on the terra plate', () => has('botania:terra_plate/terrasteel_ingot'))
+      check('the tinkers terrestrial and terra modifiers stay', () => has('tcintegrations:tools/modifiers/compat/terrestrial_boots') &&
+        has('tcintegrations:tools/modifiers/compat/terra') && has('tcintegrations:tools/modifiers/compat/great_fairy'))
+      const holds = (id, item) => {
+        let found = false
+        byId(id).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
+        return found
+      }
+      check('the draconium core has a mana diamond at its heart', () => holds('modpack:act5/draconium_core', 'botania:mana_diamond') &&
+        !holds('modpack:act5/draconium_core', 'minecraft:diamond'))
+      check('the energy pylon taps a crafts and additions large connector', () => !has('draconicevolution:machines/energy_pylon') &&
+        holds('modpack:act5/energy_pylon', 'createaddition:large_connector'))
+      results.forEach(line => server.runCommandSilent(`say ${line}`))
+      return 1
+    })))
 })

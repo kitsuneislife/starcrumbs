@@ -1,0 +1,11 @@
+// Lote L21 (P11): Act V review. New quests and links that must stay reachable
+// by Act V. Design: docs/knowledge/act5-blaze.md (Review, P11 L21).
+{
+  "expect": {
+    // Bones That Burn: blazing blood on a necrotic bone.
+    "tconstruct:blazing_bone": 5,
+    // Power Without Wires: the energy crystals and their binder.
+    "draconicevolution:crystal_binder": 5, "draconicevolution:basic_wireless_crystal": 5,
+    "draconicevolution:basic_relay_crystal": 5
+  }
+}

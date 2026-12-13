@@ -70,7 +70,8 @@
     { "type": "gateways:command", "command": "act5 forge_win <summoner>", "desc": "modpack.gateway.forge_board" }
   ],
   "failures": [
-    { "type": "gateways:explosion", "strength": 4.0, "fire": true, "block_damage": false }
+    { "type": "gateways:explosion", "strength": 4.0, "fire": false, "block_damage": false },
+    { "type": "gateways:mob_effect", "effect": "minecraft:weakness", "duration": 1200, "amplifier": 0 }
   ],
   "rules": {
     "spawn_range": 8,

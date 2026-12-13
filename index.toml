@@ -54,7 +54,7 @@ hash = "68b4622265ef3a38ea5ce35ec93a6aaeb7f4829b88d73a11882c1dba66414255"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
-hash = "03f8f46e11792bdcfaa9ebf96a27ab7a3f8e4edfdba3f60ba4695672e297ee4e"
+hash = "a9028b160255f1989713cd980a802b321d43180d025fcc781387b78e3f77c5f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
@@ -82,7 +82,7 @@ hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "63e664560027b444034e483cf6292efb3816ebc6bf66b84ffc4278a21303ddd5"
+hash = "a031e417c795a8c23a80f97887b5312ac1f20acbf5fd2666e6bc51c902f68323"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "6b8d106cd60bd10db2b8069edfd0b8de9c9fa3150d411ba05adb458928471ab8"
+hash = "6fc792c00a7f9b7cd763b425843c08f453e4aabdcc9981fa1babb5a501838da7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "ec37cd070e18499e49edffd00e5499455808f9c09ac931cd07c50c57acc1eb00"
+hash = "937a9024db67c806970a66731be57a86a5d41a93eb96065d0b7725e1203a9fb3"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -221,8 +221,8 @@ file = "kubejs/client_scripts/act4_purpose.js"
 hash = "c3e6922e057cab74e2846929429ac57a35b474b7afb8d65edb1a0cab1b54f03b"
 
 [[files]]
-file = "kubejs/client_scripts/act5_draconic.js"
-hash = "a3fd1ce0ed78504a3a2681d64a923fa27d595148c8002683207c99681000057a"
+file = "kubejs/client_scripts/act5_purpose.js"
+hash = "115a8b510bf41ef3ac23e80b5a68510e3f66a2995bdf371a107f57628fda0c7f"
 
 [[files]]
 file = "kubejs/client_scripts/act6_draconic.js"
@@ -310,7 +310,7 @@ hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
-hash = "655e63031867d6ba6b7f40f4f5afb20073d2813bcd4a694da78f42dbae95c806"
+hash = "abf9d114fa1af7d3e148ee98d1df184faba79d5d06ff975d2f8962c5af3cb566"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
@@ -326,7 +326,7 @@ hash = "dbad70e8cff26fc6a96e5da15bc14ffdc124015451d92fd91afe800cecbfc591"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/magma_tide.json"
-hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
+hash = "761600053c031aa89455be2015230b9b31792ef6b0cad6262ddd02cea335200f"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/wrought_chamber.json"
@@ -442,11 +442,11 @@ hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
-hash = "17000b7249435d044703e3868a165f85e2db24b5d172118bb76878f5e08bfa99"
+hash = "88795691b70d461a4199d68ca533eb3e200817f55f6fee3b250499039faa4c04"
 
 [[files]]
 file = "kubejs/server_scripts/act5_draconic.js"
-hash = "5c47102948fe271f3447a59b9039cb58e6b3e0c45227743fd38007fcd7123af3"
+hash = "d1491dfcbcf35c778d8908db4a0cdce0e665face9778815ecae15a374d55f168"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
@@ -531,6 +531,10 @@ hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
 [[files]]
 file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
 hash = "9932fef75d4eddd9f135b46993692a7c523e2069d9c9cfc50f69e08f917173e9"
+
+[[files]]
+file = "kubejs/startup_scripts/act5_botania_gear.js"
+hash = "b614517a3b7cea4a69264af6a2be9898c613c6fbdcb9a81e1fbd4906c4b44aab"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_draconic.js"

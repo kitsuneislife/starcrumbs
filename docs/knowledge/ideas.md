@@ -158,3 +158,11 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider: comet showers.** During a Serene Seasons winter, or after an Ancient Forge win, a short window of more frequent comets, announced to the whole server [unverified balance].
 - **To consider: a draconium modifier.** Draconium blocks as a Tinkers ability modifier (for example "Dragonsight": glowing on hit) once Act VI decides its own draconic modifiers, so the two lotes do not collide.
 - **To consider: fused Tinkers upgrades.** A fusion craft that turns a Tinkers tool with five modifiers into one with an extra slot, paid in FE: the altar becoming Tinkers' late-game workbench.
+
+## Act 5 review (P11-L21, see [act5-blaze.md](act5-blaze.md#review-p11-l21))
+- **Built: Comet Night.** Moon phase 7 doubles the comet chance and halves the wait, with one chat line to every Act 5 player. D-208
+- **Built: the Market buys what Act 5 automates.** Precision mechanisms and liquid experience by the hour; the Magma Tide pearl and burning ashes for emeralds. D-210
+- **Built: Botania pays into Draconic.** A mana diamond in every draconium core, a large connector in every pylon. D-205, D-206
+- **To consider: blazewood without bloodshroom.** Steep a stripped log in blazing blood in a heated mixer to get blazewood planks, so the Spectral material exists in a world with no ichor slime island; belongs to the cross-act pass because the material sits between acts [unverified balance].
+- **To consider: a comet shower after a Forge win.** An Ancient Forge win makes the next night a Comet Night for that island only, tying the two Act 5 events together; needs playtest data on how often teams run the Forge.
+- **To consider: a Conducting arena.** A quest that asks for a kill while on fire with a blazing bone tool, rewarding fire resistance potions, so the blazing bone's trait is felt once on purpose.

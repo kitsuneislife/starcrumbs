@@ -189,6 +189,35 @@
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 12, "consume": true } ],
       "rewards": [ { "type": "item", "item": "create:blaze_cake", "count": 4 } ]
     },
+    // P11-L21: Act V sinks. The Magma Tide pearl saves its blood and magma
+    // cream for a team that would rather trade; ashes rematch Ignis without
+    // hunting ignited revenants.
+    {
+      "key": "magma_tide_pearl",
+      "x": 8, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:magma_cream",
+      "deps": ["stall", "act5_blaze/magma_tide"],
+      "title": { "en": "Magma Tide Pearl · 20 emeralds", "pt": "Pérola da Maré de Magma · 20 esmeraldas" },
+      "description": {
+        "en": [ "A ready Magma Tide pearl: three waves of magma cubes, paid in magma cream and magma blocks." ],
+        "pt": [ "Uma pérola da Maré de Magma pronta: três ondas de cubos de magma, pagas em creme de magma e blocos de magma." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 20, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:magma_tide\"}" } ]
+    },
+    {
+      "key": "burning_ashes",
+      "x": 9, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "cataclysm:burning_ashes",
+      "deps": ["stall", "act5_blaze/ignis"],
+      "title": { "en": "Burning Ashes · 24 emeralds", "pt": "Cinzas Ardentes · 24 esmeraldas" },
+      "description": {
+        "en": [ "Ashes for the Altar of Fire: one more round with Ignis for the whole island." ],
+        "pt": [ "Cinzas para o Altar de Fogo: mais uma rodada com Ignis para a ilha inteira." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "cataclysm:burning_ashes" } ]
+    },
     {
       "key": "shulker_shell",
       "x": 2, "y": 6.5, "shape": "circle", "repeatable": true,
@@ -463,6 +492,47 @@
       },
       "tasks": [ { "type": "forge_energy", "value": 100000000 } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 28 }, { "type": "item", "item": "createaddition:capacitor", "count": 4 } ]
+    },
+    // P11-L21: two automation contracts for Act V. Precision mechanisms reward
+    // a sequenced line that runs on its own power; liquid experience gives the
+    // Create: Enchantment Industry drain a buyer.
+    {
+      "key": "c_precision",
+      "x": 6, "y": 12.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "create:precision_mechanism",
+      "deps": ["contracts", "act5_blaze/precision"],
+      "title": { "en": "Contract · 64 Precision Mechanisms", "pt": "Contrato · 64 Mecanismos de Precisão" },
+      "description": {
+        "en": [
+          "The hub's clockmakers want mechanisms by the crate. Only a sequenced assembly line that never stops fills this one: belt it straight into the screen.",
+          "&7Pays in emeralds and brass casings for the next line.&r"
+        ],
+        "pt": [
+          "Os relojoeiros do hub querem mecanismos aos caixotes. Só uma linha de montagem sequenciada que nunca para enche este: leve com uma esteira direto para a tela.",
+          "&7Paga em esmeraldas e carcaças de latão para a próxima linha.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:precision_mechanism", "count": 64, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 28 }, { "type": "item", "item": "create:brass_casing", "count": 8 } ]
+    },
+    {
+      "key": "c_experience",
+      "x": 7, "y": 12.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "minecraft:experience_bottle",
+      "deps": ["contracts", "act5_blaze/liquid_xp"],
+      "title": { "en": "Contract · 10 Buckets of Liquid Experience", "pt": "Contrato · 10 Baldes de Experiência Líquida" },
+      "description": {
+        "en": [
+          "The hub's enchanters run dry. Drain experience from a mob farm or a gateway run and pipe 10,000 mb into the screen.",
+          "&7Pays in emeralds and lapis for your own enchanter.&r"
+        ],
+        "pt": [
+          "Os encantadores do hub secaram. Drene experiência de uma fazenda de mobs ou de uma rodada de portal e bombeie 10.000 mb para a tela.",
+          "&7Paga em esmeraldas e lápis-lazúli para o seu próprio encantador.&r"
+        ]
+      },
+      "tasks": [ { "type": "fluid", "fluid": "create_enchantment_industry:experience", "amount": 10000 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 16 }, { "type": "item", "item": "minecraft:lapis_lazuli", "count": 16 } ]
     },
     {
       "key": "c_fluix",

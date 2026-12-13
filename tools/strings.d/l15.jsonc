@@ -23,59 +23,7 @@
   "modpack.act5.comet.slain": {
     "en": "%s broke the comet core. Its draconium dust lies where it fell.",
     "pt": "%s quebrou o núcleo do cometa. O pó de draconium ficou onde ele caiu."
-  },
-
-  // Purpose tooltips (kubejs/client_scripts/act5_draconic.js).
-  "modpack.act5.tip.draconium_ore": {
-    "en": "Act 5: deep Nether, y 4 to 16. Breaks into draconium dust.",
-    "pt": "Ato 5: fundo do Nether, y 4 a 16. Quebra em pó de draconium."
-  },
-  "modpack.act5.tip.draconium_dust": {
-    "en": "Act 5: melts only at blood heat (1300 C) into molten draconium.",
-    "pt": "Ato 5: derrete só no calor do sangue (1300 C) em draconium derretido."
-  },
-  "modpack.act5.tip.draconium_metal": {
-    "en": "Used for: the Draconium Tinkers material, manyullyn without debris, fusion parts.",
-    "pt": "Serve para: o material Draconium do Tinkers, manyullyn sem detritos, peças de fusão."
-  },
-  "modpack.act5.tip.draconium_block": {
-    "en": "Used for: the End portal frames fusion craft.",
-    "pt": "Serve para: a fusão das molduras do portal do Fim."
-  },
-  "modpack.act5.tip.draconium_core": {
-    "en": "Used for: the crafting core, injectors, the energy pylon and core parts.",
-    "pt": "Serve para: o núcleo de fusão, injetores, o pilão de energia e peças do núcleo."
-  },
-  "modpack.act5.tip.wyvern_energy_core": {
-    "en": "Used for: the energy core fusion craft.",
-    "pt": "Serve para: a fusão do núcleo de energia."
-  },
-  "modpack.act5.tip.crafting_core": {
-    "en": "Fusion altar: holds the catalyst; injectors around it hold the ingredients.",
-    "pt": "Altar de fusão: guarda o catalisador; os injetores em volta guardam os ingredientes."
-  },
-  "modpack.act5.tip.injector": {
-    "en": "Fusion altar: face it to the crafting core and feed it FE with a connector.",
-    "pt": "Altar de fusão: vire-o para o núcleo de fusão e alimente com FE por um conector."
-  },
-  "modpack.act5.tip.energy_core": {
-    "en": "The island's power bank: an accumulator reforged by fusion.",
-    "pt": "O banco de energia da ilha: um acumulador refeito por fusão."
-  },
-  "modpack.act5.tip.energy_core_part": {
-    "en": "Used for: the energy core multiblock (four around the core).",
-    "pt": "Serve para: a multiestrutura do núcleo de energia (quatro em volta do núcleo)."
-  },
-  "modpack.act5.tip.energy_pylon": {
-    "en": "Moves FE in and out of an energy core.",
-    "pt": "Põe e tira FE de um núcleo de energia."
-  },
-  "modpack.act5.tip.accumulator": {
-    "en": "Used for: the catalyst of the Draconic energy core.",
-    "pt": "Serve para: o catalisador do núcleo de energia do Draconic."
-  },
-  "modpack.act5.tip.end_portal_frame": {
-    "en": "Act 5: twelve at once from one fusion craft.",
-    "pt": "Ato 5: doze de uma vez numa só fusão."
   }
+
+  // The Act V purpose lines moved to l21.jsonc (P11-L21, D-106 keys).
 }

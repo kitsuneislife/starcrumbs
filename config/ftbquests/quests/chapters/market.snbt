@@ -178,6 +178,32 @@
 			rewards: [{ id: "217E43B0BF78A82E", type: "item", item: "create:blaze_cake", count: 4 }]
 		}
 		{
+			id: "684E8E490FF47300"
+			x: 8.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "minecraft:magma_cream"
+			title: "{modpack.quest.market.magma_tide_pearl.title}"
+			description: ["{modpack.quest.market.magma_tide_pearl.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "36B0078A137287FE"]
+			can_repeat: true
+			tasks: [{ id: "433F2A080F078E53", type: "item", item: "minecraft:emerald", count: 20L, consume_items: true }]
+			rewards: [{ id: "4845ABFF42E8A651", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:magma_tide"} }, count: 1 }]
+		}
+		{
+			id: "4FFD6A4FB11DC8DC"
+			x: 9.0d
+			y: 5.0d
+			shape: "circle"
+			icon: "cataclysm:burning_ashes"
+			title: "{modpack.quest.market.burning_ashes.title}"
+			description: ["{modpack.quest.market.burning_ashes.desc0}"]
+			dependencies: ["26031B1CF88B3DBD", "326D588EA83EA4C4"]
+			can_repeat: true
+			tasks: [{ id: "45699B46B8019017", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
+			rewards: [{ id: "1987426AB526A184", type: "item", item: "cataclysm:burning_ashes", count: 1 }]
+		}
+		{
 			id: "78DA6C146340C632"
 			x: 2.0d
 			y: 6.5d
@@ -371,6 +397,34 @@
 			repeat_cooldown: 3600
 			tasks: [{ id: "6345A4FE5CEC4241", type: "forge_energy", value: 100000000L }]
 			rewards: [{ id: "13589B1D0140BDD1", type: "item", item: "minecraft:emerald", count: 28 }, { id: "568E6FB2C0D913CA", type: "item", item: "createaddition:capacitor", count: 4 }]
+		}
+		{
+			id: "689C1E613ABEA715"
+			x: 6.0d
+			y: 12.5d
+			shape: "rsquare"
+			icon: "create:precision_mechanism"
+			title: "{modpack.quest.market.c_precision.title}"
+			description: ["{modpack.quest.market.c_precision.desc0}", "{modpack.quest.market.c_precision.desc1}"]
+			dependencies: ["1EDC58741B425F32", "3270B3FDB0B452ED"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "55A8239A81E8C81D", type: "item", item: "create:precision_mechanism", count: 64L, consume_items: true }]
+			rewards: [{ id: "1048144C8035B8CA", type: "item", item: "minecraft:emerald", count: 28 }, { id: "6CD1511C77D8D4B9", type: "item", item: "create:brass_casing", count: 8 }]
+		}
+		{
+			id: "7030B41634FE2103"
+			x: 7.0d
+			y: 12.5d
+			shape: "rsquare"
+			icon: "minecraft:experience_bottle"
+			title: "{modpack.quest.market.c_experience.title}"
+			description: ["{modpack.quest.market.c_experience.desc0}", "{modpack.quest.market.c_experience.desc1}"]
+			dependencies: ["1EDC58741B425F32", "769F200CFCCFAC42"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "0375B41C206AF1BF", type: "fluid", fluid: "create_enchantment_industry:experience", amount: 10000L }]
+			rewards: [{ id: "2BF6EA9A79E5B1D5", type: "item", item: "minecraft:emerald", count: 16 }, { id: "6534601DB785838F", type: "item", item: "minecraft:lapis_lazuli", count: 16 }]
 		}
 		{
 			id: "3221A37A09879490"
