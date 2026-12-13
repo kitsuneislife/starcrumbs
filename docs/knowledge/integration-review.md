@@ -48,3 +48,59 @@ Full text and reasons in [decisions.md](decisions.md).
 - A comet can fall over a player visiting another island (it follows the grounded player); it breaks no blocks, so a shared fight is acceptable.
 - The Gaia ritual has no quest; it is reachable in Act V and left for a later lote ([ideas.md](ideas.md)).
 - Player-facing checks still need a client: tooltips, JEI hiding, quest layout.
+
+## P13 integration (L29)
+
+The Archipelago lotes (L24 terrain, L25 Commons, L26 structures, L27 loot, L28 ambience) read as one world after L29 (2026-12-13). Decisions D-293 to D-302; raw numbers in the [research note](research/notes/2026-12-13-p13-l29-integration.md). `/archipelago` (op) keeps the probes in the pack: `selftest`, `structures`, `census`, `time`, `inspect`, `gen`, `mspt`.
+
+### Hand-offs closed
+
+| From | Hand-off | Result |
+|---|---|---|
+| L27 → L26 | loot ids and namespaces | `wilds_loot.js` swaps `integrated_villages`, `idas` and vanilla tables; Dungeons Arise dropped; explicit ids before patterns (D-293) |
+| L26 → L29 | other mods' overworld structures | Iron's Spells, Mowzie's, Friends and Foes, Apotheosis off by empty biome tags; way signs only in the Wilds; Cataclysm and Tinkers place none (D-294) [measured] |
+| L24 → L26 | structures over the void | surface starts need y 40 or more; 0 of 34 sampled starts under the islands, was 15 of 24 (D-295) [measured] |
+| L25 → L29 | hub waystone | Global "The Commons" beside the spawn, set up by script, unbreakable (D-296) [measured] |
+| L25 → L29 | wild and village waystones | none in the open sky; villages bring their own; quest and sticker by stage `wilds_waystone` (D-297) [measured] |
+| L25/L27 → L29 | album and Littlestar | Together page full (8), new page "The Archipelago" (4): 50 stickers, none planned; co-op bridge and lights speak once, through the sticker (D-298) |
+| L28 → L29 | ambience fit | fireflies by season, birds on plains, resource-pack names match Default Options (D-299, D-300) [measured]; Regions Unexplored colours under Serene Seasons need a client |
+
+### Tuning
+
+- **Iron from fixtures (D-301).** Lanterns and chains no longer melt. Iron per stripped structure: airship village 415 → about 7 ingots, Tinker's Workshop 99 → 26, castle 77 → 46 and 10 gold [measured counts]. Act II's metal stays "monsters into metal"; a castle trip is worth half an hour of smeltery, not an act.
+- **Density (D-295).** Spacing 18/10 (IDAS common), 20/12 (IDAS small), 22/14 (villages), because islands reject most starts: 22 starts in a 6000-block square [measured]. Airship villages float at y 190, always over the island tops.
+- **Searches (D-295).** Guides search 16 cells instead of 50; cartographer maps include airship and Minka villages, so the 100-cell search of VillagersTradingPlus ends near.
+
+### Measurements [measured, seed `archipelago`, scratch server on the desktop]
+
+| What | Result |
+|---|---|
+| structure placement | 62 structures can generate, all past 1200 blocks, all with a Wilds biome, none in the open sky |
+| islands cutting structures | 0 starts below y 40 in three squares (2, 10, 22 starts); villages stop at island edges; the airship has a quarter of its footprint over the void by design |
+| airship height | box y 165 to 230 (before D-295: 179 to 244) |
+| Quark blocks with all modules off | 439 Quark blocks in an airship village, 8736 in the Tinker's Workshop |
+| new chunks | Commons 24 ms mean, p95 59; Wilds 41 ms mean, p95 85, max 390 |
+| tick with 110 Wilds chunks loaded | 13.9 ms mean, 31 ms p95 |
+| searches (16 cells) | landmark 31 ms, village 79 ms, dungeon 398 ms, ground village for a map 2.4 to 4.7 s; nothing found at 16 cells about 5 s |
+| first-join island, Commons plains, Nether cases | L25 tests pass on real terrain (smoke `-Tests`) |
+| hub waystone | stands at 6 67 5, Global "The Commons", generated (unbreakable) |
+
+### Left open
+
+- A cartographer that levels up deep in explored Wilds can hold the server a few seconds while VillagersTradingPlus searches (radius 100, skips known villages). Rare; the airship villages in the map tag keep it short [inferred].
+- Wilds pregeneration is up to the server admin (D-302, notes in [world-terrain.md](world-terrain.md)).
+- Apotheosis can log a random affix ERROR while the act5 test rolls its loot table; seen once on main before L29, harmless.
+- `little-star.md` still describes the original 36-sticker plan; the album now holds 50 (rewards at 18, 27 and 36 unchanged).
+
+### Screenshot checklist for kitsuneislife (needs a client)
+
+1. The hub at night: the waystone two blocks east of the spawn, its name "The Commons", and the waystone menu listing it as Global from a wild waystone.
+2. Fireflies over a Commons island in summer, and none on the same island in winter.
+3. Birds (Cosy Critters) landing on a plains island.
+4. A Regions Unexplored island (maple, rainforest, a cold biome) in spring and in winter: do the grass and leaves change colour well.
+5. An airship village from below and from its deck, with the "All Aboard!" sticker popping.
+6. The Tinker's Workshop and the bazaar with their stickers; a village that reaches an island's edge.
+7. The album: the Together page (8) and "The Archipelago" page (4), in English and Portuguese.
+8. A warm summer night on grass for the "A Warm Night" sticker.
+9. The Wilds quest "A Stone That Remembers" completing at a wild waystone.
+10. A guide and a cartographer map pointing to a village, and how long the server pauses when one is made.

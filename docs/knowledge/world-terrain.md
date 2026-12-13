@@ -82,11 +82,12 @@ The noise settings file is long (it embeds the vanilla surface rule), so edit it
   - Both write `run/server/local/worldmap-<name>.json`, which `tools/world/render-map.ps1` draws as a PNG.
 
 ## Costs
-- **Generation.** The density functions are cheap compared with vanilla: no 3D jaggedness, a few 2D noises cached per column, and one 3D noise each for carving and rocks. A fresh server prepares spawn in about 5 to 7 s, as before [measured: smoke log]. There is no long-run tick or memory profile yet [unverified].
+- **Generation.** The density functions are cheap compared with vanilla: no 3D jaggedness, a few 2D noises cached per column, and one 3D noise each for carving and rocks. A fresh server prepares spawn in about 5 to 7 s, as before [measured: smoke log]. Generating new chunks costs, per chunk on one thread: Commons 24 ms mean (p95 59), Wilds 41 ms mean (p95 85, max 390) [measured, L29 `/archipelago gen`, 63 and 110 chunks]. With 110 Wilds chunks loaded at once the tick held 13.9 ms mean, 31 ms p95 [measured]. Structure searches run on the server thread and cost more than terrain: see [wilds-structures.md](wilds-structures.md) and D-295. No long-run memory profile yet [unverified].
+- **Pregeneration.** Not shipped (D-302). The pack has no Chunky; an admin can add it on the server side only and pregenerate a ring, for example `chunky center 0 0`, `chunky radius 3000`, `chunky start`: about 141,000 chunks, most of them Open Sky void, at roughly 30 to 40 ms each on one thread [inferred from the per-chunk cost], so plan on an hour or more and several GB of region files.
 - **Mods.** More Density Functions (server only), Regions Unexplored with TerraBlender (both sides, needed for the client's biome colours and blocks).
 - **Lost options.** Dynamic Waters cannot run on this terrain (D-249). The vanilla deep dark biome is gone from the overworld, and with it ancient cities, which were off anyway.
 
 ## Open risks
 - Regions Unexplored surface rules are merged by TerraBlender. They have not been seen to override our prepended river and underside rules, but an RU update could change the order [inferred].
-- Structures from other mods (Iron's Spells, Mowzie's Mobs, Friends and Foes, Apotheosis) still generate and can overhang island edges. That is L26's call (see the notes there).
+- Structures still find few islands: about 20 starts in a 2000-block square of Wilds [measured]. Spacing was tightened in L29 (D-295); if the Wilds feel empty, tighten it again rather than lowering `min_y_allowed`. (Other mods' overworld structures are off since D-294.)
 - `forceSkyblockCheck` is global. If Skyblock Builder ever adds a check that relies on a real skyblock generator, revisit D-243.

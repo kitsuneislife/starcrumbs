@@ -31,7 +31,7 @@ Optional mods (Supplementaries, Quark) reach the tables through item tags with `
 
 | Step | Rule |
 |---|---|
-| Which tables | Namespaces `integrated_villages`, `idas`, `dungeons_arise` (`WILD_NAMESPACES`), and vanilla `minecraft:chests/*` and `minecraft:archaeology/*`. Others (this pack's `modpack`, Dimensional Dungeons, any new mod) are left alone; a new namespace is logged once with `console.info` so L29 can add it. |
+| Which tables | Namespaces `integrated_villages` and `idas` (`WILD_NAMESPACES`; Dungeons Arise was not shipped, D-293), any id in `TIER_BY_ID`, and vanilla `minecraft:chests/*` and `minecraft:archaeology/*`. Others (this pack's `modpack`, Dimensional Dungeons, any new mod) are left alone; a new namespace is logged once with `console.info` so L29 can add it. |
 | Tier | `TIER_BY_ID` (explicit ids; **L29 fills it from L26's list**), then path patterns (`_treasure`, `_vault`, `_throne`, `_hoard` epic; `library`, `cartographer`, `_tomb`, `armorer`, `blacksmith`, `_armory` rare), else common. Fail closed: an unknown table never pays more than common. |
 | Act | The opener's team: 1 plus the act gate quests done in order (`act1_spark/smeltery`, `act2_smeltery/foundry`, `act3_slime_brass/seal`, `act4_nether/wakes`, `act5_blaze/gate`), floored by the stages `nether` (4), `blaze` (5) and `end` (6). |
 | Per player | A chest already on `modpack:wilds/<tier>_act<N>` is re-pointed to the next opener's act. Lootr rolls once per player from the table it has when that player first opens it, so friends in different acts each get their own act's loot. A plain vanilla container unpacks once. |
@@ -65,7 +65,7 @@ After FTB StoneBlock 4's dungeon compasses ([research](research/notes/2026-12-13
 
 - The search is `ServerLevel.findNearestMapStructure(tag, pos, 50, skipKnown = true)`, as the vanilla explorer maps: each guide points at a structure no guide has shown yet.
 - While a bound guide is held, the action bar shows "Wild village · 734 blocks"; within 32 blocks it says "You found it" once and gives the stages `wilds_arrived` and `wilds_arrived_<kind>`; all three kinds give `wilds_cartographer`. Going past 1000 blocks gives `wilds_far`.
-- Degrades gracefully: the structure tags (`kubejs/data/modpack/tags/worldgen/structure/wilds/`) list the Integrated tags as optional entries (`#integrated_villages:villages`, `#dungeons_arise:major_structures`, `#idas:common` and others) plus `#minecraft:village`. Without the mods the tag is empty, the guide says "Nothing of that kind is in reach yet" and stays in the hand.
+- Degrades gracefully: the structure tags (`kubejs/data/modpack/tags/worldgen/structure/wilds/`) list the Integrated tags as optional entries (`#integrated_villages:villages`, `#idas:common` and others) plus `#minecraft:village`. Without the mods the tag is empty, the guide says "Nothing of that kind is in reach yet" and stays in the hand.
 - Act: a lodestone compass is iron (Act II), so the wayfinders roll only in Act II+ tables and are sold at the Market; the audit `expect`s them at Act II (`tools/audit/progression.d/l27.jsonc`). The chart becomes a filled map, which no recipe turns back into iron, so it rolls in every act [inferred from the recipe dump: no recipe takes a filled map except cloning].
 
 ## The `wilds` chapter (D-280)
@@ -86,12 +86,12 @@ After FTB StoneBlock 4's dungeon compasses ([research](research/notes/2026-12-13
 | Heavy Is the Head | the crown | host trim template, xp |
 | Follow the Needle | stage `wilds_arrived` | a Weathered Chart, xp |
 | A Full Map | stage `wilds_cartographer` | wayfinder trim template, xp |
-| A Stone That Remembers | checkmark until L25 gives a hook | xp |
+| A Stone That Remembers | stage `wilds_waystone` (right-click a waystone past 1000 blocks; L29, D-297) | xp |
 
 The structure quests complete only once their tags have content (after L26).
 
 ## Album page (D-281)
-Page "The Wilds" / "As Terras Selvagens" in `tools/album/album.jsonc`: Past the Horizon (`wilds_far`), Finders Keepers (`wilds_chest`), Neighbours Afar and Into the Deep (the chapter's structure quests), The Curio Dealer (any relic sale), Follow the Needle (`wilds_arrived`), A Full Map (`wilds_cartographer`), and A Stone That Remembers, planned until L25's wild waystones give a hook. Planned stickers no longer count toward a complete album (`little_star/album.js` TOTAL), so the album completes at 43 stickers, not 44. An island that completed the 36-sticker album keeps its gold cover and constellation; its counter now reads 36/43.
+Page "The Wilds" / "As Terras Selvagens" in `tools/album/album.jsonc`: Past the Horizon (`wilds_far`), Finders Keepers (`wilds_chest`), Neighbours Afar and Into the Deep (the chapter's structure quests), The Curio Dealer (any relic sale), Follow the Needle (`wilds_arrived`), A Full Map (`wilds_cartographer`), and A Stone That Remembers (`wilds_waystone`, hooked by L29). L29 also adds two Together stickers and the page "The Archipelago" (D-298); the album total is in [little-star.md](little-star.md). An island that completed the 36-sticker album keeps its gold cover and constellation.
 
 ## Tests
 `tools/tests/p13-l27.txt`: `/wilds selftest` rolls each of the 18 tables 200 times (every roll gives loot; no item the audit expects in a later act), checks the dig table gives one item, the tier classifier, the re-pointing and the 1000-block rule; `/wilds guides_selftest` checks the three structure tags load, locating answers, and the compass and chart carry their target.
@@ -99,6 +99,5 @@ Page "The Wilds" / "As Terras Selvagens" in `tools/album/album.jsonc`: Past the 
 Gate on 2026-12-13 (`smoke-server.ps1 -AcceptEula -Fresh -Dump -Tests`, then `audit.ps1`): server started, 0 crash reports, 0 ERROR/FATAL lines, every wilds test passes, audit 0 skips and 0 late items [measured]. The one failing test, `hub floor is missing under the spawn` (`tools/tests/hub.txt`), comes from the hub work and is not touched by this lote.
 
 ## Open risks
-- The swap tables and tiers are from the Integrated jars read on 2026-12-13 (Integrated Villages, IDAS, IDA 2.1.3); L29 must check L26's final structure list against `WILD_NAMESPACES` and `TIER_BY_ID` [unverified until L26 merges].
+- The swap tables and tiers were checked by L29 against L26's shipped structures (D-293): `WILD_NAMESPACES` is `integrated_villages` and `idas`, and the explicit ids in `TIER_BY_ID` win over the patterns [measured by `/wilds selftest`].
 - `findNearestMapStructure` is synchronous, as with cartographer maps; a search for vanilla villages in a world where none can generate may take a moment on a slow server [inferred].
-- The wild waystone quest is a checkmark until L25 adds a hook.

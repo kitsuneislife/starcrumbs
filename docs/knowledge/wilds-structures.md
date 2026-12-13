@@ -1,4 +1,4 @@
-> **Summary.** The structures of the Wilds (P13 L26, D-263 to D-272): ten Integrated Villages and a curated set of 54 IDAS structures, placed only past 1200 blocks, with Quark trimmed to its blocks. Metal stock in every template is swapped for Create look-alikes, spawners roll only Act 1 mobs, and villagers trade cozy goods that never pay out emeralds. This page lists what ships, how big it is, how to tune it and what L29 checks once terrain exists. Loot tables are L27's ([research note](research/notes/2026-12-13-p13-l26-structures.md) has the full list).
+> **Summary.** The structures of the Wilds (P13 L26, D-263 to D-272): ten Integrated Villages and a curated set of 54 IDAS structures, placed only past 1200 blocks, with Quark trimmed to its blocks. Metal stock in every template is swapped for Create look-alikes, spawners roll only Act 1 mobs, and villagers trade cozy goods that never pay out emeralds. This page lists what ships, how big it is, how to tune it and what L29 measured once terrain existed (D-293 to D-302). Loot tables are L27's ([research note](research/notes/2026-12-13-p13-l26-structures.md) has the full list).
 
 # Wilds structures
 
@@ -22,7 +22,9 @@ All Integrated mods are ARR; packwiz links them from Modrinth and ships no jar.
 
 ## What generates
 
-Every structure set uses `integrated_api:advanced_random_spread` with `min_distance_from_world_origin: 1200`, so nothing spawns in the Commons or on the player islands (under 1000 blocks) [inferred: the README calls the unit blocks; L29 measures it].
+Every structure set uses `integrated_api:advanced_random_spread` with `min_distance_from_world_origin: 1200`, so nothing spawns in the Commons or on the player islands (under 1000 blocks) [measured in L29: the nearest village from 0,0 was 1258 blocks out, and `/archipelago selftest` reads the distance from every set].
+
+Over the void the surface heightmap is the empty world floor, so a surface structure whose start column was void landed at y -64, under the islands: 11 of 20 starts in one 2000-block square [measured]. Every kept surface structure of both mods now carries `min_y_allowed: 40` with a terrain check of at least one chunk (`tools/wilds/build-structure-floors.ps1` writes the overrides into `kubejs/data/<mod>/worldgen/structure/`); after it, 0 of 34 starts in three squares sat below y 40 [measured, `/archipelago census`]. The airship village starts at a fixed y 190 instead of 100 above the surface (D-295).
 
 ### Integrated Villages (D-264)
 
@@ -37,9 +39,9 @@ Every structure set uses `integrated_api:advanced_random_spread` with `min_dista
 | clockwork_village | 16 | 125 | regular_villages | 1 | its theme |
 | mediterranean_village | 16 (was 25) | 128 (was 200) | regular_villages | 1 | its theme |
 | quark/minka_village | 13 | (default) | regular_villages | 1 | its theme (cherry) |
-| airship_village | 30 | 125 | air_villages | 1 | `#modpack:wilds`; starts at absolute y 100 |
+| airship_village | 30 | 125 | air_villages | 1 | `#modpack:wilds`; starts at absolute y 190 (box y 165 to 230 measured) |
 
-- `regular_villages`: spacing 28, separation 20 (was 26 / 19). `air_villages`: spacing 64, separation 40 (was 115 / 90): an airship needs no island, so it is the one structure that can greet a player crossing open sky.
+- `regular_villages`: spacing 22, separation 14 (was 26 / 19; L26 28 / 20, L29 denser because islands reject most starts, D-295). `air_villages`: spacing 64, separation 40 (was 115 / 90): an airship needs no island, so it is the one structure that can greet a player crossing open sky.
 - Off: pirate, pirate ocean, sunken, swamp and mangrove villages. They need sea level or water to stand on (`integrated_api:disabled_structures`, empty biome tags).
 - Max radius 128 means a village can reach 128 blocks from its centre; on a small island the jigsaw stops where pieces fail the terrain check. L24 islands of about 100 blocks across hold a compact village [inferred].
 
@@ -47,8 +49,8 @@ Every structure set uses `integrated_api:advanced_random_spread` with `min_dista
 
 | Set | Spacing / separation | Kept |
 |---|---|---|
-| `idas_common` | 24 / 14 (was 21 / 12) | abandoned_vineyard, abandonedhouse, apothecary_abode, bearclaw_inn, beekeepers_house, botanist, brickhouse, castle, desert_ruins, dig_site (2), enchantingtower, farmhouse, hermits_hollow, hunters_cabin, mason_house, redhorn_guild, ruined_church, ruined_fort, ruined_well, the_log, treetop_tavern, tudor_pub, wacky_wares, winter_wagon, witches_treestump, wizard_tower |
-| `idas_small` | 28 / 18 (was 26 / 20) | abandoned_lighthouse, ancient_statue (3), forest_den, polar_bear_den, cottage, desert_camp (4), desert_market (3), frozen_crypt, lumber_camp (acacia, birch, dark_oak, jungle, oak, spruce), snifferhenge, train_ruins, washing_camp |
+| `idas_common` | 18 / 10 (was 21 / 12; L26 24 / 14) | abandoned_vineyard, abandonedhouse, apothecary_abode, bearclaw_inn, beekeepers_house, botanist, brickhouse, castle, desert_ruins, dig_site (2), enchantingtower, farmhouse, hermits_hollow, hunters_cabin, mason_house, redhorn_guild, ruined_church, ruined_fort, ruined_well, the_log, treetop_tavern, tudor_pub, wacky_wares, winter_wagon, witches_treestump, wizard_tower |
+| `idas_small` | 20 / 12 (was 26 / 20; L26 28 / 18) | abandoned_lighthouse, ancient_statue (3), forest_den, polar_bear_den, cottage, desert_camp (4), desert_market (3), frozen_crypt, lumber_camp (acacia, birch, dark_oak, jungle, oak, spruce), snifferhenge, train_ruins, washing_camp |
 | `idas_rare` | 48 / 24 (was 45 / 20) | bazaar, tinkers_workshop, windswept_shrine |
 
 IDAS jigsaw sizes are 1 to 4 for almost all of them (one building), 5 for windswept_shrine, 8 for tinkers_workshop and 9 for the bazaar. Each keeps its own `#idas:has_structure/*` biome tag.
@@ -68,6 +70,7 @@ Off (29, in `integrated_api:disabled_structures`): every Nether, ocean and under
 | more or fewer villages | `spacing` / `separation` in `kubejs/data/integrated_villages/worldgen/structure_set/regular_villages.json` (keep separation below spacing) |
 | a village type more often | its `weight` in the same file |
 | more or fewer IDAS buildings | `kubejs/data/idas/worldgen/structure_set/idas_{common,small,rare}.json` |
+| a structure allowed lower or higher | `pwsh tools/wilds/build-structure-floors.ps1 -MinY <y>` (or `-AirshipY`), then `packwiz refresh` |
 | move the Wilds edge | `min_distance_from_world_origin` in every set above (blocks from 0,0) |
 | smaller villages | `size` (jigsaw depth) and `max_distance_from_center` in `kubejs/data/integrated_villages/worldgen/structure/<village>.json` |
 | turn a structure off | add its id to `kubejs/data/integrated_api/tags/worldgen/structure/disabled_structures.json` (also blocks `/locate`) |
@@ -96,12 +99,12 @@ The structure files are regenerated by scripts kept out of the repo (they read t
 | every metal and gem ore | stone or deepslate |
 | anvils, lodestone, jukebox, gilded blackstone, lightning rod, amethyst | grindstone, chiseled stone bricks, note block, blackstone, end rod, purpur |
 
-Kept on purpose: lanterns, chains, iron bars, rails, iron doors and trapdoors, hoppers, bells, smithing tables, blast furnaces, cauldrons, pressure plates, tripwire hooks, pistons. They are what makes a village look lived in. They melt into a little Act 2 metal; the Wilds sit past 1000 blocks of open void, an Act 2 trip, and each structure holds a finite amount (the audit maps them as Act 2 sources). The Create stones crush into metal only with the crushing wheel, Act 3. L29 measures how much iron one village really yields.
+Kept on purpose: lanterns, chains, iron bars, rails, iron doors and trapdoors, hoppers, bells, smithing tables, blast furnaces, cauldrons, pressure plates, tripwire hooks, pistons. They are what makes a village look lived in. They melt into a little Act 2 metal; the Wilds sit past 1000 blocks of open void, an Act 2 trip, and each structure holds a finite amount (the audit maps them as Act 2 sources). The Create stones crush into metal only with the crushing wheel, Act 3. L29 measured it: an airship village held 345 lanterns and 75 chains, about 415 ingots melted, so lanterns and chains no longer melt (D-301); one airship now yields about 7 ingots, the Tinker's Workshop about 26 and a castle about 46 iron and 10 gold [measured counts, `/archipelago inspect`].
 
 ## Villagers (D-270, D-271)
 
 - VillagersTradingPlus replaces all 13 vanilla professions, the Friends and Foes beekeeper and the AE2 fluix researcher (`kubejs/data/modpack/default_villager_trades/`); the researcher paid emeralds for certus and sold meteorite compasses, and now sells glass. Novice trades are barters for what an Act 1 island grows (wheat, seeds, cobblestone, logs, string); higher levels take emeralds. Results are food, Farmer's Delight seeds and dishes, flax, dyes, wool, banners, books, decor and maps. No trade sells metal, gear, enchanted books, potions or totems, and none pays emeralds.
-- Cartographers sell a map to the nearest Wilds village (structure tag `modpack:wilds/map_villages`) and, through Integrated API, maps to the castle, Tinker's Workshop, treetop tavern, bearclaw inn and bazaar. Wandering traders sell no structure maps: a map makes the server search for a structure the moment the offer is made, and near the hub it searches void.
+- Cartographers sell a map to the nearest Wilds village (structure tag `modpack:wilds/map_villages`, airship and Minka villages included since L29 so the search ends near: 13 ms to an airship against 2.4 to 4.7 s to the nearest ground village 5 to 6.5 km out [measured]) and, through Integrated API, maps to the castle, Tinker's Workshop, treetop tavern, bearclaw inn and bazaar. Wandering traders sell no structure maps: a map makes the server search for a structure the moment the offer is made, and near the hub it searches void.
 - Farmer's Delight farmers no longer buy crops for emeralds (`enableFarmerFDTrades = false`).
 - Mods can still append trades after VillagersTradingPlus (Friends and Foes pays emeralds for honey). When the server has started, `kubejs/server_scripts/wilds_structures.js` rolls every villager listing and blanks any that can give metal, gear, an enchanted book, a totem or emeralds; the log line `wilds_structures: N villager trade(s) blanked` names them.
 - Iron golems drop 0 to 2 poppies and do not melt in the smeltery (`tconstruct:smeltery/entity_melting/iron_golem` removed).
@@ -123,11 +126,11 @@ Kept on purpose: lanterns, chains, iron bars, rails, iron doors and trapdoors, h
 | VillagersTradingPlus | Farmer's Delight (seeds, dishes), the Market (emerald sink), Littlestar (map purchase and first village are sticker candidates for L27) |
 | Quark | only as a block library for the templates |
 
-## What L29 checks (needs terrain)
+## What L29 measured (D-293 to D-302)
 
-- `/locate structure integrated_villages:tavern_village` and `idas:castle` from 0,0 find something past 1200 blocks, and nothing nearer.
-- A village on a typical Wilds island: does it fit, float, or cut off at the edge.
-- No pirate, sunken, swamp or mangrove village, no Nether or ocean IDAS structure.
-- Iron yield of one fully stripped village (lanterns, chains, bars, bells, rails melted).
-- Cartographer village map works and the search does not lag the server.
-- Theme biomes of the kept structures are inside `#modpack:wilds`.
+- Every set starts past 1200 blocks; nothing in the Commons or Open Sky (`/archipelago selftest`, 62 kept structures, all with a Wilds biome).
+- Structures stand on islands: 0 starts below y 40 after the floor overrides (34 starts sampled). Villages on a small island stop at its edge; an airship village floats with about a quarter of its footprint over the void, by design.
+- No pirate, sunken, swamp or mangrove village, no Nether or ocean IDAS structure, and no structure of Iron's Spells, Mowzie's Mobs, Friends and Foes or Apotheosis (D-294).
+- Iron per village after D-301: see "The hoard swap and the fixture trickle" above.
+- Searches run on the server thread. Guides search 16 placement cells (D-295); a search that finds nothing costs up to about 5 s at 16 cells. VillagersTradingPlus searches 100 cells for a cartographer map, so the map tag keeps the airship village, the most common village.
+- `/locate structure #modpack:wilds/...` is refused by Integrated API because the tags list disabled structures; operators locate one id at a time.
