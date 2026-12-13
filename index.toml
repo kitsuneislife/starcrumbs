@@ -17,6 +17,10 @@ file = "config/artifacts/common.json5"
 hash = "9c693a64785db62ec782a0170cedc0f59ab6ffbc7b6b74884228614d0447fc33"
 
 [[files]]
+file = "config/brandon3055/DraconicEvolution.cfg"
+hash = "3e05c980d430446591e159f6c92af581134b61104695ad481145482287c85b32"
+
+[[files]]
 file = "config/cataclysm-common.toml"
 hash = "4e3d96667a2e88c9798dba0f0bc78af879b1aa8d1cd8f5494cf9e81173548c51"
 
@@ -50,7 +54,7 @@ hash = "f80883a2cb322ad6f059df93d6d2ae4cecbab187fc4c2f441172723ba17eb2ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
-hash = "81321919dc2079f12c819a51a69e883bdeb6199d847a65ac6716331b41412240"
+hash = "03f8f46e11792bdcfaa9ebf96a27ab7a3f8e4edfdba3f60ba4695672e297ee4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
@@ -78,7 +82,7 @@ hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "ace702e839ade4585155ff55b066baab027a11219e6f8ae6596a34a9f2cac178"
+hash = "63e664560027b444034e483cf6292efb3816ebc6bf66b84ffc4278a21303ddd5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
@@ -90,7 +94,7 @@ hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "b570dee9be0ae571dd341f5ae23f11c95d5ac7c8c547ff37123fbc9469e95621"
+hash = "a23247de5620b0e8469a60a476feac947c7ee2b0d49c9584bb056717b9ed0df9"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -186,11 +190,19 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "1ecfb643e06c8b23e9dd108377c90ab5dec38686b32eb54cb2c24587b9adfafe"
+hash = "00b6e2e9a74288be27b8cf8925e424e96a558ef45e42dec634a371f07e3799d9"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d9d1f5c1fcf681d40e8571c60b6556eeb78eda37ac04bde70f777c0a0a4e0ac1"
+hash = "5d4c4362db0381c70eea5560f166d5871e2ad25589245d2e05cb1e8f4f7feb3e"
+
+[[files]]
+file = "kubejs/assets/modpack/tinkering/materials/draconium.json"
+hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
+
+[[files]]
+file = "kubejs/client_scripts/act5_draconic.js"
+hash = "eaadce929fd15e7d58f611157d2e724ee563f14a03361296aa3a7194439bf613"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -266,7 +278,7 @@ hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
-hash = "2863c82f7571ff00e471973417db67d88bde3c14fda161e5cf20e3c9a1fcade5"
+hash = "655e63031867d6ba6b7f40f4f5afb20073d2813bcd4a694da78f42dbae95c806"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
@@ -294,7 +306,19 @@ hash = "f9505d2710597f56094378ccfd6c566438bafb0d55c491f466f7b5bf9c796f49"
 
 [[files]]
 file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
-hash = "ea7e8db6132db9a12b0ba46a78889300dad0c2dd60d3b7598b24c4a60695e1ca"
+hash = "522691a4017b331332266548c3561a977d170983b8fa30167017b8b6fdc409ed"
+
+[[files]]
+file = "kubejs/data/modpack/tinkering/materials/definition/draconium.json"
+hash = "981b2c9cedc155341ff36e1db5e17273dabdd29f64dda16f08b543b7a1b2adbc"
+
+[[files]]
+file = "kubejs/data/modpack/tinkering/materials/stats/draconium.json"
+hash = "93b11bff8d63670496667c7c606935d4a3deb2e866d87871d6b033164415bf39"
+
+[[files]]
+file = "kubejs/data/modpack/tinkering/materials/traits/draconium.json"
+hash = "4f1aa0cb3b340945cf8bcb8a02c4af9d51360f483e857395cd4755b882cf757e"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
@@ -334,7 +358,11 @@ hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
-hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
+hash = "17000b7249435d044703e3868a165f85e2db24b5d172118bb76878f5e08bfa99"
+
+[[files]]
+file = "kubejs/server_scripts/act5_draconic.js"
+hash = "8ae238874695095a52af5d5a44c3e736b6b875eeb733080635537d762e90a74a"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
@@ -413,6 +441,10 @@ file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
 hash = "9932fef75d4eddd9f135b46993692a7c523e2069d9c9cfc50f69e08f917173e9"
 
 [[files]]
+file = "kubejs/startup_scripts/act5_draconic.js"
+hash = "edfa007a340fa3eccdc3b2bce9c3d7613a43676caf8a98f0d1959d415cc38cb0"
+
+[[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
 hash = "a01e497124d152b0c82ba33ed0c7c6bf3048cb87069304444a8e9cfc1b275222"
 
@@ -484,6 +516,11 @@ hash = "ff2aa5045d98d0303e288dd37a1613c6376d8cfe2c829219e6e7283fb86008bb"
 metafile = true
 
 [[files]]
+file = "mods/brandons-core.pw.toml"
+hash = "b6d8fef872aac09946c194edf3684b64af1a70e150f3703e380676e4f938c982"
+metafile = true
+
+[[files]]
 file = "mods/cataclysm-spellbooks.pw.toml"
 hash = "46d7e45a470ab4280c68c2d435214ee63a1c016c426d889d9deee049c6f39a08"
 metafile = true
@@ -501,6 +538,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "903352ffbd84d4b95fed905893f4715d9c3f88ec9fff6fb06f6e359e0b839dc3"
+metafile = true
+
+[[files]]
+file = "mods/codechicken-lib.pw.toml"
+hash = "5d5049e9d4a886b2fa84215fc2bd8a38a8e0c0395c2e753d92907e4a30888d2a"
 metafile = true
 
 [[files]]
@@ -576,6 +618,11 @@ metafile = true
 [[files]]
 file = "mods/dimensional-dungeons.pw.toml"
 hash = "f2d6e4f93abbd4efdad16d85653a878415a43a7f389d12c3f0a4afdb5d002745"
+metafile = true
+
+[[files]]
+file = "mods/draconic-evolution.pw.toml"
+hash = "bd39c958001bcdf13acd853692e21d57c34b199ffb5343a14f38eb657a84d65b"
 metafile = true
 
 [[files]]
