@@ -197,16 +197,12 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider: ichor on the Slime Moon.** Ichor melts from ichor slime balls; a Slime Moon variant (phase 0) that also spawns ichor slimes near Act V players would tie the Act III event to the Act V bloodshroom tree [unverified balance].
 
 ## Polish (P12)
-kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom touches a player notices. Built: the sky as the moon calendar, the act planets, the corner HUD ([polish-p12.md](polish-p12.md)). Proposed:
-- **Event title cards.** When an event night begins, a title and subtitle in the event's color with a sound (the HUD already knows the event). KubeJS `player.showTitle` [inferred].
+kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom touches a player notices. Built: the sky as the moon calendar, the act planets, the corner HUD, event title cards and countdown, festival pennant, island birthdays ([polish-p12.md](polish-p12.md)). Proposed:
 - **Title-screen panorama of our sky.** Six panorama shots of an island under the GoG sky replace `textures/gui/title/background/panorama_*.png` [inferred; needs a client].
 - **Comet streak on Comet Night.** A particle trail crossing the sky every few minutes during phase 7, from the server [inferred].
 - **Season card.** The first morning of a season shows its name and what grows now, with the season icon art [inferred].
-- **Event countdown.** On quiet days the HUD event line says how many nights until the next unlocked event [inferred].
 - **Coin pop.** When the emerald count rises, a small green `+5` beside the coin floats up and fades over a second or two (one Painter text object, removed after) [inferred].
 - **Good morning card.** Waking from a bed shows "Good morning! Summer, day 4" and, if tonight has an event, its name in its colour [inferred].
-- **Festival flag.** On an Almanac festival day a tiny bunting icon sits beside the date line ([hub-seasons-kitchen.md](hub-seasons-kitchen.md)) [inferred].
-- **Island birthday.** Each full season since a team made its island: a toast, a firework over the island and a small cake in the next quest reward [inferred].
 - **Our splash texts.** The yellow title-screen splashes become pack jokes in English and Portuguese ("Now with 100% fewer sieves!"), a resource-pack `texts/splashes.txt` [inferred].
 - **Dawn and dusk sounds.** A soft chime when the sun rises and a far-off owl as night falls, quieter than a note block, from the server at fixed ticks [inferred].
 - **Weather in the window.** Rainbow over the window after rain ends (Botania draws the sky rainbow already); fog tint on misty mornings [inferred].
