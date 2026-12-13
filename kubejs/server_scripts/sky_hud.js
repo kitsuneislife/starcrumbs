@@ -23,6 +23,7 @@
   const SEASON_KEYS = ['spring', 'summer', 'autumn', 'winter']
   const CLOCK_INK = '#f4ead8'
   const CASH_INK = '#ffe9a0'
+  const STAR_INK = '#ffd23a'
   const MYSTERY_INK = '#b8a8c8'
   // Sky window tint by time of day: [from tick, clear sky, rainy sky].
   const SKY = [
@@ -43,7 +44,7 @@
     4: { stage: 'nether', ink: '#d08aff' },              // Arcane Convergence
     7: { stage: 'blaze', ink: '#ffb050' }                // Comet Night
   }
-  const IDS = ['hud_sky', 'hud_icon', 'hud_frame', 'hud_date', 'hud_clock', 'hud_event', 'hud_coin', 'hud_cash']
+  const IDS = ['hud_sky', 'hud_icon', 'hud_frame', 'hud_date', 'hud_clock', 'hud_event', 'hud_coin', 'hud_cash', 'hud_star', 'hud_stars']
   const sent = {}   // player uuid → { object id → JSON last sent }
   const nightSeen = {}   // player uuid → was it night at the last check
 
@@ -120,6 +121,13 @@
     const top = coinTop(player)
     all.hud_coin = { type: 'rectangle', x: -4, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/coin.png', draw: 'ingame' }
     all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, -19, top + 2, true)
+    // Littlestar's gold stars under the coin: the island's album count
+    // (little_star/album.js); her face once the album has 9 (D-241).
+    const stars = global.littleStar && global.littleStar.album ? global.littleStar.album.count(player) : -1
+    if (stars >= 0) {
+      all.hud_star = { type: 'rectangle', x: -4.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `modpack:textures/font/${stars >= 9 ? 'star_face' : 'star'}.png`, draw: 'ingame' }
+      all.hud_stars = text({ text: String(stars), color: STAR_INK }, -19, top + 17, true)
+    }
 
     const level = player.level
     if (String(level.dimension) != 'minecraft:overworld') return all

@@ -60,6 +60,7 @@
   function addWin(server, player) {
     const island = BoardSkyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
     if (island == null || island.isSpawn()) return -1
+    global.littleStar.album.award(player, 'forge_board')
     return recordWin(boardData(server), String(island.getId()), islandName(island))
   }
 

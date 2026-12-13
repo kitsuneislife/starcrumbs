@@ -38,6 +38,7 @@
         `{LifeTime:${22 + i * 6},FireworksItem:{id:"minecraft:firework_rocket",Count:1b,tag:{Fireworks:{Explosions:[{Type:${i == 1 ? 1 : 0},Flicker:1b,Trail:1b,Colors:[I;${COLORS[i]}],FadeColors:[I;16777215]}]}}}}`)
     }
     player.give(Item.of('minecraft:cake'))
+    global.littleStar.album.award(player, 'birthday')
     player.tell(Text.translate('modpack.birthday.gift').color('#ffb0d0'))
   }
 

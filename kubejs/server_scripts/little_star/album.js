@@ -1,0 +1,200 @@
+// priority: 90
+// Littlestar's sticker album (docs/knowledge/little-star.md, D-241).
+// Stickers, pages and triggers come from tools/album/album.jsonc through the
+// generated album_data.js; this file only runs them. One album per island
+// (Skyblock Builder team), so friends on one island fill it together.
+//
+// State: server.persistentData.littleStar
+//   album: { <island id>: { <sticker key>: { day, who } } }   the one truth
+//   moons: { <island id>: bitmask of moon phases seen at midnight }
+// A sticker is shown in the quest book by the stage album_<key>: award() gives
+// it to every island member online, and the sweep gives it to members who were
+// away, so the FTB Quests stage task completes for everyone.
+//
+// API for other scripts: global.littleStar.album.award(player, key) (returns
+// true when the sticker is new) and .count(player) (-1 without an island).
+// Admin: /littlestar award|list|reset|say|hello.
+;(() => {
+  const Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+  const DATA = global.littleStarAlbumData
+  const SWEEP_TICKS = 100
+  const FALLEN_STAR = 'modpack:fallen_star'
+  const HER_NAMES = ['littlestar', 'little star', 'estrelinha']
+  const BY_KEY = {}
+  const BY_STAGE = []
+  const BY_QUEST = {}
+  DATA.stickers.forEach(s => {
+    BY_KEY[s.key] = s
+    if (s.trigger.stage) BY_STAGE.push(s)
+    ;(s.trigger.quests || []).forEach(id => { BY_QUEST[String(id).toUpperCase()] = s.key })
+  })
+  const TOTAL = DATA.stickers.length
+
+  function root(server) {
+    const data = server.persistentData
+    if (!data.contains('littleStar')) data.put('littleStar', {})
+    const ls = data.getCompound('littleStar')
+    if (!ls.contains('album')) ls.put('album', {})
+    if (!ls.contains('moons')) ls.put('moons', {})
+    return ls
+  }
+
+  function islandOf(player) {
+    const team = Skyblock.get(player.server.overworld()).getTeamFromPlayer(player.getUUID())
+    return team == null || team.isSpawn() ? null : String(team.getId())
+  }
+
+  function book(server, island) {
+    const album = root(server).getCompound('album')
+    if (!album.contains(island)) album.put(island, {})
+    return album.getCompound(island)
+  }
+
+  function count(player) {
+    const island = islandOf(player)
+    return island == null ? -1 : book(player.server, island).size()
+  }
+
+  function giveStage(player, key) {
+    const stage = `album_${key}`
+    if (player.stages.has(stage)) return
+    player.stages.add(stage)
+  }
+
+  function membersOnline(server, island) {
+    const out = []
+    server.players.forEach(p => { if (islandOf(p) == island) out.push(p) })
+    return out
+  }
+
+  function award(player, key) {
+    try {
+      if (!BY_KEY[key]) {
+        console.warn(`little_star: unknown sticker ${key}`)
+        return false
+      }
+      const server = player.server
+      const island = islandOf(player)
+      if (island == null) return false
+      const b = book(server, island)
+      if (b.contains(key)) return false
+      b.put(key, { day: Math.floor(player.level.getDayTime() / 24000) + 1, who: String(player.getName().getString()) })
+      const n = b.size()
+      membersOnline(server, island).forEach(p => {
+        giveStage(p, key)
+        global.littleStar.say(p, `modpack.album.${key}.line`, [], { jingle: true })
+        if (n == TOTAL) global.littleStar.say(p, 'modpack.album.line.complete', [], { hold: 100 })
+        else if (DATA.milestones.indexOf(n) >= 0) global.littleStar.say(p, 'modpack.album.line.milestone', [String(n)])
+      })
+      console.info(`little_star: island ${island} earned ${key} (${n}/${TOTAL}) via ${player.getName().getString()}`)
+      return true
+    } catch (err) {
+      console.error(`little_star: award ${key} failed: ${err}`)
+      return false
+    }
+  }
+
+  // Moon phases seen at midnight on the overworld; all eight make "A Whole Moon".
+  function noteMoon(player, island) {
+    const level = player.level
+    if (String(level.dimension) != 'minecraft:overworld') return
+    const dayTime = level.getDayTime()
+    const tod = dayTime % 24000
+    if (tod < 17000 || tod >= 19000) return
+    const moons = root(player.server).getCompound('moons')
+    const mask = moons.getInt(island) | (1 << (Math.floor(dayTime / 24000) % 8))
+    moons.putInt(island, mask)
+    if (mask == 255) award(player, 'whole_moon')
+  }
+
+  function sweep(server) {
+    server.players.forEach(player => {
+      try {
+        const island = islandOf(player)
+        if (island == null) return
+        if (!player.persistentData.getBoolean('littleStarHello')) {
+          player.persistentData.putBoolean('littleStarHello', true)
+          global.littleStar.say(player, 'modpack.album.line.hello')
+          global.littleStar.say(player, 'modpack.album.line.album')
+        }
+        // Members who were away get the island's stickers now.
+        book(server, island).getAllKeys().forEach(key => giveStage(player, String(key)))
+        BY_STAGE.forEach(s => { if (player.stages.has(s.trigger.stage)) award(player, s.key) })
+        noteMoon(player, island)
+      } catch (err) {
+        console.error(`little_star: sweep failed for ${player.getName().getString()}: ${err}`)
+      }
+    })
+  }
+
+  let ticks = 0
+  ServerEvents.tick(event => {
+    if (++ticks < SWEEP_TICKS) return
+    ticks = 0
+    sweep(event.server)
+  })
+
+  // Quest triggers: a quest from the album's list completed by the island.
+  FTBQuestsEvents.completed(event => {
+    const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
+    const key = BY_QUEST[code]
+    if (!key) return
+    event.onlineMembers.forEach(p => award(p, key))
+  })
+
+  // A fallen star in the inventory: the first wish; renamed after her: a secret.
+  PlayerEvents.inventoryChanged(event => {
+    const item = event.item
+    if (item == null || item.id != FALLEN_STAR) return
+    award(event.player, 'wish_caught')
+    if (item.hasCustomHoverName()) {
+      const name = String(item.getHoverName().getString()).trim().toLowerCase()
+      if (HER_NAMES.indexOf(name) >= 0) award(event.player, 'her_name')
+    }
+  })
+
+  ServerEvents.commandRegistry(event => {
+    const Commands = event.commands
+    const Arguments = event.arguments
+    const op = source => source.hasPermission(2)
+    event.register(Commands.literal('littlestar')
+      .then(Commands.literal('list').executes(ctx => {
+        const player = ctx.source.getPlayerOrException()
+        const island = islandOf(player)
+        if (island == null) return 0
+        const b = book(player.server, island)
+        player.tell(`Album ${b.size()}/${TOTAL}: ${DATA.stickers.map(s => (b.contains(s.key) ? '+' : '-') + s.key).join(' ')}`)
+        return 1
+      }))
+      .then(Commands.literal('award').requires(op)
+        .then(Commands.argument('sticker', Arguments.STRING.create(event)).executes(ctx => {
+          return award(ctx.source.getPlayerOrException(), Arguments.STRING.getResult(ctx, 'sticker')) ? 1 : 0
+        })))
+      .then(Commands.literal('say').requires(op)
+        .then(Commands.argument('key', Arguments.STRING.create(event)).executes(ctx => {
+          global.littleStar.say(ctx.source.getPlayerOrException(), Arguments.STRING.getResult(ctx, 'key'))
+          return 1
+        })))
+      .then(Commands.literal('hello').requires(op).executes(ctx => {
+        ctx.source.getPlayerOrException().persistentData.putBoolean('littleStarHello', false)
+        return 1
+      }))
+      // Test only: empties the island's album, takes the stages back and
+      // resets the album chapter's quest progress.
+      .then(Commands.literal('reset').requires(op).executes(ctx => {
+        const player = ctx.source.getPlayerOrException()
+        const island = islandOf(player)
+        if (island == null) return 0
+        root(player.server).getCompound('album').put(island, {})
+        root(player.server).getCompound('moons').putInt(island, 0)
+        membersOnline(player.server, island).forEach(p => {
+          DATA.stickers.forEach(s => p.stages.remove(`album_${s.key}`))
+          player.server.runCommandSilent(`ftbquests change_progress ${p.getName().getString()} reset ${DATA.chapter}`)
+        })
+        return 1
+      })))
+  })
+
+  global.littleStar = global.littleStar || {}
+  global.littleStar.album = { award: award, count: count }
+})()

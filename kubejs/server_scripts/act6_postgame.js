@@ -141,6 +141,7 @@
 
   // After a Last Gate victory: the monument where the team opened the gate.
   function raiseMonument(server, summoner, team) {
+    global.littleStar.album.award(summoner, 'monument')
     let c = core()
     let level = summoner.level
     let x = Math.floor(summoner.getX()), y = Math.floor(summoner.getY()), z = Math.floor(summoner.getZ())
