@@ -134,7 +134,7 @@
     const inWindow = tod >= MIDNIGHT_FROM && tod < MIDNIGHT_TO && QUIET_PHASES.indexOf(phase) >= 0 && !level.isRaining()
     server.players.forEach(p => {
       const key = String(p.getUUID())
-      if (inWindow && inOverworld(p) && p.pitch <= GAZE_PITCH && seesSky(p)) {
+      if (inWindow && inOverworld(p) && p.getXRot() <= GAZE_PITCH && seesSky(p)) {
         gaze[key] = (gaze[key] || 0) + 1
         if (gaze[key] == GAZE_SAMPLES) album().award(p, 'stargazer')
       } else if (gaze[key]) {
