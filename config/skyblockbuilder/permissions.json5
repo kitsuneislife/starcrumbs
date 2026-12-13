@@ -4,7 +4,10 @@
   
   // Force the check if the world is skyblock
   // This enables the commands in worlds without any skyblock dimension
-  "forceSkyblockCheck": false,
+  // Modpack (P13-L24, D-243): true. With every dimension "Default": true
+  // (dimensions.json5) no generator is a Skyblock Builder one, so its
+  // isSkyblock check fails and it would build no hub, islands or commands.
+  "forceSkyblockCheck": true,
   
   // Should players be able to leave their team or invite others? [default: true]
   "selfManage": true,
