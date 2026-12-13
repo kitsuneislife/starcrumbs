@@ -1,0 +1,13 @@
+name = "Particular ✨ Reforged"
+filename = "particular-1.20.1-Forge-1.6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/6DSHr27W/particular-1.20.1-Forge-1.6.2.jar"
+hash-format = "sha512"
+hash = "55cafba60c5873db682d1d92d5a0a9b758e749db95ba905739b2c82b4e14dff96c1511955bb1bcce5526aaa6de63e1e186cf857c6029c292629158892c1918e6"
+
+[update]
+[update.modrinth]
+mod-id = "pYFUU6cq"
+version = "6DSHr27W"

@@ -1,0 +1,5 @@
+# P13 L28 (D-285, D-289): capped for a light base; Forge fills every other key
+# with its default. Low profile: renderRadius 48, bladesPerBlock 24 (ambience.md).
+[rendering]
+	bladesPerBlock = 48
+	renderRadius = 96

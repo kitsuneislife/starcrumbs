@@ -1,0 +1,13 @@
+name = "Particle Rain"
+filename = "particlerain-4.0.4+1.20.1-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nrikgvxm/versions/tTSaCFRA/particlerain-4.0.4%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "20e257a1e4352f60003dce3c3b740044e8033cc8b942f741ec423d528012bde40684e00822f94be105c8ade7685f4da6e30e5b98eab0a37938df30e1e21e19b6"
+
+[update]
+[update.modrinth]
+mod-id = "nrikgvxm"
+version = "tTSaCFRA"

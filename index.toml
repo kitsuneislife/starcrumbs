@@ -29,6 +29,10 @@ file = "config/cataclysm-common.toml"
 hash = "4e3d96667a2e88c9798dba0f0bc78af879b1aa8d1cd8f5494cf9e81173548c51"
 
 [[files]]
+file = "config/defaultoptions-common.toml"
+hash = "fcea5d346eabaa46befc49d66d6ad24fe68bfc13aeb675743188d5cb3de5c504"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
@@ -109,6 +113,14 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 
 [[files]]
+file = "config/fwa-blacklist.json"
+hash = "86c6fcf73b38e4e75898706f45a55feedbb6d690c56da4e7d644c3d932137a4d"
+
+[[files]]
+file = "config/grassiergrass-client.toml"
+hash = "dae6afb8840ec9eb51fa64b6ea03f5724f1082c6a48294bb57ff8d0f0e0b7c63"
+
+[[files]]
 file = "config/mowziesmobs-common.toml"
 hash = "e0c4ce436083f0580a34b5526bb98ecd2e0ed5bc56050850406fe6143641d3b9"
 
@@ -123,6 +135,10 @@ hash = "e392c33b7f08309120bc31ad5e63f47ed45085ba35d009ad06ed072bd32ecb10"
 [[files]]
 file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
+
+[[files]]
+file = "config/particular-common.toml"
+hash = "30d75d0eddd7375ef6b2ee245b2f76e3ca941dc21077f1c5e679e020c1c48ac0"
 
 [[files]]
 file = "config/sereneseasons/fertility.toml"
@@ -846,6 +862,11 @@ hash = "327ae6465d0d39a9286dbc4cd267ccdf9c761290dca4f19d16b1e48b32dfa175"
 metafile = true
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "a480d2c76afa8b80df4ac3cc318267d8bb652fbd851649645705ea32cc4c536b"
+metafile = true
+
+[[files]]
 file = "mods/apotheosis.pw.toml"
 hash = "9879628ffc31444830369bca2acb00ce0bde37a092ac2ee3f53447b28a6f6f04"
 metafile = true
@@ -951,6 +972,11 @@ hash = "2fba2317a375669ccb1376525d4d4e0d1903cc5dc44fc70dce1d0e3dbb6aacb1"
 metafile = true
 
 [[files]]
+file = "mods/cosy-critters.pw.toml"
+hash = "e7ea68fe8bc9b98acda7a66459d61ce266492c48e393f0a9abf07f701a50e368"
+metafile = true
+
+[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "8dd23156830a68809e6449dbd64b83a47de1b1fa36c95785662ce5d04b39102b"
 metafile = true
@@ -986,6 +1012,11 @@ hash = "e6d1f36e9e0193fe410d136e0cda8a7f6dbbc809c0644f06a601bddf5b38a395"
 metafile = true
 
 [[files]]
+file = "mods/creativecore.pw.toml"
+hash = "5714e3c18aa49a7384f4bf7b36f2fe141abbd3e1ed9919ad551946039a76b958"
+metafile = true
+
+[[files]]
 file = "mods/cucumber.pw.toml"
 hash = "20c32f8edb2bb36f9311d01857856948c249e7a22aca8868942c525678f3c3cc"
 metafile = true
@@ -1016,8 +1047,18 @@ hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "2d6d77a69fa853abf94f3f8bda973789b2abdc3239ad19978f285b4b295d3988"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "86fcd6f4a6c678d210344064b445ea1b963585ca5c4260d19ef739d17d27a482"
 metafile = true
 
 [[files]]
@@ -1066,6 +1107,11 @@ hash = "39e65bf3c47517cdb2f9b4b49c6632dd56db797744faaf8b1a3726b1b95aacb4"
 metafile = true
 
 [[files]]
+file = "mods/fwa.pw.toml"
+hash = "0722f78b7f430fd296deb1b75beac359141c79304bdae3a0edc34e2da968f0e0"
+metafile = true
+
+[[files]]
 file = "mods/gateways-to-eternity.pw.toml"
 hash = "7080af459bc242400750fbd611f29b0a644cba59ca81fb57976e042491ff3ac0"
 metafile = true
@@ -1083,6 +1129,11 @@ metafile = true
 [[files]]
 file = "mods/glodium.pw.toml"
 hash = "ce26e71a01dc450b60d754bc44675915e8a54f2bb6db215a76a21e43fad3d44e"
+metafile = true
+
+[[files]]
+file = "mods/grassier-grass.pw.toml"
+hash = "49d1c82ada7b962cc53c06b3f80be9159956287ac3f4029e5c441e0867f90798"
 metafile = true
 
 [[files]]
@@ -1196,6 +1247,16 @@ hash = "2993c750abc8c7fda26fe8ec2be8692e041dd2bdf1a002d67bbc08e5f3058d1b"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "4fb5b8c12c5b5fd652b46fabaa69c1005d10bea2353a58b2afd488e1a2d66eda"
+metafile = true
+
+[[files]]
+file = "mods/particular-reforged.pw.toml"
+hash = "41db1a6b8e437693053943893b0c0c2feaded69c2b7d61f02993e4824af70a86"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "2242b76f7c4ee6d7f396a2d1380bee615d78408d00bff5cca38e4df777b18dc5"
 metafile = true
@@ -1213,6 +1274,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "ea8571ba9dc8e74bad5e4257d50e9bb80d02be8f3d5de7fe3dede969e26fa15c"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps-forge.pw.toml"
+hash = "54936963c5dd1d34a4b6539fedd9200e4520ebb1a78d55fd55448b6a99955630"
 metafile = true
 
 [[files]]
@@ -1248,6 +1314,11 @@ metafile = true
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "f49c7302f7a044aae67740fac3a7558ca2f26b3a89a69a3940d516a40e3b75b7"
+metafile = true
+
+[[files]]
+file = "mods/snow-imprints.pw.toml"
+hash = "caaa2020959dfb232b96fa09d6ab2af6ab9d1301beebfe83c5efc26f9957387e"
 metafile = true
 
 [[files]]
@@ -1318,4 +1389,14 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-nether-fortresses.pw.toml"
 hash = "3ca605850961bbfb53cd2737349acb6cff01e452cce9f32c2da6c0593d89eda7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/simple-grass-flowers.pw.toml"
+hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
 metafile = true
