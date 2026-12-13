@@ -5,9 +5,8 @@
 // modifier (D-107). Name and tooltip text: tools/strings.d/l11.jsonc.
 StartupEvents.registry('item', event => {
   event.create('modpack:fallen_star')
-    .texture('minecraft:item/firework_star')
-    .color(0, 0xFFD966)
+    .texture('modpack:item/fallen_star')
     .maxStackSize(16)
     .rarity('uncommon')
-    .glow(true)
+    .tooltip(Text.translate('item.modpack.fallen_star.tooltip').gray())
 })

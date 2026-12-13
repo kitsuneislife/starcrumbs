@@ -85,8 +85,10 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Creating a singleplayer world crashed: More Density Functions was server-only, so the client lacked `moredfs:radius` that the Archipelago terrain uses. It now installs on both sides.
 - Quest titles and chapters with "&" (Slime & Brass, Seasons & Kitchen) showed "Invalid formatting": the generator escapes "& " for the quest book.
 - Littlestar never greeted a new player: the onboarding, the stall guide, her bubble and her chat lines failed on Java calls that only run with a player online; the Commons island check failed the same way. All five calls fixed.
-- The first night of a new world no longer announces the Slime Moon; it is quiet, and the next event is the Star Shower.
-- The album chapter sits right after Ascension in the quest book instead of last.
+- A new world no longer opens on a Slime Moon: its calendar starts on a quiet crescent, and the sky, the HUD and the events agree (D-307). Nights: quiet, quiet, Comet, Slime Moon, Star Shower.
+- The album chapter comes right after Welcome in the quest book, and an earned sticker now hides its empty slot (D-308).
+- The moon no longer passes over a planet every night: the planets on its track were redrawn off it, all six acts still in the sky (D-307).
+- The fallen star has its own solid gold texture (it showed holes and a purple glint), and asking Littlestar with it takes sneak + use, once per 30 s (D-308).
 - The HUD no longer logs "Unknown Painter type" at login.
 
 ### Changed

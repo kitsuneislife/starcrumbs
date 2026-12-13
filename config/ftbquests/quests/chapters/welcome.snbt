@@ -2,7 +2,7 @@
 	id: "463774CFEDBFCBF7"
 	filename: "welcome"
 	group: ""
-	order_index: 0
+	order_index: -1
 	icon: "minecraft:campfire"
 	title: "{modpack.chapter.welcome.title}"
 	subtitle: ["{modpack.chapter.welcome.subtitle}"]

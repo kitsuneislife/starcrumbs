@@ -20,7 +20,7 @@
   let FALLEN_STAR = 'modpack:fallen_star'
   let STALL_DAYS = 3          // in-game days without a completed quest of the act
   let CHECK_TICKS = 400       // stall check period
-  let ASK_COOLDOWN_MS = 3000
+  let ASK_COOLDOWN_MS = 30000  // one answer per half minute; she is not a button
   let TALK_GAP_MS = 600000    // a hint waits for 10 minutes without any line of hers (core.js quietFor)
   let DAY_FROM = 1000, DAY_TO = 10000   // a calm hint falls in this part of the day
   let DEATH_LINES = 3
@@ -111,8 +111,7 @@
     if (String(level.dimension) != 'minecraft:overworld') return null
     // From dawn on, "tonight" is the coming night (sky_hud.js).
     let phase = Math.floor((level.getDayTime() + 1000) / 24000) % 8
-    // The first night of a world is quiet (sky_hud.js).
-    let ev = Math.floor((level.getDayTime() + 1000) / 24000) == 0 ? null : SKY[phase]
+    let ev = SKY[phase]
     if (ev == null) return { key: `${KEY}.sky.quiet`, args: [] }
     if (ev.stage != null && !player.stages.has(ev.stage)) return { key: `${KEY}.sky.mystery`, args: [] }
     if (ev.clear && level.isRaining()) return { key: `${KEY}.sky.clouded`, args: [] }
@@ -170,9 +169,9 @@
 
   ItemEvents.rightClicked(event => {
     try {
-      if (event.item.id != FALLEN_STAR || String(event.hand) != 'MAIN_HAND') return
-      // Anywhere: a fallen star has no use on a block, and the cooldown
-      // absorbs the block and item events firing for one click.
+      if (event.item.id != FALLEN_STAR || String(event.hand) != 'MAIN_HAND' || !event.player.isShiftKeyDown()) return
+      // Sneak + use, anywhere: a plain click does nothing, so she is never called by
+      // accident, and the cooldown absorbs the block and item events of one click.
       ask(event.player)
     } catch (err) {
       console.error(`little_star: guide ask failed: ${err}`)

@@ -2,7 +2,7 @@
 	id: "5229CE88D5FE9464"
 	filename: "album"
 	group: ""
-	order_index: 19
+	order_index: 0
 	icon: "modpack:fallen_star"
 	title: "{modpack.chapter.album.title}"
 	subtitle: ["{modpack.chapter.album.subtitle}"]

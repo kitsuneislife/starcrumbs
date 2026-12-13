@@ -1724,6 +1724,7 @@
   "modpack.chronicle.header": "Chronicle of %s",
   "modpack.chronicle.no_team": "This player has no island yet, so no chronicle.",
   "item.modpack.fallen_star": "Fallen Star",
+  "item.modpack.fallen_star.tooltip": "Sneak + use: ask Littlestar",
   "modpack.act1.starfall.chat": "A star falls near %s! Catch it before it fades!",
   "modpack.purpose.act1.locked_iron": "Act 2: needs iron, melted from zombies in the smeltery",
   "modpack.purpose.act1.locked_gold": "Act 2: needs storm gold (lightning on a pig)",

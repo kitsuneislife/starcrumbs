@@ -4,6 +4,7 @@
 // Same shape as tools/strings.jsonc.
 {
   "item.modpack.fallen_star": { "en": "Fallen Star", "pt": "Estrela Cadente" },
+  "item.modpack.fallen_star.tooltip": { "en": "Sneak + use: ask Littlestar", "pt": "Agachado + usar: pergunte à Estrelinha" },
   "modpack.act1.starfall.chat": {
     "en": "A star falls near %s! Catch it before it fades!",
     "pt": "Uma estrela cai perto de %s! Pegue antes que apague!"

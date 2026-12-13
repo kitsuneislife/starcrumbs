@@ -69,9 +69,12 @@ def grow(cells, steps=1):
 def sticker():
     """A gold star sticker, die-cut: soft shadow, white rim, a gold face lit
     from the top left with a darker lower edge, two sparkles. The sticker's
-    item icon sits over its middle."""
+    item icon sits over its middle. A paper disc under it hides the empty
+    slot (ring) the quest book still draws beneath an earned sticker."""
     n = 32
     img = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    for p in disc(n, 14.2):
+        img.putpixel(p, hexc(PAPER))
     face = star_shape(n, 13.4, 7.4, 16.0, 16.6)
     rim = grow(face, 2)
     shadow = {(x + 1, y + 1) for (x, y) in rim}
@@ -210,8 +213,10 @@ def preview(parts):
     sheet.alpha_composite(rb, (42 * s, 8 * s))
     for i in range(8):
         x, y = 22 + (i % 4) * 36, 42 + (i // 4) * 36
-        key = "sticker" if i in (0, 2, 5) else "slot_secret" if i == 7 else "slot"
-        sheet.alpha_composite(parts[key].resize((32 * s, 32 * s), Image.NEAREST), (x * s, y * s))
+        # The book draws the slot always and an earned sticker over it.
+        keys = ["slot_secret"] if i == 7 else ["slot", "sticker"] if i in (0, 2, 5) else ["slot"]
+        for key in keys:
+            sheet.alpha_composite(parts[key].resize((32 * s, 32 * s), Image.NEAREST), (x * s, y * s))
     out = ROOT / "tools" / "art" / "out"
     out.mkdir(parents=True, exist_ok=True)
     sheet.save(out / "album_preview.png")

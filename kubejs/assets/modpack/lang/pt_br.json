@@ -1724,6 +1724,7 @@
   "modpack.chronicle.header": "Crônica de %s",
   "modpack.chronicle.no_team": "Esta pessoa ainda não tem ilha, então não tem crônica.",
   "item.modpack.fallen_star": "Estrela Cadente",
+  "item.modpack.fallen_star.tooltip": "Agachado + usar: pergunte à Estrelinha",
   "modpack.act1.starfall.chat": "Uma estrela cai perto de %s! Pegue antes que apague!",
   "modpack.purpose.act1.locked_iron": "Ato 2: precisa de ferro, derretido de zumbis na fundição",
   "modpack.purpose.act1.locked_gold": "Ato 2: precisa de ouro da tempestade (raio num porco)",

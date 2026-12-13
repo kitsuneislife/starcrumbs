@@ -83,7 +83,7 @@ function Get-AlbumChapter($album) {
   }
   foreach ($k in $album.lines.PSObject.Properties) { [void](Add-Text "modpack.album.line.$($k.Name)" $k.Value "album line $($k.Name)" $false) }
   return [pscustomobject]@{
-    key = 'album'; order = 19; icon = 'modpack:fallen_star'; _file = 'album/album.jsonc'
+    key = 'album'; order = 0; icon = 'modpack:fallen_star'; _file = 'album/album.jsonc'
     title = [pscustomobject]@{ en = 'Littlestar''s Album'; pt = 'Álbum da Estrelinha' }
     subtitle = [pscustomobject]@{ en = 'The moments our island lived'; pt = 'Os momentos que nossa ilha viveu' }
     hideLines = $true

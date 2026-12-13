@@ -3,7 +3,7 @@
 // that quest's progress in existing worlds. Text has "en" and "pt" variants.
 {
   "key": "welcome",
-  "order": 0,
+  "order": -1,
   "icon": "minecraft:campfire",
   "title": { "en": "Welcome", "pt": "Boas-vindas" },
   "subtitle": { "en": "Start here", "pt": "Comece por aqui" },
