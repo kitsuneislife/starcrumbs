@@ -82,7 +82,7 @@ hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/album.snbt"
-hash = "3d614ad7b93a6da67b2cd9c7e24e6fba425fed93f9f7c3c1d0e118c45f1c4c79"
+hash = "a34e9f298766525dbfa80e6a90a03fbc5fbda1e981d1b19404ee46bac6eec440"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -114,7 +114,7 @@ hash = "22b0bd7f4ade019b4d84604c7ce6c47bca52b5be6a8d1f2ff3bcf756ac8656ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "f34d4aa0f82966b260d20ad4707775c2215e365913dfc11d945e6d8dc6c4b2b4"
+hash = "554851bdf1f74b3860a56e9b27ca9afb60063053bab77502c486a6efa3cc7d9f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wilds.snbt"
@@ -246,7 +246,7 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/planet0.png"
-hash = "ffd94a150095efeed066c9e157fa5b9ee904afd70bf682a87f403bb71cefb73d"
+hash = "1d6100ba67b805944c45aff649f46a237869ec5e55fb302354bceb8227f13d82"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/planet1.png"
@@ -258,7 +258,7 @@ hash = "0c152dbad6604b36b074ff2c32d7546f8a72d3462a05c71cc4566d563bf6d850"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/planet3.png"
-hash = "ec7f03a09b5220d655b6a5de574b22e5bb7028bee65f52fab937df8b635597e9"
+hash = "50b068e07b4bf235705c19b77da49fdbbc7e98ddc0a46f1c6659cca98c963904"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/planet4.png"
@@ -266,7 +266,7 @@ hash = "6c75007f9a20857f3933b9201ed50470da161f7dd7a8fb1889c2293115a164e6"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/planet5.png"
-hash = "e00ca0218ed92800becd57a8936cd4343ad0136985b2e68f32c9e4094b92bab6"
+hash = "076b6abef80ee0f0d93298269e87134eef400a307c8e40f4f04cfe2aeb33c54c"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/skybox.png"
@@ -286,11 +286,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "ff2f6cf601e97e17f9f196a4bef99ec9b0a426cbf684fce89b9be43d718bf59d"
+hash = "ae29887bd8cf4fd6ed3402bb839472871afe4a0a684664acc424024afa4689e9"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "351ac7ba3a268d1fc8aef07800ffb7283f89485bd6f6133847c4cd2a7494c3aa"
+hash = "e1254503abe785be4f67db605d70e63a6c066d48bc543f14b1470914b13b5969"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -398,7 +398,7 @@ hash = "76483596a0ffbcab9d02c36a42fce45d9ee17efda78d8ef234e23dd8deba71c6"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/album/sticker.png"
-hash = "356f2469bfee46edbac67d15200927fcfc1697311213ef0e76e5175966c87dbc"
+hash = "162f70c0d371b90208a9b5828beec42b14c1b7b3c205919b84225baab832c65d"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/coin.png"
@@ -463,6 +463,10 @@ hash = "f503803dd6aaa49aa0f18bbe2d6c7b1cefb6b00c985c96772699f7a3a3f97719"
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_sky.png"
 hash = "1c4cfbdb2f47acb1190fc2119df36a43ae9b8921bfb0d0ecc42d7e6860371bba"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/fallen_star.png"
+hash = "e8d380d3229a72db60f109b4462b39c84df29c7c398627d93f62f28b87c08414"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/item/relic_clockwork_heart.png"
@@ -1866,7 +1870,7 @@ hash = "616ccc3edc6f45f57c85c70feadca662783afebf8df05ddb1afa54a716a01acf"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "f55aa9c782d4ee9133b756d1a809c70235c8eff1d4dffa7a2d98dd7fc5958a1e"
+hash = "60cbae060708b0252d47e5a055f23d3731a243f311e47e002c6dd3cb381fac35"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
@@ -1929,6 +1933,10 @@ file = "kubejs/server_scripts/archipelago_deeds.js"
 hash = "fe758da548aa538bf114c23bbf53f5baa0cb571e6784cbc9a08950761c38e086"
 
 [[files]]
+file = "kubejs/server_scripts/calendar.js"
+hash = "9a1fc1f8af1aac1fa2d1e47cb9e82f320b38aaae3d1034193054432d36a33d87"
+
+[[files]]
 file = "kubejs/server_scripts/commons.js"
 hash = "a5aeee0b01f8421077cfc09a1e1b475461a4023d65cb9562e1c331e08a32be69"
 
@@ -1982,7 +1990,7 @@ hash = "2c3777eaa1a2714030992cf9ebebbf56bfd2a59ce2e7e07324488ecb82d28593"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/guide.js"
-hash = "1a2e2778119a9b4777edf0f974472ffbccf1be29aed6984e03ca22b1b9e329fb"
+hash = "790130ac370661ac3638e02058e7d38e907491979d3a5f4e8dbdaf5106994cbe"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/journey.js"
@@ -2018,7 +2026,7 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "0352240da47bc1ea6c74b8422cfa3068b5299749593d22b3e9b6d5a850f2da9c"
+hash = "c0491dd4ef262d9f645cfe30e0f24b07f911a45bbfb08badff573397b17dd1e6"
 
 [[files]]
 file = "kubejs/server_scripts/waystones.js"
@@ -2046,7 +2054,7 @@ hash = "f4073b43df3ad3070ee07d34a87df3205b27e99694e35e84c0a2cc0593f47edd"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
-hash = "53d8db2d6fd88667a23ea1373e48e5a718997e5a5e953fa12da662a19d70fa74"
+hash = "14307a0f97a2b3088cc156dc1b839ab0429672ebe61fe5caac8c7ab91456e449"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_botania_gear.js"

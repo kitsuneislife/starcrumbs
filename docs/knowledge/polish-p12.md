@@ -40,6 +40,8 @@ The sky shows the event moon even before its act, as foreshadowing; the HUD says
 ## Planets (P12-T3)
 Each Botania planet is an act, so the sky is a map of the climb: planet0 the home island world (act 1), planet1 the smeltery world (act 2), planet2 the ringed slime world (act 3), planet3 the Nether (act 4), planet4 the blazing star (act 5), planet5 the End, the largest (act 6).
 
+Botania fixes each planet quad in the sky, and the sun and the moon cross it on one great circle; slots 0, 3 and 5 sat on that track, so the moon passed over a planet every night (2026-12-13 client test). Since D-307 the art moves inside the fixed quads: slot 0 draws the home world smaller and off the track, slot 3 is empty, and slot 5 holds the End and the Nether side by side, so all six acts stay in the sky. `tools/art/planet_fit.py` repeats Botania's maths and finds the placements; `sky_art.py` `PLANET_SLOTS` holds them [measured from the decompiled renderer; not yet seen in a client].
+
 ## Small touches (P12-T7, D-240)
 | Touch | How | Where |
 |---|---|---|

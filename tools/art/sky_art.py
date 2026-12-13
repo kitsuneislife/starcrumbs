@@ -364,9 +364,31 @@ def planet_end():
     return img
 
 
+# Botania draws planet slot i as a quad fixed in the sky (SkyblockSkyRenderer,
+# after the yaw turn only), while the sun and the moon cross the sky on one
+# great circle; slots 0, 3 and 5 sat on that track, so the moon passed over a
+# planet every night. The quads cannot move, so the art moves inside them: a
+# slot texture is a transparent canvas of the given size holding 16 px planets
+# placed off the track, as tools/art/planet_fit.py measured. Slot 3 cannot
+# clear it and stays empty; the Nether shares slot 5 with the End (D-307).
+PLANET_SLOTS = [
+    (28, [(planet_home, 12, 12)]),
+    (16, [(planet_smeltery, 0, 0)]),
+    (16, [(planet_slime, 0, 0)]),
+    (16, []),
+    (16, [(planet_blaze, 0, 0)]),
+    (40, [(planet_end, 7, 0), (planet_nether, 24, 0)]),
+]
+
+
 def build_planets():
-    makers = [planet_home, planet_smeltery, planet_slime, planet_nether, planet_blaze, planet_end]
-    return [save(m(), f"botania/textures/misc/planet{i}.png") for i, m in enumerate(makers)]
+    paths = []
+    for i, (size, sprites) in enumerate(PLANET_SLOTS):
+        img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        for maker, x, y in sprites:
+            img.alpha_composite(maker(), (x, y))
+        paths.append(save(img, f"botania/textures/misc/planet{i}.png"))
+    return paths
 
 
 # ------------------------------------------------------------------ aurora

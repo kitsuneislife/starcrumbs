@@ -62,8 +62,8 @@
     return ev.stage == null || player.stages.has(ev.stage)
   }
 
-  function eventLine(player, phase, night, raining, firstNight) {
-    let ev = firstNight ? null : EVENTS[phase]
+  function eventLine(player, phase, night, raining) {
+    let ev = EVENTS[phase]
     if (ev == null) return countdown(player, phase)
     if (!known(player, ev)) return { translate: 'modpack.sky.status.mystery', color: MYSTERY_INK }
     let status = !night ? 'tonight' : ev.clear && raining ? 'clouded' : 'now'
@@ -86,8 +86,8 @@
 
   // A title card as an event night falls, for the player who knows the event.
   // The Convergence (phase 4) has its own title in act4_convergence.js.
-  function eventCard(player, phase, raining, firstNight) {
-    let ev = firstNight ? null : EVENTS[phase]
+  function eventCard(player, phase, raining) {
+    let ev = EVENTS[phase]
     if (ev == null || phase == 4 || !known(player, ev) || (ev.clear && raining)) return
     let id = String(player.getUuid())
     let title = JSON.stringify({ translate: `modpack.sky.moon.${phase}`, color: ev.ink })
@@ -97,6 +97,11 @@
     server.runCommandSilent(`title ${id} subtitle ${subtitle}`)
     server.runCommandSilent(`title ${id} title ${title}`)
     server.runCommandSilent(`execute as ${id} at @s run playsound minecraft:block.amethyst_block.resonate ambient @s ~ ~ ~ 0.8 0.8`)
+  }
+
+  // Monday is the world's first day (calendar.js), whatever moon it opened on.
+  function weekday(server, dayTime) {
+    return ((global.calendar.day(server, dayTime) % 7) + 7) % 7
   }
 
   function skyTint(tod, raining, thundering) {
@@ -141,20 +146,16 @@
     if (String(level.dimension) != 'minecraft:overworld') return all
     let dayTime = level.getDayTime()
     let tod = dayTime % 24000
-    let day = Math.floor(dayTime / 24000)
     let night = tod >= NIGHT_FROM && tod < NIGHT_TO
     // From dawn on, "tonight" is the coming night.
     let phase = Math.floor((dayTime + 1000) / 24000) % 8
-    // The first night of a world is always a full moon; it stays quiet (no
-    // Slime Moon before anyone has a roof), act3_slime_moon.js agrees.
-    let firstNight = Math.floor((dayTime + 1000) / 24000) == 0
     let raining = level.isRaining()
     let thundering = level.isThundering()
     let state = SeasonHelper.getSeasonState(level)
     let season = state.getSeason().ordinal()
     // Dusk seen by this check (not a login at night): the event's title card.
     let uuid = String(player.getUuid())
-    if (nightSeen[uuid] === false && night) eventCard(player, phase, raining, firstNight)
+    if (nightSeen[uuid] === false && night) eventCard(player, phase, raining)
     nightSeen[uuid] = night
 
     all.hud_sky = { type: 'rectangle', x: X, y: Y, w: WIN, h: WIN, color: skyTint(tod, raining, thundering), texture: 'modpack:textures/gui/sky/window_sky.png', draw: 'ingame' }
@@ -178,9 +179,9 @@
     let hours = (Math.floor(tod / 1000) + 6) % 24
     let minutes = Math.floor((tod % 1000) * 6 / 1000) * 10
     let clock = `${hours < 10 ? '0' : ''}${hours}:${minutes < 10 ? '0' : ''}${minutes}`
-    all.hud_clock = text({ translate: `modpack.hud.weekday.${day % 7}`, with: [clock], color: CLOCK_INK }, TEXT_X, Y + 17)
+    all.hud_clock = text({ translate: `modpack.hud.weekday.${weekday(player.server, dayTime)}`, with: [clock], color: CLOCK_INK }, TEXT_X, Y + 17)
 
-    let line = eventLine(player, phase, night, raining, firstNight)
+    let line = eventLine(player, phase, night, raining)
     if (line != null) all.hud_event = text(line, TEXT_X, Y + 28)
     return all
   }

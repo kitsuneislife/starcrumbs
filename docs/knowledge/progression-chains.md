@@ -71,3 +71,4 @@ Read each line as "product of mod A → what it unlocks in mod B". The act is th
 - Phase 1: the Star Shower, act 1 (D-168).
 - Phase 7: Comet Night, act 5 (D-208).
 - A future night event takes a free phase (3, 5 or 6) and is added here.
+- A new world opens on phase 5, a waxing crescent (`calendar.js`, D-307): nights 1 and 2 are quiet, night 3 the Comet (a mystery until act 5), night 4 the Slime Moon, night 5 the Star Shower. Vanilla starts every world on a full moon, which made night one a Slime Moon. The HUD weekday counts from that first day, so a world still starts on a Monday.
