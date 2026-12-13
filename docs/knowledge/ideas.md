@@ -91,6 +91,14 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Proposed: Ascension seasons.** Reset the board on a date and keep a "hall of seasons" in the chronicle, so long servers stay competitive.
 - **Proposed: Monument upgrades.** Each Ascension tier adds a block to the monument (end rod crown, beacon at tier IV).
 
+## Act 6 Draconic (P10 L16, see [act6-end.md](act6-end.md#expansion-p10-l16))
+- **Built: The Long Burn.** Hold a draconic reactor hot with two islanders beside it for ten minutes; announced to the server, repeatable, counted per team.
+- **Built: Contained meltdown.** The island guard pulls a doomed reactor core out of the world 30 s in; the team loses the core, never the island.
+- **Built: Awakened steel and the Chaotic modifier.** Draconic feeds Tinkers: a tier 4 material melted over blazing blood, and a chaos-shard ability.
+- **Proposed: Reactor leaderboard.** `/act6 burns` lists teams by Long Burns completed, next to the Ascension board.
+- **Proposed: Chaos expedition beacon.** A craftable compass that points to the nearest unbroken chaos island, so new teams do not fly blind to 10,000.
+- **Proposed: Overcharge night.** A server-wide event where every running reactor's output doubles for ten minutes, and so does the shield drain.
+
 ## Co-op (hub chapter, built in P9-L6, see [hub-coop.md](hub-coop.md))
 - **Built: Guest and Host.** Visiting another island and being visited grant stages from Skyblock Builder's visit event. [needs two players to verify] D-059
 - **Built: Twin Stones.** A pair of same-colored sharestones links two friends' islands for everyone. [Waystones default behaviour] D-055

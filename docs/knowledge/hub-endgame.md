@@ -15,6 +15,7 @@
 | 15 | the Harbinger, awake, plus a dragon head |
 | 20 | a silence armor trim template |
 | every 5th | `/act6 ascend <summoner>` (one tier) and 4 shulker shells |
+| every 10th | 4 medium chaos fragments (P10 L16) |
 
    Rules as the Last Gate (player damage only, leash 40, mobs removed on failure); failure gives Weakness for 1 minute.
 4. **Tiers**. Opening an Ascension pearl starts a run (counter 0). Each tier adds to the run and the team's total; the best run is the team's Ascension. Stages `ascended_1` to `ascended_4` go to online members and are re-synced at login; the first tier records the chronicle milestone `ascension`. A new best is broadcast.
@@ -24,7 +25,7 @@
 `EntityEvents.spawned` scales a `cataclysm:the_harbinger`, `ignis` or `netherite_monstrosity` tagged `modpack_last_gate` or `modpack_ascension`: max health x0.6 alone, x0.8 for two, x1.0 for three, +0.15 per player past three (non-spectators within 48 blocks), then tags it `modpack_scaled` so a reload does not scale it twice. Wild bosses keep their stock health.
 
 ## Chapter "Ascension" (order 8)
-Row 1: The Monument (checkmark) → The Key That Comes Back (pearl, NBT) → Ascension I to IV (stage tasks; rewards XP, two totems, an enchanted golden apple, a dragon egg). Row 2, optional: Tell the Others (`/act6 chronicle`), The Board, The Assembler Matrix (ExtendedAE), Endless Cobblestone (MEGA bulk cell), 256 Million, A Shell Farm (64 shells; shulker duplication).
+Row 1: The Monument (checkmark) → The Key That Comes Back (pearl, NBT) → Ascension I to IV (stage tasks; rewards XP, two totems, an enchanted golden apple, a dragon egg). Row 2, optional: Tell the Others (`/act6 chronicle`), The Board, The Assembler Matrix (ExtendedAE), Endless Cobblestone (MEGA bulk cell), 256 Million, A Shell Farm (64 shells; shulker duplication). Row 3, optional (P10 L16, D-162): Chaos Tithe (four medium chaos fragments, paid every 10th wave), The Heart of the Island (1,000,000,000 FE; a reactor goal).
 
 ## Data
 World data `act6` (server persistent data): `gates.<team>` = last pearl position, `ascension.<team>` = `run`, `best`, `total`, `name`. Solo players without an FTB team are keyed by UUID.

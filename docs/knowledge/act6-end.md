@@ -90,3 +90,25 @@ Research and sources: [research note](research/notes/2026-12-12-p9-l10-act6-endg
 - **Post-game** (D-098 to D-102): monument on victory, the endless Ascension gate, tiers and a public board, `/act6 chronicle`, boss scaling to party size, chapter "Ascension" and End bestiary pages. Details: [hub-endgame.md](hub-endgame.md). Shared helpers: `act6_end.js` exports `global.act6Core`; `act6_postgame.js` exports `global.act6Postgame` (gate position, monument, ascend, selftest).
 - **Fine-mesh pass on the open risks.** Harbinger difficulty: now scaled to the party (D-100), noted in the Last Gate quest. Island guard: explosions stay covered, but Ignis and the Monstrosity ignore the mob-griefing check (`ignore_mobgriefing = true`), which matters now that the Ascension brings them home; requested from L8 (D-103). Credits pacing: unchanged (needs a client). Shulkers: the shell quest now teaches shulker duplication, which makes shells renewable in the shared End.
 - **Commands** now: `/act6 chronicle [player]` and `/act6 ascensions` for everyone; `selftest`, `credits`, `victory`, `check`, `ascend`, `monument` at permission 2.
+
+## Expansion (P10, L16)
+The Draconic tier: awakened and chaotic Draconic Evolution, the draconic reactor as a co-op event, and AE2 feeding fusion. Research and sources: [research note](research/notes/2026-12-12-p10-l16-act6-draconic-end.md). Decisions D-155 to D-163. Draconic Evolution itself (jar, config, Act 5 draconium and fusion gates) belongs to L15 ([charter](expansion-p10.md#the-draconic-contract-l15-and-l16)); L16 adds no mod.
+
+**Progression chains** (each enforced by a recipe or gate, expected at act 6 by `tools/audit/progression.d/l16.jsonc`, taught by a quest):
+
+- Dragon kill (heart + draconium dust) → awakened draconium (fusion `modpack:draconic/awakened_draconium_block`) → quest "The Awakening".
+- End city shulker shells → wyvern core → wyvern injectors → the awakening tier → quest "Wyvern Fusion".
+- Awakened draconium + blazing blood (Act 5, 1,500 °C) → Tinkers material `modpack:awakened_draconium` → quest "Awakened Steel".
+- Awakened draconium → the Last Gate key (one void core replaced, D-161) → quest "The Key of Six Acts".
+- Chaos Guardian (islands every 10,000 blocks) → chaos shards → chaotic injector, chaotic core → reactor stabilizers and the Chaotic modifier → quests "The Chaos Guardian" to "The Draconic Reactor".
+- ME autocrafting → draconic cores in bulk (16 per reactor) → Workshop "The Fusion Line" (D-162).
+
+**Scripts and data.** `kubejs/server_scripts/act6_draconic.js` (fusion and Tinkers recipes, fluid tags, reactor tracking, the Long Burn, containment, chaos and awakening stages, `/act6 draconic selftest|watch|drill|status` at permission 2); `kubejs/startup_scripts/act6_draconic.js` (the molten fluid); `kubejs/startup_scripts/act6_island_guard.js` (reactor explosions keep damage, lose blocks); `kubejs/client_scripts/act6_draconic.js` (tooltips: how each item unlocks, what it is for); `kubejs/data/modpack/tinkering/` (material and modifier), `kubejs/assets/modpack/tinkering/materials/awakened_draconium.json` (render info); text in `tools/strings.d/l16.jsonc`. `act6_end.js` gains the chronicle milestones `awakened`, `chaos`, `reactor` and exports `recordFor` and `fireworks`.
+
+**The event: the Long Burn** (D-159). Hold a reactor at 5,000 °C or more, shield at 10 % or more, two islanders within 48 blocks, for ten minutes straight; the server hears about it, the team counts burns, each member there gets two medium chaos fragments. Repeatable. A meltdown is contained 30 s in (D-160): the core and fuel are lost, the island is not.
+
+**Quests.** Act VI rows y 18 (heart, wyvern, awakening, awakened steel, draconic cores, chaotic core, Chaotic), y 21 (Chaos Guardian, chaotic injector), y 23.5 to 25.5 (reactor, ignition, the Long Burn, Contained). Workshop band y 48 (`tools/quests/workshop.l16.jsonc`). Ascension row y 5 (Chaos Tithe, The Heart of the Island).
+
+**Tests.** `act6 draconic selftest` (replaced recipes present and defaults gone, Tinkers material, modifier and fluid tag, the guard's reactor list) and, in `tools/tests/act6.txt`, a reactor core forced past hope that must be removed with its neighbour block intact, and the chaos crystal at 10000 80 0 in the shared End.
+
+**Needs an in-game playtest.** Reactor numbers for the Long Burn (5,000 °C may be too easy or too hard to hold at a given output); the fusion line timing with a mechanical arm; the awakened material's look (runtime part textures from the render info); the chaos flight distance for a new team; Momentum and Enderference feel on a tier 4 tool.
