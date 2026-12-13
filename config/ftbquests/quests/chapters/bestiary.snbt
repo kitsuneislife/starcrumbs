@@ -161,7 +161,7 @@
 			icon: "minecraft:blaze_rod"
 			title: "{modpack.quest.bestiary.a4_blaze.title}"
 			description: ["{modpack.quest.bestiary.a4_blaze.desc0}"]
-			dependencies: ["22E7F76697E5B5A2"]
+			dependencies: ["22E7F76697E5B5A2", "57264B0D227B58CA"]
 			tasks: [{ id: "32B1A1665AB9BB97", type: "kill", entity: "minecraft:blaze", value: 5L }]
 			rewards: [{ id: "53ABB875438C1187", type: "item", item: "minecraft:blaze_powder", count: 8 }]
 		}
@@ -427,7 +427,7 @@
 			description: ["{modpack.quest.bestiary.c_wroughtnaut.desc0}"]
 			dependencies: ["5E7CFBFA9F55A9B6"]
 			tasks: [{ id: "44898CFD2A79C6A9", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }]
-			rewards: [{ id: "3C8142761A7CB952", type: "xp_levels", xp_levels: 3 }]
+			rewards: [{ id: "3C8142761A7CB952", type: "item", item: "create:precision_mechanism", count: 1 }, { id: "0863225F50EA6925", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
 			id: "10959447251C0ED9"
@@ -439,7 +439,7 @@
 			description: ["{modpack.quest.bestiary.c_frostmaw.desc0}"]
 			dependencies: ["0D526E4CA5BBCEA0"]
 			tasks: [{ id: "6F73107345A2FC94", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
-			rewards: [{ id: "0D72B13315EB3609", type: "xp_levels", xp_levels: 3 }]
+			rewards: [{ id: "0D72B13315EB3609", type: "item", item: "create:zinc_ingot", count: 16 }, { id: "21B316F26157E020", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
 			id: "2C7809D927728A29"
@@ -451,7 +451,7 @@
 			description: ["{modpack.quest.bestiary.c_king_slime.desc0}"]
 			dependencies: ["0B6554F04B0ECAE6"]
 			tasks: [{ id: "151DB09E285D75A7", type: "gamestage", stage: "act3_slime_king" }]
-			rewards: [{ id: "041160281E7E577D", type: "xp_levels", xp_levels: 3 }]
+			rewards: [{ id: "041160281E7E577D", type: "item", item: "tconstruct:sky_slime_crystal", count: 2 }, { id: "53319B22B16E8BAA", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
 			id: "0EDF5377B924ED13"

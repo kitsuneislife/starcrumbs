@@ -5,13 +5,13 @@
   const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
   function selftest(server) {
-    const results = []
-    const check = (name, fn) => {
+    let results = []
+    let check = (name, fn) => {
       let ok = false
       try { ok = !!fn() } catch (err) { name = `${name} (${err})` }
       results.push(`TEST ${ok ? 'PASS' : 'FAIL'} creatures ${name}`)
     }
-    const recipe = id => server.getRecipeManager().byKey(new ResourceLocation(id)).isPresent()
+    let recipe = id => server.getRecipeManager().byKey(new ResourceLocation(id)).isPresent()
 
     check('a mutant does not spawn naturally in the overworld', () =>
       !creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'NATURAL'))
@@ -42,11 +42,11 @@
   }
 
   ServerEvents.commandRegistry(event => {
-    const Commands = event.commands
+    let Commands = event.commands
     event.register(Commands.literal('creatures')
       .requires(source => source.hasPermission(2))
       .then(Commands.literal('selftest').executes(ctx => {
-        const server = ctx.source.getServer()
+        let server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL creatures selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))

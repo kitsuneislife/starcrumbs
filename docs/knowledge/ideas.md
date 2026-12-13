@@ -174,3 +174,9 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider: blazewood without bloodshroom.** Steep a stripped log in blazing blood in a heated mixer to get blazewood planks, so the Spectral material exists in a world with no ichor slime island; belongs to the cross-act pass because the material sits between acts [unverified balance].
 - **To consider: a comet shower after a Forge win.** An Ancient Forge win makes the next night a Comet Night for that island only, tying the two Act 5 events together; needs playtest data on how often teams run the Forge.
 - **To consider: a Conducting arena.** A quest that asks for a kill while on fire with a blazing bone tool, rewarding fire resistance potions, so the blazing bone's trait is felt once on purpose.
+
+## Act 3 review (P11 L19, see [act3-slime-brass.md](act3-slime-brass.md#review-p11-l19))
+- **Built: the sigil on a belt.** The Nether gate is a sequenced assembly of rune, slimesteel and brass. D-184
+- **To consider: an Act III capstone page.** A bestiary page (band y 58 to 60) that waits for every Act 3 creature page and the seal, and pays a basic dungeon key or a gate pearl [unverified balance].
+- **To consider: a Munchdew slime farm.** Botania's Munchdew eats leaves; a quest pairing it with the slime tree farm (slime leaves into mana) would teach a second generating flower in Act 3 [unverified: whether slime leaves count as leaves for it].
+- **To consider: brass funnels and tunnels.** An optional quest after brass casing that teaches filtered funnels and a tunnel splitting a belt, the pieces of Create's second tier no quest shows yet.

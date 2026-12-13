@@ -6,8 +6,8 @@ const A3_ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRe
 const A3_BLOCKED_TRADES = ['minecraft:slime_ball']
 
 ForgeEvents.onEvent('net.minecraftforge.event.village.WandererTradesEvent', event => {
-  const random = A3_RandomSource.create()
-  const sellsBlocked = listing => {
+  let random = A3_RandomSource.create()
+  let sellsBlocked = listing => {
     try {
       // The vanilla wandering listings ignore the trader entity.
       let offer = listing.getOffer(null, random)

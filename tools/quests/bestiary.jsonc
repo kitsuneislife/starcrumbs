@@ -171,7 +171,8 @@
       "key": "a4_blaze",
       "x": 2, "y": 6, "shape": "circle",
       "icon": "minecraft:blaze_rod",
-      "deps": ["intro"],
+      // P11 L19: blazes live past the seal, like the other Act IV creatures.
+      "deps": ["intro", "act3_slime_brass/seal"],
       "title": { "en": "Blaze", "pt": "Blaze" },
       "description": {
         "en": ["Floats over fortresses and throws fire. Melts into &cmolten cinder essence&r (about 100 mB each), the base of fire magic. Once your island wakes the Nether, the blazes you kill drop &6blazing hearts&r."],
@@ -480,7 +481,8 @@
         "pt": ["O cavaleiro de ferro da Câmara Forjada. Só as costas dele se ferem, e só depois do golpe de machado. Um chefe: não derrete, o portal paga no lugar."]
       },
       "tasks": [ { "type": "kill", "entity": "mowziesmobs:ferrous_wroughtnaut", "value": 1 } ],
-      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+      // P11 L19: a precision mechanism pays into trains and the mechanical arm.
+      "rewards": [ { "type": "item", "item": "create:precision_mechanism" }, { "type": "xp_levels", "value": 3 } ]
     },
     {
       "key": "c_frostmaw",
@@ -493,7 +495,8 @@
         "pt": ["O grande macaco de gelo do Trono Congelado. Sopra gelo e esmaga o chão. Um chefe: não derrete, mas deixa uma pilha de gelo azul."]
       },
       "tasks": [ { "type": "kill", "entity": "mowziesmobs:frostmaw", "value": 1 } ],
-      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+      // P11 L19: zinc, the cold metal, pays into brass.
+      "rewards": [ { "type": "item", "item": "create:zinc_ingot", "count": 16 }, { "type": "xp_levels", "value": 3 } ]
     },
     {
       // P10 L13: the Slime Moon event (kubejs/server_scripts/act3_slime_moon.js).
@@ -507,7 +510,8 @@
         "pt": ["Um slime coroado que sobe da fazenda de slime a cada &alua cheia&r, a Lua de Slime. Ele se divide como qualquer slime, mas o rei deixa &acristais de slime da terra e do céu&r. Nunca quebra um bloco."]
       },
       "tasks": [ { "type": "gamestage", "stage": "act3_slime_king" } ],
-      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+      // P11 L19: a slime crystal toward the skyslime Tinkers material.
+      "rewards": [ { "type": "item", "item": "tconstruct:sky_slime_crystal", "count": 2 }, { "type": "xp_levels", "value": 3 } ]
     },
     {
       "key": "c_wildfire",

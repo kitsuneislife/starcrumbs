@@ -1,4 +1,4 @@
-> **Summary.** Act 3 "Slime & Brass" as built (2026-12-12): slime grows on seeded slimy grass, zinc comes from skeletons frozen into strays, every new alloy needs a slime flux, Botania's mana bridges what a void island lacks, and a Nether Sigil breaks the seal for the whole island. Covers the mechanics, the tamed Dimensional Dungeons, the quests and the gate. Checked by the server smoke test, the progression audit and console tests; not yet playtested by kitsuneislife [unverified in game].
+> **Summary.** Act 3 "Slime & Brass" as built (2026-12-12): slime grows on seeded slimy grass, zinc comes from skeletons frozen into strays, every new alloy needs a slime flux, Botania's mana bridges what a void island lacks, and a Nether Sigil breaks the seal for the whole island. Covers the mechanics, the tamed Dimensional Dungeons, the quests and the gate. Checked by the server smoke test, the progression audit and console tests; not yet playtested by kitsuneislife [unverified in game]. Reviewed in P11 L19 (2026-12-13): the sigil is now a Create sequenced assembly.
 
 # Act 3 "Slime & Brass" (as built)
 
@@ -12,7 +12,7 @@ Each one rests on a mechanic the game already has; KubeJS only connects them. Co
 |---|---|---|
 | **The Freezing Pit** | Vanilla: a skeleton in powder snow for about 440 ticks becomes a stray. Tinkers entity melting. Vanilla cauldrons fill with powder snow in snowfall. | Strays melt into molten zinc (10 mb per hit) and a stray head into one zinc ingot. Skeletons and wither skeletons keep their own melting (milk); strays leave the skeleton melt tag. Powder snow is free in a plains winter, or a water bucket in a mana pool. |
 | **Slime flux** | Tinkers alloying. | Brass (copper 90 + zinc 90 → 180 mb) and pig iron now each also take 25 mb of liquid slime. Zinc alone opens only chains and copycats; brass needs the slime meadow. |
-| **Breaking the Seal** | Vanilla portal ignition; the D-010 seal in `kubejs/startup_scripts/nether_seal.js`. | A Nether Sigil (`modpack:nether_sigil`, `kubejs/startup_scripts/act3_items.js`) is cast from 360 mb of molten brass on a rune of summer. Used on an obsidian frame, it lights the portal and grants the stage `nether` to every member of the island, online now or at the next login (island id stored in server persistent data, synced every 10 s). An incomplete frame keeps the sigil. |
+| **Breaking the Seal** | Vanilla portal ignition; the D-010 seal in `kubejs/startup_scripts/nether_seal.js`. | A Nether Sigil (`modpack:nether_sigil`, `kubejs/startup_scripts/act3_items.js`) is a Create sequenced assembly since P11 L19 (D-184): a rune of summer, a deployed slimesteel ingot, 360 mb of molten brass from a spout, a press. Used on an obsidian frame, it lights the portal and grants the stage `nether` to every member of the island, online now or at the next login (island id stored in server persistent data, synced every 10 s). An incomplete frame keeps the sigil. |
 | **Mana bridges** | Botania mana infusion. | Earth slimy grass seeds → sky seeds (2000 mana), earth slime sapling → sky sapling (5000), redstone block → rose quartz (5000; the electron tube without Nether quartz), charcoal → coal (500; the earth rune needs a coal block), water bucket → powder snow bucket (2500). |
 
 Smaller changes:
@@ -83,3 +83,16 @@ Brass logistics, trains and cross-mod links (2026-12-12). Decisions D-125 to D-1
 - **Tests**: `tools/tests/act3.txt` runs `/act3 selftest` (moon phase logic, the four recipe swaps, the sleeper tag) and raises a King Slime by console, then checks its sky slimes, its crystal drop and that split slimes are not kings.
 
 Act 3 now has 57 quests (13 optional) [counted from the JSONC]. Open: a full moon night with a player on a slime farm, a train through a portal and a postbox delivery need a playtest.
+
+## Review (P11, L19)
+
+Playthrough review of the act and its bestiary pages (2026-12-13). Findings table, recipe lines and the mod depth check in [the L19 notes](research/notes/2026-12-13-p11-l19-act3-review.md); decisions D-184 to D-188 in [decisions.md](decisions.md).
+
+- **The gate is built on a belt** (D-184): the Nether Sigil is `modpack:sequenced_assembly/nether_sigil`, a rune of summer through a deployer (slimesteel ingot), a spout (360 mb `forge:molten_brass`) and a press, transitional item `modpack:incomplete_nether_sigil`. The casting recipe is gone. The quest now depends on the deployer and shows the steps; the sigil carries a D-106 purpose line.
+- **Slime flux in the mixer** (D-185): `modpack:mixing/brass_with_slime_flux` replaces Create's heated mixer brass and adds 25 mb `forge:slime`, so every brass route keeps the act's rule.
+- **The gate is testable** (D-186): `a3LightFrame` places the sigil's fire with a server flag (`netherSigilLighting`) that `nether_seal.js` lets through, instead of lending the player the `nether` stage. `/act3 sigil` lights a frame at a position from the console.
+- **Kings only at home** (D-187): the Slime Moon raises a King Slime only near a player within 1024 blocks of their own island center (`a3OnOwnIsland`).
+- **Quests**: rewards pay into the next step (wand of the forest after the pure daisy, mana powder after manasteel, golden sheets after the deployer); the deployer quest teaches sequenced assembly; the apothecary names the wandering trader as the fallback for its seeds; the overslime line is corrected; PT text uses the mods' own names.
+- **Robustness**: helper and handler bodies in the act 3 and creature scripts use `let` (pitfall of P10 L13).
+- **Tests** (`tools/tests/act3.txt`): the sigil lights a full frame, leaves a broken frame dark, and plain fire stays sealed afterwards; `/act3 selftest` checks the sigil and mixer recipes, the clear flag and the own-island helper. All pass, with the server and KubeJS logs free of errors and warnings from these scripts [measured, smoke 2026-12-13].
+- **Open**: a real player using the sigil on a frame (the right-click path around `a3LightFrame`), a sigil assembled on a real belt, and a Slime Moon on a visited island need a client playtest.

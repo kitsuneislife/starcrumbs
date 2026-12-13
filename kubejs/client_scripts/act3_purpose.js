@@ -10,6 +10,7 @@ ItemEvents.tooltip(event => {
   unlock('create:track', 'track')
   unlock('create:precision_mechanism', 'precision_mechanism')
   unlock('botania:runic_altar', 'runic_altar')
+  unlock('modpack:nether_sigil', 'nether_sigil') // P11 L19 (tools/strings.d/l19.jsonc)
   use('tconstruct:pig_iron_nugget', 'pig_iron_nugget')
   use('botania:manasteel_nugget', 'manasteel_nugget')
   use(['botania:livingrock_slab', 'botania:livingrock_bricks_slab'], 'livingrock_slab')

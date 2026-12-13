@@ -3,12 +3,13 @@
 // Every overworld full moon (one night in eight) the chat announces the Slime
 // Moon. During that night a King Slime (a big slime with a name) rises from the
 // slimy grass near each islander standing on their own island's slime farm,
-// with two sky slimes. The king drops earth and sky slime crystals (the Tinkers
-// earthslime and skyslime materials, the sky staff) and gives its killer's
-// island the stage that
-// the repeatable "Slime Moon" quest reads. Slimes never break blocks, so the
+// with two sky slimes (P11 L19: within 1024 blocks of their own island
+// center). The king drops earth and sky slime crystals (the Tinkers earthslime
+// and skyslime materials, the sky staff) and gives its killer's island the
+// stage that the repeatable "Slime Moon" quest reads. Slimes never break blocks, so the
 // event is safe for the islands without a griefing guard.
-// Console: /act3 slime_moon start | spawn | claim <player>, /act3 selftest.
+// Console: /act3 slime_moon start | spawn | claim <player>, /act3 selftest,
+// /act3 sigil (lights the frame at the position, act3_slime_brass.js).
 ;(() => {
   const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
@@ -91,7 +92,7 @@
     server.players.forEach(p => {
       if (String(p.level.dimension) != 'minecraft:overworld') return
       if (!force && p.persistentData.getLong(SEEN) == night) return
-      if (a3IslandId(server, p) == null) return
+      if (!a3OnOwnIsland(server, p)) return
       let pos = findSpawn(overworld, p)
       if (pos == null) return
       p.persistentData.putLong(SEEN, night)
@@ -148,6 +149,13 @@
     check('runic altar needs an electron tube', () =>
       recipe('modpack:crafting/runic_altar') && recipe('modpack:crafting/runic_altar_alt') &&
       !recipe('botania:runic_altar') && !recipe('botania:runic_altar_alt'))
+    // P11 L19: the act gate and the slime flux in Create's mixer.
+    check('the Nether sigil is a sequenced assembly, not a cast', () =>
+      recipe('modpack:sequenced_assembly/nether_sigil') && !recipe('modpack:casting/nether_sigil'))
+    check('mixer brass takes slime flux', () =>
+      recipe('modpack:mixing/brass_with_slime_flux') && !recipe('create:mixing/brass_ingot'))
+    check('the Slime Moon checks the own-island helper', () => typeof a3OnOwnIsland == 'function')
+    check('the sigil lighting flag is clear', () => !server.persistentData.getBoolean(A3_SIGIL_LIGHTING))
     check('sleepers are living-rock slabs', () =>
       Ingredient.of('#create:sleepers').test(Item.of('botania:livingrock_slab')) &&
       !Ingredient.of('#create:sleepers').test(Item.of('minecraft:stone_slab')))
@@ -165,6 +173,16 @@
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act3 selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))
         return 1
+      }))
+      // P11 L19: lights the obsidian frame at the command's position as the
+      // Nether sigil does (use with "execute positioned"), with no player and
+      // no island to unseal; the console test of the act gate.
+      .then(Commands.literal('sigil').executes(ctx => {
+        let source = ctx.source
+        let v = source.getPosition()
+        let level = source.getLevel()
+        let fire = level.getBlock(Math.floor(v.x()), Math.floor(v.y()), Math.floor(v.z()))
+        return a3LightFrame(source.getServer(), level, fire) ? 1 : 0
       }))
       .then(Commands.literal('slime_moon')
         .then(Commands.literal('start').executes(ctx => {

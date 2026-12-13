@@ -115,33 +115,80 @@ ServerEvents.recipes(event => {
 })
 
 // ------------------------------------------------------- Breaking the Seal
-// The act gate (D-010). Brass cast over a rune of summer makes the Nether
-// sigil; used on a complete obsidian frame it lights the portal and gives the
+// The act gate (D-010). A rune of summer fitted with slimesteel and brass on
+// a Create belt makes the Nether sigil; used on a complete obsidian frame it lights the portal and gives the
 // "nether" stage to every member of the island, now and at their next login.
 // The seal itself is kubejs/startup_scripts/nether_seal.js.
 const A3_SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 const A3_NETHER_STAGE = 'nether'
 const A3_SIGIL = 'modpack:nether_sigil'
+// Server flag nether_seal.js reads: a sigil is lighting a frame right now.
+const A3_SIGIL_LIGHTING = 'netherSigilLighting'
 
+// P11 L19 (D-184): the sigil is assembled on a Create belt, so the gate asks
+// for all three pillars at once: a Botania rune, a Tinkers slimesteel ingot
+// pressed in by a deployer, and molten brass poured by a spout.
 ServerEvents.recipes(event => {
+  let part = 'modpack:incomplete_nether_sigil'
   event.custom({
-    type: 'tconstruct:casting_table',
-    cast: { item: 'botania:rune_summer' },
-    cast_consumed: true,
-    fluid: { tag: 'forge:molten_brass', amount: 360 },
-    result: A3_SIGIL,
-    cooling_time: 120
-  }).id('modpack:casting/nether_sigil')
+    type: 'create:sequenced_assembly',
+    ingredient: { item: 'botania:rune_summer' },
+    transitionalItem: { item: part },
+    loops: 1,
+    results: [{ item: A3_SIGIL }],
+    sequence: [
+      {
+        type: 'create:deploying',
+        ingredients: [{ item: part }, { tag: 'forge:ingots/slimesteel' }],
+        results: [{ item: part }]
+      },
+      {
+        type: 'create:filling',
+        ingredients: [{ item: part }, { fluidTag: 'forge:molten_brass', amount: 360 }],
+        results: [{ item: part }]
+      },
+      {
+        type: 'create:pressing',
+        ingredients: [{ item: part }],
+        results: [{ item: part }]
+      }
+    ]
+  }).id('modpack:sequenced_assembly/nether_sigil')
+
+  // Slime flux reaches Create's mixer too (it is an Act 4 machine, heated by
+  // a blaze burner): brass from copper and zinc always takes a splash of slime.
+  event.remove({ id: 'create:mixing/brass_ingot' })
+  event.custom({
+    type: 'create:mixing',
+    heatRequirement: 'heated',
+    ingredients: [
+      { tag: 'forge:ingots/copper' },
+      { tag: 'forge:ingots/zinc' },
+      { fluidTag: 'forge:slime', amount: 25 }
+    ],
+    results: [{ item: 'create:brass_ingot', count: 2 }]
+  }).id('modpack:mixing/brass_with_slime_flux')
 })
 
 // Island id of a player, or null when they have none (the spawn team).
 function a3IslandId(server, player) {
-  const team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
+// True when the player stands within 1024 blocks of their own island center
+// (islands sit 8192 apart), so a visitor is never taken for an islander
+// (P11 L19, the Slime Moon).
+function a3OnOwnIsland(server, player) {
+  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  if (team == null || team.isSpawn()) return false
+  let center = team.getIsland().getCenter()
+  let dx = player.x - center.getX(), dz = player.z - center.getZ()
+  return dx * dx + dz * dz <= 1024 * 1024
+}
+
 function a3UnsealedIslands(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('netherUnsealed')) data.put('netherUnsealed', {})
   return data.getCompound('netherUnsealed')
 }
@@ -149,34 +196,36 @@ function a3UnsealedIslands(server) {
 // Gives the stage to a player whose island broke the seal.
 function a3SyncSeal(server, player) {
   if (player.stages.has(A3_NETHER_STAGE)) return
-  const island = a3IslandId(server, player)
+  let island = a3IslandId(server, player)
   if (island != null && a3UnsealedIslands(server).contains(island)) {
     player.stages.add(A3_NETHER_STAGE)
     player.tell(Text.translate('modpack.nether.unsealed').gold())
   }
 }
 
-BlockEvents.rightClicked('minecraft:obsidian', event => {
-  const { player, server, level } = event
-  if (player == null || event.item.id != A3_SIGIL) return
-  event.cancel()
-  const fire = event.block.offset(event.facing)
-  if (fire.id != 'minecraft:air') return
-
-  // Light the frame as a staged player would; the seal lets it through.
-  const hadStage = player.stages.has(A3_NETHER_STAGE)
-  if (!hadStage) player.stages.add(A3_NETHER_STAGE)
-  fire.set('minecraft:fire')
-  const lit = level.getBlock(fire.pos).id
-  if (lit != 'minecraft:nether_portal') {
-    if (lit == 'minecraft:fire') fire.set('minecraft:air')
-    if (!hadStage) player.stages.remove(A3_NETHER_STAGE)
-    player.displayClientMessage(Text.translate('modpack.nether.frame').gold(), true)
-    return
+// Lights the obsidian frame around `fire` (an air block inside it) and returns
+// true when a Nether portal formed. The seal lets this one fire through: the
+// server flag below is read by nether_seal.js while the fire is placed (P11
+// L19: a flag replaces the borrowed stage, so the console can test the gate).
+function a3LightFrame(server, level, fire) {
+  if (fire.id != 'minecraft:air') return false
+  let data = server.persistentData
+  data.putBoolean(A3_SIGIL_LIGHTING, true)
+  try {
+    fire.set('minecraft:fire')
+  } finally {
+    data.remove(A3_SIGIL_LIGHTING)
   }
+  let lit = level.getBlock(fire.pos).id
+  if (lit == 'minecraft:nether_portal') return true
+  if (lit == 'minecraft:fire') fire.set('minecraft:air')
+  return false
+}
 
-  if (!player.isCreative()) event.item.shrink(1)
-  const island = a3IslandId(server, player)
+// Marks the user's island unsealed, stages every member online, and plays
+// the opening at the portal.
+function a3BreakSeal(server, level, fire, player) {
+  let island = a3IslandId(server, player)
   if (island != null) a3UnsealedIslands(server).putBoolean(island, true)
   server.players.forEach(member => {
     if (member.uuid.equals(player.uuid) || (island != null && a3IslandId(server, member) == island)) {
@@ -184,11 +233,28 @@ BlockEvents.rightClicked('minecraft:obsidian', event => {
       member.tell(Text.translate('modpack.nether.unsealed').gold())
     }
   })
-  const dim = level.dimension
-  const [x, y, z] = [fire.x + 0.5, fire.y + 0.5, fire.z + 0.5]
+  let dim = level.dimension
+  let x = fire.x + 0.5, y = fire.y + 0.5, z = fire.z + 0.5
   server.runCommandSilent(`execute in ${dim} run playsound minecraft:block.end_portal.spawn master @a ${x} ${y} ${z} 2 0.8`)
   server.runCommandSilent(`execute in ${dim} run particle minecraft:soul_fire_flame ${x} ${y} ${z} 1 2 1 0.05 200`)
   console.info(`act3: ${player.username} broke the Nether seal for island ${island}`)
+}
+
+BlockEvents.rightClicked('minecraft:obsidian', event => {
+  let player = event.player
+  if (player == null || event.item.id != A3_SIGIL) return
+  event.cancel()
+  try {
+    let fire = event.block.offset(event.facing)
+    if (!a3LightFrame(event.server, event.level, fire)) {
+      player.displayClientMessage(Text.translate('modpack.nether.frame').gold(), true)
+      return
+    }
+    if (!player.isCreative()) event.item.shrink(1)
+    a3BreakSeal(event.server, event.level, fire, player)
+  } catch (err) {
+    console.error(`act3: the Nether sigil failed: ${err}`)
+  }
 })
 
 PlayerEvents.loggedIn(event => a3SyncSeal(event.server, event.player))

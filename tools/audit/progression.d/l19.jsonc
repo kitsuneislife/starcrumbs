@@ -1,0 +1,9 @@
+// Lote L19 (P11): Act 3 review. The Nether sigil leaves the casting table for
+// a Create sequenced assembly (deployer, spout, press), so the act gate needs
+// the Botania rune, Tinkers slimesteel and Create brass at once (D-184).
+// Design: docs/knowledge/act3-slime-brass.md ("Review (P11, L19)").
+{
+  "expect": {
+    "modpack:nether_sigil": 3
+  }
+}

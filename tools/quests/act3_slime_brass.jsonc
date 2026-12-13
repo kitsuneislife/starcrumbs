@@ -126,7 +126,7 @@
           "Rebuild your tools with slimewood handles. The Tinkers' book shows what each material does to a tool."
         ],
         "pt": [
-          "O Ato III é o segundo nível do Tinkers: &amadeira de slime&r, &aferro-porco&r, &aaço-slime&r e &alatão&r.",
+          "O Ato III é o segundo nível do Tinkers: &amadeira de slime&r, &aferro-porco&r, &aaço-de-slime&r e &alatão&r.",
           "Refaça suas ferramentas com cabos de madeira de slime. O livro do Tinkers mostra o que cada material faz numa ferramenta."
         ]
       },
@@ -257,11 +257,11 @@
       "description": {
         "en": [
           "Fill a &apetal apothecary&r with water, drop in petals and a seed, and it brews functional flowers.",
-          "The reward holds what the island lacks for the runes ahead: &asugar cane&r (water rune, and paper for books), &amushrooms&r (earth rune) and &amelon seeds&r (summer rune). Plant them; they are the only ones you get."
+          "The reward holds what the island lacks for the runes ahead: &asugar cane&r (water rune, and paper for books), &amushrooms&r (earth rune) and &amelon seeds&r (summer rune). Plant them and keep a few back. Lost them? A &ewandering trader&r sells all three for emeralds."
         ],
         "pt": [
           "Encha um &aboticário de pétalas&r com água, jogue pétalas e uma semente, e ele prepara flores funcionais.",
-          "A recompensa traz o que falta na ilha para as runas à frente: &acana-de-açúcar&r (runa da água, e papel para livros), &acogumelos&r (runa da terra) e &asementes de melancia&r (runa do verão). Plante; são as únicas que você ganha."
+          "A recompensa traz o que falta na ilha para as runas à frente: &acana-de-açúcar&r (runa da água, e papel para livros), &acogumelos&r (runa da terra) e &asementes de melancia&r (runa do verão). Plante e guarde algumas. Perdeu? Um &evendedor ambulante&r vende as três por esmeraldas."
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:apothecary_default" } ],
@@ -280,28 +280,28 @@
       "title": { "en": "Living Stone", "pt": "Pedra Viva" },
       "description": {
         "en": [
-          "A &aPure Daisy&r turns the stone and logs around it into &alivingrock&r and &alivingwood&r. An &aEndoflame&r burns charcoal into mana."
+          "A &aPure Daisy&r turns the stone and logs around it into &alivingrock&r and &alivingwood&r. An &aEndoflame&r burns charcoal into mana.", "The reward is a &awand of the forest&r: it binds a mana spreader to the pool ahead and strikes the runic altar later."
         ],
         "pt": [
-          "Uma &aMargarida Pura&r transforma pedra e troncos em volta em &arocha viva&r e &amadeira viva&r. Uma &aChamendo&r queima carvão vegetal e gera mana."
+          "Uma &aMargarida Pura&r transforma pedra e troncos em volta em &arocha viva&r e &amadeira viva&r. Uma &aEndochama&r queima carvão vegetal e gera mana.", "A recompensa é uma &avarinha da floresta&r: ela liga um dispersor de mana ao poço à frente e depois bate no altar rúnico."
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:livingrock", "count": 16 } ],
-      "rewards": [ { "type": "xp", "value": 40 } ]
+      "rewards": [ { "type": "item", "item": "botania:twig_wand" }, { "type": "xp", "value": 40 } ]
     },
     {
       "key": "mana_pool",
       "x": 8, "y": 5, "shape": "rsquare", "size": 1.25,
       "icon": "botania:mana_pool",
       "deps": ["pure_daisy"],
-      "title": { "en": "A Pool of Mana", "pt": "Uma Piscina de Mana" },
+      "title": { "en": "A Pool of Mana", "pt": "Um Poço de Mana" },
       "description": {
         "en": [
           "A &amana spreader&r carries mana from flowers to a &amana pool&r. Items dropped into a full pool are &ainfused&r.",
           "Mana does what a void island cannot: &acharcoal into coal&r, &aa water bucket into powder snow&r, &aredstone blocks into rose quartz&r, and the earth kind of slime seeds and saplings into their &bsky&r kind."
         ],
         "pt": [
-          "Um &adistribuidor de mana&r leva mana das flores até uma &apiscina de mana&r. Itens jogados numa piscina cheia são &ainfundidos&r.",
+          "Um &adispersor de mana&r leva mana das flores até um &apoço de mana&r. Itens jogados num poço cheio são &ainfundidos&r.",
           "A mana faz o que uma ilha no vazio não consegue: &acarvão vegetal em carvão&r, &abalde de água em neve fofa&r, &ablocos de redstone em quartzo rosa&r, e sementes e mudas de slime da terra na versão do &bcéu&r."
         ]
       },
@@ -313,13 +313,13 @@
       "x": 10, "y": 5,
       "icon": "botania:manasteel_ingot",
       "deps": ["mana_pool"],
-      "title": { "en": "Manasteel", "pt": "Aço de Mana" },
+      "title": { "en": "Manasteel", "pt": "Aço-Mana" },
       "description": {
         "en": [ "Iron infused in the pool becomes &amanasteel&r. Mana powder (gunpowder, redstone, glowstone or sugar in the pool) joins it in every rune." ],
-        "pt": [ "Ferro infundido na piscina vira &aaço de mana&r. Pó de mana (pólvora, redstone, pedra luminosa ou açúcar na piscina) entra com ele em toda runa." ]
+        "pt": [ "Ferro infundido no poço vira &aaço-mana&r. Pó de mana (pólvora, redstone, pedra luminosa ou açúcar no poço) entra com ele em toda runa." ]
       },
       "tasks": [ { "type": "item", "item": "botania:manasteel_ingot", "count": 4 } ],
-      "rewards": [ { "type": "xp", "value": 50 } ]
+      "rewards": [ { "type": "item", "item": "botania:mana_powder", "count": 4 }, { "type": "xp", "value": 50 } ]
     },
     {
       "key": "runic_altar",
@@ -333,8 +333,8 @@
           "Act III reaches the runes of &bwater&r, &2earth&r, &fair&r and &esummer&r. Fire, and the runes built on it, need the Nether."
         ],
         "pt": [
-          "O &aaltar rúnico&r é rocha viva e uma pérola de mana ligadas por um &atubo de elétrons&r: o Create faz o circuito. Runas são feitas nele: encha de mana, jogue os ingredientes, adicione rocha viva e bata com uma varinha.",
-          "O Ato III alcança as runas da &báguar&r, da &2terra&r, do &far&r e do &everão&r. O fogo, e as runas feitas com ele, precisam do Nether."
+          "O &aaltar rúnico&r é rocha viva e uma pérola de mana ligadas por um &atubo de elétron&r: o Create faz o circuito. Runas são feitas nele: encha de mana, jogue os ingredientes, adicione rocha viva e bata com uma varinha.",
+          "O Ato III alcança as runas da &bágua&r, da &2terra&r, do &far&r e do &everão&r. O fogo, e as runas feitas com ele, precisam do Nether."
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:runic_altar" } ],
@@ -348,7 +348,7 @@
       "title": { "en": "Rune of Water", "pt": "Runa da Água" },
       "description": {
         "en": [ "Bone meal, sugar cane and a fishing rod, with manasteel and mana powder." ],
-        "pt": [ "Farinha de osso, cana-de-açúcar e uma vara de pesca, com aço de mana e pó de mana." ]
+        "pt": [ "Farinha de osso, cana-de-açúcar e uma vara de pesca, com aço-mana e pó de mana." ]
       },
       "tasks": [ { "type": "item", "item": "botania:rune_water" } ],
       "rewards": [ { "type": "xp", "value": 40 } ]
@@ -361,7 +361,7 @@
       "title": { "en": "Rune of Earth", "pt": "Runa da Terra" },
       "description": {
         "en": [ "Stone, a block of coal and a mushroom. The island grows only charcoal: &ainfuse charcoal into coal&r in the mana pool." ],
-        "pt": [ "Pedra, um bloco de carvão e um cogumelo. A ilha só dá carvão vegetal: &ainfunda carvão vegetal em carvão&r na piscina de mana." ]
+        "pt": [ "Pedra, um bloco de carvão e um cogumelo. A ilha só dá carvão vegetal: &ainfunda carvão vegetal em carvão&r no poço de mana." ]
       },
       "tasks": [ { "type": "item", "item": "botania:rune_earth" } ],
       "rewards": [ { "type": "xp", "value": 40 } ]
@@ -410,7 +410,7 @@
           "Plant a second meadow of sky slimy grass. Only &bsky slimes&r spawn there."
         ],
         "pt": [
-          "Jogue sementes de grama gosmenta da terra na piscina de mana: elas saem como &bsementes de grama gosmenta do céu&r. Uma muda de slime vira &bmuda de slime do céu&r (raiz-celeste) do mesmo jeito.",
+          "Jogue sementes de grama gosmenta da terra no poço de mana: elas saem como &bsementes de grama gosmenta do céu&r. Uma muda de slime vira &bmuda de slime do céu&r (raiz-celeste) do mesmo jeito.",
           "Plante um segundo campo de grama gosmenta do céu. Só &bslimes do céu&r nascem lá."
         ]
       },
@@ -424,8 +424,8 @@
       "deps": ["sky_seeds"],
       "title": { "en": "Sky Slime", "pt": "Slime do Céu" },
       "description": {
-        "en": [ "Sky slimes melt into &bliquid sky slime&r and drop &bsky slime balls&r. Sky slime is the binder of slimesteel and the overslime modifier." ],
-        "pt": [ "Slimes do céu derretem em &bslime do céu líquido&r e soltam &bbolas de slime do céu&r. O slime do céu é o ligante do aço-slime e do modificador sobreslime." ]
+        "en": [ "Sky slimes melt into &bliquid sky slime&r and drop &bsky slime balls&r. Sky slime is the binder of slimesteel; any slime ball, earth or sky, tops up a tool's overslime." ],
+        "pt": [ "Slimes do céu derretem em &bslime do céu líquido&r e soltam &bbolas de slime do céu&r. O slime do céu é o ligante do aço-de-slime; qualquer bola de slime, da terra ou do céu, recarrega o sobreslime de uma ferramenta." ]
       },
       "tasks": [ { "type": "kill", "entity": "tconstruct:sky_slime", "value": 10 } ],
       "rewards": [ { "type": "xp_levels", "value": 2 } ]
@@ -435,13 +435,13 @@
       "x": 14, "y": 2.5, "shape": "rsquare", "size": 1.25,
       "icon": "tconstruct:slimesteel_ingot",
       "deps": ["sky_slime"],
-      "title": { "en": "Slimesteel", "pt": "Aço-Slime" },
+      "title": { "en": "Slimesteel", "pt": "Aço-de-Slime" },
       "description": {
         "en": [
           "Iron, liquid sky slime and seared stone alloy into &aslimesteel&r: the best tool metal before the Nether, and it repairs itself with overslime."
         ],
         "pt": [
-          "Ferro, slime do céu líquido e pedra chamuscada formam a liga &aaço-slime&r: o melhor metal de ferramenta antes do Nether, e ele se repara com sobreslime."
+          "Ferro, slime do céu líquido e pedra chamuscada formam a liga &aaço-de-slime&r: o melhor metal de ferramenta antes do Nether, e ele se repara com sobreslime."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:slimesteel_ingot", "count": 4 } ],
@@ -462,7 +462,7 @@
         ],
         "pt": [
           "Um esqueleto que fica uns 20 segundos em &bneve fofa&r congela e vira um &berrante&r. Neste pack &berrantes derretem em zinco&r.",
-          "A neve fofa é de graça no &binverno&r: um caldeirão deixado na neve se enche dela. O inverno também traz &biceologers&r, que derretem em neve fofa. Fora de época, infunda um balde de água numa piscina de mana.",
+          "A neve fofa é de graça no &binverno&r: um caldeirão deixado na neve se enche dela. O inverno também traz &biceologers&r, que derretem em neve fofa. Fora de época, infunda um balde de água num poço de mana.",
           "",
           "&7Faça os esqueletos da sua fazenda de monstros passarem por um poço de neve fofa antes de cair na fundição. A neve fofa nunca se gasta.&r"
         ]
@@ -492,11 +492,11 @@
       "description": {
         "en": [
           "Copper and zinc alloy into brass only with a splash of &aliquid slime&r as flux: 90 mB copper, 90 mB zinc and 25 mB slime give two ingots.",
-          "The same rule holds for pig iron. Brass is a Tinkers' material and the metal of Create's second tier."
+          "The same rule holds for pig iron, and for Create's heated mixer later on. Brass is a Tinkers' material and the metal of Create's second tier."
         ],
         "pt": [
           "Cobre e zinco só formam latão com um pouco de &aslime líquido&r como fundente: 90 mB de cobre, 90 mB de zinco e 25 mB de slime dão dois lingotes.",
-          "A mesma regra vale para o ferro-porco. O latão é material do Tinkers e o metal do segundo nível do Create."
+          "A mesma regra vale para o ferro-porco, e mais tarde para a batedeira aquecida do Create. O latão é material do Tinkers e o metal do segundo nível do Create."
         ]
       },
       "tasks": [ { "type": "item", "item": "create:brass_ingot", "count": 8 } ],
@@ -526,7 +526,7 @@
           "Electron tubes need polished rose quartz, and quartz lives in the Nether. Mana finds another way: &ainfuse a block of redstone&r in the pool for rose quartz, then polish it with sandpaper."
         ],
         "pt": [
-          "Válvulas eletrônicas precisam de quartzo rosa polido, e quartzo vive no Nether. A mana acha outro caminho: &ainfunda um bloco de redstone&r na piscina para ter quartzo rosa, depois polia com lixa."
+          "Tubos de elétron precisam de quartzo rosa polido, e quartzo vive no Nether. A mana acha outro caminho: &ainfunda um bloco de redstone&r no poço para ter quartzo rosa, depois use a lixa para polir."
         ]
       },
       "tasks": [ { "type": "item", "item": "create:electron_tube", "count": 8 } ],
@@ -565,11 +565,21 @@
       "deps": ["electron_tube"],
       "title": { "en": "A Mechanical Hand", "pt": "Uma Mão Mecânica" },
       "description": {
-        "en": [ "A &adeployer&r uses whatever it holds, like a player: it places, clicks, and swings a sword." ],
-        "pt": [ "Um &aimplantador&r usa o que estiver segurando, como um jogador: coloca, clica e golpeia com uma espada." ]
+        "en": [
+          "A &adeployer&r uses whatever it holds, like a player: it places, clicks, and swings a sword.",
+          "Over a belt, beside a &apress&r and a &aspout&r, it builds &asequenced assemblies&r: an item passes each machine in turn. Precision mechanisms, track and the Nether sigil are all made this way.",
+          "",
+          "&7The reward's golden sheets start your first precision mechanisms.&r"
+        ],
+        "pt": [
+          "Um &aimplantador&r usa o que estiver segurando, como um jogador: coloca, clica e golpeia com uma espada.",
+          "Sobre uma esteira, ao lado de uma &aprensa&r e de uma &abica&r, ele faz &amontagens em sequência&r: o item passa por cada máquina na ordem. Mecanismos de precisão, trilhos e o sigilo do Nether são feitos assim.",
+          "",
+          "&7As chapas de ouro da recompensa começam seus primeiros mecanismos de precisão.&r"
+        ]
       },
       "tasks": [ { "type": "item", "item": "create:deployer" } ],
-      "rewards": [ { "type": "xp", "value": 50 } ]
+      "rewards": [ { "type": "item", "item": "create:golden_sheet", "count": 4 }, { "type": "xp", "value": 50 } ]
     },
     {
       "key": "machine_farm",
@@ -644,16 +654,22 @@
       "key": "sigil",
       "x": 18.5, "y": 5, "shape": "rsquare", "size": 1.25,
       "icon": "modpack:nether_sigil",
-      "deps": ["rune_summer", "brass", "slimesteel"],
+      "deps": ["rune_summer", "brass", "slimesteel", "deployer"],
       "title": { "en": "The Nether Sigil", "pt": "O Sigilo do Nether" },
       "description": {
         "en": [
-          "The Nether is sealed: no portal takes without a key. Pour &a360 mB of molten brass&r over a &erune of summer&r on a casting table, and the rune becomes the &6Nether Sigil&r.",
-          "Brass from Create, slime from Tinkers, a rune from Botania: the whole act in one item."
+          "The Nether is sealed: no portal takes without a key, and the key is built on a belt.",
+          "Put a &erune of summer&r on a Create belt. A &adeployer&r presses in a &aslimesteel ingot&r, a &aspout&r pours &a360 mB of molten brass&r over it, and a &apress&r seals it into the &6Nether Sigil&r.",
+          "A rune from Botania, slime from Tinkers, brass and machines from Create: the whole act in one item.",
+          "",
+          "&7Look up the sigil in JEI to see the steps. A fluid pipe from a smeltery drain (with a pump) feeds the spout.&r"
         ],
         "pt": [
-          "O Nether está selado: nenhum portal acende sem uma chave. Despeje &a360 mB de latão derretido&r sobre uma &eruna do verão&r numa mesa de fundição, e a runa vira o &6Sigilo do Nether&r.",
-          "Latão do Create, slime do Tinkers, uma runa do Botania: o ato inteiro num item."
+          "O Nether está selado: nenhum portal acende sem uma chave, e a chave se monta numa esteira.",
+          "Ponha uma &eruna do verão&r numa esteira do Create. Um &aimplantador&r põe um &alingote de aço-de-slime&r, uma &abica&r despeja &a360 mB de latão derretido&r por cima, e uma &aprensa&r fecha tudo no &6Sigilo do Nether&r.",
+          "Uma runa do Botania, slime do Tinkers, latão e máquinas do Create: o ato inteiro num item.",
+          "",
+          "&7Veja os passos do sigilo no JEI. Um cano de fluido saindo de um dreno da fundição (com bomba) alimenta a bica.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "modpack:nether_sigil" } ],
@@ -698,7 +714,7 @@
           "&7It leaves its helm and a pile of iron; the gate adds sixteen brass ingots.&r"
         ],
         "pt": [
-          "Blocos de ferro, latão e um lingote de aço-slime fazem uma pérola de portal que chama o &6Cavaleiro de Ferro Forjado&r, um cavaleiro de ferro que ignora todo golpe de frente.",
+          "Blocos de ferro, latão e um lingote de aço-de-slime fazem uma pérola de portal que chama o &6Cavaleiro de Ferro Forjado&r, um cavaleiro de ferro que ignora todo golpe de frente.",
           "Espere o machado dele cravar no chão e acerte as costas. Com dois jogadores fica fácil: um atrai o golpe, o outro dá a volta.",
           "",
           "&7Ele deixa o elmo e uma pilha de ferro; o portal soma dezesseis lingotes de latão.&r"
@@ -816,7 +832,7 @@
           "A &afactory gauge&r (stock link and precision mechanism) keeps a target count of one item and orders the ingredients when stock runs low. Chain a few and the island restocks itself."
         ],
         "pt": [
-          "Um &amedidor de fábrica&r (elo de estoque e mecanismo de precisão) mantém uma quantidade alvo de um item e pede os ingredientes quando o estoque baixa. Encadeie alguns e a ilha se reabastece sozinha."
+          "Um &acontrolador de estoque&r (elo de estoque e mecanismo de precisão) mantém uma quantidade alvo de um item e pede os ingredientes quando o estoque baixa. Encadeie alguns e a ilha se reabastece sozinha."
         ]
       },
       "tasks": [ { "type": "item", "item": "create:factory_gauge" } ],
@@ -837,7 +853,7 @@
         ],
         "pt": [
           "Aço de mana derrete na fundição e vira &amaterial de ferramenta do Tinkers&r: o traço &amana&r conserta a ferramenta com uma tabuleta ou anel de mana no inventário.",
-          "Uma cabeça de picareta de aço de mana, um cabo de madeira viva e uma amarração de fio de mana fazem uma ferramenta que a piscina de mana mantém afiada."
+          "Uma cabeça de picareta de aço-mana, um cabo de madeira viva e uma amarração de fio de mana fazem uma ferramenta que o poço de mana mantém afiada."
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:mana_tablet" } ],
@@ -855,8 +871,8 @@
           "Train controls, the factory gauge and the mechanical arm all need one, so the mana pool now feeds the brass age."
         ],
         "pt": [
-          "O &amecanismo de precisão&r é montado numa linha de implantadores sobre uma chapa de ouro: engrenagem, engrenagem grande e uma &bpepita de aço de mana&r, cinco vezes.",
-          "Controles de trem, o medidor de fábrica e o braço mecânico precisam de um, então a piscina de mana agora alimenta a era do latão."
+          "O &amecanismo de precisão&r é montado numa linha de implantadores sobre uma chapa de ouro: engrenagem, engrenagem grande e uma &bpepita de aço-mana&r, cinco vezes.",
+          "Controles de trem, o controlador de estoque e o braço mecânico precisam de um, então o poço de mana agora alimenta a era do latão."
         ]
       },
       "tasks": [ { "type": "item", "item": "create:precision_mechanism", "count": 2 } ],
@@ -886,14 +902,14 @@
       "x": 8, "y": 15,
       "icon": "create:track",
       "deps": ["pig_iron", "pure_daisy", "deployer"],
-      "title": { "en": "Pig Iron Rails", "pt": "Trilhos de Ferro-Gusa" },
+      "title": { "en": "Pig Iron Rails", "pt": "Trilhos de Ferro-Porco" },
       "description": {
         "en": [
-          "&aTrain track&r lies on &bliving-rock sleepers&r: a livingrock slab from the pure daisy goes down a deployer line, gets a &apig iron nugget&r and an iron or zinc nugget, then a press.",
+          "&aTrain track&r lies on &blivingrock sleepers&r: a livingrock slab from the pure daisy goes down a deployer line, gets a &apig iron nugget&r and an iron or zinc nugget, then a press.",
           "Islands sit far apart, so a line of track is a real build. Set up the line once and let it run."
         ],
         "pt": [
-          "O &atrilho de trem&r fica sobre &bdormentes de rocha viva&r: uma laje de rocha viva da margarida pura passa por uma linha de implantadores, recebe uma &apepita de ferro-gusa&r e uma de ferro ou zinco, depois a prensa.",
+          "O &atrilho de trem&r fica sobre &bdormentes de rocha viva&r: uma laje de rocha viva da margarida pura passa por uma linha de implantadores, recebe uma &apepita de ferro-porco&r e uma de ferro ou zinco, depois a prensa.",
           "As ilhas ficam longe umas das outras, então uma linha de trilho é uma obra de verdade. Monte a linha uma vez e deixe rodar."
         ]
       },
@@ -912,7 +928,7 @@
           "Place the station on the track: it is where a train is assembled, and where it stops."
         ],
         "pt": [
-          "Prense pó de obsidiana cheio de lava numa &achapa resistente&r, aplique numa caixa de latão para ter &acaixa ferroviária&r e junte uma bússola para uma &aestação de trem&r.",
+          "Prense pó de obsidiana cheio de lava numa &achapa resistente&r, aplique num revestimento de latão para ter &arevestimento de trem&r e junte uma bússola para uma &aestação de trem&r.",
           "Ponha a estação no trilho: é ali que o trem é montado e onde ele para."
         ]
       },
@@ -928,11 +944,11 @@
       "description": {
         "en": [
           "Glue a few blocks together with super glue on the track by the station, add &atrain controls&r and a seat, and assemble the train from the station screen.",
-          "Bogeys are railway casing used on the track. Trains keep running in unloaded chunks, so one line can serve the far side of the island."
+          "Bogeys come from railway casing used on the track. Trains keep running in unloaded chunks, so one line can serve the far side of the island."
         ],
         "pt": [
           "Cole alguns blocos com super cola no trilho junto à estação, ponha &acontroles de trem&r e um assento e monte o trem pela tela da estação.",
-          "Os truques são caixa ferroviária usada no trilho. Trens continuam rodando em chunks descarregados, então uma linha atende o outro lado da ilha."
+          "Os truques (bogies) saem de revestimento de trem usado no trilho. Trens continuam rodando em chunks descarregados, então uma linha atende o outro lado da ilha."
         ]
       },
       "tasks": [ { "type": "advancement", "advancement": "create:train" } ],
@@ -968,7 +984,7 @@
           "Two trains on one line need &atrack signals&r (railway casing and an electron tube). A signal splits the track into blocks and holds a train until the block ahead is clear."
         ],
         "pt": [
-          "Dois trens numa linha precisam de &asinais de trilho&r (caixa ferroviária e um tubo de elétrons). Um sinal divide o trilho em trechos e segura o trem até o trecho da frente ficar livre."
+          "Dois trens numa linha precisam de &asinais de trem&r (revestimento de trem e um tubo de elétron). Um sinal divide o trilho em trechos e segura o trem até o trecho da frente ficar livre."
         ]
       },
       "tasks": [ { "type": "advancement", "advancement": "create:track_signal" } ],
@@ -986,7 +1002,7 @@
           "Give the train a schedule with &aDeliver Package&r and &aRetrieve Package&r stops. Postboxes keep working in unloaded chunks, just like trains. Check this when a package has made the trip."
         ],
         "pt": [
-          "Clique com o botão direito numa estação de trem com uma &acaixa postal&r e coloque a caixa perto dela. Um pacote endereçado a outra estação vai no próximo trem até lá; os pacotes endereçados a esta estação são deixados aqui.",
+          "Clique com o botão direito numa estação de trem com uma &acaixa de correio&r e coloque a caixa perto dela. Um pacote endereçado a outra estação vai no próximo trem até lá; os pacotes endereçados a esta estação são deixados aqui.",
           "Dê ao trem um cronograma com paradas &aEntregar Pacote&r e &aBuscar Pacote&r. Caixas postais funcionam em chunks descarregados, como os trens. Marque quando um pacote fizer a viagem."
         ]
       },
