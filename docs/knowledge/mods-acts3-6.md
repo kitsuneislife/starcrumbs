@@ -22,6 +22,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
 - **Quest ids:** `botania:lexicon`, `botania:fertilizer`, `botania:apothecary_default`, `botania:pure_daisy`, `botania:livingrock`, `botania:livingwood_log`, `botania:mana_spreader`, `botania:mana_pool`, `botania:endoflame`, `botania:hydroangeas`, `botania:manasteel_ingot`, `botania:mana_pearl`, `botania:mana_diamond`, `botania:runic_altar`, `botania:terra_plate`, `botania:terrasteel_ingot`, `botania:alfheim_portal`, `botania:elementium_ingot`, `botania:pixie_dust`, `botania:gaia_ingot`. Tag: `botania:mystical_flowers`.
 - **Config:** defaults. Botania's flower worldgen does nothing in a void world.
 - **Risks:** the act 3 source list says "mystical flowers in act 3"; it holds only while the fertilizer gate holds. Tinkers' Integrations adds molten manasteel (casting manasteel in the smeltery), which is fine for act 3.
+- **P11 (2026-12-13):** Botania gear is out at every tier, so Tinkers stays the only gear line: manasteel tools and armor, the livingwood and crystal bows (D-225, act 3) and the terrasteel and elementium gear, the terra blade, pick and axe and the star and thunder swords (D-204, act 5). Their effects live on as Tinkers modifiers. Livingrock now gates the Mystical Agriculture infusion pedestal and the mana diamond the Iron's arcane anvil (D-196). The Gaia ritual's nether star comes from the Wither in act 4 (D-227). The Portuguese name of the mana pool is "poço de mana".
 
 ## Lootr (act 3)
 
@@ -69,6 +70,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
   - `kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json` removes the necromancer's overworld spawn: it spawned on every island at night and dropped arcane essence in act 1.
   - `defaultconfigs/irons_spellbooks-server.toml`: `additionalWanderingTraderTrades = false` (the trader sold ink and scrolls for emeralds, the act 2 currency). A server config applies to new worlds only.
 - **Risks:** Iron's structures do not generate in the overworld void [measured: `locate structure irons_spellbooks:pyromancer_tower` finds none].
+- **P11 (2026-12-13):** Netherite mage armor, Ignis wizard armor and the monstrous hat wait for act 5: Create: Wizardry's netherite deploying recipes are removed (D-195). The magehunter and keeper flamberge have no recipe. Spell writing and the arcane anvil have quests (D-194–200).
 
 ## Apotheosis (act 4)
 
@@ -83,6 +85,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
   - Equipment Type Overrides map the Tinkers tools to Apotheosis types (sword, heavy weapon, pickaxe, shovel, bow, crossbow, shield), so Tinkers gear can roll affixes. Tinkers armor extends vanilla armor and needs no entry [inferred].
   - `apotheosis.cfg`: the Village module is off. Its wandering trader sold diamonds, a beacon, totems, wither skulls and affix gear for emeralds. The module's mining and explosive arrows go with it.
 - **Risks:** whether affixes apply cleanly to Tinkers tools (which compute their own attributes) is [unverified] in game. The spawner module stays on: silk touch moves spawners from act 4 on.
+- **P11 (2026-12-13):** the salvaging table takes a Tinkers pick head and small axe head instead of vanilla iron tools (D-226), and the simple reforging table takes a cobalt ingot (D-196).
 
 ## Tinkers' Integrations and Tweaks, Tinkers With Enchants (act 4 bridges)
 
@@ -102,6 +105,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
 - **Quest ids:** `mysticalagriculture:prosperity_shard`, `mysticalagriculture:inferium_essence`, `prudentium_essence`, `tertium_essence`, `imperium_essence`, `supremium_essence`, `inferium_seeds`, `prosperity_seed_base`, `infusion_altar`, `infusion_pedestal`, `awakening_altar`, `soulstone`, `soul_jar`, `watering_can`.
 - **Config** (`config/mysticalagriculture-common.toml`): `inferiumDropChance = 0` (every mob dropped inferium essence in act 1). Ore generation stays on: it costs nothing in a void world.
 - **Cucumber race:** Cucumber rewrites `config/cucumber-tags.json` from every KubeJS recipe thread, which corrupted the file and logged ERRORs on a fresh server. `kubejs/config/common.properties` sets `allowAsyncStreams=false`, so KubeJS parses recipes on one thread [measured: 0 errors on fresh and warm runs]. Keep that setting.
+- **P11 (2026-12-13):** the diamond sickle, diamond scythe and unattuned augment have no recipe; every seed past inferium needs the livingrock pedestal (D-196).
 
 ## L_Ender's Cataclysm (bosses, act 4 to 6)
 
@@ -112,6 +116,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
 - **Config** (`config/cataclysm-common.toml`): overworld natural spawns off (koboleton, deeplings, coral golem, amethyst crab). Islands outside the 128-block plains ring sit in other biomes, where koboletons and deeplings could spawn.
 - **Quest ids:** `cataclysm:ignitium_ingot`, `cataclysm:witherite_ingot`, `cataclysm:mechanical_fusion_anvil`, the eyes above.
 - **Risks:** boss weapons compete with Tinkers tools; consider gating their fusion recipes or keeping them as trophies. A KubeJS WARN on load, `Failed to parse recipe 'cataclysm:stonecutting/azure_seastone_brick_stair_from_stonecutting'`, is a Cataclysm data bug (empty result); it is harmless and not an ERROR.
+- **P11 (2026-12-13):** Ignis, the Netherite Monstrosity, the Ender Guardian and the Chaos Guardian have bestiary pages (D-230, L22).
 
 ## Applied Energistics 2 (act 6)
 
@@ -122,6 +127,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
 - **Recipe types:** `ae2:inscriber` (inscriber; named top, middle and bottom slots), `ae2:charger` (charger), `ae2:entropy` (entropy manipulator), `ae2:transform` (in-world, read as crafting).
 - **Quest ids:** `ae2:inscriber`, `ae2:certus_quartz_crystal`, `ae2:charged_certus_quartz_crystal`, `ae2:fluix_crystal`, `ae2:silicon`, `ae2:silicon_press`, `ae2:logic_processor`, `ae2:calculation_processor`, `ae2:engineering_processor`, `ae2:controller`, `ae2:drive`, `ae2:terminal`, `ae2:cell_component_1k`, `ae2:item_storage_cell_1k`.
 - **Config:** defaults. No meteorites generate [measured: `locate structure ae2:meteorite` finds none].
+- **P11 (2026-12-13):** the ME controller takes a draconium core, the energy acceptor a Create Addition capacitor and the molecular assembler a precision mechanism (D-215, D-220); awakened draconium makes the MEGA 256M cell component. `ae2:matter_ball` is an act 6 source in the audit.
 
 ## Left out
 
