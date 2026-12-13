@@ -112,7 +112,7 @@
 		[general.advancedSettings.fallingLeavesSettings]
 			#Chance of spawning falling leaves (higher = less frequent)
 			#Range: > 1
-			spawnChance = 60
+			spawnChance = 30
 			#Whether falling leaves create ripples when landing on water
 			spawnRipples = true
 			#Whether falling leaves lay flat on the ground
@@ -180,7 +180,7 @@
 		[general.advancedSettings.pollenAndSporeSettings]
 			#Chance for a flower to release pollen each time it is ticked (0 = never, 1 = always)
 			#Range: 0.0 ~ 1.0
-			pollenFrequency = 0.05
+			pollenFrequency = 0.12
 			#Chance for a moss block to release a spore each time it is ticked (0 = never, 1 = always)
 			#Range: 0.0 ~ 1.0
 			sporeFrequency = 0.03
