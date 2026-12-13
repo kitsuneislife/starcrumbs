@@ -1,6 +1,6 @@
 name = "More Density Functions"
 filename = "moredensityfunctions-forge-1.20.1-2.3.0.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/HAVlno45/versions/EtscyeyY/moredensityfunctions-forge-1.20.1-2.3.0.jar"

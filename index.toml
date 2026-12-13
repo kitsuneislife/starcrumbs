@@ -2501,7 +2501,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-density-functions.pw.toml"
-hash = "7042043e8ca1a453d31f5b8cff181ab61ee4ea680c6ebfde9b155dc8166012b1"
+hash = "540687652d424ed96c5ed3bd623907f177409b633c324913784931cdfe46bcfa"
 metafile = true
 
 [[files]]
