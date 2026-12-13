@@ -36,6 +36,16 @@ ServerEvents.recipes(event => {
     .forEach(id => event.remove({ id: `aquaculture:${id}` }))
   event.remove({ output: /^aquaculture:neptunium_/ })
   event.remove({ id: 'aquaculture:neptunes_bounty' })
+  // P11-L17 (D-165): sugar beet. Act 1 sugar came only from witches and
+  // lockboxes (sugar cane is an Act 3 gift), yet the Harvest Supper needs
+  // four. Autumn beetroot cut on the board with a knife or the Tinkers dagger
+  // gives sugar; the Act 2 slicer runs the same recipe.
+  event.custom({
+    type: 'farmersdelight:cutting',
+    ingredients: [{ item: 'minecraft:beetroot' }],
+    tool: { tag: 'forge:tools/knives' },
+    result: [{ item: 'minecraft:sugar' }]
+  }).id('modpack:seasons/sugar_from_beetroot')
   // Slice & Dice ships its own copy of create:crafting/appliances/slime_ball
   // (dough + lime dye, slime is act 3); act2_smeltery.js already removes
   // that id, which covers both.

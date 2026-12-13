@@ -148,6 +148,8 @@
     check('experienced modifier recipe is loaded', () => has('tconstruct:tools/modifiers/upgrade/experienced'))
     // P11-L17 (D-164): the Act 1 gate quest waits on this Tinkers advancement.
     check('smeltery gate advancement exists', () => server.getAdvancements().getAdvancement(new ResourceLocation('tconstruct:smeltery/structure')) != null)
+    // P11-L17 (D-165): beetroot cuts into sugar on the board, with a knife.
+    check('beetroot cuts into sugar', () => has('modpack:seasons/sugar_from_beetroot') && uses('modpack:seasons/sugar_from_beetroot', 'minecraft:beetroot'))
     return results
   }
 

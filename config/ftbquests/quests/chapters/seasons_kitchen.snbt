@@ -118,11 +118,25 @@
 			icon: "farmersdelight:apple_pie"
 			title: "{modpack.quest.seasons_kitchen.festival_autumn.title}"
 			subtitle: "{modpack.quest.seasons_kitchen.festival_autumn.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.festival_autumn.desc0}"]
+			description: ["{modpack.quest.seasons_kitchen.festival_autumn.desc0}", "{modpack.quest.seasons_kitchen.festival_autumn.desc1}"]
 			dependencies: ["7C6B77A7F2AD327E"]
 			can_repeat: true
 			tasks: [{ id: "1317E421E50FF020", type: "gamestage", stage: "festival_autumn" }, { id: "6FABC84256C7D046", type: "item", item: "farmersdelight:apple_pie", count: 1L, consume_items: true }, { id: "57DCFBE738D37F91", type: "item", item: "minecraft:pumpkin_pie", count: 2L, consume_items: true }]
 			rewards: [{ id: "0DA8E2E036BD5D32", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "00F5137CF6C822F9", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "5024C2BE58F69892", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "5A8C035306A69848"
+			x: 8.0d
+			y: -4.0d
+			shape: "circle"
+			icon: "minecraft:sugar"
+			title: "{modpack.quest.seasons_kitchen.sugar_beet.title}"
+			subtitle: "{modpack.quest.seasons_kitchen.sugar_beet.subtitle}"
+			description: ["{modpack.quest.seasons_kitchen.sugar_beet.desc0}", "{modpack.quest.seasons_kitchen.sugar_beet.desc1}"]
+			dependencies: ["7C6B77A7F2AD327E", "38E8147E8977583D"]
+			optional: true
+			tasks: [{ id: "6F5DFD09B5EB2AFB", type: "item", item: "minecraft:sugar", count: 4L }]
+			rewards: [{ id: "07AE9C907FEEE0BB", type: "item", item: "minecraft:apple", count: 3 }]
 		}
 		{
 			id: "2C50FCFB9DC7CB38"
@@ -145,7 +159,7 @@
 			shape: "circle"
 			icon: "farmersdelight:cutting_board"
 			title: "{modpack.quest.seasons_kitchen.cutting_board.title}"
-			description: ["{modpack.quest.seasons_kitchen.cutting_board.desc0}", "{modpack.quest.seasons_kitchen.cutting_board.desc1}"]
+			description: ["{modpack.quest.seasons_kitchen.cutting_board.desc0}", "{modpack.quest.seasons_kitchen.cutting_board.desc1}", "{modpack.quest.seasons_kitchen.cutting_board.desc2}"]
 			dependencies: ["0F601D40CDA7051C"]
 			tasks: [{ id: "059B5950DC41887A", type: "item", item: "farmersdelight:cutting_board", count: 1L }]
 			rewards: [{ id: "0C366EE8496898F8", type: "item", item: "minecraft:egg", count: 4 }]
