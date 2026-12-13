@@ -78,7 +78,7 @@
     "en": "%s lost a reactor, but the island stands.",
     "pt": "%s perdeu um reator, mas a ilha segue de pé."
   },
-  "modpack.chaos.slain": { "en": "The Chaos Guardian fell to %s.", "pt": "O Guardião do Caos caiu diante de %s." },
+  "modpack.chaos.slain": { "en": "The Chaos Guardian fell to %s!", "pt": "O Guardião do Caos caiu diante de %s!" },
   // Chronicle lines (act6_end.js MILESTONES).
   "modpack.chronicle.awakened": { "en": "Day %1$s · %2$s awakened draconium.", "pt": "Dia %1$s · %2$s despertou o draconium." },
   "modpack.chronicle.chaos": { "en": "Day %1$s · %2$s broke the Chaos Guardian.", "pt": "Dia %1$s · %2$s quebrou o Guardião do Caos." },

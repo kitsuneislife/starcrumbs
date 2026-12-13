@@ -435,11 +435,7 @@
       core().giveStage(p, 'chaos_slayer')
       core().recordFor(p, 'chaos')
     })
-    broadcast(event.server, {
-      translate: 'modpack.chaos.slain',
-      with: [near.length > 0 ? near.map(p => p.getName().getString()).join(', ') : '?'],
-      color: 'dark_purple'
-    })
+    broadcast(event.server, 'modpack.chaos.slain', [near.length > 0 ? near.map(p => p.getName().getString()).join(', ') : '?'])
   })
 
   function toolMaterials(stack) {
