@@ -219,7 +219,6 @@
   ],
   // Her lines outside the stickers: greeting, milestones (sticker counts).
   "lines": {
-    "hello": { "en": "Hi! I fell from the sky. I'll remember everything for us.", "pt": "Oi! Eu caí do céu. Vou lembrar de tudo por nós." },
     "album": { "en": "I keep our album in the quest book. Peek sometime!", "pt": "Eu guardo nosso álbum no livro de quests. Espia lá!" },
     "milestone": { "en": "%s stickers! Our album is getting heavy.", "pt": "%s figurinhas! Nosso álbum tá ficando pesado." },
     "complete": { "en": "Every sticker. I'll keep this forever.", "pt": "Todas as figurinhas. Vou guardar pra sempre." }

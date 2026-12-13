@@ -13,7 +13,7 @@
 //
 // API for other scripts: global.littleStar.album.award(player, key) (returns
 // true when the sticker is new) and .count(player) (-1 without an island).
-// Admin: /littlestar award|list|reset|say|hello.
+// Admin: /littlestar award|list|reset|say (the tour reset is in onboarding.js).
 ;(() => {
   const Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
   const DATA = global.littleStarAlbumData
@@ -181,10 +181,6 @@
           global.littleStar.say(ctx.source.getPlayerOrException(), Arguments.STRING.getResult(ctx, 'key'))
           return 1
         })))
-      .then(Commands.literal('hello').requires(op).executes(ctx => {
-        ctx.source.getPlayerOrException().persistentData.putBoolean('littleStarHello', false)
-        return 1
-      }))
       // Test only: empties the island's album, takes the stages back and
       // resets the album chapter's quest progress.
       .then(Commands.literal('reset').requires(op).executes(ctx => {
