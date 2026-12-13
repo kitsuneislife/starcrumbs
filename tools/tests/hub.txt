@@ -1,0 +1,5 @@
+# The spawn hub template (config/skyblockbuilder/templates/hub.snbt) is placed at
+# 0 64 0; the spawn point stands on its polished andesite at 4 66 5.
+forceload add 0 0 8 8
+execute if block 4 66 5 minecraft:polished_andesite run say TEST PASS hub floor is under the spawn
+execute unless block 4 66 5 minecraft:polished_andesite run say TEST FAIL hub floor is missing under the spawn
