@@ -64,6 +64,8 @@ execute if score #ores a4 matches 1.. run say TEST PASS soulstone generates in t
 execute unless score #ores a4 matches 1.. run say TEST FAIL no soulstone in 2 nether chunks
 execute in minecraft:the_nether run fill 64 128 64 79 255 79 minecraft:air
 execute in minecraft:the_nether run fill 96 128 96 111 255 111 minecraft:air
+execute in minecraft:the_nether run fill 128 128 128 143 255 143 minecraft:air
+execute in minecraft:the_nether run fill 160 128 160 175 255 175 minecraft:air
 execute in minecraft:the_nether run forceload remove 64 64 111 111
 execute in minecraft:the_nether run forceload remove 128 128 175 175
 
