@@ -1,4 +1,4 @@
-> **Summary.** Act 5 "Blaze" as built (2026-12-12, lote L3 of phase P6): blazing blood fires the forge to 1500 °C, a Create loop makes more blood from lava, the Tier 4 alloys pour, two custom gateways supply magma and ancient debris, Botania reaches terrasteel and Alfheim, and the team forges a twelve-frame End portal that stays sealed until the act gate. Also the Market chapter. Checked by the smoke test, console tests and the audit; not yet playtested [unverified in game].
+> **Summary.** Act 5 "Blaze" as built (2026-12-12, lote L3 of phase P6): blazing blood fires the forge to 1500 °C, a Create loop makes more blood from lava, the Tier 4 alloys pour, two custom gateways supply magma and ancient debris, Botania reaches terrasteel and Alfheim, and the team forges a twelve-frame End portal that stays sealed until the act gate. Also the Market chapter. Expanded in P9 (L9) and P10 (L15), reviewed in P11 (L21: Botania gear out, cross-mod Draconic parts, Comet Night, one purpose script, Market sinks). Checked by the smoke test, console tests and the audit; not yet playtested [unverified in game].
 
 # Act 5 "Blaze" (as built)
 
@@ -153,7 +153,7 @@ This is the act's event. Every minute of night, each island checks once: it need
 - **Commands.** `/act5 comet <player>` calls one now (permission 2). `/act5 draconic_selftest` checks the removals, the melting, casting and material recipes, the fluid, the material registry, both fusion recipes, the injector capacitor, the injector's FE capability, a spawned comet's size and health, and the cooldown rule.
 
 ### Purpose tooltips
-`kubejs/client_scripts/act5_draconic.js` adds the purpose lines of D-106: a gold "Act 5: ..." line to the ore, the dust and the End portal frame, a dark aqua "Used for: ..." line to the metal, the core parts and the accumulator, and a gray hint to the crafting core, injector, energy core and pylon. Act 6 items (wyvern core and injector) carry act 6's own lines. Strings are in `tools/strings.d/l15.jsonc`.
+Superseded in P11-L21: the Draconic lines moved into the act's single purpose script, `kubejs/client_scripts/act5_purpose.js` (see [Review (P11, L21)](#review-p11-l21)). Act 6 items (wyvern core and injector) carry act 6's own lines.
 
 ### Quests
 - **`act5_blaze.jsonc`, rows y 17.5 and 20:**
@@ -190,3 +190,37 @@ Each chain below is enforced by a recipe and the audit, and taught by a quest.
 - On 1.21.1, an energy core stored in AE2 spatial storage crashes the server ([#1931](https://github.com/Draconic-Inc/Draconic-Evolution/issues/1931)). AE2 arrives in Act VI. Not reproduced on 1.20.1 [unverified].
 - The Tinkers material sprites are generated from the render info at runtime, and the material has no book page [unverified in a client].
 - The rare Nether veins are the only dust source before Act V, so a team that never digs at y 4 to 16 reaches draconium through comets and the Forge instead. That is by design, but it is slower [needs playtest].
+
+## Review (P11, L21)
+A playthrough review of the act against the P11 charter ([expansion-p11.md](expansion-p11.md)). Findings table, depth check and sources: [research note](research/notes/2026-12-13-p11-l21-act5-review.md). Decisions D-204 to D-212.
+
+### Changes
+- **Botania gear out (D-204, review pending).** Terrasteel and elementium armor and tools, the terra blade, pick and axe, the star and thunder swords: recipes removed (`act5_blaze.js`, list in `startup_scripts/act5_botania_gear.js`) and hidden in JEI. The metals stay; the Tinkers modifiers (Terra, Terrestrial per armor piece, Elemental, Great Fairy) carry their effects and the quests now teach each one.
+- **Cross-mod Draconic parts.** The draconium core takes a Botania mana diamond (D-205); the energy pylon takes a Crafts & Additions large connector (D-206).
+- **Gateways (D-207).** Magma Tide and The Ancient Forge fail without fire; the Forge adds Weakness I for a minute.
+- **Comets.** A slain core's children are plain, despawning magma cubes (D-212). Comet Night (D-208): moon phase 7, half the cooldown and a 1 in 2 roll, one chat line per player.
+- **Purpose layer (D-211).** `kubejs/client_scripts/act5_purpose.js` replaces `act5_draconic.js` on the client; strings in `tools/strings.d/l21.jsonc`.
+- **Market (D-210).** Magma Tide pearl and burning ashes offers; precision and liquid-experience contracts ([hub-market.md](hub-market.md)).
+
+### Quests
+- Fixed: hepatizon and manyullyn both open from White Hot (manyullyn needs debris, which the hepatizon-gated Ancient Forge supplies); manyullyn names its debris sources and Ambush; the broad blade names Momentum (it claimed manyullyn armor's Warded) and now gives the tough handle cast the cleaver needs (the cleaver gave it after the fact, and now gives the broad axe head cast); knightslime states its use and says "Fim"; queen's slime states its numbers; the terra plate asks for three manyullyn ingots; Terra on Steel teaches the full Terrestrial set; elementium teaches both modifiers; the Ancient Forge text matches its new failure; the blood burner states the real net gain (100 mb per cycle with a rod cast from blood).
+- Reworked: "Precision by the Dozen" (D-209) asks for 16 and depends on Act 3's precision quest; the Act 5 mechanical arm quest is gone.
+- New, all optional: Bones That Burn (blazing bones, the Conducting material), Power Into Motion (the electric motor), Power Without Wires (crystal binder and wireless crystal, rewards two relay crystals).
+- Count: 46 quests, 16 optional.
+
+### Chain links added
+- Botania mana diamond → draconium core → crafting core, injectors, pylon, crystals.
+- Crafts & Additions large connector → Draconic energy pylon.
+- Create sequenced precision line → Market precision contract → emeralds → Magma Tide pearl, burning ashes.
+- Create: Enchantment Industry experience drain → Market experience contract → emeralds.
+- Tinkers blazing blood → blazing bone (necrotic bone from Act 5 wither skeletons) → Conducting tools, bow limbs, Drill Attack.
+
+### Tests and audit
+- `tools/tests/act5.txt`: a comet core over a barrier floor is killed from the console; its children exist, none is persistent, none is named. `act5 review_selftest` (`act5_blaze.js`): no recipe makes the removed gear (output scan by recipe id), terrasteel still forms, the Tinkers Botania modifiers stay, the draconium core holds a mana diamond and no diamond, the pylon holds a large connector. `act5 draconic_selftest` gained the Comet Night phase check.
+- `tools/audit/progression.d/l21.jsonc`: expected at Act V: blazing bone, crystal binder, wireless and relay crystals (the mana diamond and large connector are earlier inputs, and the motor is already in `l9.jsonc`).
+
+### Open risks (L21)
+- D-204 removes gear players may expect from Botania; kitsuneislife reviews it. Manasteel gear (Act 3) is untouched and listed for the cross-act lote.
+- Comet Night's announcement and the doubled comet rate have not been seen in a client [unverified in game].
+- The comet-children fix uses `mergeNbt` on a dying entity to clear persistence; the console test checks the result, not every edge (a comet killed while its chunk unloads) [inferred].
+- Market contract sizes are sized on paper [unverified in game].

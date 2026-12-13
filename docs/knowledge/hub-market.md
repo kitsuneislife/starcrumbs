@@ -1,4 +1,4 @@
-> **Summary.** The hub Market (`tools/quests/market.jsonc`, order 22) as of P10 lote L15: emerald shop offers by act, and the Island Contracts, repeatable bulk orders that pay emeralds and time savers once per team per real hour. Prices, income bounds and reasons are here; decisions D-033 (shop) and D-087 (contracts). Balanced on paper, not playtested [unverified in game].
+> **Summary.** The hub Market (`tools/quests/market.jsonc`, order 22) as of P11 lote L21: emerald shop offers by act, and the Island Contracts, repeatable bulk orders that pay emeralds and time savers once per team per real hour. Prices, income bounds and reasons are here; decisions D-033 (shop), D-087 (contracts) and D-210 (the Act 5 additions). Balanced on paper, not playtested [unverified in game].
 
 # Hub Market
 
@@ -17,6 +17,8 @@ Each offer is a repeatable quest that consumes emeralds. Rows by act; an offer o
 | Netherite upgrade template | 48 | `act5_blaze/ancient_forge` | y 5 |
 | Rib armor trim, Pigstep | 16, 20 | `act5_blaze/white_hot` | y 5 |
 | 4 blaze cakes | 12 | `act5_blaze/blood_calls_blood` | x 7, y 5 |
+| Magma Tide gate pearl (P11-L21) | 20 | `act5_blaze/magma_tide` | x 8, y 5 |
+| Burning ashes (P11-L21) | 24 | `act5_blaze/ignis` | x 9, y 5 |
 | Shulker shell | 24 | `act6_end/shulker` | y 6.5 |
 
 L9 added the ghast tears (sockets and embers when ghasts cry over the lava sea), blaze cakes (the bridge until a straw burner drinks blood) and one shulker shell (a stuck team still needs one for the press or a box). The three key offers point to the [Dungeons hub](hub-dungeons.md) delves, which trade dungeon spoils for the same keys; burning-key chests now pay act V loot (D-093).
@@ -38,12 +40,16 @@ Repeatable quests with `cooldown: 3600` (FTB Quests `repeat_cooldown`, seconds, 
 | Blazing blood | 32,000 mb (fluid task) | 24 emeralds, 4 blaze cakes | `act5_blaze/blood_calls_blood` | act 5 |
 | Power | 10,000,000 FE (energy task) | 20 emeralds, 4 copper spools | `act5_blaze/alternator` | act 5 |
 | Power bank (P10-L15) | 100,000,000 FE (energy task) | 28 emeralds, 4 capacitors | `act5_blaze/energy_core` | act 5, x 5 |
+| Precision (P11-L21) | 64 precision mechanisms | 28 emeralds, 8 brass casings | `act5_blaze/precision` | act 5, x 6 |
+| Experience (P11-L21) | 10,000 mb liquid experience (fluid task) | 16 emeralds, 16 lapis | `act5_blaze/liquid_xp` | act 5, x 7 |
 | Fluix | 256 fluix crystals | 32 emeralds, 8 charged certus | `act6_end/fluix` | act 6, y 14 |
 
 Food uses vanilla food only: farmer's food belongs to lote L5 and is not on main.
 
+P11-L21 (D-210) gave Act 5 a buyer for its two automated lines: the sequenced precision line (the Act 5 quest asks for 16, the contract for 64, about an hour of one line on its own power) and the Create: Enchantment Industry experience drain (10 buckets, about an hour of a mob farm or a few gateway runs) [inferred; untested in game]. The pearl offer bootstraps a team with no magma cream yet; the ashes offer lets a team rematch Ignis without farming ignited revenants.
+
 ### Bounds
-- **Income cap.** With every contract open and filled each hour a team earns at most 258 emeralds per hour (230 before P10-L15 added the power bank contract), about five netherite templates' worth; a team in act 2 can reach 42. Emeralds buy only the shop above, so the cap bounds the whole economy [inferred from the tables].
+- **Income cap.** With every contract open and filled each hour a team earns at most 302 emeralds per hour (258 before P11-L21 added the precision and experience contracts, 230 before P10-L15 added the power bank), about six netherite templates' worth; a team in act 2 can reach 42. Emeralds buy only the shop above, so the cap bounds the whole economy [inferred from the tables].
 - **No metal printing.** Contracts consume goods; no reward is a metal the team could not already make, except the netherite template, which the Ancient Forge also gives and smithing copies.
 - **Effort.** Each order is sized at about one hour of an act-appropriate machine: a mixer on a cobblestone generator, a press at the end of a brass line, one alternator at full speed (480 FE/t at max RPM gives 10 M FE in about 17 minutes); the power bank contract asks for four alternators (100 M FE in about 43 minutes) or a Draconic energy core charged in advance [inferred from mod defaults; untested in game].
 - **Teams.** Repeatables are per team; members share progress and the cooldown.
