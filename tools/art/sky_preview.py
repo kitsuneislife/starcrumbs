@@ -156,13 +156,21 @@ def tinted(tex, color):
     return Image.merge("RGBA", (*[bands[i].point(lambda v, m=k[i]: v * m // 255) for i in range(3)], bands[3]))
 
 
-def hud(img, icon, sky, night, season, sday, weekday, clock, cash, event):
+def hud(img, icon, sky, night, season, sday, weekday, clock, cash, event, festival=False):
     """sky_hud.js layout: sky window 40x40 at (4,4), text at x 48, coin top right."""
     X, Y, TX = 4, 4, 48
     gui_blit(img, tinted(load(A / "modpack/textures/gui/sky/window_sky.png"), sky), X, Y, 40, 40)
     gui_blit(img, load(A / f"modpack/textures/gui/sky/{icon}.png"), X + 8, Y + 8, 24, 24)
     gui_blit(img, load(A / f"modpack/textures/gui/sky/window_{'night' if night else 'day'}.png"), X, Y, 40, 40)
     shadow_text(img, LANG[f"modpack.hud.season.{season}"] % sday, TX, Y + 6, SEASON_INK[season])
+    if festival:
+        # The pennant glyph (ascent 8, one pixel above the text), after a space,
+        # with the text shadow (the glyph at a quarter brightness, one pixel down right).
+        glyph = load(A / "modpack/textures/font/bunting.png")
+        gx = TX + text_width(LANG[f"modpack.hud.season.{season}"] % sday) + text_width(" ")
+        shade = Image.merge("RGBA", (*[b.point(lambda v: v // 4) for b in glyph.split()[:3]], glyph.split()[3]))
+        gui_blit(img, shade, gx + 1, Y + 6, glyph.width, glyph.height)
+        gui_blit(img, glyph, gx, Y + 5, glyph.width, glyph.height)
     shadow_text(img, LANG[f"modpack.hud.weekday.{weekday}"] % clock, TX, Y + 17, "#f4ead8")
     if event:
         shadow_text(img, event[0], TX, Y + 28, event[1])
@@ -180,11 +188,11 @@ def event_line(phase, night, locked=False, clouded=False):
 
 
 def render(name, phase, night=True, icon=None, locked=False, clouded=False, season=2, sday=9, weekday=4,
-           clock="21:30", cash=42, sky_color=None):
+           clock="21:30", cash=42, sky_color=None, festival=False, event=None):
     img = sky(phase, night, seed=phase + 3)
     sky_color = sky_color or ("#2a3566" if night else "#7ab8f0")
     hud(img, icon or (f"moon_{phase}" if night else "sun"), sky_color, night, season, sday, weekday, clock, cash,
-        event_line(phase, night, locked, clouded))
+        event or event_line(phase, night, locked, clouded), festival)
     OUT.mkdir(exist_ok=True)
     img.convert("RGB").save(OUT / name)
     # Both top corners side by side at 2x, to judge the pixels.
@@ -204,3 +212,5 @@ if __name__ == "__main__":
     render("preview_sunset.png", 0, night=False, season=1, sday=18, clock="17:40", cash=307, sky_color="#d88aa8")
     render("preview_rain.png", 1, night=False, icon="rain", season=0, sday=5, weekday=2, clock="09:40", cash=12, sky_color="#8a9ab0")
     render("preview_clouded.png", 1, icon="moon_1", clouded=True, season=0, sday=5, weekday=2, clock="22:10", cash=12, sky_color="#232a40")
+    render("preview_festival.png", 3, night=False, season=1, sday=6, weekday=3, clock="11:10", cash=58, festival=True,
+           event=(LANG["modpack.sky.status.soon"] % (LANG["modpack.sky.moon.0"], 5), "#8fe04a"))

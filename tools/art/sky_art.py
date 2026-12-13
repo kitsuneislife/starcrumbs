@@ -601,13 +601,40 @@ def coin_icon():
 
 
 
+# Festival pennant, a glyph of the HUD font (kubejs/assets/modpack/font/hud.json):
+# one red swallowtail flag hanging from a string, as tall as a text line,
+# lit on its left edge and shaded on its right.
+BUNTING_MAP = (
+    "sssssssss",
+    ".hrrrrrR.",
+    ".hrrrrrR.",
+    ".hrrrrrR.",
+    ".hrrrrrR.",
+    ".hrrrrrR.",
+    ".hrr.rrR.",
+    ".hr...rR.",
+    ".h.....R.",
+)
+BUNTING_TONES = {"s": "a87040", "r": "e8403a", "h": "ff7a66", "R": "b02a2a"}
+
+
+def bunting_glyph():
+    img = Image.new("RGBA", (9, 9), (0, 0, 0, 0))
+    for y, row in enumerate(BUNTING_MAP):
+        for x, ch in enumerate(row):
+            if ch in BUNTING_TONES:
+                img.putpixel((x, y), hexc(BUNTING_TONES[ch]))
+    return img
+
+
 def build_icons():
     out = [save(moon_icon(p), f"modpack/textures/gui/sky/moon_{p}.png") for p in range(8)]
     out += [save(sun_icon(), "modpack/textures/gui/sky/sun.png"),
             save(rain_icon(), "modpack/textures/gui/sky/rain.png"),
             save(storm_icon(), "modpack/textures/gui/sky/storm.png"),
             save(snow_icon(), "modpack/textures/gui/sky/snow.png"),
-            save(coin_icon(), "modpack/textures/gui/coin.png")]
+            save(coin_icon(), "modpack/textures/gui/coin.png"),
+            save(bunting_glyph(), "modpack/textures/font/bunting.png")]
     return out
 
 
@@ -696,13 +723,13 @@ def window_sheet(path):
         sheet.alpha_composite(tex(rel), (i * 14 + 1, 23))
     sheet.resize((sheet.width * 8, sheet.height * 8), Image.NEAREST).save(path)
     # Close-up of the hand-drawn icons on the backgrounds they meet in play.
-    names = ["sun", "snow", "rain", "storm", "coin"]
+    names = ["sun", "snow", "rain", "storm", "coin", "bunting"]
     grounds = ["#7ab8f0", "#d88aa8", "#8a9ab0", "#3c4250"]
     zoom = Image.new("RGBA", (14 * len(names), 14 * len(grounds)), (0, 0, 0, 255))
     for j, g in enumerate(grounds):
         for i, n in enumerate(names):
             zoom.paste(Image.new("RGBA", (14, 14), hexc(g[1:])), (i * 14, j * 14))
-            rel = "modpack/textures/gui/coin.png" if n == "coin" else f"modpack/textures/gui/sky/{n}.png"
+            rel = {"coin": "modpack/textures/gui/coin.png", "bunting": "modpack/textures/font/bunting.png"}.get(n, f"modpack/textures/gui/sky/{n}.png")
             zoom.alpha_composite(tex(rel), (i * 14 + 1, j * 14 + 1))
     zoom.resize((zoom.width * 16, zoom.height * 16), Image.NEAREST).save(path.with_name("icons_zoom.png"))
 
