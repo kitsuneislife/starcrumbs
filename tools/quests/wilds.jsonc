@@ -2,7 +2,8 @@
 // the wild islands beyond 1000 blocks from 0,0. Nothing here gates an act;
 // rewards are sideways (decor, plants, cosmetics, xp), never a skip (D-280).
 // Stages come from kubejs/server_scripts/wilds_guides.js (wilds_far,
-// wilds_arrived, wilds_cartographer) and wilds_loot.js (wilds_chest).
+// wilds_arrived, wilds_cartographer), wilds_loot.js (wilds_chest) and
+// waystones.js (wilds_waystone).
 {
   "key": "wilds",
   "order": 26,
@@ -199,10 +200,10 @@
       "deps": ["far"],
       "title": { "en": "A Stone That Remembers", "pt": "Uma Pedra Que Lembra" },
       "description": {
-        "en": [ "Some wild islands keep an old waystone. Use one to attune it, and the trip back out is one step. Check this once you have." ],
-        "pt": [ "Algumas ilhas selvagens guardam uma pedra-guia antiga. Use uma para sintonizar, e a volta até lá vira um passo. Marque quando fizer." ]
+        "en": [ "Some wild islands keep an old waystone. Use one to attune it, and the trip back out is one step. Every waystone also knows the way home: pick &bThe Commons&r to land at the hub." ],
+        "pt": [ "Algumas ilhas selvagens guardam uma pedra-guia antiga. Use uma para sintonizar, e a volta até lá vira um passo. Toda pedra-guia também sabe o caminho de casa: escolha &bThe Commons&r para chegar ao hub." ]
       },
-      "tasks": [ { "type": "checkmark" } ],
+      "tasks": [ { "type": "gamestage", "stage": "wilds_waystone" } ],
       "rewards": [ { "type": "xp", "value": 50 } ]
     }
   ]

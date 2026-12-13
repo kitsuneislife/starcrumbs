@@ -9,10 +9,9 @@
     "en": "This island is yours. To share a friend's instead: they run /skyblock invite <you>, then you run /skyblock leave and /skyblock accept <island>. Leaving drops what you carry here.",
     "pt": "Esta ilha é sua. Para dividir a de um amigo: ele usa /skyblock invite <você>, depois você usa /skyblock leave e /skyblock accept <ilha>. Ao sair, o que você carrega cai aqui."
   },
-  // Co-op stages (D-260, tools/quests/coop.l25.jsonc).
+  // Co-op stages (D-260, tools/quests/coop.l25.jsonc). The bridge and the
+  // lights speak through their album stickers (tools/album/album.jsonc).
   "modpack.commons.coop_neighbours": { "en": "Knock knock! Hello, neighbours!", "pt": "Toc toc! Oi, vizinhos!" },
-  "modpack.commons.coop_bridge": { "en": "A road across the sky! Wheee!", "pt": "Uma estrada no céu! Uhuu!" },
-  "modpack.commons.coop_lights": { "en": "Now they can see us from home!", "pt": "Agora eles nos veem lá de casa!" },
   // Nether link fix (D-258): action bar after a trip was moved to a portal of one's own.
   "modpack.commons.portal_relinked": {
     "en": "Your portal led to a neighbour's; a Nether portal of your own opened here.",

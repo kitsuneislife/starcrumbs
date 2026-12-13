@@ -18,5 +18,6 @@
     "absolute": 0
   },
   "use_bounding_box_hack": true,
-  "spawn_overrides": {}
+  "spawn_overrides": {},
+  "min_y_allowed": 40
 }

@@ -40,6 +40,13 @@
   // nothing; their loot table drops poppies (kubejs/data/minecraft/loot_tables).
   ServerEvents.recipes(event => {
     event.remove({ id: 'tconstruct:smeltery/entity_melting/iron_golem' })
+    // D-301 (L29): lanterns and chains light every wild village; one airship
+    // village holds about 345 lanterns and 75 chains, 400 iron ingots once
+    // melted, which would replace Act II's "turn monsters into metal". They
+    // stay as decor and no longer melt (melting a crafted one only gave back
+    // its own nuggets, so a player loses nothing).
+    event.remove({ id: 'tconstruct:smeltery/melting/metal/iron/lantern' })
+    event.remove({ id: 'tconstruct:smeltery/melting/metal/iron/chain' })
   })
 
   // D-271: Iron's Spells priests stand in Integrated Villages houses. They drop

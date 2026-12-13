@@ -40,8 +40,8 @@
   "placement": {
     "type": "integrated_api:advanced_random_spread",
     "salt": 1982700828,
-    "spacing": 28,
-    "separation": 20,
+    "spacing": 22,
+    "separation": 14,
     "super_exclusion_zone": {
       "chunk_count": 6,
       "other_set": "#integrated_villages:village_avoid"

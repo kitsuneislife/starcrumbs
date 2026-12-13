@@ -8,7 +8,8 @@
     "allow_list": true,
     "elements": [
       "gravestone:gravestone",
-      "tombstone:grave_simple"
+      "tombstone:grave_simple",
+      "waystones:waystone"
     ]
   },
   
