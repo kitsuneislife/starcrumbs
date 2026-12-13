@@ -70,7 +70,7 @@ function almanacAnnounce(server, key, color) {
   server.runCommandSilent(`title @a times 10 70 20`)
   server.runCommandSilent(`title @a title {"translate":"${key}.title","color":"${color}"}`)
   server.runCommandSilent(`title @a subtitle {"translate":"${key}.subtitle","color":"gray"}`)
-  server.getPlayerList().getPlayers().forEach(p => p.tell(Text.translate(`${key}.chat`).color(color)))
+  server.getPlayerList().getPlayers().forEach(p => global.littleStar.say(p, `${key}.chat`))
 }
 
 function almanacTick(server) {

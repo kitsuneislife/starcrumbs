@@ -4,31 +4,31 @@
   "modpack.almanac.spring.title": { "en": "Spring", "pt": "Primavera" },
   "modpack.almanac.spring.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
   "modpack.almanac.spring.chat": {
-    "en": "Spring has come. Carrots, potatoes and onions wake up; the Spring Picnic is open in the Seasons & Kitchen chapter.",
-    "pt": "A primavera chegou. Cenouras, batatas e cebolas acordam; o Piquenique da Primavera está aberto no capítulo Estações e Cozinha."
+    "en": "Spring is here! Carrots wake up. Picnic time!",
+    "pt": "Chegou a primavera! As cenouras acordam. Hora do piquenique!"
   },
   "modpack.almanac.summer.title": { "en": "Summer", "pt": "Verão" },
   "modpack.almanac.summer.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
   "modpack.almanac.summer.chat": {
-    "en": "Summer has come. Wheat, tomatoes and rice grow fast, and storms roll in; the Summer Barbecue is open.",
-    "pt": "O verão chegou. Trigo, tomate e arroz crescem rápido, e as tempestades chegam; o Churrasco de Verão está aberto."
+    "en": "Summer! Storms and fast crops. Barbecue time!",
+    "pt": "Verão! Tempestades e plantas crescendo. Hora do churrasco!"
   },
   "modpack.almanac.autumn.title": { "en": "Autumn", "pt": "Outono" },
   "modpack.almanac.autumn.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
   "modpack.almanac.autumn.chat": {
-    "en": "Autumn has come. Pumpkins, cabbages and beetroots ripen; the Harvest Supper is open. Start filling the larder.",
-    "pt": "O outono chegou. Abóboras, repolhos e beterrabas amadurecem; a Ceia da Colheita está aberta. Comece a encher a despensa."
+    "en": "Autumn! Pumpkins ripen. Time to fill the larder!",
+    "pt": "Outono! As abóboras amadurecem. Hora de encher a despensa!"
   },
   "modpack.almanac.winter.title": { "en": "Winter", "pt": "Inverno" },
   "modpack.almanac.winter.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
   "modpack.almanac.winter.chat": {
-    "en": "Winter has come. Fields sleep outside a greenhouse (glass above the crops); the Winter Feast is open.",
-    "pt": "O inverno chegou. As plantações dormem fora de uma estufa (vidro acima das plantas); o Banquete de Inverno está aberto."
+    "en": "Winter! Crops sleep without glass above. Feast time!",
+    "pt": "Inverno! Sem vidro por cima, as plantas dormem. Banquete!"
   },
   "modpack.almanac.frost.title": { "en": "Before the frost", "pt": "Antes da geada" },
   "modpack.almanac.frost.subtitle": { "en": "Late autumn: winter is eight days away", "pt": "Fim do outono: o inverno chega em oito dias" },
   "modpack.almanac.frost.chat": {
-    "en": "Late autumn. Winter comes in eight days: store crates of food, cover a field with glass, or plant cabbages, which grow in winter.",
-    "pt": "Fim do outono. O inverno chega em oito dias: guarde caixotes de comida, cubra uma plantação com vidro ou plante repolhos, que crescem no inverno."
+    "en": "Winter in eight days! Store food, cover your crops.",
+    "pt": "Inverno em oito dias! Guarde comida, cubra as plantas."
   }
 }
