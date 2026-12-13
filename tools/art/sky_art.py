@@ -484,31 +484,38 @@ def moon_icon(phase):
     return outline(img, hexc("141022"))
 
 
-SUN_MAP = (
-    ".....oo.....",
-    ".o........o.",
-    "....dddd....",
-    "...dWWYYd...",
-    "..dWWYYYYd..",
-    "o.dWYYYYYd.o",
-    "o.dYYYYYmd.o",
-    "..dYYYYmmd..",
-    "...dYmmmd...",
-    "....dddd....",
-    ".o........o.",
-    ".....oo.....",
-)
-
-
-def sun_icon():
-    """A round sun with rays set apart from the disc, no dark outline."""
+def paint(rows, tones):
+    """A 12x12 icon from a pixel map: one character per pixel, '.' is empty."""
     img = Image.new("RGBA", (12, 12), (0, 0, 0, 0))
-    tones = {"o": "ffb52e", "d": "f08a1c", "Y": "ffd84a", "m": "ffbe34", "W": "fff4b0"}
-    for y, row in enumerate(SUN_MAP):
+    for y, row in enumerate(rows):
         for x, ch in enumerate(row):
             if ch in tones:
                 img.putpixel((x, y), hexc(tones[ch]))
     return img
+
+
+# A round sun as in the classic pixel sun: an 8 px disc ringed in deep orange,
+# lit from the top left, and eight rays set one pixel apart from it.
+SUN_MAP = (
+    ".....rr.....",
+    ".rr......rr.",
+    ".r..oooo..r.",
+    "...oyyyyo...",
+    "..oyhhyyyR..",
+    "r.oyhlyyyR.r",
+    "r.oyyyyydR.r",
+    "..oyyyyddR..",
+    "...RyyddR...",
+    ".r..RRRR..r.",
+    ".rr......rr.",
+    ".....rr.....",
+)
+SUN_TONES = {"r": "ffc93c", "o": "f5a020", "R": "e0780e", "y": "ffd84a",
+             "d": "f5b52e", "h": "fff0a0", "l": "ffffff"}
+
+
+def sun_icon():
+    return paint(SUN_MAP, SUN_TONES)
 
 
 CLOUD_MAP = (
@@ -524,13 +531,7 @@ CLOUD_MAP = (
 
 def cloud12(hi, mid, lo):
     """A pixel cloud from a map: two bumps, light top, shaded flat base."""
-    img = Image.new("RGBA", (12, 12), (0, 0, 0, 0))
-    tones = {"h": hi, "m": mid, "s": lo}
-    for y, row in enumerate(CLOUD_MAP):
-        for x, ch in enumerate(row):
-            if ch in tones:
-                img.putpixel((x, y), hexc(tones[ch]))
-    return img
+    return paint(CLOUD_MAP, {"h": hi, "m": mid, "s": lo})
 
 
 def rain_icon():
@@ -541,31 +542,29 @@ def rain_icon():
     return outline(img, hexc("4a5268"))
 
 
-SNOW_MAP = (
-    "............",
-    "....w.w.....",
-    ".w...l...w..",
-    "..l..l..l...",
-    "...l.c.l....",
-    "....cWc.....",
-    "...l.c.l....",
-    "..l..l..l...",
-    ".w...l...w..",
-    "....w.w.....",
-    "............",
-    "............",
-)
+# A snowflake: one arm (2 px stem, a V at the tip) turned four times about the
+# icon centre, so it stays symmetric; a drop shadow to the bottom right keeps it
+# clear on the grey snow sky (a full outline filled the gaps between the arms).
+SNOW_ARM = ((5, 0, "w"), (6, 0, "w"), (3, 1, "w"), (8, 1, "w"), (4, 2, "l"), (7, 2, "l"),
+            *((x, y, "l") for y in range(1, 5) for x in (5, 6)))
 
 
 def snow_icon():
-    """A snowflake: eight arms with forked tips around a solid centre."""
     img = Image.new("RGBA", (12, 12), (0, 0, 0, 0))
-    tones = {"w": "ffffff", "l": "c8ecff", "c": "7cc4f4", "W": "ffffff"}
-    for y, row in enumerate(SNOW_MAP):
-        for x, ch in enumerate(row):
-            if ch in tones:
-                img.putpixel((x, y), hexc(tones[ch]))
-    return outline(img, hexc("2a4a7a"))
+    tones = {"w": hexc("ffffff"), "l": hexc("d4f0ff")}
+    for (x, y, t) in SNOW_ARM:
+        for _ in range(4):
+            img.putpixel((x, y), tones[t])
+            x, y = 11 - y, x
+    put_all(img, ((5, 5), (6, 5), (5, 6), (6, 6)), "ffffff")
+    shadow = Image.new("RGBA", (12, 12), (0, 0, 0, 0))
+    for y in range(11):
+        for x in range(11):
+            if img.getpixel((x, y))[3] and not img.getpixel((x + 1, y + 1))[3]:
+                shadow.putpixel((x + 1, y + 1), hexc("3a5f94"))
+    shadow.alpha_composite(img)
+    return shadow
+
 
 
 def storm_icon():
@@ -578,17 +577,29 @@ def storm_icon():
     return outline(img, hexc("2e3446"))
 
 
+# A classic gold coin: dark outline, a rim lit on the top left and shaded on the
+# bottom right around a flat face, and a raised slot in the middle.
+COIN_MAP = (
+    "....kkkk....",
+    "..kkhhllkk..",
+    ".kllmmmmlmk.",
+    ".klmmhlmmmk.",
+    "klmmmhlmmmmk",
+    "klmmmhlmmmsk",
+    "kmmmmhlmmmsk",
+    "kmmmmhlmmmsk",
+    ".kmmmssmmsk.",
+    ".kmsmmmmsSk.",
+    "..kkssSSkk..",
+    "....kkkk....",
+)
+COIN_TONES = {"k": "6b3a0c", "S": "b0600c", "s": "d98a1c", "m": "f2b632",
+              "l": "ffd75a", "h": "fff3b0", "d": "c47a16"}
+
+
 def coin_icon():
-    """A plain gold coin: a raised rim, a shine, a small embossed diamond."""
-    img = disc12(["c8901e", "e0a830", "f0c040", "fff0a0"])
-    for y in range(12):
-        for x in range(12):
-            if 3.6 < math.hypot(x + 0.5 - 6, y + 0.5 - 6) <= 4.3:
-                img.putpixel((x, y), hexc("c8901e"))
-    put_all(img, ((5, 4), (6, 4), (4, 5), (7, 5), (4, 6), (7, 6), (5, 7), (6, 7)), "b07818")
-    put_all(img, ((5, 5), (6, 5), (5, 6), (6, 6)), "ffe070")
-    put_all(img, ((2, 4), (3, 3), (4, 2)), "fff8d0")
-    return outline(img, hexc("6a4008"))
+    return paint(COIN_MAP, COIN_TONES)
+
 
 
 def build_icons():
@@ -671,11 +682,11 @@ def window_sheet(path):
     """Windows as the HUD composes them: tinted sky, icon, frame; then the icons alone."""
     tex = lambda rel: Image.open(ROOT / "kubejs/assets" / rel).convert("RGBA")
     sky = tex("modpack/textures/gui/sky/window_sky.png")
-    cases = [(False, "sun", "#7ab8f0", 0), (False, "sun", "#d88aa8", 2), (False, "rain", "#8a9ab0", 0),
-             (False, "snow", "#8a9ab0", 0), (True, "moon_0", "#2a3566", 0), (True, "moon_2", "#2a3566", -1),
-             (True, "moon_4", "#2a3566", 1), (True, "moon_7", "#2a3566", 0)]
+    cases = [(False, "sun", "#7ab8f0"), (False, "sun", "#d88aa8"), (False, "rain", "#8a9ab0"),
+             (False, "snow", "#8a9ab0"), (True, "moon_0", "#2a3566"), (True, "moon_2", "#2a3566"),
+             (True, "moon_4", "#2a3566"), (True, "moon_7", "#2a3566")]
     sheet = Image.new("RGBA", (max(22 * len(cases), 14 * 13 + 2), 36), (60, 66, 80, 255))
-    for i, (night, icon, color, dx) in enumerate(cases):
+    for i, (night, icon, color) in enumerate(cases):
         w = Image.new("RGBA", (20, 20))
         w.alpha_composite(tint(sky, color))
         w.alpha_composite(tex(f"modpack/textures/gui/sky/{icon}.png"), (4, 4))
@@ -685,6 +696,16 @@ def window_sheet(path):
     for i, rel in enumerate(icons):
         sheet.alpha_composite(tex(rel), (i * 14 + 1, 23))
     sheet.resize((sheet.width * 8, sheet.height * 8), Image.NEAREST).save(path)
+    # Close-up of the hand-drawn icons on the backgrounds they meet in play.
+    names = ["sun", "snow", "rain", "storm", "coin"]
+    grounds = ["#7ab8f0", "#d88aa8", "#8a9ab0", "#3c4250"]
+    zoom = Image.new("RGBA", (14 * len(names), 14 * len(grounds)), (0, 0, 0, 255))
+    for j, g in enumerate(grounds):
+        for i, n in enumerate(names):
+            zoom.paste(Image.new("RGBA", (14, 14), hexc(g[1:])), (i * 14, j * 14))
+            rel = "modpack/textures/gui/coin.png" if n == "coin" else f"modpack/textures/gui/sky/{n}.png"
+            zoom.alpha_composite(tex(rel), (i * 14 + 1, j * 14 + 1))
+    zoom.resize((zoom.width * 16, zoom.height * 16), Image.NEAREST).save(path.with_name("icons_zoom.png"))
 
 
 if __name__ == "__main__":
