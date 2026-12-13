@@ -325,15 +325,15 @@
       "key": "runic_altar",
       "x": 12, "y": 5,
       "icon": "botania:runic_altar",
-      "deps": ["manasteel"],
+      "deps": ["manasteel", "electron_tube"],
       "title": { "en": "The Runic Altar", "pt": "O Altar Rúnico" },
       "description": {
         "en": [
-          "Runes are made on the &arunic altar&r: fill it with mana, drop the ingredients, add livingrock and strike it with a wand.",
+          "The &arunic altar&r is livingrock and a mana pearl wired with an &aelectron tube&r: Create runs its circuit. Runes are made on it: fill it with mana, drop the ingredients, add livingrock and strike it with a wand.",
           "Act III reaches the runes of &bwater&r, &2earth&r, &fair&r and &esummer&r. Fire, and the runes built on it, need the Nether."
         ],
         "pt": [
-          "Runas são feitas no &aaltar rúnico&r: encha de mana, jogue os ingredientes, adicione rocha viva e bata com uma varinha.",
+          "O &aaltar rúnico&r é rocha viva e uma pérola de mana ligadas por um &atubo de elétrons&r: o Create faz o circuito. Runas são feitas nele: encha de mana, jogue os ingredientes, adicione rocha viva e bata com uma varinha.",
           "O Ato III alcança as runas da &báguar&r, da &2terra&r, do &far&r e do &everão&r. O fogo, e as runas feitas com ele, precisam do Nether."
         ]
       },
@@ -809,7 +809,7 @@
       "key": "factory_gauge",
       "x": 18, "y": 12.5, "shape": "circle", "optional": true,
       "icon": "create:factory_gauge",
-      "deps": ["stock_ticker", "deployer"],
+      "deps": ["stock_ticker", "precision"],
       "title": { "en": "The Factory Floor", "pt": "O Chão de Fábrica" },
       "description": {
         "en": [
@@ -821,6 +821,219 @@
       },
       "tasks": [ { "type": "item", "item": "create:factory_gauge" } ],
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    // ---- P10 L13: Botania, Create and Tinkers links, rails, the Slime Moon
+    // (docs/knowledge/act3-slime-brass.md, "Expansion (P10, L13)").
+    {
+      "key": "mana_mending",
+      "x": 11, "y": 3.75, "shape": "circle", "optional": true,
+      "icon": "botania:manasteel_ingot",
+      "deps": ["manasteel"],
+      "title": { "en": "Mana-Mended Steel", "pt": "Aço Remendado por Mana" },
+      "description": {
+        "en": [
+          "Manasteel melts in the smeltery and casts as a &aTinkers tool material&r: its &amana&r trait repairs the tool from a mana tablet or mana ring in your inventory.",
+          "A manasteel pickaxe head, a livingwood handle and a manastring binding make a tool that the mana pool keeps sharp."
+        ],
+        "pt": [
+          "Aço de mana derrete na fundição e vira &amaterial de ferramenta do Tinkers&r: o traço &amana&r conserta a ferramenta com uma tabuleta ou anel de mana no inventário.",
+          "Uma cabeça de picareta de aço de mana, um cabo de madeira viva e uma amarração de fio de mana fazem uma ferramenta que a piscina de mana mantém afiada."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:mana_tablet" } ],
+      "rewards": [ { "type": "item", "item": "botania:manasteel_ingot", "count": 4 } ]
+    },
+    {
+      "key": "precision",
+      "x": 18, "y": 10,
+      "icon": "create:precision_mechanism",
+      "deps": ["deployer", "manasteel"],
+      "title": { "en": "Mana-Tuned Mechanism", "pt": "Mecanismo Afinado com Mana" },
+      "description": {
+        "en": [
+          "The &aprecision mechanism&r is built in a deployer line on a golden sheet: cogwheel, large cogwheel, then a &bmanasteel nugget&r, five times over.",
+          "Train controls, the factory gauge and the mechanical arm all need one, so the mana pool now feeds the brass age."
+        ],
+        "pt": [
+          "O &amecanismo de precisão&r é montado numa linha de implantadores sobre uma chapa de ouro: engrenagem, engrenagem grande e uma &bpepita de aço de mana&r, cinco vezes.",
+          "Controles de trem, o medidor de fábrica e o braço mecânico precisam de um, então a piscina de mana agora alimenta a era do latão."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:precision_mechanism", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "botania:manasteel_nugget", "count": 18 } ]
+    },
+    {
+      "key": "third_hand",
+      "x": 20, "y": 10, "shape": "circle", "optional": true,
+      "icon": "create:mechanical_arm",
+      "deps": ["precision"],
+      "title": { "en": "A Third Hand", "pt": "Uma Terceira Mão" },
+      "description": {
+        "en": [
+          "A &amechanical arm&r moves items between machines. It also fits a Tinkers tool: in the Tinker Station it becomes the &aMechanical Arm&r ability, which swings the tool in your offhand too.",
+          "&aEngineer's goggles&r go on a Tinkers helmet the same way, so you read the machines without a second hat."
+        ],
+        "pt": [
+          "Um &abraço mecânico&r move itens entre máquinas. Ele também cabe numa ferramenta do Tinkers: na Estação de Ferraria vira a habilidade &aBraço Mecânico&r, que golpeia com a ferramenta na mão secundária também.",
+          "Os &aóculos de engenheiro&r entram num capacete do Tinkers do mesmo jeito, então você lê as máquinas sem um segundo chapéu."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:mechanical_arm" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "sleepers",
+      "x": 8, "y": 15,
+      "icon": "create:track",
+      "deps": ["pig_iron", "pure_daisy", "deployer"],
+      "title": { "en": "Pig Iron Rails", "pt": "Trilhos de Ferro-Gusa" },
+      "description": {
+        "en": [
+          "&aTrain track&r lies on &bliving-rock sleepers&r: a livingrock slab from the pure daisy goes down a deployer line, gets a &apig iron nugget&r and an iron or zinc nugget, then a press.",
+          "Islands sit far apart, so a line of track is a real build. Set up the line once and let it run."
+        ],
+        "pt": [
+          "O &atrilho de trem&r fica sobre &bdormentes de rocha viva&r: uma laje de rocha viva da margarida pura passa por uma linha de implantadores, recebe uma &apepita de ferro-gusa&r e uma de ferro ou zinco, depois a prensa.",
+          "As ilhas ficam longe umas das outras, então uma linha de trilho é uma obra de verdade. Monte a linha uma vez e deixe rodar."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:track", "count": 32 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:pig_iron_ingot", "count": 4 } ]
+    },
+    {
+      "key": "station",
+      "x": 10, "y": 15,
+      "icon": "create:track_station",
+      "deps": ["sleepers", "brass_casing"],
+      "title": { "en": "The Station", "pt": "A Estação" },
+      "description": {
+        "en": [
+          "Press obsidian dust filled with lava into a &asturdy sheet&r, apply it to a brass casing for &arailway casing&r, then add a compass for a &atrack station&r.",
+          "Place the station on the track: it is where a train is assembled, and where it stops."
+        ],
+        "pt": [
+          "Prense pó de obsidiana cheio de lava numa &achapa resistente&r, aplique numa caixa de latão para ter &acaixa ferroviária&r e junte uma bússola para uma &aestação de trem&r.",
+          "Ponha a estação no trilho: é ali que o trem é montado e onde ele para."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:track_station" } ],
+      "rewards": [ { "type": "item", "item": "create:railway_casing", "count": 4 } ]
+    },
+    {
+      "key": "first_train",
+      "x": 12, "y": 15, "shape": "hexagon",
+      "icon": "create:controls",
+      "deps": ["station", "precision"],
+      "title": { "en": "All Aboard", "pt": "Todos a Bordo" },
+      "description": {
+        "en": [
+          "Glue a few blocks together with super glue on the track by the station, add &atrain controls&r and a seat, and assemble the train from the station screen.",
+          "Bogeys are railway casing used on the track. Trains keep running in unloaded chunks, so one line can serve the far side of the island."
+        ],
+        "pt": [
+          "Cole alguns blocos com super cola no trilho junto à estação, ponha &acontroles de trem&r e um assento e monte o trem pela tela da estação.",
+          "Os truques são caixa ferroviária usada no trilho. Trens continuam rodando em chunks descarregados, então uma linha atende o outro lado da ilha."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:train" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "schedule",
+      "x": 14, "y": 15,
+      "icon": "create:schedule",
+      "deps": ["first_train"],
+      "title": { "en": "The Conductor", "pt": "O Maquinista" },
+      "description": {
+        "en": [
+          "Write a &aschedule&r (paper and an obsidian sheet) and give it to the train's driver: a player, or a mob sat on the seat. The train then runs its stops without you.",
+          "Waiting for cargo, for a redstone signal or for a time of day are all schedule conditions."
+        ],
+        "pt": [
+          "Escreva um &acronograma&r (papel e uma chapa de obsidiana) e entregue ao condutor do trem: um jogador, ou um mob sentado no assento. O trem passa a fazer as paradas sem você.",
+          "Esperar carga, um sinal de redstone ou uma hora do dia são todas condições do cronograma."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:conductor" } ],
+      "rewards": [ { "type": "item", "item": "create:schedule", "count": 4 } ]
+    },
+    {
+      "key": "signals",
+      "x": 14, "y": 17, "shape": "circle", "optional": true,
+      "icon": "create:track_signal",
+      "deps": ["first_train"],
+      "title": { "en": "Traffic Control", "pt": "Controle de Tráfego" },
+      "description": {
+        "en": [
+          "Two trains on one line need &atrack signals&r (railway casing and an electron tube). A signal splits the track into blocks and holds a train until the block ahead is clear."
+        ],
+        "pt": [
+          "Dois trens numa linha precisam de &asinais de trilho&r (caixa ferroviária e um tubo de elétrons). Um sinal divide o trilho em trechos e segura o trem até o trecho da frente ficar livre."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:track_signal" } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "parcel_train",
+      "x": 16, "y": 15,
+      "icon": "create:white_postbox",
+      "deps": ["schedule", "packager"],
+      "title": { "en": "Parcel Train", "pt": "Trem de Encomendas" },
+      "description": {
+        "en": [
+          "Right-click a train station with a &apostbox&r and place the postbox near it. A package whose address names another station rides the next train there; packages addressed to this station are dropped off.",
+          "Give the train a schedule with &aDeliver Package&r and &aRetrieve Package&r stops. Postboxes keep working in unloaded chunks, just like trains. Check this when a package has made the trip."
+        ],
+        "pt": [
+          "Clique com o botão direito numa estação de trem com uma &acaixa postal&r e coloque a caixa perto dela. Um pacote endereçado a outra estação vai no próximo trem até lá; os pacotes endereçados a esta estação são deixados aqui.",
+          "Dê ao trem um cronograma com paradas &aEntregar Pacote&r e &aBuscar Pacote&r. Caixas postais funcionam em chunks descarregados, como os trens. Marque quando um pacote fizer a viagem."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "nether_line",
+      "x": 18, "y": 15, "shape": "gear", "size": 1.25, "optional": true,
+      "icon": "minecraft:obsidian",
+      "deps": ["schedule", "seal"],
+      "title": { "en": "The Nether Line", "pt": "A Linha do Nether" },
+      "description": {
+        "en": [
+          "Islands are 8192 blocks apart in the overworld, but only 1024 in the Nether. Lay track from your island's portal through the Nether: trains ride through nether portals.",
+          "Roof the line in glass or stone, out of reach of ghast fire. A Nether line to a neighbour's portal turns a long walk into a parcel route."
+        ],
+        "pt": [
+          "As ilhas ficam a 8192 blocos umas das outras no mundo normal, mas só a 1024 no Nether. Leve trilho do portal da sua ilha pelo Nether: trens atravessam portais do Nether.",
+          "Cubra a linha com vidro ou pedra, longe do fogo dos ghasts. Uma linha no Nether até o portal de um vizinho troca uma longa caminhada por uma rota de encomendas."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:train_portal" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 }, { "type": "item", "item": "create:track", "count": 64 } ]
+    },
+    {
+      "key": "slime_moon",
+      "x": 12, "y": 0, "shape": "rsquare", "size": 1.25, "optional": true, "repeatable": true,
+      "icon": "tconstruct:sky_slime_crystal",
+      "deps": ["slimewood"],
+      "title": { "en": "The Slime Moon", "pt": "A Lua de Slime" },
+      "description": {
+        "en": [
+          "On every &afull moon&r the chat calls the Slime Moon. That night a &aKing Slime&r rises from the slimy grass near anyone standing on their island's slime farm, with two sky slimes.",
+          "Bring it down for &bearth and sky slime crystals&r: the Tinkers earthslime and skyslime materials and the sky staff are made from them. It comes back every eighth night."
+        ],
+        "pt": [
+          "A cada &alua cheia&r o chat anuncia a Lua de Slime. Nessa noite um &aRei Slime&r sobe da grama de slime perto de quem estiver na fazenda de slime da sua ilha, com dois slimes do céu.",
+          "Derrube ele para ganhar &bcristais de slime da terra e do céu&r: os materiais slime-da-terra e slime-do-céu do Tinkers e o cajado do céu são feitos deles. Ele volta a cada oito noites."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "act3_slime_king" } ],
+      "rewards": [
+        { "type": "xp_levels", "value": 3 },
+        { "type": "item", "item": "tconstruct:sky_slime_crystal", "count": 2 },
+        { "type": "command", "command": "/act3 slime_moon claim {p}", "elevate": true, "team": true, "silent": true }
+      ]
     }
   ]
 }

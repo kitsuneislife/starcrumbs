@@ -1,0 +1,46 @@
+// Workshop quests added by P10 lote L13 (row y 37): Act 3 automation goals
+// that only a machine line reaches (docs/knowledge/act3-slime-brass.md,
+// "Expansion (P10, L13)").
+{
+  "extends": "workshop",
+  "quests": [
+    {
+      "key": "l13_track_factory",
+      "x": 0, "y": 37, "shape": "hexagon",
+      "icon": "create:mechanical_press",
+      "deps": ["workshop_open", "act3_slime_brass/sleepers"],
+      "title": { "en": "Track Factory", "pt": "Fábrica de Trilhos" },
+      "description": {
+        "en": [
+          "Press more than &a1000 train tracks&r with the same mechanical press. No hand can feed that: deployers set stone around a pure daisy, a drill breaks the livingrock, mechanical crafters make slabs (three livingrock, six slabs) and a belt carries them through the track deployers.",
+          "A single mechanical crafter turns pig iron ingots into the nuggets."
+        ],
+        "pt": [
+          "Prense mais de &a1000 trilhos de trem&r com a mesma prensa mecânica. Nenhuma mão dá conta: implantadores põem pedra em volta de uma margarida pura, uma broca quebra a rocha viva, fabricadores mecânicos fazem lajes (três rochas vivas, seis lajes) e uma esteira leva pelos implantadores do trilho.",
+          "Um único fabricante mecânico transforma lingotes de ferro-gusa nas pepitas."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:track_crafting_factory" } ],
+      "rewards": [ { "type": "xp_levels", "value": 10 }, { "type": "item", "item": "create:railway_casing", "count": 8 } ]
+    },
+    {
+      "key": "l13_high_logistics",
+      "x": 2, "y": 37, "shape": "hexagon",
+      "icon": "create:factory_gauge",
+      "deps": ["workshop_open", "act3_slime_brass/factory_gauge"],
+      "title": { "en": "High Logistics", "pt": "Alta Logística" },
+      "description": {
+        "en": [
+          "Let a &afactory gauge&r place an order on its own: set a target, link the ingredients, and wait until the stock runs low.",
+          "Point it at precision mechanisms and the manasteel and gold lines restock themselves."
+        ],
+        "pt": [
+          "Deixe um &amedidor de fábrica&r fazer um pedido sozinho: defina uma meta, ligue os ingredientes e espere o estoque baixar.",
+          "Aponte para mecanismos de precisão e as linhas de aço de mana e de ouro se reabastecem sozinhas."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "create:factory_gauge" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    }
+  ]
+}

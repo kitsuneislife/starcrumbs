@@ -60,6 +60,30 @@
 			tasks: [{ id: "04E496AFA72E682D", type: "item", item: "tconstruct:seared_brick", count: 512L, consume_items: true }]
 			rewards: [{ id: "086B6329E170FA23", type: "item", item: "minecraft:emerald", count: 6 }, { id: "4F9574D43FE4548D", type: "xp", xp: 50 }]
 		}
+		{
+			id: "2FACAC5A0023FC2D"
+			x: 0.0d
+			y: 37.0d
+			shape: "hexagon"
+			icon: "create:mechanical_press"
+			title: "{modpack.quest.workshop.l13_track_factory.title}"
+			description: ["{modpack.quest.workshop.l13_track_factory.desc0}", "{modpack.quest.workshop.l13_track_factory.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "336930F647239D2F"]
+			tasks: [{ id: "449D7F8DD02B5967", type: "advancement", advancement: "create:track_crafting_factory", criterion: "" }]
+			rewards: [{ id: "761A38FE4B283F8A", type: "xp_levels", xp_levels: 10 }, { id: "2CD0716B01ECB2E4", type: "item", item: "create:railway_casing", count: 8 }]
+		}
+		{
+			id: "2410FC9320408D5D"
+			x: 2.0d
+			y: 37.0d
+			shape: "hexagon"
+			icon: "create:factory_gauge"
+			title: "{modpack.quest.workshop.l13_high_logistics.title}"
+			description: ["{modpack.quest.workshop.l13_high_logistics.desc0}", "{modpack.quest.workshop.l13_high_logistics.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "66B061D44F98028D"]
+			tasks: [{ id: "34055DF2D33F4E5B", type: "advancement", advancement: "create:factory_gauge", criterion: "" }]
+			rewards: [{ id: "3A2A859E56E99943", type: "xp_levels", xp_levels: 5 }]
+		}
 	]
 	quest_links: [ ]
 }

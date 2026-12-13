@@ -1,0 +1,15 @@
+// Lote L13 (P10): Act 3 logistics. Botania, Create and Tinkers feed each other
+// (kubejs/server_scripts/act3_logistics.js); trains and their Tinkers links
+// open in Act 3. Design: docs/knowledge/act3-slime-brass.md (Expansion, P10 L13).
+{
+  "expect": {
+    // Track lies on living-rock sleepers (pure daisy) with a pig iron nugget.
+    "create:track": 3, "create:track_station": 3, "create:controls": 3, "create:track_signal": 3,
+    // The precision mechanism's manasteel step gates the arm and the gauge.
+    "create:mechanical_arm": 3, "create:factory_gauge": 3,
+    // Tinkers links taught by the act 3 quests (TCIntegrations).
+    "material:tcintegrations:manasteel": 3, "modifier:tcintegrations:mechanical_arm": 3,
+    // The King Slime's drop is a slime-farm item.
+    "tconstruct:earth_slime_crystal": 3, "tconstruct:sky_slime_crystal": 3
+  }
+}

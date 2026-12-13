@@ -136,6 +136,30 @@
 			rewards: [{ id: "0C9FE6C1F3D62371", type: "item", item: "minecraft:golden_apple", count: 2 }]
 		}
 		{
+			id: "769461E2933961BD"
+			x: 2.0d
+			y: 37.0d
+			shape: "circle"
+			icon: "create:track_station"
+			title: "{modpack.quest.coop.l13_neighbour_line.title}"
+			description: ["{modpack.quest.coop.l13_neighbour_line.desc0}", "{modpack.quest.coop.l13_neighbour_line.desc1}"]
+			dependencies: ["226CFD803F92ABAB", "16E5B8572998A89C"]
+			tasks: [{ id: "5FE1F8C1D9AAB1D1", type: "checkmark" }]
+			rewards: [{ id: "2D630F0B043E0291", type: "item", item: "create:track", count: 64 }]
+		}
+		{
+			id: "4C4E7652FB84FF04"
+			x: 4.0d
+			y: 37.0d
+			shape: "circle"
+			icon: "create:stock_ticker"
+			title: "{modpack.quest.coop.l13_open_for_business.title}"
+			description: ["{modpack.quest.coop.l13_open_for_business.desc0}", "{modpack.quest.coop.l13_open_for_business.desc1}"]
+			dependencies: ["226CFD803F92ABAB", "099E1FD67C8831BF"]
+			tasks: [{ id: "62C7F3B60E23C3A9", type: "advancement", advancement: "create:table_cloth_shop", criterion: "" }]
+			rewards: [{ id: "3A7B56F1E4B6B6C7", type: "item", item: "minecraft:emerald", count: 8 }]
+		}
+		{
 			id: "4E9105FE12F8DFC2"
 			x: 2.0d
 			y: 9.5d

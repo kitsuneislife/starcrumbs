@@ -32,6 +32,14 @@ See [act3-slime-brass.md](act3-slime-brass.md).
 - **Proposed: Frozen pit by design.** A quest that asks for a stray made in a pit where the powder snow came from an iceologer melt, tying the winter visitor to zinc. Risk: no task type sees the source of the snow, so it would be wording only.
 - **Proposed: Wroughtnaut duel for two.** A co-op tip or quest: one player draws the axe, the other strikes the back. It needs no code, only a test that the timing works with two players [unverified].
 
+### P10 L13: logistics and trains
+- **Built: The Slime Moon.** Every full moon a King Slime rises on each island's slime farm and drops slime crystals; a repeatable quest and a bestiary page. [console-tested; a full moon night needs a playtest] D-130
+- **Built: Living-rock rails.** Track needs a livingrock slab and a pig iron nugget, the precision mechanism a manasteel nugget, the runic altar an electron tube. [recipes and audit] D-127 to D-129
+- **Built: The Nether Line.** Trains between islands run through the Nether (1024 blocks instead of 8192), with postboxes for parcels; an Act 3 quest and a co-op quest. [quests only; needs a playtest] D-126
+- **Proposed: Island timetable board.** A text display at spawn listing each island's stations and their next train, like the Debris Board. Risk: reading Create's train data from KubeJS is undocumented [unverified].
+- **Proposed: Slime Moon tiers.** A tougher king (bigger, with ender slimes) once a team grows ender slime grass, so the event grows with the pack; the act of ender slime grass needs checking first [unverified].
+- **Proposed: Mana rail.** A Botania spreader burst along the track as a speed boost for trains. Needs a Create API hook; probably an own-mod rung, not KubeJS [inferred].
+
 ## Bestiary (hub)
 See [hub-bestiary.md](hub-bestiary.md).
 - **Built: Kill tiers.** Tier II (50) and tier III (250) for the farm mobs, opening with Act 3 when machines run the farms. Rewards are the mob's own materials, so they never skip an act. [built in quests]

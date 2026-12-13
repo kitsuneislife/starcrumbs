@@ -442,6 +442,18 @@
 			rewards: [{ id: "0D72B13315EB3609", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
+			id: "2C7809D927728A29"
+			x: 12.0d
+			y: 13.75d
+			shape: "circle"
+			icon: "tconstruct:earth_slime_crystal"
+			title: "{modpack.quest.bestiary.c_king_slime.title}"
+			description: ["{modpack.quest.bestiary.c_king_slime.desc0}"]
+			dependencies: ["0B6554F04B0ECAE6"]
+			tasks: [{ id: "151DB09E285D75A7", type: "gamestage", stage: "act3_slime_king" }]
+			rewards: [{ id: "041160281E7E577D", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
 			id: "0EDF5377B924ED13"
 			x: 2.0d
 			y: 15.0d

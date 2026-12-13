@@ -42,7 +42,7 @@ hash = "9547edab4f0b8748bac772db52759dc1eb1ca6a708183696874ccf570ecb98a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
-hash = "54f78dddb12b76bc036ad76fcabfec8d77fc6b4ca24480c6a302d50c26c100ad"
+hash = "228aa6ea9b46de82d19c7f3e5b51c8dabab6dd2fc1878d09bc064b2aaed1f965"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
@@ -62,11 +62,11 @@ hash = "f55692894e9f8fdbc44010f2da29d7059d4ca2faa61790da99b6e159d2a1c834"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "b9bce1472dfae2f86730886321f79f9e5c9f414c746beebf0d267b5f6eecaaed"
+hash = "b54b6a2cca4b0bcdbf3581711dc0b0fd21c4893295523c66b7fcbfc6edae9c3e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "1882e2eeebea907000022324ed1b79fcf9db9a0438e7c7f9b953dc575f09933c"
+hash = "22b29a17f093afd5eefd8eb059170027c979c9bfde31c6cbc253e338647e3aaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
@@ -90,7 +90,7 @@ hash = "4c0b9ef5ae0de3f5986982324b390a5876f3e001b13118e7a794795b06f14713"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "b86f031c4d2061ddbe69a3ef95e122442fd8cca0420fe29891e1279f471dce61"
+hash = "2cc781fd2f43d8eee9229718f301401839c88e0c83d6197c91ccb0cc2a6446f4"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -186,15 +186,19 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "5adcbff364434652346c610b49dde8c427a57ef3c1100d087f90416669013acd"
+hash = "c730b6df76b4063dd9f6af8d5db493f80f1c102e7b16b4a604924925edb43db0"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "3abc5982a58f9e7cf1d4a2025b0b3afe1acd33cec05c8c8c97e526fb4045cba0"
+hash = "8cf2e4997d20362c1f2afc50a3bd304451db9e6820a1fc33c155bf638f671570"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
 hash = "74785d10e9b25c4fc1b34d1371cc9e32adefb51bfc7d454d510dec79ad771ff8"
+
+[[files]]
+file = "kubejs/client_scripts/act3_purpose.js"
+hash = "25a56deac9246628a2c069bad0f88bbb010d8c1cf7308537ae3c2811d7f239d0"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -337,8 +341,16 @@ file = "kubejs/server_scripts/act2_smeltery.js"
 hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
 
 [[files]]
+file = "kubejs/server_scripts/act3_logistics.js"
+hash = "10e9f37f7207bbca8ade3a0cfbbedae974005dddac65446cdf8368c654aecc33"
+
+[[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
 hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
+
+[[files]]
+file = "kubejs/server_scripts/act3_slime_moon.js"
+hash = "faa7e7a8aa925330c092e37b8a5d70a94f1305408f6ce69be9fdae2dafc10990"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
