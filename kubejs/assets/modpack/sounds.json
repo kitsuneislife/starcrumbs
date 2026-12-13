@@ -4,5 +4,11 @@
   "star.lu": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/lu"] },
   "star.pi": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/pi"] },
   "star.end": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/end"] },
+  "star.sleepy_ti": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/sleepy_ti"] },
+  "star.sleepy_na": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/sleepy_na"] },
+  "star.sleepy_lu": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/sleepy_lu"] },
+  "star.sleepy_pi": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/sleepy_pi"] },
+  "star.sleepy_end": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/sleepy_end"] },
+  "star.bang": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/bang"] },
   "star.sticker": { "subtitle": "modpack.subtitle.littlestar_sticker", "sounds": ["modpack:star/sticker"] }
 }

@@ -9,6 +9,8 @@ one base note (G5).
   python3 tools/sound/star_voice.py [repo_root]    (stdlib only; writes .wav)
   then convert each .wav to mono Ogg Vorbis (sox x.wav x.ogg); see
   tools/sound/build.sh, which does both.
+Moods: happy (the default bank) and sleepy (sleepy_*, a yawn to close); "bang"
+is the emphasis syllable played on "!". The client picks the bank from the mood.
 Outputs: kubejs/assets/modpack/sounds/star/*.wav (converted to .ogg and the
 .wav removed by build.sh).
 """
@@ -34,6 +36,13 @@ SYLLABLES = {
     "pi": ("p", "e", 0.065),
 }
 
+# Timbre per mood. sleepy: longer, rounder, darker vowels, a softer onset, a bell
+# that rings but sparkles less; the game also plays it lower and quieter.
+MOODS = {
+    "happy": {"decay": 9, "formant": 1.0, "onset": 1.0, "bright": 1.0, "ring": 1.0, "stretch": 1.0},
+    "sleepy": {"decay": 5, "formant": 0.82, "onset": 0.35, "bright": 0.45, "ring": 0.6, "stretch": 1.6},
+}
+
 
 class Bandpass:
     """RBJ biquad band-pass (constant 0 dB peak gain)."""
@@ -53,37 +62,38 @@ class Bandpass:
         return y
 
 
-def bell(t, f):
+def bell(t, f, bright=1.0, ring=1.0):
     """Celesta-like: fundamental plus bright, quickly fading partials."""
     parts = ((1.0, 1.0, 18), (2.0, 0.32, 30), (3.0, 0.12, 45), (4.07, 0.09, 60))
-    return sum(amp * math.exp(-t * dec) * math.sin(2 * math.pi * f * mul * t) for mul, amp, dec in parts)
+    return sum((amp if mul == 1.0 else amp * bright) * math.exp(-t * dec / ring) * math.sin(2 * math.pi * f * mul * t) for mul, amp, dec in parts)
 
 
-def syllable(onset, vowel, length, f=BASE, seed=1):
+def syllable(onset, vowel, length, f=BASE, seed=1, mood=None):
+    m = MOODS[mood or "happy"]
     rnd = random.Random(seed)
     n = int(length * RATE)
-    f1, f2 = (Bandpass(VOWELS[vowel][0], 4.0), Bandpass(VOWELS[vowel][1], 6.0))
+    f1, f2 = (Bandpass(VOWELS[vowel][0] * m["formant"], 4.0), Bandpass(VOWELS[vowel][1] * m["formant"], 6.0))
     noise_bp = Bandpass(5200, 1.5)
     out = []
     phase = 0.0
     for i in range(n):
         t = i / RATE
         # Envelope: 3 ms attack, gentle fall, 12 ms fade at the end.
-        env = min(1.0, t / 0.003) * math.exp(-t * 9) * min(1.0, (length - t) / 0.012)
+        env = min(1.0, t / 0.003) * math.exp(-t * m["decay"]) * min(1.0, (length - t) / 0.012)
         # Sung vowel: a band-limited pulse (few harmonics) through the formants.
         phase += f / RATE
         pulse = sum(math.sin(2 * math.pi * k * phase) / k for k in range(1, 7))
         voice = f1(pulse) * 0.9 + f2(pulse) * 0.6
         # Consonant onsets.
         if onset == "t" and t < 0.006:
-            voice += noise_bp(rnd.uniform(-1, 1)) * 1.4 * (1 - t / 0.006)
+            voice += noise_bp(rnd.uniform(-1, 1)) * 1.4 * m["onset"] * (1 - t / 0.006)
         elif onset == "p" and t < 0.003:
             voice += (1 - t / 0.003) * 0.8
         elif onset == "n" and t < 0.012:
             voice *= 0.45 + t / 0.012 * 0.55
         elif onset == "l" and t < 0.010:
             voice *= 0.6 + t / 0.010 * 0.4
-        out.append(env * (0.62 * bell(t, f) + 0.5 * voice))
+        out.append(env * (0.62 * bell(t, f, m["bright"], m["ring"]) + 0.5 * voice))
     return out
 
 
@@ -112,6 +122,34 @@ def jingle():
     return out
 
 
+def yawn():
+    """Sleepy closing: one soft "aa" gliding down a fifth, swelling then fading."""
+    n = int(0.55 * RATE)
+    f1, f2 = Bandpass(700, 4.0), Bandpass(1150, 6.0)
+    out = []
+    phase = 0.0
+    for i in range(n):
+        t = i / RATE
+        f = BASE * 2 ** ((3 - 10 * t / 0.55) / 12)
+        phase += f / RATE
+        pulse = sum(math.sin(2 * math.pi * k * phase) / k for k in range(1, 6))
+        voice = f1(pulse) * 0.9 + f2(pulse) * 0.5
+        env = min(1.0, t / 0.03) * math.exp(-t * 3.2) * min(1.0, (0.55 - t) / 0.12)
+        out.append(env * (0.35 * bell(t, f, 0.4, 0.5) + 0.55 * voice))
+    return out
+
+
+def bang():
+    """Emphasis for "!": a bright, quick "ya" a fifth up, with a sparkle."""
+    s = syllable("p", "a", 0.10, BASE * 2 ** (7 / 12), seed=11)
+    spark = int(0.02 * RATE)
+    for i in range(int(0.12 * RATE)):
+        t = i / RATE
+        if spark + i < len(s):
+            s[spark + i] += 0.25 * math.exp(-t * 30) * math.sin(2 * math.pi * BASE * 4 * t)
+    return s
+
+
 def write(name, samples):
     peak = max(abs(s) for s in samples) or 1.0
     gain = 0.7 / peak  # leave headroom: many play in a row
@@ -124,8 +162,13 @@ def write(name, samples):
 
 
 if __name__ == "__main__":
+    names = []
     for i, (name, (onset, vowel, length)) in enumerate(SYLLABLES.items()):
         write(name, syllable(onset, vowel, length, seed=i + 1))
+        write(f"sleepy_{name}", syllable(onset, vowel, length * MOODS["sleepy"]["stretch"], seed=i + 1, mood="sleepy"))
+        names += [name, f"sleepy_{name}"]
     write("end", ending())
+    write("sleepy_end", yawn())
+    write("bang", bang())
     write("sticker", jingle())
-    print("star voice:", ", ".join(list(SYLLABLES) + ["end", "sticker"]))
+    print("star voice:", ", ".join(names + ["end", "sleepy_end", "bang", "sticker"]))
