@@ -35,7 +35,8 @@
       "application_mode": { "type": "gateways:only_on_every_n_waves", "waves": 5 },
       "rewards": [
         { "type": "gateways:command", "command": "act6 ascend <summoner>", "desc": "modpack.ascension.reward" },
-        { "type": "gateways:stack", "stack": { "item": "minecraft:shulker_shell", "count": 4 } }
+        { "type": "gateways:stack", "stack": { "item": "minecraft:shulker_shell", "count": 4 } },
+        { "type": "gateways:stack", "stack": { "item": "cataclysm:void_core", "count": 2 } }
       ]
     },
     {
