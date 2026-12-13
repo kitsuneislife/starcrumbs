@@ -1,0 +1,21 @@
+// Lote L22 (P11, Act 6 review): docs/knowledge/act6-end.md (Review, P11 L22).
+{
+  "sources": {
+    "6": [
+      // The AE2 matter condenser turns any item and power into matter balls;
+      // it is a block, not a recipe, so the audit could not see them and the
+      // MEGA 64M and 256M components looked unreachable.
+      "ae2:matter_ball"
+    ]
+  },
+  // The recipe links of kubejs/server_scripts/act6_links.js (D-215, D-216):
+  // each result stays an Act 6 item, so no earlier-act part opens it early.
+  // The controller and the assembler are expected in progression.jsonc.
+  "expect": {
+    "ae2:energy_acceptor": 6,
+    "megacells:cell_component_64m": 6, "megacells:cell_component_256m": 6,
+    "draconicevolution:reactor_prt_focus_ring": 6,
+    // Dragon's breath (the dragon fight) in a Botania pool, then the shelves.
+    "apotheosis:infused_breath": 6, "apotheosis:endshelf": 6, "apotheosis:draconic_endshelf": 6
+  }
+}

@@ -151,6 +151,49 @@
       "tasks": [ { "type": "item", "item": "minecraft:dragon_breath", "count": 8 } ],
       "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 16 } ]
     },
+    // P11 L22: Apotheosis enchanting reaches its End shelves (mod depth).
+    {
+      "key": "endshelf",
+      "x": 8, "y": 1,
+      "icon": "apotheosis:endshelf",
+      "deps": ["breath"],
+      "optional": true,
+      "title": { "en": "The Dragon's Library", "pt": "A Biblioteca do Dragão" },
+      "description": {
+        "en": [
+          "Drop dragon's breath into a Botania mana pool over an &dalchemy catalyst&r: 20,000 mana later it is &dinfused breath&r. (The Apotheosis table can infuse it too, but only at 40 eterna, more than island shelves reach.)",
+          "Infused breath, a bookshelf, an ender pearl and end stone bricks make an &dend shelf&r: more eterna than any Nether or sea shelf, for the strongest enchantments of the pack.",
+          "&7Tinkers tools take these enchantments too, on top of their modifiers.&r"
+        ],
+        "pt": [
+          "Joguem bafo de dragão numa piscina de mana do Botania sobre um &dcatalisador alquímico&r: 20.000 de mana depois ele vira &dbafo infundido&r. (A mesa do Apotheosis também infunde, mas só com 40 de eterna, mais do que as estantes da ilha alcançam.)",
+          "Bafo infundido, uma estante, uma pérola do Ender e tijolos de pedra do Fim fazem uma &destante do Fim&r: mais eterna que qualquer estante do Nether ou do mar, para os encantamentos mais fortes do pacote.",
+          "&7As ferramentas do Tinkers também aceitam esses encantamentos, além dos modificadores.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:endshelf", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:dragon_breath", "count": 4 } ]
+    },
+    {
+      "key": "draconic_endshelf",
+      "x": 10, "y": 2.5,
+      "icon": "apotheosis:draconic_endshelf",
+      "deps": ["endshelf", "dragon_head"],
+      "optional": true,
+      "title": { "en": "A Shelf with Teeth", "pt": "Uma Estante com Dentes" },
+      "description": {
+        "en": [
+          "A dragon head and five ender pearls around an end shelf make a &ddraconic end shelf&r, the top of Apotheosis enchanting: it raises the eterna ceiling to the maximum.",
+          "&7The ships carry one head each, and the Last Gate key wants one. Raid more than one ship.&r"
+        ],
+        "pt": [
+          "Uma cabeça de dragão e cinco pérolas do Ender em volta de uma estante do Fim fazem uma &destante dracônica do Fim&r, o topo do encantamento do Apotheosis: ela eleva o teto de eterna ao máximo.",
+          "&7Cada navio leva uma cabeça, e a chave do Último Portal pede uma. Saqueiem mais de um navio.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:draconic_endshelf" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
     {
       "key": "outer",
       "x": 0, "y": 3,
@@ -464,24 +507,24 @@
     {
       "key": "power",
       "x": 4, "y": 11.5,
-      "icon": "ae2:vibration_chamber",
+      "icon": "ae2:energy_acceptor",
       "deps": ["inscriber"],
       "title": { "en": "Spark of the Network", "pt": "Faísca da Rede" },
       "description": {
         "en": [
-          "A network needs energy. A &bvibration chamber&r burns fuel into it; a &bcharger&r and its crank turn certus into charged certus for fluix.",
-          "&7Your Create kinetics and blaze fuel from earlier acts keep it fed.&r"
+          "A network needs energy. An &benergy acceptor&r, built around a Create Addition capacitor, takes the FE your island already makes; a &bcharger&r turns certus into charged certus for fluix.",
+          "&7No wires yet? A vibration chamber burns fuel instead, slowly.&r"
         ],
         "pt": [
-          "Uma rede precisa de energia. Uma &bcâmara de vibração&r queima combustível para isso; um &bcarregador&r com a manivela transforma certus em certus carregado para o fluix.",
-          "&7A cinética da Create e o combustível de blaze dos atos anteriores mantêm tudo abastecido.&r"
+          "Uma rede precisa de energia. Um &baceitador de energia&r, montado em volta de um capacitor do Create Addition, recebe o FE que a ilha já produz; um &bcarregador&r transforma certus em certus carregado para o fluix.",
+          "&7Ainda sem fios? Uma câmara de vibração queima combustível no lugar, devagar.&r"
         ]
       },
       "tasks": [
-        { "type": "item", "item": "ae2:vibration_chamber" },
+        { "type": "item", "item": "ae2:energy_acceptor" },
         { "type": "item", "item": "ae2:charger" }
       ],
-      "rewards": [ { "type": "item", "item": "minecraft:coal_block", "count": 8 } ]
+      "rewards": [ { "type": "item", "item": "ae2:energy_cell" } ]
     },
     {
       "key": "fluix",
@@ -529,11 +572,11 @@
       "title": { "en": "The Network Wakes", "pt": "A Rede Acorda" },
       "description": {
         "en": [
-          "A controller, a drive, a storage cell and a terminal: every chest on the island becomes one searchable inventory.",
+          "A controller, a drive, a storage cell and a terminal: every chest on the island becomes one searchable inventory. The controller is built on a &6draconium core&r from the Blaze act.",
           "&7Tip: one controller per island. Run cables to the smeltery, the farms and the Create lines.&r"
         ],
         "pt": [
-          "Um controlador, um gabinete, uma célula de armazenamento e um terminal: todos os baús da ilha viram um inventário só, com busca.",
+          "Um controlador, um gabinete, uma célula de armazenamento e um terminal: todos os baús da ilha viram um inventário só, com busca. O controlador é montado sobre um &6núcleo de draconium&r do ato da Chama.",
           "&7Dica: um controlador por ilha. Passem cabos até a fundição, as fazendas e as linhas da Create.&r"
         ]
       },
@@ -553,11 +596,11 @@
       "title": { "en": "Ask and It Is Made", "pt": "Peça e Será Feito" },
       "description": {
         "en": [
-          "A molecular assembler next to a pattern provider crafts whatever you encode in a pattern. A crafting CPU (crafting units) plans the steps.",
+          "A molecular assembler next to a pattern provider crafts whatever you encode in a pattern; each assembler is built around a Create &6precision mechanism&r. A crafting CPU (crafting units) plans the steps.",
           "Ask the terminal for 64 of something, and walk away."
         ],
         "pt": [
-          "Um montador molecular ao lado de um provedor de padrões fabrica o que vocês gravarem num padrão. Uma CPU de fabricação (unidades de fabricação) planeja os passos.",
+          "Um montador molecular ao lado de um provedor de padrões fabrica o que vocês gravarem num padrão; cada montador leva um &6mecanismo de precisão&r da Create. Uma CPU de fabricação (unidades de fabricação) planeja os passos.",
           "Peçam 64 de alguma coisa ao terminal e vão embora."
         ]
       },
@@ -697,11 +740,11 @@
       "title": { "en": "A Million Bytes", "pt": "Um Milhão de Bytes" },
       "description": {
         "en": [
-          "When the drives fill up, &bMEGA cells&r go past 256k: one million bytes in one cell, and up to 256 million.",
+          "When the drives fill up, &bMEGA cells&r go past 256k: one million bytes in one cell, and up to 256 million, whose components take &6awakened draconium&r.",
           "Their crafting units also make bigger crafting CPUs in the same space."
         ],
         "pt": [
-          "Quando os drives enchem, as &bcélulas MEGA&r passam de 256k: um milhão de bytes numa só célula, e até 256 milhões.",
+          "Quando os drives enchem, as &bcélulas MEGA&r passam de 256k: um milhão de bytes numa só célula, e até 256 milhões, cujos componentes levam &6draconium desperto&r.",
           "As unidades de fabricação delas também fazem CPUs de fabricação maiores no mesmo espaço."
         ]
       },
@@ -733,11 +776,11 @@
       "title": { "en": "Hearts of the Golems", "pt": "Corações dos Golens" },
       "description": {
         "en": [
-          "Ender golems carry &bvoid cores&r. Two of them belong in the key to the Last Gate.",
+          "Ender golems carry &bvoid cores&r. One goes into the key to the Last Gate; two more open each Ascension, and the Ascension pays them back every fifth wave.",
           "&7They hit hard and slow. Dodge, then strike.&r"
         ],
         "pt": [
-          "Golens do Ender carregam &bnúcleos do vazio&r. Dois deles fazem parte da chave do Último Portal.",
+          "Golens do Ender carregam &bnúcleos do vazio&r. Um entra na chave do Último Portal; mais dois abrem cada Ascensão, e a Ascensão os devolve a cada quinta onda.",
           "&7Eles batem forte e devagar. Desviem e depois ataquem.&r"
         ]
       },
@@ -963,12 +1006,12 @@
       "title": { "en": "The Draconic Reactor", "pt": "O Reator Dracônico" },
       "description": {
         "en": [
-          "A core, four stabilizers around it in a cross, and an injector on the sixth side. Fuel it with awakened draconium; feed the injector power to raise its shield, then draw much more out of the stabilizers.",
+          "A core, four stabilizers around it in a cross, and an injector on the sixth side. Fuel it with awakened draconium; feed the injector power to raise its shield, then draw much more out of the stabilizers. Their focus rings are cut from Botania &6dragonstone&r, traded in Alfheim.",
           "",
           "&cIf the shield falls while it burns, the reactor is lost.&r The island guard contains the blast, but the core and its fuel go with it."
         ],
         "pt": [
-          "Um núcleo, quatro estabilizadores em cruz em volta e um injetor no sexto lado. Abasteçam com draconium desperto; alimentem o injetor para erguer o escudo, depois tirem muito mais energia dos estabilizadores.",
+          "Um núcleo, quatro estabilizadores em cruz em volta e um injetor no sexto lado. Abasteçam com draconium desperto; alimentem o injetor para erguer o escudo, depois tirem muito mais energia dos estabilizadores. Os anéis de foco deles são lapidados em &6pedra-dragão&r do Botania, trocada em Alfheim.",
           "",
           "&cSe o escudo cair enquanto ele queima, o reator está perdido.&r A guarda da ilha contém a explosão, mas o núcleo e o combustível vão junto."
         ]
