@@ -38,7 +38,7 @@ hash = "76b67c172e01e1053df1b9413c3b18793e6222da2da44603d6777cb067f6a0e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
-hash = "9547edab4f0b8748bac772db52759dc1eb1ca6a708183696874ccf570ecb98a0"
+hash = "8f4e75fedb88cce7b9a80dfcb494417b4cbbd2d2746171684a04452ba1604e05"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
@@ -66,7 +66,7 @@ hash = "b9bce1472dfae2f86730886321f79f9e5c9f414c746beebf0d267b5f6eecaaed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "1882e2eeebea907000022324ed1b79fcf9db9a0438e7c7f9b953dc575f09933c"
+hash = "9acc990b70d1a8a9a3c3bdc7fdb5548d4b0bae4c2396ec69ce84fe6f302e0a99"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
@@ -90,7 +90,7 @@ hash = "043d08a5c802439ef4aa82162facbde4ac15aa227a933e3b42e54e48b6b5bbd2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "b570dee9be0ae571dd341f5ae23f11c95d5ac7c8c547ff37123fbc9469e95621"
+hash = "66585d3785c06d1b278664f889c01b6612b8586204037a6ea7b8f8288090016e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -186,11 +186,15 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "1ecfb643e06c8b23e9dd108377c90ab5dec38686b32eb54cb2c24587b9adfafe"
+hash = "46c22313231996e963e3c345563d711503a88c3c2d5329dc1804b5225d902534"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d9d1f5c1fcf681d40e8571c60b6556eeb78eda37ac04bde70f777c0a0a4e0ac1"
+hash = "8bc4a74354668b7f16749f260ce9a9b55d70e1bb035a3727203c79565018b733"
+
+[[files]]
+file = "kubejs/client_scripts/act2_automation.js"
+hash = "d6a9a6508f45aef74ac356e1847effd2570cec6c977c56c28c4182c75c375ada"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -311,6 +315,10 @@ hash = "99642411f37e375e15a8f5e7bec8f4c4659882137d96837e103e12114f215ca5"
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
 hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
+
+[[files]]
+file = "kubejs/server_scripts/act2_automation.js"
+hash = "630411bf758cddb27f783f99a16681dc76c8ce6b2be6855085f2f5b345bcd540"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"
