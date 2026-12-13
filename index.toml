@@ -238,7 +238,7 @@ hash = "06e1d09713b51bfc8a87b90faa79f151e56b5085976a18ebadfbaf37bf77ed24"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/font/bunting.png"
-hash = "c1c9d31ee905b470145c3d4405e07d4ae1f85d2284aa66616e7c5a7f36045de0"
+hash = "c516f9eefb7973518c20de8d63bcd958f4be67960e0c6bb4f3bc36f82283e331"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/coin.png"
@@ -294,11 +294,11 @@ hash = "25befacf63148f683a2e90ba04ac385835d9101732d45455624c09757e1f7054"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_day.png"
-hash = "48ea56b346bcd22f74a8ba05955b794d4054e87b7355f22b74de2bb941fe0f1a"
+hash = "01ff1d0dde12ee4349bebafe23f312b4a82f30fc977025d4eab7200b1a0b103c"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_night.png"
-hash = "eb18ef8860fa35207f7edc4bc3c399467b1d3012e956d04b215538a3ea4d6f8c"
+hash = "1534140577ffd2a8695276b1a1a6e2e0e5190e3b60dbf5531d5b726efe21fa1f"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_sky.png"
