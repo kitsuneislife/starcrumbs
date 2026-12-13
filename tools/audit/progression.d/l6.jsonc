@@ -1,0 +1,28 @@
+// P9 lote L6: Act 2 island life and the Co-op hub
+// (docs/knowledge/act2-smeltery.md, "Expansion (P9, L6)").
+{
+  "expect": {
+    // Waystones: warp stones from storm gold, witch emeralds and pearls
+    // (kubejs/server_scripts/act2_island_life.js), not act 4 amethyst.
+    "waystones:warp_stone": 2, "waystones:waystone": 2, "waystones:sharestone": 2,
+    "waystones:warp_plate": 2, "waystones:portstone": 2,
+    // Sophisticated Backpacks: each tier follows its metal (netherite needs the act 5 template).
+    "sophisticatedbackpacks:backpack": 1, "sophisticatedbackpacks:iron_backpack": 2,
+    "sophisticatedbackpacks:gold_backpack": 2, "sophisticatedbackpacks:diamond_backpack": 4,
+    "sophisticatedbackpacks:netherite_backpack": 5,
+    // Tinkers' Levelling Addon: tools that grow with you open in act 2.
+    "modifier:tinkerslevellingaddon:improvable": 2,
+    // Create Connected: kinetics at act 2, the control chip needs the deployer.
+    "create_connected:brake": 2, "create_connected:control_chip": 3
+  },
+  "stations": {
+    // Attuned shards are made by standing an item on a warp plate.
+    "waystones:warp_plate": "waystones:warp_plate",
+    "sophisticatedbackpacks:smithing_backpack_upgrade": "minecraft:smithing_table"
+  },
+  "crafting_types": [
+    "sophisticatedbackpacks:basic_backpack", "sophisticatedbackpacks:backpack_upgrade",
+    "sophisticatedbackpacks:sleeping_upgrade",
+    "sophisticatedcore:upgrade_next_tier"
+  ]
+}
