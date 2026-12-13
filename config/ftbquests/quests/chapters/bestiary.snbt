@@ -622,6 +622,30 @@
 			rewards: [{ id: "76B933631B242984", type: "xp", xp: 400 }]
 		}
 		{
+			id: "4FFA531A20474AD5"
+			x: 12.0d
+			y: 6.0d
+			shape: "circle"
+			icon: "cataclysm:ignitium_ingot"
+			title: "{modpack.quest.bestiary.l23_ignis.title}"
+			description: ["{modpack.quest.bestiary.l23_ignis.desc0}"]
+			dependencies: ["51CCD539F2D41FE5", "5F19AE3F441A8708"]
+			tasks: [{ id: "43F0F07C085A51A6", type: "kill", entity: "cataclysm:ignis", value: 2L }]
+			rewards: [{ id: "43E6B834328BCFA1", type: "xp", xp: 300 }]
+		}
+		{
+			id: "5685C9075A8E3AB2"
+			x: 14.0d
+			y: 6.0d
+			shape: "circle"
+			icon: "cataclysm:monstrous_horn"
+			title: "{modpack.quest.bestiary.l23_monstrosity.title}"
+			description: ["{modpack.quest.bestiary.l23_monstrosity.desc0}"]
+			dependencies: ["4FFA531A20474AD5", "55D0E2A8A0E73530"]
+			tasks: [{ id: "7B5DA51FB1300C21", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 2L }]
+			rewards: [{ id: "7EE933CA11A27619", type: "xp", xp: 400 }]
+		}
+		{
 			id: "66F1D4758CC65B8C"
 			x: 2.0d
 			y: 8.0d
