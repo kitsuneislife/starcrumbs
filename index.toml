@@ -181,6 +181,10 @@ file = "kubejs/server_scripts/act3_slime_brass.js"
 hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
 
 [[files]]
+file = "kubejs/server_scripts/act4_magic.js"
+hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
+
+[[files]]
 file = "kubejs/server_scripts/act4_nether.js"
 hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 
@@ -211,6 +215,10 @@ hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
 hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
+
+[[files]]
+file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
+hash = "9932fef75d4eddd9f135b46993692a7c523e2069d9c9cfc50f69e08f917173e9"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
@@ -255,6 +263,11 @@ hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
 metafile = true
 
 [[files]]
+file = "mods/azurelib.pw.toml"
+hash = "bc506bb9fa72f56d089e1abcab0e18f31722be4b511bc57ae14b100b8da591c0"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
@@ -262,6 +275,11 @@ metafile = true
 [[files]]
 file = "mods/botania.pw.toml"
 hash = "ff2aa5045d98d0303e288dd37a1613c6376d8cfe2c829219e6e7283fb86008bb"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "46d7e45a470ab4280c68c2d435214ee63a1c016c426d889d9deee049c6f39a08"
 metafile = true
 
 [[files]]
