@@ -1,0 +1,49 @@
+// P9 L7: the new creatures (docs/knowledge/hub-bestiary.md) and the Act 3
+// creature gateways. Spawn rules: kubejs/server_scripts/creatures_spawns.js
+// and the mod configs; boss loot: kubejs/data/mowziesmobs/loot_tables.
+{
+  "sources": {
+    "1": [
+      // Mowzie's lanterns drift over plains islands at night.
+      "entity:mowziesmobs:lantern", "mowziesmobs:glowing_jelly"
+    ],
+    "2": [
+      // A copper golem is built in the world: copper block, carved pumpkin,
+      // lightning rod (the rod is the act 2 marker). It drops copper.
+      "entity:friendsandfoes:copper_golem"
+    ],
+    "3": [
+      // Iceologers come to plains islands only in winter, like the powder
+      // snow of the Freezing Pit (a late act 2 winter is possible; their
+      // melt, powder snow, is the same thing a cauldron gives).
+      "entity:friendsandfoes:iceologer", "friendsandfoes:totem_of_freezing",
+      // Gateway bosses of the Act 3 pearls (the pearl recipes are ignored
+      // below); gateway rewards are not modelled as recipes.
+      "entity:mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:wrought_helmet",
+      "entity:mowziesmobs:frostmaw", "minecraft:blue_ice"
+    ],
+    "4": [
+      // The Nether: Friends & Foes citadels hold the wildfire; grottols live
+      // in deep netherrack; mutant skeletons and endermen are the only wild
+      // mutants and spawn only in the Nether.
+      "entity:friendsandfoes:wildfire", "friendsandfoes:wildfire_crown_fragment",
+      "entity:mowziesmobs:grottol",
+      "entity:mutantmonsters:mutant_skeleton", "entity:mutantmonsters:mutant_enderman",
+      "mutantmonsters:mutant_skeleton_skull",
+      "mutantmonsters:mutant_skeleton_limb", "mutantmonsters:mutant_skeleton_rib",
+      "mutantmonsters:mutant_skeleton_pelvis",
+      "mutantmonsters:mutant_skeleton_shoulder_pad",
+      // Chemical X is brewed (thick potion plus a mutant trophy); brewing is
+      // not modelled, so the mutants it makes are listed here.
+      "mutantmonsters:chemical_x", "mutantmonsters:splash_chemical_x",
+      "entity:mutantmonsters:mutant_zombie", "entity:mutantmonsters:mutant_creeper",
+      "entity:mutantmonsters:mutant_snow_golem", "entity:mutantmonsters:spider_pig",
+      "entity:mutantmonsters:creeper_minion",
+      "mutantmonsters:hulk_hammer", "mutantmonsters:creeper_shard"
+    ]
+  },
+  "ignore_recipes": {
+    "modpack:act3/gate_wrought_chamber": "Act 3 gate pearl (iron blocks, brass, slimesteel): it summons only the Ferrous Wroughtnaut, whose loot is its helm, iron blocks and brass, all act 3 or earlier",
+    "modpack:act3/gate_frozen_throne": "Act 3 gate pearl (blue ice, snow, a winter iceologer's totem): it summons strays and the Frostmaw, whose loot is zinc, blue ice and powder snow, all act 3"
+  }
+}

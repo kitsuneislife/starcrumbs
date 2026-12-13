@@ -231,6 +231,366 @@
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:ghast", "value": 2 } ],
       "rewards": [ { "type": "item", "item": "minecraft:ghast_tear", "count": 2 } ]
+    },
+    // P9 L7 (docs/knowledge/hub-bestiary.md). Kill tiers: tier II (50 kills)
+    // opens with Act 3, when the farms run by machine; tier III (250) follows.
+    // Cross-chapter dependencies draw no line, so the rows stay in their band.
+    {
+      "key": "t2_zombie",
+      "x": 2, "y": 11, "shape": "circle",
+      "icon": "minecraft:zombie_head",
+      "deps": ["act3_slime_brass/slime_seed"],
+      "title": { "en": "Zombie II", "pt": "Zumbi II" },
+      "description": {
+        "en": ["Fifty zombies. By now a farm should be doing the killing."],
+        "pt": ["Cinquenta zumbis. A esta altura, uma fazenda deveria estar matando por você."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:zombie", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:iron_ingot", "count": 8 } ]
+    },
+    {
+      "key": "t3_zombie",
+      "x": 2, "y": 12.5, "shape": "circle",
+      "icon": "minecraft:iron_block",
+      "deps": ["t2_zombie"],
+      "title": { "en": "Zombie III", "pt": "Zumbi III" },
+      "description": {
+        "en": ["Two hundred and fifty zombies: an iron mine that walks to you."],
+        "pt": ["Duzentos e cinquenta zumbis: uma mina de ferro que anda até você."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:zombie", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:iron_block", "count": 4 } ]
+    },
+    {
+      "key": "t2_drowned",
+      "x": 4, "y": 11, "shape": "circle",
+      "icon": "minecraft:trident",
+      "deps": ["act3_slime_brass/slime_seed"],
+      "title": { "en": "Drowned II", "pt": "Afogado II" },
+      "description": {
+        "en": ["Fifty drowned. Zombies that fall into water in your farm turn into them."],
+        "pt": ["Cinquenta afogados. Zumbis que caem na água da sua fazenda viram afogados."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:drowned", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:copper_ingot", "count": 16 } ]
+    },
+    {
+      "key": "t3_drowned",
+      "x": 4, "y": 12.5, "shape": "circle",
+      "icon": "minecraft:copper_block",
+      "deps": ["t2_drowned"],
+      "title": { "en": "Drowned III", "pt": "Afogado III" },
+      "description": {
+        "en": ["Two hundred and fifty drowned, and a copper roof for the whole island."],
+        "pt": ["Duzentos e cinquenta afogados, e um telhado de cobre para a ilha inteira."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:drowned", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:copper_block", "count": 8 } ]
+    },
+    {
+      "key": "t2_skeleton",
+      "x": 6, "y": 11, "shape": "circle",
+      "icon": "minecraft:skeleton_skull",
+      "deps": ["act3_slime_brass/slime_seed"],
+      "title": { "en": "Skeleton II", "pt": "Esqueleto II" },
+      "description": {
+        "en": ["Fifty skeletons. Send the rest through the Freezing Pit."],
+        "pt": ["Cinquenta esqueletos. Mande o resto pelo Poço Congelante."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:skeleton", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 32 } ]
+    },
+    {
+      "key": "t3_skeleton",
+      "x": 6, "y": 12.5, "shape": "circle",
+      "icon": "minecraft:bone_block",
+      "deps": ["t2_skeleton"],
+      "title": { "en": "Skeleton III", "pt": "Esqueleto III" },
+      "description": {
+        "en": ["Two hundred and fifty skeletons. The island grows on their bones."],
+        "pt": ["Duzentos e cinquenta esqueletos. A ilha cresce sobre os ossos deles."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:skeleton", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone_block", "count": 16 } ]
+    },
+    {
+      "key": "t2_spider",
+      "x": 8, "y": 11, "shape": "circle",
+      "icon": "minecraft:spider_eye",
+      "deps": ["act3_slime_brass/slime_seed"],
+      "title": { "en": "Spider II", "pt": "Aranha II" },
+      "description": {
+        "en": ["Fifty spiders, and string for every bow on the island."],
+        "pt": ["Cinquenta aranhas, e linha para todos os arcos da ilha."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:spider", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:string", "count": 32 } ]
+    },
+    {
+      "key": "t3_spider",
+      "x": 8, "y": 12.5, "shape": "circle",
+      "icon": "minecraft:cobweb",
+      "deps": ["t2_spider"],
+      "title": { "en": "Spider III", "pt": "Aranha III" },
+      "description": {
+        "en": ["Two hundred and fifty spiders. Enough string to wool a whole island."],
+        "pt": ["Duzentas e cinquenta aranhas. Linha para cobrir a ilha inteira de lã."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:spider", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:white_wool", "count": 32 } ]
+    },
+    {
+      "key": "t2_creeper",
+      "x": 10, "y": 11, "shape": "circle",
+      "icon": "minecraft:gunpowder",
+      "deps": ["act3_slime_brass/slime_seed"],
+      "title": { "en": "Creeper II", "pt": "Creeper II" },
+      "description": {
+        "en": ["Fifty creepers, and not one hole in the island."],
+        "pt": ["Cinquenta creepers, e nenhum buraco na ilha."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:creeper", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gunpowder", "count": 16 } ]
+    },
+    {
+      "key": "t3_creeper",
+      "x": 10, "y": 12.5, "shape": "circle",
+      "icon": "minecraft:creeper_head",
+      "deps": ["t2_creeper"],
+      "title": { "en": "Creeper III", "pt": "Creeper III" },
+      "description": {
+        "en": ["Two hundred and fifty creepers. Keep a head for the wall."],
+        "pt": ["Duzentos e cinquenta creepers. Guarde uma cabeça para a parede."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:creeper", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:creeper_head" } ]
+    },
+    {
+      "key": "t2_slime",
+      "x": 12, "y": 11, "shape": "circle",
+      "icon": "minecraft:slime_ball",
+      "deps": ["act3_slime_brass/slime_seed"],
+      "title": { "en": "Slime II", "pt": "Slime II" },
+      "description": {
+        "en": ["Fifty slimes. Every piece counts, even the smallest."],
+        "pt": ["Cinquenta slimes. Cada pedaço conta, até o menor."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:slime", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:slime_ball", "count": 16 } ]
+    },
+    {
+      "key": "t3_slime",
+      "x": 12, "y": 12.5, "shape": "circle",
+      "icon": "minecraft:slime_block",
+      "deps": ["t2_slime"],
+      "title": { "en": "Slime III", "pt": "Slime III" },
+      "description": {
+        "en": ["Two hundred and fifty slimes: the meadow runs itself."],
+        "pt": ["Duzentos e cinquenta slimes: o campo funciona sozinho."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:slime", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:slime_block", "count": 4 } ]
+    },
+    {
+      "key": "t2_stray",
+      "x": 14, "y": 11, "shape": "circle",
+      "icon": "minecraft:tipped_arrow{Potion:\"minecraft:slowness\"}",
+      "deps": ["act3_slime_brass/zinc"],
+      "title": { "en": "Stray II", "pt": "Errante II" },
+      "description": {
+        "en": ["Fifty strays out of the Freezing Pit."],
+        "pt": ["Cinquenta errantes saídos do Poço Congelante."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:stray", "value": 50 } ],
+      "rewards": [ { "type": "item", "item": "create:zinc_ingot", "count": 8 } ]
+    },
+    {
+      "key": "t3_stray",
+      "x": 14, "y": 12.5, "shape": "circle",
+      "icon": "create:zinc_block",
+      "deps": ["t2_stray"],
+      "title": { "en": "Stray III", "pt": "Errante III" },
+      "description": {
+        "en": ["Two hundred and fifty strays. Zinc is no longer the hard part."],
+        "pt": ["Duzentos e cinquenta errantes. O zinco já não é a parte difícil."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:stray", "value": 250 } ],
+      "rewards": [ { "type": "item", "item": "create:zinc_block", "count": 2 } ]
+    },
+    // P9 L7 creature pages: acts 1 to 3 on y 13.75, acts 4 and on at y 15.
+    {
+      "key": "c_lantern",
+      "x": 2, "y": 13.75, "shape": "circle",
+      "icon": "mowziesmobs:glowing_jelly",
+      "deps": ["act2_smeltery/hungry"],
+      "title": { "en": "Lantern", "pt": "Lanterna" },
+      "description": {
+        "en": ["Glowing jellies drift over the islands on dark nights and flee when hit. Melts into a &bpotion of night vision&r; drops glowing jelly, a light snack."],
+        "pt": ["Águas-vivas brilhantes flutuam sobre as ilhas em noites escuras e fogem quando atingidas. Derrete em &bpoção de visão noturna&r; derruba geleia brilhante, um lanche leve."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:lantern", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glow_berries", "count": 4 } ]
+    },
+    {
+      "key": "c_copper_golem",
+      "x": 4, "y": 13.75, "shape": "circle",
+      "icon": "friendsandfoes:copper_golem_spawn_egg",
+      "deps": ["act2_smeltery/hungry"],
+      "title": { "en": "Copper Golem", "pt": "Golem de Cobre" },
+      "description": {
+        "en": [
+          "Stack a copper block, a carved pumpkin and a lightning rod and a little golem wakes up. It presses copper buttons and slowly turns green; wax keeps it moving.",
+          "Melts into &bmolten copper&r, like an iron golem into iron."
+        ],
+        "pt": [
+          "Empilhe um bloco de cobre, uma abóbora esculpida e um para-raios e um golenzinho acorda. Ele aperta botões de cobre e fica verde aos poucos; cera mantém ele andando.",
+          "Derrete em &bcobre líquido&r, como um golem de ferro em ferro."
+        ]
+      },
+      "tasks": [ { "type": "advancement", "advancement": "friendsandfoes:adventure/summon_copper_golem" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:honeycomb", "count": 4 } ]
+    },
+    {
+      "key": "c_iceologer",
+      "x": 6, "y": 13.75, "shape": "circle",
+      "icon": "friendsandfoes:totem_of_freezing",
+      "deps": ["act3_slime_brass/freezing_pit"],
+      "title": { "en": "Iceologer", "pt": "Iceologer" },
+      "description": {
+        "en": [
+          "An illager of the cold. It comes to the islands only in &bwinter&r and throws blocks of ice from above.",
+          "Melts into &bpowder snow&r, the Freezing Pit's fuel. Each one leaves a &btotem of freezing&r, the key to the Frozen Throne."
+        ],
+        "pt": [
+          "Um illager do frio. Ele só vem às ilhas no &binverno&r e joga blocos de gelo de cima.",
+          "Derrete em &bneve fofa&r, o combustível do Poço Congelante. Cada um deixa um &btotem de congelamento&r, a chave do Trono Congelado."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "friendsandfoes:iceologer", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:snow_block", "count": 8 } ]
+    },
+    {
+      "key": "c_wroughtnaut",
+      "x": 8, "y": 13.75, "shape": "circle",
+      "icon": "mowziesmobs:wrought_helmet",
+      "deps": ["act3_slime_brass/wrought_gate"],
+      "title": { "en": "Ferrous Wroughtnaut", "pt": "Cavaleiro de Ferro Forjado" },
+      "description": {
+        "en": ["The iron knight of the Wrought Chamber. Only its back can be hurt, and only after its axe swing. A boss: it does not melt, its gate pays instead."],
+        "pt": ["O cavaleiro de ferro da Câmara Forjada. Só as costas dele se ferem, e só depois do golpe de machado. Um chefe: não derrete, o portal paga no lugar."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:ferrous_wroughtnaut", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "c_frostmaw",
+      "x": 10, "y": 13.75, "shape": "circle",
+      "icon": "minecraft:blue_ice",
+      "deps": ["act3_slime_brass/frozen_gate"],
+      "title": { "en": "Frostmaw", "pt": "Geada" },
+      "description": {
+        "en": ["The great ice ape of the Frozen Throne. It breathes frost and slams the ground. A boss: it does not melt, but it leaves a pile of blue ice."],
+        "pt": ["O grande macaco de gelo do Trono Congelado. Sopra gelo e esmaga o chão. Um chefe: não derrete, mas deixa uma pilha de gelo azul."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:frostmaw", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "c_wildfire",
+      "x": 2, "y": 15, "shape": "circle",
+      "icon": "friendsandfoes:wildfire_crown_fragment",
+      "deps": ["act3_slime_brass/seal"],
+      "title": { "en": "Wildfire", "pt": "Incêndio" },
+      "description": {
+        "en": ["The blaze queen guards the &6citadels&r of the Nether, shielded by her own blazes. Melts into &6cinder essence&r; her crown fragments make the Wildfire Crown."],
+        "pt": ["A rainha dos blazes guarda as &6cidadelas&r do Nether, protegida pelos próprios blazes. Derrete em &6essência de cinza&r; os fragmentos da coroa fazem a Coroa do Incêndio."]
+      },
+      "tasks": [ { "type": "kill", "entity": "friendsandfoes:wildfire", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:blaze_rod", "count": 4 } ]
+    },
+    {
+      "key": "c_grottol",
+      "x": 4, "y": 15, "shape": "circle",
+      "icon": "mowziesmobs:grottol_spawn_egg",
+      "deps": ["act3_slime_brass/seal"],
+      "title": { "en": "Grottol", "pt": "Grutáceo" },
+      "description": {
+        "en": ["A shy rock crab of the Nether's dark netherrack, with a diamond on its back. Only a pickaxe hurts it, and only a pickaxe kill gives the diamond."],
+        "pt": ["Um caranguejo de pedra tímido do netherrack escuro do Nether, com um diamante nas costas. Só uma picareta o fere, e só a morte por picareta dá o diamante."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:grottol", "value": 1 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "c_mutant_skeleton",
+      "x": 6, "y": 15, "shape": "circle",
+      "icon": "mutantmonsters:mutant_skeleton_skull",
+      "deps": ["act3_slime_brass/seal"],
+      "title": { "en": "Mutant Skeleton", "pt": "Esqueleto Mutante" },
+      "description": {
+        "en": ["A rare giant of the soul sand valleys. Mutants roam only the Nether. Melts into &bmolten zinc&r; its bones are trophies, and its skull brews Chemical X."],
+        "pt": ["Um gigante raro dos vales de areia das almas. Mutantes só vagam pelo Nether. Derrete em &bzinco derretido&r; os ossos são troféus, e a caveira prepara o Elemento X."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mutantmonsters:mutant_skeleton", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "create:zinc_ingot", "count": 8 } ]
+    },
+    {
+      "key": "c_mutant_enderman",
+      "x": 8, "y": 15, "shape": "circle",
+      "icon": "mutantmonsters:mutant_enderman_spawn_egg",
+      "deps": ["act3_slime_brass/seal"],
+      "title": { "en": "Mutant Enderman", "pt": "Enderman Mutante" },
+      "description": {
+        "en": ["Four arms, thrown blocks and clones. Melts into &5liquid ender&r, a pearl's worth every few hits."],
+        "pt": ["Quatro braços, blocos arremessados e clones. Derrete em &5ender líquido&r, o valor de uma pérola a cada poucos golpes."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mutantmonsters:mutant_enderman", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 4 } ]
+    },
+    {
+      "key": "c_chemical_x",
+      "x": 10, "y": 15, "shape": "circle",
+      "icon": "mutantmonsters:chemical_x",
+      "deps": ["c_mutant_skeleton"],
+      "title": { "en": "Chemical X", "pt": "Elemento X" },
+      "description": {
+        "en": [
+          "Brew a thick potion (glowstone in water) with a mutant's trophy, such as the mutant skeleton's skull, and you get &dChemical X&r. Thrown at a zombie, creeper, skeleton, enderman or snow golem, it makes a mutant.",
+          "The only way to meet a mutant at home: choose the place, and build the pit first."
+        ],
+        "pt": [
+          "Prepare uma poção espessa (pó de pedra luminosa na água) com o troféu de um mutante, como a caveira do esqueleto mutante, e você tem o &dElemento X&r. Arremessado num zumbi, creeper, esqueleto, enderman ou golem de neve, ele cria um mutante.",
+          "O único jeito de encontrar um mutante em casa: escolha o lugar e construa o poço antes."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "mutantmonsters:chemical_x" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glowstone_dust", "count": 8 } ]
+    },
+    {
+      "key": "c_mutant_zombie",
+      "x": 12, "y": 15, "shape": "circle",
+      "icon": "mutantmonsters:hulk_hammer",
+      "deps": ["c_chemical_x"],
+      "title": { "en": "Mutant Zombie", "pt": "Zumbi Mutante" },
+      "description": {
+        "en": ["Rises again after it falls, unless you burn it. Melts into &bmolten iron&r twice as fast as a zombie."],
+        "pt": ["Levanta de novo depois de cair, a menos que você o queime. Derrete em &bferro líquido&r duas vezes mais rápido que um zumbi."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mutantmonsters:mutant_zombie", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:iron_block", "count": 2 } ]
+    },
+    {
+      "key": "c_mutant_creeper",
+      "x": 14, "y": 15, "shape": "circle",
+      "icon": "mutantmonsters:creeper_shard",
+      "deps": ["c_mutant_zombie"],
+      "title": { "en": "Mutant Creeper", "pt": "Creeper Mutante" },
+      "description": {
+        "en": ["Jumps, charges and explodes more than once. Build its pit far from anything you love. Melts into &bmolten glass&r."],
+        "pt": ["Pula, investe e explode mais de uma vez. Construa o poço dele longe de tudo que você ama. Derrete em &bvidro derretido&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mutantmonsters:mutant_creeper", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gunpowder", "count": 16 } ]
     }
   ]
 }
