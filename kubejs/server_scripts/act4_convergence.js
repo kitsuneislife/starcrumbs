@@ -1,0 +1,136 @@
+// The Arcane Convergence (P10 lote L14, D-139): the Act 4 event.
+// Every full-moon night in the overworld (moon phase 0, day ticks 13000 to
+// 23000, so once every eight days) magic runs high:
+//   - the start and the end are announced to everyone (title and chat);
+//   - any monster a player kills, anywhere, drops an arcane essence one time
+//     in three;
+//   - every island may claim the repeatable "Arcane Convergence" quest once
+//     per convergence: its stage is open while the moon is full, and the
+//     quest reward runs `/act4 convergence_claim <player>`, which closes it
+//     for the whole island until the next full moon (the Summer Rush pattern
+//     of act2_island_life.js). The reward pays arcane salvage, which melts
+//     into molten mithril.
+// Nothing spawns and no block changes, so the island guard has nothing to
+// guard. Sleeping through the night ends it early, which is the players' call.
+// The scoreboard modpack_convergence mirrors the state for the console test
+// in tools/tests/act4.txt: #active 0 or 1, #serial (convergences so far).
+const L14_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+const L14_CONV_STAGE = 'arcane_convergence'
+const L14_CONV_INTERVAL = 100
+let l14ConvTicks = 0
+
+function l14ConvData(server) {
+  const data = server.persistentData
+  if (!data.contains('act4Convergence')) data.put('act4Convergence', {})
+  const conv = data.getCompound('act4Convergence')
+  if (!conv.contains('claims')) conv.put('claims', {})
+  return conv
+}
+
+// Moon phase is (day % 8); phase 0 is the full moon.
+function l14FullMoonNight(dayTime) {
+  const day = Math.floor(dayTime / 24000)
+  const time = dayTime % 24000
+  return day % 8 == 0 && time >= 13000 && time < 23000
+}
+
+function l14Island(server, player) {
+  const team = L14_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  return team != null && !team.isSpawn() ? String(team.getId()) : String(player.getUUID())
+}
+
+function l14Announce(server, key, color) {
+  server.runCommandSilent('title @a times 10 70 20')
+  server.runCommandSilent(`title @a title {"translate":"${key}.title","color":"${color}"}`)
+  server.runCommandSilent(`title @a subtitle {"translate":"${key}.subtitle","color":"gray"}`)
+  server.players.forEach(p => p.tell(Text.translate(`${key}.chat`).color(color)))
+}
+
+function l14Stage(player, open) {
+  if (!open) {
+    if (player.stages.has(L14_CONV_STAGE)) player.stages.remove(L14_CONV_STAGE)
+    return
+  }
+  if (player.stages.has(L14_CONV_STAGE)) return
+  player.stages.add(L14_CONV_STAGE)
+  try {
+    Java.loadClass('dev.ftb.mods.ftbquests.quest.task.StageTask').checkStages(player)
+  } catch (err) {
+    console.warn(`act4_convergence: stage task check skipped: ${err}`)
+  }
+}
+
+function l14ConvTick(server) {
+  const conv = l14ConvData(server)
+  const active = l14FullMoonNight(Number(server.overworld().getDayTime()))
+  const was = conv.getBoolean('active')
+  if (active && !was) {
+    conv.putInt('serial', conv.getInt('serial') + 1)
+    l14Announce(server, 'modpack.act4.convergence', 'light_purple')
+  } else if (!active && was) {
+    server.players.forEach(p => p.tell(Text.translate('modpack.act4.convergence.end').gray()))
+  }
+  conv.putBoolean('active', active)
+  server.runCommandSilent(`scoreboard players set #active modpack_convergence ${active ? 1 : 0}`)
+  server.runCommandSilent(`scoreboard players set #serial modpack_convergence ${conv.getInt('serial')}`)
+  const claims = conv.getCompound('claims')
+  server.players.forEach(p => {
+    try {
+      l14Stage(p, active && claims.getInt(l14Island(server, p)) != conv.getInt('serial'))
+    } catch (err) {
+      console.error(`act4_convergence: stage sync failed for ${p.getName().getString()}: ${err}`)
+    }
+  })
+}
+
+function l14SafeTick(server) {
+  try {
+    l14ConvTick(server)
+  } catch (err) {
+    console.error(`act4_convergence: tick failed: ${err}`)
+  }
+}
+
+ServerEvents.loaded(event => {
+  event.server.runCommandSilent('scoreboard objectives add modpack_convergence dummy')
+  l14SafeTick(event.server)
+})
+PlayerEvents.loggedIn(event => l14SafeTick(event.server))
+ServerEvents.tick(event => {
+  if (++l14ConvTicks < L14_CONV_INTERVAL) return
+  l14ConvTicks = 0
+  l14SafeTick(event.server)
+})
+
+// Monsters killed by a player during a convergence drop arcane essence.
+EntityEvents.death(event => {
+  try {
+    if (!event.source.player) return
+    const entity = event.entity
+    const conv = l14ConvData(entity.getServer())
+    if (!conv.getBoolean('active')) return
+    if (String(entity.getType().getCategory().name()) != 'MONSTER') return
+    if (Math.random() < 1 / 3) entity.block.popItem('irons_spellbooks:arcane_essence')
+  } catch (err) {
+    console.error(`act4_convergence: drop failed: ${err}`)
+  }
+})
+
+// The quest reward closes the convergence for the claimer's island before the
+// repeatable quest resets, so the stage task cannot complete twice in one night.
+ServerEvents.commandRegistry(event => {
+  const Commands = event.commands
+  const Arguments = event.arguments
+  event.register(Commands.literal('act4')
+    .requires(source => source.hasPermission(2))
+    .then(Commands.literal('convergence_claim')
+      .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
+        const server = ctx.source.getServer()
+        const player = Arguments.PLAYER.getResult(ctx, 'player')
+        const conv = l14ConvData(server)
+        const island = l14Island(server, player)
+        conv.getCompound('claims').putInt(island, conv.getInt('serial'))
+        server.players.forEach(p => { if (l14Island(server, p) == island) l14Stage(p, false) })
+        return 1
+      }))))
+})
