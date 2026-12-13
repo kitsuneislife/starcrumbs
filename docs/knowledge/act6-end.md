@@ -81,3 +81,12 @@ Recipes are unchanged from `mod_entry_gates.js` (inscriber, certus and sky stone
 
 ## Needs an in-game playtest
 Crowning effects and lore on real Tinkers gear; whether Apotheosis affixes appear on Tinkers tools; the Fellowship message; the Harbinger's difficulty against a crowned team on an island, and that the guard keeps the island intact; the credits pacing and book; the gamestage tasks completing on their own.
+
+## Expansion (P9, L10)
+Research and sources: [research note](research/notes/2026-12-12-p9-l10-act6-endgame.md). Decisions D-095 to D-103.
+
+- **AE2 add-ons** (D-095): ExtendedAE 1.4.18 (+ Glodium), MEGA Cells 2.4.6 (+ Cloth Config), AE2WTLib 15.3.3, all side both, no recipe changes; their EMC interface loot tables are emptied (`kubejs/data/{megacells,expatternprovider}/`). Optional quests in the ME row: "A Provider for Every Cast" (extended pattern provider), "One Terminal for Everything" (universal terminal), "A Million Bytes" (1M cell). Audit fragment `tools/audit/progression.d/l10.jsonc`: circuit cutter station, add-on entry items expected at act 6, the Harbinger's witherite block as an act 6 source.
+- **End structures** (D-096): YUNG's Better End Island 2.0.6 (+ YUNG's API) and Moog's End Structures 2.2.0 (+ Moog's Structure Lib), defaults. The dragon fight and exit portal stay vanilla in behaviour; the outer End gains `mes:*` builds. Airships rejected (D-097).
+- **Post-game** (D-098 to D-102): monument on victory, the endless Ascension gate, tiers and a public board, `/act6 chronicle`, boss scaling to party size, chapter "Ascension" and End bestiary pages. Details: [hub-endgame.md](hub-endgame.md). Shared helpers: `act6_end.js` exports `global.act6Core`; `act6_postgame.js` exports `global.act6Postgame` (gate position, monument, ascend, selftest).
+- **Fine-mesh pass on the open risks.** Harbinger difficulty: now scaled to the party (D-100), noted in the Last Gate quest. Island guard: explosions stay covered, but Ignis and the Monstrosity ignore the mob-griefing check (`ignore_mobgriefing = true`), which matters now that the Ascension brings them home; requested from L8 (D-103). Credits pacing: unchanged (needs a client). Shulkers: the shell quest now teaches shulker duplication, which makes shells renewable in the shared End.
+- **Commands** now: `/act6 chronicle [player]` and `/act6 ascensions` for everyone; `selftest`, `credits`, `victory`, `check`, `ascend`, `monument` at permission 2.

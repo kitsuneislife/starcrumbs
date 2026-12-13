@@ -214,6 +214,66 @@
 			rewards: [{ id: "3874C8A85E2E9B49", type: "item", item: "minecraft:ghast_tear", count: 2 }]
 		}
 		{
+			id: "1485A3E6736EB0C2"
+			x: 0.0d
+			y: 24.0d
+			shape: "circle"
+			icon: "minecraft:ender_pearl"
+			title: "{modpack.quest.bestiary.endermite.title}"
+			description: ["{modpack.quest.bestiary.endermite.desc0}"]
+			dependencies: ["68E0D7A08138BF23"]
+			tasks: [{ id: "59009948201BB63F", type: "kill", entity: "minecraft:endermite", value: 3L }]
+			rewards: [{ id: "720299BBABB74813", type: "item", item: "minecraft:ender_pearl", count: 2 }]
+		}
+		{
+			id: "4F56AFB6E22342E2"
+			x: 2.0d
+			y: 24.0d
+			shape: "circle"
+			icon: "minecraft:shulker_shell"
+			title: "{modpack.quest.bestiary.shulker.title}"
+			description: ["{modpack.quest.bestiary.shulker.desc0}"]
+			dependencies: ["1485A3E6736EB0C2", "47BDAD83BC602B13"]
+			tasks: [{ id: "582980EF83418856", type: "kill", entity: "minecraft:shulker", value: 5L }]
+			rewards: [{ id: "1A66BECF791671AD", type: "item", item: "minecraft:popped_chorus_fruit", count: 8 }]
+		}
+		{
+			id: "2B60F5F9C92C7796"
+			x: 4.0d
+			y: 24.0d
+			shape: "circle"
+			icon: "minecraft:chorus_fruit"
+			title: "{modpack.quest.bestiary.endermaptera.title}"
+			description: ["{modpack.quest.bestiary.endermaptera.desc0}"]
+			dependencies: ["4F56AFB6E22342E2"]
+			tasks: [{ id: "62A587DF5C108B5F", type: "kill", entity: "cataclysm:endermaptera", value: 5L }]
+			rewards: [{ id: "5C363DF03F81D161", type: "xp", xp: 100 }]
+		}
+		{
+			id: "12F209DAA290594D"
+			x: 6.0d
+			y: 24.0d
+			shape: "circle"
+			icon: "cataclysm:void_core"
+			title: "{modpack.quest.bestiary.ender_golem.title}"
+			description: ["{modpack.quest.bestiary.ender_golem.desc0}"]
+			dependencies: ["2B60F5F9C92C7796", "428AA53168701AFC"]
+			tasks: [{ id: "264E1999C3E72ED4", type: "kill", entity: "cataclysm:ender_golem", value: 1L }]
+			rewards: [{ id: "35B8DF998023EEF5", type: "xp", xp: 200 }]
+		}
+		{
+			id: "46D3CB784091CE7D"
+			x: 8.0d
+			y: 24.0d
+			shape: "circle"
+			icon: "cataclysm:the_harbinger_spawn_egg"
+			title: "{modpack.quest.bestiary.harbinger.title}"
+			description: ["{modpack.quest.bestiary.harbinger.desc0}"]
+			dependencies: ["12F209DAA290594D", "17A48DF805A809FD"]
+			tasks: [{ id: "2E7FADE65D96EBBF", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
+			rewards: [{ id: "6E0D9C2D0F951A9F", type: "xp", xp: 300 }]
+		}
+		{
 			id: "66F1D4758CC65B8C"
 			x: 2.0d
 			y: 8.0d
@@ -252,6 +312,18 @@
 			optional: true
 			tasks: [{ id: "3F7251B025A34A65", type: "item", item: "minecraft:zombie_head", count: 1L }, { id: "0DBD9960724506AB", type: "item", item: "minecraft:skeleton_skull", count: 1L }, { id: "5BFC700336CA2C05", type: "item", item: "minecraft:creeper_head", count: 1L }]
 			rewards: [{ id: "5CAAB651FEBB07E6", type: "xp_levels", xp_levels: 5 }, { id: "08DEC235F212FC8C", type: "item", item: "minecraft:lightning_rod", count: 1 }]
+		}
+		{
+			id: "459F33CA251C7169"
+			x: 2.0d
+			y: 16.5d
+			shape: "circle"
+			icon: "minecraft:chest"
+			title: "{modpack.quest.bestiary.l8_mimic.title}"
+			description: ["{modpack.quest.bestiary.l8_mimic.desc0}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			tasks: [{ id: "4BE7242C55AD8A7B", type: "kill", entity: "artifacts:mimic", value: 1L }]
+			rewards: [{ id: "16740E0AFD45DC05", type: "item", item: "dimdungeons:item_homeward_pearl", count: 1 }]
 		}
 	]
 	quest_links: [ ]

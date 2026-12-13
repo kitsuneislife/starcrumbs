@@ -2,15 +2,23 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/apotheosis/adventure.cfg"
-hash = "93599383c980967112b9bdbb0d416f10cb71cea89b0740aec4e7cf1c4f90314f"
+hash = "4d4fdc4902ce260d572dc300d5ed0cde07821abd78712de6b411d5b02df512dd"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
 hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
 
 [[files]]
+file = "config/aquaculture-common.toml"
+hash = "d118905e3da367e705510cd56deb8fe6b282e68c946e2b764c6788581705a7f3"
+
+[[files]]
+file = "config/artifacts/common.json5"
+hash = "9c693a64785db62ec782a0170cedc0f59ab6ffbc7b6b74884228614d0447fc33"
+
+[[files]]
 file = "config/cataclysm-common.toml"
-hash = "1d41de79d8c2c58f75b31207f6d7577d4e3481a9533d605056ecd675fcaf80b1"
+hash = "4e3d96667a2e88c9798dba0f0bc78af879b1aa8d1cd8f5494cf9e81173548c51"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -18,11 +26,11 @@ hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
 [[files]]
 file = "config/dimdungeons-common-r207.toml"
-hash = "a236995ddc55a0e85ca8141816a50b3266118f14fa7b0eb7c90666a2edf37725"
+hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "ec3aeb833f6cc85bb56af922b86d18a333533285f61da216ee8678e1ae302b1e"
+hash = "76b67c172e01e1053df1b9413c3b18793e6222da2da44603d6777cb067f6a0e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -34,7 +42,7 @@ hash = "5c1b442f578e5c4fab8b4c6b89570a767e02346983b620aa36705f68fdf8ce21"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "5cc89090d738f9e4cdba60d2725e5ed7c8264634f0e1447602b7ea686a1961fd"
+hash = "f80883a2cb322ad6f059df93d6d2ae4cecbab187fc4c2f441172723ba17eb2ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -42,23 +50,35 @@ hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
-hash = "5484de8d26457edd48270db5cf9a22a2e70dd774c220af6c6bd8aa435395ffdd"
+hash = "eb502f2222e5f18fe30e05796edcbec31cf0df244b2f93411e510a1604c17b46"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ascension.snbt"
+hash = "f55692894e9f8fdbc44010f2da29d7059d4ca2faa61790da99b6e159d2a1c834"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "819ed8e2536a61c8b91203399dba7b9b85959ddef23f02f339c288af339c146e"
+hash = "6030d0281212508e9dcba5c6248e1ef6d866567cf74e79a4b062de778a334f0e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
 hash = "991875d6d8c9608a3137e8204de2ef305e5d065f305964e310d62ce6141357fa"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/dungeons.snbt"
+hash = "1a1064626c97f42a90d9aa3bcea450ec8d6c0ac9d96852f2139fda3a3721b8d1"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
-hash = "e009fce24839ba27e303fa9621cb9a640b340a360e0c2151bc23d0c714bbcb25"
+hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
 hash = "e4981e7406e5661bd01f0b5b87b9c7ce1439f3ce020adc2cf208368889185f0a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
+hash = "7537eda13949abcc009340a4a621449b7c94c422f957e3d4692c2dfe3c24e691"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -71,6 +91,10 @@ hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
 [[files]]
 file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
+
+[[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "e67138d1168068fa5a5ab66f90f9583b87dea826b7e6c0bb77730fe76b275c06"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -94,7 +118,7 @@ hash = "b1365fe3ac602930e9bd6e4267701f8e828fc187696dc18af2274b6ad0b565b3"
 
 [[files]]
 file = "config/skyblockbuilder/starter_inventory.json5"
-hash = "2a2f2ee3be241b2dbf7a7d2a64fa4dd553bb8026f756cc26889e021317598d8a"
+hash = "20fce947fe9ac17bd5bd58e3d49a865366c5e58005a3e0d143fe28bd9be81f23"
 
 [[files]]
 file = "config/skyblockbuilder/templates.json5"
@@ -109,6 +133,10 @@ file = "config/skyblockbuilder/templates/spark.snbt"
 hash = "682c32570e81938be0a5f5f684b56aee4b197b02969ce96026e503efe0f69adc"
 
 [[files]]
+file = "config/stardewhud.json"
+hash = "06aacd9a33068777a214dbd1f0c530cea180d762eea2a6d49e5d293d80982a2e"
+
+[[files]]
 file = "config/waystones-common.toml"
 hash = "3b467c33b4a2d3538f865137b083f34b644074099773ebe08ac6f88c4eaeb075"
 
@@ -121,6 +149,10 @@ file = "defaultconfigs/irons_spellbooks-server.toml"
 hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
+file = "defaultconfigs/solcarrot-server.toml"
+hash = "917b32077adff56a8798a34dafd2cd01590edbeee034b9d93430d04de93d6118"
+
+[[files]]
 file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "add95b0b8a3779ba84b5f5c631a24d0ac895cce27a00a9fa9183fa19923194ba"
 
@@ -130,19 +162,47 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "9c93e94499bce0f92e5017332d381e1c5b3505c826a0b76eca11ac5439abaaa7"
+hash = "3e4b0306f02194f34846e7f9e2a65436c547539d8507a9d800cdcc3147c015f7"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "2c82bdf587e5733a6010daf6024fafd53b808cdc04a257a18fd7e1a759291eef"
+hash = "f130aee6719d43c7fdf33d1aba35dc7878224d7f0b74839d84153e60b1b85667"
+
+[[files]]
+file = "kubejs/client_scripts/seasons_jei.js"
+hash = "aae8918b66ff9900552c2a583ee709a9604aa035d387e5ae1d4f7e9887d6311a"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "f2607fcd5ed028cfda66d02f7f89517ee7ae7368cf8a16c0d9db07872b6a56f3"
 
 [[files]]
+file = "kubejs/data/aquaculture/loot_tables/box/box.json"
+hash = "4921fd8edbda029c4ccaea5a09e5e3a1f3250d7e9c4a84b42d545e1b038a574c"
+
+[[files]]
+file = "kubejs/data/aquaculture/loot_tables/box/lockbox.json"
+hash = "729eb52afa54fd918d0ec0e53ed03304d289e66501c7538965a3b296214370f1"
+
+[[files]]
+file = "kubejs/data/aquaculture/loot_tables/box/treasure_chest.json"
+hash = "d2b54ace125dfbd4258df0a7d691b4dad65feaa858455ab8514cd72cb0075364"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_tables/artifact.json"
+hash = "763895ce310c2980b8a7ef12397bed4a69e25409d0821e500559e8b5ceaedec8"
+
+[[files]]
 file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
 hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_easy.json"
+hash = "02679a6bb773bc6491074ab818f3f56f874c302ce57c595e39d7e1822871e437"
+
+[[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_hard.json"
+hash = "ea4b5c554e587c9e7c2922ec72787d9ad266318c48967abbf24749d533407301"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json"
@@ -153,8 +213,24 @@ file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_hard.json"
 hash = "203f86e57df166e62781547087958f0d16ce13c95841f3cd3b749b3c9f9529d3"
 
 [[files]]
+file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_crazy.json"
+hash = "841b505d9179aacd269480ae081d3180d1e706db3842a16f611269a94ad2bdbb"
+
+[[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_lucky.json"
 hash = "6ba4d8a597022181e2007374a63724efb74c38a8695c6e77450d0c0669da8561"
+
+[[files]]
+file = "kubejs/data/expatternprovider/loot_tables/blocks/ex_emc_interface.json"
+hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
+
+[[files]]
+file = "kubejs/data/megacells/loot_tables/blocks/mega_emc_interface.json"
+hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_tables/blocks/grass.json"
+hash = "57740a64dc00d5fa874b1df5ef8c2d3cde944b5f0f39cfe969f7f08f143d25f3"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
@@ -163,6 +239,10 @@ hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
 hash = "aa8d7eb1cd6e6c7c3e9729337c5aa3ec36d1af45a56b79a8990b491fa091e9b5"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/ascension.json"
+hash = "e4141165c10495dee6efdcf610e81dba6b8a753f0b8d9f8b4116ff6515309b1a"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
@@ -193,6 +273,10 @@ file = "kubejs/server_scripts/act3_slime_brass.js"
 hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
 
 [[files]]
+file = "kubejs/server_scripts/act4_magic.js"
+hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
+
+[[files]]
 file = "kubejs/server_scripts/act4_nether.js"
 hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 
@@ -202,11 +286,19 @@ hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
-hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
+hash = "4914bf6c3d753f58fac381145aded4db0bb79663091a916a8d588919c27e4ee4"
+
+[[files]]
+file = "kubejs/server_scripts/act6_postgame.js"
+hash = "792b859299cd95208db0f9de30fd15a62a5123103ac098843aa6f03e7287e51f"
 
 [[files]]
 file = "kubejs/server_scripts/coop_hub.js"
 hash = "94f152ce95f1686ae0f77be67e83adbd87e9955c295f74b33dbe0e643063fc97"
+
+[[files]]
+file = "kubejs/server_scripts/dungeons_loot.js"
+hash = "986380746be07d51f13561065d245495478b7192bc8a8b939b8825750e485764"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
@@ -215,6 +307,14 @@ hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
 hash = "b07a145092b207a0762c700c951443306b39352a529f9e397c2268502f5a512e"
+
+[[files]]
+file = "kubejs/server_scripts/seasons_almanac.js"
+hash = "ab14b373239f28d626b58842b7bf481c860fdf3da9193b8eb3a17f3bf19e03c8"
+
+[[files]]
+file = "kubejs/server_scripts/seasons_kitchen.js"
+hash = "2a50d2d8c42ff6980a7e6c3dd3fa68fd8686b344ccf10bf78c3cdd062ca8d102"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_items.js"
@@ -227,6 +327,10 @@ hash = "9b8996498ec64dd33ccea74b77357b6d765b841e45bbd85c721cdce3ba57fd89"
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
 hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
+
+[[files]]
+file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
+hash = "9932fef75d4eddd9f135b46993692a7c523e2069d9c9cfc50f69e08f917173e9"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
@@ -265,8 +369,28 @@ hash = "793693a85f3c87d4e899ee0c58deabc53690bf5a70f17343f28fd5063ce8a1e1"
 metafile = true
 
 [[files]]
+file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
+hash = "36c1d9057db42df7c2573c8673bef9a2d6ac0c43599ee0f8209573bbd3dd3bcf"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "50ef20cead6c51577f6698e6d2e63cdb11fb460d08a56517bdd99520a756a28a"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
+metafile = true
+
+[[files]]
+file = "mods/azurelib.pw.toml"
+hash = "bc506bb9fa72f56d089e1abcab0e18f31722be4b511bc57ae14b100b8da591c0"
 metafile = true
 
 [[files]]
@@ -280,8 +404,18 @@ hash = "ff2aa5045d98d0303e288dd37a1613c6376d8cfe2c829219e6e7283fb86008bb"
 metafile = true
 
 [[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "46d7e45a470ab4280c68c2d435214ee63a1c016c426d889d9deee049c6f39a08"
+metafile = true
+
+[[files]]
 file = "mods/catalogue.pw.toml"
 hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
@@ -320,6 +454,11 @@ hash = "d74c24dc8f27226c5aafecf82718dbc03f261d4ddbc2008ba388120a152753bb"
 metafile = true
 
 [[files]]
+file = "mods/create-wizardry.pw.toml"
+hash = "39bb49bbc9d9dae23c1d5313b52b9faeb36dcc0e08bfb56b2d109d5fb32a20eb"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
 metafile = true
@@ -352,6 +491,16 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
+metafile = true
+
+[[files]]
+file = "mods/extended-ae.pw.toml"
+hash = "5736f5e97d55b11b47aba1ef93c9c15bfcd107223aa9026a181212d26485c80a"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
 
 [[files]]
@@ -400,6 +549,11 @@ hash = "71f185e62d546881244d4b5a213ebc3d2d6df14b0218c0e5dd6426fcb22cb55f"
 metafile = true
 
 [[files]]
+file = "mods/glodium.pw.toml"
+hash = "ce26e71a01dc450b60d754bc44675915e8a54f2bb6db215a76a21e43fad3d44e"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "7cbc557e23729a2ab1a0dfa8832359edb640a9c4b2f1919e7c43cd5c7ccfdf3c"
 metafile = true
@@ -427,6 +581,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "4ddbcb4b40cfb767f4b57e031c9e7c2aabd99b3ee172e9639f79367428f1fd0c"
 metafile = true
 
 [[files]]
@@ -460,6 +619,16 @@ hash = "8fab7911c6499975adaf9193d2afc760b8e35159615e506d748df16a236b0592"
 metafile = true
 
 [[files]]
+file = "mods/mega.pw.toml"
+hash = "d9d3fe576eb7a4e3a2c7c08ecade6a000ca15cc07a1fe9444d2a37cce8f27f2f"
+metafile = true
+
+[[files]]
+file = "mods/mes-moogs-end-structures.pw.toml"
+hash = "8a12dee17f1a4975ab1a4ef785375e68c73837452976efcea7cf62b51aa5ee69"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "ce79018f8560114e1412cf2870cfe8302348dea156041f938eb224d942ab0e16"
 metafile = true
@@ -467,6 +636,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
+metafile = true
+
+[[files]]
+file = "mods/moogs-structure-lib.pw.toml"
+hash = "a90b1a9bdd84b188637cbff88b15479c7b1b52202c0785f92a2de200da0b1ff0"
 metafile = true
 
 [[files]]
@@ -525,6 +699,11 @@ hash = "24a6f971c37b4d8c0649bdc76758e0a65ee7306961697adc031d0519e0283dcd"
 metafile = true
 
 [[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "f49c7302f7a044aae67740fac3a7558ca2f26b3a89a69a3940d516a40e3b75b7"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
 hash = "86a8342a11a6d7a0d5333ea6a2c80ff3d6aafc61ac4c950ba8313f950f74bf42"
 metafile = true
@@ -537,6 +716,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "0be4976227df8e261fd362889bf8e85b93e224d1b1c3cd2a11b73a9de3b64083"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-carrot-edition.pw.toml"
+hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
 metafile = true
 
 [[files]]
@@ -572,4 +756,19 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1dc6ca31c7b6912c494caa2a4f5f9f7250af50fbeb9ce9141ae9b741f9861987"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "152c6732da180e958fb29f492bae2e468d4dfd423ce4d3d0d31ef31c2eec6c61"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "d9e05e164bb61c2bcecc58702c46e59c2721928a3b355050d1e84736d74fe6fc"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "3ca605850961bbfb53cd2737349acb6cff01e452cce9f32c2da6c0593d89eda7"
 metafile = true

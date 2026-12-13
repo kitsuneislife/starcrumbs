@@ -1,0 +1,21 @@
+// Bestiary pages for mobs added by P9 lote L8 (rows y 16.5 to 19).
+// The mimic comes with Artifacts: Dimensional Dungeons spawns it in place of
+// some lucky chests (docs/knowledge/hub-dungeons.md).
+{
+  "extends": "bestiary",
+  "quests": [
+    {
+      "key": "l8_mimic",
+      "x": 2, "y": 16.5, "shape": "circle",
+      "icon": "minecraft:chest",
+      "deps": ["intro"],
+      "title": { "en": "Mimic", "pt": "Mímico" },
+      "description": {
+        "en": ["Waits in dungeons where a lucky chest should be, and bites anyone who opens it. It hops after you, and it always drops an &dartifact&r."],
+        "pt": ["Espera nas masmorras onde deveria haver um baú da sorte, e morde quem tenta abri-lo. Pula atrás de você, e sempre deixa um &dartefato&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "artifacts:mimic", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "dimdungeons:item_homeward_pearl" } ]
+    }
+  ]
+}

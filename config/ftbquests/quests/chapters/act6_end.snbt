@@ -119,7 +119,7 @@
 			y: 3.0d
 			icon: "minecraft:shulker_shell"
 			title: "{modpack.quest.act6_end.shulker.title}"
-			description: ["{modpack.quest.act6_end.shulker.desc0}", "{modpack.quest.act6_end.shulker.desc1}"]
+			description: ["{modpack.quest.act6_end.shulker.desc0}", "{modpack.quest.act6_end.shulker.desc1}", "", "{modpack.quest.act6_end.shulker.desc3}"]
 			dependencies: ["47BDAD83BC602B13"]
 			tasks: [{ id: "3E60A22C2D336F2A", type: "item", item: "minecraft:shulker_shell", count: 8L }]
 			rewards: [{ id: "2C619CA8A117E7B8", type: "item", item: "minecraft:shulker_box", count: 1 }]
@@ -381,6 +381,41 @@
 			optional: true
 			tasks: [{ id: "5BB13CF20B7D4FDD", type: "item", item: "ae2:spatial_io_port", count: 1L }]
 			rewards: [{ id: "682F230FF07D4E13", type: "xp", xp: 100 }]
+		}
+		{
+			id: "757609E2D6F11A6A"
+			x: 14.0d
+			y: 13.0d
+			icon: "expatternprovider:ex_pattern_provider"
+			title: "{modpack.quest.act6_end.ex_provider.title}"
+			description: ["{modpack.quest.act6_end.ex_provider.desc0}", "{modpack.quest.act6_end.ex_provider.desc1}"]
+			dependencies: ["0AF983FFECBEE702"]
+			tasks: [{ id: "0AB872AC182F2F04", type: "item", item: "expatternprovider:ex_pattern_provider", count: 1L }]
+			rewards: [{ id: "2EA2AB6D15E536AA", type: "item", item: "ae2:blank_pattern", count: 16 }]
+		}
+		{
+			id: "30A44CF219D902F8"
+			x: 10.0d
+			y: 14.5d
+			icon: "ae2wtlib:wireless_universal_terminal"
+			title: "{modpack.quest.act6_end.universal_terminal.title}"
+			description: ["{modpack.quest.act6_end.universal_terminal.desc0}", "{modpack.quest.act6_end.universal_terminal.desc1}"]
+			dependencies: ["6F0B984D1E9353AC"]
+			optional: true
+			tasks: [{ id: "6CC4AF5E5BD78CCE", type: "item", item: "ae2wtlib:wireless_universal_terminal", count: 1L, match_nbt: false }]
+			rewards: [{ id: "594A7DEAFC649F79", type: "xp", xp: 200 }]
+		}
+		{
+			id: "0BAD1C2DA9D7A332"
+			x: 12.0d
+			y: 14.5d
+			icon: "megacells:item_storage_cell_1m"
+			title: "{modpack.quest.act6_end.mega_cell.title}"
+			description: ["{modpack.quest.act6_end.mega_cell.desc0}", "{modpack.quest.act6_end.mega_cell.desc1}"]
+			dependencies: ["3437A42811D5605F"]
+			optional: true
+			tasks: [{ id: "0FA5A388DDAAF14E", type: "item", item: "megacells:item_storage_cell_1m", count: 1L }]
+			rewards: [{ id: "3D2C884DCA1146BD", type: "xp", xp: 200 }]
 		}
 		{
 			id: "428AA53168701AFC"

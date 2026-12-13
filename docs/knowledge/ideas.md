@@ -32,6 +32,14 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Diamonds from cobalt.** Cobalt ore leaves molten diamond in the smeltery; the gem cast quest reward turns the act's mining into diamonds. [Tinkers default, measured in the dump]
 - **Boss trophies.** Ignis' ignitium goes into the Wakening Ember instead of a weapon that would outclass Tinkers. [built]
 - **To consider:** Ignis re-summoned with burning ashes on its altar as a repeatable team fight [unverified]; a Bestiary tier for Cataclysm bosses.
+- **Built in P9 L8:** fortresses rebuilt by YUNG's (blaze spawner kept), Ignis fragments into the Ignis spell book, Create: Wizardry for spell automation, Ignis and Monstrosity rematches as repeatable key quests. See [act4-nether.md](act4-nether.md), "Expansion (P9, L8)".
+- **To consider (L8):** a blaze spell book quest row that walks inks, the scroll forge and Create: Wizardry's mana as one automation line; a Blaze Caster that fires a fire spell at a blaze spawner farm.
+
+## Dungeons (built in P9 L8, see [hub-dungeons.md](hub-dungeons.md))
+- **Built:** act-bound advanced loot, Artifacts as dungeon curios and mimics, affixed gear as Tinkers salvage, delves that pay the next key, boss rematches.
+- **Affixed Tinkers tools as rare loot.** A loot function in a KubeJS loot modifier that builds a random-material Tinkers tool and gives it affixes (the selftest already does both) for the hard advanced chest: a Tinkers reward from a dungeon instead of vanilla gear.
+- **Burning dungeon tables.** Theme dungeons use the basic tables; a KubeJS loot modifier keyed on the dungeon's theme could give the act 5 burning theme its own table (L9).
+- **Dungeon depth record.** A scoreboard of keys spent per team, shown at the spawn hub.
 
 ## Act 5 "Blaze" (built in P6, see [act5-blaze.md](act5-blaze.md))
 - **Built:** Blood Calls Blood (superheated mixing multiplies blazing blood from lava), Magma Tide (a gateway of magma cubes that may melt in the smeltery), The Ancient Forge (a boss gateway that pays in debris and the netherite template), the Twelve-Eyed Gate (crafted End portal frames, eyes sealed until the act gate), ichor from blood, knightslime before the End, and the emerald Market (D-033).
@@ -40,6 +48,12 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Debris leaderboard.** The Ancient Forge could count wins per island on a scoreboard shown at the spawn hub, a friendly race between teams.
 - **Blood-fed blaze burners.** A Create filling recipe that superheats a burner with blazing blood instead of blaze cakes, to make the loop fully hands-off.
 
+## Seasons & Kitchen (built in P9 L5, see [hub-seasons-kitchen.md](hub-seasons-kitchen.md))
+- **Built: the Island Almanac.** A KubeJS poll of Serene Seasons turns each season into a title, a stage and a festival; the late-autumn warning is the "Before the frost" idea, made a real quest with crates. [console-tested] D-047
+- **Built: festivals once per season.** Four repeatable quests (picnic, barbecue, harvest supper, winter feast) consume seasonal dishes; a wandering trader comes as the guest. [festival flow needs a playtest]
+- **Proposed: festival leaderboard.** Count festivals held per island on a scoreboard at the spawn hub, a friendly race like the debris leaderboard. Risk: none known [inferred].
+- **Proposed: greenhouse showcase.** A quest that checks a crop growing in winter under glass, through a KubeJS block check near the player. Risk: needs a reliable "crop is fertile" read from Serene Seasons [unverified].
+- **Proposed: the fishing derby.** Aquaculture fish weights (off by default) could drive a summer contest between teams. Risk: weights change food values and fish mounts [unverified].
 ## Hubs (proposed)
 - **Emeralds as the Market.** Witch emeralds pay for a quest-book shop (item tasks that take emeralds, give rare items or dungeon keys). It needs no coin mod and gives the witch farm a purpose. A candidate answer for P3-T6.
 - **Bestiary tiers.** 10, 50 and 250 kills per mob, each tier with a better reward, so long-running farms keep paying off.
@@ -50,6 +64,8 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Built: The Fellowship.** The Last Gate refuses to open until every online teammate is crowned and standing near the summoner.
 - **Built: The Last Gate.** A six-wave Gateways trial on the home island, one wave per act, ending on the Harbinger.
 - **Built: The Chronicle.** The first day of each milestone per team rolls as credits and becomes a written book.
-- **Proposed: Island monument.** On victory, place a dragon head on a purpur pillar at the island spawn, with a sign naming the day.
-- **Proposed: New Game+ gate.** A harder repeatable Last Gate (Ignis and the Netherite Monstrosity as extra waves) for teams that want more after the credits.
-- **Proposed: Chronicle sharing.** `/act6 chronicle` prints the team's chronicle in chat, so a team can compare with another island at the hub.
+- **Built (P9 L10): Island monument.** On victory, a purpur pillar with a dragon head and a sign naming the team and day rises where the gate stood. See [hub-endgame.md](hub-endgame.md).
+- **Built (P9 L10): New Game+ gate.** The Ascension: an endless gate that calls back Ignis, the Netherite Monstrosity and the Harbinger, with team tiers and a public board.
+- **Built (P9 L10): Chronicle sharing.** `/act6 chronicle [player]` prints a team's chronicle in chat.
+- **Proposed: Ascension seasons.** Reset the board on a date and keep a "hall of seasons" in the chronicle, so long servers stay competitive.
+- **Proposed: Monument upgrades.** Each Ascension tier adds a block to the monument (end rod crown, beacon at tier IV).

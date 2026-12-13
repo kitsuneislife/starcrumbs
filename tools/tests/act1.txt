@@ -1,0 +1,68 @@
+# Act 1 and Seasons & Kitchen checks (P9-L5), run by: pwsh tools/smoke-server.ps1 -Tests
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`.
+forceload add 0 0 32 32
+
+# Island Almanac (kubejs/server_scripts/seasons_almanac.js): it polls the
+# Serene Seasons state every 100 ticks and mirrors it in the scoreboard
+# modpack_almanac (#season 0-3, #sub 0-11, #serial counts season changes).
+season set mid_winter
+@wait 120
+execute if score #season modpack_almanac matches 3 run say TEST PASS almanac reads winter
+execute unless score #season modpack_almanac matches 3 run say TEST FAIL almanac did not read winter
+execute if score #serial modpack_almanac matches 1.. run say TEST PASS almanac counted a season change
+execute unless score #serial modpack_almanac matches 1.. run say TEST FAIL almanac season serial did not move
+season set late_autumn
+@wait 120
+execute if score #sub modpack_almanac matches 8 run say TEST PASS almanac reads late autumn
+execute unless score #sub modpack_almanac matches 8 run say TEST FAIL almanac did not read late autumn
+season set early_spring
+@wait 120
+execute if score #season modpack_almanac matches 0 run say TEST PASS almanac back to spring
+execute unless score #season modpack_almanac matches 0 run say TEST FAIL almanac did not return to spring
+
+# Aquaculture boxes (kubejs/data/aquaculture/loot_tables/box): fishing is not
+# a metal sieve (D-048). The stock treasure chest gives iron, gold, diamond
+# and emerald often; the overrides give none of them, nor coal or slime.
+kill @e[type=minecraft:item]
+fill 12 199 12 20 199 20 minecraft:glass
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/box
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/lockbox
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+loot spawn 16 200 16 loot aquaculture:box/treasure_chest
+execute if entity @e[type=minecraft:item,x=0,y=180,z=0,dx=32,dy=40,dz=32] run say TEST PASS fishing boxes drop loot
+execute unless entity @e[type=minecraft:item,x=0,y=180,z=0,dx=32,dy=40,dz=32] run say TEST FAIL fishing boxes dropped nothing
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:iron_ingot"}}] run say TEST FAIL fishing box gave minecraft:iron_ingot
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:iron_nugget"}}] run say TEST FAIL fishing box gave minecraft:iron_nugget
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:gold_ingot"}}] run say TEST FAIL fishing box gave minecraft:gold_ingot
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:gold_nugget"}}] run say TEST FAIL fishing box gave minecraft:gold_nugget
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:diamond"}}] run say TEST FAIL fishing box gave minecraft:diamond
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:emerald"}}] run say TEST FAIL fishing box gave minecraft:emerald
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:coal"}}] run say TEST FAIL fishing box gave minecraft:coal
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:slime_ball"}}] run say TEST FAIL fishing box gave minecraft:slime_ball
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:sugar_cane"}}] run say TEST FAIL fishing box gave minecraft:sugar_cane
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:quartz"}}] run say TEST FAIL fishing box gave minecraft:quartz
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:bucket"}}] run say TEST FAIL fishing box gave minecraft:bucket
+execute unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:iron_ingot"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:gold_ingot"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:diamond"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:emerald"}}] run say TEST PASS fishing boxes give no metal or gems
+kill @e[type=minecraft:item]
+fill 12 199 12 20 199 20 minecraft:air
+forceload remove 0 0 32 32

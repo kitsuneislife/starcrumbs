@@ -8,6 +8,7 @@
 - `packwiz.exe` lives in `~/.local/bin` and is not on the Bash PATH; call it by its full path.
 - After any file change, run `packwiz refresh` and commit `index.toml` and `pack.toml` with the change they describe. To split two changes into two commits, take one file out of the tree, refresh and commit, then put it back and refresh again.
 - A config copied from `run/server` has CRLF endings on Windows; normalize it to LF before `packwiz refresh`, or the hash in `index.toml` stops matching after git normalizes the file and the smoke test fails with `Hash invalid`.
+- A synced file edited after `packwiz refresh` makes the smoke test fail in packwiz-installer with `<file>: Update cancelled by user!` (or `Hash invalid!` for a mod jar mid-download). Refresh right before every smoke run and edit nothing synced while it runs. Parallel lotes share the scratchpad, so give smoke logs a lote prefix (`l8_smoke.log`).
 
 ## PowerShell 7 (primarina has no Python or Node)
 - `@{}` hashtables are case-insensitive: legend keys `s` and `S` collided, so stone became sand. Use `[hashtable]::new([StringComparer]::Ordinal)`.

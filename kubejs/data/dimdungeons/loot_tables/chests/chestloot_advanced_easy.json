@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "modpack:act4_advanced_easy",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:quartz", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } }] },
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:glowstone_dust", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } }] },
+        { "type": "minecraft:item", "name": "minecraft:blaze_rod", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:magma_cream", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:ghast_tear", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "minecraft:nether_wart", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:crying_obsidian", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "tconstruct:raw_cobalt", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "irons_spellbooks:arcane_essence", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "mysticalagriculture:prosperity_shard", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "apotheosis:gem_dust", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:enchanted_book", "weight": 6, "functions": [{ "function": "minecraft:enchant_randomly" }] },
+        { "type": "minecraft:item", "name": "dimdungeons:item_homeward_pearl", "weight": 3 },
+        { "type": "minecraft:item", "name": "dimdungeons:item_secret_bell", "weight": 2 },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/kit_random", "weight": 5 },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/trophy_1", "weight": 2 },
+        { "type": "apotheosis:random_affix_item", "weight": 4, "min_rarity": "uncommon", "max_rarity": "rare", "entries": ["apotheosis:the_nether/iron_sword", "apotheosis:the_nether/iron_axe", "apotheosis:the_nether/iron_pickaxe", "apotheosis:the_nether/iron_helmet", "apotheosis:the_nether/iron_chestplate", "apotheosis:the_nether/iron_leggings", "apotheosis:the_nether/iron_boots", "apotheosis:the_nether/golden_sword", "apotheosis:the_nether/golden_axe", "apotheosis:the_nether/golden_helmet", "apotheosis:the_nether/golden_chestplate", "apotheosis:the_nether/bow", "apotheosis:the_nether/crossbow", "apotheosis:the_nether/shield"] },
+        { "type": "apotheosis:random_gem", "weight": 3, "min_rarity": "uncommon", "max_rarity": "rare" },
+        { "type": "minecraft:loot_table", "name": "artifacts:artifact", "weight": 2 }
+      ]
+    }
+  ]
+}
