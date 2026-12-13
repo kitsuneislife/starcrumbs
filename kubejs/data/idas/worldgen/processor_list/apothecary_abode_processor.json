@@ -1,0 +1,544 @@
+{
+  "processors": [
+    {
+      "processor_type": "idas:waterlogging_fix_processor"
+    },
+    {
+      "processor_type": "integrated_api:spawner_randomizing_processor",
+      "integrated_api_spawner_resourcelocation": "idas:pillager",
+      "valid_block_light_level": {
+        "min_inclusive": 0,
+        "max_inclusive": 7
+      },
+      "delay": 20,
+      "max_nearby_entities": 6,
+      "max_spawn_delay": 800,
+      "min_spawn_delay": 200,
+      "required_player_range": 16,
+      "spawn_count": 4,
+      "spawn_range": 4
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:iron_block",
+      "output_block": "create:industrial_iron_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:raw_iron_block",
+      "output_block": "create:crimsite",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:gold_block",
+      "output_block": "create:polished_cut_ochrum",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:raw_gold_block",
+      "output_block": "create:ochrum",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:raw_copper_block",
+      "output_block": "create:veridium",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:emerald_block",
+      "output_block": "create:polished_cut_veridium",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:diamond_block",
+      "output_block": "create:polished_cut_asurine",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:lapis_block",
+      "output_block": "create:polished_cut_asurine",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:redstone_block",
+      "output_block": "create:polished_cut_crimsite",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "create:brass_block",
+      "output_block": "create:polished_cut_ochrum",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "create:zinc_block",
+      "output_block": "create:polished_cut_asurine",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "create:raw_zinc_block",
+      "output_block": "create:asurine",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:anvil",
+      "output_block": "minecraft:grindstone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:chipped_anvil",
+      "output_block": "minecraft:grindstone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:damaged_anvil",
+      "output_block": "minecraft:grindstone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:lodestone",
+      "output_block": "minecraft:chiseled_stone_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:jukebox",
+      "output_block": "minecraft:note_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:gilded_blackstone",
+      "output_block": "minecraft:blackstone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:amethyst_block",
+      "output_block": "minecraft:purpur_block",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:small_amethyst_bud",
+      "output_block": "minecraft:air",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:medium_amethyst_bud",
+      "output_block": "minecraft:air",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:large_amethyst_bud",
+      "output_block": "minecraft:air",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:amethyst_cluster",
+      "output_block": "minecraft:air",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:lightning_rod",
+      "output_block": "minecraft:end_rod",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:nether_gold_ore",
+      "output_block": "minecraft:netherrack",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:nether_quartz_ore",
+      "output_block": "minecraft:netherrack",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:iron_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_iron_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:copper_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_copper_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:gold_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_gold_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:diamond_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_diamond_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:emerald_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_emerald_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:lapis_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_lapis_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:redstone_ore",
+      "output_block": "minecraft:stone",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:deepslate_redstone_ore",
+      "output_block": "minecraft:deepslate",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:copper_block",
+      "output_block": "create:copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cut_copper",
+      "output_block": "create:copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cut_copper_stairs",
+      "output_block": "create:copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:cut_copper_slab",
+      "output_block": "create:copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:exposed_copper",
+      "output_block": "create:exposed_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:exposed_cut_copper",
+      "output_block": "create:exposed_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:exposed_cut_copper_stairs",
+      "output_block": "create:exposed_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:exposed_cut_copper_slab",
+      "output_block": "create:exposed_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:weathered_copper",
+      "output_block": "create:weathered_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:weathered_cut_copper",
+      "output_block": "create:weathered_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:weathered_cut_copper_stairs",
+      "output_block": "create:weathered_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:weathered_cut_copper_slab",
+      "output_block": "create:weathered_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oxidized_copper",
+      "output_block": "create:oxidized_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oxidized_cut_copper",
+      "output_block": "create:oxidized_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oxidized_cut_copper_stairs",
+      "output_block": "create:oxidized_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:oxidized_cut_copper_slab",
+      "output_block": "create:oxidized_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_copper_block",
+      "output_block": "create:waxed_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_cut_copper",
+      "output_block": "create:waxed_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_cut_copper_stairs",
+      "output_block": "create:waxed_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_cut_copper_slab",
+      "output_block": "create:waxed_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_exposed_copper",
+      "output_block": "create:waxed_exposed_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_exposed_cut_copper",
+      "output_block": "create:waxed_exposed_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_exposed_cut_copper_stairs",
+      "output_block": "create:waxed_exposed_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_exposed_cut_copper_slab",
+      "output_block": "create:waxed_exposed_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_weathered_copper",
+      "output_block": "create:waxed_weathered_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_weathered_cut_copper",
+      "output_block": "create:waxed_weathered_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_weathered_cut_copper_stairs",
+      "output_block": "create:waxed_weathered_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_weathered_cut_copper_slab",
+      "output_block": "create:waxed_weathered_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_oxidized_copper",
+      "output_block": "create:waxed_oxidized_copper_shingles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_oxidized_cut_copper",
+      "output_block": "create:waxed_oxidized_copper_tiles",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_oxidized_cut_copper_stairs",
+      "output_block": "create:waxed_oxidized_copper_tile_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "minecraft:waxed_oxidized_cut_copper_slab",
+      "output_block": "create:waxed_oxidized_copper_tile_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_iron_bricks",
+      "output_block": "create:cut_crimsite_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_iron_bricks_slab",
+      "output_block": "create:cut_crimsite_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_iron_bricks_vertical_slab",
+      "output_block": "create:cut_crimsite_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_iron_bricks_stairs",
+      "output_block": "create:cut_crimsite_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_iron_bricks_wall",
+      "output_block": "create:cut_crimsite_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_gold_bricks",
+      "output_block": "create:cut_ochrum_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_gold_bricks_slab",
+      "output_block": "create:cut_ochrum_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_gold_bricks_vertical_slab",
+      "output_block": "create:cut_ochrum_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_gold_bricks_stairs",
+      "output_block": "create:cut_ochrum_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_gold_bricks_wall",
+      "output_block": "create:cut_ochrum_brick_wall",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_copper_bricks",
+      "output_block": "create:cut_veridium_bricks",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_copper_bricks_slab",
+      "output_block": "create:cut_veridium_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_copper_bricks_vertical_slab",
+      "output_block": "create:cut_veridium_brick_slab",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_copper_bricks_stairs",
+      "output_block": "create:cut_veridium_brick_stairs",
+      "probability": 1.0
+    },
+    {
+      "processor_type": "integrated_api:random_replace_with_properties_processor",
+      "input_block": "quark:raw_copper_bricks_wall",
+      "output_block": "create:cut_veridium_brick_wall",
+      "probability": 1.0
+    }
+  ]
+}

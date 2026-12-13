@@ -250,11 +250,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "d5479dc67e50cd3ebe200ef6772944d0b2099aa93eb02c96ea5d75c5d486d92e"
+hash = "f13463f1ecd0f5731a7db35c77a7b1c3be5e9de6ff840e1641fbd818540e4924"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "75cae35a776e7dddc9e8db15e295359f18f8f3d88c93ca8012910cd71076f2a5"
+hash = "faedfd879c6289120321cb87cf01a30915341f459bfb30a329570d77eb53c98a"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -438,11 +438,11 @@ hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
-hash = "5a4280d6d021079654278076b0499d68217d5e24a1a1d6e8e3447c2e99dea61d"
+hash = "10c12c3406692372c877ef4289b349aee2112e93d9409ecd6c690d73851f875f"
 
 [[files]]
 file = "kubejs/client_scripts/act2_purpose.js"
-hash = "39368961de688de53b7c5681ef4cfb80eb1558b860b7e0dac315c0bd192430ed"
+hash = "cebce6af4fba79548945a9a622d2b9484427405b319c03516e8c3533fa6b5137"
 
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
@@ -621,6 +621,54 @@ file = "kubejs/data/idas/tags/worldgen/biome/has_structure/bygmohogany_biomes.js
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/idas/worldgen/processor_list/apothecary_abode_processor.json"
+hash = "66f8367b0267460a48b5df636640103448ea77f0c194af32e7a5175dbc5fca84"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/castle_processor.json"
+hash = "398a8a4ec7744833cb46ee4c99be8f6518941caa26480d5276b1e0f86c29dc07"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/dig_site_processor.json"
+hash = "7692e4eda29b4315df209afd3c183de45ce37ff59c9f84800cc1ce7d12d78540"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/frozen_crypt_processor.json"
+hash = "5564d52b63f393461a2e43644fcf3515eadd489563879aa68fdffe73d5ef5eaf"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/generic_processor.json"
+hash = "19e0b29b3bf64b59abc6df8351a49c73fca4701c0f141c98ce5ff033614562dc"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/tinkers_workshop/tinkers_workshop_processor.json"
+hash = "6195b03d30a205cee842eb1999b7ead48b73680eb70adbbc0a8b551a82d27e88"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/tinkers_workshop/tinkers_workshop_tuff_processor.json"
+hash = "ddfa7af0eede2011b15827ffd5b734c7b65755fb80faaf41094bd217f5d5da8b"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/train_ruins_processor.json"
+hash = "9b2bc7556818fab0a7d52c78499df375d35661a669f144b99f17c53006eef752"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/waterlogging_fix_processor.json"
+hash = "6f198a22ab4261301995307ddc4ae800a43f445b635e00125608318ea63169de"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/windmill_processor.json"
+hash = "cf8610c033801ce00ce3744059cd22c3319c00288031aae7066d952778bc0f12"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/windswept_shrine_processor.json"
+hash = "206a50d2c014c6e3b25c347d32d7546c11670c54429890776fe1f7293aa96a55"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/processor_list/wizard_tower_processor.json"
+hash = "32f041554b11ebbe5ce92d70c60b7529c176d69ed563a3c733f2625077569b78"
+
+[[files]]
 file = "kubejs/data/idas/worldgen/structure/witches_treestump.json"
 hash = "0aed151e626c8244ef81c0a8ea4335f30e9a5a38d53b463446539446c95b3ed9"
 
@@ -635,6 +683,18 @@ hash = "c1242034f8ec75573aab271e0dfdfa36ed1141af04ff3b41d81597effe0123f9"
 [[files]]
 file = "kubejs/data/idas/worldgen/structure_set/idas_small.json"
 hash = "07b3793577042e33f8fdcf406227a00b78f5ba21e430841b43aa5da253895ac3"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/template_pool/enchantingtower/ars_enchantingtower.json"
+hash = "7ab774313e1a6b9e30c1e1f7aedb4fc5b027537a42574434338045f1e5bdc526"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/template_pool/enchantingtower/enchantingtower.json"
+hash = "001d94d6ce354d77285d7304f106dc348371ee3f0bd601dc8003cb2c0a234bf7"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/template_pool/redhorn_guild/redhorn_guild.json"
+hash = "a0bc11bdb7e964f4ced51f9b863cd11ca2caaa93256dddab9d5bdab266bc2c1f"
 
 [[files]]
 file = "kubejs/data/integrated_api/integrated_structure_map_trades/idas_maps.json"
@@ -699,6 +759,58 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/tavern_village_biomes.json"
 hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/airship_village_processor.json"
+hash = "56ffbe296bd7485e9aa2d2ce24eb580d7df055b276f479cd93dbbca6f13df4dc"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/cabin_village_processor.json"
+hash = "f013c2f9a7a781f5d3fe627980ec48cc8a23d808b6832c65751580bfd9fff9a2"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/clockwork_village_processor.json"
+hash = "f852065764530a1c5a02b85df05f542ad332423b3a1b919ff8e8ecfef058e129"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/generic_processor.json"
+hash = "4f583d24b6434e503f9e5a915188c12cc77ad2ad81db3b38feec119beba66796"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/kutcha_village_processor.json"
+hash = "ae86ac47024b7f3a00f7a347e87498d81bdcc158867c88bad635fe3c29013151"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/marketstead_village_processor.json"
+hash = "1f19ee32b083346c37dc014f66449c785001a9759614c47e9ab4c2d4c5756a31"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/mediterranean_village_processor.json"
+hash = "4bb53432ede810e7bd0232197f6c2d5ccafca79c20ada4916c908906eca25d5f"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/minka_village_processor.json"
+hash = "37fa67b105797db101f885e635a1a5b02b824e1df4cd71ee48c23fa88ffd6d82"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/mossy_mounds_processor.json"
+hash = "68525c940199d2b3515ba20ffd9d2172568d828de5a5abfc4c9ae956218eea26"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/oasis_village_processor.json"
+hash = "bd5f1467d9c26af355db8d08b57612d65f41ba72e8afa778347af3f84a56c748"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/swamp_village_processor_path.json"
+hash = "354221ecd83674cf93bfc5ea53b0e37191876df672a783d3c5b01ec5d20198ad"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/swamp_village_processor_post.json"
+hash = "6e37c260c2d86e9f628fef9b5dabe5e65cd8841f05374e5e97ca4410d15976e1"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/processor_list/tavern_village_processor.json"
+hash = "e910ee42795ecd4980eb6b12812b2dc0840f8999076a11e668a7e31817b7e965"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/cabin_village.json"
@@ -871,6 +983,10 @@ hash = "4f1aa0cb3b340945cf8bcb8a02c4af9d51360f483e857395cd4755b882cf757e"
 [[files]]
 file = "kubejs/data/modpack/tinkering/modifiers/chaotic.json"
 hash = "2b4897bc001a637159da46bb968d85696bd165f634b8b3999f146d8a7d994614"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/processor_list/wilds/hoard_swap.json"
+hash = "1f512a8f0319e98eaa2f75c2dfe394fcc8ac18a3ec628b3fc2ffebab8bec9176"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
