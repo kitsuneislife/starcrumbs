@@ -1,0 +1,6 @@
+# P13 L27, the Wilds loot (docs/knowledge/hub-wilds.md). The loot selftest rolls
+# every wild table 200 times and fails on an item from a later act; it also
+# checks the tier classifier and the per-opener re-pointing. The guides
+# selftest checks the structure tags, the compass and the chart.
+wilds selftest
+wilds guides_selftest

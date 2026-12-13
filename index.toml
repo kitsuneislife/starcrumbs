@@ -745,6 +745,18 @@ file = "kubejs/data/modpack/tags/items/wilds/pantry.json"
 hash = "f998ca561a35363e5c87357cbbc46a338447b1d37c97ac7de411b4ca613aecd5"
 
 [[files]]
+file = "kubejs/data/modpack/tags/worldgen/structure/wilds/dungeons.json"
+hash = "4d5b8daea7cd00f3424f0949d23b2576353a58bb8ea4f11b4a4dfde88734555e"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/structure/wilds/landmarks.json"
+hash = "795c26f323251f8fc994e56c7791a04950908b62aa97e2973df5153ae295a84c"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/structure/wilds/villages.json"
+hash = "ce5cab60fd02765fe905983fb5d9cc2cee661c435035bd0c18c68ff1189411b8"
+
+[[files]]
 file = "kubejs/data/modpack/tinkering/materials/definition/awakened_draconium.json"
 hash = "b1e66624683cf801a65ca72706dbf2089067d85ba403a5b79030a54b200948a5"
 
@@ -963,6 +975,10 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
 hash = "088082201aee4f17de19d1a20b38a4a28424bad5a4624f3750641b34141408ea"
+
+[[files]]
+file = "kubejs/server_scripts/wilds_guides.js"
+hash = "2e83eea598dfb6b1b48bb043a7deab9f72cef97577ae56b0660140dedaa56105"
 
 [[files]]
 file = "kubejs/server_scripts/wilds_loot.js"

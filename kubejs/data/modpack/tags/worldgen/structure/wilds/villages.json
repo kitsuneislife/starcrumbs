@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:village",
+    { "id": "#integrated_villages:villages", "required": false }
+  ]
+}
