@@ -3,7 +3,7 @@
 # Status (2026-12-13)
 
 ## State
-- All six acts are built (P2–P7), expanded by P9 ([expansion-p9.md](knowledge/expansion-p9.md)), deepened by P10 ([expansion-p10.md](knowledge/expansion-p10.md)) and reviewed by P11 ([expansion-p11.md](knowledge/expansion-p11.md): one review per act, then the vertical integration review in [integration-review.md](knowledge/integration-review.md)); nothing is playtested yet. Forge 1.20.1 (D-001), packwiz, 96 mods (10 client-only).
+- All six acts are built (P2–P7), expanded by P9 ([expansion-p9.md](knowledge/expansion-p9.md)), deepened by P10 ([expansion-p10.md](knowledge/expansion-p10.md)) and reviewed by P11 ([expansion-p11.md](knowledge/expansion-p11.md): one review per act, then the vertical integration review in [integration-review.md](knowledge/integration-review.md)); nothing is playtested yet. Forge 1.20.1 (D-001), packwiz, 97 mods (10 client-only).
   - Acts 1–6: [act1-spark.md](knowledge/act1-spark.md), [act2-smeltery.md](knowledge/act2-smeltery.md), [act3-slime-brass.md](knowledge/act3-slime-brass.md), [act4-nether.md](knowledge/act4-nether.md), [act5-blaze.md](knowledge/act5-blaze.md), [act6-end.md](knowledge/act6-end.md); each has a `Review (P11)` section.
   - Hubs: Seasons & Kitchen, Co-op, Bestiary tiers, Dungeons, Market contracts, Ascension post-game, Workshop; [index.md](index.md) lists their docs.
   - Cross-mod chains and the moon calendar (phases 0, 1, 2, 4 and 7 taken): [progression-chains.md](knowledge/progression-chains.md).

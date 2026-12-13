@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/amendments-common.toml"
+hash = "b68a33cbd55985f5bad87d66b3be9d6ff8d1cd336d496741d8768659eab72c58"
+
+[[files]]
 file = "config/apotheosis/adventure.cfg"
 hash = "4d4fdc4902ce260d572dc300d5ed0cde07821abd78712de6b411d5b02df512dd"
 
@@ -2112,6 +2116,11 @@ metafile = true
 [[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "a480d2c76afa8b80df4ac3cc318267d8bb652fbd851649645705ea32cc4c536b"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "5922845f6c9bb57548eca500857ebd2268bffe3799373b7306c2bdfb706d5f95"
 metafile = true
 
 [[files]]
