@@ -9,6 +9,30 @@
 //      iron small blade cast in the smeltery (D-118).
 //   4. A spout pours 10 mb of molten iron onto andesite for andesite alloy,
 //      the same ratio as the casting basin and the mixer (D-119).
+// And the act 2 event, the Iron Tide (D-120): on full-moon nights, players who
+// called the tide (Act II quest "The Iron Tide") see zombie packs rise on the
+// dark ground around them, and every monster the smeltery melts during the
+// tide counts for their island. 32 melts in one tide grant act2_tide_rider
+// (Workshop); with two islanders nearby also coop_tide_watch (Co-op).
+// Text: tools/strings.d/l12.jsonc. Tests: tools/tests/act2.txt.
+const A2A_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
+const A2A_Monster = Java.loadClass('net.minecraft.world.entity.monster.Monster')
+const A2A_EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
+const A2A_MobSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
+const A2A_BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+const A2A_AABB = Java.loadClass('net.minecraft.world.phys.AABB')
+const A2A_Zombie = Java.loadClass('net.minecraft.world.entity.monster.Zombie')
+
+const A2A_INTERVAL = 100          // loop every 5 s
+const A2A_PULSE_EVERY = 2         // a spawn pulse every second loop (10 s)
+const A2A_PACK = 2                // zombies per pulse and player
+const A2A_CAP = 16                // tide zombies alive near one player
+const A2A_RIDER = 32              // melts in one tide for act2_tide_rider
+const A2A_WATCH_RANGE_SQ = 64 * 64
+const A2A_TIDE_STAGE = 'act2_iron_tide'
+const A2A_TAG = 'modpack_tide'
+let a2aTicks = 0
+let a2aLoops = 0
 
 // ------------------------------------------------------------------ recipes
 ServerEvents.recipes(event => {
@@ -83,4 +107,221 @@ ServerEvents.recipes(event => {
     ingredients: [{ item: 'minecraft:andesite' }, { fluidTag: 'forge:molten_iron', amount: 10 }],
     results: [{ item: 'create:andesite_alloy' }]
   }).id('modpack:act2/filling/andesite_alloy')
+})
+
+// --------------------------------------------------------------- Iron Tide
+ServerEvents.loaded(event => {
+  event.server.runCommandSilent('scoreboard objectives add modpack_l12 dummy')
+})
+
+function a2aIsland(server, player) {
+  let team = A2A_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  return team != null && !team.isSpawn() ? String(team.getId()) : null
+}
+
+function a2aStage(player, stage) {
+  if (player.stages.has(stage)) return false
+  player.stages.add(stage)
+  try {
+    Java.loadClass('dev.ftb.mods.ftbquests.quest.task.StageTask').checkStages(player)
+  } catch (err) {
+    console.warn(`act2 tide: stage task check skipped: ${err}`)
+  }
+  return true
+}
+
+// Persistent tide state: serial, active flag, forced mode and melts per island.
+function a2aState(server) {
+  let data = server.persistentData
+  if (!data.contains('act2Tide')) data.put('act2Tide', {})
+  let tide = data.getCompound('act2Tide')
+  if (!tide.contains('melts')) tide.put('melts', {})
+  return tide
+}
+
+function a2aEligible(server) {
+  let out = []
+  server.players.forEach(p => {
+    if (p.stages.has(A2A_TIDE_STAGE) && String(p.level.dimension) == 'minecraft:overworld') out.push(p)
+  })
+  return out
+}
+
+// Full moon (phase 0) from dusk to dawn, unless forced by /act2 tide.
+function a2aNatural(level) {
+  let tod = Number(level.getDayTime()) % 24000
+  return level.getMoonPhase() == 0 && tod >= 13000 && tod < 23000
+}
+
+// Spawn up to A2A_PACK zombies on a dark, valid spot near (x, y, z), with the
+// vanilla monster rules (difficulty, darkness, solid ground). Returns the count.
+// The highest spot in a column (top to bottom) with two air blocks where a
+// natural zombie could spawn, or null.
+function a2aSpot(level, px, pz, top, bottom, random) {
+  let py = top
+  while (py >= bottom) {
+    let pos = new A2A_BlockPos(px, py, pz)
+    if (level.getBlockState(pos).isAir() && level.getBlockState(pos.above()).isAir() &&
+      A2A_Monster.checkMonsterSpawnRules(A2A_EntityType.ZOMBIE, level, A2A_MobSpawnType.NATURAL, pos, random)) return pos
+    py--
+  }
+  return null
+}
+
+function a2aPulse(level, x, y, z, rMin, rMax) {
+  x = Number(x); y = Number(y); z = Number(z)
+  let random = level.getRandom()
+  let center = new A2A_AABB(x - rMax, y - 24, z - rMax, x + rMax, y + 24, z + rMax)
+  let alive = 0
+  level.getEntitiesOfClass(A2A_Zombie, center).forEach(e => { if (e.getTags().contains(A2A_TAG)) alive++ })
+  if (alive >= A2A_CAP) return 0
+  let top = Math.floor(y) + 20
+  let bottom = Math.floor(y) - 20
+  for (let attempt = 0; attempt < 12; attempt++) {
+    // A random column in the ring rMin..rMax (KubeJS Rhino has no Math.PI, so no trigonometry).
+    let dx = (Math.random() * 2 - 1) * rMax
+    let dz = (Math.random() * 2 - 1) * rMax
+    let d2 = dx * dx + dz * dz
+    let spot = d2 < rMin * rMin || d2 > rMax * rMax ? null
+      : a2aSpot(level, Math.floor(x + dx), Math.floor(z + dz), top, bottom, random)
+    if (spot != null) {
+      for (let i = 0; i < A2A_PACK; i++) {
+        level.getServer().runCommandSilent(`execute in minecraft:overworld run summon minecraft:zombie ${spot.getX() + 0.5} ${spot.getY()} ${spot.getZ() + 0.5} {Tags:["${A2A_TAG}"]}`)
+      }
+      level.getServer().runCommandSilent(`scoreboard players add #tide_spawned modpack_l12 ${A2A_PACK}`)
+      return A2A_PACK
+    }
+  }
+  return 0
+}
+
+function a2aRise(server, tide) {
+  tide.putInt('serial', tide.getInt('serial') + 1)
+  tide.put('melts', {})
+  tide.putBoolean('active', true)
+  a2aEligible(server).forEach(p => p.tell(Text.translate('modpack.act2.tide.rise').darkRed()))
+}
+
+function a2aEbb(server, tide) {
+  tide.putBoolean('active', false)
+  let melts = tide.getCompound('melts')
+  a2aEligible(server).forEach(p => {
+    let island = a2aIsland(server, p)
+    let count = island != null ? melts.getInt(island) : 0
+    p.tell(Text.translate('modpack.act2.tide.ebb', String(count)).gold())
+  })
+}
+
+function a2aTideTick(server) {
+  let level = server.overworld()
+  let tide = a2aState(server)
+  let forced = tide.getInt('forced') // 1 start, 0 follow the moon
+  let active = forced == 1 || a2aNatural(level)
+  let wasActive = tide.getBoolean('active')
+  if (active && !wasActive) a2aRise(server, tide)
+  else if (!active && wasActive) a2aEbb(server, tide)
+  server.runCommandSilent(`scoreboard players set #tide modpack_l12 ${active ? 1 : 0}`)
+
+  // Morning warning on a full-moon day.
+  let day = Math.floor(Number(level.getDayTime()) / 24000)
+  let tod = Number(level.getDayTime()) % 24000
+  if (level.getMoonPhase() == 0 && tod < 12000 && tide.getInt('warnedDay') != day + 1) {
+    tide.putInt('warnedDay', day + 1)
+    a2aEligible(server).forEach(p => p.tell(Text.translate('modpack.act2.tide.warn').gold()))
+  }
+
+  if (!active || ++a2aLoops % A2A_PULSE_EVERY != 0) return
+  a2aEligible(server).forEach(p => {
+    if (a2aIsland(server, p) == null) return
+    a2aPulse(level, p.getX(), p.getY(), p.getZ(), 12, 40)
+  })
+}
+
+// A monster the smeltery melts during the tide counts for the island of the
+// nearest islander within 64 blocks.
+EntityEvents.death(event => {
+  try {
+    let entity = event.entity
+    if (entity.level.isClientSide() || String(entity.level.dimension) != 'minecraft:overworld') return
+    // DamageSource.toString() is "DamageSource (<msgId>)"; getMsgId is not exposed to scripts.
+    let msg = String(event.source).replace(/^DamageSource \(|\)$/g, '')
+    if (!msg.startsWith('tconstruct.smeltery')) return
+    if (!entity.isMonster()) return
+    let server = entity.getServer()
+    let tide = a2aState(server)
+    if (!tide.getBoolean('active') && tide.getInt('forced') != 1) return
+    server.runCommandSilent('scoreboard players add #tide_melts modpack_l12 1')
+
+    let pos = entity.blockPosition()
+    let nearest = null
+    let best = A2A_WATCH_RANGE_SQ
+    let near = []
+    server.players.forEach(p => {
+      if (String(p.level.dimension) != 'minecraft:overworld') return
+      let d = p.blockPosition().distSqr(pos)
+      if (d > A2A_WATCH_RANGE_SQ) return
+      near.push(p)
+      if (d <= best) { best = d; nearest = p }
+    })
+    if (nearest == null) return
+    let island = a2aIsland(server, nearest)
+    if (island == null) return
+    let melts = tide.getCompound('melts')
+    let count = melts.getInt(island) + 1
+    melts.putInt(island, count)
+    if (count != A2A_RIDER) return
+    let watchers = near.filter(p => a2aIsland(server, p) == island)
+    server.players.forEach(p => {
+      if (a2aIsland(server, p) != island) return
+      if (a2aStage(p, 'act2_tide_rider')) p.tell(Text.translate('modpack.act2.tide.rider', String(A2A_RIDER)).gold())
+    })
+    if (watchers.length >= 2) {
+      watchers.forEach(p => {
+        if (a2aStage(p, 'coop_tide_watch')) p.tell(Text.translate('modpack.act2.tide.watch').gold())
+      })
+    }
+  } catch (err) {
+    console.error(`act2 tide: melt counter failed: ${err}`)
+  }
+})
+
+// /act2 tide start|stop: force a tide (tests, admins); stop returns to the moon.
+// /act2 tide pulse <pos>: one spawn pulse around a position (tests).
+ServerEvents.commandRegistry(event => {
+  let Commands = event.commands
+  let Arguments = event.arguments
+  event.register(Commands.literal('act2')
+    .requires(source => source.hasPermission(2))
+    .then(Commands.literal('tide')
+      .then(Commands.literal('start').executes(ctx => {
+        a2aState(ctx.source.getServer()).putInt('forced', 1)
+        a2aTideTick(ctx.source.getServer())
+        return 1
+      }))
+      .then(Commands.literal('stop').executes(ctx => {
+        a2aState(ctx.source.getServer()).putInt('forced', 0)
+        a2aTideTick(ctx.source.getServer())
+        return 1
+      }))
+      .then(Commands.literal('pulse')
+        .then(Commands.argument('pos', Arguments.BLOCK_POS.create(event)).executes(ctx => {
+          try {
+            let pos = Arguments.BLOCK_POS.getResult(ctx, 'pos')
+            let lv = ctx.source.getServer().overworld()
+            return a2aPulse(lv, pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5, 2, 8)
+          } catch (err) {
+            console.error(`act2 tide: pulse failed: ${err}`)
+            return 0
+          }
+        })))))
+})
+
+ServerEvents.tick(event => {
+  if (++a2aTicks < A2A_INTERVAL) return
+  a2aTicks = 0
+  try {
+    a2aTideTick(event.server)
+  } catch (err) {
+    console.error(`act2 tide: loop failed: ${err}`)
+  }
 })
