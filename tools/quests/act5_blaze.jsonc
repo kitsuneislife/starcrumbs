@@ -38,6 +38,27 @@
       ]
     },
     {
+      "key": "blazing_bone",
+      "x": 0, "y": 2.5, "shape": "circle", "optional": true,
+      "icon": "tconstruct:blazing_bone",
+      "deps": ["white_hot"],
+      "title": { "en": "Bones That Burn", "pt": "Ossos Que Queimam" },
+      "description": {
+        "en": [
+          "Pour &6200 mb of blazing blood&r over a &6necrotic bone&r on a casting table, no cast needed. Wither skeletons drop the bones in the Hellish Fortress and the Ancient Forge.",
+          "The &6blazing bone&r is a Tinkers material: its trait, &6Conducting&r, multiplies your damage while you are on fire. Pair it with the lava diving gear, or with fire resistance and a burning floor.",
+          "&7It also makes bow limbs and arrow shafts, and two of them with pointed dripstone give the Drill Attack modifier.&r"
+        ],
+        "pt": [
+          "Despeje &6200 mb de sangue flamejante&r sobre um &6osso necrótico&r numa mesa de fundição, sem molde. Esqueletos wither largam os ossos na Fortaleza Infernal e na Forja Ancestral.",
+          "O &6osso flamejante&r é um material do Tinkers: seu traço, &6Condutor&r, multiplica seu dano enquanto você está pegando fogo. Combine com o equipamento de mergulho na lava, ou com resistência ao fogo e um chão em chamas.",
+          "&7Ele também faz braços de arco e hastes de flecha, e dois deles com espeleotema pontudo dão o modificador Ataque de Broca.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:blazing_bone", "count": 2 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
       "key": "blood_calls_blood",
       "x": 2, "y": 0, "shape": "rsquare", "size": 1.25,
       "icon": "create:blaze_cake",
@@ -93,11 +114,13 @@
       "description": {
         "en": [
           "The oldest Tinkers secret: &6three parts cobalt, one part molten debris&r, at 1200 °C. Melt ancient debris beside your cobalt and the purple alloy pours.",
-          "&7Manyullyn hits hard and cuts deep. It also opens the terra plate and the endless gates.&r"
+          "Debris comes from the deep Nether a few blocks at a time, from Ignis, and above all from &6The Ancient Forge&r (its pearl takes hepatizon). No debris yet? &6Draconium&r stands in for it at half the yield (see the draconium row).",
+          "&7Manyullyn is the key of this act: alternators, the electric motor, the tesla coil, the terra plate, the printer and the endless gates all take it. Its trait, Ambush, hits harder when either of you is at full health.&r"
         ],
         "pt": [
           "O segredo mais antigo do Tinkers: &6três partes de cobalto, uma de detrito derretido&r, a 1200 °C. Derreta detritos ancestrais junto do cobalto e a liga roxa escorre.",
-          "&7Manyullyn bate forte e corta fundo. Também abre a placa terrestre e os portais infinitos.&r"
+          "Os detritos vêm do fundo do Nether, poucos blocos por vez, de Ignis e sobretudo da &6Forja Ancestral&r (a pérola leva hepatizon). Sem detritos ainda? O &6draconium&r ocupa o lugar deles com metade do rendimento (veja a linha do draconium).",
+          "&7Manyullyn é a chave deste ato: alternadores, o motor elétrico, a bobina de tesla, a placa terrestre, a impressora e os portais infinitos pedem ele. Seu traço, Emboscada, bate mais forte quando você ou o alvo está com a vida cheia.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:manyullyn_ingot", "count": 4 } ],
@@ -107,16 +130,16 @@
       "key": "hepatizon",
       "x": 4, "y": 2.5,
       "icon": "tconstruct:hepatizon_ingot",
-      "deps": ["manyullyn"],
+      "deps": ["white_hot"],
       "title": { "en": "Hepatizon", "pt": "Hepatizon" },
       "description": {
         "en": [
-          "Copper, cobalt and &6molten quartz&r at 1400 °C. Only blood burns that hot.",
-          "Hepatizon is the metal of the gate at the end of this act: the &6End portal frames&r are forged from it."
+          "Copper, cobalt and &6molten quartz&r at 1400 °C. Only blood burns that hot, and everything in it is metal you already make.",
+          "Hepatizon opens the rest of the act: the &6Ancient Forge&r pearl, the &6burning key&r, the draconium core of the fusion altar and, at the end, the &6End portal frames&r."
         ],
         "pt": [
-          "Cobre, cobalto e &6quartzo derretido&r a 1400 °C. Só o sangue queima tão quente.",
-          "Hepatizon é o metal do portão no fim deste ato: as &6molduras do portal do Fim&r são forjadas com ele."
+          "Cobre, cobalto e &6quartzo derretido&r a 1400 °C. Só o sangue queima tão quente, e tudo nele é metal que vocês já fazem.",
+          "O hepatizon abre o resto do ato: a pérola da &6Forja Ancestral&r, a &6chave ardente&r, o núcleo de draconium do altar de fusão e, no fim, as &6molduras do portal do Fim&r."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:hepatizon_ingot", "count": 4 } ],
@@ -131,11 +154,11 @@
       "description": {
         "en": [
           "Cobalt, gold and &6liquid magma&r at 1150 °C. The Magma Tide pays for itself here.",
-          "&7Queen's slime makes the toughest handles in the forge.&r"
+          "&7Queen's slime makes the toughest handles in the forge (+35% durability) and a 1650-durability head. Its trait, Overlord, turns that durability into overslime.&r"
         ],
         "pt": [
           "Cobalto, ouro e &6magma líquido&r a 1150 °C. A Maré de Magma se paga aqui.",
-          "&7Slime rainha faz os cabos mais resistentes da forja.&r"
+          "&7Slime rainha faz os cabos mais resistentes da forja (+35% de durabilidade) e uma cabeça de 1650 de durabilidade. Seu traço, Soberano, transforma essa durabilidade em sobreslime.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:queens_slime_ingot", "count": 2 } ],
@@ -146,15 +169,17 @@
       "x": 8, "y": 2.5,
       "icon": "tconstruct:knightslime_ingot",
       "deps": ["queens_slime"],
-      "title": { "en": "Knightslime Before the End", "pt": "Slime Cavaleiro Antes do End" },
+      "title": { "en": "Knightslime Before the End", "pt": "Slime Cavaleiro Antes do Fim" },
       "description": {
         "en": [
           "Knightslime wants ender slime, and ender slime lives in the End. The forge has a workaround:",
-          "&690 mb cobalt, 250 mb sky slime, 250 mb molten ender and 250 mb molten obsidian&r at 1150 °C. Ender pearls melt into molten ender."
+          "&690 mb cobalt, 250 mb sky slime, 250 mb molten ender and 250 mb molten obsidian&r at 1150 °C. Ender pearls melt into molten ender.",
+          "&7Why bother: a netherite-tier head whose Overwield trait spends overslime to hit and dig harder, and the best plating before the End, with Overshield soaking blows on overslime.&r"
         ],
         "pt": [
           "Slime cavaleiro pede slime do Fim, e slime do Fim vive no Fim. A forja tem um atalho:",
-          "&690 mb de cobalto, 250 mb de slime celeste, 250 mb de ender derretido e 250 mb de obsidiana derretida&r a 1150 °C. Pérolas do Ender derretem em ender líquido."
+          "&690 mb de cobalto, 250 mb de slime celeste, 250 mb de ender derretido e 250 mb de obsidiana derretida&r a 1150 °C. Pérolas do Ender derretem em ender líquido.",
+          "&7Para quê: uma cabeça de nível netherita cujo traço Sobrecarga gasta sobreslime para bater e cavar mais forte, e a melhor placa antes do Fim, com Sobreescudo absorvendo golpes com sobreslime.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:knightslime_ingot", "count": 2 } ],
@@ -219,14 +244,16 @@
       "title": { "en": "A Broad Hepatizon Blade", "pt": "Uma Lâmina Larga de Hepatizon" },
       "description": {
         "en": [
-          "Cast a &6broad blade of hepatizon&r. Its trait shrugs off magic like the deep forge it came from."
+          "Cast a &6broad blade of hepatizon&r. Its trait, &6Momentum&r, makes you swing and dig faster the longer you keep going; as plating it brings Recurrent Protection.",
+          "&7The tough handle cast in the reward makes the two handles of queen's slime the cleaver needs.&r"
         ],
         "pt": [
-          "Funda uma &6lâmina larga de hepatizon&r. Seu traço ignora magia como a forja funda de onde veio."
+          "Funda uma &6lâmina larga de hepatizon&r. Seu traço, &6Embalo&r, faz você golpear e cavar mais rápido quanto mais tempo continua; como placa ele traz Proteção Recorrente.",
+          "&7O molde de cabo resistente da recompensa faz os dois cabos de slime rainha que o cutelo pede.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:broad_blade", "nbt": "{Material:\"tconstruct:hepatizon\"}" } ],
-      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+      "rewards": [ { "type": "item", "item": "tconstruct:tough_handle_cast" }, { "type": "xp_levels", "value": 2 } ]
     },
     {
       "key": "cleaver",
@@ -237,15 +264,15 @@
       "description": {
         "en": [
           "A broad blade, a large plate and two tough handles of queen's slime: the heaviest sword in the forge.",
-          "&7Any Tier 4 tool counts as the spirit of this quest; the cleaver is the one we check.&r"
+          "&7Any Tier 4 tool counts as the spirit of this quest; the cleaver is the one we check. The reward's broad axe head cast opens the next one: a broad axe fells a whole tree at once.&r"
         ],
         "pt": [
           "Uma lâmina larga, uma placa grande e dois cabos resistentes de slime rainha: a espada mais pesada da forja.",
-          "&7Qualquer ferramenta de Tier 4 vale como espírito desta missão; o cutelo é o que conferimos.&r"
+          "&7Qualquer ferramenta de Tier 4 vale como espírito desta missão; o cutelo é o que conferimos. O molde de cabeça de machado largo da recompensa abre a próxima: um machado largo derruba a árvore inteira de uma vez.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:cleaver" } ],
-      "rewards": [ { "type": "item", "item": "tconstruct:tough_handle_cast" }, { "type": "xp_levels", "value": 4 } ]
+      "rewards": [ { "type": "item", "item": "tconstruct:broad_axe_head_cast" }, { "type": "xp_levels", "value": 4 } ]
     },
     {
       "key": "plate_armor",
@@ -273,12 +300,12 @@
       "description": {
         "en": [
           "Debris hides deep in the Nether, a few blocks at a time, and you have no sieves. The steady supply is &6The Ancient Forge&r, a gateway of magma, wither skeletons and blazes, guarded by &6the Forgemaster&r.",
-          "Its pearl takes hepatizon, magma, gold and a bucket of blood. Win, and it pays in &6ancient debris&r and a &6netherite upgrade template&r. Lose, and it explodes in fire.",
+          "Its pearl takes hepatizon, magma, gold and a bucket of blood. Win, and it pays in &6ancient debris&r, a &6netherite upgrade template&r and draconium dust. Lose, and it blows up and leaves you weak for a minute.",
           "&7Every win counts for your island on the &6Debris Board&7 floating above the hub.&r"
         ],
         "pt": [
           "Os detritos se escondem no fundo do Nether, poucos blocos por vez, e vocês não têm peneiras. A fonte constante é a &6Forja Ancestral&r, um portal de magma, esqueletos wither e blazes, guardado pelo &6Mestre da Forja&r.",
-          "A pérola leva hepatizon, magma, ouro e um balde de sangue. Vença e ela paga em &6detritos ancestrais&r e um &6molde de melhoria de netherita&r. Perca e ela explode em fogo.",
+          "A pérola leva hepatizon, magma, ouro e um balde de sangue. Vença e ela paga em &6detritos ancestrais&r, um &6molde de melhoria de netherita&r e pó de draconium. Perca e ela explode e deixa você fraco por um minuto.",
           "&7Cada vitória conta para a sua ilha no &6Placar de Detritos&7, que flutua acima do hub.&r"
         ]
       },
@@ -306,35 +333,39 @@
       "key": "precision",
       "x": 2, "y": 7.5, "shape": "rsquare", "size": 1.25,
       "icon": "create:precision_mechanism",
-      "deps": ["blood_calls_blood"],
-      "title": { "en": "Precision", "pt": "Precisão" },
+      "deps": ["white_hot", "act3_slime_brass/precision"],
+      "title": { "en": "Precision by the Dozen", "pt": "Precisão às Dúzias" },
       "description": {
         "en": [
-          "The late machines of Create need a &6precision mechanism&r: a golden sheet passed through a deployer line of cogs, large cogs and iron nuggets, five times over. Build the line once and let it run."
+          "You built one &6precision mechanism&r in Act III. This act eats them: four go into the fusion crafting core, one into each End portal frame craft, and the Market's precision contract takes sixty-four at a time.",
+          "Put the sequenced line from Act III (golden sheet, cogs, large cogs, a manasteel nugget, five passes) on its own power and let it fill a vault."
         ],
         "pt": [
-          "As máquinas tardias da Create pedem um &6mecanismo de precisão&r: uma chapa de ouro passada por uma linha de implantadores com engrenagens, engrenagens grandes e pepitas de ferro, cinco vezes. Monte a linha uma vez e deixe rodar."
+          "Vocês montaram um &6mecanismo de precisão&r no Ato III. Este ato devora eles: quatro vão no núcleo de fusão, um em cada fusão das molduras do portal do Fim, e o contrato de precisão do Mercado leva sessenta e quatro de uma vez.",
+          "Ponha a linha sequenciada do Ato III (chapa de ouro, engrenagens, engrenagens grandes, uma pepita de aço de mana, cinco passadas) em energia própria e deixe encher um cofre."
         ]
       },
-      "tasks": [ { "type": "item", "item": "create:precision_mechanism", "count": 4 } ],
-      "rewards": [ { "type": "item", "item": "create:electron_tube", "count": 8 } ]
+      "tasks": [ { "type": "item", "item": "create:precision_mechanism", "count": 16 } ],
+      "rewards": [ { "type": "item", "item": "botania:manasteel_nugget", "count": 32 }, { "type": "xp_levels", "value": 3 } ]
     },
     {
-      "key": "arm",
-      "x": 4, "y": 7.5,
-      "icon": "create:mechanical_arm",
-      "deps": ["precision"],
-      "title": { "en": "A Hand for the Forge", "pt": "Uma Mão para a Forja" },
+      "key": "electric_motor",
+      "x": 4, "y": 7.5, "shape": "circle", "optional": true,
+      "icon": "createaddition:electric_motor",
+      "deps": ["precision", "alternator"],
+      "title": { "en": "Power Into Motion", "pt": "Energia em Movimento" },
       "description": {
         "en": [
-          "A &6mechanical arm&r moves items between any blocks in reach: casting tables, basins, depots. Let it empty your casts while you fight."
+          "The alternator turns rotation into FE; the &6electric motor&r turns it back. Run a cable from a blood-fed generator to a far corner of the island and spin a whole Create line there with no shafts in between.",
+          "&7Its mechanical crafting takes a manyullyn ingot, like the alternator.&r"
         ],
         "pt": [
-          "Um &6braço mecânico&r move itens entre quaisquer blocos ao alcance: mesas de fundição, bacias, depósitos. Deixe-o esvaziar os moldes enquanto você luta."
+          "O alternador transforma rotação em FE; o &6motor elétrico&r faz o caminho de volta. Puxe um cabo de um gerador alimentado a sangue até um canto distante da ilha e gire uma linha inteira da Create lá, sem eixos no meio.",
+          "&7A criação mecânica dele leva um lingote de manyullyn, como o alternador.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "create:mechanical_arm" } ],
-      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+      "tasks": [ { "type": "item", "item": "createaddition:electric_motor" } ],
+      "rewards": [ { "type": "item", "item": "createaddition:copper_spool", "count": 4 }, { "type": "xp_levels", "value": 2 } ]
     },
     {
       "key": "lava_diver",
@@ -361,10 +392,10 @@
       "title": { "en": "The Terra Plate", "pt": "A Placa Terrestre" },
       "description": {
         "en": [
-          "Botania's late metal wants a plate of &6manyullyn, the four elemental runes, the rune of mana and a manasteel block&r. Build its base as the Lexica Botania shows and feed it mana."
+          "Botania's late metal wants a plate made of &6three manyullyn ingots, the four elemental runes, the rune of mana and a manasteel block&r. Build its base as the Lexica Botania shows and feed it mana."
         ],
         "pt": [
-          "O metal tardio da Botania pede uma placa de &6manyullyn, as quatro runas elementais, a runa de mana e um bloco de aço de mana&r. Monte a base como o Léxico Botânico mostra e alimente com mana."
+          "O metal tardio da Botania pede uma placa feita de &6três lingotes de manyullyn, as quatro runas elementais, a runa de mana e um bloco de aço de mana&r. Monte a base como o Léxico Botânico mostra e alimente com mana."
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:terra_plate" } ],
@@ -378,10 +409,12 @@
       "title": { "en": "Terrasteel", "pt": "Terraço" },
       "description": {
         "en": [
-          "Drop a manasteel ingot, a mana diamond and a mana pearl on the plate and pour in a full pool of mana."
+          "Drop a manasteel ingot, a mana diamond and a mana pearl on the plate and pour in a full pool of mana.",
+          "&7Terrasteel goes into the End portal frames and the Tinkers Terra modifiers. Keep making mana diamonds too: each draconium core has one at its heart.&r"
         ],
         "pt": [
-          "Jogue um lingote de aço de mana, um diamante de mana e uma pérola de mana na placa e despeje uma piscina inteira de mana."
+          "Jogue um lingote de aço de mana, um diamante de mana e uma pérola de mana na placa e despeje uma piscina inteira de mana.",
+          "&7O terraço vai nas molduras do portal do Fim e nos modificadores Terra do Tinkers. Continuem fazendo diamantes de mana: cada núcleo de draconium tem um no centro.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:terrasteel_ingot", "count": 2 } ],
@@ -390,16 +423,18 @@
     {
       "key": "terra_modifier",
       "x": 8, "y": 12.5, "shape": "circle", "optional": true,
-      "icon": "botania:terra_sword",
+      "icon": "botania:terrasteel_ingot",
       "deps": ["terrasteel", "cleaver"],
       "title": { "en": "Terra on Steel", "pt": "Terra no Aço" },
       "description": {
         "en": [
-          "Tinkers takes terrasteel too: the &6Terra&r modifier (two terrasteel, mystical flowers and livingwood) makes a melee tool fire beams, and &6Terrestrial&r boots (three terrasteel, a livingwood twig and the rune of winter) carry you over the ground.",
+          "Botania's own terrasteel blade and armor are not in this pack: their power lives on Tinkers gear. The &6Terra&r modifier (two terrasteel, mystical flowers and livingwood logs) makes a melee tool fire a mana burst on each full swing.",
+          "&6Terrestrial&r goes on each piece of plate armor: three terrasteel, a livingwood twig and a season rune (spring on the helmet, summer on the chestplate, autumn on the leggings, winter on the boots). The full set regenerates health and makes mana.",
           "Check this off when one of your Tinkers tools carries a Botania modifier."
         ],
         "pt": [
-          "O Tinkers também aceita terraço: o modificador &6Terra&r (dois terraços, flores místicas e madeira viva) faz uma arma disparar feixes, e botas &6Terrestres&r (três terraços, um graveto de madeira viva e a runa do inverno) levam você pelo chão.",
+          "A lâmina e a armadura de terraço da própria Botania não estão neste pack: o poder delas vive no equipamento do Tinkers. O modificador &6Terra&r (dois terraços, flores místicas e toras de madeira viva) faz uma arma disparar uma rajada de mana a cada golpe completo.",
+          "&6Terrestre&r vai em cada peça da armadura de placas: três terraços, um graveto de madeira viva e uma runa da estação (primavera no capacete, verão no peitoral, outono nas calças, inverno nas botas). O conjunto completo regenera vida e gera mana.",
           "Marque quando uma ferramenta do Tinkers sua levar um modificador da Botania."
         ]
       },
@@ -431,10 +466,10 @@
       "title": { "en": "Elementium", "pt": "Elementium" },
       "description": {
         "en": [
-          "Elven metal. On a Tinkers tool it becomes the &6Elemental&r and &6Great Fairy&r modifiers."
+          "Elven metal. On Tinkers gear it becomes &6Elemental&r on a melee tool (two elementium, flowers and glimmering livingwood), which sometimes calls a pixie to fight for you, and &6Great Fairy&r on plate armor (three elementium, a livingwood twig and glimmering livingwood), whose pixies curse whoever hits you."
         ],
         "pt": [
-          "Metal élfico. Numa ferramenta do Tinkers vira os modificadores &6Elemental&r e &6Grande Fada&r."
+          "Metal élfico. No equipamento do Tinkers vira &6Elemental&r numa arma (dois elementium, flores e madeira viva cintilante), que às vezes chama uma fadinha para lutar por você, e &6Grande Fada&r na armadura de placas (três elementium, um graveto de madeira viva e madeira viva cintilante), cujas fadinhas amaldiçoam quem bate em você."
         ]
       },
       "tasks": [ { "type": "item", "item": "botania:elementium_ingot", "count": 4 } ],
@@ -643,12 +678,12 @@
       "description": {
         "en": [
           "Put a &6straw&r in a blaze burner and pipe &6blazing blood&r into it: one bucket keeps it &6superheated&r for ten minutes.",
-          "Feed it from the same Blood Calls Blood mixer it heats. Each cycle returns 200 mb of blood and the burner drinks far less, so the loop pays for itself and no one bakes blaze cakes again.",
+          "Feed it from the same Blood Calls Blood mixer it heats. Each cycle turns a blaze rod, 50 mb of blood and 100 mb of lava into 250 mb, still 100 mb ahead when the rod itself is cast from blood, and the burner drinks far less than that, so the loop pays for itself and no one bakes blaze cakes again.",
           "&7The rolling mill rolls straws from sugar cane (bamboo needs a jungle you do not have). Lava only keeps a straw burner heated, not superheated.&r"
         ],
         "pt": [
           "Coloque um &6canudo&r num queimador de blaze e bombeie &6sangue flamejante&r nele: um balde o mantém &6superaquecido&r por dez minutos.",
-          "Alimente-o com o mesmo misturador do Sangue Chama Sangue que ele aquece. Cada ciclo devolve 200 mb de sangue e o queimador bebe bem menos, então o ciclo se paga e ninguém mais assa bolo de blaze.",
+          "Alimente-o com o mesmo misturador do Sangue Chama Sangue que ele aquece. Cada ciclo transforma uma vara de blaze, 50 mb de sangue e 100 mb de lava em 250 mb, ainda 100 mb de lucro quando a própria vara é fundida com sangue, e o queimador bebe bem menos que isso, então o ciclo se paga e ninguém mais assa bolo de blaze.",
           "&7A laminadora faz canudos de cana-de-açúcar (bambu precisa de uma selva que vocês não têm). Lava só deixa o queimador aquecido, não superaquecido.&r"
         ]
       },
@@ -889,6 +924,28 @@
       },
       "tasks": [ { "type": "checkmark" } ],
       "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    },
+    {
+      "key": "wireless_power",
+      "x": 10, "y": 20, "shape": "circle", "optional": true,
+      "icon": "draconicevolution:basic_wireless_crystal",
+      "deps": ["energy_core"],
+      "title": { "en": "Power Without Wires", "pt": "Energia Sem Fios" },
+      "description": {
+        "en": [
+          "The energy core stores the island's power; &6energy crystals&r carry it. A &6relay crystal&r links to others, a &6wireless crystal&r beams FE into machines nearby, and the &6crystal binder&r ties them together (shift-click one crystal, then the other).",
+          "Put a relay over the pylon and a wireless crystal over the injectors, and the altar charges itself."
+        ],
+        "pt": [
+          "O núcleo de energia guarda a energia da ilha; os &6cristais de energia&r carregam ela. Um &6cristal de retransmissão&r se liga a outros, um &6cristal sem fio&r manda FE para as máquinas por perto, e o &6vinculador de cristais&r liga um ao outro (shift-clique num cristal, depois no outro).",
+          "Ponha um retransmissor sobre o pilão e um cristal sem fio sobre os injetores, e o altar se carrega sozinho."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "draconicevolution:crystal_binder" },
+        { "type": "item", "item": "draconicevolution:basic_wireless_crystal" }
+      ],
+      "rewards": [ { "type": "item", "item": "draconicevolution:basic_relay_crystal", "count": 2 }, { "type": "xp_levels", "value": 3 } ]
     }
   ]
 }
