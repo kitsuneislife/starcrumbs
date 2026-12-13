@@ -77,8 +77,8 @@
       "deps": ["stall", "act2_smeltery/foundry"],
       "title": { "en": "Dungeon Key · 24 emeralds", "pt": "Chave de Masmorra · 24 esmeraldas" },
       "description": {
-        "en": [ "One more basic dungeon for the whole team." ],
-        "pt": [ "Mais uma masmorra básica para o time todo." ]
+        "en": [ "One more basic dungeon for the whole team.", "&7The Dungeons hub trades keys for spoils: see its Basic Delve.&r" ],
+        "pt": [ "Mais uma masmorra básica para o time todo.", "&7O hub de Masmorras troca chaves por espólios: veja a Incursão Básica dele.&r" ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true, "team": true } ]
@@ -103,8 +103,8 @@
       "deps": ["stall", "act5_blaze/deep_key"],
       "title": { "en": "Advanced Key · 32 emeralds", "pt": "Chave Avançada · 32 esmeraldas" },
       "description": {
-        "en": [ "A larger dungeon with harder rooms and better chests, for the team." ],
-        "pt": [ "Uma masmorra maior, com salas mais difíceis e baús melhores, para o time." ]
+        "en": [ "A larger dungeon with harder rooms and better chests, for the team.", "&7Or earn one in the Dungeons hub: Advanced Delve, or beat Ignis again.&r" ],
+        "pt": [ "Uma masmorra maior, com salas mais difíceis e baús melhores, para o time.", "&7Ou ganhe uma no hub de Masmorras: Incursão Avançada, ou vença Ignis de novo.&r" ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 32, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true } ]
@@ -116,8 +116,8 @@
       "deps": ["stall", "act5_blaze/deep_key"],
       "title": { "en": "Burning Dungeon Key · 40 emeralds", "pt": "Chave de Masmorra Ardente · 40 esmeraldas" },
       "description": {
-        "en": [ "A dungeon of the burning theme: blazes, brutes and wither skeletons." ],
-        "pt": [ "Uma masmorra do tema ardente: blazes, brutos e esqueletos wither." ]
+        "en": [ "A dungeon of the burning theme: blazes, brutes and wither skeletons. Its chests pay act V loot: blaze cakes, blazing blood, manyullyn, netherite scrap.", "&7The Dungeons hub has another way in: its Burning Delve.&r" ],
+        "pt": [ "Uma masmorra do tema ardente: blazes, brutos e esqueletos wither. Os baús dela pagam espólio do ato V: bolos de blaze, sangue flamejante, manyullyn, fragmentos de netherita.", "&7O hub de Masmorras tem outra entrada: a Incursão Ardente dele.&r" ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 40, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p} 1", "elevate": true, "team": true } ]

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "modpack:act5_burning_hard",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "tconstruct:manyullyn_ingot", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 3 } }] },
+        { "type": "minecraft:item", "name": "minecraft:netherite_scrap", "weight": 2 },
+        { "type": "minecraft:item", "name": "create:blaze_cake", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "tconstruct:blazing_blood_bucket", "weight": 3 },
+        { "type": "minecraft:item", "name": "minecraft:blaze_rod", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } }] },
+        { "type": "minecraft:item", "name": "cataclysm:burning_ashes", "weight": 1 },
+        { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:enchanted_book", "weight": 5, "functions": [{ "function": "minecraft:enchant_with_levels", "levels": { "min": 25, "max": 30 }, "treasure": true }] },
+        { "type": "minecraft:item", "name": "dimdungeons:item_homeward_pearl", "weight": 2 },
+        { "type": "minecraft:loot_table", "name": "dimdungeons:chests/trophy_1", "weight": 2 },
+        { "type": "apotheosis:random_affix_item", "weight": 5, "min_rarity": "rare", "max_rarity": "mythic", "entries": ["apotheosis:the_nether/iron_sword", "apotheosis:the_nether/iron_axe", "apotheosis:the_nether/iron_pickaxe", "apotheosis:the_nether/golden_sword", "apotheosis:the_nether/golden_helmet", "apotheosis:the_nether/golden_chestplate", "apotheosis:the_nether/bow", "apotheosis:the_nether/crossbow", "apotheosis:the_nether/shield", "apotheosis:the_nether/diamond_sword", "apotheosis:the_nether/diamond_axe", "apotheosis:the_nether/diamond_pickaxe", "apotheosis:the_nether/diamond_helmet", "apotheosis:the_nether/diamond_chestplate", "apotheosis:the_nether/diamond_leggings", "apotheosis:the_nether/diamond_boots"] },
+        { "type": "apotheosis:random_gem", "weight": 4, "min_rarity": "rare", "max_rarity": "mythic" },
+        { "type": "minecraft:loot_table", "name": "artifacts:artifact", "weight": 4 }
+      ]
+    }
+  ]
+}

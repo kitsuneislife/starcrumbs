@@ -67,7 +67,7 @@
 			shape: "circle"
 			icon: "dimdungeons:item_portal_key"
 			title: "{modpack.quest.market.dungeon_key.title}"
-			description: ["{modpack.quest.market.dungeon_key.desc0}"]
+			description: ["{modpack.quest.market.dungeon_key.desc0}", "{modpack.quest.market.dungeon_key.desc1}"]
 			dependencies: ["26031B1CF88B3DBD", "32194F3023C25E9A"]
 			can_repeat: true
 			tasks: [{ id: "4523FA6B6733D714", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
@@ -93,7 +93,7 @@
 			shape: "circle"
 			icon: "dimdungeons:item_portal_key"
 			title: "{modpack.quest.market.advanced_key.title}"
-			description: ["{modpack.quest.market.advanced_key.desc0}"]
+			description: ["{modpack.quest.market.advanced_key.desc0}", "{modpack.quest.market.advanced_key.desc1}"]
 			dependencies: ["26031B1CF88B3DBD", "3984B1C18246478F"]
 			can_repeat: true
 			tasks: [{ id: "6F01329AF6F4F778", type: "item", item: "minecraft:emerald", count: 32L, consume_items: true }]
@@ -106,7 +106,7 @@
 			shape: "circle"
 			icon: "minecraft:blaze_powder"
 			title: "{modpack.quest.market.burning_key.title}"
-			description: ["{modpack.quest.market.burning_key.desc0}"]
+			description: ["{modpack.quest.market.burning_key.desc0}", "{modpack.quest.market.burning_key.desc1}"]
 			dependencies: ["26031B1CF88B3DBD", "3984B1C18246478F"]
 			can_repeat: true
 			tasks: [{ id: "3FB151E2E40184B3", type: "item", item: "minecraft:emerald", count: 40L, consume_items: true }]
