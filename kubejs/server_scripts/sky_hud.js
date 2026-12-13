@@ -7,8 +7,8 @@
 // other days that line counts the nights to the next event the player knows.
 // A red pennant glyph follows the date while the team's season festival is open,
 // and a title card with a chime marks the dusk of an event night.
-// Top right: the Market coin and the emeralds carried; it steps down below the
-// vanilla potion icons when they show.
+// Top right: an emerald and the count of emeralds carried (the Market's
+// currency); it steps down below the vanilla potion icons when they show.
 // The sky shows the same moon (kubejs/assets/minecraft/.../moon_phases.png).
 // Drawn with the KubeJS Painter from the server, so it knows act stages; only
 // objects whose content changed are sent again.
@@ -22,7 +22,7 @@
   let SEASON_INK = ['#9be36a', '#ffd75a', '#ff9a4a', '#bfe6ff']
   let SEASON_KEYS = ['spring', 'summer', 'autumn', 'winter']
   let CLOCK_INK = '#f4ead8'
-  let CASH_INK = '#ffe9a0'
+  let CASH_INK = '#c8f7d4'
   let STAR_INK = '#ffd23a'
   let MYSTERY_INK = '#b8a8c8'
   // Littlestar's rewards (little_star/rewards.js): the pennant glyph gets a star at
@@ -112,7 +112,7 @@
   }
 
   // Vanilla draws beneficial effect icons at y 1 and harmful ones at y 27,
-  // 24 px tall, from the right edge; the coin moves under whichever rows show.
+  // 24 px tall, from the right edge; the emerald moves under whichever rows show.
   function coinTop(player) {
     let good = false, bad = false
     player.getActiveEffects().forEach(e => {
@@ -128,9 +128,9 @@
     let all = {}
     IDS.forEach(id => { all[id] = null })
     let top = coinTop(player)
-    all.hud_coin = { type: 'rectangle', x: -4, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/coin.png', draw: 'ingame' }
+    all.hud_coin = { type: 'rectangle', x: -4, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/emerald.png', draw: 'ingame' }
     all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, -19, top + 2, true)
-    // Littlestar's gold stars under the coin: the island's album count
+    // Littlestar's gold stars under the emerald: the island's album count
     // (little_star/album.js); her face once the album has 9, asleep once all three
     // secrets are found (D-241).
     let stars = global.littleStar && global.littleStar.album ? global.littleStar.album.count(player) : -1

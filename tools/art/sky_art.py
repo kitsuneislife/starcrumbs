@@ -598,28 +598,30 @@ def storm_icon():
     return outline(img, hexc("2e3446"))
 
 
-# A classic gold coin: dark outline, a rim lit on the top left and shaded on the
-# bottom right around a flat face, and a raised slot in the middle.
-COIN_MAP = (
-    "....kkkk....",
-    "..kkhhllkk..",
-    ".kllmmmmlmk.",
-    ".klmmhlmmmk.",
-    "klmmmhlmmmmk",
-    "klmmmhlmmmsk",
-    "kmmmmhlmmmsk",
-    "kmmmmhlmmmsk",
-    ".kmmmssmmsk.",
-    ".kmsmmmmsSk.",
-    "..kkssSSkk..",
-    "....kkkk....",
+# The Market emerald (D-311; it replaced the D-239 gold coin so the HUD shows
+# the currency the quest book asks for): a tall cut gem, dark green outline,
+# lit on the top left facets and shaded on the bottom right, its outline
+# symmetric about the centre of the 12x12 square.
+EMERALD_MAP = (
+    ".....kk.....",
+    "....khlk....",
+    "...khhlmk...",
+    "..khhllmsk..",
+    "..khllmmsk..",
+    "..khlmmmsk..",
+    "..klmmmmsk..",
+    "..klmmmssk..",
+    "..kmmmmssk..",
+    "...kmmsSk...",
+    "....kmSk....",
+    ".....kk.....",
 )
-COIN_TONES = {"k": "6b3a0c", "S": "b0600c", "s": "d98a1c", "m": "f2b632",
-              "l": "ffd75a", "h": "fff3b0", "d": "c47a16"}
+EMERALD_TONES = {"k": "0b4d2a", "S": "11703a", "s": "1f9a4c", "m": "3cc46a",
+                 "l": "7fe89c", "h": "d8ffe4"}
 
 
-def coin_icon():
-    return paint(COIN_MAP, COIN_TONES)
+def emerald_icon():
+    return paint(EMERALD_MAP, EMERALD_TONES)
 
 
 
@@ -642,7 +644,7 @@ BUNTING_TONES = {"O": "6a1418", "r": "e8403a", "h": "ff8070", "d": "b02a2a"}
 # The pack's little star (U+E001 of the HUD font), drawn now and kept ready to
 # reuse (docs/knowledge/ideas.md, "The little star"); nothing shows it yet.
 # Five points in warm yellow, lit top left, shaded bottom right, with the
-# coin's brown outline so it sits beside the coin and the date alike.
+# warm brown outline so it sits beside the HUD counters and the date alike.
 STAR_FILL = (
     "....#....",
     "...###...",
@@ -660,7 +662,7 @@ STAR_FACE = {(3, 4): "4a2a10", (5, 4): "4a2a10", (2, 5): "ff9a8a", (6, 5): "ff9a
 
 def star_glyph(face=False):
     """Mirror-symmetric: lit along every top edge, shaded along every bottom
-    edge, so neither side leans; the coin's brown outline around it."""
+    edge, so neither side leans; a warm brown outline around it."""
     fill = lambda x, y: 0 <= y < 9 and 0 <= x < 9 and STAR_FILL[y][x] == "#"
     img = Image.new("RGBA", (11, 11), (0, 0, 0, 0))
     for y in range(9):
@@ -689,7 +691,7 @@ def build_icons():
             save(rain_icon(), "modpack/textures/gui/sky/rain.png"),
             save(storm_icon(), "modpack/textures/gui/sky/storm.png"),
             save(snow_icon(), "modpack/textures/gui/sky/snow.png"),
-            save(coin_icon(), "modpack/textures/gui/coin.png"),
+            save(emerald_icon(), "modpack/textures/gui/emerald.png"),
             save(bunting_glyph(), "modpack/textures/font/bunting.png"),
             save(star_glyph(), "modpack/textures/font/star.png"),
             save(star_glyph(True), "modpack/textures/font/star_face.png")]
@@ -784,18 +786,18 @@ def window_sheet(path):
         w.alpha_composite(tex(f"modpack/textures/gui/sky/{icon}.png"), (4, 4))
         w.alpha_composite(tex(f"modpack/textures/gui/sky/window_{'night' if night else 'day'}.png"))
         sheet.alpha_composite(w, (i * 22 + 1, 1))
-    icons = [f"modpack/textures/gui/sky/{n}.png" for n in [f"moon_{p}" for p in range(8)] + ["sun", "rain", "snow", "storm"]] + ["modpack/textures/gui/coin.png"]
+    icons = [f"modpack/textures/gui/sky/{n}.png" for n in [f"moon_{p}" for p in range(8)] + ["sun", "rain", "snow", "storm"]] + ["modpack/textures/gui/emerald.png"]
     for i, rel in enumerate(icons):
         sheet.alpha_composite(tex(rel), (i * 14 + 1, 23))
     sheet.resize((sheet.width * 8, sheet.height * 8), Image.NEAREST).save(path)
     # Close-up of the hand-drawn icons on the backgrounds they meet in play.
-    names = ["sun", "snow", "rain", "storm", "coin", "bunting", "star", "star_face"]
+    names = ["sun", "snow", "rain", "storm", "emerald", "bunting", "star", "star_face"]
     grounds = ["#7ab8f0", "#d88aa8", "#8a9ab0", "#3c4250"]
     zoom = Image.new("RGBA", (14 * len(names), 14 * len(grounds)), (0, 0, 0, 255))
     for j, g in enumerate(grounds):
         for i, n in enumerate(names):
             zoom.paste(Image.new("RGBA", (14, 14), hexc(g[1:])), (i * 14, j * 14))
-            rel = {"coin": "modpack/textures/gui/coin.png", "bunting": "modpack/textures/font/bunting.png", "star": "modpack/textures/font/star.png", "star_face": "modpack/textures/font/star_face.png"}.get(n, f"modpack/textures/gui/sky/{n}.png")
+            rel = {"emerald": "modpack/textures/gui/emerald.png", "bunting": "modpack/textures/font/bunting.png", "star": "modpack/textures/font/star.png", "star_face": "modpack/textures/font/star_face.png"}.get(n, f"modpack/textures/gui/sky/{n}.png")
             zoom.alpha_composite(tex(rel), (i * 14 + 1, j * 14 + 1))
     zoom.resize((zoom.width * 16, zoom.height * 16), Image.NEAREST).save(path.with_name("icons_zoom.png"))
 

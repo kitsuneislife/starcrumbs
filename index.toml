@@ -401,8 +401,8 @@ file = "kubejs/assets/modpack/textures/gui/album/sticker.png"
 hash = "162f70c0d371b90208a9b5828beec42b14c1b7b3c205919b84225baab832c65d"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/coin.png"
-hash = "a0e17099c46679cfdff102b5423435a26a123ad51e652145bcd82ead9d1d9c3c"
+file = "kubejs/assets/modpack/textures/gui/emerald.png"
+hash = "4f7d0c3637de5a3c30534f14032ce12b6a9a4e0c715246c5fddb873dea8eec4c"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_0.png"
@@ -538,7 +538,7 @@ hash = "0d0ce1e7ed959f452cf4f143ca8289b1e1e80e0b5fe4e30bb6ec1b9a3ffdfc1a"
 
 [[files]]
 file = "kubejs/client_scripts/little_star.js"
-hash = "cf0a4cc27f08399fec5c434d13669250bf5dc6fda450b4ebc9a0ddb72f8b350c"
+hash = "2675fa6137d2c474071d01e30451a70d99b6dc1d523b4b470bf2776cc7319001"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -2026,7 +2026,7 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "c0491dd4ef262d9f645cfe30e0f24b07f911a45bbfb08badff573397b17dd1e6"
+hash = "a721f92dbdf66b0a6b69ffac4084103fd88dc90c24b8cd6e6a607abb50e2f4c4"
 
 [[files]]
 file = "kubejs/server_scripts/waystones.js"

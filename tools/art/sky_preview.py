@@ -157,7 +157,7 @@ def tinted(tex, color):
 
 
 def hud(img, icon, sky, night, season, sday, weekday, clock, cash, event, festival=False):
-    """sky_hud.js layout: sky window 40x40 at (4,4), text at x 48, coin top right."""
+    """sky_hud.js layout: sky window 40x40 at (4,4), text at x 48, emerald top right."""
     X, Y, TX = 4, 4, 48
     gui_blit(img, tinted(load(A / "modpack/textures/gui/sky/window_sky.png"), sky), X, Y, 40, 40)
     gui_blit(img, load(A / f"modpack/textures/gui/sky/{icon}.png"), X + 8, Y + 8, 24, 24)
@@ -174,7 +174,7 @@ def hud(img, icon, sky, night, season, sday, weekday, clock, cash, event, festiv
     shadow_text(img, LANG[f"modpack.hud.weekday.{weekday}"] % clock, TX, Y + 17, "#f4ead8")
     if event:
         shadow_text(img, event[0], TX, Y + 28, event[1])
-    gui_blit(img, load(A / "modpack/textures/gui/coin.png"), W - 4 - 12, Y, 12, 12)
+    gui_blit(img, load(A / "modpack/textures/gui/emerald.png"), W - 4 - 12, Y, 12, 12)
     shadow_text(img, str(cash), W - 19 - text_width(str(cash)), Y + 2, "#ffe9a0")
 
 

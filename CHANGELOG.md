@@ -92,7 +92,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - The HUD no longer logs "Unknown Painter type" at login.
 - The fallen star sprite had a missing row under its top point; the point now joins the arms. The "A Wish Caught" and "Her Name" stickers show a bottle o' enchanting and a name tag instead of a fallen star, so no sticker is a star inside the gold star (D-309).
 - The Wilds no longer sits at the bottom of the quest book: hubs follow the acts in the order they open (Wilds, Seasons & Kitchen, Bestiary, Market, Workshop, Co-op, Dungeons), and the locked Finale and Ascension move to the end (D-310).
+- The HUD showed a gold coin next to the emerald count, so the Market looked like it paid in coins; it now shows an emerald, the currency every Market offer and contract uses (D-311).
 
 ### Changed
 - Polish (P12): a title card and chime when an event night falls, a countdown to the next event on quiet nights, festival pennant next to the date while the season festival is open, and an island birthday each season with fireworks and a cake.
-- HUD (P12): a small HUD of our own replaces Stardew HUD: top left a round sky window tinted by the time of day with the sun, the weather or tonight's moon in it, season and day, weekday and time, and a coloured line on event nights; top right a gold coin with the emeralds carried ("Something stirs tonight..." until the act unlocks it).
+- HUD (P12): a small HUD of our own replaces Stardew HUD: top left a round sky window tinted by the time of day with the sun, the weather or tonight's moon in it, season and day, weekday and time, and a coloured line on event nights; top right an emerald with the emeralds carried ("Something stirs tonight..." until the act unlocks it).
