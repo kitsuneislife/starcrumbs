@@ -3,7 +3,7 @@
 Draws every texture from code so it can be tuned and rebuilt:
   uv run --with pillow tools/art/sky_art.py [repo_root]
 Outputs go under kubejs/assets/ (vanilla moon and sun, Botania planets and
-aurora, the moon plaque, Stardew HUD season icons) plus a preview sheet in
+aurora, the HUD moon and weather icons) plus a preview sheet in
 tools/art/out/ (git-ignored).
 """
 import math
@@ -391,166 +391,158 @@ def build_aurora():
     return save(img, "botania/textures/misc/skybox.png")
 
 
-# --------------------------------------------------------- HUD moon plaque
-WOOD_DARK = hexc("5b2a0c")
-WOOD_EDGE = hexc("8a3d0b")
-WOOD_MID = hexc("d4761a")
-WOOD_HI = hexc("f2a33a")
-PANEL = hexc("f9d58e")
-PANEL_HI = hexc("fde7b5")
-PANEL_LO = hexc("e8b766")
+# ------------------------------------------------------------- HUD icons
+# 16x16, drawn by the Painter at 2x. Every icon has a clean 1 px outline in
+# OUTLINE so it reads on any sky, and no stray pixel outside it.
+OUTLINE = hexc("1a1424")
 
 
-def rounded_rect(img, x0, y0, x1, y1, fill, radius=2):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            cx = min(max(x, x0 + radius), x1 - radius)
-            cy = min(max(y, y0 + radius), y1 - radius)
-            if math.hypot(x - cx, y - cy) <= radius + 0.1:
-                img.putpixel((x, y), fill)
+def outline(img):
+    """Add a 1 px outline around the opaque pixels (4-neighbourhood)."""
+    src = img.copy()
+    for y in range(img.height):
+        for x in range(img.width):
+            if src.getpixel((x, y))[3]:
+                continue
+            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                X, Y = x + dx, y + dy
+                if 0 <= X < img.width and 0 <= Y < img.height and src.getpixel((X, Y))[3] > 128:
+                    img.putpixel((x, y), OUTLINE)
+                    break
+    return img
 
 
-def build_plaque():
-    """96x38: two cords from the HUD, a wooden board, a moon porthole on the left,
-    a light panel for two text lines and a groove for the 8-phase strip."""
-    w, h = 96, 38
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    for cx in (22, 74):                       # cords hanging from the HUD
-        for y in range(0, 5):
-            img.putpixel((cx, y), WOOD_DARK)
-            img.putpixel((cx + 1, y), WOOD_EDGE if y % 2 else hexc("a8541a"))
-    rounded_rect(img, 0, 4, w - 1, h - 1, WOOD_DARK, 4)
-    rounded_rect(img, 1, 5, w - 2, h - 2, WOOD_EDGE, 3)
-    rounded_rect(img, 2, 6, w - 3, h - 3, WOOD_MID, 3)
-    for x in range(4, w - 4):                 # top highlight and wood grain
-        img.putpixel((x, 6), WOOD_HI)
-        if x % 9 in (2, 3):
-            img.putpixel((x, h - 4), hexc("b85e14"))
-    # Moon porthole: dark night sky behind the 16x16 moon icon.
-    rounded_rect(img, 4, 8, 25, 29, WOOD_DARK, 4)
-    rounded_rect(img, 5, 9, 24, 28, hexc("1a2040"), 3)
-    rnd = random.Random(3)
-    for _ in range(6):
-        img.putpixel((rnd.randrange(7, 23), rnd.randrange(11, 27)), hexc("9aa8cf"))
-    # Text panel.
-    rounded_rect(img, 28, 8, w - 6, 27, WOOD_DARK, 2)
-    rounded_rect(img, 29, 9, w - 7, 26, PANEL, 2)
-    for x in range(30, w - 7):
-        img.putpixel((x, 9), PANEL_HI)
-        img.putpixel((x, 26), PANEL_LO)
-    # Groove for the phase strip.
-    rounded_rect(img, 28, 29, w - 6, 33, WOOD_DARK, 1)
-    for x in range(29, w - 6):
-        for y in (30, 31, 32):
-            img.putpixel((x, y), hexc("3a1a08"))
-    # Nails.
-    for (nx, ny) in ((3, 33), (w - 4, 33), (w - 4, 7)):
-        img.putpixel((nx, ny), hexc("c9c2b8"))
-    return save(img, "modpack/textures/gui/sky/plaque.png")
+# Flat ramps for the HUD icons: index 0 is the shadow, 3 the highlight.
+ICON_RAMPS = {
+    0: ["2f6a1c", "5ea82e", "97d94f", "d8ffa3"],
+    1: ["6a78a0", "9aa8cf", "d5ddf2", "ffffff"],
+    2: ["4b4747", "7d7a7c", "b0aeb2", "e2e1e6"],
+    4: ["1a0d2a", "2a1640", "3a1f57", "5a2a8a"],
+    7: ["8a6248", "b08a6a", "e6cfb4", "fff6e6"],
+}
+QUIET_RAMP = ["4a5672", "8794b5", "c4cde3", "eef2fb"]
+NIGHT_SIDE = ["262c46", "323a5a"]
+C = 7.5   # icon centre; the disc spans pixels 1..14
+
+
+def disc_icon(phase):
+    """Tonight's moon as a 16x16 HUD icon: flat bands lit from the top left,
+    the real phase shape for quiet nights, the event's emblem otherwise."""
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    ramp = [hexc(c) for c in ICON_RAMPS.get(phase, QUIET_RAMP)]
+    night = [hexc(c) for c in NIGHT_SIDE]
+    lx, _, lz = PHASE_LIGHT[phase]
+    for y in range(16):
+        for x in range(16):
+            dx, dy = (x + 0.5 - 8) / 6.5, (y + 0.5 - 8) / 6.5
+            d2 = dx * dx + dy * dy
+            if d2 > 1.0:
+                continue
+            nz = math.sqrt(1 - d2)
+            v = 0.62 * nz - 0.38 * (dx + dy) / 1.414
+            idx = max(0, min(3, int(v * 4.2)))
+            if phase in (3, 5, 6) and dx * lx + nz * lz <= 0:
+                img.putpixel((x, y), night[1 if v > 0.45 else 0])
+            else:
+                img.putpixel((x, y), ramp[idx])
+    px = img.putpixel
+    if phase == 0:      # slime: darker core, eyes, mouth, gloss and two drips
+        for y in range(5, 11):
+            for x in range(5, 11):
+                px((x, y), ramp[1])
+        for (x, y) in ((6, 6), (6, 7), (9, 6), (9, 7), (7, 9), (8, 9)):
+            px((x, y), hexc("143a0a"))
+        for (x, y) in ((4, 3), (3, 4), (5, 3)):
+            px((x, y), ramp[3])
+        for (x, y) in ((5, 14), (10, 14)):
+            px((x, y), ramp[2])
+    elif phase == 1:    # star shower: two four-point stars hugging the rim
+        for (sx, sy) in ((12, 3), (3, 12)):
+            px((sx, sy), hexc("fffbe0"))
+            for (ox, oy) in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                px((sx + ox, sy + oy), hexc("ffd860"))
+    elif phase == 2:    # iron tide: a riveted seam and rust spots
+        for y in range(2, 14):
+            if img.getpixel((7, y))[3]:
+                px((7, y), ramp[0])
+        for y in (4, 7, 10):
+            px((8, y), ramp[3])
+        for (x, y) in ((4, 9), (5, 9), (4, 10), (10, 4), (11, 5)):
+            px((x, y), hexc("c8662a"))
+    elif phase == 4:    # convergence: a glowing rim and a rune diamond
+        for y in range(16):
+            for x in range(16):
+                d = math.hypot(x + 0.5 - 8, y + 0.5 - 8)
+                if 5.6 < d <= 6.5 and img.getpixel((x, y))[3]:
+                    px((x, y), hexc("c070ff"))
+        for (x, y) in ((7, 4), (8, 4), (5, 7), (5, 8), (10, 7), (10, 8), (7, 11), (8, 11),
+                       (6, 5), (9, 5), (6, 10), (9, 10)):
+            px((x, y), hexc("a858e8"))
+        for (x, y) in ((7, 7), (8, 7), (7, 8), (8, 8)):
+            px((x, y), hexc("f0d0ff"))
+    elif phase == 7:    # comet: a bright head on the moon, tail out to the top left
+        for (x, y, c) in ((0, 0, "a8400a"), (1, 1, "d0601a"), (1, 0, "a8400a"), (2, 2, "ff8a2a"),
+                          (2, 1, "d0601a"), (3, 3, "ffb050"), (3, 2, "ff8a2a"), (4, 4, "ffe9a8"),
+                          (4, 3, "ffb050"), (5, 4, "fff8e0"), (5, 5, "fff8e0"), (4, 5, "ffe9a8")):
+            px((x, y), hexc(c))
+    return outline(img)
 
 
 def build_moon_icons():
-    paths = []
-    for p in range(8):
-        img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
-        tmp = Image.new("RGBA", (32, 32), (0, 0, 0, 255))
-        draw_moon(tmp, p, 0, 0, size=32, r=7.5, halo=False)
-        # Downsample the disc area 2:1 would blur; instead redraw at icon size.
-        icon = Image.new("RGBA", (16, 16), (0, 0, 0, 255))
-        draw_moon(icon, p, 0, 0, size=16, r=6.5, halo=False)
-        for y in range(16):
-            for x in range(16):
-                c = icon.getpixel((x, y))
-                if math.hypot(x + 0.5 - 8, y + 0.5 - 8) <= 6.6 or (p in (0, 4, 7) and sum(c[:3]) > 40):
-                    img.putpixel((x, y), c)
-        if p == 4:   # the arcane ring on a 16 px icon
-            for i in range(32):
-                a = math.tau * i / 32
-                img.putpixel((int(8 + math.cos(a) * 7.2), int(8 + math.sin(a) * 7.2)), hexc("c070ff") if i % 4 else hexc("f0d0ff"))
-        paths.append(save(img, f"modpack/textures/gui/sky/moon_{p}.png"))
-        _ = tmp
-    return paths
+    return [save(disc_icon(p), f"modpack/textures/gui/sky/moon_{p}.png") for p in range(8)]
 
 
-# -------------------------------------------------------- season icons
-def build_seasons():
-    """41x17 framed scenes, drawn at the size Stardew HUD shows them."""
-    w, h = 41, 17
-    scenes = {}
+def sun_icon():
+    """A flat sun with eight rays that grow out of the disc (no loose pixels)."""
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    ramp = [hexc("ff9a2a"), hexc("ffc83c"), hexc("ffe066"), hexc("fff6c8")]
+    for y in range(16):
+        for x in range(16):
+            ddx, ddy = x + 0.5 - 8, y + 0.5 - 8
+            d = math.hypot(ddx, ddy)
+            if d <= 4.6:
+                v = 0.6 * math.sqrt(max(0, 1 - (d / 4.6) ** 2)) - 0.4 * (ddx + ddy) / 6.5
+                img.putpixel((x, y), ramp[max(1, min(3, int(v * 4.5) + 1))])
+            elif d <= 7.4:
+                a = math.atan2(ddy, ddx) % (math.pi / 4)
+                off = min(a, math.pi / 4 - a) * d
+                if off < 0.75:
+                    img.putpixel((x, y), ramp[1] if d < 6.2 else ramp[0])
+    return outline(img)
 
-    def frame(img):
-        rounded_rect(img, 0, 0, w - 1, h - 1, WOOD_DARK, 2)
-        rounded_rect(img, 1, 1, w - 2, h - 2, WOOD_EDGE, 1)
 
-    def sky(img, top, bottom, ground, ground_hi, hills=True):
-        for y in range(2, h - 2):
-            t = (y - 2) / (h - 5)
-            for x in range(2, w - 2):
-                img.putpixel((x, y), band(top, bottom, t))
-        for x in range(2, w - 2):
-            gy = 12 - int(1.6 * math.sin(x / 5.0)) if hills else 12
-            for y in range(gy, h - 2):
-                img.putpixel((x, y), ground_hi if y == gy else ground)
+def cloud_shape(img, ox, oy, light, dark):
+    blobs = [(5, 7, 3.0), (9, 6, 3.5), (12, 8, 2.6), (4, 9, 2.4)]
+    for y in range(16):
+        for x in range(16):
+            for (bx, by, br) in blobs:
+                if math.hypot(x - bx - ox, y - by - oy) <= br and y - oy <= 10:
+                    img.putpixel((x, y), light if y - oy < 8 else dark)
+                    break
 
-    # Spring: blossom tree on green hills.
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    frame(img)
-    sky(img, hexc("8fd3ff"), hexc("d8f2ff"), hexc("4f9a2a"), hexc("86c94a"))
-    for y in range(8, 13):
-        img.putpixel((12, y), hexc("6a3a18"))
-    for (x, y) in [(10, 6), (11, 5), (12, 5), (13, 5), (14, 6), (9, 7), (10, 7), (11, 6), (12, 6), (13, 6), (14, 7), (15, 7), (11, 7), (12, 7), (13, 7), (10, 8), (14, 8)]:
-        img.putpixel((x, y), hexc("ff9ccf") if (x + y) % 3 else hexc("ffd6ec"))
-    for (x, y) in [(22, 13), (27, 12), (32, 13), (35, 12)]:
+
+def rain_icon():
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    cloud_shape(img, 0, -1, hexc("d8e0ec"), hexc("9aa8bc"))
+    for (x, y) in ((4, 11), (4, 12), (8, 11), (8, 12), (12, 11), (12, 12), (6, 13), (6, 14), (10, 13), (10, 14)):
+        img.putpixel((x, y), hexc("5aa6ec"))
+    return outline(img)
+
+
+def storm_icon():
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    cloud_shape(img, 0, -1, hexc("8a94a8"), hexc("5a6478"))
+    for (x, y) in ((8, 9), (7, 10), (8, 10), (6, 11), (7, 11), (8, 11), (8, 12), (7, 13), (6, 14)):
         img.putpixel((x, y), hexc("ffe14a"))
-        img.putpixel((x, y - 1), hexc("ff8fc8"))
-    for (x, y) in [(20, 5), (26, 7)]:
-        img.putpixel((x, y), hexc("ffffff"))
-    scenes["spring"] = img
+    for (x, y) in ((3, 11), (3, 12), (12, 11), (12, 12), (11, 13), (11, 14)):
+        img.putpixel((x, y), hexc("5aa6ec"))
+    return outline(img)
 
-    # Summer: big sun over a field.
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    frame(img)
-    sky(img, hexc("3aa0f0"), hexc("aee0ff"), hexc("5aa02a"), hexc("9ad04a"))
-    for y in range(2, 12):
-        for x in range(24, 38):
-            d = math.hypot(x - 31, y - 6)
-            if d < 3.6:
-                img.putpixel((x, y), hexc("fff1a0") if d < 2.2 else hexc("ffc83c"))
-            elif d < 5.2 and (x + y) % 2 == 0:
-                img.putpixel((x, y), hexc("ffe27a"))
-    for x in range(4, 20, 3):
-        img.putpixel((x, 11), hexc("e8c440"))
-        img.putpixel((x, 10), hexc("f8dc5a"))
-    scenes["summer"] = img
 
-    # Autumn: orange tree, falling leaves.
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    frame(img)
-    sky(img, hexc("f0a060"), hexc("ffd9a0"), hexc("8a6a2a"), hexc("b8902a"))
-    for y in range(8, 13):
-        img.putpixel((28, y), hexc("5a2a10"))
-    for (x, y) in [(26, 5), (27, 4), (28, 4), (29, 4), (30, 5), (25, 6), (26, 6), (27, 5), (28, 5), (29, 5), (30, 6), (31, 6), (27, 6), (28, 6), (29, 6), (26, 7), (30, 7), (28, 7)]:
-        img.putpixel((x, y), hexc("d8501a") if (x + y) % 3 else hexc("ffa030"))
-    for (x, y) in [(8, 5), (12, 8), (18, 4), (15, 10), (34, 9)]:
-        img.putpixel((x, y), hexc("e0601a"))
-    scenes["autumn"] = img
-
-    # Winter: snowy hills, pine, snowflakes.
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    frame(img)
-    sky(img, hexc("4a6aa8"), hexc("a8c4ec"), hexc("dce8f8"), hexc("ffffff"))
-    for (row, half) in ((5, 1), (6, 1), (7, 2), (8, 2), (9, 3), (10, 3)):
-        for x in range(12 - half, 13 + half):
-            img.putpixel((x, row), hexc("1f5a3a") if (x + row) % 4 else hexc("ffffff"))
-    img.putpixel((12, 11), hexc("5a3a1a"))
-    for (x, y) in [(20, 4), (26, 7), (31, 3), (36, 8), (6, 6), (23, 10)]:
-        img.putpixel((x, y), hexc("ffffff"))
-        if (x + y) % 2 == 0:
-            for ddx, ddy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                img.putpixel((x + ddx, y + ddy), hexc("d8e8ff"))
-    scenes["winter"] = img
-
-    return [save(img, f"stardewhud/textures/icons/fortune/{name}.png") for name, img in scenes.items()]
+def build_weather_icons():
+    return [save(sun_icon(), "modpack/textures/gui/sky/sun.png"),
+            save(rain_icon(), "modpack/textures/gui/sky/rain.png"),
+            save(storm_icon(), "modpack/textures/gui/sky/storm.png")]
 
 
 def preview(paths):
@@ -569,18 +561,12 @@ def preview(paths):
 
 
 if __name__ == "__main__":
-    made = [build_moon_phases(), build_sun(), *build_planets(), build_aurora(), build_plaque(), *build_moon_icons(), *build_seasons()]
-    for p in made:
+    sky_tex = [build_moon_phases(), build_sun(), *build_planets(), build_aurora()]
+    icons = build_moon_icons() + build_weather_icons()
+    for p in sky_tex + icons:
         print(p.relative_to(ROOT))
-    preview([made[0], made[1], made[9]] + made[2:9])
-    seasons = made[-4:]
-    Path(__file__).resolve().parent.joinpath("out").mkdir(exist_ok=True)
-    s = Image.new("RGBA", (41 * 4 + 12, 17), (20, 22, 34, 255))
-    for i, p in enumerate(seasons):
-        s.alpha_composite(Image.open(p).convert("RGBA"), (i * 44, 0))
-    s.resize((s.width * 6, s.height * 6), Image.NEAREST).save(Path(__file__).resolve().parent / "out" / "seasons.png")
-    icons = made[10:18]
-    s = Image.new("RGBA", (18 * 8, 16), (60, 40, 20, 255))
+    preview(sky_tex)
+    sheet = Image.new("RGBA", (18 * len(icons), 16), (70, 110, 170, 255))
     for i, p in enumerate(icons):
-        s.alpha_composite(Image.open(p).convert("RGBA"), (i * 18, 0))
-    s.resize((s.width * 6, s.height * 6), Image.NEAREST).save(Path(__file__).resolve().parent / "out" / "icons.png")
+        sheet.alpha_composite(Image.open(p).convert("RGBA"), (i * 18, 0))
+    sheet.resize((sheet.width * 8, sheet.height * 8), Image.NEAREST).save(Path(__file__).resolve().parent / "out" / "icons.png")
