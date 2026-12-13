@@ -1,4 +1,4 @@
-> **Summary.** Proposal (2026-12-13, not built): turn the void overworld into "the Archipelago", a calm ring of player islands close to the hub (the Commons) surrounded by wild floating islands with Integrated structures (the Wilds). Wild loot pays "sideways, never ahead", so exploring helps without skipping an act. Decision D-242 is open; evidence and sources in [research/notes/2026-12-13-world-archipelago.md](research/notes/2026-12-13-world-archipelago.md).
+> **Summary.** Design (2026-12-13, approved as D-242, built in P13: [expansion-p13.md](expansion-p13.md)): turn the void overworld into "the Archipelago", a calm ring of player islands close to the hub (the Commons) surrounded by wild floating islands with Integrated structures (the Wilds). Wild loot pays "sideways, never ahead", so exploring helps without skipping an act. Evidence and sources in [research/notes/2026-12-13-world-archipelago.md](research/notes/2026-12-13-world-archipelago.md).
 
 # The Archipelago (proposal)
 

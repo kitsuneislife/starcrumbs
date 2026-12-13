@@ -48,5 +48,8 @@ Six parallel lotes (L11–L16), one per act: cross-mod progression chains, autom
 ## P11 Review (built, not playtested)
 Six parallel lotes (L17–L22) review and polish one act each, then L23 reviews the vertical integration after the merge. Charter in [knowledge/expansion-p11.md](knowledge/expansion-p11.md). Gate: every lote merged, audit 0/0/0, all console tests pass.
 
+## P13 The Archipelago (in progress)
+Five parallel lotes (L24–L28): terrain and water, the Commons, wild structures, the meaning of the Wilds, ambience; then L29 integration. Charter in [knowledge/expansion-p13.md](knowledge/expansion-p13.md). Gate: every lote merged, audit 0 skips, all console tests pass, map preview and screenshots of the Commons and the Wilds.
+
 ## P8 Polish
 Main menu and loading branding, performance pass with spark, balance pass from playtests, first release.

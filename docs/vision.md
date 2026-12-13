@@ -12,6 +12,7 @@ Each friend starts on their own floating island. You grow it by forging: every m
 - **Coins**, if it turns out to be a good idea; otherwise dropped.
 - **Tinkers' Construct as the star**, visible and constant through the whole pack, with armor (like Construct's Armory) and integrated with Apotheosis.
 - **Exploration through dungeons and cool, different mobs**, not open worlds.
+  - Amended 2026-12-13 (D-242): the overworld becomes an archipelago; the Wilds are optional exploration with loot that never skips an act.
 - **Classic magic/tech progression** as in technical packs.
 - **Base always clean and light, maximum optimization.**
 
