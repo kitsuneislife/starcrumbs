@@ -28,7 +28,7 @@
     return Math.floor(dayTime / 24000) % 8 == 0
   }
   function isNight(dayTime) {
-    const t = dayTime % 24000
+    let t = dayTime % 24000
     return t >= NIGHT_START && t < NIGHT_END
   }
   function nightKey(dayTime) {
@@ -37,10 +37,10 @@
 
   // A slimy grass block with two free blocks above, near the player, or null.
   function findSpawn(level, player) {
-    const px = Math.floor(player.x), py = Math.floor(player.y), pz = Math.floor(player.z)
+    let px = Math.floor(player.x), py = Math.floor(player.y), pz = Math.floor(player.z)
     for (let i = 0; i < SEARCH_TRIES; i++) {
-      const x = px + Math.floor(Math.random() * (2 * SEARCH_RADIUS + 1)) - SEARCH_RADIUS
-      const z = pz + Math.floor(Math.random() * (2 * SEARCH_RADIUS + 1)) - SEARCH_RADIUS
+      let x = px + Math.floor(Math.random() * (2 * SEARCH_RADIUS + 1)) - SEARCH_RADIUS
+      let z = pz + Math.floor(Math.random() * (2 * SEARCH_RADIUS + 1)) - SEARCH_RADIUS
       for (let y = py + 3; y >= py - 6; y--) {
         if (!level.getBlock(x, y, z).hasTag('tconstruct:slimy_grass')) continue
         if (level.getBlock(x, y + 1, z).id == 'minecraft:air' && level.getBlock(x, y + 2, z).id == 'minecraft:air') {
@@ -53,9 +53,9 @@
   }
 
   function spawnSlime(level, type, size, pos, king) {
-    const slime = level.createEntity(type)
+    let slime = level.createEntity(type)
     slime.setPos(pos[0], pos[1], pos[2])
-    const nbt = new CompoundTag()
+    let nbt = new CompoundTag()
     nbt.putInt('Size', size)
     slime.mergeNbt(nbt)
     if (king) {
@@ -79,11 +79,11 @@
   // One check: announce the night once, then raise one king per islander
   // standing near slimy grass on their own island. `force` runs it now.
   function slimeMoonTick(server, force) {
-    const overworld = server.overworld()
-    const dayTime = overworld.getDayTime()
+    let overworld = server.overworld()
+    let dayTime = overworld.getDayTime()
     if (!force && !(isSlimeMoon(dayTime) && isNight(dayTime))) return
-    const night = nightKey(dayTime)
-    const data = server.persistentData
+    let night = nightKey(dayTime)
+    let data = server.persistentData
     if (force || data.getLong(TOLD) != night) {
       data.putLong(TOLD, night)
       server.tell(Text.translate('modpack.act3.slime_moon.rise').green())
@@ -92,7 +92,7 @@
       if (String(p.level.dimension) != 'minecraft:overworld') return
       if (!force && p.persistentData.getLong(SEEN) == night) return
       if (a3IslandId(server, p) == null) return
-      const pos = findSpawn(overworld, p)
+      let pos = findSpawn(overworld, p)
       if (pos == null) return
       p.persistentData.putLong(SEEN, night)
       if (kingNearby(overworld, p)) return
@@ -104,15 +104,15 @@
   // The king's drop, and the stage for the killer's whole island.
   EntityEvents.death('minecraft:slime', event => {
     try {
-      const king = event.entity
+      let king = event.entity
       if (!king.getTags().contains(KING_TAG)) return
       // Vanilla gives the split slimes their parent's name; the crown stays here.
       king.setCustomName(null)
       DROPS.forEach(d => king.block.popItem(Item.of(d[0], d[1])))
-      const player = event.source.player
+      let player = event.source.player
       if (!player) return
-      const server = king.getServer()
-      const island = a3IslandId(server, player)
+      let server = king.getServer()
+      let island = a3IslandId(server, player)
       server.players.forEach(p => {
         if (p.getUUID().equals(player.getUUID()) || (island != null && a3IslandId(server, p) == island)) p.stages.add(STAGE)
       })
@@ -125,20 +125,20 @@
   // The repeatable quest's reward runs "/act3 slime_moon claim <player>": the
   // stage leaves the claimer's island so the quest waits for the next king.
   function claim(server, player) {
-    const island = a3IslandId(server, player)
+    let island = a3IslandId(server, player)
     server.players.forEach(p => {
       if (p.getUUID().equals(player.getUUID()) || (island != null && a3IslandId(server, p) == island)) p.stages.remove(STAGE)
     })
   }
 
   function selftest(server) {
-    const results = []
-    const check = (name, fn) => {
+    let results = []
+    let check = (name, fn) => {
       let ok = false
       try { ok = !!fn() } catch (err) { name = `${name} (${err})` }
       results.push(`TEST ${ok ? 'PASS' : 'FAIL'} act3 ${name}`)
     }
-    const recipe = id => server.getRecipeManager().byKey(new ResourceLocation(id)).isPresent()
+    let recipe = id => server.getRecipeManager().byKey(new ResourceLocation(id)).isPresent()
     check('the Slime Moon is the full moon (day 0 and day 8)', () => isSlimeMoon(13000) && isSlimeMoon(8 * 24000 + 14000))
     check('no Slime Moon on the other seven nights', () => [1, 2, 3, 4, 5, 6, 7].every(d => !isSlimeMoon(d * 24000 + 14000)))
     check('the Slime Moon waits for the night', () => !isNight(6000) && isNight(13000) && !isNight(23500))
@@ -155,12 +155,12 @@
   }
 
   ServerEvents.commandRegistry(event => {
-    const Commands = event.commands
-    const Arguments = event.arguments
+    let Commands = event.commands
+    let Arguments = event.arguments
     event.register(Commands.literal('act3')
       .requires(source => source.hasPermission(2))
       .then(Commands.literal('selftest').executes(ctx => {
-        const server = ctx.source.getServer()
+        let server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act3 selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))
@@ -173,7 +173,7 @@
         }))
         // Raises a king at the command's position (use with "execute positioned").
         .then(Commands.literal('spawn').executes(ctx => {
-          const v = ctx.source.getPosition()
+          let v = ctx.source.getPosition()
           spawnKing(ctx.source.getLevel(), [v.x(), v.y(), v.z()])
           return 1
         }))

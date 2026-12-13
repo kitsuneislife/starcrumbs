@@ -20,6 +20,7 @@
 ## KubeJS 6 / Rhino
 - `JsonIO.write` does not create folders: create `kubejs/probe` first, or the write throws an `IOException`.
 - Java streams (`holder.tags()`, `registry.getTags()`) throw `IllegalAccessException` from Rhino, because the concrete stream class is not public. Use non-stream APIs, for example `entityType.is(TagKey)` over `registry.keySet()`.
+- A `const` inside a `try` block of an event handler throws "redeclaration of var" from the second call on (P10 L13, the Slime Moon death handler). Use `let` inside handlers and helper bodies; keep `const` for top-level values.
 - Tinkers ships melting recipes for vanilla items that assume vanilla contents. When we change what an item is made of (cauldron, stonecutter), also remove or rewrite its melting recipe. The progression audit catches this.
 - On a 1.20.1 `Ingredient`, `getItems()` does not exist from a script; use `ingredient.getItemIds()`.
 - Cucumber (Mystical Agriculture) writes `config/cucumber-tags.json` from each recipe worker thread, which corrupts the file. Keep `allowAsyncStreams=false` in `kubejs/config/common.properties`.
