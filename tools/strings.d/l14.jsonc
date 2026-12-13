@@ -1,0 +1,60 @@
+// Script text of lote L14 (Act IV magic as a tech input), merged by tools/build-quests.ps1.
+{
+  // The Arcane Convergence (kubejs/server_scripts/act4_convergence.js).
+  "modpack.act4.convergence.title": { "en": "Arcane Convergence", "pt": "Convergência Arcana" },
+  "modpack.act4.convergence.subtitle": { "en": "The new moon feeds magic", "pt": "A lua nova alimenta a magia" },
+  "modpack.act4.convergence.chat": {
+    "en": "The Arcane Convergence has begun: until dawn, monsters drop arcane essence and every island can claim the Convergence quest once.",
+    "pt": "A Convergência Arcana começou: até o amanhecer, monstros deixam essência arcana e cada ilha pode resgatar a missão da Convergência uma vez."
+  },
+  "modpack.act4.convergence.end": {
+    "en": "Dawn breaks and the Arcane Convergence fades. It returns with the next new moon.",
+    "pt": "O dia nasce e a Convergência Arcana se desfaz. Ela volta na próxima lua nova."
+  },
+
+  // Purpose lines (kubejs/client_scripts/act4_purpose.js).
+  "modpack.tooltip.act4.mithril_ingot.unlock": {
+    "en": "Act 4: alloy molten cobalt, molten arcanium and liquid mana in the smeltery",
+    "pt": "Ato 4: faça a liga de cobalto, arcânio e mana líquida na fundição"
+  },
+  "modpack.tooltip.act4.mithril_ingot.use": {
+    "en": "Used for: upgrade orbs, rings and mithril Tinkers parts",
+    "pt": "Usado em: orbes de aprimoramento, anéis e peças de mitrilo do Tinkers"
+  },
+  "modpack.tooltip.act4.upgrade_orb.unlock": {
+    "en": "Act 4: needs a mithril ingot from the smeltery",
+    "pt": "Ato 4: precisa de um lingote de mitrilo da fundição"
+  },
+  "modpack.tooltip.act4.imperium_essence.unlock": {
+    "en": "Act 4: needs rare material, salvaged from affixed gear",
+    "pt": "Ato 4: precisa de material raro, recuperado de equipamento com afixos"
+  },
+  "modpack.tooltip.act4.imperium_essence.use": {
+    "en": "Used for: gold seeds, imperium farmland and supremium essence",
+    "pt": "Usado em: sementes de ouro, terra imperium e essência supremium"
+  },
+  "modpack.tooltip.act4.supremium_essence.unlock": {
+    "en": "Act 4: needs epic material, salvaged from affixed gear",
+    "pt": "Ato 4: precisa de material épico, recuperado de equipamento com afixos"
+  },
+  "modpack.tooltip.act4.mana_powder.use": {
+    "en": "Used for: liquid mana in a heated Create mixer",
+    "pt": "Usado em: mana líquida num misturador do Create aquecido"
+  },
+  "modpack.tooltip.act4.arcane_ingot.use": {
+    "en": "Used for: upgrade orbs, and melted into arcanium for mithril",
+    "pt": "Usado em: orbes de aprimoramento, e derretido em arcânio para o mitrilo"
+  },
+  "modpack.tooltip.act4.arcane_salvage.use": {
+    "en": "Used for: melts into molten mithril (the Arcane Convergence pays it)",
+    "pt": "Usado em: derrete em mitrilo fundido (a Convergência Arcana paga com ele)"
+  },
+  "modpack.tooltip.act4.rare_material.use": {
+    "en": "Used for: reforging, and imperium essence",
+    "pt": "Usado em: reforja, e essência imperium"
+  },
+  "modpack.tooltip.act4.epic_material.use": {
+    "en": "Used for: reforging, and supremium essence",
+    "pt": "Usado em: reforja, e essência supremium"
+  }
+}

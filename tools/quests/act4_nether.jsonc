@@ -2,6 +2,7 @@
 // team ritual that wakes the Nether. Rows: y 0 the crossing and the fortress,
 // y 2.5 cobalt and amethyst bronze, y 5 fire (blaze burner, deep stone, spells),
 // y 7.5 gems and crops, y 10 bosses and gates; the gate on the right.
+// P10 L14 added y 14.5 (mana, mithril) and y 16 (salvage keys, the event).
 // Design and numbers: docs/knowledge/act4-nether.md.
 // The first quest follows the Act III gate (act3_slime_brass/seal). Fortresses
 // are YUNG's Better Nether Fortresses (betterfortresses:fortress, P9 L8).
@@ -632,6 +633,181 @@
       },
       "tasks": [ { "type": "gamestage", "stage": "blaze" } ],
       "rewards": [ { "type": "xp_levels", "value": 15 } ]
+    },
+    // ------------------------------------------------ Magic as a tech input (P10 L14)
+    // y 14.5: Botania -> liquid mana -> mithril -> orbs and Tinkers parts.
+    // y 16: dungeon salvage -> imperium and supremium essence; the Arcane
+    // Convergence (kubejs/server_scripts/act4_convergence.js) on the right.
+    {
+      "key": "mana_powder",
+      "x": 2, "y": 14.5,
+      "icon": "botania:mana_powder",
+      "deps": ["arcane"],
+      "title": { "en": "Powdered Mana", "pt": "Mana em Pó" },
+      "description": {
+        "en": [
+          "Liquid mana is Create: Wizardry's, but Botania pays for it now. Drop gunpowder, redstone, glowstone or sugar into a full &bmana pool&r and it comes out as &6mana powder&r.",
+          "&7Two powder and two arcane essence make a bucket of liquid mana.&r"
+        ],
+        "pt": [
+          "A mana líquida é do Create: Wizardry, mas agora o Botania paga por ela. Jogue pólvora, redstone, pó de glowstone ou açúcar numa &bpiscina de mana&r cheia e sai &6mana em pó&r.",
+          "&7Dois pós e duas essências arcanas fazem um balde de mana líquida.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "botania:mana_powder", "count": 8 } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:arcane_essence", "count": 8 } ]
+    },
+    {
+      "key": "liquid_mana",
+      "x": 4, "y": 14.5,
+      "icon": "create:mechanical_mixer",
+      "deps": ["mana_powder", "blaze_burner"],
+      "title": { "en": "Liquid Mana", "pt": "Mana Líquida" },
+      "description": {
+        "en": [
+          "A &6mechanical mixer&r over a &6heated&r basin stirs two mana powder, two arcane essence and a bucket of water into a bucket of &dliquid mana&r.",
+          "A spout fills an ingot with it into an &6arcane ingot&r, and the smeltery drinks it for mithril. Pipe one bucket into a &6Task Screen&r to prove the line runs."
+        ],
+        "pt": [
+          "Um &6misturador mecânico&r sobre uma bacia &6aquecida&r mistura dois mana em pó, duas essências arcanas e um balde de água num balde de &dmana líquida&r.",
+          "Um bico enche um lingote com ela e faz um &6lingote arcano&r, e a fundição a bebe para o mitrilo. Mande um balde por cano para uma &6Tela de Tarefa&r e prove que a linha funciona."
+        ]
+      },
+      "tasks": [ { "type": "fluid", "fluid": "create_wizardry:mana", "amount": 1000 } ],
+      "rewards": [ { "type": "item", "item": "botania:mana_powder", "count": 16 }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "mithril",
+      "x": 6, "y": 14.5, "shape": "rsquare", "size": 1.25,
+      "icon": "irons_spellbooks:mithril_ingot",
+      "deps": ["liquid_mana", "cobalt_ingot"],
+      "title": { "en": "Mithril", "pt": "Mitrilo" },
+      "description": {
+        "en": [
+          "A void world has no mithril ore. The smeltery makes it instead: &9cobalt&r, &5arcanium&r (a melted arcane ingot) and half a bucket of &dliquid mana&r, piped in through a drain, alloy into &bmolten mithril&r.",
+          "Cast it into ingots for upgrade orbs, or into &6Tinkers&r parts: mithril is a tier 4 material that mines netherite and makes spells hit harder."
+        ],
+        "pt": [
+          "Um mundo vazio não tem minério de mitrilo. A fundição faz o metal: &9cobalto&r, &5arcânio&r (um lingote arcano derretido) e meio balde de &dmana líquida&r, entrando por um dreno, formam a liga de &bmitrilo fundido&r.",
+          "Funda em lingotes para orbes de aprimoramento, ou em peças do &6Tinkers&r: o mitrilo é um material de nível 4 que minera netherite e deixa os feitiços mais fortes."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:mithril_ingot", "count": 2 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:cobalt_ingot", "count": 4 }, { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "upgrade_orb",
+      "x": 8, "y": 14.5,
+      "icon": "irons_spellbooks:upgrade_orb",
+      "deps": ["mithril", "cinder"],
+      "title": { "en": "Upgrade Orbs", "pt": "Orbes de Aprimoramento" },
+      "description": {
+        "en": [
+          "Mithril in the middle, arcane ingots on the corners and cinder essence on the sides: an &6upgrade orb&r. Attune it to a school and an arcane anvil sets it into your armor or spell book.",
+          "&7A mechanical saw cuts a mithril ingot into nine nuggets, which Create: Wizardry's rings take.&r"
+        ],
+        "pt": [
+          "Mitrilo no meio, lingotes arcanos nos cantos e essência de cinzas nos lados: um &6orbe de aprimoramento&r. Sintonize-o numa escola e uma bigorna arcana o encaixa na armadura ou no livro de feitiços.",
+          "&7Uma serra mecânica corta um lingote de mitrilo em nove pepitas, que os anéis do Create: Wizardry usam.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "irons_spellbooks:upgrade_orb" } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:cinder_essence", "count": 4 } ]
+    },
+    {
+      "key": "mithril_tools",
+      "x": 10, "y": 14.5, "optional": true,
+      "icon": "tconstruct:pick_head",
+      "deps": ["mithril", "tier_three"],
+      "title": { "en": "A Sorcerer's Pick", "pt": "A Picareta do Feiticeiro" },
+      "description": {
+        "en": [
+          "Cast a &6pickaxe head&r from molten mithril. Its &dsorcerous&r trait feeds your spell power, and as armor it guards your mana: magic, forged by Tinkers."
+        ],
+        "pt": [
+          "Funda uma &6cabeça de picareta&r com mitrilo fundido. O traço &dfeiticeiro&r alimenta o seu poder mágico, e como armadura ele protege a sua mana: magia forjada pelo Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:pick_head", "nbt": "{Material:\"constructs_casting:mithril\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "rare_salvage",
+      "x": 2, "y": 16,
+      "icon": "apotheosis:rare_material",
+      "deps": ["metal_crops", "dungeons/salvage"],
+      "title": { "en": "Rare Salvage", "pt": "Sucata Rara" },
+      "description": {
+        "en": [
+          "Blue-named (&9rare&r) affixed gear from fortress chests, dungeons and bosses breaks down into &9rare material&r at a salvaging table.",
+          "Mystical Agriculture's tier 4 essence takes one: the dungeon is the key to the next crop tier."
+        ],
+        "pt": [
+          "Equipamento com afixos de nome azul (&9raro&r), de baús de fortaleza, masmorras e chefes, vira &9material raro&r numa mesa de recuperação.",
+          "A essência de nível 4 do Mystical Agriculture usa um: a masmorra é a chave da próxima camada de lavoura."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:rare_material" } ],
+      "rewards": [ { "type": "item", "item": "mysticalagriculture:tertium_essence", "count": 8 } ]
+    },
+    {
+      "key": "imperium",
+      "x": 4, "y": 16,
+      "icon": "mysticalagriculture:imperium_essence",
+      "deps": ["rare_salvage"],
+      "title": { "en": "Imperium", "pt": "Imperium" },
+      "description": {
+        "en": [
+          "Four tertium essence, one &9rare material&r and an infusion crystal make &6imperium essence&r: gold seeds, imperium farmland and growth accelerators."
+        ],
+        "pt": [
+          "Quatro essências tertium, um &9material raro&r e um cristal de infusão fazem &6essência imperium&r: sementes de ouro, terra imperium e aceleradores de crescimento."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "mysticalagriculture:imperium_essence", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gold_ingot", "count": 8 } ]
+    },
+    {
+      "key": "supremium",
+      "x": 6, "y": 16, "optional": true,
+      "icon": "mysticalagriculture:supremium_essence",
+      "deps": ["imperium", "dungeons/epic_salvage"],
+      "title": { "en": "Supremium", "pt": "Supremium" },
+      "description": {
+        "en": [
+          "The top tier takes an &5epic material&r on top of four imperium essence. It powers supremium farmland and accelerators.",
+          "&7Mystical Agriculture's gear is gone: Tinkers forges your tools.&r"
+        ],
+        "pt": [
+          "A camada mais alta usa um &5material épico&r além de quatro essências imperium. Ela move a terra e os aceleradores supremium.",
+          "&7O equipamento do Mystical Agriculture saiu: o Tinkers forja as suas ferramentas.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "mysticalagriculture:supremium_essence" } ],
+      "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "convergence",
+      "x": 9, "y": 16, "shape": "hexagon", "size": 1.25, "optional": true, "repeatable": true,
+      "icon": "irons_spellbooks:arcane_salvage",
+      "deps": ["arcane"],
+      "title": { "en": "Arcane Convergence", "pt": "Convergência Arcana" },
+      "description": {
+        "en": [
+          "Every &dnew moon&r the &dArcane Convergence&r comes: from dusk to dawn, every monster you kill may drop arcane essence, and this quest opens once for your island.",
+          "Its reward is &6arcane salvage&r, which melts into molten mithril. It comes back every eight nights; sleeping through the moon ends it."
+        ],
+        "pt": [
+          "Toda &dlua nova&r chega a &dConvergência Arcana&r: do anoitecer ao amanhecer, todo monstro que você mata pode deixar essência arcana, e esta missão abre uma vez para a sua ilha.",
+          "A recompensa é &6sucata arcana&r, que derrete em mitrilo fundido. Ela volta a cada oito noites; dormir durante a lua acaba com ela."
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "arcane_convergence" } ],
+      "rewards": [
+        { "type": "item", "item": "irons_spellbooks:arcane_salvage", "count": 4 },
+        { "type": "item", "item": "irons_spellbooks:arcane_essence", "count": 8 },
+        { "type": "command", "command": "/act4 convergence_claim {p}", "elevate": true, "team": true, "silent": true }
+      ]
     }
   ]
 }

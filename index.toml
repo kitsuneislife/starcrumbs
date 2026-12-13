@@ -46,7 +46,7 @@ hash = "228aa6ea9b46de82d19c7f3e5b51c8dabab6dd2fc1878d09bc064b2aaed1f965"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "f80883a2cb322ad6f059df93d6d2ae4cecbab187fc4c2f441172723ba17eb2ba"
+hash = "68b4622265ef3a38ea5ce35ec93a6aaeb7f4829b88d73a11882c1dba66414255"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -70,7 +70,7 @@ hash = "22b29a17f093afd5eefd8eb059170027c979c9bfde31c6cbc253e338647e3aaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
-hash = "1a1064626c97f42a90d9aa3bcea450ec8d6c0ac9d96852f2139fda3a3721b8d1"
+hash = "e6815ebad4e76b95b6c9d015d734ebe7df685d670aa4ebc443dfaa794e8c59b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
@@ -90,7 +90,7 @@ hash = "4c0b9ef5ae0de3f5986982324b390a5876f3e001b13118e7a794795b06f14713"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "2cc781fd2f43d8eee9229718f301401839c88e0c83d6197c91ccb0cc2a6446f4"
+hash = "b1592fc5bef6077def5391f39df737362eb36c23da40ca9ebe32321dd28ae6d3"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -186,11 +186,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "c730b6df76b4063dd9f6af8d5db493f80f1c102e7b16b4a604924925edb43db0"
+hash = "b865eac70adcff9742900ab7b7809c8bd0962e50a78be70c0e03fb3deaaf4174"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "8cf2e4997d20362c1f2afc50a3bd304451db9e6820a1fc33c155bf638f671570"
+hash = "5613fdaba9532393eacd873bfd81c62cb07d7fd221f2bfc3be9fa6619e3a375a"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
@@ -199,6 +199,10 @@ hash = "74785d10e9b25c4fc1b34d1371cc9e32adefb51bfc7d454d510dec79ad771ff8"
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
 hash = "25a56deac9246628a2c069bad0f88bbb010d8c1cf7308537ae3c2811d7f239d0"
+
+[[files]]
+file = "kubejs/client_scripts/act4_purpose.js"
+hash = "ac1bbaf376641d584a114226a2cf9dfcd58247f19f13bd2809d0477265e6bbcd"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -261,6 +265,10 @@ file = "kubejs/data/expatternprovider/loot_tables/blocks/ex_emc_interface.json"
 hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
+file = "kubejs/data/forge/loot_modifiers/global_loot_modifiers.json"
+hash = "7d10e282fb29f212f30ca550badfb73534b8aa4221c976cf8ad7ecb34f079fe8"
+
+[[files]]
 file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_iceologer.json"
 hash = "63c7eb1171d7eb248b14bedc55b5ec49a87fac5a3d3951d7ddae025f6b4445cf"
 
@@ -299,6 +307,10 @@ hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
 [[files]]
 file = "kubejs/data/modpack/gateways/wrought_chamber.json"
 hash = "3b175f6a518b6ae38dfdccc3ed8c135dce018683911c31b97ad31f83fb71edd3"
+
+[[files]]
+file = "kubejs/data/modpack/loot_modifiers/act4_fortress_magic.json"
+hash = "206b81047dfe7189ca4c2a56aee6e7c32a19abf6cb5cee0ea83ce65510097d1a"
 
 [[files]]
 file = "kubejs/data/modpack/loot_tables/chests/act5_burning_easy.json"
@@ -353,8 +365,16 @@ file = "kubejs/server_scripts/act3_slime_moon.js"
 hash = "faa7e7a8aa925330c092e37b8a5d70a94f1305408f6ce69be9fdae2dafc10990"
 
 [[files]]
+file = "kubejs/server_scripts/act4_convergence.js"
+hash = "5a7bb395e4c94c772867637482374f2a8997202bd18201c0a96c94f7e29b7a60"
+
+[[files]]
 file = "kubejs/server_scripts/act4_magic.js"
 hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
+
+[[files]]
+file = "kubejs/server_scripts/act4_magic_tech.js"
+hash = "637871603506610bd059f8756c0dffccd85bfbf0ed8db73dd300ef6607faed73"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"

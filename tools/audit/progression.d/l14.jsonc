@@ -1,0 +1,25 @@
+// P10 lote L14: Act 4 magic as a tech input (kubejs/server_scripts/act4_magic_tech.js,
+// act4_convergence.js; docs/knowledge/act4-nether.md#expansion-p10-l14).
+{
+  "sources": {
+    "4": [
+      // Apotheosis salvaging of affixed gear from fortress chests, advanced
+      // dungeons and Nether bosses (config/apotheosis/adventure.cfg). The
+      // audit cannot read "apotheosis:affix_item" inputs, so the materials
+      // the act 4 salvage keys need enter here.
+      "apotheosis:rare_material", "apotheosis:epic_material",
+      // The Arcane Convergence quest pays arcane salvage (full moons, act 4 quest).
+      "irons_spellbooks:arcane_salvage"
+    ]
+  },
+  "expect": {
+    // Chain 1: Botania mana powder -> liquid mana (heated mixer).
+    "fluid:mana": 4,
+    // Chain 2: cobalt + arcanium + liquid mana -> mithril -> orbs, Tinkers parts.
+    "fluid:molten_mithril": 4, "irons_spellbooks:mithril_ingot": 4, "irons_spellbooks:upgrade_orb": 4,
+    "material:constructs_casting:mithril": 4, "create_wizardry:mithril_nugget": 4,
+    // Chain 3: salvaged materials -> Mystical Agriculture tiers 4 and 5.
+    "mysticalagriculture:imperium_essence": 4, "mysticalagriculture:supremium_essence": 4,
+    "mysticalagriculture:gold_seeds": 4
+  }
+}

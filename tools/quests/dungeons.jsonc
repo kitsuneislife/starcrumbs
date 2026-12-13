@@ -132,6 +132,25 @@
       "rewards": [ { "type": "xp_levels", "value": 5 } ]
     },
     {
+      // P10 L14: salvage is the key to Mystical Agriculture's top tiers
+      // (kubejs/server_scripts/act4_magic_tech.js, D-137).
+      "key": "epic_salvage",
+      "x": 8, "y": 0, "optional": true,
+      "icon": "apotheosis:epic_material",
+      "deps": ["salvage"],
+      "title": { "en": "Epic Salvage", "pt": "Sucata Épica" },
+      "description": {
+        "en": [
+          "Purple-named (&5epic&r) gear is rare in a chest and common on a boss. Salvaged, it gives &5epic material&r: the best reforges, and the key to &6supremium essence&r."
+        ],
+        "pt": [
+          "Equipamento de nome roxo (&5épico&r) é raro num baú e comum num chefe. Recuperado, dá &5material épico&r: as melhores reforjas, e a chave da &6essência supremium&r."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "apotheosis:epic_material" } ],
+      "rewards": [ { "type": "item", "item": "apotheosis:gem_dust", "count": 16 } ]
+    },
+    {
       "key": "ignis_rekindled",
       "x": 2, "y": 2, "shape": "hexagon", "repeatable": true,
       "icon": "cataclysm:ignitium_ingot",
