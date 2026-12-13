@@ -22,13 +22,14 @@
 5. P8 polish: balance from the playtest, branding, a performance pass with spark, then the first release (D-003 decides public or private).
 
 ## Open risks
+- P13 needs a fresh world and a client check: the Wilds may feel sparse (~20 structure starts per 2000-block square), a cartographer levelling deep in explored Wilds can pause the server a few seconds, and Regions Unexplored colours under the seasons are unseen. Full list: [integration-review.md](knowledge/integration-review.md) "P13 integration (L29)".
+- Smoke runs share one server on primarina (mutex), so parallel lotes queue for it; P13 waited hours. Next time run some lotes' smoke on rotom.
 - Nothing has been played by a real player; the server never runs a client [unverified]. Watch first:
   - Act 1: Star Shower chat lines, the kama's area straw harvest, Harvest Supper timing.
-  - Act 2–3: the Iron Tide and Slime Moon home radius (512 and 1024 blocks, assumes the default island spacing); the sigil on a real belt.
+  - Act 2–3: the Iron Tide and Slime Moon home radius (128 blocks since P13, see [world-commons.md](knowledge/world-commons.md)); the sigil on a real belt.
   - Act 4: the Convergence drop on a real kill; the Wither breaks blocks and only its warning text protects islands.
   - Act 5–6: Comet Night, the Forgemaster wave, infused breath in a mana pool, Market prices, bloodshroom growth conditions.
   - Everything client-side: purpose tooltips, JEI hiding and pages, quest layout.
 - Licenses for a public release (D-003): FTB mods, Tinkers With Enchants and Spice of Life: Carrot are CurseForge-only; Friends & Foes is CC-BY-NC-ND; Create: Wizardry is ARR.
 - The corner HUD has run only on a server without players: the Painter text, `countItem` and Serene Seasons calls are unchecked until a client joins [unverified].
-- The smoke `-Tests` run fails two act 2 checks ("first/second summer not counted") on main before P12 too; not investigated [measured].
 - `-Fresh` smoke runs download Forge and the packwiz jars; the jars are cached in `run/cache`, which a worktree must copy before its first run.
