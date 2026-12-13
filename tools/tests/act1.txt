@@ -64,5 +64,56 @@ execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:quartz"}}] run
 execute if entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:bucket"}}] run say TEST FAIL fishing box gave minecraft:bucket
 execute unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:iron_ingot"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:gold_ingot"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:diamond"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"minecraft:emerald"}}] run say TEST PASS fishing boxes give no metal or gems
 kill @e[type=minecraft:item]
+
+# P10-L11 junk cleanup (D-108): the tin can and the goldfish lost their only
+# uses (metal nuggets, D-048), so the junk table no longer rolls them.
+# 8 markers x 6 rolls = 48 rolls; with the stock table one of the two shows up
+# in more than 99.9% of runs.
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+summon minecraft:marker 16 200 16 {Tags:["l11_roll"]}
+execute at @e[type=minecraft:marker,tag=l11_roll] run loot spawn ~ ~ ~ loot aquaculture:gameplay/fishing/junk
+execute at @e[type=minecraft:marker,tag=l11_roll] run loot spawn ~ ~ ~ loot aquaculture:gameplay/fishing/junk
+execute at @e[type=minecraft:marker,tag=l11_roll] run loot spawn ~ ~ ~ loot aquaculture:gameplay/fishing/junk
+execute at @e[type=minecraft:marker,tag=l11_roll] run loot spawn ~ ~ ~ loot aquaculture:gameplay/fishing/junk
+execute at @e[type=minecraft:marker,tag=l11_roll] run loot spawn ~ ~ ~ loot aquaculture:gameplay/fishing/junk
+execute at @e[type=minecraft:marker,tag=l11_roll] run loot spawn ~ ~ ~ loot aquaculture:gameplay/fishing/junk
+execute if entity @e[type=minecraft:item,x=0,y=180,z=0,dx=32,dy=40,dz=32] run say TEST PASS fishing junk drops loot
+execute unless entity @e[type=minecraft:item,x=0,y=180,z=0,dx=32,dy=40,dz=32] run say TEST FAIL fishing junk dropped nothing
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"aquaculture:tin_can"}}] run say TEST FAIL fishing junk gave aquaculture:tin_can
+execute if entity @e[type=minecraft:item,nbt={Item:{id:"aquaculture:goldfish"}}] run say TEST FAIL fishing junk gave aquaculture:goldfish
+execute unless entity @e[type=minecraft:item,nbt={Item:{id:"aquaculture:tin_can"}}] unless entity @e[type=minecraft:item,nbt={Item:{id:"aquaculture:goldfish"}}] run say TEST PASS fishing junk gives no tin can or goldfish
+kill @e[type=minecraft:marker,tag=l11_roll]
+kill @e[type=minecraft:item]
+
+# Starfall (kubejs/server_scripts/act1_starfall.js, D-107): /act1 starfall
+# drops a glowing fallen star after its 22-tick trail; the night flag in
+# modpack_l11 follows a clear night.
+act1 starfall 16 200 16
+@wait 60
+execute if entity @e[type=minecraft:item,tag=modpack_fallen_star,nbt={Item:{id:"modpack:fallen_star"}}] run say TEST PASS starfall drops a fallen star
+execute unless entity @e[type=minecraft:item,tag=modpack_fallen_star,nbt={Item:{id:"modpack:fallen_star"}}] run say TEST FAIL starfall dropped no fallen star
+execute if score #stars modpack_l11 matches 1.. run say TEST PASS starfall counts stars
+execute unless score #stars modpack_l11 matches 1.. run say TEST FAIL starfall did not count the star
+kill @e[type=minecraft:item]
+weather clear
+time set 18000
+@wait 120
+execute if score #night modpack_l11 matches 1 run say TEST PASS starfall sees a clear night
+execute unless score #night modpack_l11 matches 1 run say TEST FAIL starfall missed a clear night
+time set 1000
+@wait 120
+execute if score #night modpack_l11 matches 0 run say TEST PASS starfall rests by day
+execute unless score #night modpack_l11 matches 0 run say TEST FAIL starfall thinks day is night
+
+# The L11 recipes as loaded (sails, pulleys, star bottling, algae compost,
+# the Experienced modifier): TEST PASS/FAIL lines from the script itself.
+act1 selftest
+
 fill 12 199 12 20 199 20 minecraft:air
 forceload remove 0 0 32 32
