@@ -61,10 +61,9 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 
 ## Act 5 "Blaze" (built in P6, see [act5-blaze.md](act5-blaze.md))
 - **Built:** Blood Calls Blood (superheated mixing multiplies blazing blood from lava), Magma Tide (a gateway of magma cubes that may melt in the smeltery), The Ancient Forge (a boss gateway that pays in debris and the netherite template), the Twelve-Eyed Gate (crafted End portal frames, eyes sealed until the act gate), ichor from blood, knightslime before the End, and the emerald Market (D-033).
-- **Forge heat as a trophy.** A quest per fuel tier (lava 1000 °C, blood 1500 °C) that shows the smeltery's fuel gauge reading, so the jump in heat is felt.
-- **Ignis as a team fight.** A co-op quest that needs one player carrying blood buckets to douse the arena while another fights [unverified that Ignis arenas generate in the Act 4 Nether].
-- **Debris leaderboard.** The Ancient Forge could count wins per island on a scoreboard shown at the spawn hub, a friendly race between teams.
-- **Blood-fed blaze burners.** A Create filling recipe that superheats a burner with blazing blood instead of blaze cakes, to make the loop fully hands-off.
+- **Built in P9 (L9):** the Debris Board (Ancient Forge wins per island on a text display above the hub, D-089), blood-fed blaze burners (a straw burner drinking blazing blood runs superheated, D-090), Ignis as the team rematch (D-091), FE power and liquid experience at Act V (D-085, D-088). Details: [act5-blaze.md](act5-blaze.md#expansion-p9-l9).
+- **Forge heat as a trophy.** Realised by "White Hot" (the 1500 °C title); a fuel-gauge quest per tier stays open if the jump does not feel big enough in play.
+- **Debris Board seasons.** Reset the board each in-game year (Serene Seasons) and give the leading island a banner pattern; needs a playtest of how often teams run the Forge.
 
 ## Seasons & Kitchen (built in P9 L5, see [hub-seasons-kitchen.md](hub-seasons-kitchen.md))
 - **Built: the Island Almanac.** A KubeJS poll of Serene Seasons turns each season into a title, a stage and a festival; the late-autumn warning is the "Before the frost" idea, made a real quest with crates. [console-tested] D-047
@@ -73,9 +72,13 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Proposed: greenhouse showcase.** A quest that checks a crop growing in winter under glass, through a KubeJS block check near the player. Risk: needs a reliable "crop is fertile" read from Serene Seasons [unverified].
 - **Proposed: the fishing derby.** Aquaculture fish weights (off by default) could drive a summer contest between teams. Risk: weights change food values and fish mounts [unverified].
 ## Hubs (proposed)
-- **Emeralds as the Market.** Witch emeralds pay for a quest-book shop (item tasks that take emeralds, give rare items or dungeon keys). It needs no coin mod and gives the witch farm a purpose. A candidate answer for P3-T6.
 - **Bestiary tiers.** 10, 50 and 250 kills per mob, each tier with a better reward, so long-running farms keep paying off.
 - **Storm night (co-op).** A team quest that needs one player on the lightning pens and one running the smeltery during the same storm.
+
+## Market
+- **Built:** the emerald shop (P3-T6, D-033) and the Island Contracts (P9-L9, D-087): repeatable bulk orders with a one-hour cooldown, fed by task screens. Tables: [hub-market.md](hub-market.md).
+- **Contract of the week.** One contract per week pays double; needs a scheduled script that swaps a quest reward, so it waits for playtest data on which contracts teams ignore.
+- **Fluid and energy everywhere.** Later acts could add contracts for molten metals (a smeltery drain into the screen) once the fluid task is seen working in a client.
 
 ## Act 6 "End" (built and proposed)
 - **Built: Crowning a Legend.** Holding an Unbreakable Tinkers tool or wearing a winged Dragonborn/Shulking set triggers a visual lightning strike, a title and a lore line with the day. See [act6-end.md](act6-end.md).

@@ -1,0 +1,34 @@
+// Lote L9 (P9): Act V power (Create Crafts & Additions) and liquid experience
+// (Create: Enchantment Industry, Create: Dragons Plus). Design:
+// docs/knowledge/act5-blaze.md (Expansion, L9).
+{
+  "sources": {
+    "5": [
+      // The "Blaze Enchanter" quest gives the first blaze upgrade template
+      // (otherwise bastion chests only); smithing copies it with blaze rods.
+      "create_dragons_plus:blaze_upgrade_smithing_template"
+    ]
+  },
+  "stations": {
+    "createaddition:charging": "createaddition:tesla_coil",
+    "createaddition:rolling": "createaddition:rolling_mill",
+    "create_enchantment_industry:grinding": "create_enchantment_industry:mechanical_grindstone",
+    "create_enchantment_industry:infusing": "create_enchantment_industry:infuser",
+    // Fan processing: a fan blowing through powder snow freezes, through
+    // dragon's breath it "ends".
+    "create_dragons_plus:freezing": ["create:encased_fan", "minecraft:powder_snow_bucket"],
+    "create_dragons_plus:ending": ["create:encased_fan", "minecraft:dragon_breath"]
+  },
+  "expect": {
+    // Power enters at Act V: each machine takes a manyullyn ingot (act5_power.js).
+    "createaddition:alternator": 5, "createaddition:electric_motor": 5, "createaddition:tesla_coil": 5,
+    // Straw for the liquid blaze burner, rolled from Act III sugar cane.
+    "createaddition:straw": 3,
+    // Liquid experience: the grindstone is cheap, the enchanters are Act V.
+    "create_enchantment_industry:mechanical_grindstone": 2,
+    "create_enchantment_industry:blaze_enchanter": 5, "create_enchantment_industry:blaze_forger": 5,
+    "create_enchantment_industry:printer": 5,
+    // The spout takes leather (no kelp in the sky): Act II, like its copper casing.
+    "create:spout": 2
+  }
+}

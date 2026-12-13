@@ -77,8 +77,8 @@
       "deps": ["stall", "act2_smeltery/foundry"],
       "title": { "en": "Dungeon Key · 24 emeralds", "pt": "Chave de Masmorra · 24 esmeraldas" },
       "description": {
-        "en": [ "One more basic dungeon for the whole team." ],
-        "pt": [ "Mais uma masmorra básica para o time todo." ]
+        "en": [ "One more basic dungeon for the whole team.", "&7The Dungeons hub trades keys for spoils: see its Basic Delve.&r" ],
+        "pt": [ "Mais uma masmorra básica para o time todo.", "&7O hub de Masmorras troca chaves por espólios: veja a Incursão Básica dele.&r" ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p}", "elevate": true, "team": true } ]
@@ -103,8 +103,8 @@
       "deps": ["stall", "act5_blaze/deep_key"],
       "title": { "en": "Advanced Key · 32 emeralds", "pt": "Chave Avançada · 32 esmeraldas" },
       "description": {
-        "en": [ "A larger dungeon with harder rooms and better chests, for the team." ],
-        "pt": [ "Uma masmorra maior, com salas mais difíceis e baús melhores, para o time." ]
+        "en": [ "A larger dungeon with harder rooms and better chests, for the team.", "&7Or earn one in the Dungeons hub: Advanced Delve, or beat Ignis again.&r" ],
+        "pt": [ "Uma masmorra maior, com salas mais difíceis e baús melhores, para o time.", "&7Ou ganhe uma no hub de Masmorras: Incursão Avançada, ou vença Ignis de novo.&r" ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 32, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true } ]
@@ -116,8 +116,8 @@
       "deps": ["stall", "act5_blaze/deep_key"],
       "title": { "en": "Burning Dungeon Key · 40 emeralds", "pt": "Chave de Masmorra Ardente · 40 esmeraldas" },
       "description": {
-        "en": [ "A dungeon of the burning theme: blazes, brutes and wither skeletons." ],
-        "pt": [ "Uma masmorra do tema ardente: blazes, brutos e esqueletos wither." ]
+        "en": [ "A dungeon of the burning theme: blazes, brutes and wither skeletons. Its chests pay act V loot: blaze cakes, blazing blood, manyullyn, netherite scrap.", "&7The Dungeons hub has another way in: its Burning Delve.&r" ],
+        "pt": [ "Uma masmorra do tema ardente: blazes, brutos e esqueletos wither. Os baús dela pagam espólio do ato V: bolos de blaze, sangue flamejante, manyullyn, fragmentos de netherita.", "&7O hub de Masmorras tem outra entrada: a Incursão Ardente dele.&r" ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 40, "consume": true } ],
       "rewards": [ { "type": "command", "command": "/dimdungeons givekey basic {p} 1", "elevate": true, "team": true } ]
@@ -160,6 +160,307 @@
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 20, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:music_disc_pigstep" } ]
+    },
+    // ---------------------------------------------------------------- P9-L9 offers
+    // Act rows that P3-T6 left for later: act 4 (y 3.5), act 5 (x 7), act 6 (y 6.5).
+    {
+      "key": "ghast_tear",
+      "x": 2, "y": 3.5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:ghast_tear",
+      "deps": ["stall", "act4_nether/crossing"],
+      "title": { "en": "Ghast Tears · 12 emeralds", "pt": "Lágrimas de Ghast · 12 esmeraldas" },
+      "description": {
+        "en": [ "Two ghast tears for sockets and embers, when the ghasts keep crying out of reach over the lava sea." ],
+        "pt": [ "Duas lágrimas de ghast para encaixes e brasas, quando os ghasts insistem em chorar longe, sobre o mar de lava." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 12, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ghast_tear", "count": 2 } ]
+    },
+    {
+      "key": "blaze_cakes",
+      "x": 7, "y": 5, "shape": "circle", "repeatable": true,
+      "icon": "create:blaze_cake",
+      "deps": ["stall", "act5_blaze/blood_calls_blood"],
+      "title": { "en": "Blaze Cakes · 12 emeralds", "pt": "Bolos de Blaze · 12 esmeraldas" },
+      "description": {
+        "en": [ "Four blaze cakes to superheat a burner while your blood loop warms up." ],
+        "pt": [ "Quatro bolos de blaze para superaquecer um queimador enquanto o ciclo de sangue esquenta." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 12, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "create:blaze_cake", "count": 4 } ]
+    },
+    {
+      "key": "shulker_shell",
+      "x": 2, "y": 6.5, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:shulker_shell",
+      "deps": ["stall", "act6_end/shulker"],
+      "title": { "en": "Shulker Shell · 24 emeralds", "pt": "Casco de Shulker · 24 esmeraldas" },
+      "description": {
+        "en": [ "One shell from the End cities, for the press you still have to make." ],
+        "pt": [ "Um casco das cidades do End, para a prensa que ainda falta fazer." ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 24, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:shulker_shell" } ]
+    },
+
+    // ------------------------------------------------- Island Contracts (P9-L9, D-087)
+    // Repeatable bulk orders that pay emeralds and time savers, one row per act
+    // (y 8 to 14). Each has a cooldown, so automation earns a steady trickle, not
+    // a flood. A Task Screen takes items, fluids and energy from belts, pipes and
+    // cables. Prices and reasons: docs/knowledge/hub-market.md.
+    {
+      "key": "contracts",
+      "x": 0, "y": 9.5, "shape": "hexagon", "size": 1.5,
+      "icon": "ftbquests:screen_1",
+      "deps": ["stall", "act2_smeltery/foundry"],
+      "title": { "en": "Island Contracts", "pt": "Contratos da Ilha" },
+      "subtitle": { "en": "Your machines have a customer", "pt": "Suas máquinas têm um cliente" },
+      "description": {
+        "en": [
+          "The hub buys in bulk. Every contract here asks for a big order (hundreds of ingots, sheets or meals, buckets of blood, a battery of power) and pays in &aemeralds&r and things that save you time.",
+          "A contract can be filled again after its cooldown, once per team. It is made for machines: craft a &6Task Screen&r, place it, open it and pick the contract task. Funnels, chutes, pipes and power cables feed it like a chest, so your factory delivers while you play.",
+          "&7Sneak and use the screen with an empty hand to change the task. Set it to input only, or a hopper can pull your delivery back out.&r"
+        ],
+        "pt": [
+          "O hub compra no atacado. Cada contrato aqui pede uma encomenda grande (centenas de lingotes, chapas ou refeições, baldes de sangue, uma bateria de energia) e paga em &aesmeraldas&r e coisas que poupam tempo.",
+          "Um contrato pode ser cumprido de novo depois da espera, uma vez por time. Ele foi feito para máquinas: crie uma &6Tela de Tarefa&r, coloque, abra e escolha a tarefa do contrato. Funis, calhas, canos e cabos de energia a alimentam como um baú, então sua fábrica entrega enquanto você joga.",
+          "&7Agache e use a tela com a mão vazia para trocar a tarefa. Deixe-a só de entrada, senão um funil puxa a entrega de volta.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ftbquests:screen_1" } ],
+      "rewards": [ { "type": "item", "item": "ftbquests:screen_1" }, { "type": "xp", "value": 20 } ]
+    },
+    {
+      "key": "c_iron",
+      "x": 2, "y": 8, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "minecraft:iron_ingot",
+      "deps": ["contracts", "act2_smeltery/iron"],
+      "title": { "en": "Contract · 256 Iron Ingots", "pt": "Contrato · 256 Lingotes de Ferro" },
+      "description": {
+        "en": [
+          "The hub is building its rails. Your zombie farm already melts iron: cast it into ingots and send it on.",
+          "&7Tip: a casting basin line with a mechanical arm, or a smeltery faucet onto a belt of casting tables, empties into a chute above the screen.&r"
+        ],
+        "pt": [
+          "O hub está construindo seus trilhos. Sua fazenda de zumbis já derrete ferro: funda em lingotes e mande.",
+          "&7Dica: uma linha de mesas de fundição com braço mecânico, ou uma torneira da fundição sobre uma esteira de mesas, despeja numa calha acima da tela.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:iron_ingot", "count": 256, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 12 }, { "type": "xp", "value": 50 } ]
+    },
+    {
+      "key": "c_andesite",
+      "x": 3, "y": 8, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "create:andesite_alloy",
+      "deps": ["contracts", "act2_smeltery/mixer"],
+      "title": { "en": "Contract · 512 Andesite Alloy", "pt": "Contrato · 512 Ligas de Andesito" },
+      "description": {
+        "en": [
+          "Every island wants machines, and every machine starts with andesite alloy. A mixer fed from your cobblestone generator never stops.",
+          "&7Pays in emeralds and a crate of shafts and cogs for your next build.&r"
+        ],
+        "pt": [
+          "Toda ilha quer máquinas, e toda máquina começa com liga de andesito. Um misturador alimentado pelo seu gerador de pedregulho nunca para.",
+          "&7Paga em esmeraldas e um caixote de eixos e engrenagens para a próxima obra.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:andesite_alloy", "count": 512, "consume": true } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:emerald", "count": 12 },
+        { "type": "item", "item": "create:shaft", "count": 32 },
+        { "type": "item", "item": "create:cogwheel", "count": 16 }
+      ]
+    },
+    {
+      "key": "c_bread",
+      "x": 4, "y": 8, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "minecraft:bread",
+      "deps": ["contracts"],
+      "title": { "en": "Contract · 256 Bread", "pt": "Contrato · 256 Pães" },
+      "description": {
+        "en": [
+          "The hub feeds every visitor. Wheat, a crafter or a press line, and the bakery runs itself. Mind the winter: wheat does not grow in the snow.",
+          "&7Pays in emeralds and bone meal for the next harvest.&r"
+        ],
+        "pt": [
+          "O hub alimenta todo visitante. Trigo, um montador ou uma linha de prensa, e a padaria anda sozinha. Cuidado com o inverno: trigo não cresce na neve.",
+          "&7Paga em esmeraldas e farinha de osso para a próxima colheita.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:bread", "count": 256, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "item", "item": "minecraft:bone_meal", "count": 32 } ]
+    },
+    {
+      "key": "c_beef",
+      "x": 5, "y": 8, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "minecraft:cooked_beef",
+      "deps": ["contracts", "act2_smeltery/fan"],
+      "title": { "en": "Contract · 128 Steaks", "pt": "Contrato · 128 Bifes" },
+      "description": {
+        "en": [
+          "Dungeon crews eat well. Breed cows, and let an encased fan blowing through fire cook the beef on its way to the screen.",
+          "&7Pays in emeralds and leather for belts.&r"
+        ],
+        "pt": [
+          "Equipes de masmorra comem bem. Crie vacas e deixe um ventilador soprando pelo fogo assar a carne no caminho até a tela.",
+          "&7Paga em esmeraldas e couro para esteiras.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:cooked_beef", "count": 128, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 10 }, { "type": "item", "item": "minecraft:leather", "count": 16 } ]
+    },
+    {
+      "key": "c_brass",
+      "x": 2, "y": 9.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "create:brass_sheet",
+      "deps": ["contracts", "act3_slime_brass/brass"],
+      "title": { "en": "Contract · 512 Brass Sheets", "pt": "Contrato · 512 Chapas de Latão" },
+      "description": {
+        "en": [
+          "The hub is plating its towers in brass. Strays for zinc, slime for flux, a press at the end of the belt.",
+          "&7Pays in emeralds and electron tubes.&r"
+        ],
+        "pt": [
+          "O hub está revestindo as torres de latão. Errantes para o zinco, slime para o fundente, uma prensa no fim da esteira.",
+          "&7Paga em esmeraldas e válvulas eletrônicas.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create:brass_sheet", "count": 512, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 24 }, { "type": "item", "item": "create:electron_tube", "count": 8 } ]
+    },
+    {
+      "key": "c_slime",
+      "x": 3, "y": 9.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "minecraft:slime_ball",
+      "deps": ["contracts", "act3_slime_brass/slime_ball"],
+      "title": { "en": "Contract · 256 Slime Balls", "pt": "Contrato · 256 Bolas de Slime" },
+      "description": {
+        "en": [
+          "Glue for the hub's workshops. A slime meadow with a deployer and a sword, or a crushing wheel, fills a chest by itself.",
+          "&7Pays in emeralds and experience.&r"
+        ],
+        "pt": [
+          "Cola para as oficinas do hub. Um campo de slimes com um implantador e uma espada, ou uma roda trituradora, enche um baú sozinho.",
+          "&7Paga em esmeraldas e experiência.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:slime_ball", "count": 256, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 12 }, { "type": "xp", "value": 150 } ]
+    },
+    {
+      "key": "c_cobalt",
+      "x": 2, "y": 11, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "tconstruct:cobalt_ingot",
+      "deps": ["contracts", "act4_nether/cobalt_ingot"],
+      "title": { "en": "Contract · 128 Cobalt Ingots", "pt": "Contrato · 128 Lingotes de Cobalto" },
+      "description": {
+        "en": [
+          "The hub forges its own tools now and wants Nether metal. Bring cobalt home and melt it; the diamonds it leaves behind are yours to keep.",
+          "&7Pays in emeralds and a few ghast tears.&r"
+        ],
+        "pt": [
+          "O hub agora forja as próprias ferramentas e quer metal do Nether. Traga cobalto para casa e derreta; os diamantes que sobram ficam com vocês.",
+          "&7Paga em esmeraldas e algumas lágrimas de ghast.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:cobalt_ingot", "count": 128, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 24 }, { "type": "item", "item": "minecraft:ghast_tear", "count": 2 } ]
+    },
+    {
+      "key": "c_bronze",
+      "x": 3, "y": 11, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "tconstruct:amethyst_bronze_ingot",
+      "deps": ["contracts", "act4_nether/amethyst_bronze"],
+      "title": { "en": "Contract · 128 Amethyst Bronze", "pt": "Contrato · 128 Bronzes de Ametista" },
+      "description": {
+        "en": [
+          "Bells for the hub's tower. Your living geode grows the amethyst; copper comes from the drowned.",
+          "&7Pays in emeralds and lapis for the enchanters.&r"
+        ],
+        "pt": [
+          "Sinos para a torre do hub. O geodo vivo cria a ametista; o cobre vem dos afogados.",
+          "&7Paga em esmeraldas e lápis-lazúli para os encantadores.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:amethyst_bronze_ingot", "count": 128, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 20 }, { "type": "item", "item": "minecraft:lapis_lazuli", "count": 16 } ]
+    },
+    {
+      "key": "c_manyullyn",
+      "x": 2, "y": 12.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "tconstruct:manyullyn_ingot",
+      "deps": ["contracts", "act5_blaze/manyullyn"],
+      "title": { "en": "Contract · 64 Manyullyn Ingots", "pt": "Contrato · 64 Lingotes de Manyullyn" },
+      "description": {
+        "en": [
+          "The finest order the hub places: purple metal, poured white-hot. Cobalt from the Nether, debris from the Ancient Forge.",
+          "&7Pays in emeralds and a netherite upgrade template.&r"
+        ],
+        "pt": [
+          "A encomenda mais fina do hub: metal roxo, derramado em brasa branca. Cobalto do Nether, detritos da Forja Ancestral.",
+          "&7Paga em esmeraldas e um molde de melhoria de netherita.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:manyullyn_ingot", "count": 64, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 32 }, { "type": "item", "item": "minecraft:netherite_upgrade_smithing_template" } ]
+    },
+    {
+      "key": "c_blood",
+      "x": 3, "y": 12.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "tconstruct:blazing_blood_bucket",
+      "deps": ["contracts", "act5_blaze/blood_calls_blood"],
+      "title": { "en": "Contract · 32 Buckets of Blazing Blood", "pt": "Contrato · 32 Baldes de Sangue Flamejante" },
+      "description": {
+        "en": [
+          "The hub's forges burn blood too. Pipe it straight from your Blood Calls Blood mixer into the screen: 32,000 mb, no buckets needed.",
+          "&7Pays in emeralds and blaze cakes.&r"
+        ],
+        "pt": [
+          "As forjas do hub também queimam sangue. Bombeie direto do misturador do Sangue Chama Sangue para a tela: 32.000 mb, sem baldes.",
+          "&7Paga em esmeraldas e bolos de blaze.&r"
+        ]
+      },
+      "tasks": [ { "type": "fluid", "fluid": "tconstruct:blazing_blood", "amount": 32000 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 24 }, { "type": "item", "item": "create:blaze_cake", "count": 4 } ]
+    },
+    {
+      "key": "c_power",
+      "x": 4, "y": 12.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "createaddition:modular_accumulator",
+      "deps": ["contracts", "act5_blaze/alternator"],
+      "title": { "en": "Contract · 10,000,000 FE", "pt": "Contrato · 10.000.000 FE" },
+      "description": {
+        "en": [
+          "The hub lights its streets with your power. Wire an alternator or an accumulator to a connector beside the screen and let it charge.",
+          "&7One alternator at full speed fills it in under twenty minutes; more alternators, faster.&r"
+        ],
+        "pt": [
+          "O hub ilumina as ruas com a sua energia. Ligue um alternador ou um acumulador a um conector ao lado da tela e deixe carregar.",
+          "&7Um alternador a toda velocidade enche em menos de vinte minutos; mais alternadores, mais rápido.&r"
+        ]
+      },
+      "tasks": [ { "type": "forge_energy", "value": 10000000 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 20 }, { "type": "item", "item": "createaddition:copper_spool", "count": 4 } ]
+    },
+    {
+      "key": "c_fluix",
+      "x": 2, "y": 14, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "ae2:fluix_crystal",
+      "deps": ["contracts", "act6_end/fluix"],
+      "title": { "en": "Contract · 256 Fluix Crystals", "pt": "Contrato · 256 Cristais de Fluix" },
+      "description": {
+        "en": [
+          "The hub is building a network of its own. Grow fluix in water with charged certus, redstone and quartz, and let an annihilation plane or a belt carry it here.",
+          "&7Pays in emeralds and charged certus.&r"
+        ],
+        "pt": [
+          "O hub está montando uma rede própria. Cresça fluix na água com certus carregado, redstone e quartzo, e deixe um plano de aniquilação ou uma esteira trazer até aqui.",
+          "&7Paga em esmeraldas e certus carregado.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2:fluix_crystal", "count": 256, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 32 }, { "type": "item", "item": "ae2:charged_certus_quartz_crystal", "count": 8 } ]
     }
   ]
 }

@@ -39,8 +39,13 @@ ServerEvents.loaded(event => {
     }
   }
   // Keep only recipes that exist after every script ran.
-  server.getRecipeManager().getRecipes().forEach(recipe => {
-    let id = String(recipe.getId())
+  // Walk recipe ids, not getRecipes(): with some mod sets Rhino resolves
+  // getRecipes() to a collection of recipe types, and some recipe classes
+  // hide getId (P9-L9).
+  let manager = server.getRecipeManager()
+  manager.getRecipeIds().forEach(rid => {
+    let id = String(rid)
+    let recipe = manager.byKey(rid).get()
     let json = auditRecipes[id]
     if (json) { collect(json, false); out[id] = JSON.parse(String(json.toString())) }
     else {

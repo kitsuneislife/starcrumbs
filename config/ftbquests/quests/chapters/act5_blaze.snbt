@@ -171,7 +171,7 @@
 			y: 5.0d
 			icon: "minecraft:ancient_debris"
 			title: "{modpack.quest.act5_blaze.ancient_forge.title}"
-			description: ["{modpack.quest.act5_blaze.ancient_forge.desc0}", "{modpack.quest.act5_blaze.ancient_forge.desc1}"]
+			description: ["{modpack.quest.act5_blaze.ancient_forge.desc0}", "{modpack.quest.act5_blaze.ancient_forge.desc1}", "{modpack.quest.act5_blaze.ancient_forge.desc2}"]
 			dependencies: ["3AEAC2261004FC11"]
 			tasks: [{ id: "118F175711D42CB1", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1L }]
 			rewards: [{ id: "43C3718A96DE93E0", type: "xp_levels", xp_levels: 5 }]
@@ -341,27 +341,14 @@
 			id: "326D588EA83EA4C4"
 			x: 14.0d
 			y: -2.5d
-			shape: "circle"
-			icon: "cataclysm:ignitium_ingot"
+			shape: "hexagon"
+			icon: "cataclysm:burning_ashes"
 			title: "{modpack.quest.act5_blaze.ignis.title}"
-			description: ["{modpack.quest.act5_blaze.ignis.desc0}"]
-			dependencies: ["46EAEED92C84D9A4"]
+			description: ["{modpack.quest.act5_blaze.ignis.desc0}", "{modpack.quest.act5_blaze.ignis.desc1}", "{modpack.quest.act5_blaze.ignis.desc2}"]
+			dependencies: ["46EAEED92C84D9A4", "5F19AE3F441A8708"]
 			optional: true
 			tasks: [{ id: "641CDB931DB727CE", type: "kill", entity: "cataclysm:ignis", value: 1L }]
-			rewards: [{ id: "521FC2EB88C3318B", type: "xp_levels", xp_levels: 10 }]
-		}
-		{
-			id: "6B7D4A3AA1ACF226"
-			x: 14.0d
-			y: 0.0d
-			shape: "circle"
-			icon: "cataclysm:monstrous_horn"
-			title: "{modpack.quest.act5_blaze.monstrosity.title}"
-			description: ["{modpack.quest.act5_blaze.monstrosity.desc0}"]
-			dependencies: ["46EAEED92C84D9A4"]
-			optional: true
-			tasks: [{ id: "4D9F735B172F3D3A", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
-			rewards: [{ id: "08C84A1710822377", type: "xp_levels", xp_levels: 10 }]
+			rewards: [{ id: "521FC2EB88C3318B", type: "item", item: "minecraft:ancient_debris", count: 2 }, { id: "4784BCC9C72B23FE", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
 			id: "03C8597B35552FA5"
@@ -400,6 +387,67 @@
 			dependencies: ["03C8597B35552FA5", "183BFF266011052B", "51F4500A0268A55E", "3270B3FDB0B452ED", "398240537E2B341A"]
 			tasks: [{ id: "1D7B022AF9286068", type: "checkmark" }]
 			rewards: [{ id: "6A16489C6D6C6EF5", type: "command", command: "/kubejs stages add {p} end", elevate_perms: true, team_reward: false }, { id: "6B0AEB576923A18C", type: "command", command: "/title {p} title {\"translate\":\"modpack.act5.gate\",\"color\":\"light_purple\"}", elevate_perms: true, team_reward: false }, { id: "2ED4EEACB9D334A4", type: "command", command: "/execute at {p} run playsound minecraft:block.end_portal.spawn master {p} ~ ~ ~ 1 1", elevate_perms: true, team_reward: false }, { id: "60ED129E12D135E4", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "0E1D809590CF5A08"
+			x: 2.0d
+			y: 15.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "createaddition:alternator"
+			title: "{modpack.quest.act5_blaze.alternator.title}"
+			description: ["{modpack.quest.act5_blaze.alternator.desc0}", "{modpack.quest.act5_blaze.alternator.desc1}", "{modpack.quest.act5_blaze.alternator.desc2}"]
+			dependencies: ["6F80E66CAEE2EB87"]
+			tasks: [{ id: "658FAE9CB642CD33", type: "item", item: "createaddition:alternator", count: 1L }]
+			rewards: [{ id: "2675C0F6E58F1CC3", type: "item", item: "createaddition:copper_spool", count: 4 }, { id: "6A7AB28C643683F7", type: "item", item: "createaddition:connector", count: 6 }, { id: "06E099E993EF5F5E", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "0842CE0963EF2392"
+			x: 4.0d
+			y: 15.0d
+			icon: "createaddition:straw"
+			title: "{modpack.quest.act5_blaze.blood_burner.title}"
+			description: ["{modpack.quest.act5_blaze.blood_burner.desc0}", "{modpack.quest.act5_blaze.blood_burner.desc1}", "{modpack.quest.act5_blaze.blood_burner.desc2}"]
+			dependencies: ["78324A4A1E088168"]
+			tasks: [{ id: "7A7E4AEC99979B10", type: "item", item: "createaddition:straw", count: 1L }]
+			rewards: [{ id: "7B0E8BF1F4F33BE5", type: "item", item: "create:blaze_cake", count: 2 }, { id: "6802D1E2095AAF0E", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "6182C4BAA65E0219"
+			x: 6.0d
+			y: 15.0d
+			shape: "circle"
+			icon: "createaddition:tesla_coil"
+			title: "{modpack.quest.act5_blaze.tesla_coil.title}"
+			description: ["{modpack.quest.act5_blaze.tesla_coil.desc0}", "{modpack.quest.act5_blaze.tesla_coil.desc1}"]
+			dependencies: ["0E1D809590CF5A08"]
+			optional: true
+			tasks: [{ id: "0F00EB0B35771D74", type: "item", item: "createaddition:tesla_coil", count: 1L }]
+			rewards: [{ id: "08EA561432317525", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "769F200CFCCFAC42"
+			x: 8.0d
+			y: 15.0d
+			icon: "create_enchantment_industry:mechanical_grindstone"
+			title: "{modpack.quest.act5_blaze.liquid_xp.title}"
+			description: ["{modpack.quest.act5_blaze.liquid_xp.desc0}", "{modpack.quest.act5_blaze.liquid_xp.desc1}", "{modpack.quest.act5_blaze.liquid_xp.desc2}"]
+			dependencies: ["6F80E66CAEE2EB87"]
+			tasks: [{ id: "2AFF83AC2F70D7C4", type: "item", item: "create_enchantment_industry:mechanical_grindstone", count: 1L }]
+			rewards: [{ id: "62DE8E2B45B92CE9", type: "item", item: "create_dragons_plus:blaze_upgrade_smithing_template", count: 1 }, { id: "25972A6B09F70413", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "6451EDB496B3E107"
+			x: 10.0d
+			y: 15.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "create_enchantment_industry:blaze_enchanter"
+			title: "{modpack.quest.act5_blaze.blaze_enchanter.title}"
+			description: ["{modpack.quest.act5_blaze.blaze_enchanter.desc0}", "{modpack.quest.act5_blaze.blaze_enchanter.desc1}", "{modpack.quest.act5_blaze.blaze_enchanter.desc2}"]
+			dependencies: ["769F200CFCCFAC42"]
+			tasks: [{ id: "174EBC6C7D108C23", type: "item", item: "create_enchantment_industry:blaze_enchanter", count: 1L }]
+			rewards: [{ id: "2D9C2E9524CE54F9", type: "xp_levels", xp_levels: 5 }]
 		}
 	]
 	quest_links: [ ]

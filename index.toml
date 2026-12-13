@@ -50,7 +50,7 @@ hash = "f80883a2cb322ad6f059df93d6d2ae4cecbab187fc4c2f441172723ba17eb2ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
-hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
+hash = "81321919dc2079f12c819a51a69e883bdeb6199d847a65ac6716331b41412240"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
@@ -66,7 +66,7 @@ hash = "b9bce1472dfae2f86730886321f79f9e5c9f414c746beebf0d267b5f6eecaaed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "3905e94145ed04bbb0b3d7837649c3dc167fe042582cfdf65bce631c51a0691e"
+hash = "1882e2eeebea907000022324ed1b79fcf9db9a0438e7c7f9b953dc575f09933c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
@@ -78,7 +78,7 @@ hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "e4981e7406e5661bd01f0b5b87b9c7ce1439f3ce020adc2cf208368889185f0a"
+hash = "ace702e839ade4585155ff55b066baab027a11219e6f8ae6596a34a9f2cac178"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
@@ -157,6 +157,10 @@ file = "config/waystones-common.toml"
 hash = "3b467c33b4a2d3538f865137b083f34b644074099773ebe08ac6f88c4eaeb075"
 
 [[files]]
+file = "defaultconfigs/create_enchantment_industry-server.toml"
+hash = "132c7bdfcdf81179e4354c0c582de3f1720bf803d07b3e012df849fc16116ec3"
+
+[[files]]
 file = "defaultconfigs/dimdungeons-server.toml"
 hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
 
@@ -178,11 +182,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "f78f3bde9eb11ec8d505e3402d576bdd53e1706c40e1cca5b75af97d9d438644"
+hash = "e833024bffa5872f7b9f50036e555db4769b8572016b0bc89948b635c55dee7d"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "e3b634e61209e2dcce2c1fe4e792e303751fa55234e8c141af524c0c41ed2895"
+hash = "0ec2d1721c05715fc9ec44869b53bf4861fff74bbc8e35f24db5737207fb351f"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -258,7 +262,7 @@ hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
-hash = "aa8d7eb1cd6e6c7c3e9729337c5aa3ec36d1af45a56b79a8990b491fa091e9b5"
+hash = "2863c82f7571ff00e471973417db67d88bde3c14fda161e5cf20e3c9a1fcade5"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
@@ -279,6 +283,14 @@ hash = "09116b0ed2d3abd7a2ac24ce557f1e5c02651efe0753f666fe5bf4af043dafb0"
 [[files]]
 file = "kubejs/data/modpack/gateways/wrought_chamber.json"
 hash = "3b175f6a518b6ae38dfdccc3ed8c135dce018683911c31b97ad31f83fb71edd3"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/chests/act5_burning_easy.json"
+hash = "f9505d2710597f56094378ccfd6c566438bafb0d55c491f466f7b5bf9c796f49"
+
+[[files]]
+file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
+hash = "ea7e8db6132db9a12b0ba46a78889300dad0c2dd60d3b7598b24c4a60695e1ca"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
@@ -319,6 +331,18 @@ hash = "a25c382bee906a3d4efd73a47d3323105d2d532b082d503944dad348dfe10a4b"
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
 hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
+
+[[files]]
+file = "kubejs/server_scripts/act5_dungeon_loot.js"
+hash = "b422209c012c1d2ab6f5d5aa68e25f652559afb7e01ecc7b24cbbd534431a611"
+
+[[files]]
+file = "kubejs/server_scripts/act5_forge_board.js"
+hash = "067116646b4e0d64fdb1a0d63f76cdc530d598b1000f858dae908c796f7a6a02"
+
+[[files]]
+file = "kubejs/server_scripts/act5_power.js"
+hash = "864ec0095dd718efe50b6066f90678257d48b79b3602129531a553faa4c25f8a"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
@@ -506,6 +530,16 @@ hash = "d74c24dc8f27226c5aafecf82718dbc03f261d4ddbc2008ba388120a152753bb"
 metafile = true
 
 [[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "00f734d137e718d42297cc556042b80be84d08740273fb28bbe93b91959cc300"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "76422dff09360cb077eec56dd0340b664991191f78cfcf6da3d01bf344ee9f1a"
+metafile = true
+
+[[files]]
 file = "mods/create-wizardry.pw.toml"
 hash = "39bb49bbc9d9dae23c1d5313b52b9faeb36dcc0e08bfb56b2d109d5fb32a20eb"
 metafile = true
@@ -513,6 +547,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "e6d1f36e9e0193fe410d136e0cda8a7f6dbbc809c0644f06a601bddf5b38a395"
 metafile = true
 
 [[files]]
