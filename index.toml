@@ -50,7 +50,7 @@ hash = "228aa6ea9b46de82d19c7f3e5b51c8dabab6dd2fc1878d09bc064b2aaed1f965"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "68b4622265ef3a38ea5ce35ec93a6aaeb7f4829b88d73a11882c1dba66414255"
+hash = "a3b1c5b2c56b728d5bbaf301c6ba5a3d148b4e1f4d06a183af05280b2123ae8b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7c3f9452f7e14db77b21be776996f299f2ac4d35e70efc020a1eed651fb75ef6"
+hash = "aee76c990b2a46a176e1b419679d6d995ba4bb89fcc2e18230376533d447b330"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "d73e1e3ed9add468294af50e61de30734966d3a9d6ec4ffeb7e64b58bc43553f"
+hash = "d34b2c400baad2ba274d2d15a045288daec4e4947f5125eaed8186f42d5109fc"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -218,7 +218,7 @@ hash = "a67b1e8241de77af0665a4e50a89382588de9eec0d44a4a60b4b69db2683c351"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
-hash = "c3e6922e057cab74e2846929429ac57a35b474b7afb8d65edb1a0cab1b54f03b"
+hash = "216ace4bd40ac07f7e1040ca170bf1543248624c4251ddc6d3747ce1dbf64768"
 
 [[files]]
 file = "kubejs/client_scripts/act5_draconic.js"
@@ -422,7 +422,7 @@ hash = "faa7e7a8aa925330c092e37b8a5d70a94f1305408f6ce69be9fdae2dafc10990"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "c14cd731c5a2de1f1276b2c700b3b066dbf9d3471a52d54030d4aa5f5ac540d6"
+hash = "ada55d0aa8947f5cedd9bef793293de2a884d453239662cc3b1a905bdc5db884"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
@@ -430,7 +430,7 @@ hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic_tech.js"
-hash = "677feaa2063e6bb38aaa0a180177173006d0c0ab22e399b9436a0f92c54c603e"
+hash = "11d4cc4c3170e2390889bfb124cae388afffdec21b5c7a73c7f3f4a14b16029d"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"

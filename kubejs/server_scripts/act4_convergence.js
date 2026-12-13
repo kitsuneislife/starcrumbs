@@ -8,8 +8,8 @@
 //     per convergence: its stage is open while the moon is new, and the
 //     quest reward runs `/act4 convergence_claim <player>`, which closes it
 //     for the whole island until the next new moon (the Summer Rush pattern
-//     of act2_island_life.js). The reward pays arcane salvage, which melts
-//     into molten mithril.
+//     of act2_island_life.js). The reward pays arcane salvage, which a
+//     blast furnace turns into mithril scrap (its melting needs blazing blood).
 // Nothing spawns and no block changes, so the island guard has nothing to
 // guard. Sleeping through the night ends it early, which is the players' call.
 // The scoreboard modpack_convergence mirrors the state for the console test

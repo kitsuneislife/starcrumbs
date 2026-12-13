@@ -1,0 +1,11 @@
+// P11 lote L20: act 4 review (docs/knowledge/act4-nether.md#review-p11-l20).
+{
+  "expect": {
+    // Netherite mage armor takes the act 5 netherite template, so the Ignis
+    // wizard armor built on it is act 5 too (D-195).
+    "irons_spellbooks:netherite_mage_helmet": 5, "irons_spellbooks:netherite_mage_chestplate": 5,
+    "irons_spellbooks:netherite_mage_leggings": 5, "irons_spellbooks:netherite_mage_boots": 5,
+    "cataclysm_spellbooks:ignis_helmet": 5, "cataclysm_spellbooks:ignis_chestplate": 5,
+    "cataclysm_spellbooks:ignis_leggings": 5, "cataclysm_spellbooks:ignis_boots": 5
+  }
+}
