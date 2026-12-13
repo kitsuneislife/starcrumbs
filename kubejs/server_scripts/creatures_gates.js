@@ -49,7 +49,7 @@ ServerEvents.recipes(event => {
 const CREATURES_ENDERSOUL_HAND = 'mutantmonsters:endersoul_hand'
 
 function creaturesReplaceEndersoulHand(itemEntity) {
-  const stack = itemEntity.item
+  let stack = itemEntity.item
   if (!stack || stack.id != CREATURES_ENDERSOUL_HAND) return false
   itemEntity.item = Item.of('minecraft:ender_pearl', 4 * stack.count)
   return true

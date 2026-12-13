@@ -23,7 +23,7 @@ function creaturesWorldSpawnAllowed(entityId, dimension, spawnType) {
 }
 
 EntityEvents.checkSpawn(event => {
-  const entity = event.entity
+  let entity = event.entity
   if (!creaturesWorldSpawnAllowed(entity.type, event.level.dimension, event.type)) event.cancel()
 })
 

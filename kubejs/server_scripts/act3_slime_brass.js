@@ -172,12 +172,23 @@ ServerEvents.recipes(event => {
 
 // Island id of a player, or null when they have none (the spawn team).
 function a3IslandId(server, player) {
-  const team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
+// True when the player stands within 1024 blocks of their own island center
+// (islands sit 8192 apart), so a visitor is never taken for an islander
+// (P11 L19, the Slime Moon).
+function a3OnOwnIsland(server, player) {
+  let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUUID())
+  if (team == null || team.isSpawn()) return false
+  let center = team.getIsland().getCenter()
+  let dx = player.x - center.getX(), dz = player.z - center.getZ()
+  return dx * dx + dz * dz <= 1024 * 1024
+}
+
 function a3UnsealedIslands(server) {
-  const data = server.persistentData
+  let data = server.persistentData
   if (!data.contains('netherUnsealed')) data.put('netherUnsealed', {})
   return data.getCompound('netherUnsealed')
 }
@@ -185,7 +196,7 @@ function a3UnsealedIslands(server) {
 // Gives the stage to a player whose island broke the seal.
 function a3SyncSeal(server, player) {
   if (player.stages.has(A3_NETHER_STAGE)) return
-  const island = a3IslandId(server, player)
+  let island = a3IslandId(server, player)
   if (island != null && a3UnsealedIslands(server).contains(island)) {
     player.stages.add(A3_NETHER_STAGE)
     player.tell(Text.translate('modpack.nether.unsealed').gold())

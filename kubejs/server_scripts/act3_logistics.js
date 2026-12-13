@@ -44,7 +44,7 @@ ServerEvents.recipes(event => {
   // ---------------------------------------------- 2. Precision mechanism
   // Create's own recipe with the iron nugget step turned to manasteel.
   event.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
-  const pm = 'create:incomplete_precision_mechanism'
+  let pm = 'create:incomplete_precision_mechanism'
   event.custom({
     type: 'create:sequenced_assembly',
     ingredient: { tag: 'forge:plates/gold' },
