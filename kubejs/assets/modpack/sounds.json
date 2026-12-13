@@ -1,0 +1,8 @@
+{
+  "star.ti": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/ti"] },
+  "star.na": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/na"] },
+  "star.lu": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/lu"] },
+  "star.pi": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/pi"] },
+  "star.end": { "subtitle": "modpack.subtitle.littlestar", "sounds": ["modpack:star/end"] },
+  "star.sticker": { "subtitle": "modpack.subtitle.littlestar_sticker", "sounds": ["modpack:star/sticker"] }
+}
