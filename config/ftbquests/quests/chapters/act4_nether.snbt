@@ -338,7 +338,7 @@
 			size: 1.25d
 			icon: "cataclysm:ignitium_ingot"
 			title: "{modpack.quest.act4_nether.ignis.title}"
-			description: ["{modpack.quest.act4_nether.ignis.desc0}", "{modpack.quest.act4_nether.ignis.desc1}", "", "{modpack.quest.act4_nether.ignis.desc3}"]
+			description: ["{modpack.quest.act4_nether.ignis.desc0}", "{modpack.quest.act4_nether.ignis.desc1}", "{modpack.quest.act4_nether.ignis.desc2}", "", "{modpack.quest.act4_nether.ignis.desc4}"]
 			dependencies: ["249B6A500F1BFA8E"]
 			tasks: [{ id: "5CBBFC0C710063BE", type: "kill", entity: "cataclysm:ignis", value: 1L }]
 			rewards: [{ id: "3B3A5314DD2A67CF", type: "xp_levels", xp_levels: 10 }]

@@ -38,7 +38,7 @@ hash = "5c1b442f578e5c4fab8b4c6b89570a767e02346983b620aa36705f68fdf8ce21"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "34484bebe30cc6d422b0e0f9b4065de250631741dcfcf87100f738a7f1f910f4"
+hash = "f80883a2cb322ad6f059df93d6d2ae4cecbab187fc4c2f441172723ba17eb2ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -118,11 +118,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "98f945416937a85da7abac991bbfa96eecec054c7a83a28f36ce2f5bda35f97d"
+hash = "bc8423c592ea2f07f1ec71860a1eb5760f471cb6395bd7696903c85926f455f2"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "9d5f34e30d964abb38fbd765f8b05c61e0f8549cb59114898ff8062a9e511ded"
+hash = "7183ad32e0e486f9a0ddc185ac5efaccf11f99779e0391af936f5b2cc511a716"
 
 [[files]]
 file = "kubejs/config/common.properties"
