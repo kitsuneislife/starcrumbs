@@ -90,7 +90,7 @@ hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "958462e1100b9be4591442427a620c0b8d6b1200638e192a1211f8e33ab37da3"
+hash = "303d52f4227dd9f803f9b98356b463631ef62e7d352eb7005a3f7c5f5ce940e1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
@@ -234,11 +234,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "d5479dc67e50cd3ebe200ef6772944d0b2099aa93eb02c96ea5d75c5d486d92e"
+hash = "14457450c627619dbad35e094689198165f652cd3c975d399e40611446f6419e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "75cae35a776e7dddc9e8db15e295359f18f8f3d88c93ca8012910cd71076f2a5"
+hash = "5db5ea0996ea29a0978137c345f6e8c808cbf6f4cf880fdbfe7a2aacb5139613"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -411,6 +411,38 @@ hash = "f503803dd6aaa49aa0f18bbe2d6c7b1cefb6b00c985c96772699f7a3a3f97719"
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/window_sky.png"
 hash = "1c4cfbdb2f47acb1190fc2119df36a43ae9b8921bfb0d0ecc42d7e6860371bba"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/relic_clockwork_heart.png"
+hash = "dd2a862b3b174210aa7439229497d0be295e11f30b67e69a9f9c938aebd7b377"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/relic_drift_crown.png"
+hash = "54e8e26e8001b5faffc887de0c74b2773f68545cfe474d5ce188f5a4081ff6d2"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/relic_moon_idol.png"
+hash = "6da4866cff435da37622269685a075f389a01eedd0df2d81629ecfb7528a4e97"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/relic_starglass.png"
+hash = "745d62f3feaeec973a6fe4a557ac1b94c55c3ff0048f0313de74d43d2823c1e7"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/relic_wind_feather.png"
+hash = "4396d0f5a845edefd5452588afaad3d7e4fe91893f916f8520c4ce5108444107"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/wayfinder_dungeon.png"
+hash = "8771a809ee974e074bd3dd5108d53b93459a55f1a4a33030228bcd85e0c88618"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/wayfinder_village.png"
+hash = "92fa73503082b304a77d8c146b1bebb04c6f56aa681bdfc00443ff23372b5ba5"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/item/wild_chart.png"
+hash = "21ca459da2f30136fedcfc8a495f687b30e7aca2ec5c82b6ac60ba107e2185f0"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -758,7 +790,7 @@ hash = "d1f23ffda13b643eaa1623205d2da28037dae04d5808b4570e710417117fb5c1"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "07053e5803c224af02704829b459aa9ff64b2dcb5e7b8e95e2d5f36abd7b0625"
+hash = "14f17091a38c41c7946b612b45e2c5b605e89e49f150ff8b1ffee38b0b5f30da"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
@@ -839,6 +871,10 @@ hash = "75b84df6ba2c3bcc192d43bfc73bde98e63c60526b724e8e7993474dbaa63288"
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
 hash = "7899550b05efb6dd7197c3c3231eea9b12ef1fde6b49dc218e9063696f17deee"
+
+[[files]]
+file = "kubejs/startup_scripts/wilds_items.js"
+hash = "3b3f8600cb2a313a0605cc899400e43bad9e52fb0ace84e7c94e88e04b5f0364"
 
 [[files]]
 file = "mods/ae2.pw.toml"
