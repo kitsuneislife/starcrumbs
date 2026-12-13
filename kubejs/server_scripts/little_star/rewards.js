@@ -18,12 +18,13 @@
 // Admin: /littlestar rewards reset | night.
 ;(() => {
   const Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
-  const album = global.littleStar && global.littleStar.album
-  if (!album) {
+  if (!(global.littleStar && global.littleStar.album)) {
     console.error('little_star rewards: album.js did not load, rewards are off')
     return
   }
-  const say = global.littleStar.say
+  // Looked up at call time, like every other Littlestar script.
+  const album = () => global.littleStar.album
+  const say = (player, key, args, opts) => global.littleStar.say(player, key, args, opts)
   const LAMP = 'modpack:star_lamp'
   const LAMP_AT = 27
   const PENNANT_AT = 18
@@ -97,12 +98,12 @@
 
   function onlineMembers(server, island) {
     const out = []
-    server.players.forEach(p => { if (album.islandOf(p) == island) out.push(p) })
+    server.players.forEach(p => { if (album().islandOf(p) == island) out.push(p) })
     return out
   }
 
   function allSecrets(player) {
-    return SECRETS.every(key => album.has(player, key))
+    return SECRETS.every(key => album().has(player, key))
   }
 
   // ---- 27: the star lamp, once for every member ----
@@ -220,13 +221,13 @@
 
   // ---- Hooks ----
 
-  album.onAward((player, key, n, island) => {
+  album().onAward((player, key, n, island) => {
     try {
       const server = player.server
       const members = onlineMembers(server, island)
       if (n == PENNANT_AT) members.forEach(p => say(p, 'modpack.rewards.pennant'))
       if (n >= LAMP_AT) members.forEach(p => giveLamp(p, island))
-      if (n == album.total) {
+      if (n == album().total) {
         members.forEach(p => { completeFor(p, island); say(p, 'modpack.rewards.gold') })
       }
       if (SECRETS.indexOf(key) >= 0 && allSecrets(player)) members.forEach(p => say(p, 'modpack.rewards.sleepy'))
@@ -239,15 +240,15 @@
   function check(server) {
     server.players.forEach(player => {
       try {
-        const island = album.islandOf(player)
+        const island = album().islandOf(player)
         if (island == null) return
         const names = sub(root(server), 'names')
         const id = String(player.getUUID())
         const name = String(player.getName().getString())
         if (String(names.getString(id)) != name) names.putString(id, name)
-        const n = album.count(player)
+        const n = album().count(player)
         if (n >= LAMP_AT) giveLamp(player, island)
-        if (n >= album.total) completeFor(player, island)
+        if (n >= album().total) completeFor(player, island)
       } catch (err) {
         console.error(`little_star rewards: check failed for ${player.getName().getString()}: ${err}`)
       }
@@ -277,7 +278,7 @@
       .then(Commands.literal('rewards').requires(op)
         .then(Commands.literal('reset').executes(ctx => {
           const player = ctx.source.getPlayerOrException()
-          const island = album.islandOf(player)
+          const island = album().islandOf(player)
           if (island == null) return 0
           const rewards = root(player.server)
           sub(rewards, 'lamp').put(island, {})
@@ -287,7 +288,7 @@
         }))
         .then(Commands.literal('night').executes(ctx => {
           const player = ctx.source.getPlayerOrException()
-          const island = album.islandOf(player)
+          const island = album().islandOf(player)
           if (island == null) return 0
           sub(root(player.server), 'constellation').put(island, { phase: 'pending', day: 0 })
           return 1
