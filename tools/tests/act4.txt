@@ -126,18 +126,18 @@ kill @e[type=minecraft:item,x=4,y=221,z=4,distance=..4]
 fill 2 220 2 6 224 6 minecraft:air
 forceload remove 0 0 15 15
 # The Arcane Convergence (kubejs/server_scripts/act4_convergence.js) runs on
-# full-moon nights: day 0 (phase 0) at 13000 is one, day 1 is not, day 8 is
+# new-moon nights: day 4 (phase 4) at 13000 is one, day 5 is not, day 12 is
 # the next. The loop checks every 100 ticks.
-time set 13000
+time set 109000
 @wait 120
-execute if score #active modpack_convergence matches 1 run say TEST PASS arcane convergence starts on a full-moon night
-execute unless score #active modpack_convergence matches 1 run say TEST FAIL no arcane convergence on a full-moon night
-time set 37000
+execute if score #active modpack_convergence matches 1 run say TEST PASS arcane convergence starts on a new-moon night
+execute unless score #active modpack_convergence matches 1 run say TEST FAIL no arcane convergence on a new-moon night
+time set 133000
 @wait 120
-execute if score #active modpack_convergence matches 0 run say TEST PASS arcane convergence ends off the full moon
-execute unless score #active modpack_convergence matches 0 run say TEST FAIL arcane convergence still active off the full moon
-time set 205000
+execute if score #active modpack_convergence matches 0 run say TEST PASS arcane convergence ends off the new moon
+execute unless score #active modpack_convergence matches 0 run say TEST FAIL arcane convergence still active off the new moon
+time set 301000
 @wait 120
-execute if score #serial modpack_convergence matches 2.. run say TEST PASS the next full moon brings a new convergence
-execute unless score #serial modpack_convergence matches 2.. run say TEST FAIL the next full moon did not count a new convergence
+execute if score #serial modpack_convergence matches 2.. run say TEST PASS the next new moon brings a new convergence
+execute unless score #serial modpack_convergence matches 2.. run say TEST FAIL the next new moon did not count a new convergence
 time set 1000

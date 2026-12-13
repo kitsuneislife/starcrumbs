@@ -41,7 +41,7 @@ Each is enforced by a recipe (the stock one removed), checked by the audit (`too
 |---|---|
 | An "Arcane Rift" gateway of Iron's spellcasters | left: cannot be opened from the console, so no test; the event would cost a crafted pearl, not arrive by itself |
 | A mana storm that drops falling blocks | left: unsafe for islands |
-| Arcane Convergence on full-moon nights (announced, monster essence drops, one island claim per moon paying arcane salvage) | taken: free, repeatable every 8 days, testable with `time set`, touches no block or mob |
+| Arcane Convergence on new-moon nights (moved off the full moon, which the L13 Slime Moon owns) (announced, monster essence drops, one island claim per moon paying arcane salvage) | taken: free, repeatable every 8 days, testable with `time set`, touches no block or mob |
 
 ## Sources and searches
 - Jars read [measured]: `irons_spellbooks` (loot modifiers, loot tables, entity list), `constructs_casting-2.2.5` (material definitions, stats, traits, modifiers), `GatewaysToEternity-1.20.1-4.2.6` (command and event classes), `YungsBetterNetherFortresses-1.20-Forge-2.0.6` (chest tables).

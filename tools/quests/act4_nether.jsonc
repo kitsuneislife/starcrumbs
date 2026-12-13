@@ -794,11 +794,11 @@
       "title": { "en": "Arcane Convergence", "pt": "Convergência Arcana" },
       "description": {
         "en": [
-          "Every &dfull moon&r the &dArcane Convergence&r comes: from dusk to dawn, every monster you kill may drop arcane essence, and this quest opens once for your island.",
+          "Every &dnew moon&r the &dArcane Convergence&r comes: from dusk to dawn, every monster you kill may drop arcane essence, and this quest opens once for your island.",
           "Its reward is &6arcane salvage&r, which melts into molten mithril. It comes back every eight nights; sleeping through the moon ends it."
         ],
         "pt": [
-          "Toda &dlua cheia&r chega a &dConvergência Arcana&r: do anoitecer ao amanhecer, todo monstro que você mata pode deixar essência arcana, e esta missão abre uma vez para a sua ilha.",
+          "Toda &dlua nova&r chega a &dConvergência Arcana&r: do anoitecer ao amanhecer, todo monstro que você mata pode deixar essência arcana, e esta missão abre uma vez para a sua ilha.",
           "A recompensa é &6sucata arcana&r, que derrete em mitrilo fundido. Ela volta a cada oito noites; dormir durante a lua acaba com ela."
         ]
       },

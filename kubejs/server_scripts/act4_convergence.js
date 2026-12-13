@@ -1,13 +1,13 @@
 // The Arcane Convergence (P10 lote L14, D-139): the Act 4 event.
-// Every full-moon night in the overworld (moon phase 0, day ticks 13000 to
+// Every new-moon night in the overworld (moon phase 4, day ticks 13000 to
 // 23000, so once every eight days) magic runs high:
 //   - the start and the end are announced to everyone (title and chat);
 //   - any monster a player kills, anywhere, drops an arcane essence one time
 //     in three;
 //   - every island may claim the repeatable "Arcane Convergence" quest once
-//     per convergence: its stage is open while the moon is full, and the
+//     per convergence: its stage is open while the moon is new, and the
 //     quest reward runs `/act4 convergence_claim <player>`, which closes it
-//     for the whole island until the next full moon (the Summer Rush pattern
+//     for the whole island until the next new moon (the Summer Rush pattern
 //     of act2_island_life.js). The reward pays arcane salvage, which melts
 //     into molten mithril.
 // Nothing spawns and no block changes, so the island guard has nothing to
@@ -27,11 +27,12 @@ function l14ConvData(server) {
   return conv
 }
 
-// Moon phase is (day % 8); phase 0 is the full moon.
-function l14FullMoonNight(dayTime) {
+// Moon phase is (day % 8); phase 0 is the full moon, phase 4 the new moon.
+// The new moon keeps clear of the Slime Moon (L13), which owns the full moon.
+function l14NewMoonNight(dayTime) {
   const day = Math.floor(dayTime / 24000)
   const time = dayTime % 24000
-  return day % 8 == 0 && time >= 13000 && time < 23000
+  return day % 8 == 4 && time >= 13000 && time < 23000
 }
 
 function l14Island(server, player) {
@@ -62,7 +63,7 @@ function l14Stage(player, open) {
 
 function l14ConvTick(server) {
   const conv = l14ConvData(server)
-  const active = l14FullMoonNight(Number(server.overworld().getDayTime()))
+  const active = l14NewMoonNight(Number(server.overworld().getDayTime()))
   const was = conv.getBoolean('active')
   if (active && !was) {
     conv.putInt('serial', conv.getInt('serial') + 1)

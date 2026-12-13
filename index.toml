@@ -186,11 +186,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "d817b130e04f37e6204205f7888419bb2ddf329e45195d2db622818332a1eae8"
+hash = "28976475820824803fccb44f9231e9cd1769a32e94674e63c9e913da059df375"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "cfe94032c7389b76553427767163c8fb1f48b9953f16a04ee5f4ecf8034f2b6b"
+hash = "451a45655b2b3b61c89c8c295e357c3c12d9e812464548be939b57d1b395c06c"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
@@ -338,7 +338,7 @@ hash = "9a0db74b49c8fe63a4a0df040339e7cc64232a523d500a54c8e67102a6835d6c"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "9c4fb8cceb2fd60b911df323d74df818836a205b0a1ff0c4dd79e7a788f294c3"
+hash = "5a7bb395e4c94c772867637482374f2a8997202bd18201c0a96c94f7e29b7a60"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"

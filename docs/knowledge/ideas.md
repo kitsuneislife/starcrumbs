@@ -54,7 +54,7 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **To consider (L8):** a blaze spell book quest row that walks inks, the scroll forge and Create: Wizardry's mana as one automation line; a Blaze Caster that fires a fire spell at a blaze spawner farm.
 
 ## Act 4 magic as a tech input (P10 L14, see [act4-nether.md](act4-nether.md#expansion-p10-l14))
-- **Built:** Botania powder in liquid mana, mithril from the smeltery (cobalt, arcanium, mana) into upgrade orbs, rings and Tinkers parts, dungeon salvage as the key to imperium and supremium essence, the Arcane Convergence on full moons, a mana line in the Workshop.
+- **Built:** Botania powder in liquid mana, mithril from the smeltery (cobalt, arcanium, mana) into upgrade orbs, rings and Tinkers parts, dungeon salvage as the key to imperium and supremium essence, the Arcane Convergence on new moons, a mana line in the Workshop.
 - **Convergence spells.** During a convergence, spells cast near an arcane anvil could refund mana or roll a bonus scroll quality; needs Iron's cast events, test in play first.
 - **Mithril armor set bonus.** A KubeJS check for a full mithril-plated Tinkers armor set that grants a small max-mana bonus: Tinkers armor as the mage's armor.
 - **Liquid mana as Botania fuel.** A Create: Wizardry mana-to-Botania-mana bridge (a flower that drinks liquid mana) would close the loop the other way; check for a datapack-only route first.
