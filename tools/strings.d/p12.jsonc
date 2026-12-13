@@ -1,5 +1,5 @@
 // P12: sky and HUD polish. Text for kubejs/server_scripts/sky_hud.js, the
-// corner HUD (docs/knowledge/polish-p12.md). Lines stay short: the HUD is a
+// corner HUD, and island_birthday.js (docs/knowledge/polish-p12.md). Lines stay short: the HUD is a
 // small text block in the top left corner, read at a glance.
 {
   "modpack.sky.moon.0": { "en": "Slime Moon", "pt": "Lua de Slime" },
@@ -11,6 +11,16 @@
   "modpack.sky.status.now": { "en": "%s is rising!", "pt": "%s no céu!" },
   "modpack.sky.status.clouded": { "en": "%s behind the clouds", "pt": "%s atrás das nuvens" },
   "modpack.sky.status.mystery": { "en": "Something stirs tonight...", "pt": "Algo se agita esta noite..." },
+  "modpack.sky.status.tomorrow": { "en": "%s tomorrow night", "pt": "%s amanhã à noite" },
+  "modpack.sky.status.soon": { "en": "%s in %s nights", "pt": "%s em %s noites" },
+  "modpack.sky.card.0": { "en": "The slimes are restless", "pt": "Os slimes estão agitados" },
+  "modpack.sky.card.1": { "en": "Look up: the stars are falling", "pt": "Olhe pro céu: estrelas caindo" },
+  "modpack.sky.card.2": { "en": "Something walks in the dark", "pt": "Algo anda no escuro" },
+  "modpack.sky.card.7": { "en": "A comet crosses the sky", "pt": "Um cometa cruza o céu" },
+  "modpack.birthday.title": { "en": "Happy island birthday!", "pt": "Feliz aniversário, ilha!" },
+  "modpack.birthday.age.one": { "en": "%s is one season old", "pt": "%s faz uma estação" },
+  "modpack.birthday.age.many": { "en": "%s is %s seasons old", "pt": "%s faz %s estações" },
+  "modpack.birthday.gift": { "en": "Your island turned another season older. Here, have a cake!", "pt": "Sua ilha fez mais uma estação. Toma, um bolo!" },
   "modpack.hud.season.0": { "en": "Spring %s", "pt": "Primavera, dia %s" },
   "modpack.hud.season.1": { "en": "Summer %s", "pt": "Verão, dia %s" },
   "modpack.hud.season.2": { "en": "Autumn %s", "pt": "Outono, dia %s" },
