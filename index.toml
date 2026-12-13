@@ -66,7 +66,7 @@ hash = "f63d56a9eef61d83b1e53dd70231e749afcdd9a7fdcc277c81f23bfdf606b70a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "c900666d6974cb1b7df91729ea09951e09d130aa8070580bd4d6fb393df6b635"
+hash = "ac3361a8c929a48d20fae6324f193c1c9470c06221e9560c1b23e85072f800ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
@@ -190,11 +190,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "089697e416ab7b101b1b8208fee1f8afffb33cc1a7ad6862f47ed836be29c934"
+hash = "78e8c92d3aa340a1dd6755deabd193de5944d3999396d3416feb7754ba001b4b"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "8e83a9aaa6415155fa31c2edf6d2f3284f5f7b3fb533b5347e2221cb2bc005c4"
+hash = "fea63f793b98340c3821537014f44a9804b202f1c9132227db6771b0bd8ba410"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"

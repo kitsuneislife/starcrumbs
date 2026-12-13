@@ -646,6 +646,18 @@
 			rewards: [{ id: "7EE933CA11A27619", type: "xp", xp: 400 }]
 		}
 		{
+			id: "5529EBAD1AB64B2E"
+			x: 16.0d
+			y: 6.0d
+			shape: "circle"
+			icon: "minecraft:nether_star"
+			title: "{modpack.quest.bestiary.l23_wither.title}"
+			description: ["{modpack.quest.bestiary.l23_wither.desc0}"]
+			dependencies: ["29F606D62F5714CE"]
+			tasks: [{ id: "72BF2432835B9A64", type: "kill", entity: "minecraft:wither", value: 1L }]
+			rewards: [{ id: "008D9E799E586ECF", type: "xp", xp: 300 }]
+		}
+		{
 			id: "66F1D4758CC65B8C"
 			x: 2.0d
 			y: 8.0d

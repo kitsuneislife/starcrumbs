@@ -30,6 +30,22 @@
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:netherite_monstrosity", "value": 2 } ],
       "rewards": [ { "type": "xp", "value": 400 } ]
+    },
+    // D-227: the Wither is the act 4 source of nether stars (beacon,
+    // augmenting table, the Gaia ritual). The island guard does not cover it,
+    // so the page says where to summon it.
+    {
+      "key": "l23_wither",
+      "x": 16, "y": 6, "shape": "circle",
+      "icon": "minecraft:nether_star",
+      "deps": ["a4_wither_skeleton"],
+      "title": { "en": "The Wither", "pt": "O Wither" },
+      "description": {
+        "en": ["Three wither skeleton skulls on a T of soul sand wake it. It breaks every block it touches, so build the altar in the Nether, never on your island. It drops a &bnether star&r: a beacon, the Apotheosis augmenting table, and later the Gaia ritual of Botania."],
+        "pt": ["Três crânios de esqueleto wither sobre um T de areia das almas o despertam. Ele quebra todo bloco que toca, então montem o altar no Nether, nunca na ilha. Ele deixa uma &bestrela do Nether&r: um sinalizador, a mesa de aumento do Apotheosis e, mais tarde, o ritual de Gaia do Botania."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:wither", "value": 1 } ],
+      "rewards": [ { "type": "xp", "value": 300 } ]
     }
   ]
 }
