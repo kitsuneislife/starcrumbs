@@ -1,0 +1,59 @@
+// Littlestar as a guide (docs/knowledge/little-star.md section 8, lote G):
+// "ask her" (a fallen star in the air, or /littlestar ask), gentle hints after
+// a stall in an act, and comfort on the first deaths. Used by
+// kubejs/server_scripts/little_star/guide.js. Her lines stay at 70 characters
+// or fewer and never give orders. Hint keys are hint.<act>.<n>, with act 1 to 6
+// the act chapters and 7 the finale.
+{
+  // Ask: tonight's sky.
+  "modpack.littlestar.guide.sky.0": { "en": "The Slime Moon rises tonight. Wobbly night ahead!", "pt": "A Lua de Slime sobe hoje. Vai ser uma noite bamba!" },
+  "modpack.littlestar.guide.sky.1": { "en": "A Star Shower tonight! Shall we watch the sky?", "pt": "Chuva Estelar hoje! Vamos olhar o céu?" },
+  "modpack.littlestar.guide.sky.2": { "en": "The Iron Tide rises tonight. Stay close to home, okay?", "pt": "A Maré de Ferro sobe hoje. Fica pertinho de casa, tá?" },
+  "modpack.littlestar.guide.sky.4": { "en": "The Convergence tonight. I think something old listens.", "pt": "Convergência hoje. Acho que algo antigo está ouvindo." },
+  "modpack.littlestar.guide.sky.7": { "en": "Comet Night! Look up, but keep your sword close.", "pt": "Noite do Cometa! Olhe pro céu, mas com a espada à mão." },
+  "modpack.littlestar.guide.sky.clouded": { "en": "The Star Shower hides behind the clouds. Maybe it clears?", "pt": "A Chuva Estelar se escondeu nas nuvens. Será que abre?" },
+  "modpack.littlestar.guide.sky.mystery": { "en": "Something stirs tonight... I can feel it tingle.", "pt": "Algo se agita esta noite... sinto um arrepio." },
+  "modpack.littlestar.guide.sky.quiet": { "en": "A quiet night tonight. Good for dreaming, I think.", "pt": "Uma noite calma hoje. Boa pra sonhar, acho." },
+
+  // Ask: a nudge toward the next open quest (the title is a quest title key,
+  // translated on the client), or a general line when it cannot be found.
+  "modpack.littlestar.guide.nudge.try": { "en": "Maybe try: %s", "pt": "Quem sabe: %s" },
+  "modpack.littlestar.guide.nudge.welcome": { "en": "Maybe the quest book has a hello waiting for us?", "pt": "Será que o livro de missões tem um oi esperando?" },
+  "modpack.littlestar.guide.nudge.act": { "en": "I wonder what is next in Act %s. Maybe peek at the quest book?", "pt": "Me pergunto o que vem no Ato %s. Que tal espiar o livro?" },
+  "modpack.littlestar.guide.nudge.finale": { "en": "I wonder what is left in the Finale. Peek at the quest book?", "pt": "Me pergunto o que falta no Final. Espiamos o livro?" },
+  "modpack.littlestar.guide.nudge.done": { "en": "The whole book is done. I'm so proud of us!", "pt": "O livro todo está pronto. Que orgulho de nós!" },
+  "modpack.littlestar.guide.nudge.none": { "en": "Maybe the quest book has something for us today?", "pt": "Será que o livro de missões tem algo pra nós hoje?" },
+
+  // Ask: the album.
+  "modpack.littlestar.guide.album": { "en": "Our album has %s of %s stickers. Shiny, isn't it?", "pt": "Nosso álbum tem %s de %s figurinhas. Brilha, né?" },
+  "modpack.littlestar.guide.album.empty": { "en": "Our album is still empty. Maybe tonight?", "pt": "Nosso álbum ainda está vazio. Quem sabe hoje?" },
+
+  // Gentle hints after a stall, per act (once each).
+  "modpack.littlestar.guide.hint.1.1": { "en": "I wonder if the smeltery was opened yet. Try its controller?", "pt": "Será que a Fundição já foi aberta? Clique no controlador." },
+  "modpack.littlestar.guide.hint.1.2": { "en": "Flint hides in gravel. Maybe break the block and place it again?", "pt": "A pederneira se esconde no cascalho. Quebra e coloca de novo?" },
+  "modpack.littlestar.guide.hint.1.3": { "en": "Bone meal on grass makes fresh grass, I think. Maybe try it?", "pt": "Farinha de ossos na grama faz mais grama, acho. Testa?" },
+  "modpack.littlestar.guide.hint.1.4": { "en": "Wheat crawls in spring. Maybe any 16 crops will do?", "pt": "O trigo demora na primavera. Quaisquer 16 colheitas servem?" },
+  "modpack.littlestar.guide.hint.2.1": { "en": "The Iron Tide only rises near your own island. Maybe stay home?", "pt": "A Maré de Ferro só sobe perto da sua ilha. Fica em casa?" },
+  "modpack.littlestar.guide.hint.2.2": { "en": "The Foundry wants a pump, a mixer and plate armor, I think.", "pt": "A Fundição Automática quer bomba, misturador e armadura, acho." },
+  "modpack.littlestar.guide.hint.2.3": { "en": "Monsters melt in the smeltery during the tide. Is yours ready?", "pt": "Na maré, monstros derretem na fundição. A sua está pronta?" },
+  "modpack.littlestar.guide.hint.3.1": { "en": "The King Slime comes on the Slime Moon, near your own island.", "pt": "O Rei Slime vem na Lua de Slime, perto da sua ilha." },
+  "modpack.littlestar.guide.hint.3.2": { "en": "The Nether Sigil is built on a Create belt, step by step.", "pt": "O Sigilo do Nether é montado numa esteira Create, passo a passo." },
+  "modpack.littlestar.guide.hint.4.1": { "en": "The Wakening Ember wants a little of the whole Nether, I think.", "pt": "A Brasa do Despertar quer um pouco do Nether inteiro, acho." },
+  "modpack.littlestar.guide.hint.4.2": { "en": "Nether stars come from the Wither. Maybe fight it in the Nether?", "pt": "Estrelas do Nether vêm do Wither. Que tal lutar com ele lá?" },
+  "modpack.littlestar.guide.hint.4.3": { "en": "The Convergence comes on its own moon. Maybe wait for it?", "pt": "A Convergência vem na lua dela. Quem sabe esperar por ela?" },
+  "modpack.littlestar.guide.hint.5.1": { "en": "Comets only fall once your island burns with blazing blood.", "pt": "Cometas só caem quando a ilha queima com sangue flamejante." },
+  "modpack.littlestar.guide.hint.5.2": { "en": "Bloodshroom seeds can drink ichor at a spout. Maybe try that?", "pt": "Sementes de bloodshroom bebem icor num bico. Que tal tentar?" },
+  "modpack.littlestar.guide.hint.5.3": { "en": "The Market pays in emeralds. Maybe fill an Island Contract?", "pt": "O Mercado paga em esmeraldas. Que tal um Contrato da Ilha?" },
+  "modpack.littlestar.guide.hint.6.1": { "en": "Maybe drop dragon's breath in a mana pool over a catalyst?", "pt": "Que tal bafo de dragão num poço de mana sobre um catalisador?" },
+  "modpack.littlestar.guide.hint.6.2": { "en": "Infused breath makes an end shelf. Maybe that is what's missing?", "pt": "Bafo infundido faz a estante do Fim. Será que é o que falta?" },
+  "modpack.littlestar.guide.hint.7.1": { "en": "The Fellowship wants every friend crowned, even the ones away.", "pt": "A Irmandade quer todos coroados, até quem está longe." },
+  "modpack.littlestar.guide.hint.7.2": { "en": "At the Last Gate, your friends must stand within 24 blocks.", "pt": "No Último Portal, os amigos ficam a até 24 blocos de você." },
+
+  // First three deaths: a comfort line, then one tip.
+  "modpack.littlestar.guide.death.1": { "en": "Oh, you're back! Breathe. I'm right here.", "pt": "Ah, você voltou! Respire. Estou aqui." },
+  "modpack.littlestar.guide.death.2": { "en": "Everyone falls sometimes. Even stars do.", "pt": "Todo mundo cai às vezes. Até estrelas." },
+  "modpack.littlestar.guide.death.3": { "en": "Again? That's alright. We'll try again, slowly.", "pt": "De novo? Tudo bem. A gente tenta de novo, devagar." },
+  "modpack.littlestar.guide.tip.1": { "en": "Your things wait at your grave, thanks to Corpse. Go fetch them!", "pt": "Suas coisas esperam no seu túmulo, graças ao Corpse. Vá buscar!" },
+  "modpack.littlestar.guide.tip.2": { "en": "A bed sets your spawn, so you wake up close. Maybe build one?", "pt": "Uma cama marca onde você renasce. Que tal fazer uma?" },
+  "modpack.littlestar.guide.tip.3": { "en": "Maybe build fences along the island's edge? So no one slips.", "pt": "Que tal cercas na beirada da ilha? Assim ninguém escorrega." }
+}
