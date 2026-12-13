@@ -50,6 +50,14 @@
     return album.getCompound(island)
   }
 
+  // Other scripts react to a new sticker with album.onAward(fn): fn(player, key, n, island).
+  const listeners = []
+
+  function has(player, key) {
+    const island = islandOf(player)
+    return island != null && book(player.server, island).contains(key)
+  }
+
   function count(player) {
     const island = islandOf(player)
     return island == null ? -1 : book(player.server, island).size()
@@ -87,6 +95,9 @@
         else if (DATA.milestones.indexOf(n) >= 0) global.littleStar.say(p, 'modpack.album.line.milestone', [String(n)])
       })
       console.info(`little_star: island ${island} earned ${key} (${n}/${TOTAL}) via ${player.getName().getString()}`)
+      listeners.forEach(fn => {
+        try { fn(player, key, n, island) } catch (err) { console.error(`little_star: album listener failed on ${key}: ${err}`) }
+      })
       return true
     } catch (err) {
       console.error(`little_star: award ${key} failed: ${err}`)
@@ -196,5 +207,5 @@
   })
 
   global.littleStar = global.littleStar || {}
-  global.littleStar.album = { award: award, count: count }
+  global.littleStar.album = { award: award, count: count, has: has, islandOf: islandOf, total: TOTAL, onAward: fn => listeners.push(fn) }
 })()
