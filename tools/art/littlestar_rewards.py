@@ -156,63 +156,67 @@ def star_sleepy():
 
 # -------------------------------------------------------------------- cover
 def cover(gold):
-    """The album cover, 33x40: a cloth-bound book with a spine, page edges and
-    a star on the front. Red when closed, gold once the album is complete.
-    The face right of the spine spans pixels 6..30, so its axis is x 18; the
-    patch, the star and the sparkles are all mirrored on it (pixel centres
-    are x + 0.5, the convention of album_art.star_shape)."""
-    w, h = 33, 40
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    """The album cover as a sticker booster pack, 33x40: a foil packet with
+    crimped seals top and bottom, a big star on the front and a label band.
+    Red while the album fills, gold (the rare foil) once it is complete.
+    Every part is mirrored on the axis x 16 (pixel centres are x + 0.5, the
+    convention of album_art.star_shape), so nothing sits crooked."""
+    w, h, ax = 33, 40, 16
     if gold:
-        base, hi, lo, edge, spine, ink = "ffd23a", "fff0a0", "e09a1c", "a8680c", "e8a622", "8a5208"
+        foil = ("fff0a0", "ffe070", "ffd23a", "f4bc38", "e09a1c")
+        seal, seal_lo, edge, star_line = "ffe98a", "e8b030", "a8680c", "8a5208"
+        stars = ("ffffff", "fffbe0", "fff4c0", "ffeaa0", "ffe08a")
+        band, band_ink = "fff8dc", "e09a1c"
     else:
-        base, hi, lo, edge, spine, ink = "e8607a", "ff8fa3", "c4485f", "7a2638", "c4485f", "7a2638"
-    inside = lambda x, y: 0 <= x < w and 0 <= y < h and not ((x in (0, w - 1)) and (y in (0, h - 1)))
-    body = {(x, y) for y in range(h) for x in range(w) if inside(x, y)}
-    d = ImageDraw.Draw(img)
-    for (x, y) in body:
-        tone = base
-        if y <= 2 or x <= 2:
-            tone = hi
-        if y >= h - 3 or x >= w - 3:
-            tone = lo
-        img.putpixel((x, y), hexc(tone))
-    # Pages along the bottom: a cream strip with ruled lines.
-    for y in range(h - 5, h - 2):
-        for x in range(4, w - 2):
-            img.putpixel((x, y), hexc("fbf1da" if y != h - 4 else "e8d8b8"))
-    # The spine, with stitches.
-    for y in range(1, h - 1):
-        for x in range(1, 6):
-            img.putpixel((x, y), hexc(spine))
-        img.putpixel((5, y), hexc(ink if gold else lo))
-    for y in range(4, h - 6, 5):
-        img.putpixel((3, y), hexc("fffbe0" if gold else "ffe0e6"))
-    # The edge, a one pixel outline.
-    for (x, y) in list(body):
-        if any((x + dx, y + dy) not in body for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
-            img.putpixel((x, y), hexc(edge))
-    # A star emblem on a round patch, centred on the cover face.
-    cx, cy = 18.5, 17.5
-    dist = lambda x, y: (x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2
-    patch = {(x, y) for y in range(h) for x in range(7, w - 2) if dist(x, y) <= 10.5 ** 2}
-    for (x, y) in patch:
-        ring = dist(x, y) > 9.4 ** 2
-        img.putpixel((x, y), hexc(ink if ring and gold else "fff8dc" if gold else "fbf1da" if not ring else "e8d8b8"))
-    star = album_art.star_shape(40, 8.4, 4.6, cx, cy + 0.6)
-    outline = album_art.grow(star, 1) - star
-    for (x, y) in outline:
-        img.putpixel((x, y), hexc("b86a10" if gold else "a83a50"))
+        foil = ("ff9fb0", "f27a90", "e8607a", "d9506a", "c4485f")
+        seal, seal_lo, edge, star_line = "ffb8c4", "e07890", "7a2638", "b86a10"
+        stars = ("ffe98a", "ffe070", "ffd755", "fbcb42", "f4bc38")
+        band, band_ink = "fbf1da", "c4485f"
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    left, right = 1, w - 2                       # body columns 1..31, axis 16
+    crimp = 4                                    # seal rows at each end
+    for y in range(h):
+        for x in range(left, right + 1):
+            sealed = y < crimp or y >= h - crimp
+            if sealed:
+                # Ridged seal; the outer row is a zigzag cut.
+                if (y == 0 or y == h - 1) and (x - ax) % 2 == 1:
+                    continue
+                tone = seal if (x - ax) % 2 == 0 else seal_lo
+            else:
+                # Foil: light at the top, deeper toward the bottom and the
+                # sides, the same on both sides.
+                t = (y - crimp) / (h - 2 * crimp)
+                k = min(4, int(t * 4) + (1 if abs(x - ax) >= 13 else 0))
+                tone = foil[k]
+            img.putpixel((x, y), hexc(tone))
+    # The pack's outline: sides and the line under/over each seal.
+    for y in range(crimp - 1, h - crimp + 1):
+        img.putpixel((left, y), hexc(edge))
+        img.putpixel((right, y), hexc(edge))
+    for x in range(left, right + 1):
+        img.putpixel((x, crimp - 1), hexc(edge))
+        img.putpixel((x, h - crimp), hexc(edge))
+    # The big star, centred in the art area (rows 4..28).
+    cx, cy = ax + 0.5, 16.6
+    star = album_art.star_shape(40, 10.6, 5.4, cx, cy)
+    for (x, y) in album_art.grow(star, 1) - star:
+        img.putpixel((x, y), hexc(star_line))
     for (x, y) in star:
-        # Light from above, the same on both sides, so the star sits straight.
-        t = min(1.0, max(0.0, (y + 0.5 - cy) / 16 + 0.5))
-        tones = ("ffe98a", "ffd755", "fbcb42", "f4b838", "ec9f22") if gold else ("ff8fa3", "f2748c", "e8607a", "d9506a", "c4485f")
-        img.putpixel((x, y), hexc(tones[min(4, int(t * 5))]))
-    for (x, y) in ((18, 12), (17, 13), (18, 13), (19, 13), (18, 14)):
-        img.putpixel((x, y), hexc("fffbe0" if gold else "ffd0d8"))
+        t = min(1.0, max(0.0, (y + 0.5 - (cy - 10.6)) / 18.0))
+        img.putpixel((x, y), hexc(stars[min(4, int(t * 5))]))
+    for (x, y) in ((ax, 10), (ax - 1, 11), (ax, 11), (ax + 1, 11), (ax, 12)):
+        img.putpixel((x, y), hexc("ffffff"))
+    # The label band near the bottom, with three tiny stars on it.
+    for y in range(28, 35):
+        for x in range(left + 1, right):
+            img.putpixel((x, y), hexc(band if y not in (28, 34) else band_ink))
+    for sx in (ax - 6, ax, ax + 6):
+        for (dx, dy) in ((0, 0), (-1, 0), (1, 0), (0, -1), (0, 1)):
+            img.putpixel((sx + dx, 31 + dy), hexc(band_ink))
     if gold:
-        # Sparkles mirrored on the face's axis.
-        for (sx, sy) in ((10, 5), (26, 5), (10, 30), (26, 30)):
+        # Rare foil: four sparkles mirrored on the axis.
+        for (sx, sy) in ((ax - 11, 7), (ax + 11, 7), (ax - 11, 24), (ax + 11, 24)):
             for (dx, dy, t) in ((0, 0, "ffffff"), (1, 0, "fffbe0"), (-1, 0, "fffbe0"), (0, 1, "fffbe0"), (0, -1, "fffbe0")):
                 img.putpixel((sx + dx, sy + dy), hexc(t))
     return img
