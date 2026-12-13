@@ -1,0 +1,27 @@
+// Lote L15 (P10): Act V Draconic Evolution. Draconium as a Tinkers metal, the
+// fusion altar fed by Create Crafts & Additions FE, the energy core as the
+// island's power bank. Design: docs/knowledge/act5-blaze.md (Expansion, P10 L15).
+{
+  "sources": {
+    "4": [
+      // Deep Nether veins (y 4 to 16); the ore breaks into 2 to 4 dust.
+      // Comets, burning chests and the Ancient Forge add more in Act V.
+      "draconicevolution:nether_draconium_ore", "draconicevolution:draconium_dust"
+    ]
+  },
+  "stations": {
+    // A fusion craft needs the core, injectors around it and FE to charge
+    // them: the act's power is the alternator (act5_power.js).
+    "draconicevolution:fusion_crafting": [
+      "draconicevolution:crafting_core", "draconicevolution:basic_crafting_injector", "createaddition:alternator"
+    ]
+  },
+  "expect": {
+    // Draconium melts at 1300 C, so blazing blood (Act V) makes the metal.
+    "draconicevolution:draconium_ingot": 5, "fluid:molten_draconium": 5, "material:modpack:draconium": 5,
+    // The altar and the power bank.
+    "draconicevolution:draconium_core": 5, "draconicevolution:crafting_core": 5,
+    "draconicevolution:basic_crafting_injector": 5, "draconicevolution:energy_core": 5,
+    "draconicevolution:energy_pylon": 5, "draconicevolution:energy_core_stabilizer": 5
+  }
+}

@@ -48,6 +48,14 @@ act5 forge_win @a
 # Act 5 gateways (kubejs/data/modpack/gateways) cannot be opened from the
 # console: open_gateway needs a player as placer. A clean load shows in
 # logs/latest.log as "Registered 9 gateways" (7 stock + magma_tide, ancient_forge).
+# P10-L15: Draconic Evolution (kubejs/server_scripts/act5_draconic.js): removed
+# gear, draconium in the smeltery, the Tinkers material, fusion recipes, FE into an
+# injector, and a comet core spawned and cleared at 48 230 48.
+act5 draconic_selftest
+execute unless entity @e[type=minecraft:magma_cube,tag=act5_comet] run say TEST PASS the selftest comet core is gone
+execute if entity @e[type=minecraft:magma_cube,tag=act5_comet] run say TEST FAIL a selftest comet core stayed behind
+# The comet command reward path: with nobody online it reports no player found.
+act5 comet @a
 forceload remove 32 32 64 64
 # Burning-theme dungeon chests swap to act 5 tables on first open (act5_dungeon_loot.js).
 act5 dungeon_selftest
