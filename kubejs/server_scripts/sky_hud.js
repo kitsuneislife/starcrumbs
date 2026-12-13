@@ -25,6 +25,10 @@
   const CASH_INK = '#ffe9a0'
   const STAR_INK = '#ffd23a'
   const MYSTERY_INK = '#b8a8c8'
+  // Littlestar's rewards (little_star/rewards.js): the pennant glyph gets a star at
+  // 18 stickers, and the counter shows her sleepy face once all three secrets are found.
+  const PENNANT_GLYPH = '\ue000', PENNANT_STAR_GLYPH = '\ue003'
+  const PENNANT_STAR_AT = 18, FACE_AT = 9
   // Sky window tint by time of day: [from tick, clear sky, rainy sky].
   const SKY = [
     [0, '#e8a0b8', '#9a8a90'],      // sunrise
@@ -122,10 +126,14 @@
     all.hud_coin = { type: 'rectangle', x: -4, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/coin.png', draw: 'ingame' }
     all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, -19, top + 2, true)
     // Littlestar's gold stars under the coin: the island's album count
-    // (little_star/album.js); her face once the album has 9 (D-241).
+    // (little_star/album.js); her face once the album has 9, asleep once all three
+    // secrets are found (D-241).
     const stars = global.littleStar && global.littleStar.album ? global.littleStar.album.count(player) : -1
+    const rewards = global.littleStar && global.littleStar.rewards
+    const sleepy = stars >= FACE_AT && rewards != null && rewards.sleepy(player)
     if (stars >= 0) {
-      all.hud_star = { type: 'rectangle', x: -4.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `modpack:textures/font/${stars >= 9 ? 'star_face' : 'star'}.png`, draw: 'ingame' }
+      const face = stars < FACE_AT ? 'star' : sleepy ? 'star_sleepy' : 'star_face'
+      all.hud_star = { type: 'rectangle', x: -4.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `modpack:textures/font/${face}.png`, draw: 'ingame' }
       all.hud_stars = text({ text: String(stars), color: STAR_INK }, -19, top + 17, true)
     }
 
@@ -160,7 +168,7 @@
     // A pennant after the date while the team's festival for this season is still
     // to be held (seasons_almanac.js grants the stage); a glyph of the hud font,
     // white so the text colour does not tint it.
-    if (player.stages.has(`festival_${SEASON_KEYS[season]}`)) date.extra = [{ text: ' ' }, { text: '', font: 'modpack:hud', color: '#ffffff' }]
+    if (player.stages.has(`festival_${SEASON_KEYS[season]}`)) date.extra = [{ text: ' ' }, { text: stars >= PENNANT_STAR_AT ? PENNANT_STAR_GLYPH : PENNANT_GLYPH, font: 'modpack:hud', color: '#ffffff' }]
     all.hud_date = text(date, TEXT_X, Y + 6)
 
     // Day starts at 06:00 (tick 0); minutes step by ten, as on a Stardew clock.
