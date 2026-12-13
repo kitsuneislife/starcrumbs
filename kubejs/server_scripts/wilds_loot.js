@@ -10,7 +10,7 @@
 // Act II and one in Act V each get loot for their own act. Brushed blocks
 // (suspicious sand and gravel) roll modpack:wilds/dig, one item.
 //
-// Tier: the explicit TIER_BY_ID map first (L29 fills it from L26's list),
+// Tier: the explicit TIER_BY_ID map first (from L26's list, P13-L29),
 // then the name patterns, else common (fail closed: an unknown table never
 // pays more than common). Tables outside the wild namespaces are left alone.
 //
@@ -29,12 +29,28 @@
 
   let RADIUS = 1000
   let TIERS = ['common', 'rare', 'epic']
-  // Namespaces whose chest tables belong to wild structures. Vanilla tables
-  // count only under chests/ (and archaeology/ for brushed blocks).
-  let WILD_NAMESPACES = ['integrated_villages', 'idas', 'dungeons_arise']
-  // Explicit tiers. P13-L29 extends this from L26's structure list; an id here
-  // wins over the patterns below.
+  // Namespaces whose chest tables belong to wild structures (the structure
+  // mods L26 shipped, D-293). Vanilla tables count only under chests/ (and
+  // archaeology/ for brushed blocks).
+  let WILD_NAMESPACES = ['integrated_villages', 'idas']
+  // Explicit tiers, from L26's 200 template table ids (research note
+  // 2026-12-13-p13-l26-structures.md, "Loot contract"); an id here wins over
+  // everything below, even outside the namespaces (minecraft:house_1 is a
+  // table id one IDAS ruin really carries).
   let TIER_BY_ID = {
+    'minecraft:house_1': 'rare',
+    'minecraft:chests/village/village_cartographer': 'rare',
+    'idas:chests/idasbasic': 'rare',
+    'idas:chests/idaslibrary': 'rare',
+    'idas:chests/bazaar/bazaar': 'rare',
+    'idas:chests/ruined_church/ruined_church': 'rare',
+    'idas:chests/ruined_fort/ruined_fort': 'rare',
+    'idas:chests/frozen_crypt/frozen_crypt': 'rare',
+    'idas:chests/windswept_shrine/windswept_shrine': 'rare',
+    'idas:chests/dig_site/dig_site': 'rare',
+    'idas:chests/dig_site/dig_site_desert': 'rare',
+    'idas:chests/wacky_wares/wacky_wares_store': 'rare',
+    'integrated_villages:chests/marketstead_village/marketstead_village_tomb': 'epic',
     'minecraft:chests/simple_dungeon': 'rare',
     'minecraft:chests/desert_pyramid': 'rare',
     'minecraft:chests/jungle_temple': 'rare',
@@ -50,9 +66,11 @@
     'idas:chests/castle/castle_throne': 'epic'
   }
   // Name patterns, tested in order on the table path.
+  // Tower tops are epic; their Ars Nouveau twins (empty without Ars) roll the
+  // same tier. Tool, Create and smithy chests are rare.
   let TIER_PATTERNS = [
-    [/(_treasure|_vault|_throne|_hoard)$/, 'epic'],
-    [/(library|cartographer|_tomb|armorer|blacksmith|_armory)/, 'rare']
+    [/(_treasure|_treasure_[a-z]+|_vault|_throne|_hoard|tower_top|tower_top_ars)$/, 'epic'],
+    [/(library|cartographer|_tomb|armorer|blacksmith|weaponsmith|toolsmith|_armory|_tools|_create|minescreate)/, 'rare']
   ]
   let TABLE_RE = /^modpack:wilds\/(common|rare|epic)_act[1-6]$/
   // The act gates, in order: each completed one moves a team an act on.
@@ -95,6 +113,7 @@
     if (i < 0) return null
     let ns = table.substring(0, i)
     let path = table.substring(i + 1)
+    if (TIER_BY_ID[table]) return TIER_BY_ID[table]
     if (ns == 'minecraft' ? !/^(chests|archaeology)\//.test(path) : WILD_NAMESPACES.indexOf(ns) < 0) {
       if (ns != 'modpack' && ns != 'minecraft' && !warned[ns]) {
         warned[ns] = true
@@ -102,8 +121,8 @@
       }
       return null
     }
-    if (/^archaeology\//.test(path) || /archaeology|suspicious/.test(path)) return 'dig'
-    if (TIER_BY_ID[table]) return TIER_BY_ID[table]
+    // IDAS spells it "archeology".
+    if (/archa?eology|suspicious/.test(path)) return 'dig'
     for (let k = 0; k < TIER_PATTERNS.length; k++) if (TIER_PATTERNS[k][0].test(path)) return TIER_PATTERNS[k][1]
     return 'common'
   }
@@ -218,8 +237,31 @@
     check('dig rolls exactly one item', () => roll(server, 'modpack:wilds/dig', ROLLS).every(r => r.length == 1))
     check('treasure tables are epic', () => classify('integrated_villages:chests/oasis/oasis_treasure') == 'epic' && classify('idas:chests/castle/castle_throne') == 'epic')
     check('libraries are rare', () => classify('integrated_villages:chests/tavern/tavern_library') == 'rare')
-    check('unknown wild tables are common', () => classify('dungeons_arise:chests/heavenly_rider/heavenly_rider_normal') == 'common')
-    check('vanilla chests swap, other mods do not', () => classify('minecraft:chests/village/village_toolsmith') == 'common' && classify('dimdungeons:chests/chestloot_basic_easy') == null && classify('minecraft:entities/zombie') == null)
+    check('unknown wild tables are common', () => classify('idas:chests/some_new_house/some_new_house') == 'common')
+    // P13-L29: a sample of L26's real template tables, one per rule.
+    let contract = {
+      'integrated_villages:chests/marketstead_village/marketstead_village_tomb': 'epic',
+      'idas:chests/ancient_statue/ancient_statue_treasure_desert': 'epic',
+      'idas:chests/enchantingtower/enchantingtower_top': 'epic',
+      'idas:chests/enchantingtower/enchantingtower_top_ars': 'epic',
+      'idas:chests/wizardtower/wizardtower_top': 'epic',
+      'idas:chests/tinkers_workshop/tinkers_workshop_vault': 'epic',
+      'idas:chests/tinkers_workshop/tinkers_workshop_tools': 'rare',
+      'integrated_villages:chests/tavern_village/tavern_village_create': 'rare',
+      'idas:chests/abandonedhouse/abandonedhouse_create': 'rare',
+      'idas:chests/minescreate': 'rare',
+      'idas:chests/bazaar/bazaar': 'rare',
+      'minecraft:house_1': 'rare',
+      'minecraft:chests/village/village_cartographer': 'rare',
+      'idas:chests/enchantingtower/enchantingtower_basic_ars': 'common',
+      'idas:chests/bazaar/bazaar_food': 'common',
+      'minecraft:chests/village/village_plains_house': 'common',
+      'idas:archeology/suspicious_gravel_snifferhenge': 'dig',
+      'dungeons_arise:chests/heavenly_rider/heavenly_rider_normal': null
+    }
+    let wrong = Object.keys(contract).filter(id => classify(id) !== contract[id])
+    check(`the L26 template tables get their tier${wrong.length ? ' (' + wrong.join(' ') + ')' : ''}`, () => wrong.length == 0)
+    check('vanilla chests swap, other mods do not', () => classify('minecraft:chests/village/village_butcher') == 'common' && classify('dimdungeons:chests/chestloot_basic_easy') == null && classify('minecraft:entities/zombie') == null)
     check('a swapped chest follows the opener act', () => targetFor('modpack:wilds/rare_act2', 5, false) == 'modpack:wilds/rare_act5' && targetFor('modpack:wilds/rare_act5', 5, false) == null)
     check('brushed blocks roll the dig table', () => targetFor('idas:archaeology/whatever', 3, true) == 'modpack:wilds/dig')
     check('only far overworld blocks are wild', () => {
