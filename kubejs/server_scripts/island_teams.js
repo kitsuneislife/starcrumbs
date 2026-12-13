@@ -65,7 +65,7 @@ function syncPlayer(server, player) {
   if (wanted != null) {
     wanted.join(player)
   } else {
-    const party = manager.createParty(playerId, player, island.getName(), 'Island team', null)
+    let party = manager.createParty(playerId, player, island.getName(), 'Island team', null)
     map.putString(islandId, party.getId().toString())
   }
 }

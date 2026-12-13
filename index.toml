@@ -394,7 +394,7 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "a2139cc6f022626891d33059241036cee8b39cda3490699a5312337007233939"
+hash = "fb34d377eb50b7479c46cb7e8a1731132c98bf18bad1dc8d6ddd3da67199be6c"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
@@ -446,7 +446,7 @@ hash = "979a770fd413da534db8f4e63927bd308d323da07aedbe09a5d6e77d4900c3b1"
 
 [[files]]
 file = "kubejs/server_scripts/act5_draconic.js"
-hash = "699341ab976bf3fbf645e0d76b9a6bc7e09e07da34e25dcc3e1734dc67a805bd"
+hash = "c9c44b83246d1d8d42beb844b316846f38176a38a49f836be2e7f26ca8fc0d55"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
@@ -454,7 +454,7 @@ hash = "8f9b8167bec77686ab7cee55c596af16bf9ea46227ac7cc1eb513a954fd85b67"
 
 [[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "2c04b7154095955ae3202fddfcfdf5db8cdaff3552f66a54521c136560456e12"
+hash = "b3ae4b0d5bf7392d66434dbdbb45596746ca99a448221d0979b64931e1e318ac"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"
@@ -502,7 +502,7 @@ hash = "986380746be07d51f13561065d245495478b7192bc8a8b939b8825750e485764"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
-hash = "44e6ede118c4bf7ae3bc21a9c2ee757df8fe7cfefdf5e83e057a6a7a1e3e9e60"
+hash = "efaa1a574a543a2b7c51b34501e38dd741c7ac3b397bbeb9d720bdb7f1df78a8"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"

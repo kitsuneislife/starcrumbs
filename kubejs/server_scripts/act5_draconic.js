@@ -393,8 +393,8 @@ ServerEvents.commandRegistry(event => {
         level.setBlockAndUpdate(pos, Block.getBlock('draconicevolution:basic_crafting_injector').defaultBlockState())
         let ok = false
         try {
-          const tile = level.getBlockEntity(pos)
-          const sides = Direction.values()
+          let tile = level.getBlockEntity(pos)
+          let sides = Direction.values()
           for (let i = 0; tile != null && i < sides.length; i++) {
             if (tile.getCapability(ForgeCapabilities.ENERGY, sides[i]).isPresent()) ok = true
           }

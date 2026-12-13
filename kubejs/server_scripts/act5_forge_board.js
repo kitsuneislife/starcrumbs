@@ -50,7 +50,7 @@
 
   function islandName(island) {
     try {
-      const name = String(island.getName())
+      let name = String(island.getName())
       if (name && name != 'null') return name
     } catch (err) { /* older API: fall back to the id */ }
     return String(island.getId()).substring(0, 8)

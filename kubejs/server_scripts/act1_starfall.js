@@ -139,8 +139,8 @@
       const count = shower ? SHOWER_STARS : 1
       for (let i = 0; i < count; i++) {
         // A shower spreads its stars over the first half of the night.
-        const uuid = members[Math.floor(Math.random() * members.length)]
-        const delay = shower ? 200 + i * 1200 + Math.floor(Math.random() * 800) : 200 + Math.floor(Math.random() * 2400)
+        let uuid = members[Math.floor(Math.random() * members.length)]
+        let delay = shower ? 200 + i * 1200 + Math.floor(Math.random() * 800) : 200 + Math.floor(Math.random() * 2400)
         server.scheduleInTicks(delay, () => {
           try { fallFor(server, uuid, team) } catch (err) { console.error(`act1_starfall: fall failed: ${err}`) }
         })
