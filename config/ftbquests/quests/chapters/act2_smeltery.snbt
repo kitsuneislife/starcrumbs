@@ -264,6 +264,86 @@
 			tasks: [{ id: "26EEFFFEBE7A36F5", type: "item", item: "create:millstone", count: 1L }]
 			rewards: [{ id: "29E66514D69FD04A", type: "item", item: "minecraft:bread", count: 8 }]
 		}
+		{
+			id: "230A62225E93E18F"
+			x: 4.0d
+			y: -2.5d
+			shape: "circle"
+			icon: "sophisticatedbackpacks:iron_backpack"
+			title: "{modpack.quest.act2_smeltery.backpack.title}"
+			description: ["{modpack.quest.act2_smeltery.backpack.desc0}", "{modpack.quest.act2_smeltery.backpack.desc1}"]
+			dependencies: ["23D3D95BBB729E92"]
+			optional: true
+			tasks: [{ id: "26EA253A09918BCC", type: "item", item: "sophisticatedbackpacks:iron_backpack", count: 1L }]
+			rewards: [{ id: "332883A81EF4C8FB", type: "item", item: "sophisticatedbackpacks:upgrade_base", count: 2 }]
+		}
+		{
+			id: "1246FB3E4DDD3050"
+			x: 12.0d
+			y: 2.5d
+			shape: "rsquare"
+			icon: "tconstruct:pickaxe"
+			title: "{modpack.quest.act2_smeltery.improvable.title}"
+			description: ["{modpack.quest.act2_smeltery.improvable.desc0}", "{modpack.quest.act2_smeltery.improvable.desc1}", "{modpack.quest.act2_smeltery.improvable.desc2}"]
+			dependencies: ["71CC5C02DBFC2E36"]
+			optional: true
+			tasks: [{ id: "66663C0FB64B1F22", type: "checkmark" }]
+			rewards: [{ id: "13D1E8D0352522CE", type: "item", item: "minecraft:experience_bottle", count: 8 }]
+		}
+		{
+			id: "59AFEF504552539B"
+			x: 12.0d
+			y: 7.5d
+			shape: "circle"
+			icon: "create_connected:six_way_gearbox"
+			title: "{modpack.quest.act2_smeltery.connected.title}"
+			description: ["{modpack.quest.act2_smeltery.connected.desc0}", "{modpack.quest.act2_smeltery.connected.desc1}"]
+			dependencies: ["2191F3860E403322"]
+			optional: true
+			tasks: [{ id: "625E94D3DFF433B2", type: "item", item: "create_connected:six_way_gearbox", count: 1L }]
+			rewards: [{ id: "451F802C30DB2EAB", type: "item", item: "create_connected:crank_wheel", count: 1 }]
+		}
+		{
+			id: "1C7A0B3197D1038B"
+			x: 4.0d
+			y: -5.0d
+			shape: "circle"
+			icon: "minecraft:lantern"
+			title: "{modpack.quest.act2_smeltery.warm_pit.title}"
+			description: ["{modpack.quest.act2_smeltery.warm_pit.desc0}", "{modpack.quest.act2_smeltery.warm_pit.desc1}"]
+			dependencies: ["438CF9AC0F22FB31"]
+			optional: true
+			tasks: [{ id: "63429D675558850A", type: "checkmark" }]
+			rewards: [{ id: "7F1C45340DE8A22B", type: "item", item: "minecraft:lantern", count: 4 }]
+		}
+		{
+			id: "0ED6DC5D6A55133D"
+			x: 6.0d
+			y: -5.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:firework_rocket"
+			title: "{modpack.quest.act2_smeltery.summer_rush.title}"
+			description: ["{modpack.quest.act2_smeltery.summer_rush.desc0}", "{modpack.quest.act2_smeltery.summer_rush.desc1}"]
+			dependencies: ["20014B327D12ADE3"]
+			optional: true
+			can_repeat: true
+			tasks: [{ id: "557BA1CA8DA49C1C", type: "gamestage", stage: "act2_summer_rush" }, { id: "43468C7C3AFA5EE6", type: "item", item: "minecraft:gold_ingot", count: 16L, consume_items: true }]
+			rewards: [{ id: "27EC81DD39285C3E", type: "xp_levels", xp_levels: 5 }, { id: "25093383BE7097B7", type: "item", item: "minecraft:firework_rocket", count: 8 }, { id: "2C5BF405AA371EB2", type: "item", item: "waystones:warp_scroll", count: 2 }, { id: "04CFDDD28E804BAB", type: "command", command: "/act2 rush_claim {p}", elevate_perms: true, team_reward: true, silent: true }]
+		}
+		{
+			id: "3462DCB4F079DA7E"
+			x: 8.0d
+			y: -5.0d
+			shape: "circle"
+			icon: "minecraft:wheat"
+			title: "{modpack.quest.act2_smeltery.before_frost.title}"
+			description: ["{modpack.quest.act2_smeltery.before_frost.desc0}", "{modpack.quest.act2_smeltery.before_frost.desc1}"]
+			dependencies: ["20014B327D12ADE3"]
+			optional: true
+			tasks: [{ id: "139DBE91BF1B8F26", type: "gamestage", stage: "act2_frost" }, { id: "57BDA8847B4CA5D0", type: "item", item: "minecraft:gold_ingot", count: 8L }, { id: "75DB4607DC84012D", type: "item", item: "minecraft:bread", count: 16L }]
+			rewards: [{ id: "737227C97385AF5B", type: "xp_levels", xp_levels: 3 }, { id: "701EE7956797EF35", type: "item", item: "minecraft:campfire", count: 2 }]
+		}
 	]
 	quest_links: [ ]
 }

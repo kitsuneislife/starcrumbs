@@ -1,0 +1,140 @@
+{
+	id: "277AF4495FD2456C"
+	filename: "coop"
+	group: ""
+	order_index: 23
+	icon: "waystones:warp_stone"
+	title: "{modpack.chapter.coop.title}"
+	subtitle: ["{modpack.chapter.coop.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "226CFD803F92ABAB"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecraft:cake"
+			title: "{modpack.quest.coop.together.title}"
+			description: ["{modpack.quest.coop.together.desc0}", "{modpack.quest.coop.together.desc1}"]
+			dependencies: ["5E0B73F71D6A01B1"]
+			tasks: [{ id: "5791DB7AF30BA77E", type: "checkmark" }]
+			rewards: [{ id: "7C049BEE030407E5", type: "xp", xp: 20 }]
+		}
+		{
+			id: "2C8C5CB589BE1855"
+			x: 2.0d
+			y: -2.0d
+			icon: "minecraft:oak_door"
+			title: "{modpack.quest.coop.open_house.title}"
+			description: ["{modpack.quest.coop.open_house.desc0}", "{modpack.quest.coop.open_house.desc1}"]
+			dependencies: ["226CFD803F92ABAB"]
+			tasks: [{ id: "20F590C93F643966", type: "checkmark" }]
+			rewards: [{ id: "3D4151A2C10C2AF7", type: "command", command: "/skyblock team allowVisit true", elevate_perms: false, team_reward: true }]
+		}
+		{
+			id: "1038AA303E3A3365"
+			x: 4.0d
+			y: -2.0d
+			icon: "minecraft:leather_boots"
+			title: "{modpack.quest.coop.guest.title}"
+			description: ["{modpack.quest.coop.guest.desc0}"]
+			dependencies: ["2C8C5CB589BE1855"]
+			tasks: [{ id: "1CD86480625D1DA2", type: "gamestage", stage: "coop_visitor" }]
+			rewards: [{ id: "7D77FCF672FD5DDF", type: "item", item: "waystones:warp_scroll", count: 2 }]
+		}
+		{
+			id: "51CA3DD87F9ABCA6"
+			x: 4.0d
+			y: 0.0d
+			icon: "minecraft:campfire"
+			title: "{modpack.quest.coop.host.title}"
+			description: ["{modpack.quest.coop.host.desc0}"]
+			dependencies: ["2C8C5CB589BE1855"]
+			tasks: [{ id: "28115757B6160EB2", type: "gamestage", stage: "coop_host" }]
+			rewards: [{ id: "5C98ACDCEBD8CDCF", type: "item", item: "minecraft:cake", count: 1 }]
+		}
+		{
+			id: "190A844292D6EC50"
+			x: 2.0d
+			y: 2.0d
+			icon: "waystones:warp_stone"
+			title: "{modpack.quest.coop.warp_stone.title}"
+			description: ["{modpack.quest.coop.warp_stone.desc0}", "{modpack.quest.coop.warp_stone.desc1}"]
+			dependencies: ["226CFD803F92ABAB"]
+			tasks: [{ id: "4CFC29223B2A9F68", type: "item", item: "waystones:warp_stone", count: 1L }]
+			rewards: [{ id: "5B2A07C32041AF89", type: "item", item: "minecraft:ender_pearl", count: 4 }]
+		}
+		{
+			id: "268F39A69A261360"
+			x: 4.0d
+			y: 2.0d
+			icon: "waystones:waystone"
+			title: "{modpack.quest.coop.waystone.title}"
+			description: ["{modpack.quest.coop.waystone.desc0}", "{modpack.quest.coop.waystone.desc1}"]
+			dependencies: ["190A844292D6EC50"]
+			tasks: [{ id: "667E4B4765E46C0E", type: "item", item: "waystones:waystone", count: 1L }]
+			rewards: [{ id: "587D879D6142AF10", type: "item", item: "waystones:warp_scroll", count: 3 }]
+		}
+		{
+			id: "4184BF7B1BA4ED5B"
+			x: 6.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "waystones:sharestone"
+			title: "{modpack.quest.coop.twin_stones.title}"
+			description: ["{modpack.quest.coop.twin_stones.desc0}", "{modpack.quest.coop.twin_stones.desc1}"]
+			dependencies: ["1038AA303E3A3365", "268F39A69A261360"]
+			tasks: [{ id: "27937FF1046010EB", type: "item", item: "waystones:sharestone", count: 2L }]
+			rewards: [{ id: "5A72EE306CD61C4E", type: "xp_levels", xp_levels: 5 }, { id: "467CE241764A7922", type: "item", item: "minecraft:emerald", count: 4 }]
+		}
+		{
+			id: "043272DF1C069AEB"
+			x: 2.0d
+			y: 4.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:lightning_rod"
+			title: "{modpack.quest.coop.storm_night.title}"
+			description: ["{modpack.quest.coop.storm_night.desc0}", "{modpack.quest.coop.storm_night.desc1}"]
+			dependencies: ["226CFD803F92ABAB", "2F10EA4024E5B184"]
+			tasks: [{ id: "3E9C89453EA3E78D", type: "gamestage", stage: "coop_storm_night" }]
+			rewards: [{ id: "4AA6BBDDEC20F2C0", type: "xp_levels", xp_levels: 5 }, { id: "7BE913B43C747F5E", type: "item", item: "minecraft:golden_carrot", count: 8 }]
+		}
+		{
+			id: "1D24DB22844691E4"
+			x: 8.0d
+			y: -2.0d
+			icon: "minecraft:netherrack"
+			title: "{modpack.quest.coop.nether_pair.title}"
+			description: ["{modpack.quest.coop.nether_pair.desc0}"]
+			dependencies: ["226CFD803F92ABAB", "05253650B4898A85"]
+			tasks: [{ id: "62CE3B18AD40D495", type: "gamestage", stage: "coop_together_nether" }]
+			rewards: [{ id: "79439B378D110164", type: "item", item: { Count: 1b, id: "minecraft:potion", tag: {Potion:"minecraft:long_fire_resistance"} }, count: 2 }]
+		}
+		{
+			id: "4C74C592507C3198"
+			x: 8.0d
+			y: 0.0d
+			icon: "dimdungeons:item_portal_key"
+			title: "{modpack.quest.coop.dungeon_pair.title}"
+			description: ["{modpack.quest.coop.dungeon_pair.desc0}"]
+			dependencies: ["226CFD803F92ABAB", "25FD4C3FB47BAFDB"]
+			tasks: [{ id: "24C6A9294FEE72C0", type: "gamestage", stage: "coop_together_dungeon" }]
+			rewards: [{ id: "4B4B67A8A72A81D9", type: "item", item: "dimdungeons:item_homeward_pearl", count: 2 }]
+		}
+		{
+			id: "60B24AB7B1A1FCBD"
+			x: 8.0d
+			y: 2.0d
+			icon: "minecraft:end_stone"
+			title: "{modpack.quest.coop.end_pair.title}"
+			description: ["{modpack.quest.coop.end_pair.desc0}"]
+			dependencies: ["226CFD803F92ABAB", "12BC5466D557ED70"]
+			tasks: [{ id: "506B64618DBAAF0D", type: "gamestage", stage: "coop_together_end" }]
+			rewards: [{ id: "0C9FE6C1F3D62371", type: "item", item: "minecraft:golden_apple", count: 2 }]
+		}
+	]
+	quest_links: [ ]
+}

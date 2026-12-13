@@ -1,0 +1,32 @@
+// P9 lote L6: Act 2 island life and the Co-op hub. Script text for
+// kubejs/server_scripts/act2_island_life.js and kubejs/startup_scripts/coop_events.js.
+{
+  "modpack.coop.visit.guest": {
+    "en": "You step onto %s's island as a guest. Wipe your boots.",
+    "pt": "Você pisa na ilha de %s como visita. Limpe as botas."
+  },
+  "modpack.coop.visit.host": {
+    "en": "%s is visiting your island. Put the kettle on.",
+    "pt": "%s está visitando a sua ilha. Põe a chaleira no fogo."
+  },
+  "modpack.coop.storm_night": {
+    "en": "Storm night! %s kept the pen while %s stoked the smeltery. Gold rains on a team that works together.",
+    "pt": "Noite de tempestade! %s cuidou do cercado enquanto %s atiçava a fundição. Chove ouro em quem trabalha junto."
+  },
+  "modpack.coop.together": {
+    "en": "Further together: a Co-op quest is done.",
+    "pt": "Mais longe juntos: uma missão Cooperativa foi concluída."
+  },
+  "modpack.act2.summer_rush.open": {
+    "en": "Summer is here: storms bring gold, and the Summer Rush is open in the Act II chapter.",
+    "pt": "Chegou o verão: as tempestades trazem ouro, e a Corrida de Verão está aberta no capítulo do Ato II."
+  },
+  "modpack.act2.frost_warning": {
+    "en": "Late autumn. Frost is coming: light the drowning pit and stock food before winter.",
+    "pt": "Fim do outono. A geada vem aí: ilumine o poço de afogamento e guarde comida antes do inverno."
+  },
+  "modpack.act2.winter": {
+    "en": "Winter. Open water freezes unless a light keeps it warm; storms wait for summer.",
+    "pt": "Inverno. A água a céu aberto congela se nenhuma luz a aquecer; as tempestades esperam o verão."
+  }
+}

@@ -20,6 +20,28 @@ summon minecraft:pig 20 200 20 {NoAI:1b}
 summon minecraft:lightning_bolt 20 200 20
 execute if entity @e[type=minecraft:zombified_piglin] run say TEST PASS lightning turns a pig into a zombified piglin
 execute unless entity @e[type=minecraft:zombified_piglin] run say TEST FAIL no zombified piglin after lightning
+# Storm night hook (kubejs/startup_scripts/coop_events.js): the conversion handler counts it.
+execute if score #storm_gold modpack_l6 matches 1.. run say TEST PASS storm night handler saw the conversion
+execute unless score #storm_gold modpack_l6 matches 1.. run say TEST FAIL storm night handler missed the conversion
 kill @e[type=minecraft:zombified_piglin]
 setblock 20 199 20 minecraft:air
 forceload remove 0 0 32 32
+
+# Season loop (kubejs/server_scripts/act2_island_life.js): it reads the
+# Serene Seasons sub-season every 100 ticks (EARLY_SUMMER = 3, LATE_AUTUMN = 8)
+# and counts summers for the repeatable Summer Rush.
+season set early_summer
+@wait 120
+execute if score #subseason modpack_l6 matches 3 run say TEST PASS season loop reads early summer
+execute unless score #subseason modpack_l6 matches 3 run say TEST FAIL season loop did not read early summer
+execute if score #summers modpack_l6 matches 1 run say TEST PASS first summer counted
+execute unless score #summers modpack_l6 matches 1 run say TEST FAIL first summer not counted
+season set late_autumn
+@wait 120
+execute if score #subseason modpack_l6 matches 8 run say TEST PASS season loop reads late autumn
+execute unless score #subseason modpack_l6 matches 8 run say TEST FAIL season loop did not read late autumn
+season set mid_summer
+@wait 120
+execute if score #summers modpack_l6 matches 2 run say TEST PASS a new summer opens a new rush
+execute unless score #summers modpack_l6 matches 2 run say TEST FAIL second summer not counted
+season set early_spring

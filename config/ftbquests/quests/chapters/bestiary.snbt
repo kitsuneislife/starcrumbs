@@ -274,6 +274,46 @@
 			rewards: [{ id: "6E0D9C2D0F951A9F", type: "xp", xp: 300 }]
 		}
 		{
+			id: "66F1D4758CC65B8C"
+			x: 2.0d
+			y: 8.0d
+			shape: "circle"
+			icon: "minecraft:skeleton_skull"
+			title: "{modpack.quest.bestiary.trophy_skeleton.title}"
+			description: ["{modpack.quest.bestiary.trophy_skeleton.desc0}", "{modpack.quest.bestiary.trophy_skeleton.desc1}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			optional: true
+			tasks: [{ id: "6DE6D44F57ED19A4", type: "item", item: "minecraft:skeleton_skull", count: 1L }]
+			rewards: [{ id: "54B87895B81EBE14", type: "item", item: "minecraft:arrow", count: 32 }]
+		}
+		{
+			id: "14C5B88A7E24B2B9"
+			x: 4.0d
+			y: 8.0d
+			shape: "circle"
+			icon: "minecraft:creeper_head"
+			title: "{modpack.quest.bestiary.trophy_creeper.title}"
+			description: ["{modpack.quest.bestiary.trophy_creeper.desc0}", "{modpack.quest.bestiary.trophy_creeper.desc1}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			optional: true
+			tasks: [{ id: "32A5D4B4DE058918", type: "item", item: "minecraft:creeper_head", count: 1L }]
+			rewards: [{ id: "0FA8DD7D339CF235", type: "item", item: "minecraft:gunpowder", count: 16 }]
+		}
+		{
+			id: "40243C755836C720"
+			x: 6.0d
+			y: 9.5d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "minecraft:zombie_head"
+			title: "{modpack.quest.bestiary.trophy_wall.title}"
+			description: ["{modpack.quest.bestiary.trophy_wall.desc0}", "{modpack.quest.bestiary.trophy_wall.desc1}"]
+			dependencies: ["66F1D4758CC65B8C", "14C5B88A7E24B2B9", "098DCF83357BA74D"]
+			optional: true
+			tasks: [{ id: "3F7251B025A34A65", type: "item", item: "minecraft:zombie_head", count: 1L }, { id: "0DBD9960724506AB", type: "item", item: "minecraft:skeleton_skull", count: 1L }, { id: "5BFC700336CA2C05", type: "item", item: "minecraft:creeper_head", count: 1L }]
+			rewards: [{ id: "5CAAB651FEBB07E6", type: "xp_levels", xp_levels: 5 }, { id: "08DEC235F212FC8C", type: "item", item: "minecraft:lightning_rod", count: 1 }]
+		}
+		{
 			id: "459F33CA251C7169"
 			x: 2.0d
 			y: 16.5d
