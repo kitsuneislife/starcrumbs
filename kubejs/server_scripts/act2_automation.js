@@ -5,6 +5,8 @@
 //      They are the armor-protection path of Tinkers growth (D-116).
 //   2. The Magnetic modifier is an electromagnet: a copper spool and an iron
 //      rod from the Crafts & Additions rolling mill replace the compass (D-117).
+//   3. Create's drill and saw bits are Tinkers parts: an iron pick head and an
+//      iron small blade cast in the smeltery (D-118).
 //   4. A spout pours 10 mb of molten iron onto andesite for andesite alloy,
 //      the same ratio as the casting basin and the mixer (D-119).
 
@@ -59,6 +61,21 @@ ServerEvents.recipes(event => {
     allow_crystal: true,
     result: 'tconstruct:magnetic'
   }).id('modpack:act2/magnetic_electromagnet_armor')
+
+  // 3. Drill and saw bits are cast in the smeltery.
+  let ironPart = part => Item.of(part, '{Material:"tconstruct:iron"}').weakNBT()
+  event.remove({ id: 'create:crafting/kinetics/mechanical_drill' })
+  event.shaped('create:mechanical_drill', [' A ', 'AIA', ' C '], {
+    A: 'create:andesite_alloy',
+    I: ironPart('tconstruct:pick_head'),
+    C: 'create:andesite_casing'
+  }).id('modpack:act2/mechanical_drill')
+  event.remove({ id: 'create:crafting/kinetics/mechanical_saw' })
+  event.shaped('create:mechanical_saw', [' A ', 'AIA', ' C '], {
+    A: '#forge:plates/iron',
+    I: ironPart('tconstruct:small_blade'),
+    C: 'create:andesite_casing'
+  }).id('modpack:act2/mechanical_saw')
 
   // 4. Andesite alloy on a belt: a spout over andesite, fed from the smeltery.
   event.custom({
