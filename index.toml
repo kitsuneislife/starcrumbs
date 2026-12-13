@@ -42,15 +42,19 @@ hash = "99328d45bd4ca12c91d3ec186925f08430ea759275ce80f24644e63c999669f0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
-hash = "5484de8d26457edd48270db5cf9a22a2e70dd774c220af6c6bd8aa435395ffdd"
+hash = "eb502f2222e5f18fe30e05796edcbec31cf0df244b2f93411e510a1604c17b46"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ascension.snbt"
+hash = "f55692894e9f8fdbc44010f2da29d7059d4ca2faa61790da99b6e159d2a1c834"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "4f51e84a0f6de98ad6e37b2a412e87d72e2a2a5916d048271eb34c7608a0b9d9"
+hash = "fb9f7a04f79cb76314e0d9946308952a119ad73081e095a59429ee55bc9b1700"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
-hash = "e009fce24839ba27e303fa9621cb9a640b340a360e0c2151bc23d0c714bbcb25"
+hash = "f8aebc0996555bd3511945a919030976bd10485eed50704464e194f5891f2ab9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
@@ -114,11 +118,11 @@ hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "de19946541c9ac1a7e56aedf09e940d31ca47d6a52ca6561214453a34e47b775"
+hash = "b1ffaa793e1c4c629b8ada3e8a1b9bec75f70ce9c482e2a7c01cba42fc7222e4"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "7ee761d7090b5d350d429ded768379d0464c46247b127c56f896375f9de211ff"
+hash = "3d7b5fdb416cb8b6f46bbf2355777523d6973b895114eba375ea482f8dc080e0"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -141,12 +145,24 @@ file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_lucky.json"
 hash = "6ba4d8a597022181e2007374a63724efb74c38a8695c6e77450d0c0669da8561"
 
 [[files]]
+file = "kubejs/data/expatternprovider/loot_tables/blocks/ex_emc_interface.json"
+hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
+
+[[files]]
+file = "kubejs/data/megacells/loot_tables/blocks/mega_emc_interface.json"
+hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
+
+[[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
 hash = "aa8d7eb1cd6e6c7c3e9729337c5aa3ec36d1af45a56b79a8990b491fa091e9b5"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/ascension.json"
+hash = "e4141165c10495dee6efdcf610e81dba6b8a753f0b8d9f8b4116ff6515309b1a"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
@@ -182,7 +198,11 @@ hash = "4937012e75dbf4a933e463abf72e8af6776e46af4e9d6f6582ba1743943f74d7"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
-hash = "348fa9024e80c4f48a76c9460717231c6d617a9df652f0d629e6e24de224d694"
+hash = "4914bf6c3d753f58fac381145aded4db0bb79663091a916a8d588919c27e4ee4"
+
+[[files]]
+file = "kubejs/server_scripts/act6_postgame.js"
+hash = "792b859299cd95208db0f9de30fd15a62a5123103ac098843aa6f03e7287e51f"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
