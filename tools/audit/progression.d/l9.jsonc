@@ -28,7 +28,7 @@
     "create_enchantment_industry:mechanical_grindstone": 2,
     "create_enchantment_industry:blaze_enchanter": 5, "create_enchantment_industry:blaze_forger": 5,
     "create_enchantment_industry:printer": 5,
-    // The spout takes leather (no kelp in the sky): Act III with copper casing.
-    "create:spout": 3
+    // The spout takes leather (no kelp in the sky): Act II, like its copper casing.
+    "create:spout": 2
   }
 }

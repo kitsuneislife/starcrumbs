@@ -1,5 +1,5 @@
 // Act V power and liquid experience (P9-L9). Design and reasons:
-// docs/knowledge/act5-blaze.md (Expansion, L9), decisions D-085, D-086, D-088, D-090.
+// docs/knowledge/act5-blaze.md (Expansion, L9), decisions D-085, D-086, D-088, D-090, D-094.
 //
 // Create Crafts & Additions turns rotation into Forge Energy (alternator) and
 // back (electric motor); it prints no metal. Its three machines enter at
