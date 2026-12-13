@@ -1,0 +1,13 @@
+name = "Friends&Foes (Forge/NeoForge)"
+filename = "friendsandfoes-forge-5.0.7+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOCJKD49/versions/FKYBJpCF/friendsandfoes-forge-5.0.7%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "81766106d67ac985330e8e3f90b2eca547fcdc13fd6c48e2a532723b20b75ac392e6d9cd2183ea0525d9e506ae445a9a03e21238fd43ce981f16212d8b8df188"
+
+[update]
+[update.modrinth]
+mod-id = "BOCJKD49"
+version = "FKYBJpCF"
