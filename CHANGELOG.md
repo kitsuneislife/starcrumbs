@@ -5,6 +5,11 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- The Archipelago (P13): an empty sky disc around the hub where every player gets an own island 256 blocks from the next, and beyond 1000 blocks the Wilds, floating islands of 60+ biomes (Regions Unexplored) with rivers and waterfalls into the void.
+- Wild structures: ten Integrated Villages, a curated set of 54 IDAS buildings, cozy villager trades that never pay emeralds, and Act 1 spawners only.
+- Wild loot that pays sideways, never ahead: tables keyed to the opener's act, five relics the Market buys, guides that lead to wild structures, an optional Wilds chapter and a Littlestar album page.
+- Neighbour care: Withers keep off a neighbour's island, Nether portals always lead home, waystones in the Wilds and villages.
+- Ambience without shaders: moving grass, falling leaves and fireflies, birds and bugs, rain particles, snow imprints, ambient sound and footsteps, Fresh Animations.
 - Littlestar (Estrelinha), base: her typed speech bubble with a synthesized chime voice, and a 36-sticker island album chapter of the pack's events and cozy deeds, with its count on the HUD. One source in `tools/album/album.jsonc`.
 - Littlestar as a companion: a first-day tour, lines at every act and hub milestone, "ask her" with a fallen star or `/littlestar ask`, gentle hints after a stall, comfort on the first deaths, a goodbye in the credits; album rewards (HUD pennant star, star lamp block, gold booster-pack cover, constellation of initials, sleepy face).
 - Littlestar speaks less: her bubble and voice only at key moments, one short line each (50 characters or fewer); every other line is a quiet chat line. The tour is two tips, the act beats are one line, and side chapters no longer speak.

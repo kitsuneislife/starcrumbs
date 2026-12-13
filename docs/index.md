@@ -35,6 +35,11 @@
 - [knowledge/little-star.md](knowledge/little-star.md): Littlestar (Estrelinha): her story, synthesized voice, sticker album, rewards and companion; commands and the in-game test checklist (D-241, built).
 - [knowledge/world-archipelago.md](knowledge/world-archipelago.md): the Archipelago design (D-242): close player islands around the hub, wild floating islands with Integrated structures, loot "sideways, never ahead".
 - [knowledge/expansion-p13.md](knowledge/expansion-p13.md): P13 charter: five lotes (terrain, Commons, structures, Wilds loot, ambience) and the L29 integration.
+- [knowledge/world-terrain.md](knowledge/world-terrain.md): how the archipelago overworld is generated (Commons disc, floating islands, rivers, Open Sky biome) and how to tune it; map previews in `knowledge/img/`.
+- [knowledge/world-commons.md](knowledge/world-commons.md): the Commons: islands 256 apart, own island on first join, plains at home, home radius, neighbour guards, waystones, co-op quests.
+- [knowledge/wilds-structures.md](knowledge/wilds-structures.md): Integrated Villages and the curated IDAS set in the Wilds, cozy villager trades, spawners, metal swap.
+- [knowledge/hub-wilds.md](knowledge/hub-wilds.md): Wilds loot (sideways, never ahead), the chest swap, relics at the Market, structure guides, the Wilds chapter and album page.
+- [knowledge/ambience.md](knowledge/ambience.md): client ambience without shaders: mods, resource packs, performance budget, low profile, screenshot checklist.
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge and the P11 review).
