@@ -98,12 +98,12 @@
         "en": [
           "Time matters here. Spring, summer, autumn and winter each last 24 days, and the HUD in the corner shows the day, time, weather and season.",
           "",
-          "Crops only grow in their seasons, and winter brings snow. Plan your farm, store food, or build a greenhouse later."
+          "Crops grow fast in their own seasons and crawl outside them, and winter brings snow. The &6Seasons & Kitchen&r chapter is your almanac: what to plant when, a festival every season, the kitchen and fishing."
         ],
         "pt": [
           "O tempo importa aqui. Primavera, verão, outono e inverno duram 24 dias cada, e o HUD no canto mostra o dia, a hora, o clima e a estação.",
           "",
-          "As plantações só crescem na estação delas, e o inverno traz neve. Planeje a fazenda, guarde comida ou construa uma estufa mais tarde."
+          "As plantações crescem rápido na estação delas e se arrastam fora dela, e o inverno traz neve. O capítulo &6Estações e Cozinha&r é o seu almanaque: o que plantar e quando, uma festa por estação, a cozinha e a pesca."
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
