@@ -14,6 +14,13 @@
 // #night is 1 while the sky can drop a star, #stars counts stars dropped.
 // Commands (permission 2): /act1 starfall <x> <y> <z> drops a star there;
 // /act1 selftest prints TEST PASS/FAIL lines for the L11 recipes.
+//
+// Star Shower (P11-L17, D-168): on the waning-gibbous moon (phase 1, day % 8
+// == 1; phase 0 is the Slime Moon, 2 the Iron Tide, 4 the Arcane
+// Convergence) a clear night drops three stars on every team instead of the
+// coin flip. Teams hear about it that morning and again at dusk. #shower in
+// modpack_l11 is 1 while a shower night is on; state.warned holds the last
+// warned day + 1.
 ;(function () {
   const SFTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
   const SFHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
@@ -22,6 +29,8 @@
   const NIGHT_FROM = 13000
   const NIGHT_TO = 22000
   const STAR_TAG = 'modpack_fallen_star'
+  const SHOWER_PHASE = 1
+  const SHOWER_STARS = 3
   let ticks = 0
 
   function data(server) {
@@ -38,6 +47,16 @@
   function isStarNight(level) {
     const time = level.getDayTime() % 24000
     return time >= NIGHT_FROM && time <= NIGHT_TO && !level.isRaining()
+  }
+
+  function isShowerNight(level) {
+    return isStarNight(level) && level.getMoonPhase() == SHOWER_PHASE
+  }
+
+  function overworldPlayers(server) {
+    const found = []
+    server.getPlayerList().getPlayers().forEach(p => { if (String(p.level.dimension) == 'minecraft:overworld') found.push(p) })
+    return found
   }
 
   function teamId(player) {
@@ -93,27 +112,39 @@
   function tick(server) {
     const level = server.overworld()
     const starNight = isStarNight(level)
-    score(server, '#night', starNight ? 1 : 0)
-    if (!starNight) return
-    const night = Math.floor(level.getDayTime() / 24000) + 1
+    const shower = isShowerNight(level)
     const state = data(server)
+    score(server, '#night', starNight ? 1 : 0)
+    score(server, '#shower', shower ? 1 : 0)
+    const day = Math.floor(level.getDayTime() / 24000)
+    // Morning warning on a shower day (P11-L17), once per day.
+    if (level.getMoonPhase() == SHOWER_PHASE && level.getDayTime() % 24000 < 12000 && state.getInt('warned') != day + 1) {
+      state.putInt('warned', day + 1)
+      overworldPlayers(server).forEach(p => p.tell(Text.translate('modpack.act1.shower.warn').aqua()))
+    }
+    if (!starNight) return
+    const night = day + 1
     if (state.getInt('night') == night) return
     state.putInt('night', night)
     const teams = {}
-    server.getPlayerList().getPlayers().forEach(player => {
-      if (String(player.level.dimension) != 'minecraft:overworld') return
+    overworldPlayers(server).forEach(player => {
       const team = teamId(player)
       if (!teams[team]) teams[team] = []
       teams[team].push(player.getUUID())
+      if (shower) player.tell(Text.translate('modpack.act1.shower.start').aqua())
     })
     Object.keys(teams).forEach(team => {
-      if (Math.random() >= CHANCE) return
+      if (!shower && Math.random() >= CHANCE) return
       const members = teams[team]
-      const uuid = members[Math.floor(Math.random() * members.length)]
-      const delay = 200 + Math.floor(Math.random() * 2400)
-      server.scheduleInTicks(delay, () => {
-        try { fallFor(server, uuid, team) } catch (err) { console.error(`act1_starfall: fall failed: ${err}`) }
-      })
+      const count = shower ? SHOWER_STARS : 1
+      for (let i = 0; i < count; i++) {
+        // A shower spreads its stars over the first half of the night.
+        const uuid = members[Math.floor(Math.random() * members.length)]
+        const delay = shower ? 200 + i * 1200 + Math.floor(Math.random() * 800) : 200 + Math.floor(Math.random() * 2400)
+        server.scheduleInTicks(delay, () => {
+          try { fallFor(server, uuid, team) } catch (err) { console.error(`act1_starfall: fall failed: ${err}`) }
+        })
+      }
     })
   }
 

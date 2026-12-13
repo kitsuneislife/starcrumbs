@@ -80,7 +80,7 @@
     "pt": "Vem como tralha na pesca. Use para abrir: sementes, mudas, farinha de osso, restos de monstros e frascos de experiência. A pesca nunca dá metal nem gemas aqui."
   },
   "modpack.jei.act1.fallen_star": {
-    "en": "Starfall: on a clear night a star may fall on your island, once per night per team. Watch for the trail and the chat message, then pick up the glowing star before it fades (about 15 minutes).",
-    "pt": "Chuva de estrelas: numa noite limpa uma estrela pode cair na sua ilha, uma vez por noite por time. Fique de olho no rastro e na mensagem do chat, e pegue a estrela brilhante antes que ela se apague (uns 15 minutos)."
+    "en": "Starfall: on a clear night a star may fall on your island, once per night per team. Watch for the trail and the chat message, then pick up the glowing star before it fades (about 15 minutes). Star Shower: every eighth night (the moon just past full) a clear sky drops three stars on every team; the morning tells you.",
+    "pt": "Chuva de estrelas: numa noite limpa uma estrela pode cair na sua ilha, uma vez por noite por time. Fique de olho no rastro e na mensagem do chat, e pegue a estrela brilhante antes que ela se apague (uns 15 minutos). Chuva de meteoros: a cada oito noites (a lua logo depois da cheia) um céu limpo derruba três estrelas em cada time; a manhã avisa."
   }
 }

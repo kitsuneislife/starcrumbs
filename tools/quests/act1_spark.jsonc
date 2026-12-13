@@ -484,15 +484,38 @@
       "description": {
         "en": [
           "On a clear night, keep an eye on the sky. Now and then a &6star falls&r on an island: the chat calls it, a trail of light comes down, and a glowing star lands near one of you.",
-          "Pick it up before it fades. Crafted with three glass bottles, a star gives three &ebottles o' enchanting&r."
+          "Pick it up before it fades. Crafted with three glass bottles, a star gives three &ebottles o' enchanting&r.",
+          "&7Every eighth night the moon brings a &bStar Shower&r&7: three stars for every team.&r"
         ],
         "pt": [
           "Numa noite limpa, fique de olho no céu. De vez em quando uma &6estrela cai&r numa ilha: o chat avisa, um rastro de luz desce e uma estrela brilhante pousa perto de um de vocês.",
-          "Pegue antes que ela se apague. Com três frascos de vidro, uma estrela vira três &efrascos de experiência&r."
+          "Pegue antes que ela se apague. Com três frascos de vidro, uma estrela vira três &efrascos de experiência&r.",
+          "&7A cada oito noites a lua traz uma &bChuva de Meteoros&r&7: três estrelas para cada time.&r"
         ]
       },
       "tasks": [ { "type": "item", "item": "modpack:fallen_star" } ],
       "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 3 } ]
+    },
+    // P11-L17 (D-168): the Star Shower, moon phase 1.
+    {
+      "key": "shower",
+      "x": 8, "y": -5, "shape": "circle", "optional": true,
+      "icon": "modpack:fallen_star",
+      "deps": ["starfall"],
+      "title": { "en": "Star Shower", "pt": "Chuva de Meteoros" },
+      "subtitle": { "en": "The moon just past full", "pt": "A lua logo depois da cheia" },
+      "description": {
+        "en": [
+          "One night in eight, when the moon has just begun to wane, a clear sky &bshowers&r three stars on every team. The morning tells you it is coming and the dusk tells you it has begun.",
+          "Stay awake and in the overworld, keep the sky in view, and gather three stars. Each star bottles into three bottles o' enchanting, the stuff of the Tinkers &eExperienced&r modifier."
+        ],
+        "pt": [
+          "Uma noite em oito, quando a lua começa a minguar, um céu limpo faz &bchover&r três estrelas em cada time. A manhã avisa que vem e o anoitecer avisa que começou.",
+          "Fique acordado e no mundo normal, de olho no céu, e junte três estrelas. Cada estrela vira três frascos de experiência, a matéria do modificador &eExperiente&r do Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:fallen_star", "count": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 6 }, { "type": "xp_levels", "value": 1 } ]
     },
     {
       "key": "experienced",

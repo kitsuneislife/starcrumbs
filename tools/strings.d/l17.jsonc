@@ -2,5 +2,13 @@
 // the review (kubejs/client_scripts/act1_purpose.js, act1_starfall.js).
 // Same shape as tools/strings.jsonc. Design: docs/knowledge/act1-spark.md#review-p11-l17.
 {
+  "modpack.act1.shower.warn": {
+    "en": "The moon is just past full: tonight, if the sky stays clear, stars will shower down on every island.",
+    "pt": "A lua acabou de passar da cheia: hoje à noite, se o céu ficar limpo, vai chover estrelas em todas as ilhas."
+  },
+  "modpack.act1.shower.start": {
+    "en": "Star Shower! Three stars will fall near your team tonight. Keep the sky in view.",
+    "pt": "Chuva de meteoros! Três estrelas vão cair perto do seu time esta noite. Fique de olho no céu."
+  },
   "modpack.purpose.act1.kama": { "en": "Used for: area harvest; on grass it gathers straw by the armful", "pt": "Serve para: colheita em área; na grama junta palha aos montes" }
 }
