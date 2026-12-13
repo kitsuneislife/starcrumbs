@@ -41,14 +41,14 @@
           "",
           "Every online member must be crowned and within 24 blocks of whoever opens it. Bring food, potions and your legendary gear.",
           "",
-          "Six waves will come, one for each act. The last one is the &5Harbinger of the End&r."
+          "Seven waves will come: one for each of the six acts, then the &5Harbinger of the End&r. The Nether and End waves leave golden apples behind."
         ],
         "pt": [
           "O Último Portal só abre em casa. Voltem para a ilha, para a pedra onde vocês acordaram, e abram um espaço grande em volta: o portal é grande, e o que sai dele é maior.",
           "",
           "Todas as pessoas online precisam estar coroadas e a até 24 blocos de quem abrir. Levem comida, poções e o equipamento lendário.",
           "",
-          "Seis ondas virão, uma para cada ato. A última é o &5Arauto do Fim&r."
+          "Sete ondas virão: uma para cada um dos seis atos, depois o &5Arauto do Fim&r. As ondas do Nether e do Fim deixam maçãs douradas."
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
@@ -66,7 +66,7 @@
       "subtitle": { "en": "Final boss", "pt": "Chefe final" },
       "description": {
         "en": [
-          "Use the pearl on the ground. The Spark, the Smeltery, the Slime, the Nether and the End send their monsters through, one wave each.",
+          "Use the pearl on the ground. The Spark, the Smeltery, the Slime, the Nether, the Blaze and the End send their monsters through, one wave each; the Forgemaster leads the Blaze wave.",
           "Then the &5Harbinger&r: a war machine of the End that no island has ever seen. It heals by hurting you, its missiles burn, and its laser cuts.",
           "",
           "Its explosions cannot break your island; only you can lose here. If the gate closes on you, rest, and open another.",
@@ -74,7 +74,7 @@
           "&7The Harbinger measures you: alone it comes with 60% of its strength, with two of you 80%, and every player past three makes it tougher.&r"
         ],
         "pt": [
-          "Usem a pérola no chão. A Faísca, a Fundição, o Slime, o Nether e o Fim mandam os seus monstros, uma onda cada.",
+          "Usem a pérola no chão. A Faísca, a Fundição, o Slime, o Nether, a Chama e o Fim mandam os seus monstros, uma onda cada; o Mestre da Forja lidera a onda da Chama.",
           "Depois o &5Arauto&r: uma máquina de guerra do Fim que nenhuma ilha jamais viu. Ele se cura ferindo vocês, os mísseis queimam e o laser corta.",
           "",
           "As explosões dele não quebram a ilha; só vocês podem perder aqui. Se o portal fechar, descansem e abram outro.",

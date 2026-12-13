@@ -4,144 +4,59 @@
   "waves": [
     {
       "entities": [
-        {
-          "entity": "minecraft:zombie",
-          "count": 4
-        },
-        {
-          "entity": "minecraft:skeleton",
-          "count": 3
-        },
-        {
-          "entity": "minecraft:spider",
-          "count": 3
-        }
+        { "entity": "minecraft:zombie", "count": 4 },
+        { "entity": "minecraft:skeleton", "count": 3 },
+        { "entity": "minecraft:spider", "count": 3 }
       ],
       "modifiers": [
-        {
-          "attribute": "generic.max_health",
-          "operation": "MULTIPLY_TOTAL",
-          "value": 1.0
-        }
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 1.0 }
       ],
       "rewards": [
-        {
-          "type": "gateways:stack",
-          "stack": {
-            "item": "minecraft:torch",
-            "count": 16
-          }
-        }
+        { "type": "gateways:stack", "stack": { "item": "minecraft:torch", "count": 16 } }
       ],
       "max_wave_time": 1200,
       "setup_time": 100
     },
     {
       "entities": [
-        {
-          "entity": "minecraft:drowned",
-          "count": 4
-        },
-        {
-          "entity": "minecraft:witch",
-          "count": 2
-        },
-        {
-          "entity": "minecraft:zombified_piglin",
-          "count": 3
-        }
+        { "entity": "minecraft:drowned", "count": 4 },
+        { "entity": "minecraft:witch", "count": 2 },
+        { "entity": "minecraft:zombified_piglin", "count": 3 }
       ],
       "modifiers": [
-        {
-          "attribute": "generic.max_health",
-          "operation": "MULTIPLY_TOTAL",
-          "value": 1.0
-        }
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 1.0 }
       ],
       "rewards": [
-        {
-          "type": "gateways:stack",
-          "stack": {
-            "item": "minecraft:gold_ingot",
-            "count": 4
-          }
-        }
+        { "type": "gateways:stack", "stack": { "item": "minecraft:gold_ingot", "count": 4 } }
       ],
       "max_wave_time": 1200,
       "setup_time": 200
     },
     {
       "entities": [
-        {
-          "entity": "minecraft:slime",
-          "count": 3,
-          "nbt": {
-            "Size": 3
-          },
-          "finalize_spawn": false
-        },
-        {
-          "entity": "tconstruct:sky_slime",
-          "count": 3,
-          "nbt": {
-            "Size": 2
-          },
-          "finalize_spawn": false
-        }
+        { "entity": "minecraft:slime", "count": 3, "nbt": { "Size": 3 }, "finalize_spawn": false },
+        { "entity": "tconstruct:sky_slime", "count": 3, "nbt": { "Size": 2 }, "finalize_spawn": false }
       ],
       "modifiers": [
-        {
-          "attribute": "generic.max_health",
-          "operation": "MULTIPLY_TOTAL",
-          "value": 1.0
-        }
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 1.0 }
       ],
       "rewards": [
-        {
-          "type": "gateways:stack",
-          "stack": {
-            "item": "minecraft:slime_ball",
-            "count": 8
-          }
-        }
+        { "type": "gateways:stack", "stack": { "item": "minecraft:slime_ball", "count": 8 } }
       ],
       "max_wave_time": 1200,
       "setup_time": 200
     },
     {
       "entities": [
-        {
-          "entity": "minecraft:blaze",
-          "count": 4
-        },
-        {
-          "entity": "minecraft:wither_skeleton",
-          "count": 3
-        },
-        {
-          "entity": "minecraft:magma_cube",
-          "count": 2,
-          "nbt": {
-            "Size": 3
-          },
-          "finalize_spawn": false
-        }
+        { "entity": "minecraft:wither_skeleton", "count": 3 },
+        { "entity": "minecraft:piglin_brute", "count": 2, "nbt": { "IsImmuneToZombification": true } },
+        { "entity": "minecraft:hoglin", "count": 2, "nbt": { "IsImmuneToZombification": true } }
       ],
       "modifiers": [
-        {
-          "attribute": "generic.max_health",
-          "operation": "MULTIPLY_TOTAL",
-          "value": 1.0
-        }
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.5 }
       ],
       "rewards": [
-        {
-          "type": "gateways:stack",
-          "stack": {
-            "item": "minecraft:blaze_rod",
-            "count": 4
-          }
-        }
+        { "type": "gateways:stack", "stack": { "item": "minecraft:golden_apple", "count": 2 } }
       ],
       "max_wave_time": 1600,
       "setup_time": 200
@@ -149,29 +64,46 @@
     {
       "entities": [
         {
-          "entity": "cataclysm:endermaptera",
-          "count": 4
+          "entity": "minecraft:piglin_brute",
+          "desc": "modpack.gateway.forgemaster",
+          "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"modpack.gateway.forgemaster\",\"color\":\"gold\"}",
+            "IsImmuneToZombification": true
+          },
+          "modifiers": [
+            { "type": "gateways:gear_set", "gear_set": "gateways:gold_with_axe" },
+            { "attribute": "generic.max_health", "operation": "ADDITION", "value": 80 },
+            { "attribute": "generic.armor", "operation": "ADDITION", "value": 8 },
+            { "attribute": "generic.knockback_resistance", "operation": "ADDITION", "value": 0.5 }
+          ],
+          "count": 1,
+          "finalize_spawn": false
         },
-        {
-          "entity": "cataclysm:ender_golem",
-          "count": 2
-        }
+        { "entity": "minecraft:blaze", "count": 4 },
+        { "entity": "minecraft:magma_cube", "count": 2, "nbt": { "Size": 3 }, "finalize_spawn": false }
       ],
       "modifiers": [
-        {
-          "attribute": "generic.max_health",
-          "operation": "MULTIPLY_TOTAL",
-          "value": 0.5
-        }
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.5 }
       ],
       "rewards": [
-        {
-          "type": "gateways:stack",
-          "stack": {
-            "item": "minecraft:ender_pearl",
-            "count": 8
-          }
-        }
+        { "type": "gateways:stack", "stack": { "item": "minecraft:blaze_rod", "count": 4 } },
+        { "type": "gateways:experience", "experience": 300, "orb_size": 20 }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        { "entity": "cataclysm:endermaptera", "count": 4 },
+        { "entity": "cataclysm:ender_golem", "count": 2 }
+      ],
+      "modifiers": [
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.5 }
+      ],
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "item": "minecraft:ender_pearl", "count": 8 } },
+        { "type": "gateways:stack", "stack": { "item": "minecraft:golden_apple", "count": 2 } }
       ],
       "max_wave_time": 2400,
       "setup_time": 300
@@ -185,9 +117,7 @@
           "finalize_spawn": false,
           "nbt": {
             "Is_Act": 1,
-            "Tags": [
-              "modpack_last_gate"
-            ],
+            "Tags": ["modpack_last_gate"],
             "PersistenceRequired": 1,
             "CustomName": "{\"translate\":\"modpack.last_gate.harbinger\",\"color\":\"dark_purple\"}"
           }
@@ -200,19 +130,10 @@
     }
   ],
   "rewards": [
-    {
-      "type": "gateways:command",
-      "command": "act6 victory <summoner>",
-      "desc": "modpack.last_gate.reward"
-    }
+    { "type": "gateways:command", "command": "act6 victory <summoner>", "desc": "modpack.last_gate.reward" }
   ],
   "failures": [
-    {
-      "type": "gateways:mob_effect",
-      "effect": "minecraft:weakness",
-      "duration": 2400,
-      "amplifier": 0
-    }
+    { "type": "gateways:mob_effect", "effect": "minecraft:weakness", "duration": 2400, "amplifier": 0 }
   ],
   "rules": {
     "spawn_range": 10,
