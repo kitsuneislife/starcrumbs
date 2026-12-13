@@ -9,21 +9,12 @@
       "dimdungeons:item_homeward_pearl", "dimdungeons:item_secret_bell", "dimdungeons:item_trophy_1",
       "entity:artifacts:mimic",
       // Ignis drops burning knowledge fragments (Cataclysm: Spellbooks loot modifier).
-      "cataclysm_spellbooks:burning_knowledge_fragment",
-      // Create: Wizardry assembles the blaze spell book from an enchanted book,
-      // netherite scrap, blaze powder and lava (all act 4); its recipe is in
-      // ignore_recipes because the audit cannot read sequence steps.
-      "irons_spellbooks:blaze_spell_book"
+      "cataclysm_spellbooks:burning_knowledge_fragment"
     ]
   },
-  "ignore_recipes": {
-    // Create: Wizardry sequenced assembly: the audit reads only the base
-    // ingredient, not the deploying and filling steps. Failure outputs return
-    // inputs the steps consume, so they are not sources.
-    "irons_spellbooks:sequenced_assembly/alchemist_cauldron": "Create: Wizardry; its steps deploy cinder essence and fill 250 mB mana (arcane essence), both act 4",
-    "irons_spellbooks:sequenced_assembly/hither_thither_wand": "Create: Wizardry; the amethyst shard and ender pearl outputs are failure returns of what its steps deploy",
-    "irons_spellbooks:sequenced_assembly/blaze_spell_book": "Create: Wizardry; the netherite scrap output is a failure return of the scrap its first step deploys"
-  },
+  // P11 L20: the audit now reads every step of a Create sequenced assembly,
+  // so the three Create: Wizardry recipes P9 L8 ignored (alchemist cauldron,
+  // hither thither wand, blaze spell book) are checked like any other.
   "expect": {
     // The Ignis spell path (kubejs/server_scripts/act4_magic.js, D-078); the
     // monstrous hat needs a netherite mage helmet, so the act 5 template.

@@ -177,9 +177,22 @@ foreach ($id in $recipes.Keys) {
     $m = [regex]::Match(($r.conditions | ConvertTo-Json -Depth 6 -Compress), '"tag":"([^"]+)"')
     if ($m.Success) { $t = $m.Groups[1].Value; $script:cropMaterial = if ($tags.Contains($t) -and $tags[$t].Count) { $tags[$t] } else { "tag:$t" } }
   }
+  $stepReq = @()
   foreach ($k in $r.Keys) {
     if ($k -in $noSlot) { continue }
     $v = $r[$k]
+    # P11 L20: Create sequenced assembly. Each step's first ingredient is the
+    # transitional item; every other ingredient (item or fluid) is a slot of
+    # its own, and each step needs its machine. Before, the whole sequence was
+    # one slot that any of its items (even the base) satisfied.
+    if ($k -eq 'sequence' -and $type -eq 'create:sequenced_assembly') {
+      foreach ($step in @($v)) {
+        $ings = @($step.ingredients)
+        for ($i = 1; $i -lt $ings.Count; $i++) { $n = @(Get-Nodes $ings[$i] $false $false); if ($n.Count) { $slots.Add($n) } }
+        if ($stations.Contains([string]$step.type)) { $stepReq += $stations[[string]$step.type] }
+      }
+      continue
+    }
     if ($k -in 'ingredients', 'inputs', 'essences' -and $v -is [System.Collections.IList]) { foreach ($e in $v) { $slots.Add(@(Get-Nodes $e ($k -eq 'inputs' -and $type -eq 'tconstruct:alloy') $false)) } }
     # Named slots (AE2 inscriber top / middle / bottom).
     elseif ($k -eq 'ingredients' -and $v -is [System.Collections.IDictionary] -and -not ($v.Contains('item') -or $v.Contains('tag') -or $v.Contains('type'))) {
@@ -202,7 +215,7 @@ foreach ($id in $recipes.Keys) {
   }
   $outs = @($outs | Where-Object { $_ } | Select-Object -Unique)
   if (-not $outs.Count) { continue }
-  $req = @()
+  $req = @($stepReq)
   if ($stations.Contains($type)) { $req += $stations[$type] }
   elseif ($type -match 'modifier') { $req += 'tconstruct:tinker_station' }
   elseif ($type -notin $craftingTypes) { $unknownTypes[$type] = 1 + [int]$unknownTypes[$type] }
