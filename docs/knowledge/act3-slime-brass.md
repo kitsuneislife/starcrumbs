@@ -54,3 +54,15 @@ P4 Act 3 gate: the island opens the Nether with the sigil and every member gets 
 - Not run from the console: the sigil on a real frame (it needs a player), Lootr per-player chests.
 
 Only a playtest can confirm: slime spawns on slimy grass on a sky island, snowfall filling cauldrons with powder snow in a plains winter, the stray conversion inside a real farm, the sigil on a real frame (portal, particles, messages, the offline member at login), the quest book's look, and the dungeon rooms in play.
+
+## Expansion (P9, L7)
+New creatures, two boss gateways and brass-era logistics (2026-12-12). Decisions D-065 to D-072 in [decisions.md](decisions.md); every creature in [hub-bestiary.md](hub-bestiary.md); research in [the L7 notes](research/notes/2026-12-12-p9-l7-act3-creatures.md).
+
+- **Winter iceologers.** Friends & Foes iceologers come to plains islands at night in winter only (`kubejs/server_scripts/creatures_spawns.js`). They melt into powder snow, a second winter source for the Freezing Pit, and drop a totem of freezing.
+- **The Wrought Chamber** (optional, after slimesteel). A gate pearl (iron blocks, brass, slimesteel) summons Mowzie's Ferrous Wroughtnaut, which takes damage only from behind after its axe slam. It drops the wrought helm (breakable, a trophy) and iron blocks; the gate adds 16 brass. Gate: `kubejs/data/modpack/gateways/wrought_chamber.json`.
+- **The Frozen Throne** (optional, after the Freezing Pit). A gate pearl (blue ice, snow, totem of freezing) sends six strays, then the Frostmaw. It drops blue ice; the gate adds two powder snow buckets. Gate: `frozen_throne.json`. Both pearls are ignored by the audit with their reasons (`tools/audit/progression.d/l7.jsonc`).
+- **Package logistics.** Five quests on the y 12.5 row teach Create 6's packages: packager (after the brass casing), frogport (needs a slime ball), stock link, stock ticker, and an optional factory gauge after the deployer.
+- **Fine mesh.** *The Slime Meadow* now says where slimes spawn (open slimy grass with two blocks of air) and how to stop them. *The Freezing Pit* names iceologers as a winter powder snow source.
+- **Tests.** `tools/tests/act3.txt` runs `/creatures selftest` and checks the iceologer across seasons, the endersoul hand turning into pearls, the bosses keeping their gateway NBT, and both boss loot tables.
+
+Act 3 now has 46 quests (8 optional) [counted from the JSONC]. Still open from the original act: slimes on slimy grass, cauldrons filling with powder snow in a plains winter, and the sigil on a real frame need a playtest; so do both gateway fights and an iceologer night in winter.
