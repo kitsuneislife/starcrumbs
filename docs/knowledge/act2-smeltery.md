@@ -93,7 +93,7 @@ Playthrough review, 2026-12-13: Tinkers, Create and the mob farm close three mor
 - Mob farm rotten flesh, four in a press over a basin → leather for belts, spouts and backpacks (D-176).
 - Crafts & Additions copper spool → Sophisticated Backpacks magnet upgrades, in place of lapis (D-177).
 
-**Iron Tide** (D-178). Packs rise, and melts count, only for a player within 512 blocks of their own island centre (Skyblock Builder `IslandPos.getCenter()`), never at the spawn hub or on a visited island.
+**Iron Tide** (D-178). Packs rise, and melts count, only for a player within the home radius of their own island centre (512 blocks until P13; half the island distance, 128, since L25, D-256) (Skyblock Builder `IslandPos.getCenter()`), never at the spawn hub or on a visited island.
 
 **Quests.** Text fixes on *Black Glass* (obsidian reinforcements are blast protection), *Witch Hunt* (what emeralds buy), *Heads Will Roll* (the creeper head is for Channeling), *Under Pressure* (hammer head, rotten flesh to leather; now also needs *Sand Casts*) and *Leather Belts*. New optional quests (D-181): *Bronze Age* (0, -5; 4 bronze ingots from the copper and obsidian alloy; a pick head gold cast), *Call the Lightning* (8, -2.5; Channeling on a fishing rod or javelin hooks storm gold without a rod), *Engineer's Eye* (10, 0; Create goggles on a Tinkers helmet). Co-op gains *Copy That* (D-179); the Workshop rows moved (D-180, [hub-workshop.md](hub-workshop.md)).
 

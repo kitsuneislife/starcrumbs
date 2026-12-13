@@ -222,3 +222,10 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Season-tinted islands.** Serene Seasons already tints foliage; autumn on the maple and magnolia islands could be the screenshot moment of the pack [inferred].
 - **Underside gardens.** Glow lichen, hanging roots and spore blossoms on island undersides, as a feature on `#modpack:wilds`, so looking up from a bridge is pretty too [inferred].
 - **Wind lanes.** Elytra or glider boosts along steady winds between big islands, marked by drifting particles [unverified: needs a mod or KubeJS physics].
+## P13 L25 (the Commons, see [world-commons.md](world-commons.md))
+- **Commons lighthouse.** A beacon-like lamp on each island's highest block that neighbours see at night as a coloured dot, coloured by the island's banner [inferred].
+- **Housewarming basket.** The first visit to a new neighbour's island drops a small basket (bread, seeds, a flower) for the host, once per pair of islands [inferred].
+- **Commons mailbox.** A shared Create postbox at the hub that routes parcels to every island's station by name, the town post office of the ring [inferred; needs the train network of D-260].
+- **Bridge festival.** One day a season the Almanac calls "Bridge Day": islands linked by a lit bridge get lanterns hung on it and fireworks at its middle [inferred].
+- **Tide totem far from the centre.** With a 128-block home radius, an Iron Tide farm must sit near the island; a totem item that moves the tide's centre to where it stands, inside the home cell, would let players lay out bigger farms [inferred].
+- **Wilds waystone hunt.** The first wild waystone found by each island names itself after that island ("Oakhaven's Lookout"), so the Wilds map fills with island names [inferred].

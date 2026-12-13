@@ -1,0 +1,12 @@
+{
+  "type": "forge:remove_features",
+  "biomes": { "type": "forge:not", "value": "#modpack:wilds" },
+  "features": [
+    "waystones:waystone",
+    "waystones:mossy_waystone",
+    "waystones:sandy_waystone",
+    "waystones:blackstone_waystone",
+    "waystones:deepslate_waystone",
+    "waystones:end_stone_waystone"
+  ]
+}

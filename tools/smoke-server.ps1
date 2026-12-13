@@ -162,7 +162,12 @@ try {
     # Known benign: IronsLib calls its patreon service over the internet and logs
     # an ERROR when that fails; it has no config switch and does not touch the pack.
     $benign = 'iron431-patreon-service/ERROR'
-    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue | Where-Object { $_.Line -notmatch [regex]::Escape($benign) })
+    # P13 L25: the Nether portal tests generate Nether chunks, and on some seeds
+    # Tinkers' ichor geode (a vanilla geode feature) reaches one block past its
+    # 3x3 chunk window; vanilla logs that as an ERROR and still places the rest.
+    # Only that exact line from that feature is ignored.
+    $benignFarChunk = 'Detected setBlock in a far chunk .*placed_feature / tconstruct:ichor_geode\]'
+    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue | Where-Object { $_.Line -notmatch [regex]::Escape($benign) -and $_.Line -notmatch $benignFarChunk })
     $kjsErrors = @(Select-String -Path logs\kubejs\server.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
     foreach ($e in $errors + $kjsErrors) { Write-Host "  $($e.Line.Trim())" }
     Write-Host "Minecraft $mc / Forge $forge"
