@@ -142,6 +142,15 @@ function Get-Nodes($v, [bool]$fluid, [bool]$entity) {
     if ($v.tag) { if ($entityTags.Contains($v.tag)) { $entityTags[$v.tag] | ForEach-Object { "entity:$_" } } else { "entitytag:$($v.tag)" } }
     return
   }
+  # P11 L23: a Tinkers material ingredient (a part or a fake storage block of
+  # a given material) counts as that material, not as the bare item; the
+  # fake storage block is castable from any metal, so the Tinkers anvil
+  # looked like an act 1 craft. A material tag stays unresolved.
+  if ($v.type -eq 'tconstruct:material') {
+    if ($v.material -is [string]) { "material:$(($v.material -split '#')[0])" }
+    elseif ($v.material.tag) { "materialtag:$($v.material.tag)" }
+    return
+  }
   if ($v.type -eq 'mysticalagriculture:crop_component') {
     switch ($v.component) {
       'essence' { $maEssences }
@@ -200,6 +209,9 @@ foreach ($id in $recipes.Keys) {
     }
     elseif ($k -eq 'key') { foreach ($e in $v.Values) { $slots.Add(@(Get-Nodes $e $false $false)) } }
     elseif ($k -eq 'pattern' -and ($v -is [string] -or $v[0] -is [string])) { continue }
+    # P11 L23: a composite material (slimeskin, blazewood) names its base
+    # material in "input", not an item; before, the slot never matched.
+    elseif ($k -eq 'input' -and $type -eq 'tconstruct:material_fluid') { $slots.Add(@("material:$(($v -split '#')[0])")) }
     elseif ($v -is [string]) { if ($k -in 'input', 'container', 'cast', 'base', 'template', 'addition') { $slots.Add(@($v)) } }
     elseif ($v -is [bool] -or $v -is [ValueType]) { continue }
     else { $n = @(Get-Nodes $v ($k -match 'fluid') ($k -eq 'entity')); if ($n.Count) { $slots.Add($n) } }

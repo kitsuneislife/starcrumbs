@@ -1,0 +1,18 @@
+// Lote L23 (P11, integration review): docs/knowledge/integration-review.md.
+{
+  "sources": {
+    "4": [
+      // The Wither is a vanilla summon: three wither skeleton skulls (wither
+      // skeletons, Tinkers severing) on soul sand, both act 4 (D-227). The map
+      // had no Wither, so the beacon, the Gaia ritual and every nether star
+      // recipe looked unreachable.
+      "entity:minecraft:wither", "minecraft:nether_star"
+    ],
+    "6": [
+      // Iron's Spells drops dragonskin from the Ender Dragon (a loot modifier,
+      // no recipe); it opens the dragonskin spell book and the Tinkers dragon
+      // scale material of Construct's Casting.
+      "irons_spellbooks:dragonskin"
+    ]
+  }
+}
