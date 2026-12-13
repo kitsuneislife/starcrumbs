@@ -234,11 +234,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "7570ea17ccdc224d3272eff9abc08e0cb020acca724040c00693d0432cf1876d"
+hash = "10f5e8e5f91d12d2cce50f95141ad0d1266a0696d71f9c36d4a0c78b5d48ddaf"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "2e6d23da8181c72e4765b06ef20e625ab53ac83b85ef4a7e926886ce11d00e6a"
+hash = "a68a09444123dc044e8337829b234aee5ee7869b96078545ff836b2f803a237f"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -446,7 +446,7 @@ hash = "71e6cad5936f38b6efd06a310aa1c1e7fa0c994065abd15c0caf5d905a1d6625"
 
 [[files]]
 file = "kubejs/client_scripts/little_star.js"
-hash = "b77f0dabe547ad50824dc5e564fca7bb08d9f91c4a08c0914c41fd5f84522aeb"
+hash = "c82845202f7f4981219eefd5acda845928f19908f372fd0959b6bc2116aa5d10"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -734,19 +734,19 @@ hash = "efaa1a574a543a2b7c51b34501e38dd741c7ac3b397bbeb9d720bdb7f1df78a8"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
-hash = "bdbd93abc1e79509095235863926db4868c54654276f386db17f789008179e55"
+hash = "892429b0430274bfa226a659cc86e3da869d011b4f8218aa490150246b13cf0f"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
-hash = "a98bc86617fc23fe8b932278cec4db6ce369170b24b2106dc34a4e857b440133"
+hash = "e2b126b76327daaa0d008a5606fd9a077288a79e53b20a1df1f0da5c46dfdace"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"
-hash = "83bacbcdc081b0fc99fcc7b5594171d9cf4caf075fb744ac626f31bea1d95c11"
+hash = "9bd4845069321b5903f9f910790570a868ee7b0fffed8ad6f52a43662822a9fd"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/guide.js"
-hash = "b6b105f2558cedb0119ad6b535e81a44e7f9be8c8fd3e9388aacce58426cefa2"
+hash = "933d50a41863a3841bb9a7ee9b90a28389678c7a9b1b25df57748a2ad9417dba"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/journey.js"
@@ -754,7 +754,7 @@ hash = "499129d834db1a3e2937b39f2b37701dedeb102a93c5491b2c493b5417d616df"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/onboarding.js"
-hash = "6bdb7353f6c671b3f1c19875ecbe2db227403be57993868d022be1a52e586b0c"
+hash = "3bc06838c68ea301fd3cc4539ba074213d49da46ff1d727c9331c45f6da2bb1f"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
@@ -762,7 +762,7 @@ hash = "07053e5803c224af02704829b459aa9ff64b2dcb5e7b8e95e2d5f36abd7b0625"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
-hash = "397b12ff0e62e067e47d9e90f07b947cdb58cb7aede11b17b0217044e5ef70d0"
+hash = "0e124aa10adc07e342bb6e973febdc2c400ad5c6eb8fd4e08ed8af43a307b39f"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/triggers.js"
