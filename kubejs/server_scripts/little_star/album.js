@@ -90,7 +90,7 @@
       const n = b.size()
       membersOnline(server, island).forEach(p => {
         giveStage(p, key)
-        global.littleStar.say(p, `modpack.album.${key}.line`, [], { jingle: true })
+        global.littleStar.say(p, `modpack.album.${key}.line`, [], { jingle: true, sticker: key })
         if (n == TOTAL) global.littleStar.say(p, 'modpack.album.line.complete', [], { hold: 100 })
         else if (DATA.milestones.indexOf(n) >= 0) global.littleStar.say(p, 'modpack.album.line.milestone', [String(n)])
       })

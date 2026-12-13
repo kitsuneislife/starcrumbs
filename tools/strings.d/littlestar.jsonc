@@ -1,7 +1,16 @@
-// Littlestar (docs/knowledge/little-star.md): her name and sound subtitles.
+// Littlestar (docs/knowledge/little-star.md): her name, sound subtitles, the
+// voice setting (/littlestar voice full|simple|off) and the sticker toast.
 // Her album lines and sticker text live in tools/album/album.jsonc.
 {
   "modpack.littlestar.name": { "en": "Littlestar", "pt": "Estrelinha" },
   "modpack.subtitle.littlestar": { "en": "Littlestar hums", "pt": "Estrelinha cantarola" },
-  "modpack.subtitle.littlestar_sticker": { "en": "A gold star sticks", "pt": "Uma estrela dourada cola" }
+  "modpack.subtitle.littlestar_sticker": { "en": "A gold star sticks", "pt": "Uma estrela dourada cola" },
+  "modpack.littlestar.voice.tip": {
+    "en": "Too much humming? Type /littlestar voice simple or off.",
+    "pt": "Cantarolo demais? Use /littlestar voice simple ou off."
+  },
+  "modpack.littlestar.voice.full": { "en": "Humming every word, then!", "pt": "Cantarolando cada palavra!" },
+  "modpack.littlestar.voice.simple": { "en": "One little note per word.", "pt": "Uma notinha por palavra." },
+  "modpack.littlestar.voice.off": { "en": "I'll be quiet. I'll still write.", "pt": "Fico quietinha. Mas escrevo." },
+  "modpack.littlestar.toast": { "en": "New sticker!", "pt": "Figurinha nova!" }
 }
