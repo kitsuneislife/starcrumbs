@@ -40,6 +40,12 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Debris leaderboard.** The Ancient Forge could count wins per island on a scoreboard shown at the spawn hub, a friendly race between teams.
 - **Blood-fed blaze burners.** A Create filling recipe that superheats a burner with blazing blood instead of blaze cakes, to make the loop fully hands-off.
 
+## Seasons & Kitchen (built in P9 L5, see [hub-seasons-kitchen.md](hub-seasons-kitchen.md))
+- **Built: the Island Almanac.** A KubeJS poll of Serene Seasons turns each season into a title, a stage and a festival; the late-autumn warning is the "Before the frost" idea, made a real quest with crates. [console-tested] D-047
+- **Built: festivals once per season.** Four repeatable quests (picnic, barbecue, harvest supper, winter feast) consume seasonal dishes; a wandering trader comes as the guest. [festival flow needs a playtest]
+- **Proposed: festival leaderboard.** Count festivals held per island on a scoreboard at the spawn hub, a friendly race like the debris leaderboard. Risk: none known [inferred].
+- **Proposed: greenhouse showcase.** A quest that checks a crop growing in winter under glass, through a KubeJS block check near the player. Risk: needs a reliable "crop is fertile" read from Serene Seasons [unverified].
+- **Proposed: the fishing derby.** Aquaculture fish weights (off by default) could drive a summer contest between teams. Risk: weights change food values and fish mounts [unverified].
 ## Hubs (proposed)
 - **Emeralds as the Market.** Witch emeralds pay for a quest-book shop (item tasks that take emeralds, give rare items or dungeon keys). It needs no coin mod and gives the witch farm a purpose. A candidate answer for P3-T6.
 - **Bestiary tiers.** 10, 50 and 250 kills per mob, each tier with a better reward, so long-running farms keep paying off.
