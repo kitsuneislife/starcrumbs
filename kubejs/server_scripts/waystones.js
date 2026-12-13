@@ -2,7 +2,7 @@
 // Waystones in the Archipelago (P13-L29-T4, D-296; L25's travel rules are in
 // docs/knowledge/world-commons.md).
 // - The hub waystone: the hub template (tools/islands/hub.txt) holds one
-//   waystone two blocks east of the spawn point. On the first start this
+//   waystone at the centre of its plaza (D-320). On the first start this
 //   script names it "The Commons" and makes it Global, so every player can
 //   warp home to the hub from any waystone, warp stone or scroll. No operator
 //   has to set it up in creative. Its origin is "village", so it cannot be
@@ -19,9 +19,9 @@
 
   let NAME = 'The Commons'
   let DONE_KEY = 'hubWaystone'     // server data: the hub waystone was set up
-  // Skyblock Builder places the hub template at 0,64,0 (spawn.json5 Height);
+  // The hub template origin (hub.js): Skyblock Builder places it at 0,64,0;
   // the world spawn point itself may sit a few blocks off (-8 64 24 measured).
-  let HUB = { x: 0, y: 64, z: 0 }
+  let HUB = global.commonsHub.origin
   let SEARCH = 12                  // blocks around the hub origin to look for it
   let EVERY = 40                   // ticks between tries until the hub exists
   let TRIES = 60

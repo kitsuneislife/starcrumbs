@@ -1,11 +1,11 @@
 # P13 L29, the Archipelago integration (docs/knowledge/integration-review.md,
 # "P13 integration (L29)"). Run by pwsh tools/smoke-server.ps1 -Tests.
 
-# The hub waystone (D-296): the hub template stands a waystone two blocks east
-# of the spawn; kubejs/server_scripts/waystones.js registers it as the Global
+# The hub waystone (D-296, D-320): the hub template stands a waystone at the
+# centre of its plaza; kubejs/server_scripts/waystones.js registers it as the Global
 # "The Commons" on the first ticks, with no operator.
-execute if block 6 67 5 waystones:waystone[half=lower] run say TEST PASS the hub waystone stands beside the spawn
-execute unless block 6 67 5 waystones:waystone[half=lower] run say TEST FAIL the hub waystone is missing beside the spawn
+execute if block 5 68 5 waystones:waystone[half=lower] run say TEST PASS the hub waystone stands at the hub centre
+execute unless block 5 68 5 waystones:waystone[half=lower] run say TEST FAIL the hub waystone is missing from the hub centre
 
 # The merged world (D-293 to D-295): no structure may start in the open sky,
 # every overworld structure belongs to the Wilds and has a Wilds biome, the

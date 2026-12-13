@@ -1,5 +1,10 @@
-# The spawn hub template (config/skyblockbuilder/templates/hub.snbt) is placed at
-# 0 64 0; the spawn point stands on its polished andesite at 4 66 5.
-forceload add 0 0 8 8
-execute if block 4 66 5 minecraft:polished_andesite run say TEST PASS hub floor is under the spawn
-execute unless block 4 66 5 minecraft:polished_andesite run say TEST FAIL hub floor is missing under the spawn
+# The spawn hub template (config/skyblockbuilder/templates/hub.snbt, D-320) is
+# placed at 0 64 0; the spawn point stands on its south path at 5 67 9, and the
+# waystone "The Commons" on the chiseled stone brick at the plaza centre.
+forceload add 0 0 10 10
+execute if block 5 67 9 minecraft:dirt_path run say TEST PASS hub floor is under the spawn
+execute unless block 5 67 9 minecraft:dirt_path run say TEST FAIL hub floor is missing under the spawn
+execute if block 5 67 5 minecraft:chiseled_stone_bricks if block 5 68 5 waystones:waystone[half=lower] run say TEST PASS hub waystone stands at the plaza centre
+execute unless block 5 68 5 waystones:waystone[half=lower] run say TEST FAIL hub waystone is not at the plaza centre
+execute if block 5 71 2 minecraft:spruce_wall_sign run say TEST PASS hub welcome sign hangs on the gate
+execute unless block 5 71 2 minecraft:spruce_wall_sign run say TEST FAIL hub welcome sign is missing
