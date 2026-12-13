@@ -1,4 +1,4 @@
-// Co-op quests from P9 lote L9 (band y 15.5 to 17, docs/knowledge/hub-coop.md).
+// Co-op quests from P9 lote L9 (Act V row, y 9.5 since P11-L23, D-229; docs/knowledge/hub-coop.md).
 // The stage comes from kubejs/server_scripts/act5_forge_board.js: islanders
 // within 32 blocks of the summoner when the Ancient Forge falls.
 {
@@ -6,7 +6,7 @@
   "quests": [
     {
       "key": "l9_forge_party",
-      "x": 0, "y": 15.5,
+      "x": 2, "y": 9.5,
       "icon": "minecraft:ancient_debris",
       "deps": ["together", "act5_blaze/ancient_forge"],
       "title": { "en": "Forge Party", "pt": "Grupo da Forja" },

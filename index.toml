@@ -66,11 +66,11 @@ hash = "f63d56a9eef61d83b1e53dd70231e749afcdd9a7fdcc277c81f23bfdf606b70a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "b0df42fce769a8a37e602953e62c7d1b18972ae1784109611a31c490a7eca9d9"
+hash = "0b0f8d355b38510cd161f56b84c0ff244eb9a9898b270bda491cd818a5ae131c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "23ec2291d8409b8321e67ebd4ef33d1b0e67d09c3ec09c263d7e8787c9dc6c0f"
+hash = "c7165a7178eb864b8c4f1457c12f301f7815a7538ba39720c2ff2788264b93c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"

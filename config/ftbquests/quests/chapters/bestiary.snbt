@@ -599,8 +599,8 @@
 		}
 		{
 			id: "637E67C2AC40DA73"
-			x: 0.0d
-			y: 69.0d
+			x: 6.0d
+			y: 25.5d
 			shape: "circle"
 			icon: "cataclysm:gauntlet_of_guard"
 			title: "{modpack.quest.bestiary.l22_ender_guardian.title}"
@@ -611,8 +611,8 @@
 		}
 		{
 			id: "1CECED8DEEFA046A"
-			x: 2.0d
-			y: 69.0d
+			x: 8.0d
+			y: 25.5d
 			shape: "circle"
 			icon: "draconicevolution:chaos_shard"
 			title: "{modpack.quest.bestiary.l22_chaos_guardian.title}"
