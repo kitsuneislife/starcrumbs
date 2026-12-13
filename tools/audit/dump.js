@@ -39,12 +39,13 @@ ServerEvents.loaded(event => {
     }
   }
   // Keep only recipes that exist after every script ran.
-  server.getRecipeManager().getRecipes().forEach(recipe => {
-    // Some recipe classes hide getId from Rhino (Create: Dragons Plus fan
-    // recipes, P9-L9); the field-style getter still works.
-    let id = null
-    try { id = String(recipe.getId()) } catch (err) { id = recipe.id ? String(recipe.id) : null }
-    if (!id) { console.warn(`audit dump: recipe without id: ${recipe.getClass().getName()}`); return }
+  // Walk recipe ids, not getRecipes(): with some mod sets Rhino resolves
+  // getRecipes() to a collection of recipe types, and some recipe classes
+  // hide getId (P9-L9).
+  let manager = server.getRecipeManager()
+  manager.getRecipeIds().forEach(rid => {
+    let id = String(rid)
+    let recipe = manager.byKey(rid).get()
     let json = auditRecipes[id]
     if (json) { collect(json, false); out[id] = JSON.parse(String(json.toString())) }
     else {
