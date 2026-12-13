@@ -96,3 +96,10 @@ Playthrough review of the act and its bestiary pages (2026-12-13). Findings tabl
 - **Robustness**: helper and handler bodies in the act 3 and creature scripts use `let` (pitfall of P10 L13).
 - **Tests** (`tools/tests/act3.txt`): the sigil lights a full frame, leaves a broken frame dark, and plain fire stays sealed afterwards; `/act3 selftest` checks the sigil and mixer recipes, the clear flag and the own-island helper. All pass, with the server and KubeJS logs free of errors and warnings from these scripts [measured, smoke 2026-12-13].
 - **Open**: a real player using the sigil on a frame (the right-click path around `a3LightFrame`), a sigil assembled on a real belt, and a Slime Moon on a visited island need a client playtest.
+
+## Integration review (P11, L23)
+
+Cross-act fixes from [the integration review](integration-review.md) that touch this act:
+
+- **Tinkers is the only gear line** (D-225, the act 3 half of D-204): Botania's manasteel tools and armor, the livingwood bow and the crystal bow lose their recipes and leave JEI (`startup_scripts/act3_botania_gear.js`). No recipe consumed them, and the Tinkers manasteel material (*Mana-Mended Steel*) already carries mana repair. The manaweave robes (mage armor) and the glass pickaxe stay.
+- **Purpose keys** (D-224): the tooltips use `modpack.purpose.act3.*` (were `modpack.tip.act3.*`), text unchanged.

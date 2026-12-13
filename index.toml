@@ -214,7 +214,7 @@ hash = "92f2466aed2a92f86e0c7a2dd1b498576d456e1a1ba181a27f05e41b29310cc7"
 
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
-hash = "cc706c6e679d1129a1742766b1454ad468795fb5f3d83d6ce2711a43ff773cf9"
+hash = "389c48e4a3cf8b21cc4341b935bc0e6427a89936613ca661203c3997a21f3aa2"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
@@ -418,7 +418,7 @@ hash = "f0a871418220c75317928af3f12005655ad99cdaeec6c7e3ba2830934f4f6b3b"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
-hash = "21f53ec57b3dc0d84ec69bd197b0e636614926784cf3550ba101af9ad120a199"
+hash = "12b1023f55b88b54f31e9b55309bc5b047dd9b4f887990482582bfe69cd8ca67"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
@@ -519,6 +519,10 @@ hash = "58774fbb54302841c7f68cb566c01e053412a1e259ed81eb7ee0e04657c103c6"
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
 hash = "53d8db2d6fd88667a23ea1373e48e5a718997e5a5e953fa12da662a19d70fa74"
+
+[[files]]
+file = "kubejs/startup_scripts/act3_botania_gear.js"
+hash = "0d66ccfa5576183eecf39d67823caded0db577aa096138c5c392e2cb51909a2e"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_items.js"

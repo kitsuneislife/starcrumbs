@@ -20,3 +20,10 @@ ItemEvents.tooltip(event => {
   how(['tconstruct:earth_slime_crystal', 'tconstruct:sky_slime_crystal'], 'slime_crystal.how')
   how('#create:postboxes', 'postbox')
 })
+
+// JEI hides what left the pack in Act III: Botania's manasteel gear and bows
+// (P11-L23, D-225; list in startup_scripts/act3_botania_gear.js).
+JEIEvents.hideItems(event => {
+  event.hide(String(global.act3BotaniaGearRemoved || '').split('\n').filter(s => s.length)
+    .map(s => s.startsWith('^') ? new RegExp(s) : s))
+})
