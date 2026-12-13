@@ -1,7 +1,7 @@
 // Act II "Smeltery" (P3): turn monsters into metal, then let Create do the chores.
 // Rows: y 0 iron and casting, y 2.5 copper and the storm gold, y 5 Create, the
-// gate on the right. Side quests (optional) above. Design and numbers:
-// docs/knowledge/act2-smeltery.md.
+// gate on the right. Side quests (optional) above, the season row at y -5.
+// Design and numbers: docs/knowledge/act2-smeltery.md.
 {
   "key": "act2_smeltery",
   "order": 2,
@@ -144,13 +144,13 @@
           "Lightning that hits a rod turns nearby &bpigs into zombified piglins&r, and those melt into &6gold&r.",
           "Pen these pigs right next to a lightning rod, breed them with carrots and wait for a thunderstorm.",
           "",
-          "&eSummer is storm season.&r Winter never thunders. Watch the HUD."
+          "&eSummer is storm season.&r Winter never thunders. Watch the HUD, and try a &6Storm Night&r with a friend (Co-op chapter)."
         ],
         "pt": [
           "Um raio que cai num para-raios transforma os &bporcos em volta em piglins zumbificados&r, e eles derretem em &6ouro&r.",
           "Cerque estes porcos colados num para-raios, faça cruzarem com cenouras e espere uma tempestade.",
           "",
-          "&eVerão é a estação das tempestades.&r No inverno nunca troveja. Fique de olho no HUD."
+          "&eVerão é a estação das tempestades.&r No inverno nunca troveja. Fique de olho no HUD, e tente uma &6Noite de Tempestade&r com um amigo (capítulo Cooperativa)."
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:lightning_rod" } ],
@@ -185,8 +185,8 @@
       "deps": ["gold_rush"],
       "title": { "en": "Rose Gold", "pt": "Ouro Rosé" },
       "description": {
-        "en": ["Melt copper and gold together in the smeltery and they alloy into rose gold. It is soft, but it loves enchantments."],
-        "pt": ["Derreta cobre e ouro juntos na fundição e eles viram liga de ouro rosé. É mole, mas adora encantamentos."]
+        "en": ["Melt copper and gold together in the smeltery and they alloy into rose gold. It is soft, but it loves enchantments, and it teaches tools to grow."],
+        "pt": ["Derreta cobre e ouro juntos na fundição e eles viram liga de ouro rosé. É mole, mas adora encantamentos, e ensina as ferramentas a crescer."]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:rose_gold_ingot", "count": 2 } ],
       "rewards": [ { "type": "xp_levels", "value": 2 } ]
@@ -386,6 +386,136 @@
       },
       "tasks": [ { "type": "item", "item": "create:millstone" } ],
       "rewards": [ { "type": "item", "item": "minecraft:bread", "count": 8 } ]
+    },
+    // Island life (P9-L6): backpacks, tools that grow, Create Connected, and
+    // the season row at y -5 (kubejs/server_scripts/act2_island_life.js).
+    {
+      "key": "backpack",
+      "x": 4, "y": -2.5, "shape": "circle", "optional": true,
+      "icon": "sophisticatedbackpacks:iron_backpack",
+      "deps": ["iron"],
+      "title": { "en": "Pack Mule", "pt": "Burro de Carga" },
+      "description": {
+        "en": [
+          "A leather backpack holds a chest's worth. Upgrade it in the crafting grid with copper, then iron, then gold: each tier holds more and takes more upgrades.",
+          "Upgrades start from an upgrade base: pickup, feeding, smelting, crafting, even a sleeping bag."
+        ],
+        "pt": [
+          "Uma mochila de couro guarda o que cabe num baú. Melhore na mesa de trabalho com cobre, depois ferro, depois ouro: cada nível guarda mais e aceita mais módulos.",
+          "Os módulos partem de uma base de módulo: coleta, alimentação, fundição, trabalho, até um saco de dormir."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "sophisticatedbackpacks:iron_backpack" } ],
+      "rewards": [ { "type": "item", "item": "sophisticatedbackpacks:upgrade_base", "count": 2 } ]
+    },
+    {
+      "key": "improvable",
+      "x": 12, "y": 2.5, "shape": "rsquare", "optional": true,
+      "icon": "tconstruct:pickaxe",
+      "deps": ["rose_gold"],
+      "title": { "en": "Tools That Grow", "pt": "Ferramentas que Crescem" },
+      "description": {
+        "en": [
+          "At the Tinker Station, two emeralds and two rose gold ingots give a tool or armor piece the &aImprovable&r modifier. It costs the ability slot.",
+          "From then on the tool earns experience as you use it and levels up to 6. Level 2 gives the ability slot back; every level adds a slot. Hold Alt to read its progress.",
+          "&7Tip: put it on the pickaxe you will keep, not on a spare.&r"
+        ],
+        "pt": [
+          "Na Estação do Tinker, duas esmeraldas e dois lingotes de ouro rosé dão a uma ferramenta ou peça de armadura o modificador &aMelhorável&r. Ele custa o espaço de habilidade.",
+          "A partir daí a ferramenta ganha experiência com o uso e sobe até o nível 6. O nível 2 devolve o espaço de habilidade; cada nível acrescenta um espaço. Segure Alt para ver o progresso.",
+          "&7Dica: coloque na picareta que você vai manter, não numa reserva.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:experience_bottle", "count": 8 } ]
+    },
+    {
+      "key": "connected",
+      "x": 12, "y": 7.5, "shape": "circle", "optional": true,
+      "icon": "create_connected:six_way_gearbox",
+      "deps": ["mixer"],
+      "title": { "en": "Gearbox Tricks", "pt": "Truques de Transmissão" },
+      "description": {
+        "en": [
+          "Create Connected adds the small parts a growing line needs: six-way and parallel gearboxes, clutches, brakes, crank wheels, item silos and fluid vessels.",
+          "A six-way gearbox splits one shaft into every direction."
+        ],
+        "pt": [
+          "A Create Connected traz as peças pequenas que uma linha em crescimento precisa: caixas de transmissão de 6 eixos e paralelas, embreagens, freios, manivelas, cofres verticais e tanques.",
+          "Uma caixa de transmissão de 6 eixos divide um eixo em todas as direções."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "create_connected:six_way_gearbox" } ],
+      "rewards": [ { "type": "item", "item": "create_connected:crank_wheel", "count": 1 } ]
+    },
+    {
+      "key": "warm_pit",
+      "x": 4, "y": -5, "shape": "circle", "optional": true,
+      "icon": "minecraft:lantern",
+      "deps": ["copper"],
+      "title": { "en": "Winter Freezes the Pit", "pt": "O Inverno Congela o Poço" },
+      "description": {
+        "en": [
+          "In winter, open water under the sky freezes, and a frozen pit drowns no zombies. Water stays liquid where block light is 10 or more, or under a roof.",
+          "Hang lanterns over the drowning pit, or roof it, before the first frost. Check this off when your pit is ready."
+        ],
+        "pt": [
+          "No inverno a água a céu aberto congela, e um poço congelado não afoga zumbi nenhum. A água continua líquida onde a luz de bloco é 10 ou mais, ou embaixo de um teto.",
+          "Pendure lanternas sobre o poço de afogamento, ou cubra-o, antes da primeira geada. Marque quando o seu poço estiver pronto."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:lantern", "count": 4 } ]
+    },
+    {
+      "key": "summer_rush",
+      "x": 6, "y": -5, "shape": "rsquare", "size": 1.25, "optional": true, "repeatable": true,
+      "icon": "minecraft:firework_rocket",
+      "deps": ["gold_rush"],
+      "title": { "en": "Summer Rush", "pt": "Corrida de Verão" },
+      "description": {
+        "en": [
+          "Every summer the storms come back, and the Summer Rush opens once per island. Bring sixteen gold ingots before summer ends.",
+          "It comes back next summer: plan the pens in spring."
+        ],
+        "pt": [
+          "Todo verão as tempestades voltam, e a Corrida de Verão abre uma vez por ilha. Traga dezesseis lingotes de ouro antes de o verão acabar.",
+          "Ela volta no próximo verão: prepare os currais na primavera."
+        ]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "act2_summer_rush" },
+        { "type": "item", "item": "minecraft:gold_ingot", "count": 16, "consume": true }
+      ],
+      "rewards": [
+        { "type": "xp_levels", "value": 5 },
+        { "type": "item", "item": "minecraft:firework_rocket", "count": 8 },
+        { "type": "item", "item": "waystones:warp_scroll", "count": 2 },
+        { "type": "command", "command": "/act2 rush_claim {p}", "elevate": true, "team": true, "silent": true }
+      ]
+    },
+    {
+      "key": "before_frost",
+      "x": 8, "y": -5, "shape": "circle", "optional": true,
+      "icon": "minecraft:wheat",
+      "deps": ["gold_rush"],
+      "title": { "en": "Before the Frost", "pt": "Antes da Geada" },
+      "description": {
+        "en": [
+          "Late autumn: the storms are over until summer and crops will stop growing in winter. Hold a winter store of gold and bread.",
+          "Opens in late autumn."
+        ],
+        "pt": [
+          "Fim do outono: as tempestades acabaram até o verão e as plantações param de crescer no inverno. Guarde uma reserva de ouro e pão para o inverno.",
+          "Abre no fim do outono."
+        ]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "act2_frost" },
+        { "type": "item", "item": "minecraft:gold_ingot", "count": 8 },
+        { "type": "item", "item": "minecraft:bread", "count": 16 }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 3 }, { "type": "item", "item": "minecraft:campfire", "count": 2 } ]
     }
   ]
 }

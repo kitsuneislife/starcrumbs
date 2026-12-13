@@ -1,0 +1,71 @@
+// P9 lote L6: the trophy wall. Charged creepers (lightning, the same rod as
+// storm gold) blow heads off mobs. Bestiary band y 8 to 9.5 (expansion-p9.md).
+{
+  "extends": "bestiary",
+  "quests": [
+    {
+      "key": "trophy_skeleton",
+      "x": 2, "y": 8, "shape": "circle",
+      "icon": "minecraft:skeleton_skull",
+      "deps": ["intro"],
+      "optional": true,
+      "title": { "en": "Trophy: Skeleton", "pt": "Troféu: Esqueleto" },
+      "description": {
+        "en": [
+          "A creeper struck by lightning turns &bcharged&r. When a charged creeper blows up next to a skeleton, the skeleton leaves its skull behind.",
+          "&7Tip: pen a creeper under the storm-gold lightning rod and lure skeletons close with a bow.&r"
+        ],
+        "pt": [
+          "Um creeper atingido por um raio fica &bcarregado&r. Quando um creeper carregado explode perto de um esqueleto, o esqueleto deixa o crânio para trás.",
+          "&7Dica: prenda um creeper embaixo do para-raios do ouro da tempestade e atraia esqueletos para perto com um arco.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:skeleton_skull" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:arrow", "count": 32 } ]
+    },
+    {
+      "key": "trophy_creeper",
+      "x": 4, "y": 8, "shape": "circle",
+      "icon": "minecraft:creeper_head",
+      "deps": ["intro"],
+      "optional": true,
+      "title": { "en": "Trophy: Creeper", "pt": "Troféu: Creeper" },
+      "description": {
+        "en": [
+          "The hardest trophy: a charged creeper has to blow up another creeper.",
+          "Two creepers, one storm, and nerves of steel."
+        ],
+        "pt": [
+          "O troféu mais difícil: um creeper carregado precisa explodir outro creeper.",
+          "Dois creepers, uma tempestade e nervos de aço."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:creeper_head" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gunpowder", "count": 16 } ]
+    },
+    {
+      "key": "trophy_wall",
+      "x": 6, "y": 9.5, "shape": "rsquare", "size": 1.25,
+      "icon": "minecraft:zombie_head",
+      "deps": ["trophy_skeleton", "trophy_creeper", "act2_smeltery/heads"],
+      "optional": true,
+      "title": { "en": "The Trophy Wall", "pt": "A Parede de Troféus" },
+      "description": {
+        "en": [
+          "Zombie, skeleton and creeper: hang all three where visitors can see them.",
+          "Heads are worn by a later suit of armor, so keep spares."
+        ],
+        "pt": [
+          "Zumbi, esqueleto e creeper: pendure os três onde as visitas possam ver.",
+          "Uma armadura mais adiante usa cabeças, então guarde algumas a mais."
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "minecraft:zombie_head" },
+        { "type": "item", "item": "minecraft:skeleton_skull" },
+        { "type": "item", "item": "minecraft:creeper_head" }
+      ],
+      "rewards": [ { "type": "xp_levels", "value": 5 }, { "type": "item", "item": "minecraft:lightning_rod", "count": 1 } ]
+    }
+  ]
+}

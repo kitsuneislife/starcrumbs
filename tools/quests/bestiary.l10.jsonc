@@ -1,0 +1,74 @@
+// Bestiary pages for the End and the post-game (P9 lote L10), in the band
+// y 23.5 to 25 reserved for this lote (docs/knowledge/expansion-p9.md).
+// Melting from the probe dump: shulkers melt into levitation potion
+// (tconstruct:smeltery/entity_melting/shulker), endermites into molten ender.
+{
+  "extends": "bestiary",
+  "quests": [
+    {
+      "key": "endermite",
+      "x": 0, "y": 24, "shape": "circle",
+      "icon": "minecraft:ender_pearl",
+      "deps": ["act6_end/threshold"],
+      "title": { "en": "Endermite", "pt": "Endermite" },
+      "description": {
+        "en": ["Sometimes crawls out where an ender pearl lands. Melts into &5molten ender&r, a few drops per hit. Endermen hate it on sight."],
+        "pt": ["Às vezes sai rastejando de onde uma pérola do Fim cai. Derrete em &5ender líquido&r, algumas gotas por golpe. Endermen odeiam ele à primeira vista."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:endermite", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 2 } ]
+    },
+    {
+      "key": "shulker",
+      "x": 2, "y": 24, "shape": "circle",
+      "icon": "minecraft:shulker_shell",
+      "deps": ["endermite", "act6_end/end_city"],
+      "title": { "en": "Shulker", "pt": "Shulker" },
+      "description": {
+        "en": ["Hides in a shell on End city walls and shoots bullets that make you float. Melts into a &dlevitation potion&r. Its own bullets can split another shulker in two."],
+        "pt": ["Se esconde num casco nas paredes das cidades do Fim e atira projéteis que fazem você flutuar. Derrete em &dpoção de levitação&r. Os próprios projéteis podem dividir outro shulker em dois."]
+      },
+      "tasks": [ { "type": "kill", "entity": "minecraft:shulker", "value": 5 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:popped_chorus_fruit", "count": 8 } ]
+    },
+    {
+      "key": "endermaptera",
+      "x": 4, "y": 24, "shape": "circle",
+      "icon": "minecraft:chorus_fruit",
+      "deps": ["shulker"],
+      "title": { "en": "Endermaptera", "pt": "Endermaptera" },
+      "description": {
+        "en": ["A long End insect that lives around the ruined citadel. It climbs walls and comes in swarms: keep your back to open air."],
+        "pt": ["Um inseto comprido do Fim que vive em volta da cidadela em ruínas. Escala paredes e vem em bando: fiquem de costas para o ar livre."]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:endermaptera", "value": 5 } ],
+      "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "ender_golem",
+      "x": 6, "y": 24, "shape": "circle",
+      "icon": "cataclysm:void_core",
+      "deps": ["endermaptera", "act6_end/citadel"],
+      "title": { "en": "Ender Golem", "pt": "Golem do Fim" },
+      "description": {
+        "en": ["The citadel's guard: slow, huge and armoured. It drops &5void cores&r, which the Last Gate and the Ascension key both need."],
+        "pt": ["A guarda da cidadela: lento, enorme e blindado. Derruba &5núcleos do vazio&r, que o Último Portal e a chave da Ascensão precisam."]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ender_golem", "value": 1 } ],
+      "rewards": [ { "type": "xp", "value": 200 } ]
+    },
+    {
+      "key": "harbinger",
+      "x": 8, "y": 24, "shape": "circle",
+      "icon": "cataclysm:the_harbinger_spawn_egg",
+      "deps": ["ender_golem", "finale/last_gate"],
+      "title": { "en": "The Harbinger", "pt": "O Arauto" },
+      "description": {
+        "en": ["The war machine behind the Last Gate. It drops a &8block of witherite&r: nine ingots, the heart of the Ascension key. It measures the party: the fewer of you, the weaker it comes."],
+        "pt": ["A máquina de guerra por trás do Último Portal. Derruba um &8bloco de witherita&r: nove lingotes, o coração da chave da Ascensão. Ela mede o grupo: quanto menos vocês forem, mais fraca ela vem."]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:the_harbinger", "value": 1 } ],
+      "rewards": [ { "type": "xp", "value": 300 } ]
+    }
+  ]
+}

@@ -363,8 +363,8 @@
       "deps": ["home"],
       "title": { "en": "First Harvest", "pt": "Primeira Colheita" },
       "description": {
-        "en": ["Break grass for seeds and farm next to water. Check the season first: wheat sleeps through winter."],
-        "pt": ["Quebre grama para pegar sementes e plante perto da água. Veja a estação antes: o trigo dorme no inverno."]
+        "en": ["Break grass for seeds and farm next to water. Watch the season in the corner HUD: wheat grows in summer and autumn and crawls in spring and winter, so in spring plant the carrots and potatoes that grass sometimes drops (the Seasons & Kitchen chapter gives a few too)."],
+        "pt": ["Quebre grama para pegar sementes e plante perto da água. Veja a estação no HUD do canto: o trigo cresce no verão e no outono e se arrasta na primavera e no inverno, então na primavera plante as cenouras e batatas que a grama às vezes dá (o capítulo Estações e Cozinha também dá algumas)."]
       },
       "tasks": [ { "type": "item", "item": "minecraft:wheat", "count": 16 } ],
       "rewards": [
@@ -408,10 +408,10 @@
       "deps": ["night_shift"],
       "title": { "en": "Gone Fishing", "pt": "Fui Pescar" },
       "description": {
-        "en": ["The pond is small but alive. Fishing gives food and, now and then, a surprise."],
-        "pt": ["O lago é pequeno, mas tem vida. Pescar dá comida e, de vez em quando, uma surpresa."]
+        "en": ["The pond is small but alive. Freshwater fish, junk and now and then a box of seeds or a small treasure come up on the line."],
+        "pt": ["O lago é pequeno, mas tem vida. Peixes de água doce, tralha e, de vez em quando, uma caixa de sementes ou um pequeno tesouro vêm no anzol."]
       },
-      "tasks": [ { "type": "item", "item": "minecraft:cod", "count": 5 } ],
+      "tasks": [ { "type": "item", "item": "#minecraft:fishes", "count": 5 } ],
       "rewards": [ { "type": "item", "item": "minecraft:name_tag", "count": 1 } ]
     },
     {

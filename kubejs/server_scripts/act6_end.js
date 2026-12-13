@@ -22,6 +22,8 @@
   const StringTag = Java.loadClass('net.minecraft.nbt.StringTag')
 
   const LAST_GATE = 'modpack:last_gate'
+  // The post-game trial (act6_postgame.js); both pearls need the Fellowship.
+  const ASCENSION_GATE = 'modpack:ascension'
   const CHECK_INTERVAL_TICKS = 100
   const FELLOWSHIP_RADIUS = 24
   const ARMOR_TAG = 'tconstruct:modifiable/armor'
@@ -42,7 +44,8 @@
     { key: 'network', adv: 'ae2:main/controller' },
     { key: 'guardian', adv: 'cataclysm:kill_ender_guardian' },
     { key: 'legend' },
-    { key: 'victory' }
+    { key: 'victory' },
+    { key: 'ascension' }
   ]
 
   // ---- Pure helpers (also exercised by /act6 selftest) ----
@@ -349,10 +352,16 @@
 
   // ---- The Fellowship and the Last Gate ----
 
-  function isLastGatePearl(stack) {
-    if (stack == null || stack.isEmpty() || String(stack.getItem().getDescriptionId()) != 'item.gateways.gate_pearl') return false
+  // The gateway id of a Last Gate or Ascension pearl, or null for anything else.
+  function finaleGate(stack) {
+    if (stack == null || stack.isEmpty() || String(stack.getItem().getDescriptionId()) != 'item.gateways.gate_pearl') return null
     let tag = stack.nbt
-    return tag != null && String(tag.getString('gateway')) == LAST_GATE
+    let id = tag == null ? '' : String(tag.getString('gateway'))
+    return id == LAST_GATE || id == ASCENSION_GATE ? id : null
+  }
+
+  function isLastGatePearl(stack) {
+    return finaleGate(stack) == LAST_GATE
   }
 
   // Why the gate stays shut for this player, or null when it may open.
@@ -373,11 +382,23 @@
   }
 
   BlockEvents.rightClicked(event => {
-    if (!isLastGatePearl(event.item)) return
+    let gate = finaleGate(event.item)
+    if (gate == null) return
     let reason = fellowshipBlock(event.server, event.player)
-    if (reason == null) return
-    event.player.displayClientMessage(reason.red(), true)
-    event.cancel()
+    if (reason != null) {
+      event.player.displayClientMessage(reason.red(), true)
+      event.cancel()
+      return
+    }
+    // Remember where the gate opens: the monument rises there, and a new
+    // Ascension run starts (kubejs/server_scripts/act6_postgame.js).
+    try {
+      let team = teamOf(event.player)
+      let id = team == null ? String(event.player.getUUID()) : String(team.getId())
+      global.act6Postgame.onGateOpened(event.server, id, gate, event.block.x, event.block.y, event.block.z)
+    } catch (err) {
+      console.error(`act6: gate position not kept: ${err}`)
+    }
   })
 
   function victory(server, summoner) {
@@ -391,6 +412,24 @@
       fireworks(server, member, 6)
     })
     server.tell(Text.translate('modpack.victory.broadcast', teamName(team) == '' ? summoner.getName().getString() : teamName(team)).gold())
+    try {
+      global.act6Postgame.raiseMonument(server, summoner, team)
+    } catch (err) {
+      console.error(`act6: monument failed: ${err}`)
+    }
+  }
+
+  // Shared with kubejs/server_scripts/act6_postgame.js (it loads after this file).
+  global.act6Core = {
+    act6Data: act6Data,
+    child: child,
+    teamOf: teamOf,
+    teamName: teamName,
+    dayOf: dayOf,
+    recordMilestone: recordMilestone,
+    chronicleOf: chronicleOf,
+    giveStage: giveStage,
+    title: title
   }
 
   // ---- Recipes ----
@@ -442,6 +481,7 @@
     check('socketed gem is detected', () => isSocketed(Item.of('tconstruct:cleaver', '{tic_modifiers:[],affix_data:{gems:[{id:"apotheosis:gem",Count:1b}]}}')))
     check('last gate pearl is recognised', () => isLastGatePearl(Item.of('gateways:gate_pearl', `{gateway:"${LAST_GATE}"}`)))
     check('other pearl is not the last gate', () => !isLastGatePearl(Item.of('gateways:gate_pearl', '{gateway:"gateways:basic/blaze"}')))
+    check('ascension pearl needs the fellowship too', () => finaleGate(Item.of('gateways:gate_pearl', `{gateway:"${ASCENSION_GATE}"}`)) == ASCENSION_GATE)
 
     let fake = 'selftest-team'
     act6Data(server).getCompound('chronicle').remove(fake)
@@ -467,6 +507,11 @@
     } catch (err) {
       check(`last gate gateway lookup (${err})`, () => false)
     }
+    try {
+      global.act6Postgame.selftest(server).forEach(line => results.push(line))
+    } catch (err) {
+      results.push(`TEST FAIL act6 postgame selftest threw ${err}`)
+    }
     return results
   }
 
@@ -477,17 +522,36 @@
       run(ctx.source.getServer(), Arguments.PLAYER.getResult(ctx, 'player'))
       return 1
     })
+    let admin = source => source.hasPermission(2)
+    let post = () => global.act6Postgame
+    // `chronicle` and `ascensions` are for every player; the rest is for the
+    // server, quest rewards and gates (permission 2).
     event.register(Commands.literal('act6')
-      .requires(source => source.hasPermission(2))
-      .then(Commands.literal('selftest').executes(ctx => {
+      .then(Commands.literal('chronicle')
+        .executes(ctx => {
+          let player = ctx.source.getPlayer()
+          if (player != null) post().tellLines(ctx.source, post().chronicleLines(ctx.source.getServer(), player))
+          return 1
+        })
+        .then(Commands.argument('player', Arguments.PLAYER.create(event)).executes(ctx => {
+          post().tellLines(ctx.source, post().chronicleLines(ctx.source.getServer(), Arguments.PLAYER.getResult(ctx, 'player')))
+          return 1
+        })))
+      .then(Commands.literal('ascensions').executes(ctx => {
+        post().tellLines(ctx.source, post().leaderboardLines(ctx.source.getServer()))
+        return 1
+      }))
+      .then(Commands.literal('ascend').requires(admin).then(withPlayer((server, player) => post().ascend(server, player))))
+      .then(Commands.literal('monument').requires(admin).then(withPlayer((server, player) => post().raiseMonument(server, player, teamOf(player)))))
+      .then(Commands.literal('selftest').requires(admin).executes(ctx => {
         let server = ctx.source.getServer()
         let lines
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act6 selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))
         return 1
       }))
-      .then(Commands.literal('credits').then(withPlayer((server, player) => rollCredits(server, player))))
-      .then(Commands.literal('victory').then(withPlayer((server, player) => victory(server, player))))
-      .then(Commands.literal('check').then(withPlayer((server, player) => checkPlayer(server, player)))))
+      .then(Commands.literal('credits').requires(admin).then(withPlayer((server, player) => rollCredits(server, player))))
+      .then(Commands.literal('victory').requires(admin).then(withPlayer((server, player) => victory(server, player))))
+      .then(Commands.literal('check').requires(admin).then(withPlayer((server, player) => checkPlayer(server, player)))))
   })
 })()

@@ -1,0 +1,111 @@
+{
+  "type": "gateways:endless",
+  "size": "large",
+  "color": "#E0B0FF",
+  "base_wave": {
+    "entities": [
+      { "entity": "minecraft:wither_skeleton", "count": 2 },
+      { "entity": "minecraft:blaze", "count": 2 },
+      { "entity": "cataclysm:endermaptera", "count": 2 }
+    ],
+    "modifiers": [
+      { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 1.0 }
+    ],
+    "rewards": [
+      { "type": "gateways:stack", "stack": { "item": "minecraft:experience_bottle", "count": 4 } }
+    ],
+    "max_wave_time": 1200,
+    "setup_time": 160
+  },
+  "modifiers": [
+    {
+      "application_mode": { "type": "gateways:after_every_n_waves", "waves": 2, "max": 15 },
+      "entities": [
+        { "entity": "minecraft:wither_skeleton", "count": 1 }
+      ]
+    },
+    {
+      "application_mode": { "type": "gateways:after_every_n_waves", "waves": 1, "max": 40 },
+      "modifiers": [
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.12 },
+        { "attribute": "generic.attack_damage", "operation": "MULTIPLY_TOTAL", "value": 0.05 }
+      ]
+    },
+    {
+      "application_mode": { "type": "gateways:only_on_every_n_waves", "waves": 5 },
+      "rewards": [
+        { "type": "gateways:command", "command": "act6 ascend <summoner>", "desc": "modpack.ascension.reward" },
+        { "type": "gateways:stack", "stack": { "item": "minecraft:shulker_shell", "count": 4 } }
+      ]
+    },
+    {
+      "application_mode": { "type": "gateways:only_on_wave", "wave": 5 },
+      "entities": [
+        {
+          "entity": "cataclysm:ignis",
+          "desc": "modpack.ascension.ignis",
+          "count": 1,
+          "finalize_spawn": false,
+          "nbt": { "Tags": ["modpack_ascension"], "PersistenceRequired": 1 }
+        }
+      ],
+      "max_wave_time": 4800
+    },
+    {
+      "application_mode": { "type": "gateways:only_on_wave", "wave": 10 },
+      "entities": [
+        {
+          "entity": "cataclysm:netherite_monstrosity",
+          "desc": "modpack.ascension.monstrosity",
+          "count": 1,
+          "finalize_spawn": false,
+          "nbt": { "Tags": ["modpack_ascension"], "PersistenceRequired": 1 }
+        }
+      ],
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "item": "minecraft:elytra", "count": 1 } }
+      ],
+      "max_wave_time": 4800
+    },
+    {
+      "application_mode": { "type": "gateways:only_on_wave", "wave": 15 },
+      "entities": [
+        {
+          "entity": "cataclysm:the_harbinger",
+          "desc": "modpack.last_gate.harbinger",
+          "count": 1,
+          "finalize_spawn": false,
+          "nbt": {
+            "Is_Act": 1,
+            "Tags": ["modpack_ascension"],
+            "PersistenceRequired": 1,
+            "CustomName": "{\"translate\":\"modpack.last_gate.harbinger\",\"color\":\"dark_purple\"}"
+          }
+        }
+      ],
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "item": "minecraft:dragon_head", "count": 1 } }
+      ],
+      "max_wave_time": 6000
+    },
+    {
+      "application_mode": { "type": "gateways:only_on_wave", "wave": 20 },
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "item": "minecraft:silence_armor_trim_smithing_template", "count": 1 } }
+      ]
+    }
+  ],
+  "failures": [
+    { "type": "gateways:mob_effect", "effect": "minecraft:weakness", "duration": 1200, "amplifier": 0 }
+  ],
+  "rules": {
+    "spawn_range": 10,
+    "leash_range": 40,
+    "allow_discarding": false,
+    "allow_dim_change": false,
+    "player_damage_only": true,
+    "remove_mobs_on_failure": true,
+    "fail_on_out_of_bounds": false,
+    "follow_range_boost": 64
+  }
+}

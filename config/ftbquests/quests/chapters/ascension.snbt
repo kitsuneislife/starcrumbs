@@ -1,0 +1,163 @@
+{
+	id: "195D174E4E375FE3"
+	filename: "ascension"
+	group: ""
+	order_index: 8
+	icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:ascension"} }
+	title: "{modpack.chapter.ascension.title}"
+	subtitle: ["{modpack.chapter.ascension.subtitle}"]
+	default_quest_shape: "square"
+	quests: [
+		{
+			id: "6A912DA6C8B2A716"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecraft:dragon_head"
+			title: "{modpack.quest.ascension.monument.title}"
+			description: ["{modpack.quest.ascension.monument.desc0}", "", "{modpack.quest.ascension.monument.desc2}"]
+			dependencies: ["00A39F4799EACBBB"]
+			tasks: [{ id: "733A5551C5197B98", type: "checkmark" }]
+			rewards: [{ id: "454F8D8FA3B6783F", type: "item", item: "minecraft:purpur_block", count: 32 }]
+		}
+		{
+			id: "0681F726E23C7409"
+			x: 2.5d
+			y: 0.0d
+			icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:ascension"} }
+			title: "{modpack.quest.ascension.key.title}"
+			description: ["{modpack.quest.ascension.key.desc0}", "{modpack.quest.ascension.key.desc1}", "", "{modpack.quest.ascension.key.desc3}"]
+			dependencies: ["6A912DA6C8B2A716"]
+			tasks: [{ id: "65AAA62E9061A72C", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:ascension"} }, count: 1L, match_nbt: true }]
+			rewards: [{ id: "4E8EAC47DD41FEEF", type: "item", item: "minecraft:golden_apple", count: 4 }]
+		}
+		{
+			id: "029E7903F69886FD"
+			x: 5.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			icon: "cataclysm:ignis_spawn_egg"
+			title: "{modpack.quest.ascension.tier1.title}"
+			subtitle: "{modpack.quest.ascension.tier1.subtitle}"
+			description: ["{modpack.quest.ascension.tier1.desc0}", "", "{modpack.quest.ascension.tier1.desc2}", "{modpack.quest.ascension.tier1.desc3}"]
+			dependencies: ["0681F726E23C7409"]
+			tasks: [{ id: "04B33463CF269FC1", type: "gamestage", stage: "ascended_1" }]
+			rewards: [{ id: "15868E774C3AFD2C", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "5676417099B7630F"
+			x: 7.5d
+			y: 0.0d
+			icon: "cataclysm:netherite_monstrosity_spawn_egg"
+			title: "{modpack.quest.ascension.tier2.title}"
+			description: ["{modpack.quest.ascension.tier2.desc0}"]
+			dependencies: ["029E7903F69886FD"]
+			tasks: [{ id: "4AE4CD201144E87D", type: "gamestage", stage: "ascended_2" }]
+			rewards: [{ id: "53AE2A7609E5F3F7", type: "item", item: "minecraft:totem_of_undying", count: 2 }]
+		}
+		{
+			id: "4BD496FE806D59EA"
+			x: 10.0d
+			y: 0.0d
+			icon: "cataclysm:the_harbinger_spawn_egg"
+			title: "{modpack.quest.ascension.tier3.title}"
+			description: ["{modpack.quest.ascension.tier3.desc0}"]
+			dependencies: ["5676417099B7630F"]
+			tasks: [{ id: "7CC1F1B9A96B1428", type: "gamestage", stage: "ascended_3" }]
+			rewards: [{ id: "6FE4797A93572C1F", type: "item", item: "minecraft:enchanted_golden_apple", count: 1 }]
+		}
+		{
+			id: "373963A08331AF90"
+			x: 12.5d
+			y: 0.0d
+			shape: "gear"
+			size: 2.0d
+			icon: "minecraft:dragon_egg"
+			title: "{modpack.quest.ascension.tier4.title}"
+			subtitle: "{modpack.quest.ascension.tier4.subtitle}"
+			description: ["{modpack.quest.ascension.tier4.desc0}", "", "{modpack.quest.ascension.tier4.desc2}"]
+			dependencies: ["4BD496FE806D59EA"]
+			tasks: [{ id: "42F5917B42604A7B", type: "gamestage", stage: "ascended_4" }]
+			rewards: [{ id: "04106AC321711D1E", type: "item", item: "minecraft:dragon_egg", count: 1 }]
+		}
+		{
+			id: "6D76EEDA54013BAF"
+			x: 0.0d
+			y: 2.5d
+			icon: "minecraft:written_book"
+			title: "{modpack.quest.ascension.chronicle.title}"
+			description: ["{modpack.quest.ascension.chronicle.desc0}", "{modpack.quest.ascension.chronicle.desc1}"]
+			dependencies: ["6A912DA6C8B2A716"]
+			optional: true
+			tasks: [{ id: "7FF25C2A5706E7B3", type: "checkmark" }]
+			rewards: [{ id: "0961433B4DBC90D9", type: "xp", xp: 100 }]
+		}
+		{
+			id: "1016EB242C618714"
+			x: 2.5d
+			y: 2.5d
+			icon: "minecraft:lectern"
+			title: "{modpack.quest.ascension.leaderboard.title}"
+			description: ["{modpack.quest.ascension.leaderboard.desc0}"]
+			dependencies: ["029E7903F69886FD"]
+			optional: true
+			tasks: [{ id: "2E8BF2E53256A163", type: "checkmark" }]
+			rewards: [{ id: "676958CB1378361E", type: "xp", xp: 100 }]
+		}
+		{
+			id: "4E9CAFF5220A2BEC"
+			x: 5.0d
+			y: 2.5d
+			icon: "expatternprovider:assembler_matrix_crafter"
+			title: "{modpack.quest.ascension.matrix.title}"
+			subtitle: "{modpack.quest.ascension.matrix.subtitle}"
+			description: ["{modpack.quest.ascension.matrix.desc0}", "{modpack.quest.ascension.matrix.desc1}"]
+			dependencies: ["6A912DA6C8B2A716", "757609E2D6F11A6A"]
+			optional: true
+			tasks: [{ id: "1CD11FD855DDFEE6", type: "item", item: "expatternprovider:assembler_matrix_crafter", count: 1L }]
+			rewards: [{ id: "084A77A2884228AF", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "3D920DFD4B6A41D2"
+			x: 7.5d
+			y: 2.5d
+			icon: "megacells:bulk_item_cell"
+			title: "{modpack.quest.ascension.bulk_cell.title}"
+			subtitle: "{modpack.quest.ascension.bulk_cell.subtitle}"
+			description: ["{modpack.quest.ascension.bulk_cell.desc0}"]
+			dependencies: ["6A912DA6C8B2A716", "0BAD1C2DA9D7A332"]
+			optional: true
+			tasks: [{ id: "2F28BE2FDCC3B934", type: "item", item: "megacells:bulk_item_cell", count: 1L }]
+			rewards: [{ id: "500C98F74B0476A9", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "30E31FF3BFC044DC"
+			x: 10.0d
+			y: 2.5d
+			icon: "megacells:item_storage_cell_256m"
+			title: "{modpack.quest.ascension.cell_256m.title}"
+			subtitle: "{modpack.quest.ascension.cell_256m.subtitle}"
+			description: ["{modpack.quest.ascension.cell_256m.desc0}"]
+			dependencies: ["3D920DFD4B6A41D2"]
+			optional: true
+			tasks: [{ id: "52FA64624365F711", type: "item", item: "megacells:item_storage_cell_256m", count: 1L }]
+			rewards: [{ id: "71208C0CE4FF3A6E", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "260B4B9621752812"
+			x: 12.5d
+			y: 2.5d
+			icon: "minecraft:shulker_box"
+			title: "{modpack.quest.ascension.shulker_farm.title}"
+			subtitle: "{modpack.quest.ascension.shulker_farm.subtitle}"
+			description: ["{modpack.quest.ascension.shulker_farm.desc0}", "{modpack.quest.ascension.shulker_farm.desc1}"]
+			dependencies: ["6A912DA6C8B2A716"]
+			optional: true
+			tasks: [{ id: "75DB71C34C759B7F", type: "item", item: "minecraft:shulker_shell", count: 64L }]
+			rewards: [{ id: "1CD06176E8AEDB1D", type: "item", item: "minecraft:shulker_box", count: 2 }]
+		}
+	]
+	quest_links: [ ]
+}

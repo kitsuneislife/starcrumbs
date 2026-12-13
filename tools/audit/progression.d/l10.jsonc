@@ -1,0 +1,22 @@
+// Lote L10 (P9, Act 6 endgame): AE2 add-ons and the post-game.
+// Design: docs/knowledge/act6-end.md (Expansion (P9, L10)) and
+// docs/knowledge/hub-endgame.md.
+{
+  "sources": {
+    // The Harbinger (Last Gate, Ascension wave 15) drops a witherite block,
+    // the metal of the Ascension key. Ignitium is already an Act 4 source (Ignis).
+    "6": ["cataclysm:witherite_block"]
+  },
+  "stations": {
+    // ExtendedAE's circuit cutter slices silicon and processor blocks.
+    "expatternprovider:circuit_cutter": "expatternprovider:circuit_cutter"
+  },
+  "expect": {
+    // The add-ons extend the ME network, so none may open before Act 6.
+    "expatternprovider:ex_pattern_provider": 6, "expatternprovider:ex_molecular_assembler": 6,
+    "expatternprovider:assembler_matrix_frame": 6, "expatternprovider:circuit_cutter": 6,
+    "megacells:cell_component_1m": 6, "megacells:bulk_item_cell": 6, "megacells:mega_crafting_unit": 6,
+    "ae2wtlib:wireless_pattern_encoding_terminal": 6,
+    "cataclysm:witherite_ingot": 6
+  }
+}

@@ -7,6 +7,9 @@
     { "item": "minecraft:oak_sapling", "count": 2 },
     { "item": "minecraft:bone_meal", "count": 6 },
     { "item": "minecraft:wheat_seeds", "count": 4 },
+    // Spring crops: the world starts in early spring, when wheat crawls.
+    { "item": "minecraft:carrot", "count": 2 },
+    { "item": "minecraft:potato", "count": 2 },
     { "item": "minecraft:bread", "count": 8 },
     { "item": "minecraft:torch", "count": 8 }
   ]

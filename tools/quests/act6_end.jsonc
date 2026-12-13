@@ -197,11 +197,15 @@
       "description": {
         "en": [
           "Shulkers drop their shells. They are the most wanted thing in the End: &6Unbreakable&r takes two, each level of &6Shulking&r takes three, and boxes take two.",
-          "&7Shulkers do not come back. Share the cities with the other teams.&r"
+          "&7Shulkers do not come back on their own. Share the cities with the other teams.&r",
+          "",
+          "&eTip:&r a shulker hit by another shulker's bullet can split into two. Trap one or two, let them shoot each other, and the shells become renewable."
         ],
         "pt": [
           "Shulkers deixam cair os cascos. É a coisa mais disputada do Fim: &6Inquebrável&r leva dois, cada nível de &6Shulking&r leva três, e caixas levam dois.",
-          "&7Shulkers não voltam. Dividam as cidades com os outros times.&r"
+          "&7Shulkers não voltam sozinhos. Dividam as cidades com os outros times.&r",
+          "",
+          "&eDica:&r um shulker atingido pelo projétil de outro shulker pode se dividir em dois. Prendam um ou dois, deixem que atirem um no outro, e os cascos passam a ser renováveis."
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:shulker_shell", "count": 8 } ],
@@ -644,6 +648,64 @@
       },
       "tasks": [ { "type": "item", "item": "ae2:spatial_io_port" } ],
       "rewards": [ { "type": "xp", "value": 100 } ]
+    },
+    // AE2 add-ons (P9 lote L10): ExtendedAE, AE2WTLib, MEGA Cells.
+    {
+      "key": "ex_provider",
+      "x": 14, "y": 13,
+      "icon": "expatternprovider:ex_pattern_provider",
+      "deps": ["molecular_smeltery"],
+      "title": { "en": "A Provider for Every Cast", "pt": "Um Provedor para Cada Molde" },
+      "description": {
+        "en": [
+          "One pattern provider runs out of slots fast once every ingot, plate and gear has its own smeltery pattern.",
+          "The &bextended pattern provider&r holds four times as many patterns, and the &bcircuit cutter&r turns silicon and processor blocks into nine prints at once."
+        ],
+        "pt": [
+          "Um provedor de padrões fica sem espaço rápido quando cada lingote, placa e engrenagem ganha o seu próprio padrão de fundição.",
+          "O &bprovedor de padrões estendido&r guarda quatro vezes mais padrões, e o &bcortador de circuitos&r transforma blocos de silício e de processador em nove impressões de uma vez."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "expatternprovider:ex_pattern_provider" } ],
+      "rewards": [ { "type": "item", "item": "ae2:blank_pattern", "count": 16 } ]
+    },
+    {
+      "key": "universal_terminal",
+      "x": 10, "y": 14.5, "optional": true,
+      "icon": "ae2wtlib:wireless_universal_terminal",
+      "deps": ["wireless"],
+      "title": { "en": "One Terminal for Everything", "pt": "Um Terminal para Tudo" },
+      "description": {
+        "en": [
+          "Put a wireless crafting terminal and a wireless pattern terminal together in a crafting grid: they become one &buniversal terminal&r that switches mode with a key.",
+          "Add a &bquantum bridge card&r to reach the network from the Nether or the End, and a &bmagnet card&r to pull loose items straight into storage."
+        ],
+        "pt": [
+          "Juntem um terminal de fabricação sem fio e um terminal de padrões sem fio na grade de fabricação: eles viram um só &bterminal universal&r que troca de modo com uma tecla.",
+          "Coloquem um &bcartão de ponte quântica&r para alcançar a rede do Nether ou do Fim, e um &bcartão ímã&r para puxar itens soltos direto para o armazenamento."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "ae2wtlib:wireless_universal_terminal", "match_nbt": false } ],
+      "rewards": [ { "type": "xp", "value": 200 } ]
+    },
+    {
+      "key": "mega_cell",
+      "x": 12, "y": 14.5, "optional": true,
+      "icon": "megacells:item_storage_cell_1m",
+      "deps": ["autocrafting"],
+      "title": { "en": "A Million Bytes", "pt": "Um Milhão de Bytes" },
+      "description": {
+        "en": [
+          "When the drives fill up, &bMEGA cells&r go past 256k: one million bytes in one cell, and up to 256 million.",
+          "Their crafting units also make bigger crafting CPUs in the same space."
+        ],
+        "pt": [
+          "Quando os drives enchem, as &bcélulas MEGA&r passam de 256k: um milhão de bytes numa só célula, e até 256 milhões.",
+          "As unidades de fabricação delas também fazem CPUs de fabricação maiores no mesmo espaço."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "megacells:item_storage_cell_1m" } ],
+      "rewards": [ { "type": "xp", "value": 200 } ]
     },
     {
       "key": "citadel",
