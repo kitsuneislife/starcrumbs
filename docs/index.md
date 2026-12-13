@@ -27,9 +27,11 @@
 - [knowledge/hub-dungeons.md](knowledge/hub-dungeons.md): dungeon tiers per act, bosses, Artifacts, affix salvage, Lootr, the Dungeons chapter (P9 L8).
 - [knowledge/hub-market.md](knowledge/hub-market.md): Market shop offers and Island Contracts, bounds and risks (P9 L9).
 - [knowledge/hub-endgame.md](knowledge/hub-endgame.md): the post-game: monument, Ascension endless gate, tiers and board, boss party scaling, AE2 megaprojects (P9 L10).
+- [knowledge/hub-workshop.md](knowledge/hub-workshop.md): the Workshop automation hub, its Act II row and the layout bands per lote (P10 L12).
+- [knowledge/progression-chains.md](knowledge/progression-chains.md): every cross-mod progression chain, act by act, and the moon calendar of night events (P10).
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
-- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the parallel lotes and the vertical pass).
+- [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.
@@ -38,3 +40,4 @@
   - `2026-12-12-quests-progression.md`: quest mod, gating, pack patterns, custom start, coins.
   - `2026-12-12-resources-tinkers-tiers.md`: Tinkers tiers, sieve-free sources, tier gates.
   - `2026-12-12-p9-l5-act1-cozy.md` … `2026-12-12-p9-l10-act6-endgame.md`: one research map per P9 lote (mods checked, sources, dead ends, decisions).
+  - `2026-12-12-p10-l11-act1-purpose.md` … `2026-12-12-p10-l16-act6-draconic-end.md`: one research map and depth audit per P10 lote.

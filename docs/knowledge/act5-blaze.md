@@ -153,7 +153,7 @@ This is the act's event. Every minute of night, each island checks once: it need
 - **Commands.** `/act5 comet <player>` calls one now (permission 2). `/act5 draconic_selftest` checks the removals, the melting, casting and material recipes, the fluid, the material registry, both fusion recipes, the injector capacitor, the injector's FE capability, a spawned comet's size and health, and the cooldown rule.
 
 ### Purpose tooltips
-`kubejs/client_scripts/act5_draconic.js` adds a line to the ore and dust ("Act V: ..."), to the metal and the altar and core parts ("Used for: ..."), to the wyvern core and injector ("Act VI: needs materials from the End"), to the accumulator and to the End portal frame. Strings are in `tools/strings.d/l15.jsonc`.
+`kubejs/client_scripts/act5_draconic.js` adds the purpose lines of D-106: a gold "Act 5: ..." line to the ore, the dust and the End portal frame, a dark aqua "Used for: ..." line to the metal, the core parts and the accumulator, and a gray hint to the crafting core, injector, energy core and pylon. Act 6 items (wyvern core and injector) carry act 6's own lines. Strings are in `tools/strings.d/l15.jsonc`.
 
 ### Quests
 - **`act5_blaze.jsonc`, rows y 17.5 and 20:**

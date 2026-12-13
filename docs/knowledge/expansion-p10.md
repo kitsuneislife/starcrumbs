@@ -64,3 +64,11 @@ Reserved ranges: decisions L11 D-105–D-114, L12 D-115–D-124, L13 D-125–D-1
 
 ## Gates
 As in P9: `pwsh tools/build-quests.ps1`, `packwiz refresh`, `pwsh tools/smoke-server.ps1 -AcceptEula -Fresh -Dump -Tests` (one server at a time; the script queues on a mutex), then `pwsh tools/audit/audit.ps1`: 0 crashes, 0 ERROR/FATAL lines from the lote's changes, all tests pass, 0 skips, 0 late or unreachable items, 0 unmapped recipe types.
+
+## Outcome (2026-12-13)
+All six lotes merged into main; record in [log/2026-12-13.md](../log/2026-12-13.md) and the chain map in [progression-chains.md](progression-chains.md).
+- Three lotes put their night event on the full moon. The merge gave each its own phase: full moon for the Slime Moon (act 3), third quarter for the Iron Tide (act 2), new moon for the Arcane Convergence (act 4). A new night event must take a free phase; the free phases are listed in progression-chains.md.
+- L15 and L16 both mapped Draconic fusion crafting in the audit. The mapping is kept once, in `progression.d/l15.jsonc` (D-163).
+- The lotes styled their purpose tooltips four different ways. The merge aligned them all to D-106: a gold unlock line, a dark aqua "Used for:" line, a gray mechanic line, and "Serve para:" in Portuguese.
+- Portuguese terms are now consistent: the End is "Fim", ender items are "do Ender", and Draconic items are "draconium", because the mod ships no pt_BR names.
+- Lesson for a P11: give each lote its event slot (moon phase, season) in the charter, and paste the tooltip pattern into every brief.

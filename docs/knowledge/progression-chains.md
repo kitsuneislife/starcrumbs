@@ -1,0 +1,48 @@
+> **Summary.** Every cross-mod progression chain in the pack, act by act: where progress in one mod is the key to another. Built by P10 ([expansion-p10.md](expansion-p10.md)); each act doc holds the details and each chain is enforced by a recipe or gate and checked by `tools/audit/progression.d/l<n>.jsonc`. Use this page to see the whole web before changing a recipe.
+
+# Progression chains
+
+Read each line as "product of mod A → what it unlocks in mod B". The act is the one where the player meets the chain. Decision ids point into [decisions.md](decisions.md).
+
+## Act 1: Spark ([act1-spark.md](act1-spark.md#progression-chains), L11)
+- Tinkers dagger or fillet knife → Farmer's Delight straw → canvas → Create windmill sails (used in Act 2).
+- FD straw → rope → Create rope pulley; FD canvas → Create hose pulley (reachable for the first time).
+- Starfall fallen star and fishing boxes → bottles o' enchanting → Tinkers Experienced.
+- Aquaculture algae → FD organic compost → rich soil → faster kitchen crops.
+
+## Act 2: Smeltery ([act2-smeltery.md](act2-smeltery.md#expansion-p10-l12), L12)
+- Smeltery metal pumped to a Create spout → every Tinkers reinforcement (D-116); the casting-table recipes are gone.
+- Crafts & Additions copper spool and iron rod → Tinkers Magnetic modifier, one coil per level (D-117).
+- Tinkers cast iron pick head and small blade → Create mechanical drill and saw (D-118).
+- Spout with 10 mb of molten iron → andesite alloy from andesite (D-119).
+
+## Act 3: Slime & Brass ([act3-slime-brass.md](act3-slime-brass.md), L13)
+- Botania livingrock slab (pure daisy) → the only Create track sleeper.
+- Tinkers pig iron nugget → the first deployer step of every Create track.
+- Botania manasteel nugget → Create precision mechanism → train controls, factory gauge, mechanical arm, Tinkers Mechanical Arm.
+- Create electron tube → Botania runic altar → runes → the Nether Sigil.
+
+## Act 4: Nether ([act4-nether.md](act4-nether.md#expansion-p10-l14), L14)
+- Botania mana powder → liquid mana in a heated Create mixer (D-135).
+- Liquid mana + molten cobalt + molten arcanium → molten mithril → Iron's upgrade orbs, Wizardry rings, mithril Tinkers parts (D-136).
+- Apotheosis rare and epic material (salvaged affixed gear) → Mystical Agriculture imperium and supremium essence (D-137).
+
+## Act 5: Blaze ([act5-blaze.md](act5-blaze.md#progression-chains), L15)
+- Tinkers blazing blood (1500 °C) → the only fuel that melts draconium → Tinkers material `modpack:draconium`.
+- Crafts & Additions alternators → Draconic fusion injectors → the 12 End portal frames (also a Botania terrasteel ingot and a Create precision mechanism).
+- C&A accumulator → Draconic energy core → Market 100 M FE contract and Workshop Power Bank.
+- Molten draconium → manyullyn without ancient debris.
+
+## Act 6: End ([act6-end.md](act6-end.md), L16)
+- Dragon kill (heart + draconium dust) → awakened draconium by fusion.
+- End city shulker shells → wyvern core → wyvern injectors → the awakening tier.
+- Awakened draconium + blazing blood → Tinkers material `modpack:awakened_draconium`.
+- Awakened draconium → the Last Gate key (D-161).
+- Chaos Guardian → chaos shards → chaotic injector and core → Draconic reactor stabilizers and the Tinkers Chaotic modifier.
+- AE2 autocrafting → draconic cores in bulk → Workshop "The Fusion Line" (D-162).
+
+## Moon calendar (one event per phase)
+- Full moon: the Slime Moon, act 3 (D-130).
+- Third quarter (day % 8 == 2): the Iron Tide, act 2 (D-120).
+- New moon (phase 4): the Arcane Convergence, act 4 (D-139).
+- A future night event takes a free phase (1, 3, 5, 6 or 7) and is added here.

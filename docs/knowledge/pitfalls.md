@@ -29,6 +29,7 @@
 - An event handler is untested until the event fires. Fire it from the server console with `smoke-server.ps1 -Tests` (a file in `tools/tests`) and assert with `execute if ... run say TEST PASS ...`.
 - `event.forEachRecipe` walks only recipes loaded from data packs, not the ones scripts add with `event.custom` or `event.shaped`; those are in `event.addedRecipes`. `tools/audit/dump.js` read only the first until P4, so every `modpack:` recipe reached the audit as an empty recipe with result air.
 - `Math.PI` is undefined in KubeJS 6's Rhino (so `Math.cos(Math.random() * Math.PI)` is NaN, and a NaN passed to a Java `int` throws "Cannot convert NaN"); `Math.random`, `floor` and `sqrt` work. Found in P10-L12.
+- `server.getRecipeManager().getRecipes()` sometimes resolves, from Rhino, to the collection of recipe *types*, so a scan over it sees nothing (the first element is `ae2:entropy`, with no `getResultItem`). It depends on the run, so a test can pass once and fail the next time. Walk `getRecipeIds()` and call `byKey(id).get()` instead, as `tools/audit/dump.js` does (P9-L9, again in P10 at the merge).
 - `DamageSource.getMsgId()` and `EntityType.getCategory()` are not reachable from scripts in this pack; read the damage id from `String(source)` ("DamageSource (<id>)") and use `entity.isMonster()` (P10-L12).
 
 ## FTB Quests 2001.4.x
