@@ -1,0 +1,18 @@
+// P11 lote L18: Act 2 review (docs/knowledge/act2-smeltery.md, "Review (P11, L18)";
+// recipes in kubejs/server_scripts/act2_links.js).
+{
+  "sources": {
+    // A creeper charged by lightning (rods and summer storms, act 2) that
+    // blows up a zombie, skeleton or creeper drops its head: the Act II quest
+    // Heads Will Roll teaches it. The creeper head keys Channeling.
+    "2": ["minecraft:zombie_head", "minecraft:skeleton_skull", "minecraft:creeper_head"]
+  },
+  "expect": {
+    // Magnet upgrades take the electromagnet's copper spool (D-177); the
+    // pickup upgrade below them is act 2 too, so magnets open with the electromagnet.
+    "sophisticatedbackpacks:magnet_upgrade": 2,
+    // Recipes the act 2 quests now teach.
+    "tcintegrations:bronze_ingot": 2, "material:tconstruct:bronze": 2,
+    "modifier:tconstruct:channeling": 2, "modifier:tcintegrations:engineers_goggles": 2
+  }
+}

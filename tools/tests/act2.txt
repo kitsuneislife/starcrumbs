@@ -84,3 +84,9 @@ execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide leaves 
 execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide rose on the full moon
 time set 1000
 forceload remove 32 32 63 63
+
+# Review links (P11-L18, kubejs/server_scripts/act2_links.js): the press ram
+# is an iron hammer head, a press squeezes rotten flesh into leather, magnet
+# upgrades take a copper spool, and the bronze, Channeling and goggles
+# recipes the act 2 quests teach are present. Prints one TEST line each.
+act2 selftest
