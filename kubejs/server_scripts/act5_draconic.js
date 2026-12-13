@@ -102,10 +102,20 @@ ServerEvents.recipes(event => {
   // ------------------------------------------------------ The fusion altar
   // Tier 4 alloys and Create's late parts go into Draconic's own parts, so
   // the altar sits on top of everything this act built.
+  // P11-L21 (D-205): the core's heart is a Botania mana diamond, so every
+  // Draconic part (altar, injectors, pylon, crystals) carries Tinkers,
+  // Draconic and Botania.
   event.remove({ id: 'draconicevolution:components/draconium_core' })
   event.shaped('draconicevolution:draconium_core', ['ABA', 'BCB', 'ABA'], {
-    A: '#forge:ingots/draconium', B: 'tconstruct:hepatizon_ingot', C: '#forge:gems/diamond'
+    A: '#forge:ingots/draconium', B: 'tconstruct:hepatizon_ingot', C: 'botania:mana_diamond'
   }).id('modpack:act5/draconium_core')
+  // P11-L21 (D-206): the energy pylon, the tap of the island's power bank,
+  // takes a Crafts & Additions large connector where it took a diamond.
+  event.remove({ id: 'draconicevolution:machines/energy_pylon' })
+  event.shaped('2x draconicevolution:energy_pylon', ['ABA', 'CDC', 'AEA'], {
+    A: '#forge:ingots/draconium', B: 'minecraft:ender_eye', C: '#forge:gems/emerald',
+    D: 'draconicevolution:draconium_core', E: 'createaddition:large_connector'
+  }).id('modpack:act5/energy_pylon')
   event.remove({ id: 'draconicevolution:machines/crafting_core' })
   event.shaped('draconicevolution:crafting_core', ['ABA', 'BCB', 'ABA'], {
     A: '#forge:storage_blocks/lapis', B: 'create:precision_mechanism', C: 'draconicevolution:draconium_core'
@@ -235,25 +245,43 @@ function cometFor(server, player) {
   return comet
 }
 
+// Comet Night (P11-L21, D-208): Act V's slot in the moon calendar is phase 7,
+// the waxing gibbous moon before the full (day % 8 == 7). That night the cooldown halves and the
+// roll is 1 in 2, so nearly every woken island sees a comet.
+const COMET_NIGHT_PHASE = 7
+const COMET_NIGHT_CHANCE = 1 / 2
+function cometNightOn(day) { return day % 8 == COMET_NIGHT_PHASE }
+function cometNight(server) { return cometNightOn(Math.floor(cometClock(server) / 24000)) }
+
 function cometReady(server, key) {
   const log = cometLog(server)
   if (!log.contains(key)) return true
   const elapsed = cometClock(server) - Number(log.getLong(key))
-  return elapsed < 0 || elapsed >= COMET_COOLDOWN
+  const cooldown = cometNight(server) ? COMET_COOLDOWN / 2 : COMET_COOLDOWN
+  return elapsed < 0 || elapsed >= cooldown
 }
 
-// One check per minute of night: each island at most once.
+// One check per minute of night: each island at most once. The first check of
+// a Comet Night tells every woken player.
 function cometCheck(server) {
   const dayTime = cometClock(server) % 24000
   if (dayTime < 13000 || dayTime > 23000) return
+  const night = cometNight(server)
+  const day = Math.floor(cometClock(server) / 24000)
+  let announce = false
+  if (night && cometLog(server).getLong('#comet_night') != day) {
+    cometLog(server).putLong('#comet_night', day)
+    announce = true
+  }
   const seen = {}
   server.players.forEach(p => {
-    if (!p.stages.has('blaze') || p.isSpectator() || !p.onGround()) return
-    if (String(p.level.dimension) != 'minecraft:overworld') return
+    if (!p.stages.has('blaze') || p.isSpectator()) return
+    if (announce) p.tell(Text.translate('modpack.act5.comet.night').lightPurple())
+    if (!p.onGround() || String(p.level.dimension) != 'minecraft:overworld') return
     const key = islandKey(server, p)
     if (seen[key]) return
     seen[key] = true
-    if (cometReady(server, key) && Math.random() < COMET_CHANCE) cometFor(server, p)
+    if (cometReady(server, key) && Math.random() < (night ? COMET_NIGHT_CHANCE : COMET_CHANCE)) cometFor(server, p)
   })
 }
 
@@ -268,9 +296,23 @@ ServerEvents.tick(event => {
   }
 })
 
+// The core's splitting children are ordinary magma (P11-L21): a slime copies
+// its name and its persistence to the cubes it splits into, which happens
+// after this event, so both are cleared here, whoever killed it. Without this
+// the children carried the "Comet Core" name and never despawned.
+function cometPlainChildren(comet) {
+  try {
+    comet.setCustomName(null)
+    comet.mergeNbt({ PersistenceRequired: false })
+  } catch (err) {
+    console.warn(`act5_draconic: comet children stay named: ${err}`)
+  }
+}
+
 EntityEvents.death('minecraft:magma_cube', event => {
   const comet = event.entity
   if (String(comet.getNbt().get('Tags')).indexOf(COMET_TAG) < 0) return
+  cometPlainChildren(comet)
   const player = event.source.player
   if (!player) return
   const server = event.server
@@ -387,7 +429,13 @@ ServerEvents.commandRegistry(event => {
         cometLog(server).remove(key)
         return waits && ready && cometReady(server, key)
       })
+      check('comet night is moon phase 7', () => cometNightOn(7) && cometNightOn(15) && !cometNightOn(0) && !cometNightOn(2) && !cometNightOn(4))
       results.forEach(line => server.runCommandSilent(`say ${line}`))
+      return 1
+    }))
+    // A comet core over the test area, for tools/tests/act5.txt (its children).
+    .then(Commands.literal('comet_test').executes(ctx => {
+      spawnComet(ctx.source.getServer(), 48.5, 230, 48.5)
       return 1
     }))
     // A comet now, ignoring night and cooldown: for testing and for events.

@@ -62,6 +62,27 @@ execute unless entity @e[type=minecraft:item,x=48,y=230,z=48,distance=..8,nbt={I
 execute if entity @e[type=minecraft:item,x=48,y=230,z=48,distance=..8,nbt={Item:{id:"draconicevolution:draconium_dust"}}] run say TEST FAIL act5 a plain magma cube dropped comet loot
 # The comet command parses: @a is refused as more than one player, as for forge_win.
 act5 comet @a
+# P11-L21: a comet core's children are plain magma (no name, not persistent).
+# A barrier floor holds the core; /kill gives no player, so no comet loot.
+fill 44 228 44 52 228 52 minecraft:barrier
+act5 comet_test
+@wait 20
+kill @e[type=minecraft:magma_cube,tag=act5_comet]
+@wait 40
+execute if entity @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12] run say TEST PASS act5 a slain comet core splits into children
+execute unless entity @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12] run say TEST FAIL act5 a slain comet core left no children
+execute unless entity @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12,nbt={PersistenceRequired:1b}] run say TEST PASS act5 comet children can despawn
+execute if entity @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12,nbt={PersistenceRequired:1b}] run say TEST FAIL act5 comet children never despawn
+scoreboard players set #named act5 0
+execute as @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12] if data entity @s CustomName run scoreboard players add #named act5 1
+execute if score #named act5 matches 0 run say TEST PASS act5 comet children carry no comet name
+execute unless score #named act5 matches 0 run say TEST FAIL act5 comet children still carry the comet name
+execute as @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12] run data merge entity @s {Size:0}
+kill @e[type=minecraft:magma_cube,x=48,y=229,z=48,distance=..12]
+kill @e[type=minecraft:item,x=48,y=229,z=48,distance=..12]
+fill 44 228 44 52 228 52 minecraft:air
+# P11-L21 review: Botania gear gone, mana diamond core, connector pylon, Comet Night phase.
+act5 review_selftest
 forceload remove 32 32 64 64
 # Burning-theme dungeon chests swap to act 5 tables on first open (act5_dungeon_loot.js).
 act5 dungeon_selftest

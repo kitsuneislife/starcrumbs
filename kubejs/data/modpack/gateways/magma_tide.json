@@ -47,7 +47,7 @@
     { "type": "gateways:stack", "stack": { "item": "minecraft:magma_cream", "count": 16 } }
   ],
   "failures": [
-    { "type": "gateways:explosion", "strength": 2.0, "fire": true, "block_damage": false }
+    { "type": "gateways:explosion", "strength": 2.0, "fire": false, "block_damage": false }
   ],
   "rules": {
     "player_damage_only": false,
