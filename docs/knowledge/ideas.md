@@ -241,3 +241,12 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Rumours from the dealer.** The curio dealer sells a "rumour" once a day: a chart to an epic structure (vault, throne, treasure) instead of the nearest landmark. Needs L26's final list for the epic tags. [inferred]
 - **A drifting crown hunt.** A seasonal event where one wild island per server holds a guaranteed crown, announced at dusk with a title card; whoever finds it first gets a sticker. [inferred]
 - **Weather in the Wilds.** Storms over the far islands make wild chests roll an extra goods pool, so a thunderstorm becomes a reason to fly out. [inferred]
+## P13 L28
+<!-- L28: ambience ideas (see ambience.md) -->
+- **Fireflies follow the season.** Particular reads the biome's base temperature, so plains islands get fireflies on winter nights too. A tiny client KubeJS or own-mod hook could hide them outside summer and late spring, making the first firefly night a seasonal event [inferred, needs a client check of winter nights first].
+- **Firefly jar.** Catch fireflies with a glass bottle on summer nights for a soft light block, the cozy deed for the album [inferred; needs a block, lowest rung KubeJS].
+- **Birds over plains.** Cosy Critters only puts birds over forest, taiga and jungle; once its config version is known, add `#c:is_plains` so home islands get birds too [inferred].
+- **Slime trails on the Slime Moon.** Subtle Effects had slime trail particles; a client particle under slimes during the Slime Moon would tie the event to the ambience without the mod [inferred].
+- **Connected paths.** Revisit when Fusion (Forge connected textures) has a path pack, or with our own Fusion-format pack for dirt paths and Create casings [inferred].
+- **Our own AmbientSounds region.** AmbientSounds is data-driven: a "void" region under the islands (low wind and distant chimes) and a hub region with market chatter, shipped as a resource pack [inferred, `assets/ambientsounds/basic` format].
+- **Season-tuned waterfall mist.** Particular cascades in winter could spray snow-coloured mist; config has only one mist colour today [inferred].

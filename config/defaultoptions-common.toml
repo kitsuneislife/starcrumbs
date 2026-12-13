@@ -1,0 +1,5 @@
+# P13 L28 (D-288): resource packs enabled once on the first run of an instance.
+# Keep these file names in step with resourcepacks/*.pw.toml after a packwiz update.
+defaultDifficulty = "NORMAL"
+lockDifficulty = false
+defaultResourcePacks = ["file/Simple Grass Flowers v2.0.0.zip", "file/FreshAnimations_v1.11.2_1.20+.zip"]
