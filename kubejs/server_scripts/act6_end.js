@@ -369,6 +369,12 @@
       tellraw(server, target, { translate: 'modpack.credits.thanks', color: 'gold', bold: true })
       fireworks(server, target, 9)
       if (team != null) target.give(chronicleBook(server, team, lines))
+      // Littlestar's goodbye and the sticker counts (little_star/journey.js).
+      try {
+        global.littleStar.journey.credits(server, target)
+      } catch (err) {
+        console.error(`little_star: credits goodbye failed: ${err}`)
+      }
     })
   }
 
