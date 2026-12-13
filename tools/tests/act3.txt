@@ -155,6 +155,27 @@ kill @e[type=minecraft:slime,x=33,y=201,z=10,distance=..12]
 kill @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..12]
 kill @e[type=minecraft:item,x=33,y=201,z=10,distance=..12]
 fill 30 200 6 37 200 14 minecraft:air
+# The act gate (P11 L19): the Nether sigil lights a complete obsidian frame
+# through the seal, a broken frame stays dark, and plain fire is still sealed
+# afterwards (the sigil's flag does not stay behind).
+fill 40 200 40 43 204 40 minecraft:obsidian
+fill 41 201 40 42 203 40 minecraft:air
+execute positioned 41 201 40 run act3 sigil
+execute if block 41 201 40 minecraft:nether_portal run say TEST PASS the Nether sigil lights a complete frame
+execute unless block 41 201 40 minecraft:nether_portal run say TEST FAIL the Nether sigil did not light the frame
+fill 40 200 40 43 204 40 minecraft:air
+fill 40 200 44 43 204 44 minecraft:obsidian
+fill 41 201 44 42 203 44 minecraft:air
+setblock 43 202 44 minecraft:air
+execute positioned 41 201 44 run act3 sigil
+execute if block 41 201 44 minecraft:air run say TEST PASS the Nether sigil leaves a broken frame dark
+execute unless block 41 201 44 minecraft:air run say TEST FAIL the Nether sigil lit or burned a broken frame
+fill 40 200 44 43 204 44 minecraft:obsidian
+fill 41 201 44 42 203 44 minecraft:air
+setblock 41 201 44 minecraft:fire
+execute unless block 41 201 44 minecraft:nether_portal run say TEST PASS plain fire is still sealed after the sigil
+execute if block 41 201 44 minecraft:nether_portal run say TEST FAIL the seal stayed open after the sigil
+fill 40 200 44 43 204 44 minecraft:air
 # The Freezing Pit, checked after the skeleton spent the steps above in the snow.
 # Vanilla: 140 ticks to freeze, then 300 to convert; wait the rest of it here.
 @wait 460

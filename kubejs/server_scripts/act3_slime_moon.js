@@ -8,7 +8,8 @@
 // island the stage that
 // the repeatable "Slime Moon" quest reads. Slimes never break blocks, so the
 // event is safe for the islands without a griefing guard.
-// Console: /act3 slime_moon start | spawn | claim <player>, /act3 selftest.
+// Console: /act3 slime_moon start | spawn | claim <player>, /act3 selftest,
+// /act3 sigil (lights the frame at the position, act3_slime_brass.js).
 ;(() => {
   const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
@@ -165,6 +166,16 @@
         try { lines = selftest(server) } catch (err) { lines = [`TEST FAIL act3 selftest threw ${err}`] }
         lines.forEach(line => server.runCommandSilent(`say ${line}`))
         return 1
+      }))
+      // P11 L19: lights the obsidian frame at the command's position as the
+      // Nether sigil does (use with "execute positioned"), with no player and
+      // no island to unseal; the console test of the act gate.
+      .then(Commands.literal('sigil').executes(ctx => {
+        let source = ctx.source
+        let v = source.getPosition()
+        let level = source.getLevel()
+        let fire = level.getBlock(Math.floor(v.x()), Math.floor(v.y()), Math.floor(v.z()))
+        return a3LightFrame(source.getServer(), level, fire) ? 1 : 0
       }))
       .then(Commands.literal('slime_moon')
         .then(Commands.literal('start').executes(ctx => {

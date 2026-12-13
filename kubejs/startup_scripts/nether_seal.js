@@ -9,6 +9,10 @@ const SEAL_RADIUS_SQ = 8 * 8
 ForgeEvents.onEvent('net.minecraftforge.event.level.BlockEvent$PortalSpawnEvent', event => {
   let level = event.getLevel()
   let pos = event.getPos()
+  // P11 L19: the sigil sets this server flag while it places its fire
+  // (a3LightFrame in act3_slime_brass.js), so the frame it is used on opens.
+  let server = level.getServer()
+  if (server != null && server.persistentData.getBoolean('netherSigilLighting')) return
   let near = []
   level.players.forEach(player => {
     if (player.blockPosition().distSqr(pos) <= SEAL_RADIUS_SQ) near.push(player)
