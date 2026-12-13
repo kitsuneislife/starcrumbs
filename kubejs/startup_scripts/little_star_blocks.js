@@ -17,7 +17,8 @@ StartupEvents.registry('block', event => {
     .model('modpack:block/star_lamp')
     .item(item => {
       try {
-        item.tooltip(Text.translatable('modpack.star_lamp.tooltip').gray(), Text.translatable('modpack.star_lamp.tooltip2').darkGray())
+        item.tooltip(Text.translate('modpack.star_lamp.tooltip').gray())
+        item.tooltip(Text.translate('modpack.star_lamp.tooltip2').darkGray())
       } catch (err) {
         console.error(`little_star_blocks: tooltip failed: ${err}`)
       }
