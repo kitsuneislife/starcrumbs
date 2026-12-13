@@ -223,5 +223,7 @@
     "milestone": { "en": "%s stickers! Our album is getting heavy.", "pt": "%s figurinhas! Nosso álbum tá ficando pesado." },
     "complete": { "en": "Every sticker. I'll keep this forever.", "pt": "Todas as figurinhas. Vou guardar pra sempre." }
   },
-  "milestones": [9, 18, 27]
+  // Counts that get the milestone line. 18 and 27 are left out: their reward
+  // lines (pennant, lamp; little_star/rewards.js) speak for that moment.
+  "milestones": [9]
 }
