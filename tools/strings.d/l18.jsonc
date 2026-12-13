@@ -1,0 +1,48 @@
+// P11 lote L18: Act 2 review. Purpose tooltips and JEI pages for
+// kubejs/client_scripts/act2_purpose.js (D-106; the P10-L12 tips moved here
+// under modpack.purpose.act2.*).
+{
+  "modpack.purpose.act2.reinforcement": { "en": "Used for: armor protection modifiers", "pt": "Serve para: modificadores de proteção da armadura" },
+  "modpack.purpose.act2.reinforcement.how": { "en": "A Create spout pours the molten metal onto a pattern.", "pt": "Um bico da Create derrama o metal líquido sobre um molde." },
+  "modpack.purpose.act2.emerald_reinforcement": { "en": "Used for: the Reinforced modifier", "pt": "Serve para: o modificador Reforçado" },
+  "modpack.purpose.act2.emerald_reinforcement.how": { "en": "A Create spout pours molten emerald onto an obsidian pane.", "pt": "Um bico da Create derrama esmeralda líquida sobre uma vidraça de obsidiana." },
+  "modpack.purpose.act2.pattern": { "en": "Used for: the Part Builder, and reinforcements under a spout", "pt": "Serve para: o Construtor de Peças e, embaixo de um bico, reforços" },
+  "modpack.purpose.act2.spout": { "en": "Used for: pouring smeltery metal onto belts", "pt": "Serve para: derramar o metal da fundição sobre esteiras" },
+  "modpack.purpose.act2.spout.how": { "en": "Makes andesite alloy and every Tinkers reinforcement.", "pt": "Faz liga de andesito e todos os reforços do Tinkers." },
+  "modpack.purpose.act2.bit": {
+    "en": "Also used for: Create's drill (iron pick head), saw (iron small blade) and press (iron hammer head)",
+    "pt": "Também serve para: a broca (cabeça de picareta), a serra (lâmina pequena) e a prensa (cabeça de martelo) da Create, todas de ferro"
+  },
+  "modpack.purpose.act2.machine_bits": {
+    "en": "Its working part is a Tinkers part cast in iron: a pick head (drill), a small blade (saw) or a hammer head (press).",
+    "pt": "A peça que trabalha é uma peça do Tinkers fundida em ferro: cabeça de picareta (broca), lâmina pequena (serra) ou cabeça de martelo (prensa)."
+  },
+  "modpack.purpose.act2.electromagnet": { "en": "Used for: the Magnetic modifier and backpack magnet upgrades", "pt": "Serve para: o modificador Magnético e os aprimoramentos de ímã da mochila" },
+  "modpack.purpose.act2.electromagnet.how": { "en": "A copper spool and an iron rod make one electromagnet per level.", "pt": "Um carretel de cobre e uma barra de ferro fazem um eletroímã por nível." },
+  "modpack.purpose.act2.compass": {
+    "en": "No longer magnetizes Tinkers tools: use a copper spool and an iron rod.",
+    "pt": "Não magnetiza mais ferramentas do Tinkers: use um carretel de cobre e uma barra de ferro."
+  },
+  "modpack.purpose.act2.andesite": { "en": "Used for: andesite alloy", "pt": "Serve para: liga de andesito" },
+  "modpack.purpose.act2.andesite.how": {
+    "en": "Under a spout with 10 mb of molten iron, in a casting basin, or in a mixer with an iron nugget.",
+    "pt": "Embaixo de um bico com 10 mb de ferro líquido, numa bacia de fundição ou num misturador com uma pepita de ferro."
+  },
+  "modpack.purpose.act2.rotten_flesh": { "en": "Used for: leather, four in a press over a basin", "pt": "Serve para: couro, quatro numa prensa sobre uma bacia" },
+  "modpack.purpose.act2.lightning_rod": { "en": "Used for: storm gold from pigs, and the Channeling modifier", "pt": "Serve para: ouro de tempestade com porcos e o modificador Channeling" },
+  "modpack.purpose.act2.creeper_head": { "en": "Used for: the Channeling modifier on a fishing rod or a javelin", "pt": "Serve para: o modificador Channeling numa vara de pesca ou num dardo" },
+  "modpack.purpose.act2.bronze": { "en": "Used for: Tinkers bronze tools; copper and molten obsidian alloy into it", "pt": "Serve para: ferramentas de bronze do Tinkers; cobre e obsidiana líquida viram essa liga" },
+  "modpack.purpose.act2.goggles": { "en": "Used for: the Engineer's Goggles modifier on a Tinkers helmet", "pt": "Serve para: o modificador Engineer's Goggles (óculos de engenheiro) num capacete do Tinkers" },
+  "modpack.jei.act2.mob_metal": {
+    "en": "Act 2: the island has no ore. A lit smeltery melts any mob that stands or falls inside it. Zombies give iron; drowned (zombies kept under water) give copper; zombified piglins (pigs struck by lightning) give gold; witches give emerald. The Bestiary chapter lists every mob.",
+    "pt": "Ato 2: a ilha não tem minério. Uma fundição acesa derrete qualquer criatura que fique ou caia dentro dela. Zumbis dão ferro; afogados (zumbis mantidos debaixo d'água) dão cobre; piglins zumbificados (porcos atingidos por raio) dão ouro; bruxas dão esmeralda. O capítulo Bestiário lista todas."
+  },
+  "modpack.jei.act2.storm_gold": {
+    "en": "Act 2: in a thunderstorm, lightning that strikes a rod turns nearby pigs into zombified piglins, which melt into gold. Summer is storm season; winter never thunders. A Tinkers fishing rod or javelin with Channeling calls the bolt onto whatever its hook or throw hits, in thunder only.",
+    "pt": "Ato 2: numa tempestade, o raio que cai num para-raios transforma os porcos por perto em piglins zumbificados, que derretem em ouro. O verão é a estação das tempestades; no inverno não troveja. Uma vara de pesca ou um dardo do Tinkers com Channeling chama o raio sobre o que o anzol ou o arremesso acertar, só com trovoada."
+  },
+  "modpack.jei.act2.iron_tide": {
+    "en": "Act 2: the Iron Tide. Claim the Act II quest to call it. Every half-moon night (two nights after the full moon) zombie packs rise on the dark ground around you while you are on your own island, and every monster your smeltery melts counts for the island.",
+    "pt": "Ato 2: a Maré de Ferro. Resgate a missão do Ato II para chamá-la. Toda noite de quarto minguante (duas noites depois da lua cheia), bandos de zumbis surgem no chão escuro ao seu redor enquanto você está na sua própria ilha, e cada monstro que a sua fundição derrete conta para a ilha."
+  }
+}
