@@ -186,15 +186,17 @@ function a3IslandId(server, player) {
   return team != null && !team.isSpawn() ? String(team.getId()) : null
 }
 
-// True when the player stands within 1024 blocks of their own island center
-// (islands sit 8192 apart), so a visitor is never taken for an islander
-// (P11 L19, the Slime Moon).
+// True when the player stands within the home radius of their own island center,
+// so a visitor is never taken for an islander (P11 L19, the Slime Moon).
+// P13 L25 (D-256): half the island distance (128 at 256 apart), from
+// global.commonsHomeRadius in commons.js; it was 1024 when islands sat 8192 apart.
 function a3OnOwnIsland(server, player) {
   let team = A3_SkyblockSavedData.get(server.overworld()).getTeamFromPlayer(player.getUuid())
   if (team == null || team.isSpawn()) return false
   let center = team.getIsland().getCenter()
   let dx = player.x - center.getX(), dz = player.z - center.getZ()
-  return dx * dx + dz * dz <= 1024 * 1024
+  let r = global.commonsHomeRadius ? global.commonsHomeRadius() : 128 // P13 L25
+  return dx * dx + dz * dz <= r * r
 }
 
 function a3UnsealedIslands(server) {

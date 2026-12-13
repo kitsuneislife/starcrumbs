@@ -30,7 +30,6 @@ let A2A_PACK = 2                // zombies per pulse and player
 let A2A_CAP = 16                // tide zombies alive near one player
 let A2A_RIDER = 32              // melts in one tide for act2_tide_rider
 let A2A_WATCH_RANGE_SQ = 64 * 64
-let A2A_HOME_RANGE_SQ = 512 * 512 // P11-L18: tide packs only near the player's own island
 let A2A_TIDE_STAGE = 'act2_iron_tide'
 let A2A_TAG = 'modpack_tide'
 let A2A_MOON_PHASE = 2         // third quarter (see a2aNatural)
@@ -243,8 +242,9 @@ function a2aTideTick(server) {
 }
 
 // P11-L18: the tide only rises around a player on their own island, never at
-// the spawn hub or on an island they visit (D-178). Islands sit 8192 blocks
-// apart, so 512 blocks from the island centre is home and nobody else's.
+// the spawn hub or on an island they visit (D-178).
+// P13 L25 (D-256): home is half the island distance (128 at 256 apart), from
+// global.commonsHomeRadius in commons.js, so it never reaches a neighbour.
 function a2aAtHome(server, player) {
   try {
     let team = A2A_Skyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
@@ -252,7 +252,8 @@ function a2aAtHome(server, player) {
     let center = team.getIsland().getCenter()
     let dx = Number(player.getX()) - center.getX()
     let dz = Number(player.getZ()) - center.getZ()
-    return dx * dx + dz * dz <= A2A_HOME_RANGE_SQ
+    let r = global.commonsHomeRadius ? global.commonsHomeRadius() : 128 // P13 L25
+    return dx * dx + dz * dz <= r * r
   } catch (err) {
     console.error(`act2_automation: home check failed: ${err}`)
     return false

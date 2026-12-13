@@ -3,9 +3,9 @@
 // Every overworld full moon (one night in eight) the chat announces the Slime
 // Moon. During that night a King Slime (a big slime with a name) rises from the
 // slimy grass near each islander standing on their own island's slime farm,
-// with two sky slimes (P11 L19: within 1024 blocks of their own island
-// center). The king drops earth and sky slime crystals (the Tinkers earthslime
-// and skyslime materials, the sky staff) and gives its killer's island the
+// with two sky slimes (P11 L19: within the home radius of their own island
+// center, 128 blocks since P13 L25, D-256). The king drops earth and sky slime
+// crystals (the Tinkers earthslime and skyslime materials, the sky staff) and gives its killer's island the
 // stage that the repeatable "Slime Moon" quest reads. Slimes never break blocks, so the
 // event is safe for the islands without a griefing guard.
 // Console: /act3 slime_moon start | spawn | claim <player>, /act3 selftest,
