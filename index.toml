@@ -541,6 +541,30 @@ file = "kubejs/data/idas/integrated_structure_spawners/dread_citadel.json"
 hash = "aee0147ea94908e0f6717b29e9aaf02074349a7e3cc330ccad2744eb55b75b3b"
 
 [[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/frozen_crypt.json"
+hash = "2f8b4d5e57878ef89ddfb84029bd11e66513d6b4dc226dfa88c6c52f9406123b"
+
+[[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/generic.json"
+hash = "7913c8e9c081f505af3ed7f57adc4dbc0ec0a231ed43a63cec3a9651b1f0a25a"
+
+[[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/pillager.json"
+hash = "39496049d958f1f4c2e613131e15220bd82ac3252668a0c2cda95a550a7b0ded"
+
+[[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/tinkers_workshop.json"
+hash = "39496049d958f1f4c2e613131e15220bd82ac3252668a0c2cda95a550a7b0ded"
+
+[[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/tinkers_workshop_tuff.json"
+hash = "39496049d958f1f4c2e613131e15220bd82ac3252668a0c2cda95a550a7b0ded"
+
+[[files]]
+file = "kubejs/data/idas/integrated_structure_spawners/wizard_tower.json"
+hash = "2f8b4d5e57878ef89ddfb84029bd11e66513d6b4dc226dfa88c6c52f9406123b"
+
+[[files]]
 file = "kubejs/data/idas/loot_tables/chests/archmages_tower/archmages_tower.json"
 hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
 
@@ -595,6 +619,10 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 [[files]]
 file = "kubejs/data/idas/tags/worldgen/biome/has_structure/bygmohogany_biomes.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/idas/worldgen/structure/witches_treestump.json"
+hash = "0aed151e626c8244ef81c0a8ea4335f30e9a5a38d53b463446539446c95b3ed9"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/structure_set/idas_common.json"
