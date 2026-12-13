@@ -106,3 +106,87 @@ Theme 1 dungeon chests swap from the act 3 basic tables to `kubejs/data/modpack/
 - Bastion chests also give the blaze upgrade template, so a bold team can reach the Blaze Enchanter in act 4. Accepted: it is capped at vanilla levels.
 - The burning-chest swap runs on right-click; a hopper or Create funnel that empties a vanilla chest before anyone opens it gets the act 3 roll, and swapping a Lootr chest that one player already opened leaves that player's act 3 inventory [inferred from Lootr and Dimensional Dungeons source; not seen in game].
 - The Debris Board sits 4 blocks above the shared spawn; a team that builds a roof there hides it [inferred].
+
+## Expansion (P10, L15)
+Lote L15 of P10 brought in Draconic Evolution without its gear, as the charter's [Draconic contract](expansion-p10.md#the-draconic-contract-l15-and-l16) asks. Draconium is a Tinkers metal that only blazing blood melts. Fusion crafting is the act's gate machine and drinks Crafts & Additions FE. The energy core is the island's power bank. Decisions D-145 to D-152; sources, the depth audit and dead ends are in the [research note](research/notes/2026-12-12-p10-l15-act5-draconic.md).
+
+### Mods
+| Mod | Version | Side | Role |
+|---|---|---|---|
+| Draconic Evolution | 3.1.2.621 (Modrinth) | both | draconium, fusion crafting, energy core; Act VI tiers belong to L16 |
+| Brandon's Core | 3.2.1.302 (Modrinth) | both | library (energy wrapping, GUIs) |
+| CodeChicken Lib | 4.4.0.528 (Modrinth) | both | library (rendering, packets) |
+
+`config/brandon3055/DraconicEvolution.cfg` ships the file DE writes with one change, `disableLargeReactorBoom = true` (the fallback behind L16's meltdown containment, D-152). The random `serverID` line is left out so each world writes its own. The chaos guardian, its island, the reactor and the awakened and chaotic items keep their defaults for L16.
+
+### Removed (D-145)
+One list in `kubejs/startup_scripts/act5_draconic.js` (`global.act5DraconicRemoved`) drives both the recipe removal (server) and the JEI hiding (client).
+- Removed: every tool, weapon, bow, staff, chestpiece and capacitor (wyvern, draconic, chaotic); all modules and the module core; dislocators and their pedestal, receptacle and inhibitor; the portal; magnets; the generator, grinder, energy transfuser, disenchanter and celestial manipulator; the stabilized spawner, mob soul and creative items.
+- Kept: ores, dust, ingot, nugget and block; the draconium core and wyvern energy core; the crafting core and injectors; the energy core, stabilizers and pylon; crystals and the crystal binder; the draconium chest; flux and fluid gates, potentiometer, rain sensor, entity detectors, infused obsidian, particle generator and info tablet.
+- Untouched for Act VI (L16): the wyvern core (L16 builds it from End materials, which have no source before Act VI), wyvern and higher injectors, awakened and chaotic recipes, the reactor.
+
+### Draconium (D-146, D-147; `kubejs/server_scripts/act5_draconic.js`)
+- **Sources.** Deep Nether ore (y 4 to 16, rare veins) breaks into 2 to 4 dust, so an Act IV team can mine it. Comets, burning dungeon chests (hard table, weight 3, 2 to 5 dust) and the Ancient Forge (6 dust per win) add more. Both stock smelting recipes are gone.
+- **Melting.** At 1300 C, so only blazing blood (1500 C) melts it. Dust, ingot and nugget melt to 90/90/10 mb, a block to 810, and a silk-touched ore to 180 (ore rate). The result is `modpack:molten_draconium` (KubeJS fluid, tag `forge:molten_draconium`, metal tooltip tag).
+- **Casting.** Ingot (gold or sand cast), nugget and block.
+- **Tinkers material `modpack:draconium`.** Data is in `kubejs/data/modpack/tinkering/materials/{definition,stats,traits}/draconium.json`, render info in `kubejs/assets/modpack/tinkering/materials/draconium.json` (violet palette, generated sprites). Tier 4 with the netherite mining tier. Head 1100 durability, 3.0 attack, 9.0 speed. Plating chest 7 armor with 2.5 toughness. Trait Enderference on tools and armor. Parts cast from the fluid; ingots, nuggets and blocks repair.
+- **Manyullyn without debris.** The alloy 180 cobalt + 90 draconium + 100 blazing blood makes 180 manyullyn at 1300 C. That is half the debris rate, but no Ancient Forge is needed, so a team can still reach the power machines.
+- **Ids for L16.** Material `modpack:draconium`, fluid `modpack:molten_draconium`.
+
+### Fusion altar and power bank (D-148, D-149)
+- **Altar parts, rewritten.** The draconium core is 4 draconium ingots, 4 hepatizon ingots and a diamond. The crafting core is lapis blocks, 4 precision mechanisms and a draconium core. The basic crafting injector is diamonds, a draconium core, brass casings and a Crafts & Additions capacitor. Injectors take FE from connectors; the self-test checks the energy capability on a placed injector.
+- **Energy core.** It is a fusion craft: catalyst a CC&A modular accumulator; ingredients 2 wyvern energy cores, 4 draconium ingots and 2 manyullyn ingots; DRACONIUM tier, 1 M FE. Stabilizers, pylon and particle generator keep their stock recipes (draconium and Act IV inputs).
+- **End portal frames.** The shaped recipe `modpack:act5/end_portal_frame` is gone. Instead there is one fusion craft: catalyst a stack of 12 obsidian; ingredients 4 hepatizon ingots, 2 draconium blocks, 1 terrasteel ingot and 1 precision mechanism; 8 M FE; result 12 frames. Tinkers, Botania, Create and Draconic each pay a part of the End.
+
+### How to add a fusion recipe
+1. Write it in a server script with `event.custom({...}).id('modpack:<act>/fusion/<name>')`. L16 uses `kubejs/server_scripts/act6_draconic.js`. The verified JSON shape, with every key, is in the [research note](research/notes/2026-12-12-p10-l15-act5-draconic.md#the-fusion-recipe-json-verified).
+2. One injector per ingredient. `tier` sets the lowest injector tier the craft needs: DRACONIUM for Act V, WYVERN or higher for Act VI. `total_energy` is the FE for the whole craft. A basic-tier craft lasts at least about 30 s, however much power arrives.
+3. The catalyst may be a stack: `{type:'draconicevolution:ingredient_stack', count:N, items:[...]}`. An ingredient that must survive the craft is `{ingredient:{...}, consume:false}`.
+4. To replace a stock recipe, `event.remove({ id: 'draconicevolution:<path>' })` first. Stock ids are `draconicevolution:components/*`, `machines/*` and `tools/*`.
+5. Run `pwsh tools/smoke-server.ps1 -Dump` and `pwsh tools/audit/audit.ps1`. The audit maps the type to the crafting core, the basic injector and the alternator (`progression.d/l15.jsonc`). It does not read `tier`, so a WYVERN recipe should also need an Act VI input.
+
+### Draconic Comets (D-150)
+This is the act's event. Every minute of night, each island checks once: it needs an online member with stage `blaze` standing on the ground in the overworld, two days (48000 ticks) since its last comet, and a 1 in 6 roll.
+- **The comet.** A size-6 magma cube "Comet Core" with 120 health (an attribute modifier, so it survives chunk reloads). It spawns 24 blocks above that member, glows and falls slowly. The island members get a chat line and a title.
+- **The reward.** Killed by a player, it drops 8 to 12 draconium dust and 4 magma cream. The killer's online islanders get stage `act5_comet_slain` (the "Draconic Comet" quest). Its children are ordinary magma cubes.
+- **Island guard.** Nothing is placed, broken or exploded, and there is no lightning. Cooldowns live in `server.persistentData.act5Comets` by island key.
+- **Commands.** `/act5 comet <player>` calls one now (permission 2). `/act5 draconic_selftest` checks the removals, the melting, casting and material recipes, the fluid, the material registry, both fusion recipes, the injector capacitor, the injector's FE capability, a spawned comet's size and health, and the cooldown rule.
+
+### Purpose tooltips
+`kubejs/client_scripts/act5_draconic.js` adds a line to the ore and dust ("Act V: ..."), to the metal and the altar and core parts ("Used for: ..."), to the wyvern core and injector ("Act VI: needs materials from the End"), to the accumulator and to the End portal frame. Strings are in `tools/strings.d/l15.jsonc`.
+
+### Quests
+- **`act5_blaze.jsonc`, rows y 17.5 and 20:**
+  - Dragon-Touched Dust: 8 dust.
+  - Melted at Blood Heat: 4 ingots.
+  - A Metal That Holds: a draconium pick head.
+  - The Fusion Altar: a crafting core and 8 injectors. It teaches the layout, FE, and the same-height stall ([DE #1989](https://github.com/Draconic-Inc/Draconic-Evolution/issues/1989)).
+  - The Island's Battery: core, 4 stabilizers, pylon.
+  - Beyond Draconium (optional; points to Act VI).
+  - Manyullyn Without Debris (optional).
+  - Draconic Comet: a stage task.
+- **Twelve Frames** now depends on The Fusion Altar, and its text describes the fusion craft.
+- **Market:** contract `c_core`, 100,000,000 FE for 28 emeralds and 4 capacitors, opens with The Island's Battery ([hub-market.md](hub-market.md)).
+- **Workshop** (fragment `tools/quests/workshop.l15.jsonc`, band y 44): Power Bank, 25,000,000 FE into a task screen, for 4 accumulators.
+
+### Progression chains
+Each chain below is enforced by a recipe and the audit, and taught by a quest.
+1. Blazing blood (1500 C) → melts draconium (1300 C) → the Tinkers material `modpack:draconium`.
+2. Crafts & Additions capacitor and alternator FE → fusion injectors → the 12 End portal frames, which also take a Botania terrasteel ingot and a Create precision mechanism.
+3. Crafts & Additions accumulator → Draconic energy core → the Market's 100 M FE contract and the Workshop's Power Bank.
+4. Molten draconium → manyullyn without ancient debris.
+
+### Tests and audit
+- `tools/tests/act5.txt`: `act5 draconic_selftest` (it discards its own comet, so no death runs), a check that the comet is gone, a plain magma cube that drops no comet loot when killed, and `act5 comet @a` (parses; refused as more than one player).
+- `tools/audit/progression.d/l15.jsonc`:
+  - Station: `draconicevolution:fusion_crafting` takes the crafting core, the basic injector and the alternator.
+  - Sources at Act IV: the Nether ore and the dust.
+  - Expected at Act V: the ingot, the fluid, the material, the draconium core, crafting core, basic injector, energy core, pylon and stabilizer.
+
+### Open risks (L15)
+- The comet's look, its fall and its fight are tuned on paper; it has not been seen in a client [unverified in game].
+- The comet reward path (a player kill: dust, cream, chat line, stage) runs only with a player online; the console tests cover the spawn, the health, the cooldown and a plain cube's death, not the reward [unverified in game].
+- The energy core multiblock, the pylon and the fusion layout are stock Draconic, not played here. The pylon unlinking report ([#1809](https://github.com/Draconic-Inc/Draconic-Evolution/issues/1809)) concerns large cores.
+- On 1.21.1, an energy core stored in AE2 spatial storage crashes the server ([#1931](https://github.com/Draconic-Inc/Draconic-Evolution/issues/1931)). AE2 arrives in Act VI. Not reproduced on 1.20.1 [unverified].
+- The Tinkers material sprites are generated from the render info at runtime, and the material has no book page [unverified in a client].
+- The rare Nether veins are the only dust source before Act V, so a team that never digs at y 4 to 16 reaches draconium through comets and the Forge instead. That is by design, but it is slower [needs playtest].

@@ -109,6 +109,20 @@
 			tasks: [{ id: "5D81704404C3761E", type: "item", item: "irons_spellbooks:mithril_ingot", count: 16L }]
 			rewards: [{ id: "14A0B0ED5B0EDFD8", type: "item", item: "irons_spellbooks:upgrade_orb", count: 1 }, { id: "7C8BDFAD498EB912", type: "xp", xp: 200 }]
 		}
+		{
+			id: "460C7FF1E38EFFE5"
+			x: 0.0d
+			y: 44.0d
+			shape: "rsquare"
+			size: 1.25d
+			icon: "draconicevolution:energy_core"
+			title: "{modpack.quest.workshop.l15_power_bank.title}"
+			subtitle: "{modpack.quest.workshop.l15_power_bank.subtitle}"
+			description: ["{modpack.quest.workshop.l15_power_bank.desc0}", "{modpack.quest.workshop.l15_power_bank.desc1}"]
+			dependencies: ["0A06AEEFA74CFAD8", "41505536947E4204"]
+			tasks: [{ id: "52D5A2A40CA97DEC", type: "forge_energy", value: 25000000L }]
+			rewards: [{ id: "4AFA409A61C57150", type: "item", item: "createaddition:modular_accumulator", count: 4 }, { id: "6082E07F04034904", type: "xp_levels", xp_levels: 5 }]
+		}
 	]
 	quest_links: [ ]
 }

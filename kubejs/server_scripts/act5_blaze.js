@@ -47,13 +47,8 @@ ServerEvents.tick(event => {
 // ------------------------------------------------------------------ Recipes
 ServerEvents.recipes(event => {
   // The Twelve-Eyed Gate: a void world has no stronghold, so the team forges
-  // the twelve frames itself. Hepatizon needs blazing-blood heat (1400 C),
-  // which ties the End to this act; the eyes stay sealed until the Act V gate.
-  event.shaped('minecraft:end_portal_frame', [' P ', 'OHO', 'OOO'], {
-    P: 'minecraft:ender_pearl',
-    O: 'minecraft:obsidian',
-    H: 'tconstruct:hepatizon_ingot'
-  }).id('modpack:act5/end_portal_frame')
+  // the twelve frames itself, in one fusion craft since P10 (act5_draconic.js,
+  // D-149); the eyes stay sealed until the Act V gate.
 
   // Blood Calls Blood: superheated mixing turns lava into blazing blood, but
   // only with blood already in the basin. The first blood is still a heart;

@@ -66,6 +66,7 @@
   "rewards": [
     { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 4 } },
     { "type": "gateways:stack", "stack": { "item": "minecraft:netherite_upgrade_smithing_template", "count": 1 } },
+    { "type": "gateways:stack", "stack": { "item": "draconicevolution:draconium_dust", "count": 6 } },
     { "type": "gateways:command", "command": "act5 forge_win <summoner>", "desc": "modpack.gateway.forge_board" }
   ],
   "failures": [

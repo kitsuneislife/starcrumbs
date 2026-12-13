@@ -120,3 +120,11 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Built: Storm Night.** One islander keeps the pig pen while another stands at the smeltery when lightning makes gold. [conversion hook console-tested; the pair check needs players]
 - **Built: Further together.** Two islanders within 32 blocks in the Nether, a pocket dungeon or the End. [needs players]
 - **To consider:** a shared tool: a quest for a Tinkers tool that reaches level 6 while used by two players (TLA keeps XP on the tool, so passing it around works) [unverified].
+
+## Draconic in Act 5 (built in P10-L15, see [act5-blaze.md](act5-blaze.md#expansion-p10-l15))
+- **Built: Draconium as a Tinkers metal.** Rare Nether dust that only blazing blood melts; tier 4 with Enderference. D-146, D-147
+- **Built: The fusion altar as the gate machine.** Injectors drink Crafts & Additions FE; the twelve End portal frames are one 8 M FE craft. D-148, D-149
+- **Built: Draconic Comets.** A glowing comet core falls on a woken island some nights and pays draconium dust. D-150
+- **To consider: comet showers.** During a Serene Seasons winter, or after an Ancient Forge win, a short window of more frequent comets, announced to the whole server [unverified balance].
+- **To consider: a draconium modifier.** Draconium blocks as a Tinkers ability modifier (for example "Dragonsight": glowing on hit) once Act VI decides its own draconic modifiers, so the two lotes do not collide.
+- **To consider: fused Tinkers upgrades.** A fusion craft that turns a Tinkers tool with five modifiers into one with an extra slot, paid in FE: the altar becoming Tinkers' late-game workbench.

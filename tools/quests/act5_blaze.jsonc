@@ -562,15 +562,15 @@
       "key": "frames",
       "x": 12, "y": 7.5, "shape": "circle",
       "icon": "minecraft:end_portal_frame",
-      "deps": ["hepatizon", "netherite"],
+      "deps": ["hepatizon", "netherite", "fusion_altar"],
       "title": { "en": "Twelve Frames", "pt": "Doze Molduras" },
       "description": {
         "en": [
-          "There is no stronghold in the sky, so you forge the portal yourselves: each &6End portal frame&r takes an ender pearl, a hepatizon ingot and five obsidian.",
+          "There is no stronghold in the sky, so you forge the portal yourselves, in one &6fusion craft&r: twelve obsidian on the crafting core, and eight injectors holding four hepatizon ingots, two draconium blocks, a terrasteel ingot and a precision mechanism. It drinks &68,000,000 FE&r: a quarter hour of one alternator, or moments from a charged energy core.",
           "Lay them as a ring of twelve, every frame facing in, with the corners left empty."
         ],
         "pt": [
-          "Não existe fortaleza no céu, então vocês forjam o portal: cada &6moldura do portal do End&r leva uma pérola do End, um lingote de hepatizon e cinco obsidianas.",
+          "Não existe fortaleza no céu, então vocês forjam o portal numa só &6fusão&r: doze obsidianas no núcleo de fusão e oito injetores com quatro lingotes de hepatizon, dois blocos de draconium, um lingote de terraço e um mecanismo de precisão. Ela bebe &68.000.000 FE&r: um quarto de hora de um alternador, ou instantes de um núcleo de energia carregado.",
           "Montem um anel de doze, todas viradas para dentro, com os cantos vazios."
         ]
       },
@@ -715,6 +715,180 @@
       },
       "tasks": [ { "type": "item", "item": "create_enchantment_industry:blaze_enchanter" } ],
       "rewards": [ { "type": "xp_levels", "value": 5 } ]
+    },
+    // ------------------------------------------- Draconium and fusion (P10-L15)
+    // Rows y 17.5 and 20. Draconic Evolution without its gear: draconium is a
+    // Tinkers metal, the fusion altar is the act's FE-hungry gate machine and
+    // the energy core is the island's power bank (act5_draconic.js, D-145..D-150).
+    {
+      "key": "draconium_dust",
+      "x": 2, "y": 17.5, "shape": "circle",
+      "icon": "draconicevolution:draconium_dust",
+      "deps": ["white_hot"],
+      "title": { "en": "Dragon-Touched Dust", "pt": "Pó Tocado pelo Dragão" },
+      "description": {
+        "en": [
+          "Deep in the Nether, between the lava sea and the bedrock (y 4 to 16), a few rare veins of &6draconium ore&r hide in the netherrack. Each block breaks into two to four &6draconium dust&r, more with Fortune.",
+          "Dust also falls from &6Draconic Comets&r, burning dungeon chests and the Ancient Forge.",
+          "&7No furnace turns it into metal. It waits for the white-hot forge.&r"
+        ],
+        "pt": [
+          "No fundo do Nether, entre o mar de lava e a rocha-mãe (y 4 a 16), alguns veios raros de &6minério de draconium&r se escondem na netherrack. Cada bloco se quebra em dois a quatro &6pós de draconium&r, mais com Fortuna.",
+          "O pó também cai de &6Cometas Dracônicos&r, baús de masmorras ardentes e da Forja Ancestral.",
+          "&7Nenhuma fornalha o transforma em metal. Ele espera pela forja incandescente.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:draconium_dust", "count": 8 } ],
+      "rewards": [ { "type": "xp_levels", "value": 2 } ]
+    },
+    {
+      "key": "draconium_ingot",
+      "x": 4, "y": 17.5,
+      "icon": "draconicevolution:draconium_ingot",
+      "deps": ["draconium_dust", "blood_calls_blood"],
+      "title": { "en": "Melted at Blood Heat", "pt": "Derretido no Calor do Sangue" },
+      "description": {
+        "en": [
+          "Draconium melts at &61300 degrees&r: only &6blazing blood&r is hot enough. Melt the dust in the smeltery and cast &6draconium ingots&r, nuggets or blocks.",
+          "A silk-touched ore melts into two ingots' worth, like any Tinkers ore."
+        ],
+        "pt": [
+          "O draconium derrete a &61300 graus&r: só o &6sangue flamejante&r é quente o bastante. Derreta o pó na fundição e despeje &6lingotes de draconium&r, pepitas ou blocos.",
+          "Um minério colhido com toque de seda rende dois lingotes, como qualquer minério do Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "draconicevolution:draconium_ingot", "count": 4 } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "draconium_part",
+      "x": 6, "y": 17.5,
+      "icon": "tconstruct:pick_head",
+      "deps": ["draconium_ingot"],
+      "title": { "en": "A Metal That Holds", "pt": "Um Metal que Segura" },
+      "description": {
+        "en": [
+          "Draconium is a tier-four &6Tinkers material&r: fast heads, sturdy limbs and plating with toughness.",
+          "Its trait is &6Enderference&r: what it strikes cannot teleport away, a good answer to the endermen and shulkers of the End you are about to open.",
+          "&7Cast any part from molten draconium, or repair with ingots.&r"
+        ],
+        "pt": [
+          "Draconium é um &6material do Tinkers&r de nível quatro: cabeças rápidas, braços firmes e placas com resistência.",
+          "Seu traço é &6Enderferência&r: o que ele acerta não consegue se teletransportar, uma boa resposta aos endermen e shulkers do End que vocês estão para abrir.",
+          "&7Despeje qualquer peça com draconium derretido, ou conserte com lingotes.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:pick_head", "nbt": "{Material:\"modpack:draconium\"}" } ],
+      "rewards": [ { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "draconium_manyullyn",
+      "x": 4, "y": 20, "shape": "circle", "optional": true,
+      "icon": "tconstruct:manyullyn_ingot",
+      "deps": ["draconium_ingot", "manyullyn"],
+      "title": { "en": "Manyullyn Without Debris", "pt": "Manyullyn sem Detritos" },
+      "description": {
+        "en": [
+          "Pour &6cobalt&r, &6molten draconium&r and &6blazing blood&r into the same smeltery and they alloy into manyullyn: 180 cobalt, 90 draconium and 100 blood make 180 manyullyn.",
+          "Half the yield of the debris alloy, but no Ancient Forge between you and your power machines."
+        ],
+        "pt": [
+          "Despeje &6cobalto&r, &6draconium derretido&r e &6sangue flamejante&r na mesma fundição e eles viram manyullyn: 180 de cobalto, 90 de draconium e 100 de sangue dão 180 de manyullyn.",
+          "Metade do rendimento da liga com detritos, mas sem a Forja Ancestral entre vocês e suas máquinas de energia."
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 1 } ]
+    },
+    {
+      "key": "draconic_comet",
+      "x": 2, "y": 20, "shape": "hexagon",
+      "icon": "minecraft:magma_cream",
+      "deps": ["draconium_dust"],
+      "title": { "en": "Draconic Comet", "pt": "Cometa Dracônico" },
+      "subtitle": { "en": "Event · some nights", "pt": "Evento · em algumas noites" },
+      "description": {
+        "en": [
+          "On some nights, once your island burns with blazing blood, a &6comet core&r falls from the sky above one of you: a huge magma cube wrapped in draconic fire, drifting down slowly and glowing through walls.",
+          "Kill it for a handful of &6draconium dust&r and magma cream. Its splitting children are ordinary magma for the queen's slime.",
+          "&7At most one comet per island every two days. It never breaks a block.&r"
+        ],
+        "pt": [
+          "Em algumas noites, quando sua ilha já arde com sangue flamejante, um &6núcleo de cometa&r cai do céu sobre um de vocês: um cubo de magma enorme envolto em fogo dracônico, descendo devagar e brilhando através das paredes.",
+          "Mate-o para ganhar um punhado de &6pó de draconium&r e creme de magma. Os filhotes que ele solta são magma comum para o slime da rainha.",
+          "&7No máximo um cometa por ilha a cada dois dias. Ele nunca quebra um bloco.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "act5_comet_slain" } ],
+      "rewards": [ { "type": "item", "item": "draconicevolution:draconium_dust", "count": 4 }, { "type": "xp_levels", "value": 4 } ]
+    },
+    {
+      "key": "fusion_altar",
+      "x": 8, "y": 17.5, "shape": "rsquare", "size": 1.5,
+      "icon": "draconicevolution:crafting_core",
+      "deps": ["draconium_ingot", "alternator", "precision"],
+      "title": { "en": "The Fusion Altar", "pt": "O Altar de Fusão" },
+      "description": {
+        "en": [
+          "Draconic's &6fusion crafting&r is this act's gate machine. Place the &6crafting core&r, then &6injectors&r facing it in straight lines, two to sixteen blocks away. Put the catalyst in the core, one ingredient in each injector, and start it from the core's screen.",
+          "Each injector holds a Crafts & Additions capacitor and drinks &6Forge Energy&r: wire it with connectors from your alternators or an accumulator. The core charges every injector before it fuses, so the energy has to keep arriving.",
+          "&7Recipes show in JEI under Fusion Crafting, with their total energy. Keep a second altar off the same height nearby: its injectors can stall each other.&r"
+        ],
+        "pt": [
+          "A &6fusão&r do Draconic é a máquina-portão deste ato. Coloque o &6núcleo de fusão&r e depois &6injetores&r virados para ele em linha reta, de dois a dezesseis blocos de distância. Ponha o catalisador no núcleo, um ingrediente em cada injetor, e comece pela tela do núcleo.",
+          "Cada injetor tem um capacitor do Crafts & Additions e bebe &6Forge Energy&r: ligue-o com conectores aos seus alternadores ou a um acumulador. O núcleo carrega cada injetor antes de fundir, então a energia precisa continuar chegando.",
+          "&7As receitas aparecem no JEI em Fusion Crafting, com a energia total. Não ponha um segundo altar perto na mesma altura: os injetores podem travar um ao outro.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "draconicevolution:crafting_core" },
+        { "type": "item", "item": "draconicevolution:basic_crafting_injector", "count": 8 }
+      ],
+      "rewards": [ { "type": "item", "item": "createaddition:connector", "count": 8 }, { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "energy_core",
+      "x": 10, "y": 17.5, "shape": "rsquare", "size": 1.25,
+      "icon": "draconicevolution:energy_core",
+      "deps": ["fusion_altar"],
+      "title": { "en": "The Island's Battery", "pt": "A Bateria da Ilha" },
+      "description": {
+        "en": [
+          "Fuse an &6accumulator&r into an &6energy core&r: the island's power bank, holding tens of millions of FE in tier one.",
+          "Build it as a multiblock: the core, four &6stabilizers&r around it and, for higher tiers, the frame of blocks its build guide shows. An &6energy pylon&r moves FE in and out; the core screen shows where it goes.",
+          "&7Fill it with alternators all night and empty it into a fusion craft in seconds.&r"
+        ],
+        "pt": [
+          "Funda um &6acumulador&r num &6núcleo de energia&r: o banco de energia da ilha, com dezenas de milhões de FE no primeiro nível.",
+          "Monte-o como uma multiestrutura: o núcleo, quatro &6estabilizadores&r em volta e, nos níveis maiores, a moldura de blocos que o guia de construção mostra. Um &6pilão de energia&r põe e tira FE; a tela do núcleo mostra onde ele vai.",
+          "&7Encha-o com alternadores a noite toda e esvazie numa fusão em segundos.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "item", "item": "draconicevolution:energy_core" },
+        { "type": "item", "item": "draconicevolution:energy_core_stabilizer", "count": 4 },
+        { "type": "item", "item": "draconicevolution:energy_pylon" }
+      ],
+      "rewards": [ { "type": "item", "item": "createaddition:capacitor", "count": 4 }, { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "wyvern_teaser",
+      "x": 12, "y": 17.5, "shape": "circle", "optional": true,
+      "icon": "draconicevolution:wyvern_core",
+      "deps": ["energy_core"],
+      "title": { "en": "Beyond Draconium", "pt": "Além do Draconium" },
+      "description": {
+        "en": [
+          "The &6wyvern core&r needs what only the End holds, and the End is not yours yet. Wyvern injectors, the reactor and the chaos-touched metals wait for &6Act VI&r.",
+          "&7Your energy core and altar carry over: everything bigger is built on them.&r"
+        ],
+        "pt": [
+          "O &6núcleo de serpe&r precisa do que só o End guarda, e o End ainda não é seu. Injetores de serpe, o reator e os metais do caos esperam pelo &6Ato VI&r.",
+          "&7Seu núcleo de energia e seu altar continuam: tudo maior é construído sobre eles.&r"
+        ]
+      },
+      "tasks": [ { "type": "checkmark" } ],
+      "rewards": [ { "type": "xp_levels", "value": 1 } ]
     }
   ]
 }
