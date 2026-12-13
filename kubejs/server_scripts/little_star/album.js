@@ -142,20 +142,28 @@
 
   // Quest triggers: a quest from the album's list completed by the island.
   FTBQuestsEvents.completed(event => {
-    const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
-    const key = BY_QUEST[code]
-    if (!key) return
-    event.onlineMembers.forEach(p => award(p, key))
+    try {
+      const code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
+      const key = BY_QUEST[code]
+      if (!key) return
+      event.onlineMembers.forEach(p => award(p, key))
+    } catch (err) {
+      console.error(`little_star: album quest trigger failed: ${err}`)
+    }
   })
 
   // A fallen star in the inventory: the first wish; renamed after her: a secret.
   PlayerEvents.inventoryChanged(event => {
-    const item = event.item
-    if (item == null || item.id != FALLEN_STAR) return
-    award(event.player, 'wish_caught')
-    if (item.hasCustomHoverName()) {
-      const name = String(item.getHoverName().getString()).trim().toLowerCase()
-      if (HER_NAMES.indexOf(name) >= 0) award(event.player, 'her_name')
+    try {
+      const item = event.item
+      if (item == null || String(item.id) != FALLEN_STAR) return
+      award(event.player, 'wish_caught')
+      if (item.hasCustomHoverName()) {
+        const name = String(item.getHoverName().getString()).trim().toLowerCase()
+        if (HER_NAMES.indexOf(name) >= 0) award(event.player, 'her_name')
+      }
+    } catch (err) {
+      console.error(`little_star: album inventory trigger failed: ${err}`)
     }
   })
 
@@ -181,14 +189,19 @@
           global.littleStar.say(ctx.source.getPlayerOrException(), Arguments.STRING.getResult(ctx, 'key'))
           return 1
         })))
-      // Test only: empties the island's album, takes the stages back and
-      // resets the album chapter's quest progress.
+      // Test only: empties the island's album and the trigger state of its
+      // deeds (moons, feasts, pantry), takes the stages back from the members
+      // online and resets their album chapter. Stickers whose trigger stage a
+      // member still holds come back on the next sweep (5 s), lines included;
+      // members offline keep their album_ stages.
       .then(Commands.literal('reset').requires(op).executes(ctx => {
         const player = ctx.source.getPlayerOrException()
         const island = islandOf(player)
         if (island == null) return 0
-        root(player.server).getCompound('album').put(island, {})
-        root(player.server).getCompound('moons').putInt(island, 0)
+        const ls = root(player.server)
+        ls.getCompound('album').put(island, {})
+        ls.getCompound('moons').putInt(island, 0)
+        ;['feasts', 'pantry'].forEach(name => { if (ls.contains(name)) ls.getCompound(name).remove(island) })
         membersOnline(player.server, island).forEach(p => {
           DATA.stickers.forEach(s => p.stages.remove(`album_${s.key}`))
           player.server.runCommandSilent(`ftbquests change_progress ${p.getName().getString()} reset ${DATA.chapter}`)
