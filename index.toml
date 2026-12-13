@@ -233,48 +233,68 @@ file = "kubejs/assets/modpack/lang/pt_br.json"
 hash = "416095cf707e6e8de27e5442afbbd4795b5d824a30def80f5a927641bc5f1c25"
 
 [[files]]
+file = "kubejs/assets/modpack/textures/gui/coin.png"
+hash = "2f9cd6bfb50ad775701800d7d1b5fc6670a2ed34a0de947c641650129ea54521"
+
+[[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_0.png"
-hash = "1ffeaea36a207fc0d09ebe901e62c4c5cf2162932aac9212344f1ed201eba892"
+hash = "468ebd7f7b954512c374d019e66b61ff9fe86ea98ed9c98db49bb0c7f5278df7"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_1.png"
-hash = "ba33bedbb8b401d28171f0f857a708e4f31e50ea8791a631570c889125615794"
+hash = "9b5a6826b9f9bda05f3c07ce0f3fec9cb54e7e07278a27eb450ffacc4012878d"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_2.png"
-hash = "46461f0cb65c824a67939c6471722e6c6711158929c5f6a687a0034d7b2a5cf1"
+hash = "32e5b29fa6a0a35342c69b5185e8f274785dd16af1215468f8282323e284e910"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_3.png"
-hash = "dda0f3b63ee82e2db3a9fbd7ad048e0937bddcaf3fdf3d83027ac823893cb835"
+hash = "d00a7c6e678f48929ed9845be74259e5b0fabe45033fc4f5f6b5a9201793b313"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_4.png"
-hash = "623ff3af8a5220a6f4da1ed15c0adff749fcb962f3e2309b1718b5d65264275e"
+hash = "48eb8292b6b32579d9a5b2aa5878cc4ae54532a7733149c1f08b1d3b9ab77fab"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_5.png"
-hash = "f4ca4aff04014cef357240d43ba3a200ce02a2f53701201c4949676d5561567b"
+hash = "e793cc24c142b802c6d19b7ea4519a25ffafb869fa022b250c69484b5563548e"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_6.png"
-hash = "19e66dd2a069256a3587e3e49269e8eb377ad6a8b496dbf17bab7219a67d2ee9"
+hash = "1e44c2b5783789e38bb4d9ce812218ec5edaeacb7e1c2d22e547ce0110f9130f"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/moon_7.png"
-hash = "b1ee5c148f1c147a237441db025a9b65d1b7cbd071a73d9a9fef2223ecf6e0e1"
+hash = "975278a36d6763e88ff57fe9388c07ed9ef80e623c2d3c8889dffa0c4d1f3667"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/rain.png"
-hash = "e6cbc9baa5ee3e4b2c3927d20699adb84edc533385fdf001403c282f42a39c81"
+hash = "655bbbff2c005e4cd4ae854061babffb5d9bed4584cf1963f156966bb3a0a0c2"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/sky/snow.png"
+hash = "a6af1b7901c7ab2bcf8a63328dc500195e0bc2c1cc71faf5091d6cf80aace415"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/storm.png"
-hash = "9394a2f7480287f8c314a3764a0641df91ea40ccae8bff055268bcc3cecca61a"
+hash = "2dd83a3d4b4c8f759a7dfd4d48475f4e3de8fd9e73dc711fbd9157dd07dbae67"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/gui/sky/sun.png"
-hash = "c74b9cca768a4e881df0cfee3e72f0ddc5fbc2fe73f5d45a81791d6deffa093d"
+hash = "14c1aa3dc197ff1bb651310ef494b00dd135d07f30cce91538b2970d34971746"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/sky/window_day.png"
+hash = "48ea56b346bcd22f74a8ba05955b794d4054e87b7355f22b74de2bb941fe0f1a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/sky/window_night.png"
+hash = "eb18ef8860fa35207f7edc4bc3c399467b1d3012e956d04b215538a3ea4d6f8c"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/gui/sky/window_sky.png"
+hash = "1c4cfbdb2f47acb1190fc2119df36a43ae9b8921bfb0d0ecc42d7e6860371bba"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -602,7 +622,7 @@ hash = "58774fbb54302841c7f68cb566c01e053412a1e259ed81eb7ee0e04657c103c6"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "df699cb28d0d1f13256d53b2bcbd5b191f7faa67971ff90051a5ab98a1867fff"
+hash = "4cd00e4f70f900411a4c45b269d2518d48d466ec973b488ce6edc2fd8d76bba6"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
