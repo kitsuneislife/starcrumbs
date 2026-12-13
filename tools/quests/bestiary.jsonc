@@ -121,7 +121,7 @@
       "title": { "en": "Enderman", "pt": "Enderman" },
       "description": {
         "en": ["Do not look it in the eye. Melts into &5liquid ender&r. Its pearls teleport you, and later open far stranger doors."],
-        "pt": ["Não olhe nos olhos dele. Derrete em &5ender líquido&r. As pérolas te teletransportam e, mais à frente, abrem portas bem mais estranhas."]
+        "pt": ["Não olhe nos olhos dele. Derrete em &5Ender líquido&r. As pérolas te teletransportam e, mais à frente, abrem portas bem mais estranhas."]
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:enderman", "value": 3 } ],
       "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 2 } ]
@@ -560,7 +560,7 @@
       "title": { "en": "Mutant Enderman", "pt": "Enderman Mutante" },
       "description": {
         "en": ["Four arms, thrown blocks and clones. Melts into &5liquid ender&r, a pearl's worth every few hits."],
-        "pt": ["Quatro braços, blocos arremessados e clones. Derrete em &5ender líquido&r, o valor de uma pérola a cada poucos golpes."]
+        "pt": ["Quatro braços, blocos arremessados e clones. Derrete em &5Ender líquido&r, o valor de uma pérola a cada poucos golpes."]
       },
       "tasks": [ { "type": "kill", "entity": "mutantmonsters:mutant_enderman", "value": 1 } ],
       "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 4 } ]

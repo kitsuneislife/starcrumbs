@@ -13,7 +13,7 @@
       "title": { "en": "Endermite", "pt": "Endermite" },
       "description": {
         "en": ["Sometimes crawls out where an ender pearl lands. Melts into &5molten ender&r, a few drops per hit. Endermen hate it on sight."],
-        "pt": ["Às vezes sai rastejando de onde uma pérola do Fim cai. Derrete em &5ender líquido&r, algumas gotas por golpe. Endermen odeiam ele à primeira vista."]
+        "pt": ["Às vezes sai rastejando de onde uma pérola do Ender cai. Derrete em &5Ender líquido&r, algumas gotas por golpe. Endermen odeiam ele à primeira vista."]
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:endermite", "value": 3 } ],
       "rewards": [ { "type": "item", "item": "minecraft:ender_pearl", "count": 2 } ]
