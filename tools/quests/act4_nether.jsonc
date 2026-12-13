@@ -259,7 +259,7 @@
           "Build a pickaxe with one of them. Hand in any Tinkers pickaxe."
         ],
         "pt": [
-          "Cabeças de cobalto e de bronze de ametista (e de aço de slime e ferro-porco, do ato do slime) mineram no &bnível diamante&r: obsidiana e destroços antigos.",
+          "Cabeças de cobalto e de bronze de ametista (e de aço de slime e ferro-porco, do ato do slime) mineram no &bnível diamante&r: obsidiana e detritos ancestrais.",
           "Monte uma picareta com uma delas. Entregue qualquer picareta do Tinkers."
         ]
       },
@@ -278,7 +278,7 @@
           "Deep in the Nether, near the lava sea, lie the &8ancient debris&r. Smelted into scrap they make the eyes that find Cataclysm's arenas, and netherite."
         ],
         "pt": [
-          "No fundo do Nether, perto do mar de lava, ficam os &8destroços antigos&r. Fundidos em sucata, fazem os olhos que acham as arenas do Cataclysm, e netherita."
+          "No fundo do Nether, perto do mar de lava, ficam os &8detritos ancestrais&r. Fundidos em sucata, fazem os olhos que acham as arenas do Cataclysm, e netherita."
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:netherite_scrap", "count": 2 } ],

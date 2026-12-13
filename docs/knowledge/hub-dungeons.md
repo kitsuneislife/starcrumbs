@@ -27,7 +27,7 @@ Bosses: Ignis and the Netherite Monstrosity (act 4) pay an advanced key per repe
 | `salvage`, `reforge` | 0 | Apotheosis materials, simple reforging table | gem dust, 5 levels |
 | `ignis_rekindled`, `monstrosity_rematch` | 2 | repeatable boss kills | advanced key per teammate |
 | `ignis_book`, `monstrous_hat` | 2 | optional spell gear | 5 levels each |
-| `burning_delve` | 4 | repeatable, bell + 2 pearls + 4 blaze rods | burning key per teammate |
+| `burning_delve` | 4 | repeatable, bell + 2 pearls + 4 blaze rods | burning key per teammate; its chests pay act 5 loot (D-093) |
 | `guardian` | 6 | optional, Ender Guardian kill | 5 levels |
 
 The Bestiary gains `l8_mimic` (`tools/quests/bestiary.l8.jsonc`, row 16.5).

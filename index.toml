@@ -182,11 +182,11 @@ hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "e833024bffa5872f7b9f50036e555db4769b8572016b0bc89948b635c55dee7d"
+hash = "38118c482676d92b0cd95efb3cd147b587d1518ec90691a5bd8ecb0c9854ea86"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "0ec2d1721c05715fc9ec44869b53bf4861fff74bbc8e35f24db5737207fb351f"
+hash = "3ffd544847a54c51acf8dfd098c2f8e4c581bcfdcd6f85a8282df1bb00a43b34"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
