@@ -14,7 +14,7 @@
       "title": { "en": "Neighbours", "pt": "Vizinhos" },
       "description": {
         "en": ["Islands in the Commons sit about 256 blocks apart, so the next one is in sight. Pay a visit: stand at the middle of another island. Bring a cake; it is only polite."],
-        "pt": ["As ilhas dos Commons ficam a uns 256 blocos umas das outras, então a próxima está à vista. Faça uma visita: fique no meio de outra ilha. Leve um bolo; é o mínimo."]
+        "pt": ["As ilhas dos Comuns ficam a uns 256 blocos umas das outras, então a próxima está à vista. Faça uma visita: fique no meio de outra ilha. Leve um bolo; é o mínimo."]
       },
       "tasks": [ { "type": "gamestage", "stage": "coop_neighbours" } ],
       "rewards": [ { "type": "item", "item": "minecraft:cake", "count": 1 }, { "type": "xp_levels", "value": 2 } ]

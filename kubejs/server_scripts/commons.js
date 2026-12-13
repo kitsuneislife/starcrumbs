@@ -55,10 +55,14 @@
 
   function now(server) { return Number(server.tickCount) }
 
+  // coop_bridge and coop_lights are album stickers (sky_road, sky_lights):
+  // the album speaks for them, so Littlestar never says two lines at once.
+  let SPOKEN = { coop_neighbours: true }
+
   function stage(player, name) {
     if (player.stages.has(name)) return
     player.stages.add(name)
-    global.littleStar.say(player, `modpack.commons.${name}`)
+    if (SPOKEN[name]) global.littleStar.say(player, `modpack.commons.${name}`)
     try {
       Java.loadClass('dev.ftb.mods.ftbquests.quest.task.StageTask').checkStages(player)
     } catch (err) {

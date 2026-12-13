@@ -187,7 +187,7 @@
 			description: ["{modpack.quest.wilds.waystone.desc0}"]
 			dependencies: ["6C7404ACC001CD2A"]
 			optional: true
-			tasks: [{ id: "5868C924155E35E2", type: "checkmark" }]
+			tasks: [{ id: "5868C924155E35E2", type: "gamestage", stage: "wilds_waystone" }]
 			rewards: [{ id: "09990496758515E8", type: "xp", xp: 50 }]
 		}
 	]

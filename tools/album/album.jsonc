@@ -23,6 +23,7 @@
     { "key": "together", "icon": "minecraft:cake", "title": { "en": "Together", "pt": "Juntos" } },
     { "key": "legends", "icon": "minecraft:nether_star", "title": { "en": "Legends", "pt": "Lendas" } },
     { "key": "wilds", "icon": "modpack:wayfinder_village", "title": { "en": "The Wilds", "pt": "As Terras Selvagens" } },
+    { "key": "archipelago", "icon": "minecraft:filled_map", "title": { "en": "The Archipelago", "pt": "O Arquipélago" } },
     { "key": "secrets", "icon": "minecraft:spyglass", "title": { "en": "Secrets", "pt": "Segredos" } }
   ],
   "stickers": [
@@ -168,6 +169,18 @@
       "title": { "en": "Fellowship", "pt": "Irmandade" },
       "hint": { "en": "The last gate closes best with friends.", "pt": "O último portão fecha melhor com amigos." },
       "line": { "en": "We did it together. I'll never forget.", "pt": "A gente fez juntos. Nunca vou esquecer." } },
+    // P13-L29: the Commons co-op stages of kubejs/server_scripts/commons.js
+    // (D-260); the sticker line is Littlestar's only line for them.
+    { "key": "sky_road", "page": "together", "icon": "minecraft:oak_planks",
+      "trigger": { "stage": "coop_bridge" },
+      "title": { "en": "Bridge Builders", "pt": "Construtores de Pontes" },
+      "hint": { "en": "Build a way across to a neighbour.", "pt": "Constrói um caminho até um vizinho." },
+      "line": { "en": "A road across the sky! Wheee!", "pt": "Uma estrada no céu! Uhuu!" } },
+    { "key": "sky_lights", "page": "together", "icon": "minecraft:lantern",
+      "trigger": { "stage": "coop_lights" },
+      "title": { "en": "Lights Across the Sky", "pt": "Luzes Pelo Céu" },
+      "hint": { "en": "Light the road to the neighbours at night.", "pt": "Ilumina o caminho dos vizinhos à noite." },
+      "line": { "en": "Now they can see us from home!", "pt": "Agora eles nos veem lá de casa!" } },
 
     // ------------------------------------------------------------ legends
     { "key": "rematch", "page": "legends", "icon": "minecraft:netherite_sword",
@@ -203,7 +216,7 @@
 
     // -------------------------------------------------------------- wilds
     // P13-L27 (docs/knowledge/hub-wilds.md). The stages come from
-    // wilds_guides.js and wilds_loot.js; the waystone waits for P13-L25.
+    // wilds_guides.js, wilds_loot.js and waystones.js.
     { "key": "wilds_first_flight", "page": "wilds", "icon": "minecraft:feather",
       "trigger": { "stage": "wilds_far" },
       "title": { "en": "Past the Horizon", "pt": "Além do Horizonte" },
@@ -239,11 +252,35 @@
       "title": { "en": "A Full Map", "pt": "Um Mapa Completo" },
       "hint": { "en": "Follow a village, a dungeon and a chart.", "pt": "Segue bússolas de vila, masmorra e carta." },
       "line": { "en": "Every needle followed. You're a legend!", "pt": "Toda agulha seguida. Você é lenda!" } },
-    { "key": "wilds_waystone", "page": "wilds", "icon": "waystones:waystone", "planned": true,
-      "trigger": { "script": "planned: P13-L25 wild waystones (attune one on a wild island)" },
+    { "key": "wilds_waystone", "page": "wilds", "icon": "waystones:waystone",
+      "trigger": { "stage": "wilds_waystone" },
       "title": { "en": "A Stone That Remembers", "pt": "Uma Pedra Que Lembra" },
       "hint": { "en": "Attune a waystone on a wild island.", "pt": "Sintoniza uma pedra-guia numa ilha selvagem." },
       "line": { "en": "Now the far island is one step away.", "pt": "Agora a ilha distante fica a um passo." } },
+
+    // -------------------------------------------------------- archipelago
+    // P13-L29: wonders of the merged world. The stages come from
+    // kubejs/server_scripts/archipelago_deeds.js.
+    { "key": "all_aboard", "page": "archipelago", "icon": "create:propeller",
+      "trigger": { "stage": "wilds_airship" },
+      "title": { "en": "All Aboard!", "pt": "Todos a Bordo!" },
+      "hint": { "en": "Some villages float with no island at all.", "pt": "Tem vila que flutua sem ilha nenhuma." },
+      "line": { "en": "A village that flies! Just like me!", "pt": "Uma vila que voa! Igualzinho a mim!" } },
+    { "key": "tinkers_workshop", "page": "archipelago", "icon": "tconstruct:tinker_station",
+      "trigger": { "stage": "wilds_workshop" },
+      "title": { "en": "The Tinker's Workshop", "pt": "A Oficina do Funileiro" },
+      "hint": { "en": "Far away, a tinker left a workshop behind.", "pt": "Lá longe, um funileiro deixou a oficina." },
+      "line": { "en": "Tools everywhere! Careful, they're sharp.", "pt": "Ferramenta pra todo lado! Cuidado." } },
+    { "key": "bazaar", "page": "archipelago", "icon": "minecraft:red_banner",
+      "trigger": { "stage": "wilds_bazaar" },
+      "title": { "en": "The Bazaar", "pt": "O Bazar" },
+      "hint": { "en": "A market under awnings, very far away.", "pt": "Um mercado de toldos, bem longe." },
+      "line": { "en": "So many stalls! I want everything.", "pt": "Quanta barraca! Quero tudo." } },
+    { "key": "warm_night", "page": "archipelago", "icon": "minecraft:glowstone_dust",
+      "trigger": { "stage": "warm_night" },
+      "title": { "en": "A Warm Night", "pt": "Uma Noite Morna" },
+      "hint": { "en": "Stay out in the grass on a summer night.", "pt": "Fica na grama numa noite de verão." },
+      "line": { "en": "Shh... crickets. Are those fireflies?", "pt": "Shh... grilos. Aquilo são vaga-lumes?" } },
 
     // ------------------------------------------------------------ secrets
     { "key": "her_name", "page": "secrets", "icon": "modpack:fallen_star", "secret": true,
