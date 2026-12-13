@@ -323,6 +323,11 @@ hash = "8dd23156830a68809e6449dbd64b83a47de1b1fa36c95785662ce5d04b39102b"
 metafile = true
 
 [[files]]
+file = "mods/create-wizardry.pw.toml"
+hash = "39bb49bbc9d9dae23c1d5313b52b9faeb36dcc0e08bfb56b2d109d5fb32a20eb"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
 metafile = true
