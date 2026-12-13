@@ -27,7 +27,7 @@ Rewards are time savers (warp scrolls, ender pearls, homeward pearls, fire resis
 - Each stage add calls FTB Quests' `StageTask.checkStages` so the quest completes at once.
 
 ## Travel between islands
-Islands sit 8192 blocks apart (`world.json5`), so walking is not an option. `/skyblock visit` has a 3600-tick cooldown and only reaches islands whose team opened visits. Waystones (D-055) are the lasting link: a waystone you touched on a friend's island brings you back any time, and same-colored sharestones link for everyone. Waystones never cross dimensions, so the Nether and End seals still hold.
+Islands sat 8192 blocks apart until P13; since L25 they sit 256 apart in the Commons (D-253, [world-commons.md](world-commons.md)), so neighbours can bridge across and the co-op quests of `coop.l25.jsonc` reward it. `/skyblock visit` has a 3600-tick cooldown and only reaches islands whose team opened visits. Waystones (D-055) are the lasting link: a waystone you touched on a friend's island brings you back any time, and same-colored sharestones link for everyone. Waystones never cross dimensions, so the Nether and End seals still hold.
 
 ## Layout for other lotes
 This file uses x 0 to 8, y -2 to 4.5 (*Copy That* at 6, 4.5). Other lotes add co-op quests with a fragment `{ "extends": "coop", ... }` in their own band, with `deps` on `together`:

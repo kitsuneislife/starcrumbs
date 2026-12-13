@@ -214,3 +214,11 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 
 ## The Archipelago (proposed 2026-12-13, D-242)
 - **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]
+
+## P13 L25 (the Commons, see [world-commons.md](world-commons.md))
+- **Commons lighthouse.** A beacon-like lamp on each island's highest block that neighbours see at night as a coloured dot, coloured by the island's banner [inferred].
+- **Housewarming basket.** The first visit to a new neighbour's island drops a small basket (bread, seeds, a flower) for the host, once per pair of islands [inferred].
+- **Commons mailbox.** A shared Create postbox at the hub that routes parcels to every island's station by name, the town post office of the ring [inferred; needs the train network of D-260].
+- **Bridge festival.** One day a season the Almanac calls "Bridge Day": islands linked by a lit bridge get lanterns hung on it and fireworks at its middle [inferred].
+- **Tide totem far from the centre.** With a 128-block home radius, an Iron Tide farm must sit near the island; a totem item that moves the tide's centre to where it stands, inside the home cell, would let players lay out bigger farms [inferred].
+- **Wilds waystone hunt.** The first wild waystone found by each island names itself after that island ("Oakhaven's Lookout"), so the Wilds map fills with island names [inferred].
