@@ -1,0 +1,48 @@
+// Littlestar's journey lines (little_star/journey.js, lote F): one or two lines
+// per act gate, finale step, side chapter and Ascension tier, plus her goodbye
+// in the credits. At most 70 characters a line, in both languages.
+{
+  "modpack.littlestar.journey.act1.1": { "en": "Your first fire is lit. I watched every spark of it.", "pt": "A primeira chama acesa. Vi cada faísca, desde a primeira noite." },
+  "modpack.littlestar.journey.act1.2": { "en": "Now the smeltery wants metal. It has odd ideas where from.", "pt": "Agora a fundição quer metal, e tem ideias estranhas de onde tirar." },
+  "modpack.littlestar.journey.act2.1": { "en": "Iron from monsters, gold from storms. A forge from thin air.", "pt": "Ferro de monstros, ouro de tempestade. Uma forja do nada." },
+  "modpack.littlestar.journey.act2.2": { "en": "Something green and bouncy waits next, and shiny brass.", "pt": "Vem aí algo verde e saltitante, e latão brilhante." },
+  "modpack.littlestar.journey.act3.1": { "en": "Slime, brass and a little mana. The old seal never stood a chance.", "pt": "Slime, latão e um tiquinho de mana. O selo nem teve chance." },
+  "modpack.littlestar.journey.act3.2": { "en": "Beyond it, a hot red place. Stay close, I can feel it humming.", "pt": "Do outro lado, um lugar quente e vermelho. Fiquem perto de mim." },
+  "modpack.littlestar.journey.act4.1": { "en": "You walked into the fire and came home. I peeked through my hands.", "pt": "Vocês entraram no fogo e voltaram. Eu espiei entre os dedos." },
+  "modpack.littlestar.journey.act4.2": { "en": "Next the forge burns hotter than ever. Mind your eyebrows.", "pt": "Agora a forja arde como nunca. Cuidado com as sobrancelhas." },
+  "modpack.littlestar.journey.act5.1": { "en": "Twelve eyes, all open. You built a door to the edge of everything.", "pt": "Doze olhos abertos. Vocês construíram uma porta pro fim de tudo." },
+  "modpack.littlestar.journey.act5.2": { "en": "On the other side it is quiet, and very old. I'll hum to be brave.", "pt": "Do outro lado é quieto e muito antigo. Vou cantarolar pra ter coragem." },
+  "modpack.littlestar.journey.act6.1": { "en": "The island runs itself now. I just sit and watch it hum along.", "pt": "A ilha agora anda sozinha. Eu só fico olhando ela zumbir." },
+  "modpack.littlestar.journey.act6.2": { "en": "One last door waits, and it opens only for all of you together.", "pt": "Falta uma última porta, e ela só abre para vocês, juntos." },
+  "modpack.littlestar.journey.key": { "en": "Six acts, one key. It is warm, like everything you made.", "pt": "Seis atos, uma chave. Ela é quentinha, como tudo que fizeram." },
+  "modpack.littlestar.journey.fellowship": { "en": "Every one of you, crowned. That is the best sky I have seen.", "pt": "Todos coroados. Esse é o melhor céu que eu já vi." },
+  "modpack.littlestar.journey.homeward.1": { "en": "Home again, where I fell. Rest, eat, then open the gate together.", "pt": "De volta ao lugar onde eu caí. Comam, descansem, e abram juntos." },
+  "modpack.littlestar.journey.homeward.2": { "en": "I can't fight. But I'll shine as hard as I can.", "pt": "Eu não sei lutar. Mas vou brilhar o mais forte que eu puder." },
+  "modpack.littlestar.journey.victory.1": { "en": "It's over! The gate is closed and you are all still standing.", "pt": "Acabou! O portal fechou e vocês continuam de pé." },
+  "modpack.littlestar.journey.victory.2": { "en": "Look at the sky. I think it is looking back.", "pt": "Olhem pro céu. Acho que ele está olhando de volta." },
+  "modpack.littlestar.journey.epilogue": { "en": "A monument with your names. Claim your story when you are ready.", "pt": "Um monumento com os seus nomes. Peguem a história quando quiserem." },
+  "modpack.littlestar.journey.after": { "en": "The island is yours. If you miss the fight, the Ascension waits.", "pt": "A ilha é de vocês. Se sentirem falta da luta, a Ascensão espera." },
+
+  "modpack.littlestar.journey.bestiary.in": { "en": "I'll keep a page for every monster you meet. Even the rude ones.", "pt": "Guardo uma página pra cada monstro que encontrarem. Até os rudes." },
+  "modpack.littlestar.journey.bestiary.cap": { "en": "A wall of trophies! The skeleton looks a bit smug up there.", "pt": "Uma parede de troféus! O esqueleto parece meio convencido ali." },
+  "modpack.littlestar.journey.seasons.in": { "en": "The almanac knows the seasons. I just know which smell best.", "pt": "O almanaque conhece as estações. Eu só sei quais cheiram melhor." },
+  "modpack.littlestar.journey.seasons.cap": { "en": "A kitchen machine. Please do not feed it any stars.", "pt": "Uma máquina de cozinha. Por favor, não coloquem estrelas nela." },
+  "modpack.littlestar.journey.market.in": { "en": "A market! I have no emeralds, but I love the bargaining.", "pt": "Uma feira! Não tenho esmeraldas, mas adoro a pechincha." },
+  "modpack.littlestar.journey.market.cap": { "en": "Fluix by the hundred. The whole market is talking about you.", "pt": "Cristais fluix aos montes. A feira só fala de vocês." },
+  "modpack.littlestar.journey.coop.in": { "en": "Friends make the island brighter. I notice these things.", "pt": "Amigos deixam a ilha mais brilhante. Eu reparo nessas coisas." },
+  "modpack.littlestar.journey.coop.cap": { "en": "Together, all the way to the End. I rode in your pocket.", "pt": "Juntos até o Fim. Eu fui escondida no bolso de vocês." },
+  "modpack.littlestar.journey.dungeons.in": { "en": "Dungeons: dark, dusty, and full of chests that bite. Careful.", "pt": "Masmorras: escuras, empoeiradas, e com baús que mordem. Cuidado." },
+  "modpack.littlestar.journey.dungeons.cap": { "en": "The last guard before the gate is down. I hid, but I cheered.", "pt": "O último guardião caiu. Eu me escondi, mas torci bastante." },
+  "modpack.littlestar.journey.workshop.in": { "en": "A workshop! Everything clanks here, and I love it.", "pt": "Uma oficina! Tudo faz clanc aqui, e eu adoro." },
+  "modpack.littlestar.journey.workshop.cap": { "en": "A reactor grid. Even my glow feels small beside it.", "pt": "Uma rede de reatores. Até o meu brilho fica pequeno perto dela." },
+
+  "modpack.littlestar.journey.tier1": { "en": "A first tier! The gate keeps asking for more, and you keep giving.", "pt": "O primeiro nível! O portal pede mais, e vocês dão." },
+  "modpack.littlestar.journey.tier2": { "en": "Ten waves, one run. I ran out of points to count on.", "pt": "Dez ondas numa corrida só. Acabaram as pontinhas pra contar." },
+  "modpack.littlestar.journey.tier3": { "en": "Three tiers. Hardly anyone gets this far, you know.", "pt": "Três níveis. Quase ninguém chega aqui, sabiam?" },
+  "modpack.littlestar.journey.tier4": { "en": "The summit. I'm too proud to hum properly.", "pt": "O cume. Estou orgulhosa demais pra cantarolar direito." },
+
+  "modpack.littlestar.journey.credits.bye.1": { "en": "That was the whole story. I was there for all of it.", "pt": "Essa foi a história toda. Eu estive aqui o tempo todo." },
+  "modpack.littlestar.journey.credits.bye.2": { "en": "Thank you for taking me along. I'll keep every sticker safe.", "pt": "Obrigada por me levarem junto. Guardo cada figurinha com carinho." },
+  "modpack.littlestar.journey.credits.bye.3": { "en": "Now I'm a little sleepy... goodnight, island.", "pt": "Agora estou com soninho... boa noite, ilha." },
+  "modpack.littlestar.journey.credits.count": { "en": "%s: %s gold stars", "pt": "%s: %s estrelas douradas" }
+}
