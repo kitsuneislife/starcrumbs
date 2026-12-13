@@ -1656,5 +1656,19 @@
   "modpack.act5.board.title": "Ancient Forge · wins per island",
   "modpack.act5.board.empty": "No island has beaten the Forgemaster yet.",
   "modpack.act5.board.win": "%s beat the Ancient Forge. Island %s now has %s wins.",
-  "modpack.act5.board.no_island": "Only players with an island count on the Debris Board."
+  "modpack.act5.board.no_island": "Only players with an island count on the Debris Board.",
+  "modpack.sky.moon.0": "Slime Moon",
+  "modpack.sky.moon.1": "Star Shower",
+  "modpack.sky.moon.2": "Iron Tide",
+  "modpack.sky.moon.3": "Waning Moon",
+  "modpack.sky.moon.4": "Convergence",
+  "modpack.sky.moon.5": "Crescent Moon",
+  "modpack.sky.moon.6": "Half Moon",
+  "modpack.sky.moon.7": "Comet Night",
+  "modpack.sky.locked": "???",
+  "modpack.sky.status.tonight": "tonight",
+  "modpack.sky.status.now": "is rising now!",
+  "modpack.sky.status.quiet": "a quiet night",
+  "modpack.sky.status.mystery": "something stirs...",
+  "modpack.sky.status.clouded": "hidden by clouds"
 }

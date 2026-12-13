@@ -1656,5 +1656,19 @@
   "modpack.act5.board.title": "Forja Ancestral · vitórias por ilha",
   "modpack.act5.board.empty": "Nenhuma ilha venceu o Mestre da Forja ainda.",
   "modpack.act5.board.win": "%s venceu a Forja Ancestral. A ilha %s agora tem %s vitórias.",
-  "modpack.act5.board.no_island": "Só jogadores com ilha contam no Placar de Detritos."
+  "modpack.act5.board.no_island": "Só jogadores com ilha contam no Placar de Detritos.",
+  "modpack.sky.moon.0": "Lua de Slime",
+  "modpack.sky.moon.1": "Chuva Estelar",
+  "modpack.sky.moon.2": "Maré de Ferro",
+  "modpack.sky.moon.3": "Lua Minguante",
+  "modpack.sky.moon.4": "Convergência",
+  "modpack.sky.moon.5": "Lua Crescente",
+  "modpack.sky.moon.6": "Meia-lua",
+  "modpack.sky.moon.7": "Noite do Cometa",
+  "modpack.sky.locked": "???",
+  "modpack.sky.status.tonight": "esta noite",
+  "modpack.sky.status.now": "acontecendo!",
+  "modpack.sky.status.quiet": "noite tranquila",
+  "modpack.sky.status.mystery": "algo se aproxima...",
+  "modpack.sky.status.clouded": "céu encoberto"
 }

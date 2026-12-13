@@ -1,0 +1,19 @@
+// P12: sky and HUD polish. Text for kubejs/server_scripts/sky_hud.js, the moon
+// plaque under the Stardew HUD (docs/knowledge/polish-p12.md). Names are short:
+// the plaque's text panel is about 80 px wide at 0.75 scale.
+{
+  "modpack.sky.moon.0": { "en": "Slime Moon", "pt": "Lua de Slime" },
+  "modpack.sky.moon.1": { "en": "Star Shower", "pt": "Chuva Estelar" },
+  "modpack.sky.moon.2": { "en": "Iron Tide", "pt": "Maré de Ferro" },
+  "modpack.sky.moon.3": { "en": "Waning Moon", "pt": "Lua Minguante" },
+  "modpack.sky.moon.4": { "en": "Convergence", "pt": "Convergência" },
+  "modpack.sky.moon.5": { "en": "Crescent Moon", "pt": "Lua Crescente" },
+  "modpack.sky.moon.6": { "en": "Half Moon", "pt": "Meia-lua" },
+  "modpack.sky.moon.7": { "en": "Comet Night", "pt": "Noite do Cometa" },
+  "modpack.sky.locked": { "en": "???", "pt": "???" },
+  "modpack.sky.status.tonight": { "en": "tonight", "pt": "esta noite" },
+  "modpack.sky.status.now": { "en": "is rising now!", "pt": "acontecendo!" },
+  "modpack.sky.status.quiet": { "en": "a quiet night", "pt": "noite tranquila" },
+  "modpack.sky.status.mystery": { "en": "something stirs...", "pt": "algo se aproxima..." },
+  "modpack.sky.status.clouded": { "en": "hidden by clouds", "pt": "céu encoberto" }
+}
