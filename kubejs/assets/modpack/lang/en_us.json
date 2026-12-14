@@ -1794,6 +1794,7 @@
   "item.modpack.sculptor_call.tooltip": "Blow it on your island: the Sculptor comes to set his climbing test.",
   "modpack.creatures.sculptor.overworld": "The Sculptor only answers on the islands.",
   "modpack.creatures.sculptor.busy": "The Sculptor is already here.",
+  "modpack.creatures.sculptor.room": "The Sculptor needs firm ground and room where you look.",
   "modpack.creatures.sculptor.arrives": "The Sculptor answers. Talk to him to take his test.",
   "modpack.hub.sign.1": "Welcome to",
   "modpack.hub.sign.2": "The Commons",

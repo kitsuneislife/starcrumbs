@@ -103,6 +103,18 @@ function creaturesSculptorNear(player) {
   return found > 0
 }
 
+// Solid ground under x, y, z and three free blocks above it.
+function creaturesSculptorRoom(level, x, y, z) {
+  let BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+  let bx = Math.floor(x), by = Math.floor(y), bz = Math.floor(z)
+  let ground = level.getBlockState(new BlockPos(bx, by - 1, bz))
+  if (ground.isAir() || !ground.blocksMotion()) return false
+  for (let dy = 0; dy < 3; dy++) {
+    if (level.getBlockState(new BlockPos(bx, by + dy, bz)).blocksMotion()) return false
+  }
+  return true
+}
+
 ItemEvents.rightClicked(CREATURES_SCULPTOR_CALL, event => {
   let player = event.player
   let level = event.level
@@ -120,6 +132,12 @@ ItemEvents.rightClicked(CREATURES_SCULPTOR_CALL, event => {
     let look = player.getLookAngle()
     let x = player.x + look.x() * 4
     let z = player.z + look.z() * 4
+    // He needs ground and room where he lands: off a rim he would fall into
+    // the void, against a wall he would stand inside it, and the call is spent.
+    if (!creaturesSculptorRoom(level, x, player.y, z)) {
+      player.setStatusMessage(Text.translate('modpack.creatures.sculptor.room').gray())
+      return
+    }
     let sculptor = level.createEntity('mowziesmobs:sculptor')
     sculptor.setPos(x, player.y, z)
     sculptor.addTag(CREATURES_BOSS_TAG)

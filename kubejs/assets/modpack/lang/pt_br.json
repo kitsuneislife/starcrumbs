@@ -1794,6 +1794,7 @@
   "item.modpack.sculptor_call.tooltip": "Sopre na sua ilha: o Escultor vem propor o desafio de escalada.",
   "modpack.creatures.sculptor.overworld": "O Escultor só atende nas ilhas.",
   "modpack.creatures.sculptor.busy": "O Escultor já está aqui.",
+  "modpack.creatures.sculptor.room": "O Escultor precisa de chão firme e espaço para onde você olha.",
   "modpack.creatures.sculptor.arrives": "O Escultor atende. Fale com ele para fazer o desafio.",
   "modpack.hub.sign.1": "Boas-vindas a",
   "modpack.hub.sign.2": "The Commons",

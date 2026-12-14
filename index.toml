@@ -358,11 +358,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "9accb74e4e8f4ca166a981ab791019c494faa20e1f99d984c5b9496ba4e52c3d"
+hash = "c18b4988403b5a38ed9177a6a1d48a4f1450d4e1155c443ca05dfe27a89a9190"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "e26feef1aa301dd1cf7697e8e39bff9d62d4b3323e5b46df44f74276f92f86b8"
+hash = "5722f0db085fc7930015cb74cf7af131e83126dc903e3e508627dcd86d6a5227"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -2262,7 +2262,7 @@ hash = "d43dc10a0c572706a22c81509794d0f3bb0e120acd295ff69ae8f7e218883cb2"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_bosses.js"
-hash = "e484475aa24bce4d6edb8a72978481da9ffdd1e018da6055a56b48cffc5e74b5"
+hash = "af991db57470b541847368d75c5a1700dd626fc90ab8993da89c08aaae142fe3"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_gates.js"
@@ -2274,7 +2274,7 @@ hash = "af1cc9ce6da618b384ebe487c91aa1b17b825e003a585c9c7b8a8da6e0cbd1d9"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "fa7e2dd0399880df2792db4bf997d967cf96f7e9a6b28c944d0b0941e289e77c"
+hash = "6206777078cb3a9351ef4f14fe4741dd81fa2e28ef86be2384b8cb8ede1306f7"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"

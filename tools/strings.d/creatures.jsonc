@@ -12,5 +12,6 @@
   "item.modpack.sculptor_call.tooltip": { "en": "Blow it on your island: the Sculptor comes to set his climbing test.", "pt": "Sopre na sua ilha: o Escultor vem propor o desafio de escalada." },
   "modpack.creatures.sculptor.overworld": { "en": "The Sculptor only answers on the islands.", "pt": "O Escultor só atende nas ilhas." },
   "modpack.creatures.sculptor.busy": { "en": "The Sculptor is already here.", "pt": "O Escultor já está aqui." },
+  "modpack.creatures.sculptor.room": { "en": "The Sculptor needs firm ground and room where you look.", "pt": "O Escultor precisa de chão firme e espaço para onde você olha." },
   "modpack.creatures.sculptor.arrives": { "en": "The Sculptor answers. Talk to him to take his test.", "pt": "O Escultor atende. Fale com ele para fazer o desafio." }
 }

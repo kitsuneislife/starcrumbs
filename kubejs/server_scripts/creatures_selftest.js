@@ -45,6 +45,9 @@
     Object.keys(CREATURES_BOSS_GATES).forEach(g =>
       check(`${g} pearl recipe is loaded`, () => recipe(CREATURES_BOSS_GATES[g].id)))
     check('sculptor call recipe is loaded', () => recipe('modpack:act3/sculptor_call'))
+    // The Commons sky between homes is void: no room for the Sculptor there.
+    check('the sculptor is not called over the void', () =>
+      !creaturesSculptorRoom(server.overworld(), 64.5, 100, 64.5))
     check('new boss weapon recipes are gone', () =>
       ['cataclysm:soul_render', 'cataclysm:smithing/cursium_helmet', 'cataclysm:black_steel_sword', 'cataclysm:astrape',
         'cataclysm:laser_gatling', 'cataclysm:weapon_infusion/void_forge', 'mowziesmobs:naga_fang_dagger'].every(id => !recipe(id)))
