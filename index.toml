@@ -34,7 +34,7 @@ hash = "9113868bf60fa36145c0d1030f16fa5b9a4b10fb619519e8e3d9286db1b323e0"
 
 [[files]]
 file = "config/chunksfadein.properties"
-hash = "096f804ff18708ff42936cc7d8b52682fd0e2e7512f3bfbfa6df6710ad04b707"
+hash = "e8d711257638edb59c9a629c2b3eac91325179cd50439233b4e432fa675a096a"
 
 [[files]]
 file = "config/cosycritters.json"
