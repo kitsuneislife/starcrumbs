@@ -1665,6 +1665,14 @@ file = "kubejs/data/modpack/loot_tables/wilds/rare_act6.json"
 hash = "ae8ce6b4b9bfee646513a0c4c180522d38aac6ba5c0fa5ed444f3b47c0613ea1"
 
 [[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/wilds_structure_trails.json"
+hash = "332345eaf7dac67e552ae26abecdcde0dbb84f7958fcefbb8b97cbf999a16e34"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/wilds_village_roads.json"
+hash = "80e10811df711185c60e5b3d360e93c8a0f99ee413d7bfd9fb24b7b007b0ecf0"
+
+[[files]]
 file = "kubejs/data/modpack/tags/items/wilds/decor.json"
 hash = "5af20b1f36e7c3a32da421de3396b20ec47b600face0eb0e1b21fb341315af9f"
 
@@ -1967,6 +1975,10 @@ hash = "30620bfee6499da9313a287f60c5b5ec4be3ea8a2851d09e4e989b0cf3746282"
 [[files]]
 file = "kubejs/data/modpack/worldgen/processor_list/wilds/hoard_swap.json"
 hash = "1f512a8f0319e98eaa2f75c2dfe394fcc8ac18a3ec628b3fc2ffebab8bec9176"
+
+[[files]]
+file = "kubejs/data/moogs_paths/tags/worldgen/biome/has_no_paths.json"
+hash = "d02d611e42cbc8dcbf1f92de310dfb0357aa9345712c440c9524597c6cd31051"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
@@ -2717,6 +2729,11 @@ metafile = true
 [[files]]
 file = "mods/mowzies-mobs.pw.toml"
 hash = "0e6b04ea03c95a193b564aee5c67b8912c52c1de61cd2bd43222c494e26bbbe9"
+metafile = true
+
+[[files]]
+file = "mods/mp-moogs-paths.pw.toml"
+hash = "7099e18bc65d1cd362cd99e59bab50cde2c0cc624f815b3c48f6a477e27f4bd2"
 metafile = true
 
 [[files]]

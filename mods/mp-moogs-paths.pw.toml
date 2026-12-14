@@ -1,0 +1,13 @@
+name = "MP - Moog's Paths"
+filename = "MoogsPaths-forge-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HDB8pnki/versions/X9i9kO3t/MoogsPaths-forge-1.20.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "2fb552abf7aaeb7247b56ccf42df6d3c1f214045a1f1a9c1fed6e33885ffd2858b1ee0a838a28dc52e2019c21bb0a2bd1fac472d7ffd0b9c8a9c0c40e89a3785"
+
+[update]
+[update.modrinth]
+mod-id = "HDB8pnki"
+version = "X9i9kO3t"

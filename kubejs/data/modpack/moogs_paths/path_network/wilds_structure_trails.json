@@ -1,0 +1,11 @@
+{
+  "path_type": "moogs_paths:dirt_trail",
+  "biomes": "#modpack:wilds",
+  "structure_sets": ["moogs_paths:overworld_cairns"],
+  "feature_decorator_sets": ["moogs_paths:forest_flowers_left"],
+  "bush_decorator_sets": [],
+  "origin": {
+    "structure_set": ["idas:idas_common", "idas:idas_rare", "idas:idas_small"],
+    "path_count": 1
+  }
+}

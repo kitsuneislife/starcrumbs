@@ -116,6 +116,15 @@ Kept on purpose: lanterns, chains, iron bars, rails, iron doors and trapdoors, h
 - Quark: all ten categories off in `config/quark-common.toml`, plus the Q button, onboarding and the Terrablender region. Zeta hides disabled content. The blocks stay registered for the templates (tested). Every Quark module off means no Quark worldgen, mobs, recipes or tweaks.
 - Supplementaries: cave urns and the red merchant off; wild flax and way signs on. Its recipes are decor and pass the audit with 0 skips.
 
+## Paths (D-362)
+Moog's Paths (`mods/mp-moogs-paths.pw.toml`, server logic, CC0) lays paths on the islands after the terrain, from the noise heights, so it never steps off an island or builds over the void; a path whose goal lies past the rim ends at the rim.
+
+- `kubejs/data/modpack/moogs_paths/path_network/wilds_village_roads.json`: three coarse-dirt roads lead out of every Integrated Villages village (`regular_villages`), lit by brick lanterns with the odd oak sign, grass along them. The village's own waystone (D-259) and the Supplementaries way signs (D-294) make the crossing point.
+- `wilds_structure_trails.json`: one footpath of dirt path leads out of every IDAS building (`idas_common`, `idas_rare`, `idas_small`) with cairns and flowers, so a trail on an island hints at a ruin or camp at its end.
+- Both stay in `#modpack:wilds`. The mod's own biome networks (trails, brick roads, desert and jungle paths) stay on and give Regions Unexplored islands their paths. `moogs_paths:has_no_paths` also takes `#modpack:open_sky`.
+- Airship villages (`air_villages`) get no roads: they float, so a road from them would start in the air or on whatever lies below.
+- Tune per network in `config/moogs_paths.json` (0 to 100, written on first start); `/paths debug networks` and `/paths debug structures` show what loaded.
+
 ## Ties to existing systems (pillar 6)
 
 | Mod | Tied to |
