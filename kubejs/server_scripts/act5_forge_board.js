@@ -102,11 +102,11 @@
     server.runCommandSilent(`execute in minecraft:overworld run kill @e[type=minecraft:text_display,tag=${BOARD_TAG}]`)
     // Built as a tag, not summon SNBT: the text must reach the entity as a
     // plain string tag holding the JSON component.
-    let nbt = TagParser.parseTag(BOARD_STYLE)
+    // Yaw goes in as the Rotation tag: Rhino cannot see Entity.setYRot.
+    let nbt = TagParser.parseTag(`{Rotation:[${spot.yaw}f,0f],` + BOARD_STYLE.substring(1))
     nbt.putString('text', JSON.stringify(text))
     let display = server.overworld().createEntity('minecraft:text_display')
     display.setPos(spot.x, spot.y, spot.z)
-    display.setYRot(spot.yaw)
     display.mergeNbt(nbt)
     display.addTag(BOARD_TAG)
     display.spawn()

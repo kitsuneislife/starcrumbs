@@ -1990,7 +1990,7 @@ hash = "7055552adb7639c13e3f27a51c4dfc839c02fbf22fc5bc0e2cc278f5c86c3fdc"
 
 [[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "0f3fdc16e51ecd56a5d381296bfab20fc8aee7bfa5c616cd72f2247dd8237bfc"
+hash = "4ac95fd1253723c71e4ae816f7d35f90d2a64f4e7ede6402228b43a6c542803c"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"
