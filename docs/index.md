@@ -42,6 +42,7 @@
 - [knowledge/world-commons.md](knowledge/world-commons.md): the Commons: islands 256 apart, own island on first join, plains at home, home radius, neighbour guards, waystones, co-op quests.
 - [knowledge/wilds-structures.md](knowledge/wilds-structures.md): Integrated Villages and the curated IDAS set in the Wilds, cozy villager trades, spawners, metal swap.
 - [knowledge/wilds-paths.md](knowledge/wilds-paths.md): the road, biome trails and anchored paths of the Wilds (Moog's Paths), their roadside decorations, limits, `/wildpaths` checks and before/after numbers.
+- [knowledge/nether-biomes.md](knowledge/nether-biomes.md): the Q2 Nether study: options compared (Regions Unexplored, the BetterNether port, Amplified Nether, Incendium, BOP), the RU Nether taken in D-460, `/netherbiomes` checks, performance, and the BetterNether strip plan kept as fallback.
 - [knowledge/hub-wilds.md](knowledge/hub-wilds.md): Wilds loot (sideways, never ahead), the chest swap, relics at the Market, structure guides, the Wilds chapter and album page.
 - [knowledge/ambience.md](knowledge/ambience.md): client ambience without shaders: mods, resource packs, performance budget, low profile, screenshot checklist.
 - [knowledge/punchy-3d-items.md](knowledge/punchy-3d-items.md): study (not applied): Punchy! and Punchy! Moves in place of the FA Player Extension, 3D item and enchantment-outline options, coverage counted on the pack's items, Tinkers verdict, performance and a client test plan.
@@ -69,3 +70,4 @@
   - `2026-12-14-q3-gateways.md`: Gateways 4.2.6 wave clocks and failure paths read from source, before the Q3 timers and safety net.
   - `2026-12-14-punchy-3d-items.md`: Punchy! family, 3D item packs and outline mods checked for Forge 1.20.1, registry counts, searches and dead ends.
   - `2026-12-14-q2-jukebox-lyrics.md`: what the Lyrics mod (LyricsPlus) really hooks, the alternatives, KubeJS record items and vanilla record playback, before the Magic Jukebox.
+  - `2026-12-14-nether-biomes.md`: every Nether mod checked for Forge 1.20.1 (versions, licenses, issues), the Skyblock Builder Nether generator read from its jar, the RU Nether contents, dead ends.

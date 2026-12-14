@@ -1,7 +1,10 @@
 # Modpack (P13-L24, D-247): cave biomes off (islands never reach cave depth and
-# their redstone ore and lava deltas would be free metal and lava), Nether
-# biomes and the Nether region off (Act 4 keeps the vanilla Nether it was
-# balanced on), rocky reef off (there is no sea).
+# their redstone ore and lava deltas would be free metal and lava), rocky reef
+# off (there is no sea).
+# Q2 (D-460, docs/knowledge/nether-biomes.md): the five Nether biomes and the
+# Nether region are on, at the same weight as vanilla's (terrablender.toml), so
+# the Act 4 Nether looks better with no new mod. They carry no new mob,
+# structure or ore; cobalt, soulstone and quartz reach them (#is_nether).
 
 #Config for Regions Unexplored!
 [region_configs]
@@ -18,7 +21,7 @@
 	rare_region_weight = 1
 	#Sets Terrablender region weight for Nether region.
 	#Range: 0 ~ 2147483646
-	nether_region_weight = 0
+	nether_region_weight = 10
 
 [biome_toggles]
 	#overworld_biomes
@@ -91,11 +94,11 @@
 	toggle_redstone_caves = false
 	toggle_scorching_caves = false
 	#nether_biomes
-	toggle_blackstone_basin = false
-	toggle_glistering_meadow = false
-	toggle_infernal_holt = false
-	toggle_mycotoxic_undergrowth = false
-	toggle_redstone_hell = false
+	toggle_blackstone_basin = true
+	toggle_glistering_meadow = true
+	toggle_infernal_holt = true
+	toggle_mycotoxic_undergrowth = true
+	toggle_redstone_hell = true
 
 [worldgen_options]
 	#surface_rules

@@ -1,0 +1,35 @@
+# Lote Q2, Regions Unexplored Nether biomes (docs/knowledge/nether-biomes.md, D-460).
+# Run by pwsh tools/smoke-server.ps1 -Tests. The Act 4 ore counts and structure
+# locates stay in act4.txt.
+
+# Biome shares of the Nether biome source, Act 4 ores in the new biomes,
+# Cataclysm structure tags (seed-independent).
+netherbiomes selftest
+
+# Each new biome is found from 0,0. `store success`, since a failed `locate biome`
+# still stores 0 through `store result` [measured 2026-12-14].
+scoreboard objectives add q2 dummy
+scoreboard players set #b q2 0
+execute in minecraft:the_nether store success score #b q2 run locate biome regions_unexplored:infernal_holt
+execute if score #b q2 matches 1 run say TEST PASS infernal holt located in the nether
+execute unless score #b q2 matches 1 run say TEST FAIL no infernal holt
+scoreboard players set #b q2 0
+execute in minecraft:the_nether store success score #b q2 run locate biome regions_unexplored:glistering_meadow
+execute if score #b q2 matches 1 run say TEST PASS glistering meadow located in the nether
+execute unless score #b q2 matches 1 run say TEST FAIL no glistering meadow
+scoreboard players set #b q2 0
+execute in minecraft:the_nether store success score #b q2 run locate biome regions_unexplored:blackstone_basin
+execute if score #b q2 matches 1 run say TEST PASS blackstone basin located in the nether
+execute unless score #b q2 matches 1 run say TEST FAIL no blackstone basin
+scoreboard players set #b q2 0
+execute in minecraft:the_nether store success score #b q2 run locate biome regions_unexplored:mycotoxic_undergrowth
+execute if score #b q2 matches 1 run say TEST PASS mycotoxic undergrowth located in the nether
+execute unless score #b q2 matches 1 run say TEST FAIL no mycotoxic undergrowth
+scoreboard players set #b q2 0
+execute in minecraft:the_nether store success score #b q2 run locate biome regions_unexplored:redstone_abyss
+execute if score #b q2 matches 1 run say TEST PASS redstone abyss located in the nether
+execute unless score #b q2 matches 1 run say TEST FAIL no redstone abyss
+scoreboard players set #b q2 0
+execute in minecraft:the_nether store success score #b q2 run locate biome minecraft:nether_wastes
+execute if score #b q2 matches 1 run say TEST PASS nether wastes still located
+execute unless score #b q2 matches 1 run say TEST FAIL no nether wastes
