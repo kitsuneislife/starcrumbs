@@ -1,0 +1,21 @@
+# Performance bench (docs/knowledge/performance.md): run by
+# `pwsh tools/smoke-server.ps1 -AcceptEula -Fresh -Bench`, after the tests when
+# -Tests is also given. Every gen line forces fresh chunks on the server thread
+# and reports ms per chunk; compare runs only on the same machine.
+# Idle baseline right after start.
+@wait 200
+archipelago mspt
+spark health --memory
+# Chunk generation, one line of 33 fresh chunks per place.
+# Commons (inside r 1000) and Wilds (past r 1000) in the overworld.
+archipelago gen -900 400 -388
+archipelago gen 1300 -1500 1812
+netherbiomes gen 2000 0 2512
+endbiomes gen 2000 0 2512
+# Load: hold a 9x9 chunk square in the Wilds and on the home grid for 30 s.
+forceload add 1300 1300 1428 1428
+forceload add 0 0 128 128
+@wait 600
+archipelago mspt
+spark health --memory
+forceload remove all

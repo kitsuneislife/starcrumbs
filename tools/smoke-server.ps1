@@ -1,11 +1,14 @@
 # Headless smoke test: installs a Forge dedicated server in run/server, syncs the
 # server-side mods from this repo, starts it on a skyblock world and checks that it
 # reaches "Done" without a crash. The client still needs a manual launch in Prism.
-# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-Dump] [-Tests] [-TimeoutSec 300]
+# Usage: pwsh tools/smoke-server.ps1 -AcceptEula [-Fresh] [-Dump] [-Tests] [-Bench] [-TimeoutSec 300]
 # -Dump adds tools/audit/dump.js for this run only and leaves recipes.json and
 # tags.json in run/server/kubejs/probe for tools/audit/audit.ps1.
 # -Tests runs every tools/tests/*.txt as server console commands once the server is
 # up, prints the `say TEST ...` lines and fails on any `TEST FAIL` or command error.
+# -Bench runs tools/perf/bench.txt (after the tests) and prints its chunk
+# generation, tick and spark lines (docs/knowledge/performance.md).
+# -JvmArgs replaces the heap and GC flags given before user_jvm_args.txt.
 # -AcceptEula writes eula=true: only pass it if you accept the Minecraft EULA
 # (https://aka.ms/MinecraftEULA).
 [CmdletBinding()]
@@ -14,6 +17,8 @@ param(
     [switch]$Fresh,
     [switch]$Dump,
     [switch]$Tests,
+    [switch]$Bench,
+    [string]$JvmArgs = '-Xmx4G',
     [int]$TimeoutSec = 300
 )
 $ErrorActionPreference = 'Stop'
@@ -84,7 +89,7 @@ try {
 
     # 4. Start, wait for Done or a failure, then stop cleanly.
     if (Test-Path crash-reports) { $crashesBefore = @(Get-ChildItem crash-reports).Count } else { $crashesBefore = 0 }
-    $psi = [System.Diagnostics.ProcessStartInfo]::new($java, "-Xmx4G @user_jvm_args.txt @$argsFile nogui")
+    $psi = [System.Diagnostics.ProcessStartInfo]::new($java, "$JvmArgs @user_jvm_args.txt @$argsFile nogui")
     $psi.WorkingDirectory = $run
     $psi.RedirectStandardInput = $true
     $psi.RedirectStandardOutput = $true
@@ -105,7 +110,10 @@ try {
     $testFailed = $false
     if ($done) {
         $testOut = [System.Text.StringBuilder]::new()
-        if ($Tests) {
+        $commandFiles = @()
+        if ($Tests) { $commandFiles += @(Get-ChildItem (Join-Path $PSScriptRoot 'tests') -Filter *.txt) }
+        if ($Bench) { $commandFiles += Get-Item (Join-Path $PSScriptRoot 'perf\bench.txt') }
+        if ($commandFiles) {
             # Commands run in game ticks, not wall time: a lagging server batches
             # queued console lines into one tick, so entities summoned right after
             # a forceload land in chunks that do not tick yet. After every command
@@ -134,7 +142,7 @@ try {
                 $target = (Get-GameTime) + $ticks
                 while ((Get-GameTime) -lt $target) { Start-Sleep -Milliseconds 250 }
             }
-            foreach ($file in Get-ChildItem (Join-Path $PSScriptRoot 'tests') -Filter *.txt) {
+            foreach ($file in $commandFiles) {
                 foreach ($cmd in Get-Content $file.FullName) {
                     if ($cmd -match '^\s*(#|$)') { continue }
                     if ($cmd -match '^\s*@wait\s+(\d+)\s*$') { Wait-Ticks ([int]$Matches[1]); continue }
@@ -147,7 +155,7 @@ try {
         }
         $proc.StandardInput.WriteLine('stop')
         $rest = $testOut.ToString() + $proc.StandardOutput.ReadToEnd()
-        if ($Tests) {
+        if ($commandFiles) {
             foreach ($line in $rest -split "`n") {
                 if ($line -match 'TEST (PASS|FAIL).*') { Write-Host $Matches[0].Trim(); if ($Matches[1] -eq 'FAIL') { $testFailed = $true } }
                 elseif ($line -match 'Unknown or incomplete command|Incorrect argument|unexpected error') { Write-Host "TEST FAIL command: $($line.Trim())"; $testFailed = $true }
@@ -173,6 +181,15 @@ try {
     $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue | Where-Object { $_.Line -notmatch [regex]::Escape($benign) -and $_.Line -notmatch $benignFarChunk -and $_.Line -notmatch $benignYaclMixin })
     $kjsErrors = @(Select-String -Path logs\kubejs\server.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
     foreach ($e in $errors + $kjsErrors) { Write-Host "  $($e.Line.Trim())" }
+    if ($Bench) {
+        # spark prints a header line and its numbers on the next line.
+        Write-Host 'Bench:'
+        Select-String -Path logs\latest.log -Pattern '(archipelago|netherbiomes|endbiomes) (gen|mspt)|TPS from last|Tick durations|Memory usage|CPU usage' -Context 0, 1 |
+            ForEach-Object {
+                Write-Host ('  ' + ($_.Line -replace '^.*?\]: ', ''))
+                if ($_.Line -match 'TPS from|Tick durations|Memory usage|CPU usage') { $_.Context.PostContext | ForEach-Object { Write-Host ('    ' + ($_ -replace '^.*?\]: ', '').Trim()) } }
+            }
+    }
     Write-Host "Minecraft $mc / Forge $forge"
     Write-Host ("Mods synced: {0}" -f @(Get-ChildItem mods -Filter *.jar).Count)
     Write-Host ("Started: {0} {1}" -f $done, $doneLine)
