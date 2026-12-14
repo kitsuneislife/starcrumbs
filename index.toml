@@ -326,7 +326,7 @@ hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
-hash = "024c9f7a8fce3ced8974e3fc77b84908e7391f586069cd87989eb272784c37a6"
+hash = "fba52fb09efe9fcf7d9592c6441fdf40af5359cafbdf2c6bb1029feb91505377"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json.defaults.json"
