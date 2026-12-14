@@ -2,3 +2,5 @@ tutorialStep:none
 onboardAccessibility:false
 skipMultiplayerWarning:true
 joinedFirstServer:true
+renderDistance:12
+simulationDistance:8
