@@ -1842,7 +1842,7 @@ hash = "8d1de7f4316c7a233dce12d244dc220383e1cae24391280449af88f886a15d47"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_surface.json"
-hash = "7b0133bd67369076b6b0990a011e74e279483859109b78b1cbe51cca06d0929f"
+hash = "24bb3e9b0ee293ad44bcf8ef8ecb9f2f01f3da49f66e60798d0cbcdc5a6bbb22"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_weak.json"

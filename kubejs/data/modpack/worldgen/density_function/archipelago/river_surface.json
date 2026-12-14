@@ -5,7 +5,7 @@
     "argument1": { "type": "minecraft:add", "argument1": 117.0, "argument2": { "type": "minecraft:mul", "argument1": 45.0, "argument2": { "type": "minecraft:noise", "noise": "modpack:archipelago/altitude", "xz_scale": 1.0, "y_scale": 0.0 } } },
     "argument2": {
       "type": "minecraft:add",
-      "argument1": { "type": "minecraft:mul", "argument1": 60.0, "argument2": { "type": "minecraft:clamp", "min": 0.0, "max": 1.0, "input": "modpack:archipelago/column_mask" } },
+      "argument1": { "type": "minecraft:mul", "argument1": 60.0, "argument2": { "type": "minecraft:max", "argument1": 0.0, "argument2": { "type": "minecraft:min", "argument1": 1.0, "argument2": "modpack:archipelago/column_mask" } } },
       "argument2": { "type": "minecraft:mul", "argument1": 10.0, "argument2": { "type": "minecraft:noise", "noise": "modpack:archipelago/relief", "xz_scale": 1.0, "y_scale": 0.0 } }
     }
   }
