@@ -231,3 +231,6 @@ Cross-act fixes from [the integration review](integration-review.md) that touch 
 
 - **Blazewood can be made** (D-228): `modpack:act5/blood_seeds_from_ichor` and `modpack:act5/bloodshroom_from_ichor` fill earth slime seeds and saplings with 250 mB ichor in a spout. The bloodshroom tree then gives the planks that Tinkers casts into blazewood with blazing blood; before, nothing grew bloodshroom.
 - **The blaze pearl moved to Act IV** in the Market (D-232): it calls a basic blaze gateway, so live blazes arrived an act before the Nether; the foundry listing above is history ([hub-market.md](hub-market.md)).
+
+## Boss trials (P14)
+- The Cursed Sands (Ancient Remnant) and the Storm Spire (Scylla) gateways (D-344), with hepatizon, manyullyn, draconium and a mana diamond in their pearls; the Guardian of Gaia gets a Bestiary page (D-347).

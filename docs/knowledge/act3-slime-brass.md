@@ -103,3 +103,6 @@ Cross-act fixes from [the integration review](integration-review.md) that touch 
 
 - **Tinkers is the only gear line** (D-225, the act 3 half of D-204): Botania's manasteel tools and armor, the livingwood bow and the crystal bow lose their recipes and leave JEI (`startup_scripts/act3_botania_gear.js`). No recipe consumed them, and the Tinkers manasteel material (*Mana-Mended Steel*) already carries mana repair. The manaweave robes (mage armor) and the glass pickaxe stay.
 - **Purpose keys** (D-224): the tooltips use `modpack.purpose.act3.*` (were `modpack.tip.act3.*`), text unchanged.
+
+## Boss trials (P14)
+- The Sculptor's Call (D-342): brass, andesite alloy, calcite and an earth slime crystal summon the Sculptor in the overworld; his test pays zinc, pig iron and manasteel. Bestiary page at y 27.

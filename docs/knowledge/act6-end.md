@@ -142,3 +142,6 @@ A playthrough review of Act 6, the finale and the Ascension, with fixes. Finding
 **Tests.** `act6 selftest` adds: gate milestones in story order, seven Last Gate waves, the guard telling a gate blaze from a wild one, the five links present with their defaults gone, the infused breath recipe.
 
 **Needs an in-game playtest.** The Forgemaster wave's difficulty for a crowned team; that a gate blaze's fireball no longer lights a wooden floor; Botania infusion of dragon's breath (a bottle item in a pool) and its mana cost; the purpose tooltips on the finale pearls.
+
+## Boss trials (P14)
+- The Frosted Prison (Maledictus) and the Abyssal Rift (the Leviathan) gateways (D-345), each paying a void core; the Ancient Factory's watcher and prowler join the Ascension (D-352).

@@ -25,16 +25,16 @@ Legend: **on** spawns or is reachable now; **gate** only from a Gateways trial; 
 |---|---|---|---|---|
 | lantern | passive | on, plains at night | `mowziesmobs-common.toml` (D-065) | keep |
 | grottol | passive | on, Nether stone | same (D-065) | keep |
-| ferrous_wroughtnaut | boss | gate, Act III | `gateways/wrought_chamber.json` (D-067) | keep; tag for party scaling (D-343) |
+| ferrous_wroughtnaut | boss | gate, Act III | `gateways/wrought_chamber.json` (D-067) | keep; tag for party scaling (D-346) |
 | frostmaw | boss | gate, Act III | `gateways/frozen_throne.json` (D-067) | keep; tag for party scaling |
 | umvuthi | boss | off (grove structure off) | `has_mowzie_structure.json` empty (D-067, D-294) | **gate, Act II: The Sun Grove** (D-341) |
-| umvuthana, _raptor, _crane | hostile | off (empty biome list) | `mowziesmobs-common.toml` | **Sun Grove waves**; raptors and their band also in Wilds savannas (D-348) |
+| umvuthana, _raptor, _crane | hostile | off (empty biome list) | `mowziesmobs-common.toml` | **Sun Grove waves**; raptors and their band also in Wilds savannas (D-349) |
 | umvuthana_follower_*, crane_player | pet | off | Sol Visage summons | follows the visage; trophy kept |
 | sculptor | boss (climb test) | off (monastery off) | `has_mowzie_structure.json` | **summoned test, Act III: the Sculptor's Call** (D-342) |
 | bluff | hostile | off (monastery only, needs no sky) | config | **appears with the Sculptor** (spawned beside him) |
-| naga | hostile | off | config, empty biome list | **Wilds beaches and stony shores** (D-348) |
-| foliaath, baby_foliaath | hostile / pet | off | config | **Wilds jungles**; baby from its seed (D-348) |
-| elokosa_howler, follower | hostile | off | config | **Wilds forests at night** (D-348) |
+| naga | hostile | off | config, empty biome list | **Wilds beaches and stony shores** (D-349) |
+| foliaath, baby_foliaath | hostile / pet | off | config | **Wilds jungles**; baby from its seed (D-349) |
+| elokosa_howler, follower | hostile | off | config | **Wilds forests at night** (D-349) |
 | boulder | effect | — | Sculptor attack | — |
 
 ### Friends & Foes 5.0.7
@@ -45,7 +45,7 @@ Legend: **on** spawns or is reachable now; **gate** only from a Gateways trial; 
 | iceologer | hostile | on in winter, plains + snowy | `has_iceologer.json`, `creatures_spawns.js` (D-069) | keep |
 | wildfire | boss-lite | on, Nether citadel | F&F default (D-065) | keep |
 | illusioner | hostile | struct (IDAS apothecary) | spawn off, raids off (D-257) | keep as is |
-| crab | passive | off | `enableCrabSpawn` false (D-065) | **on: Wilds beaches and mangroves** (D-347) |
+| crab | passive | off | `enableCrabSpawn` false (D-065) | **on: Wilds beaches and mangroves** (D-348) |
 | penguin | passive | off | `enablePenguinSpawn` false | **on: Wilds snowy beaches and stony shores** |
 | moobloom | passive | off | `enableMoobloomSpawn` false | **on: Wilds flower forests, spring and summer** |
 | mauler | neutral | off | `enableMaulerSpawn` false | **on: Wilds deserts, badlands, savannas, low weight** |
@@ -69,17 +69,17 @@ Legend: **on** spawns or is reachable now; **gate** only from a Gateways trial; 
 | ignited_revenant, ignited_berserker | hostile | struct, Burning Arena | default | keep |
 | ender_guardian, ender_golem, endermaptera | boss / hostile | struct, End (Ruined Citadel) | D-043 | keep |
 | the_harbinger | boss | gate, finale and Ascension | D-038, D-214 | keep |
-| the_prowler, the_watcher | hostile | off (Ancient Factory off) | `ancient_factory_biomes.json` empty | **Ascension waves** (D-350) |
+| the_prowler, the_watcher | hostile | off (Ancient Factory off) | `ancient_factory_biomes.json` empty | **Ascension waves** (D-352) |
 | ancient_remnant | boss | off (Cursed Pyramid off) | `cursed_pyramid_biomes.json` empty | **gate, Act V: The Cursed Sands** (D-344) |
 | koboleton | hostile | **on in Wilds deserts** | `koboleton_spawns.json` default | keep; melts; page |
 | kobolediator, wadjet | mini-boss | off | pyramid | **Cursed Sands waves** |
 | modern_remnant | pet | off | hatched from the remnant skull | follows the Remnant drop |
 | ancient_ancient_remnant, old_netherite_monstrosity | legacy | off | kept for old worlds | **keep off**: duplicates of current bosses |
-| scylla | boss | off (Acropolis off) | `acropolis_biomes.json` empty | **gate, Act V: The Storm Spire** (D-345) |
+| scylla | boss | off (Acropolis off) | `acropolis_biomes.json` empty | **gate, Act V: The Storm Spire** (D-344) |
 | clawdian, hippocamtus, cindaria, urchinkin | hostile | off | Acropolis | **Storm Spire waves** |
-| maledictus | boss | off (Frosted Prison off) | `frosted_prison_biomes.json` empty | **gate, Act VI: The Frosted Prison** (D-346) |
+| maledictus | boss | off (Frosted Prison off) | `frosted_prison_biomes.json` empty | **gate, Act VI: The Frosted Prison** (D-345) |
 | draugr, elite_draugr, royal_draugr, aptrgangr | hostile / mini-boss | off | Frosted Prison | **Frosted Prison waves** |
-| the_leviathan, the_leviathan_immune | boss | off (Sunken City off) | `sunken_city_biomes.json` empty | **gate, Act VI: The Abyssal Rift** (D-346) |
+| the_leviathan, the_leviathan_immune | boss | off (Sunken City off) | `sunken_city_biomes.json` empty | **gate, Act VI: The Abyssal Rift** (D-345) |
 | deepling, _angler, _brute, _priest, _warlock, coral_golem, coralssus, lionfish, symbiocto, drowned_host | hostile | off (deep ocean only) | spawn jsons match no biome | **Abyssal Rift waves** |
 | the_baby_leviathan | pet | off | abyssal egg | follows the Leviathan drop |
 | netherite_ministrosity | pet | reachable (netherite effigy) | — | keep |
@@ -88,7 +88,7 @@ Legend: **on** spawns or is reachable now; **gate** only from a Gateways trial; 
 ### Iron's Spells 'n Spellbooks 3.16.4
 | Entity | Kind | State now | Set by | Proposal |
 |---|---|---|---|---|
-| fire_boss (Tyros), citadel_keeper | boss / hostile | **struct, Nether Citadel** (finding 1) | jar default | **keep; Act IV quest and page; no scythe drop** (D-349) |
+| fire_boss (Tyros), citadel_keeper | boss / hostile | **struct, Nether Citadel** (finding 1) | jar default | **keep; Act IV quest and page; no scythe drop** (D-347) |
 | dead_king | boss | off (Catacombs off) | `catacombs.json` empty (D-294) | **gate, Act IV: The Bone Court** (D-343) |
 | catacombs_zombie, necromancer, cultist, apothecarist | hostile | off (necromancer spawn removed) | `remove_irons_necromancer.json` | **Bone Court waves** |
 | archevoker, cryomancer, pyromancer, magehunter_vindicator | hostile | off (structures off) | D-294 | **Bone Court waves** (the mage court) |
@@ -100,9 +100,9 @@ Legend: **on** spawns or is reachable now; **gate** only from a Gateways trial; 
 The whole `mobs` category is off (`config/quark-common.toml`, D-266).
 | Entity | Kind | Proposal |
 |---|---|---|
-| foxhound | hostile, Nether | **on: Nether wastes, basalt deltas, soul sand valley** (D-351) |
-| wraith | hostile, Nether | **on: soul sand valley** (D-351) |
-| shiba | passive | **on: Wilds mountains** (D-351) |
+| foxhound | hostile, Nether | **on: Nether wastes, basalt deltas, soul sand valley** (D-350) |
+| wraith | hostile, Nether | **on: soul sand valley** (D-350) |
+| shiba | passive | **on: Wilds mountains** (D-350) |
 | crab | passive | **keep off**: Friends & Foes already gives the beaches a crab |
 | stoneling, toretoise, forgotten | various | **keep off**: they spawn only below y 0, where the sky has nothing; stonelings carry diamonds and golden apples and toretoises drop ores, both outside any act |
 
@@ -111,7 +111,7 @@ The whole `mobs` category is off (`config/quark-common.toml`, D-266).
 |---|---|---|---|---|
 | Tinkers' Construct | earth/sky/ender slime | hostile | Act III events, gates; ender slime islands in the End | keep |
 | Tinkers' Construct | terracube | hostile | off (clay islands off) | **keep off**: its home is the slime island structure; clay already comes from Wilds swamps |
-| Botania | doppleganger (Gaia Guardian) | boss | ritual, Act V, no quest | **Act V quest and page** (D-349) |
+| Botania | doppleganger (Gaia Guardian) | boss | ritual, Act V, no quest | **Act V quest and page** (D-347) |
 | Botania | pixie | summon | elementium armor | keep |
 | Draconic Evolution | draconic_guardian, guardian_wither | boss | Act VI chaos islands | keep |
 | Artifacts | mimic | hostile | Dungeons only (D-075) | keep |
@@ -127,18 +127,18 @@ Rule for every new boss (D-340): a home reachable on sky islands, loot that feed
 | Boss | Act | Home | Pearl or call (act items) | Gate pays | Boss drop (after trim) |
 |---|---|---|---|---|---|
 | Umvuthi | II | The Sun Grove: 2 waves of Umvuthana, then Umvuthi | gold blocks, rose gold, sunflowers | 8 emeralds (Market) | Sol Visage (trophy helm, breakable), feathers |
-| Sculptor | III | The Sculptor's Call: a crafted call summons him on the island; pass his climbing test or beat him | brass, andesite alloy, calcite, earth slime crystal | test: 8 zinc, 4 pig iron | kill: calcite and tuff; no gauntlet, staff or geomancer set |
+| Sculptor | III | The Sculptor's Call: a crafted call summons him on the island; pass his climbing test or beat him | brass, andesite alloy, calcite, earth slime crystal | test: 8 zinc, 4 pig iron, 2 manasteel | kill: a geomancer piece or the staff (ability gear, like the Sol Visage); the earthrend gauntlet leaves the test reward |
 | Dead King | IV | The Bone Court: catacombs zombies and a necromancer, cultists and an apothecarist, the mage court, then the Dead King | wither skeleton skull, bone blocks, soul sand, arcane essence | 6 cobalt | Necronomicon, blood staff, runes, ink, essence (spell gear stays, D-078) |
 | Tyros | IV | the Nether Citadel (it generates) | — | — | no Decrepit Scythe; signet, divine soulshard (Construct's Casting swiftcasting), cinder essence |
-| Ancient Remnant | V | The Cursed Sands: koboletons, kobolediators and a wadjet, then the Remnant | chiseled sandstone, gold blocks, hepatizon | 2 ancient debris | remnant skull, ancient metal block, sandstorm bottle, disc |
-| Scylla | V | The Storm Spire: clawdians and urchinkins, hippocamtus and cindaria, then Scylla | lightning rods, capacitors, manyullyn | 4 draconium ingots | essence of the storm, lacrima, disc; no storm weapons |
+| Ancient Remnant | V | The Cursed Sands: koboletons, kobolediators and a wadjet, then the Remnant | chiseled sandstone, gold blocks, hepatizon, a mana diamond | 2 ancient debris | remnant skull, ancient metal block, sandstorm bottle, disc |
+| Scylla | V | The Storm Spire: clawdians and urchinkins, hippocamtus and cindaria, then Scylla | lightning rods, manyullyn, a draconium ingot | 4 draconium ingots | essence of the storm, lacrima, disc; no storm weapons |
 | Gaia Guardian | V | Botania's ritual (beacon, pylons, terrasteel) | — | — | Botania's own drops |
-| Maledictus | VI | The Frosted Prison: draugr, ice spiders, the royal guard and an aptrgangr, then Maledictus | blue ice, shulker shells, ender slime crystals, soul lanterns | 1 void core (D-217 keys) | cursium (mage armor and codex stay), disc; no cursium armor or weapons |
-| Leviathan | VI | The Abyssal Rift: deeplings, coral golems and a coralssus, then the Leviathan | prismarine-free: ender pearls, shulker shells, ender slime crystals, a conduit-free heart (magma cream) | 1 void core, 4 ender slime crystals | abyssal egg (pet), disc; no tidal claws |
+| Maledictus | VI | The Frosted Prison: draugr, ice spiders, the royal guard and an aptrgangr, then Maledictus | blue ice, shulker shells, ender slime crystals, dragon's breath | 1 void core (D-217 keys) | cursium (mage armor and codex stay), disc; no cursium armor or weapons |
+| Leviathan | VI | The Abyssal Rift: deeplings, coral golems and a coralssus, then the Leviathan | ender slime crystals, shulker shells, eyes of ender, a water bucket | 1 void core, 4 ender slime crystals | abyssal egg (pet), disc; no tidal claws |
 
 - **Griefing.** Every gate mob carries `gateways.owner`, so the island guard (`act6_island_guard.js`) denies its mob griefing and empties its explosions in the overworld; Cataclysm mobs are covered by id. Four more Cataclysm bosses ignore the griefing check by default (`ignore_mobgriefing = true`: Leviathan, Ancient Remnant, Maledictus, Scylla); the pack sets them to false like D-103. The Sculptor is not a gate mob: the call tags him, and the guard reads that tag too.
-- **Scaling.** D-100's party scaling reads a tag; every new gate boss carries `modpack_gate_boss`, and so do the Wroughtnaut and the Frostmaw (D-343).
-- **Gear.** D-027 extended (D-340): the new bosses' weapons and non-mage armor lose their recipes (cursium armor, soul render, annihilator, cursed bow, black steel tools, ancient spear, bone reptile armor, gauntlet of maelstrom, wrath of the desert, astrape, ceraunus, azure sea shield, the berserker) and three drops leave the loot (tidal claws, decrepit scythe, the Sculptor's set and gauntlet). Finding 3 closes the same way. Mage armor, spell books and staffs stay (D-078).
+- **Scaling.** D-100's party scaling reads a tag; every new gate boss carries `modpack_gate_boss`, and so do the Wroughtnaut and the Frostmaw (D-346).
+- **Gear.** D-027 extended (D-340): the new bosses' weapons and non-mage armor lose their recipes (cursium armor, soul render, annihilator, cursed bow, black steel tools, ancient spear, bone reptile armor, gauntlet of maelstrom, wrath of the desert, astrape, ceraunus, azure sea shield, the berserker) and three drops leave the loot (tidal claws, decrepit scythe, the earthrend gauntlet of the Sculptor's test). Finding 3 closes the same way. Mage armor, spell books and staffs stay (D-078).
 - **Party size and arena.** Gates use `spawn_range` 6 to 8 and `leash_range` 32; the Leviathan swims, so its gate text asks for a pool and its waves are amphibious deeplings [unverified in game: the Leviathan's behaviour on land].
 
 ## Wildlife: spawn rules and performance
@@ -163,7 +163,7 @@ Natural spawns only happen in the Wilds: the Commons sky biome has no spawners a
 
 ## Plan (task ids)
 Phase A, research: **M1** this note. Gate: every entity has a proposal.
-Phase B, bosses: **M2** griefing config, gear trims and loot overrides; **M3** gateways, pearls, the Sculptor's call and party scaling; **M4** quests (act chapters, bestiary pages, Tyros, Gaia), en and pt_br, album sticker; **M5** selftest and console tests. Gate: smoke `-Dump -Tests`, audit 0 skips.
+Phase B, bosses: **M2** griefing config, gear trims and loot overrides; **M3** gateways, pearls, the Sculptor's call and party scaling; **M4** a Bestiary row of boss pages (the trials, Tyros, Gaia) in en and pt_br, album sticker; the act chapters stay as they are, since each page opens with the act quest that brings its materials; **M5** selftest and console tests. Gate: smoke `-Dump -Tests`, audit 0 skips.
 Phase C, wildlife: **M6** Friends & Foes spawns and the moobloom season; **M7** Mowzie's wild spawns; **M8** Quark Nether mobs and the shiba; **M9** melting and bestiary pages; **M10** tests. Gate: smoke and audit.
 Phase D, docs: **M11** decisions, hub-bestiary, act docs, CHANGELOG, status.
 

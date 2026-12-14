@@ -56,3 +56,4 @@
   - `2026-12-13-p12-sky-hud.md`: Botania sky, vanilla moon, Stardew HUD and KubeJS Painter internals, Better Clouds.
   - `2026-12-13-little-star-album-voice.md`: sticker albums in other games, talking blip voices, Forge/KubeJS/FTB Quests feasibility.
   - `2026-12-13-world-archipelago.md`: Skyblock Builder overworld internals, Integrated mods and deps, floating-island terrain, trades and loot control.
+  - `2026-12-13-creature-audit.md`: every entity of the pack's creature mods, boss homes (P14 gateways and calls), Wilds wildlife and what stays off.
