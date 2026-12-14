@@ -1,0 +1,27 @@
+# Starcrumbs dedicated server JVM flags (D-506, docs/knowledge/performance.md).
+# Copy over the user_jvm_args.txt that the Forge installer wrote. Java 17.
+# Heap: 6 GB for up to about 6 friends; the pack's live heap after a full GC is
+# about 1.1 to 1.5 GB with no player online [measured], so 4 GB is the floor.
+# Keep Xms equal to Xmx and leave 1 to 1.5 GB of RAM to the system.
+# G1 tuned as Aikar's flags (https://docs.papermc.io/paper/aikars-flags); every
+# flag here also starts on Java 21.
+-Xms6G
+-Xmx6G
+-XX:+UseG1GC
+-XX:+ParallelRefProcEnabled
+-XX:MaxGCPauseMillis=200
+-XX:+UnlockExperimentalVMOptions
+-XX:+DisableExplicitGC
+-XX:+AlwaysPreTouch
+-XX:G1NewSizePercent=30
+-XX:G1MaxNewSizePercent=40
+-XX:G1HeapRegionSize=8M
+-XX:G1ReservePercent=20
+-XX:G1HeapWastePercent=5
+-XX:G1MixedGCCountTarget=4
+-XX:InitiatingHeapOccupancyPercent=15
+-XX:G1MixedGCLiveThresholdPercent=90
+-XX:G1RSetUpdatingPauseTimePercent=5
+-XX:SurvivorRatio=32
+-XX:+PerfDisableSharedMem
+-XX:MaxTenuringThreshold=1
