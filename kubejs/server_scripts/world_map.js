@@ -134,7 +134,9 @@
         }
         if (!hit) continue
         stones++
-        if (isWild(level.getUncachedNoiseBiome(hit[0] >> 2, (hit[1] - 1) >> 2, hit[2] >> 2))) stoneWild++
+        let stoneBiome = level.getUncachedNoiseBiome(hit[0] >> 2, (hit[1] - 1) >> 2, hit[2] >> 2)
+        if (isWild(stoneBiome)) stoneWild++
+        else console.info(`world_map: stepping stone at ${hit.join(' ')} sits in ${stoneBiome.unwrapKey().get().location()}`)
       }
     }
     check(corners > 0 && stones == corners, `a stepping stone at every grid corner from 480 to 1000 blocks (${stones}/${corners})`)

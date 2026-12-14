@@ -2214,7 +2214,7 @@ hash = "f7df97b15ae328454b4d8db05c6d6dd4e12dcf0ef5649d11a1e98c6573a463d1"
 
 [[files]]
 file = "kubejs/server_scripts/lighthouses.js"
-hash = "5113a524718b6e9755595c6d358aa91590b7179643d2a917ac2ab48c7894bd2a"
+hash = "ecc548b37b630b7da0b07466a243018f7ab2cec03966a8c625697c0a17641092"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
@@ -2290,7 +2290,7 @@ hash = "09b6603ea5aec0581a52a610c4866e7aa224d9e6dc6bd9d852163caf738d07f0"
 
 [[files]]
 file = "kubejs/server_scripts/world_map.js"
-hash = "2f21665a427f5366e2ad57da55cffefddca6294297f1f5913de65df099abadbd"
+hash = "19acf449f022ad07992e037df5101185409970460935c1e4de99d2a50efcbbfd"
 
 [[files]]
 file = "kubejs/server_scripts/world_wilds.js"

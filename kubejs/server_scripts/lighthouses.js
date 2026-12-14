@@ -175,7 +175,7 @@
     let blocks = siteBlocks(site)
     if (blocks == null) return 'missing'
     loadSite(level, site)
-    if (!force && level.getGameTime() > FRESH_TICKS && !boxEmpty(level, site)) return 'skipped'
+    if (!force && level.getLevelData().getGameTime() > FRESH_TICKS && !boxEmpty(level, site)) return 'skipped'
     let box = global.lighthouseBox
     run(server, `fill ${site.x - box.half} ${box.y0} ${site.z - box.half} ${site.x + box.half} ${box.y1} ${site.z + box.half} minecraft:air`)
     blocks.forEach(b => setblock(server, b))
@@ -202,12 +202,14 @@
     if (idOf(level.getBlockState(pos)) != 'waystones:waystone') return false
     let manager = WaystoneManager.get(server)
     let found = manager.getWaystoneAt(level, pos)
-    if (!found.isPresent()) {
+    // A waystone placed by /setblock can come back as InvalidWaystone until its
+    // block entity is initialised; treat that like "not found" and retry later.
+    if (!found.isPresent() || !found.get().isValid()) {
       let be = level.getBlockEntity(pos)
       if (be != null && !be.getWaystone().isValid()) be.initializeWaystone(level, null, WaystoneOrigin.VILLAGE)
       found = manager.getWaystoneAt(level, pos)
     }
-    if (!found.isPresent()) return false
+    if (!found.isPresent() || !found.get().isValid()) return false
     let waystone = found.get()
     if (String(waystone.getName()) != site.name || !waystone.isGlobal()) {
       waystone.setName(site.name)
@@ -243,7 +245,6 @@
       waystoneTries[site.key] = tries
       if (setupWaystone(server, site)) d.putBoolean(`ws_${site.key}`, true)
       else if (tries == WAYSTONE_TRIES) console.warn(`lighthouses: could not set up the ${site.key} waystone`)
-      return
     }
   }
 
@@ -624,7 +625,9 @@
         return global.lighthouseAt(pos.x, pos.y, pos.z, 0) == site && idOf(level.getBlockState(pos)) == 'waystones:waystone'
       })
       check(`${site.key} waystone is the Global "${site.name}"`, () => {
-        let found = WaystoneManager.get(server).getWaystoneAt(level, waystonePos(site))
+        let pos = waystonePos(site)
+        level.getChunk(pos.x >> 4, pos.z >> 4)
+        let found = WaystoneManager.get(server).getWaystoneAt(level, pos)
         return found.isPresent() && found.get().isGlobal() && String(found.get().getName()) == site.name
       })
       check(`${site.key} dock points at the hub`, () => {

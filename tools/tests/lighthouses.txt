@@ -7,11 +7,24 @@
 @wait 600
 
 # The north lighthouse stands: its waystone on the plaza and a lamp in the lamp room.
+forceload add 120 -344 136 -328
 execute if block 128 65 -332 waystones:waystone[half=lower] run say TEST PASS the north lighthouse waystone stands on its plaza
 execute unless block 128 65 -332 waystones:waystone[half=lower] run say TEST FAIL the north lighthouse waystone is missing
 execute if block 128 79 -337 minecraft:redstone_lamp run say TEST PASS the north lighthouse has its lamp room
 execute unless block 128 79 -337 minecraft:redstone_lamp run say TEST FAIL the north lighthouse lamp room is missing
+forceload remove 120 -344 136 -328
 
 # Sites clear of every home island, placed, Global waystones, docks toward the
 # hub, a safe landing at the Wilds edge for each, and the void refused.
+# The selftest reads each waystone through its block entity, which only
+# resolves in a loaded chunk: keep all four sites loaded while it runs.
+forceload add 128 -332
+forceload add 332 128
+forceload add -128 332
+forceload add -332 -128
+@wait 40
 lighthouses selftest
+forceload remove 128 -332
+forceload remove 332 128
+forceload remove -128 332
+forceload remove -332 -128
