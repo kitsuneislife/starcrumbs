@@ -1854,7 +1854,7 @@ hash = "5a6d79e007f5ed99e90f00fcfa2618dad80e1e8064cdbaab987d8e6faae12810"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/rocks.json"
-hash = "a60316b4389e31958c8455c79ac5f4364a0b56c3d7f1a2cc4d54aab20aacd498"
+hash = "8c67a31eef14c246b38f69239fdf0ba8257acaa7700d8d4d44a9f2455177bda4"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/terrain.json"
