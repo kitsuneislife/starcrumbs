@@ -257,3 +257,6 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Stone shrines.** A tiny datapack feature on stepping stones only (one lone tree, a broken pillar or a lantern post), placed by a placed feature gated to the stone band, so each stone reads as a waymark from the hub. [inferred]
 - **Moog's Paths style per region.** Our own `path_type` of Create casing or andesite for roads near the Commons, mossy cobble deep in the Wilds, so the road surface tells how far out you are. [inferred]
 - **Trail ends at a lookout.** A Moog's Paths `structure_set` with an `endpoint` placement that drops a bench or telescope where a trail meets an island rim. [inferred]
+
+## Starcrumbs 2 (future pack)
+- **A bigger sequel, not this pack.** kitsuneislife, 2026-12-14: Starcrumbs stays light (about 135 mods, depth before breadth); a future "Starcrumbs 2" could take many more mods. Parked here: P15 Lairs and Deeps ([expansion-p15.md](expansion-p15.md)), Punchy! and 3D items ([punchy-3d-items.md](punchy-3d-items.md)), BetterNether-scale biome packs ([nether-biomes.md](nether-biomes.md)).

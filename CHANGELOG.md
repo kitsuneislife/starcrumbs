@@ -4,6 +4,9 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-14
+First public version: six acts, the Archipelago, Littlestar and her album, Wish Night and the Magic Jukebox, Regions Unexplored Nether biomes and Nullscape End. Needs a new world.
+
 ### Added
 - Wish Night: on the thin moon before the new moon (night 7 of a new world, then every 8 nights), toss a fallen star into water to make a wish; Littlestar carries it up and at dawn the sky sends back a seasonal treat and a Starlit Record. The first wish of an island brings the Magic Jukebox.
 - The Magic Jukebox and nine Starlit Records (Caramelldansen, Let the Light In, Bershy, Oddloop, Otsukare Summer, Wuthering Heights, Mood Ring, Nonsense and Space Song): use a record on it to play, again to take it out. The song name and, when your game has them, the synced lyrics float above it while Littlestar dances round it. Records also come from each season's festival and the Market's curio dealer; vanilla discs play too. A new album page, "Songs & Wishes", with five stickers. The pack ships no song audio or lyrics: kitsuneislife adds them from his own copies with `tools/jukebox/music.ps1`, which builds a local resource pack.

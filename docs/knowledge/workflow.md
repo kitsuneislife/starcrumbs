@@ -1,4 +1,4 @@
-> **Summary.** How this pack is managed, tested and shipped: packwiz as the source of truth in git, Prism Launcher as the test client, a dedicated server for headless smoke tests, CI for releases. Evidence is in [research/notes/2026-12-12-tooling-distribution.md](research/notes/2026-12-12-tooling-distribution.md).
+> **Summary.** How this pack is managed, tested and shipped: packwiz as the source of truth in git, Prism Launcher as the test client, a dedicated server for headless smoke tests, and GitHub as the live channel players sync from, with tagged releases. Evidence is in [research/notes/2026-12-12-tooling-distribution.md](research/notes/2026-12-12-tooling-distribution.md).
 
 # Workflow
 
@@ -28,16 +28,37 @@ CHANGELOG.md  README.md  AGENTS.md
 3. Headless check (agent): `pwsh tools/smoke-server.ps1 -AcceptEula` installs the Forge server in `run/server`, syncs only server-side mods (`-s server`), starts a Skyblock Builder world and reports whether it reached `Done`, new crash reports and ERROR lines. `-AcceptEula` writes `eula=true` and is only passed with kitsuneislife's consent. Rendering and client mods still need a manual launch.
 
 
-## Players: sync from GitHub
-- The repo is public at `kitsuneislife/starcrumbs`; `main` is what players get. Their Prism instance runs packwiz-installer-bootstrap against `https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml` before every launch, so a push to `main` reaches them at their next launch [inferred: raw.githubusercontent caches for about 5 minutes].
-- `pwsh tools/build-prism-zip.ps1` builds `dist/Starcrumbs.zip` (instance.cfg, the star icon, the bootstrap jar; no mods). Pushing a `v*` tag runs `.github/workflows/release.yml`, which attaches that zip to a GitHub release.
-- `pwsh tools/setup-prism-instance.ps1 -FromGitHub` makes the same play instance ("Starcrumbs") locally; without the switch it stays the dev instance reading the working tree.
-- Only push `main` after the gates pass: every push is live for players.
+## Versions and updates (GitHub)
+The repo is public at [kitsuneislife/starcrumbs](https://github.com/kitsuneislife/starcrumbs). `main` is the live channel: every player's instance reads `https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml` before each launch, so whatever is on `main` is what everyone plays next time they start the game [inferred: raw.githubusercontent.com caches for about 5 minutes].
 
-## Releases
-- Semver tags (`v0.1.0`), one `CHANGELOG.md` entry per change (Keep a Changelog).
-- CI on release: `packwiz modrinth export` → `.mrpack` (and a server zip) → publish with `Kira-NT/mc-publish`.
-- Modrinth only allows mods hosted on Modrinth or with redistribution permission; CurseForge-only mods need explicit permission to bundle.
+**Instances.**
+- Players: `Starcrumbs.zip` from the latest release, imported in Prism (Add Instance > Import). It holds only `instance.cfg`, the star icon and packwiz-installer-bootstrap; mods and configs always come from `main`. Built by `pwsh tools/build-prism-zip.ps1`.
+- kitsuneislife playing: the same instance, or `pwsh tools/setup-prism-instance.ps1 -FromGitHub` (instance "Starcrumbs").
+- Development: `pwsh tools/setup-prism-instance.ps1` (instance "modpack-dev") reads the working tree, so unpushed changes can be tried first.
+- A dedicated server syncs the same way before it starts: `java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml` in the server folder.
+
+**Version numbers** (semver, in `pack.toml` `version` and the git tag `vX.Y.Z`):
+- Patch (`0.1.1`): fixes, balance, configs, text, recipes; safe on an existing world.
+- Minor (`0.2.0`): new content that loads into an existing world (new quests, items, events, mods that add no world generation).
+- Major (`1.0.0`, later `2.0.0`): anything that needs a new world. Say so at the top of the CHANGELOG entry.
+
+**Needs a new world** (never ship in a patch): world generation or dimension changes (biome mods, Nullscape, Skyblock Builder layout, structure sets), removing a mod whose blocks or items exist in worlds, renaming a quest key (it resets that quest), renaming a disc id or any registry id players own.
+
+**Everyday fix while playing** (most updates):
+1. Fix on `main` (or a short branch merged into it).
+2. Gates: `pwsh tools/smoke-server.ps1 -AcceptEula -Fresh -Dump -Tests`, then `pwsh tools/audit/audit.ps1`: 0 failures, 0 skips.
+3. A line under `## [Unreleased]` in `CHANGELOG.md`, `packwiz refresh`, commit.
+4. `git push`: players get it at their next launch. No tag needed.
+
+**Cutting a release** (a batch of fixes or new content worth a name):
+1. Gates as above.
+2. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [X.Y.Z] - YYYY-MM-DD` and open a new empty `## [Unreleased]` above it.
+3. Set `version = "X.Y.Z"` in `pack.toml`, run `packwiz refresh`, commit `chore(release): vX.Y.Z`.
+4. `git push`, then `git tag vX.Y.Z` and `git push origin vX.Y.Z`. `.github/workflows/release.yml` builds `Starcrumbs.zip` and publishes the GitHub release.
+
+**Rollback:** `git revert <commit>` and push; players get the previous state at their next launch. Never force-push `main`.
+
+**Later:** a `.mrpack` for Modrinth or CurseForge needs every mod's redistribution rights first (D-003: FTB mods, Tinkers With Enchants and Spice of Life: Carrot are CurseForge-only; several mods are All Rights Reserved).
 
 ## Generated content
 - Islands: edit `tools/islands/<name>.txt`, run `pwsh tools/build-island.ps1 -Name <name>`, commit the `.snbt` it writes.
