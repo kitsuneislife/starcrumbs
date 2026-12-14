@@ -1,4 +1,4 @@
-> **Summary.** The Wilds (P13 lote L27): what a chest on a wild island pays, how the swap picks the table, the relics and their Market prices, the guides that lead to wild structures, the optional `wilds` quest chapter and the album page. Rule: sideways, never ahead; exploring helps, staying home is never punished. Decisions D-273 to D-282. Built and gate-tested on a dedicated server; not yet playtested with the structure mods in [unverified in game].
+> **Summary.** The Wilds (P13 lote L27): what a chest on a wild island pays, how the swap picks the table, the relics and their Market prices, the guides that lead to wild structures, the optional `wilds` quest chapter and the album page. Rule: sideways, never ahead; exploring helps, staying home is never punished. Decisions D-273 to D-282; the Wilds lighthouses that carry players over the gap are D-390 to D-393. Built and gate-tested on a dedicated server; not yet playtested with the structure mods in [unverified in game].
 
 # The Wilds: loot, relics and guides
 
@@ -92,6 +92,25 @@ The structure quests complete only once their tags have content (after L26).
 
 ## Album page (D-281)
 Page "The Wilds" / "As Terras Selvagens" in `tools/album/album.jsonc`: Past the Horizon (`wilds_far`), Finders Keepers (`wilds_chest`), Neighbours Afar and Into the Deep (the chapter's structure quests), The Curio Dealer (any relic sale), Follow the Needle (`wilds_arrived`), A Full Map (`wilds_cartographer`), and A Stone That Remembers (`wilds_waystone`, hooked by L29). L29 also adds two Together stickers and the page "The Archipelago" (D-298); the album total is in [little-star.md](little-star.md). An island that completed the 36-sticker album keeps its gold cover and constellation.
+
+## Lighthouses (D-390 to D-393)
+The Wilds start about 1000 blocks from the hub, so nobody went. Four lighthouse islets now stand just past the ring of home islands, light up at night where neighbours can see them, and their waystones carry a player over the gap.
+
+| Site | Centre (x, z) | Stripes | Dock faces | Between the slots |
+|---|---|---|---|---|
+| North Light | 128, -336 | red | south | (0,-1) and (1,-1) |
+| East Light | 336, 128 | blue | west | (1,0) and (1,1) |
+| South Light | -128, 336 | green | north | (0,1) and (-1,1) |
+| West Light | -336, -128 | orange | east | (-1,0) and (-1,-1) |
+
+- **Placement.** Box: centre ±8 on x and z, y 60 to 84; the grass is at y 64, as on the islands. 151 blocks from the two ring-1 island middles, 218 from ring 2, 360 from 0,0 [measured by arithmetic; `/lighthouses selftest` checks rings 1 to 3 against the configured island distance]. The sites live in `kubejs/startup_scripts/lighthouse_guard.js`; the template in `tools/islands/lighthouse.txt` (`pwsh tools/build-island.ps1 -Name lighthouse -Js` writes `kubejs/server_scripts/islands/lighthouse.js`). `lighthouses.js` places one site every 2 s after start, once per world (`server.persistentData.lighthouses`); in a world older than 10 minutes it leaves a box with blocks in it alone and logs it (an operator runs `/lighthouses repair <site>`).
+- **The tower.** Tuff, cobble and hanging roots under the islet; stone-brick base, a concrete tower striped in the site colour and white, a ladder inside, windows, a gallery with a fence rail and paper lanterns, a lamp room of 21 redstone lamps behind glass, a dark-oak roof and a lightning rod. Outside: a dock with lantern posts, a waystone on a chiseled plaza, a glowing sign ("North Light / Its stone sails / to the Wilds"), a bench, a hay bale and Serene Shrubbery flowers.
+- **Light.** Every 5 s the lamps follow the sky: lit from day time 12500 to 23500 and in rain. They are set without block updates, so nothing powers them; a neighbour update would turn one off until the next 5 s check. At night two end-rod rays turn around the lamp room (one turn in 8 s, 27 blocks long), sent to players within 160 blocks.
+- **The door (D-391, D-392).** The Wilds quest "The Lighthouse Keeper" (after the Act 1 smeltery gate) completes on a visit and gives `lighthouse_keeper`; Littlestar then says the one line "The lighthouse woke! Its stone goes far." Each lighthouse waystone is Global ("North Light"…), so the hub waystone lists them. With the stage, using it without sneaking teleports to the cached landing; sneaking opens the normal menu. Stages: `lighthouse_trip`, `lighthouse_<site>`, `lighthouse_all`, and `wilds_far_shore` on the ground past 2500 blocks.
+- **Care.** As the hub: players cannot break, place within 4 blocks or use blocks except the waystone and doors; explosions skip the box; fire is put out; missing blocks are restored when a player is within 64 blocks, at most every 10 minutes per site, and a replaced waystone is set up again.
+- **Hooks (D-393).** Star Shower stars at the landing, the curio dealer's wild-sapling offer, "All Four Lights", "The Far Shore", and two Archipelago stickers.
+- **Commands (op).** `/lighthouses selftest`, `go <site>` (a trip without the stage or cooldown), `repair <site>`, `landing <site>`.
+- **Unchecked in game** [unverified]: how the lamp room and beam look from a home island at night; whether the lamps stay lit; the landing search's chunk loading near r 1050 (one chunk a second, on the main thread); a waystone placed by `/setblock` registering as Global; the right-click cancel keeping the waystone menu shut; islets of the stepping-stone lote overlapping a box (the box is cleared before placing).
 
 ## Tests
 `tools/tests/p13-l27.txt`: `/wilds selftest` rolls each of the 18 tables 200 times (every roll gives loot; no item the audit expects in a later act), checks the dig table gives one item, the tier classifier, the re-pointing and the 1000-block rule; `/wilds guides_selftest` checks the three structure tags load, locating answers, and the compass and chart carry their target.

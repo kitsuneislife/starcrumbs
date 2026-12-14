@@ -5,6 +5,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Wilds lighthouses: four lighthouse islets just past the ring of home islands (north, east, south, west), whose lamps light at dusk and sweep the sky. From Act II (quest "The Lighthouse Keeper"), a lighthouse waystone carries you to safe ground at the edge of the Wilds in its direction; any waystone brings you home. Stars fall where you land on Star Shower nights, the curio dealer buys wild saplings, and there are two new quests and two album stickers.
 - Falling into the void no longer kills: Forgiving Void drops you back from the sky over the last ground you stood on (overworld and End), for 2 hearts of damage; Littlestar gives her edge tip after the first such fall.
 - Corail Tombstone replaces Corpse: a death leaves a grave on the nearest solid ground that only its owner can open, with every item and all XP; its enchantments, potions, magic items, merchant and abandoned-grave structure are off.
 - The Archipelago (P13): an empty sky disc around the hub where every player gets an own island 256 blocks from the next, and beyond 1000 blocks the Wilds, floating islands of 60+ biomes (Regions Unexplored) with rivers and waterfalls into the void.
