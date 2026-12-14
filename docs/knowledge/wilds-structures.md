@@ -1,4 +1,4 @@
-> **Summary.** The structures of the Wilds (P13 L26, D-263 to D-272): ten Integrated Villages and a curated set of 54 IDAS structures, placed only past 1200 blocks, with Quark trimmed to its blocks. Metal stock in every template is swapped for Create look-alikes, spawners roll only Act 1 mobs, and villagers trade cozy goods that never pay out emeralds. This page lists what ships, how big it is, how to tune it and what L29 measured once terrain existed (D-293 to D-302). Loot tables are L27's ([research note](research/notes/2026-12-13-p13-l26-structures.md) has the full list).
+> **Summary.** The structures of the Wilds (P13 L26, D-263 to D-272): ten Integrated Villages and a curated set of 54 IDAS structures, placed only past 1200 blocks, with Quark trimmed to its blocks. Metal stock in every template is swapped for Create look-alikes, spawners roll only Act 1 mobs, and villagers trade cozy goods that never pay out emeralds. This page lists what ships, how big it is, how to tune it and what L29 measured once terrain existed (D-293 to D-302) and how Q2 measured and raised density (D-480). Loot tables are L27's ([research note](research/notes/2026-12-13-p13-l26-structures.md) has the full list).
 
 # Wilds structures
 
@@ -41,7 +41,7 @@ Over the void the surface heightmap is the empty world floor, so a surface struc
 | quark/minka_village | 13 | (default) | regular_villages | 1 | its theme (cherry) |
 | airship_village | 30 | 125 | air_villages | 1 | `#modpack:wilds`; starts at absolute y 190 (box y 165 to 230 measured) |
 
-- `regular_villages`: spacing 18, separation 10 (D-413; was 22 / 14, 26 / 19; L26 28 / 20, L29 denser because islands reject most starts, D-295). `air_villages`: spacing 56, separation 32 (D-413; was 64 / 40, 115 / 90): an airship needs no island, so it is the one structure that can greet a player crossing open sky.
+- `regular_villages`: spacing 14, separation 7 (D-480; was 18 / 10 (D-413), 22 / 14, 26 / 19; L26 28 / 20, L29 denser because islands reject most starts, D-295). `air_villages`: spacing 56, separation 32 (D-413; was 64 / 40, 115 / 90): an airship needs no island, so it is the one structure that can greet a player crossing open sky.
 - Off: pirate, pirate ocean, sunken, swamp and mangrove villages. They need sea level or water to stand on (`integrated_api:disabled_structures`, empty biome tags).
 - Max radius 128 means a village can reach 128 blocks from its centre; on a small island the jigsaw stops where pieces fail the terrain check. L24 islands of about 100 blocks across hold a compact village [inferred].
 
@@ -51,7 +51,7 @@ Over the void the surface heightmap is the empty world floor, so a surface struc
 |---|---|---|
 | `idas_common` | 14 / 7 (D-413; was 18 / 10, 21 / 12; L26 24 / 14) | abandoned_vineyard, abandonedhouse, apothecary_abode, bearclaw_inn, beekeepers_house, botanist, brickhouse, castle, desert_ruins, dig_site (2), enchantingtower, farmhouse, hermits_hollow, hunters_cabin, mason_house, redhorn_guild, ruined_church, ruined_fort, ruined_well, the_log, treetop_tavern, tudor_pub, wacky_wares, winter_wagon, witches_treestump, wizard_tower |
 | `idas_small` | 15 / 8 (D-413; was 20 / 12, 26 / 20; L26 28 / 18) | abandoned_lighthouse, ancient_statue (3), forest_den, polar_bear_den, cottage, desert_camp (4), desert_market (3), frozen_crypt, lumber_camp (acacia, birch, dark_oak, jungle, oak, spruce), snifferhenge, train_ruins, washing_camp |
-| `idas_rare` | 36 / 18 (D-413; was 48 / 24, 45 / 20) | bazaar, tinkers_workshop, windswept_shrine |
+| `idas_rare` | 28 / 14 (D-480; was 36 / 18 (D-413), 48 / 24, 45 / 20) | bazaar, tinkers_workshop, windswept_shrine |
 
 IDAS jigsaw sizes are 1 to 4 for almost all of them (one building), 5 for windswept_shrine, 8 for tinkers_workshop and 9 for the bazaar. Each keeps its own `#idas:has_structure/*` biome tag.
 
@@ -137,3 +137,29 @@ Moog's Paths (`mods/mp-moogs-paths.pw.toml`, server logic, CC0) lays our own roa
 - Iron per village after D-301: see "The hoard swap and the fixture trickle" above.
 - Searches run on the server thread. Guides search 16 placement cells (D-295); a search that finds nothing costs up to about 5 s at 16 cells. VillagersTradingPlus searches 100 cells for a cartographer map, so the map tag keeps the airship village, the most common village.
 - `/locate structure #modpack:wilds/...` is refused by Integrated API because the tags list disabled structures; operators locate one id at a time.
+## What Q2 measured (D-480)
+
+kitsuneislife still found few structures. `/worldmap structures` maps every start in a square and says why each other placement cell failed; `tools/world/render-map.ps1` draws it (one glyph per family, a legend, a count per structure). Seed 20261214, fresh world per run [measured]:
+
+| Square | Starts | Per km2 | Distinct | Nearest neighbour (mean) | Villages |
+|---|---|---|---|---|---|
+| 2000 x 2000 from 1200, -1000, before | 16 | 4.0 | 11 | 371 | 0 |
+| same, after | 26 | 6.5 | 17 | 243 | 3 |
+| 4000 x 4000 from 1100, -2000, before | 70 | 4.4 | 25 | 279 | 1 |
+| same, after | 96 | 6.0 | 31 | 211 | 8 + 1 airship |
+
+Before: ![2k before](img/q2-wilds-2k-before.png) ![4k before](img/q2-wilds-4k-before.png)
+After: ![2k after](img/q2-wilds-2k-after.png) ![4k after](img/q2-wilds-4k-after.png)
+
+What was real:
+- **Void.** 536 of 1002 candidate chunks in the 4k square sat over void: the Wilds are 43 to 44% land. A placement cell over the void is simply lost; it is the price of islands, and spacing is the only lever.
+- **Continental checks.** Integrated API refuses a start unless every chunk in a square around it has ground above y 40 (our floor, D-295), a valid biome and a small height spread. The mods ship radius 2 or 3 for villages (a 5x5 or 7x7 chunk square of flat land) and a height spread of 10 for IDAS, which few floating islands offer: only 1 village start from 157 candidates, and 66 of 263 IDAS building candidates refused on land that fit their biome. `tools/wilds/build-structure-floors.ps1` now caps every check radius at 1 (3x3 chunks) and lifts IDAS's height spread to 16. A village height spread of 32 changed nothing (same seed, same starts): the 3x3 land square is the limit, not slope.
+- **Villages and rare buildings too sparse for what survives.** Villages went from spacing 18 / 10 to 14 / 7, IDAS rare from 36 / 18 to 28 / 14.
+- **Biomes.** About 11% of IDAS candidates sat on a biome no structure of that set takes (34 of 263 common, 27 of 268 small). Left as is: themed buildings on the right biome are the point.
+
+What is perception:
+- Most starts are small: 51 of 96 are IDAS small sites (dens, wagons, a sniffer henge, statues), one building each. A village is still one per 2 km2.
+- `idas_ocean`, `idas_underground` and `idas_underground_rare` never start on floating islands (0 of 171 candidates), and Supplementaries way signs started nowhere (0 of 107).
+- Nothing starts within 1200 blocks of 0,0, and lighthouses land a player at about 1000.
+
+Starts stay on the islands: the lowest bounding box in the after square is 34, the Tinker's Workshop basement, and every village box starts at y 87 or higher. Cost: the scan loads only the candidate chunks to `STRUCTURE_STARTS`, 4.7 s for the 2k square (279 chunks) and 11.7 s for the 4k (1125) on the server thread; an operator command for planning, not for play. Raw runs: [research note](research/notes/2026-12-14-q2-wilds-flight.md).
