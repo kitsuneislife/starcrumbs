@@ -4,6 +4,9 @@
 //   recipes.json      every recipe as JSON, after our scripts ran
 //   tags.json         every item tag a recipe uses, resolved to item ids
 //   entity_tags.json  every entity tag a recipe uses, resolved to entity ids
+//   items.json        every registered item: rarity, block, block entity, food,
+//                     durability, stack size and its item tags (for
+//                     tools/audit/tooltip_frames.ps1, D-421)
 let auditRecipes = {}
 
 ServerEvents.recipes(event => {
@@ -76,7 +79,58 @@ ServerEvents.loaded(event => {
   JsonIO.write('kubejs/probe/recipes.json', out)
   JsonIO.write('kubejs/probe/tags.json', items)
   JsonIO.write('kubejs/probe/entity_tags.json', entities)
+  JsonIO.write('kubejs/probe/items.json', auditItems(server))
   let spawn = server.overworld().getSharedSpawnPos()
   console.info(`Audit world: spawn biome ${server.overworld().getBiome(spawn).unwrapKey().get().location()}`)
   console.info(`Audit dump:${Object.keys(out).length} recipes, ${Object.keys(items).length} item tags, ${Object.keys(entities).length} entity tags`)
 })
+
+// Every item with what tools/audit/tooltip_frames.ps1 needs to match Tooltip
+// Overhaul selectors (items, tags, namespace, rarity) and to tell plain
+// building blocks from items worth a frame. Only ItemStack and BlockState
+// (vanilla classes) reach JavaScript: wrapping a mod's Item or Block makes
+// Rhino reflect its methods, and some declare client-only types, which logs a
+// RuntimeDistCleaner ERROR on a dedicated server.
+function auditItems(server) {
+  let items = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
+  let blocks = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').BLOCK
+  let Parser = Java.loadClass('net.minecraft.commands.arguments.blocks.BlockStateParser')
+  let lookup = blocks.asLookup()
+  let out = {}
+  items.keySet().forEach(rl => {
+    let id = String(rl)
+    let row = { t: [] }
+    try {
+      let stack = Item.of(id)
+      row.r = String(stack.getRarity().name()).toLowerCase()
+      row.f = !!stack.isEdible()
+      row.d = Number(stack.getMaxDamage())
+      row.s = Number(stack.getMaxStackSize())
+      // An item that shares its id with a block is that block's item; that
+      // misses only a few seed-like items, which are not plain blocks anyway.
+      row.b = !!blocks.containsKey(rl)
+      row.be = row.b && !!Parser.parseForBlock(lookup, id, false).blockState().hasBlockEntity()
+    } catch (err) { row.err = String(err) }
+    out[id] = row
+  })
+  // Item tags: ItemStack#getTags() and the registry's tag listings are
+  // Streams, whose runtime class Rhino cannot call (module access), so the tag
+  // names come from the loaded data packs and Ingredient resolves each one.
+  // Rhino reads a property of a java.util.Map as a key lookup, which throws on
+  // this TreeMap of ResourceLocation keys; a HashMap copy answers false and
+  // falls back to the Java methods.
+  let HashMap = Java.loadClass('java.util.HashMap')
+  let files = new HashMap(server.getResourceManager().listResources('tags/items', path => String(path).endsWith('.json')))
+  let tagNames = {}
+  files.keySet().forEach(rl => {
+    let path = String(rl.getPath())
+    tagNames[`${rl.getNamespace()}:${path.substring('tags/items/'.length, path.length - '.json'.length)}`] = true
+  })
+  Object.keys(tagNames).forEach(t => {
+    try {
+      Ingredient.of('#' + t).getItemIds().forEach(i => { if (out[String(i)]) out[String(i)].t.push(t) })
+    } catch (err) { console.warn(`audit dump: item tag ${t}: ${err}`) }
+  })
+  console.info(`Audit dump: ${Object.keys(out).length} items, ${Object.keys(tagNames).length} item tags in items.json`)
+  return out
+}
