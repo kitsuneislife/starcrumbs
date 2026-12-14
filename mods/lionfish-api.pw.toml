@@ -1,13 +1,14 @@
 name = "Lionfish-API"
-filename = "lionfishapi-3.0.jar"
+filename = "lionfishapi-2.8.jar"
 side = "both"
+pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar"
+url = "https://cdn.modrinth.com/data/FoVacERa/versions/h1YW5QgP/lionfishapi-2.8.jar"
 hash-format = "sha512"
-hash = "a7cf6c9bf27a77b45efe434a166f9c99efdb6db14e5d88ce8417c6364aea9d250a9f43627e9e0ac162e106517fccf51cebb5035852c8449fb7fb299a083770c4"
+hash = "6f114eca28002095b6c106effb6311754186b20fe40122778f45087d8e8d0b2395fed110cc471e38fc5d3fc1e5383551eb64fd6bf9a8f33345055acc3d9cfb36"
 
 [update]
 [update.modrinth]
 mod-id = "FoVacERa"
-version = "CPftDBcY"
+version = "h1YW5QgP"
