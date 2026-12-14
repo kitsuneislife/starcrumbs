@@ -37,8 +37,8 @@ A song that matches no disc becomes a new disc in `tools/jukebox/discs.jsonc` (r
 | oddloop | Frederic, Oddloop | orange, note |
 | otsukare_summer | Halcali, Otsukare Summer | sky and leaf, star |
 | wuthering_heights | Kate Bush, Wuthering Heights | crimson, moon |
-| tricky_sped_up | Shoffy, Sabrina Carpenter, Tricky (sped up) | lilac, sparkle |
-| headphones_on | Addison Rae, Headphones On | charcoal and pink, note |
+| mood_ring | Lorde, Mood Ring | lilac, sparkle |
+| nonsense | Sabrina Carpenter, Nonsense | charcoal and pink, note |
 | space_song | Beach House, Space Song | dusk blue, star |
 
 The ninth, **Space Song** (Beach House, 2015), is our pick: slow dream pop that sounds like the night sky over the islands, the pack's quiet side next to eight brighter songs, and its title is Littlestar's story (a star far from home). Considered and left: "Ride on Shooting Star" (the pillows), too loud for a lullaby slot.
