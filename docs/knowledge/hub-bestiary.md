@@ -1,4 +1,4 @@
-> **Summary.** The Bestiary hub as built (P9 L7, 2026-12-12; boss trials and Wilds wildlife P14, 2026-12-13): an optional chapter with one page per monster and kill tiers at 10, 50 and 250. This doc lists every creature the pack adds (Friends & Foes, Mowzie's Mobs, Mutant Monsters, Cataclysm and Iron's bosses, Quark), with its act, its spawn rule and what it melts into; the full per-mod inventory is the [creature audit](research/notes/2026-12-13-creature-audit.md). Checked by the server smoke test and console tests; spawns in a live world are [unverified in game].
+> **Summary.** The Bestiary hub as built (P9 L7, 2026-12-12; boss trials and Wilds wildlife P14, 2026-12-13): an optional chapter with one page per monster and kill tiers at 10, 50 and 250. This doc lists every creature the pack adds (Friends & Foes, Mowzie's Mobs, Mutant Monsters, Cataclysm and Iron's bosses, Quark), with its act, its spawn rule and what it melts into, and the gate timers and failure safety net (Q3, 2026-12-14); the full per-mod inventory is the [creature audit](research/notes/2026-12-13-creature-audit.md). Checked by the server smoke test and console tests; spawns in a live world are [unverified in game].
 
 # Bestiary hub
 
@@ -54,6 +54,49 @@ Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpa
 - Mowzie's Mobs: every structure; the bosses and the bluff have empty biome lists (they come by gate or call). Config: `config/mowziesmobs-common.toml`.
 - Quark: crabs, forgotten, stonelings and toretoises (D-354, D-355). Cataclysm: amethyst crab, deep-ocean wild spawns, legacy duplicates. Tinkers: terracube (D-355).
 - Mutant Monsters: configs unchanged; world spawns are cancelled outside the Nether and the Wilds, and the mutant creeper and snow golem only come from Chemical X (`kubejs/server_scripts/creatures_spawns.js`, D-353).
+
+## The gate safety net
+
+Q3 (2026-12-14, D-430 to D-433; [notes](research/notes/2026-12-14-q3-gateways.md)). kitsuneislife asked for longer wave clocks ("unforeseen things happen") and for a pack that survives a failed gate. Behaviour read from the Gateways to Eternity 4.2.6 source (commit `b39c95df`, the jar's version) [measured in source].
+
+**Timers (D-430).** Every wave clock rose: normal waves x1.75 (to the nearest 100 ticks), boss waves x2, setup pauses x1.5 (up to 20 ticks). The seven Gateways defaults the pack keeps (basic blaze, enderman and slime, endless blaze, Emerald Grove, Hellish Fortress, Overworldian Nights) are overridden by full copies in `kubejs/data/gateways/gateways/` (MIT) with only the numbers changed. Ticks, 20 a second:
+
+| Gate | Wave times, old → new | Setup, old → new |
+|---|---|---|
+| Wrought Chamber | 3600 → 7200 (boss) | 100 → 160 |
+| Frozen Throne | 1200, 4800 → 2100, 9600 | 100, 160 → 160, 240 |
+| Sun Grove | 1200, 1200, 3600 → 2100, 2100, 7200 | 100, 160, 160 → 160, 240, 240 |
+| Bone Court | 1200, 1200, 1800, 4800 → 2100, 2100, 3200, 9600 | 100, 160, 160, 200 → 160, 240, 240, 300 |
+| Magma Tide | 900, 1100, 1400 → 1600, 1900, 2500 | 100, 160, 200 → 160, 240, 300 |
+| Ancient Forge | 1000, 1200, 1800 → 1800, 2100, 3600 (Forgemaster) | 120, 200, 300 → 180, 300, 460 |
+| Cursed Sands, Storm Spire | first waves x1.75; 6000 → 12000 boss | 100, 160, 200 → 160, 240, 300 |
+| Frosted Prison | 1200, 2400, 6000 → 2100, 4200, 12000 | 100, 160, 200 → 160, 240, 300 |
+| Abyssal Rift | 1200, 2400, 2400, 6000 → 2100, 4200, 4200, 12000 | 100, 160, 160, 200 → 160, 240, 240, 300 |
+| Last Gate | 1200 x3, 1600, 1800, 2400, 6000 → 2100 x3, 2800, 3600, 4200, 12000 | 100, 200 x4, 300, 400 → 160, 300 x4, 460, 600 |
+| Ascension | base 1200 → 2100; boss waves +4800, +4800, +6000 → +9900, +9900, +12300 (an endless modifier adds to the base) | 160 → 240 |
+| Hellish Fortress | 600, 1200, 1600, 2400 → 1100, 2100, 2800, 4800 (the Butcher) | 100, 200, 400, 400 → 160, 300, 600, 600 |
+| Overworldian Nights | 1000, 1000, 1600, 2000 → 1800, 1800, 2800, 3500 | 100, 400 x3 → 160, 600 x3 |
+| Emerald Grove | 1000 x3, 1200 → 1800 x3, 2100 | 200 → 300 |
+| Basic blaze, enderman, slime | 800–2600 → 1400–4600 | 100–340 → 160–520 |
+| Endless blaze | base 800 → 1400 (its -40 every third wave stays) | 100 → 160 |
+
+**Failure paths (D-431 to D-433).** What Gateways does, and what the pack adds:
+
+| Case | Gateways 4.2.6 | Outcome in the pack |
+|---|---|---|
+| Wave clock runs out | Fails: message, lightning, mobs removed (`remove_mobs_on_failure` defaults to true), the gate's failure effects (an explosion, without block damage except on the jar's Emerald Grove and Hellish Fortress, which also set fire; Weakness on some) | The pearl comes back once (below) |
+| Summoner dies | Nothing: the gate keeps its clock while its chunk is loaded | Graves keep the items (D-331); the longer clocks leave time to walk back |
+| Summoner logs out or walks away | The gate and its mobs stop with the chunk; on reload the clock resumes. A wave mob whose chunk is not loaded then drops off the gate's list | The orphan sweep removes such mobs when the gate closes (D-432) |
+| Wave mob past the leash | Put back near the gate (`fail_on_out_of_bounds` is false in every gate); fails only if no spot is found | Refund as for a failure |
+| Mob cannot spawn, is discarded or leaves the dimension | Fails | Refund as for a failure |
+| Gate removed without failing (completed, `/kill`, its data deleted) | Its remaining or untracked wave mobs stay, persistent, with their boss bars | Orphan sweep within the leash plus 16 blocks, next tick (D-432) |
+| Endless gate (Ascension) | Ends only by failing | No refund; Littlestar names the waves cleared |
+
+**Second chance (D-431).** `gates_resilience.js` notes which pearl opened a gate (the summoner still holds it when `GateEvent$Opened` fires). On `GateEvent$Failed`: a gate that cleared no wave paid nothing, so the same pearl comes back; a fresh pearl that fails later comes back as a second-chance pearl (`modpack_second_chance:1b`, an aqua lore line); a second-chance pearl that fails is spent. A gate opened by command or in creative refunds nothing. The pearl goes into the summoner's inventory (or the closest player's within 50 blocks), or, if no player is there, drops at the gate 100 ticks later with no despawn, after the failure's lightning and explosion. Littlestar says one quiet line. A pearl that keeps its `gateway` tag still opens its gate, passes the Fellowship check and matches partial-NBT recipes.
+
+**Not softlocks, but costly** [inferred]: the Last Gate key spends the Gauntlet of Guard; more come from other Ruined Citadels in the outer End. Witherite comes only from the Harbinger (Last Gate, Ascension wave 15), and each Ascension pearl takes one of the nine a Harbinger block gives; a long string of short Ascension runs needs another Last Gate.
+
+**Checks.** `tools/tests/q3-gateways.txt` runs `/gates selftest` and `/gates selftest_check`: every loaded gateway's waves are at least 1100 ticks with 160 setup (every jar default is below, so a lost override fails), boss waves at least 7200, Ascension boss modifiers at least 9000; the refund rules; then five live magma tide gates opened by a fake summoner, four failed on the clock and one killed beside its wave mob.
 
 ## How it was checked
 - `/creatures selftest` (in `tools/tests/act3.txt`) checks the spawn rule, every melting recipe, all eight gate pearl recipes and gateways, the Sculptor's call, the removed armor and weapon recipes and the island guard on a called Sculptor [measured by the smoke test]. `tools/tests/p14-creatures.txt` checks the Leviathan and Sculptor test loot and the Nether citadel.

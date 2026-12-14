@@ -45,9 +45,9 @@ Offline members do not block the gate, so a team is never locked out by someone 
 | IV | Nether | wither skeletons, piglin brutes, hoglins (half extra health) | 2 golden apples |
 | V | Blaze | the Forgemaster (gold-geared piglin brute), blazes, magma cubes | 4 blaze rods, 300 XP |
 | VI | End | endermapteras, two ender golems (half extra health) | 8 ender pearls, 2 golden apples |
-| VII | Finale | `cataclysm:the_harbinger`, already awake (`Is_Act`), named "Harbinger of the End", 5 minutes | the victory |
+| VII | Finale | `cataclysm:the_harbinger`, already awake (`Is_Act`), named "Harbinger of the End", 10 minutes (D-430) | the victory |
 
-Rules: player damage only, leash 40, mobs removed on failure; failure gives Weakness for 2 minutes. Completion runs `/act6 victory <summoner>`: stage `victor` for the online team, titles, fireworks, the `victory` milestone and a broadcast.
+Rules: player damage only, leash 40, mobs removed on failure; failure gives Weakness for 2 minutes and the key back once as a second-chance pearl (D-431). Completion runs `/act6 victory <summoner>`: stage `victor` for the online team, titles, fireworks, the `victory` milestone and a broadcast.
 
 Why the Harbinger: it is a Cataclysm boss bound to a structure (the Ancient Factory) that a void world never generates, so no player meets it before [inferred]; it is a machine-like End/wither boss with heavy ranged attacks, built for a group (config caps per-hit damage at 22 and DPS at 14). The Ender Guardian is already the Act 6 world boss, and Ignis and the Netherite Monstrosity belong to the Nether acts.
 
