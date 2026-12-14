@@ -2741,6 +2741,10 @@ file = "kubejs/server_scripts/dungeons_loot.js"
 hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
 
 [[files]]
+file = "kubejs/server_scripts/end_biomes.js"
+hash = "9612fdb4903480e9bcb6b0f34aaa7d808ddafdb181c1f17ebc6d12fe1542f07d"
+
+[[files]]
 file = "kubejs/server_scripts/gates_resilience.js"
 hash = "48965fef620db442bda996d9840c4e86c5c1107e3750f8f2aed78ad73dd86a22"
 

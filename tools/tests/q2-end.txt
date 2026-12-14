@@ -1,0 +1,43 @@
+# Lote Q2, Nullscape End terrain (docs/knowledge/end-terrain.md, D-490 to D-492).
+# Run by pwsh tools/smoke-server.ps1 -Tests. The End seal, the End city locate
+# and the chaos crystal at 10000 80 0 stay in act5.txt and act6.txt.
+
+# Biome source, main island, beds, Act 6 features and structure tags, and the
+# Act 6 structures found from four outer points (seed-independent checks).
+endbiomes selftest
+
+# Measurements for the study (no TEST lines): biome shares, nearest structures,
+# chunk generation cost on two lines of fresh outer End chunks.
+endbiomes census 8192 128
+endbiomes structures
+endbiomes gen 2000 0 2512
+endbiomes gen -3000 3000 -2488
+
+# Each Nullscape biome and each Act 6 structure is found from 0,0 by the real
+# /locate. `store success`, since a failed locate still stores 0 through
+# `store result` [measured 2026-12-14].
+scoreboard objectives add q2e dummy
+scoreboard players set #b q2e 0
+execute in minecraft:the_end store success score #b q2e run locate biome nullscape:void_barrens
+execute if score #b q2e matches 1 run say TEST PASS void barrens located in the end
+execute unless score #b q2e matches 1 run say TEST FAIL no void barrens
+scoreboard players set #b q2e 0
+execute in minecraft:the_end store success score #b q2e run locate biome nullscape:shadowlands
+execute if score #b q2e matches 1 run say TEST PASS shadowlands located in the end
+execute unless score #b q2e matches 1 run say TEST FAIL no shadowlands
+scoreboard players set #b q2e 0
+execute in minecraft:the_end store success score #b q2e run locate biome nullscape:crystal_peaks
+execute if score #b q2e matches 1 run say TEST PASS crystal peaks located in the end
+execute unless score #b q2e matches 1 run say TEST FAIL no crystal peaks
+scoreboard players set #b q2e 0
+execute in minecraft:the_end store success score #b q2e run locate biome minecraft:end_highlands
+execute if score #b q2e matches 1 run say TEST PASS end highlands still located
+execute unless score #b q2e matches 1 run say TEST FAIL no end highlands
+scoreboard players set #b q2e 0
+execute in minecraft:the_end store success score #b q2e run locate structure cataclysm:ruined_citadel
+execute if score #b q2e matches 1 run say TEST PASS the ruined citadel is located in the end
+execute unless score #b q2e matches 1 run say TEST FAIL no ruined citadel in the end
+scoreboard players set #b q2e 0
+execute in minecraft:the_end store success score #b q2e run locate structure tconstruct:end_slime_island
+execute if score #b q2e matches 1 run say TEST PASS an ender slime island is located in the end
+execute unless score #b q2e matches 1 run say TEST FAIL no ender slime island in the end
