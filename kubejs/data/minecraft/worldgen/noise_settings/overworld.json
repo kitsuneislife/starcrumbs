@@ -27,7 +27,7 @@
       "shift_x": "minecraft:shift_x",
       "shift_y": 0.0,
       "shift_z": "minecraft:shift_z",
-      "xz_scale": 0.25,
+      "xz_scale": 0.33,
       "y_scale": 0.0
     },
     "vegetation": {
@@ -36,13 +36,35 @@
       "shift_x": "minecraft:shift_x",
       "shift_y": 0.0,
       "shift_z": "minecraft:shift_z",
-      "xz_scale": 0.25,
+      "xz_scale": 0.33,
       "y_scale": 0.0
     },
     "continents": "modpack:archipelago/continents",
-    "erosion": "minecraft:overworld/erosion",
+    "erosion": {
+      "type": "minecraft:flat_cache",
+      "argument": {
+        "type": "minecraft:shifted_noise",
+        "noise": "minecraft:erosion",
+        "shift_x": "minecraft:shift_x",
+        "shift_y": 0.0,
+        "shift_z": "minecraft:shift_z",
+        "xz_scale": 0.33,
+        "y_scale": 0.0
+      }
+    },
     "depth": "modpack:archipelago/depth",
-    "ridges": "minecraft:overworld/ridges",
+    "ridges": {
+      "type": "minecraft:flat_cache",
+      "argument": {
+        "type": "minecraft:shifted_noise",
+        "noise": "minecraft:ridge",
+        "shift_x": "minecraft:shift_x",
+        "shift_y": 0.0,
+        "shift_z": "minecraft:shift_z",
+        "xz_scale": 0.33,
+        "y_scale": 0.0
+      }
+    },
     "initial_density_without_jaggedness": {
       "type": "minecraft:y_clamped_gradient",
       "from_y": -64,
@@ -193,8 +215,8 @@
                 "if_true": {
                   "type": "minecraft:noise_threshold",
                   "noise": "modpack:archipelago/rivers",
-                  "min_threshold": -0.018,
-                  "max_threshold": 0.018
+                  "min_threshold": -0.025,
+                  "max_threshold": 0.025
                 },
                 "then_run": {
                   "type": "minecraft:condition",
@@ -279,8 +301,8 @@
                 "if_true": {
                   "type": "minecraft:noise_threshold",
                   "noise": "modpack:archipelago/rivers",
-                  "min_threshold": -0.03,
-                  "max_threshold": 0.03
+                  "min_threshold": -0.04,
+                  "max_threshold": 0.04
                 },
                 "then_run": {
                   "type": "minecraft:condition",

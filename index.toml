@@ -317,6 +317,10 @@ file = "config/tconstruct-common.toml"
 hash = "f83dc8e62f9d22fd0960671c680e360f71f47a0fd94e1c42b7ee625eb6e9c429"
 
 [[files]]
+file = "config/terrablender.toml"
+hash = "b577525a401b2783f5ee0dd8c9fb800da3de7529a6ccb43e9db2c5bacff43ad7"
+
+[[files]]
 file = "config/tombstone-common.toml"
 hash = "ad90a78bec26f61683317cbcc42be30275e0d8d8a1cf0e4e1b45f99806a63544"
 
@@ -1562,7 +1566,7 @@ hash = "7a1162d709751b2628358ad224c38badd6e6f615ca0ba24c1b4abc1f623891f1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/noise_settings/overworld.json"
-hash = "5d1a6790c743215bfa4d051adbb1a90c1c78f02eb5c4b06078c2c610c10d28ce"
+hash = "2d357c89cf9ede9d7f369e0f79464dba654bb6b46eb5a0e78cbff8cf4880841d"
 
 [[files]]
 file = "kubejs/data/modpack/default_villager_trades/armorer.json"
@@ -2034,7 +2038,7 @@ hash = "947b5982e1489c21e022129fc020c4b411bd37ab506344fdf24f20596ad3e931"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_banks.json"
-hash = "89d0733129a863c6de08f506bd2a4e3e33d33006329832746f01af29cbe6f878"
+hash = "6a7c1e4a3309a663ea7a7f92271d79990e22a40fc55e9fbddad8f50b5a7d979a"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_channel.json"
@@ -2042,7 +2046,7 @@ hash = "27e81dc6529a1cec3258fd5612f21c6c46b3be684fcfaae31d5c18446d3a2c82"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_far.json"
-hash = "9cc32e72ce35bccce7b59e757e4305a45e730ea9e369e0e30a38ee5b87da0adb"
+hash = "1a4083522be3c2bf8ddb36518b3d1b0d48f9f2b59c3dbdbd55949d61a2bc0fbf"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_level.json"
@@ -2050,7 +2054,7 @@ hash = "422efa2e06d73ca0b3a816d26a00ef04f7a1f8ae578ed395053770ade1efebfa"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_near.json"
-hash = "63402ec7c04405b90685b73a96c03fedbb0ac576f2ab0ac7b0c869fdc9584302"
+hash = "cfd4982254be218e5ff4be8a71336b4199fafb41dbca12f1094f92d87cb29714"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_noise.json"
