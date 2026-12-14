@@ -5,6 +5,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Falling into the void no longer kills: Forgiving Void drops you back from the sky over the last ground you stood on (overworld and End), for 2 hearts of damage; Littlestar gives her edge tip after the first such fall.
+- Corail Tombstone replaces Corpse: a death leaves a grave on the nearest solid ground that only its owner can open, with every item and all XP; its enchantments, potions, magic items, merchant and abandoned-grave structure are off.
 - The Archipelago (P13): an empty sky disc around the hub where every player gets an own island 256 blocks from the next, and beyond 1000 blocks the Wilds, floating islands of 60+ biomes (Regions Unexplored) with rivers and waterfalls into the void.
 - Wild structures: ten Integrated Villages, a curated set of 54 IDAS buildings, cozy villager trades that never pay emeralds, and Act 1 spawners only.
 - Wild loot that pays sideways, never ahead: tables keyed to the opener's act, five relics the Market buys, guides that lead to wild structures, an optional Wilds chapter and a Littlestar album page.

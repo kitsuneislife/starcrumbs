@@ -53,6 +53,10 @@ file = "config/farmersdelight-common.toml"
 hash = "bc6f1081c7f27d982905884380ac22e4c61832dd469563c4993cf40d69cfa169"
 
 [[files]]
+file = "config/forgivingvoid-common.toml"
+hash = "884c217eb9b1991d94682a2999a65004332165765e22dd335a13bf88732ed12d"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
@@ -190,7 +194,7 @@ hash = "639c11db4e4e30befcf5b6d0fbcd50c07973e26bda3119c0663115356b0b8525"
 
 [[files]]
 file = "config/skyblockbuilder/spawn.json5"
-hash = "033663d9f6b0979f8a8b3a5348eadd13ae65e8110d57e23e433b814e240974be"
+hash = "4a7a48dce25bb0878cee627e39724d7b8df46ca970949eeeac094bda5b8d0949"
 
 [[files]]
 file = "config/skyblockbuilder/starter_inventory.json5"
@@ -215,6 +219,14 @@ hash = "7b4d42e220513180dd946057d9c4f773b5f922c1d6efe896c0720383e60e1e43"
 [[files]]
 file = "config/supplementaries-common.toml"
 hash = "48467ef94503d1abb03009e468386726b68805067829104d3fde6f49fd893e46"
+
+[[files]]
+file = "config/tombstone-common.toml"
+hash = "ad90a78bec26f61683317cbcc42be30275e0d8d8a1cf0e4e1b45f99806a63544"
+
+[[files]]
+file = "config/tombstone-server.toml"
+hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -286,11 +298,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "cf19bedd0cc4052eed9cd0c682b963fd6db42c5e5b43cedcefb6dcad6c6a3d62"
+hash = "997dba9d80634e1092b5de20f92095e5629017f943e7d85c5ac1b8f95c21a4f2"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "135649d3d7f5b6baa075e9d25bce6e5f7d7b0cd37fca7ca140e6f14aa852ba7e"
+hash = "f0516acdf56878d9e4bb3ccb4c1cbdee2fec0ad06f53634c644b1cf9df4f90ca"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -535,6 +547,10 @@ hash = "6091712712abe604d6dbcd55c8dc8d8de1053bd7cdcb96bc75cf4cad88a40c86"
 [[files]]
 file = "kubejs/client_scripts/fireflies_season.js"
 hash = "0d0ce1e7ed959f452cf4f143ca8289b1e1e80e0b5fe4e30bb6ec1b9a3ffdfc1a"
+
+[[files]]
+file = "kubejs/client_scripts/graves_jei.js"
+hash = "3760e1c3fd17a81efdb22b2a8cedcc1e6ebd8226f76a83c4b088be66f6b2e60a"
 
 [[files]]
 file = "kubejs/client_scripts/little_star.js"
@@ -1897,6 +1913,14 @@ file = "kubejs/data/tconstruct/tags/worldgen/biome/islands/skyslime.json"
 hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
+file = "kubejs/data/tombstone/tags/worldgen/biome/has_structure/abandoned_grave_land.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/tombstone/tags/worldgen/biome/has_structure/abandoned_grave_ocean.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "kubejs/server_scripts/act1_links.js"
 hash = "f1c3590d4ddfd7580343bad3d087fc563213d782323f938a928707b4413ea55c"
 
@@ -1990,7 +2014,7 @@ hash = "51d6a425f4851f5171f8699ce86fff1bbebba4ed89df47928cf93c9ccfa4a407"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_checks.js"
-hash = "3171b1cb404b3006f19c464ad7c981fb1bf2765badf10bfef576af6b3ce330fb"
+hash = "d8a3079806f4ed2d6fa90f61095fd7d3834368203f85822e7a041ecd8bcee627"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_deeds.js"
@@ -2029,6 +2053,10 @@ file = "kubejs/server_scripts/dungeons_loot.js"
 hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
 
 [[files]]
+file = "kubejs/server_scripts/graves.js"
+hash = "11b225900814aad7565b060a4415cd89cb0fb1755c30c22d6ff05e1efabc139e"
+
+[[files]]
 file = "kubejs/server_scripts/hub.js"
 hash = "29bc17963a70da482bd1142358ab1d2e8526fc3ced839f00f302ae714314a031"
 
@@ -2058,7 +2086,7 @@ hash = "2c3777eaa1a2714030992cf9ebebbf56bfd2a59ce2e7e07324488ecb82d28593"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/guide.js"
-hash = "790130ac370661ac3638e02058e7d38e907491979d3a5f4e8dbdaf5106994cbe"
+hash = "803948bf0cb1b4fc8675f9606f14558eff14f52bf8d4eb51501b92a328ece502"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/journey.js"
@@ -2095,6 +2123,10 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
 hash = "c0491dd4ef262d9f645cfe30e0f24b07f911a45bbfb08badff573397b17dd1e6"
+
+[[files]]
+file = "kubejs/server_scripts/void_rescue.js"
+hash = "e8f878469061c663e3d1dd92edec7c5d2e0103ce36c6f34ce98442aa6cde629c"
 
 [[files]]
 file = "kubejs/server_scripts/waystones.js"
@@ -2300,8 +2332,8 @@ hash = "4063abe583282834b2f78e3b3e6b9ee4d231a680f74c020e405a4ef196f21ee4"
 metafile = true
 
 [[files]]
-file = "mods/corpse.pw.toml"
-hash = "2fba2317a375669ccb1376525d4d4e0d1903cc5dc44fc70dce1d0e3dbb6aacb1"
+file = "mods/corail-tombstone.pw.toml"
+hash = "e82f9886f1d2ae2315477eb420867cf0449200c5a70b85904a3067cb2230798d"
 metafile = true
 
 [[files]]
@@ -2407,6 +2439,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
+metafile = true
+
+[[files]]
+file = "mods/forgiving-void.pw.toml"
+hash = "7e46c4f7183e122b18e0539bdc2a10554647bee36af197894c0919a33cc06276"
 metafile = true
 
 [[files]]

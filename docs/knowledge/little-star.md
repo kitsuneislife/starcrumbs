@@ -181,6 +181,7 @@ All three lotes are merged; the server loads all 45 scripts clean [measured]. No
 - **Guide** (`guide.js`): "ask her" by right-clicking a fallen star or with `/littlestar ask`. She names the next open quest by its title, then says tonight's event if the island knows it, else the album count. The client translates `{lang.key}` arguments, behind the flag `global.littleStar.keyArgs`.
   - A stall hint comes after 3 in-game days without progress in an act, at a calm moment, at most once per hint.
   - On deaths 1–3 she says one line: a tip if one fits, else comfort. `/littlestar guide reset` (op).
+  - A void fall in the overworld or the End is no death since D-330 (Forgiving Void and `void_rescue.js`): the first one gets the edge tip once the player lands, and counts as that tip told (`global.littleStarVoidFall`).
 - **Rewards** (`rewards.js`): the HUD pennant gets a star at 18 stickers; each member gets a star lamp at 27; the cover turns gold and a constellation of the team's initials appears at 36; the HUD counter shows her sleepy face once all three secrets are found.
 - Open: the `SKY` table in `guide.js` copies `sky_hud.js` `EVENTS`; Ascension tiers past IV have no line.
 
@@ -219,7 +220,7 @@ Every API the scripts call was checked against the real jars (vanilla mojmap, Ku
 5. Right-click a fallen star in the air and at a block: the next quest's title is translated, not shown as `{modpack.quest...}`.
 6. `/littlestar voice simple` and `off`: the bubble keeps working.
 7. Award 18, 27 and 36 stickers (`award` in a loop or `/littlestar list`): the pennant star, the star lamp in each member's inventory (place it: light, look, the night chime), the gold cover, and `/littlestar rewards night` for the constellation.
-8. Die once by falling: comfort line plus the edge tip after the respawn.
+8. Die once by falling: comfort line plus the edge tip after the respawn. On a fresh player, walk off the island edge: the void drops you back on the island (blind for a moment, 2 hearts of damage) and she says the edge tip after landing.
 9. Portuguese client: every line reads in pt_br.
 10. Pacing and the client queue: `/littlestar say` five times quickly. The lines speed up while others wait, one sneak press skips exactly one line, an open inventory holds the next line, and each finished line lands in chat with her face.
 11. Sound: the voice blips, the sticker and reward chimes, and the lamp's night chime are audible and not too loud.

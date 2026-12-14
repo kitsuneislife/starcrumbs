@@ -1437,7 +1437,7 @@
   "modpack.quest.welcome.tools.desc2": "&b Jade&r: look at a block to see what it is and what it holds.",
   "modpack.quest.welcome.tools.desc3": "&b Mouse Tweaks&r: drag to move stacks, scroll to move single items.",
   "modpack.quest.welcome.tools.desc4": "&b Trash slot&r: next to your inventory.",
-  "modpack.quest.welcome.tools.desc5": "&b Corpse&r: when you die, your items wait in a corpse where you fell.",
+  "modpack.quest.welcome.tools.desc5": "&b Graves&r: when you die, a grave on the nearest solid ground keeps all your items, and only you can open it. Fall off the island and the sky drops you back on it, with a bump.",
   "modpack.quest.welcome.tools.desc7": "&eEvery item says why it is here.&r Hover it: a &6gold line&r (\"Act 2: ...\") tells you which act unlocks it and how; an &3aqua line&r (\"Used for: ...\") tells you what it is for. In JEI, items with a hidden trick (mud, clay, lava, straw, seeds) have an &binformation&r page.",
   "modpack.quest.welcome.seasons.title": "Turn of the Seasons",
   "modpack.quest.welcome.seasons.desc0": "Time matters here. Spring, summer, autumn and winter each last 24 days, and the HUD in the corner shows the day, time, weather and season.",

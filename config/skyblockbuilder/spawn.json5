@@ -7,8 +7,12 @@
   "interactionBlocksInSpawnProtection": {
     "allow_list": true,
     "elements": [
-      "gravestone:gravestone",
       "tombstone:grave_simple",
+      "tombstone:grave_normal",
+      "tombstone:grave_cross",
+      "tombstone:grave_original",
+      "tombstone:subaraki_grave",
+      "tombstone:tombstone",
       "waystones:waystone"
     ]
   },
@@ -17,9 +21,7 @@
   // This is a resource list. See https://moddingx.org/libx/org/moddingx/libx/util/data/ResourceList.html#use_resource_lists_in_configs
   "interactionEntitiesInSpawnProtection": {
     "allow_list": true,
-    "elements": [
-      "corpse:corpse"
-    ]
+    "elements": []
   },
   
   // The items which you can interact with within the spawn protection

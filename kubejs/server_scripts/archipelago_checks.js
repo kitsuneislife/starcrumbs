@@ -33,8 +33,9 @@
 
   // Structure namespaces the Wilds may hold (D-264, D-265, D-294). Anything
   // else the overworld can place is a leak: Iron's Spells, Mowzie's, Friends
-  // and Foes and Apotheosis are turned off in the overworld by empty biome
-  // tags; Supplementaries keeps its way signs, held to #modpack:wilds.
+  // and Foes, Apotheosis and Corail Tombstone (D-331) are turned off in the
+  // overworld by empty biome tags; Supplementaries keeps its way signs, held
+  // to #modpack:wilds.
   const WILD_NAMESPACES = ['minecraft', 'integrated_villages', 'idas', 'quark', 'supplementaries']
   const COMMONS_RADIUS = 1000
 

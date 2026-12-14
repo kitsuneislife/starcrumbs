@@ -7,7 +7,7 @@
 2. **Welcome chapter.** Four short quests:
    - *hello*: a checkmark, rewarded with 3 apples.
    - *claim*: runs `/skyblock create` for the player.
-   - *tools*: JEI, Jade, Mouse Tweaks, trash slot and Corpse.
+   - *tools*: JEI, Jade, Mouse Tweaks, trash slot, graves (Corail Tombstone) and the void that drops you back (Forgiving Void, D-330, D-331).
    - *seasons*: 24-day seasons and the HUD.
 
    *claim* also explains `/skyblock invite`, `accept` and `home`, so friends can share one island.

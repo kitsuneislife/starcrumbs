@@ -1,0 +1,92 @@
+# Corail Tombstone, server config (D-331). Only the values the pack changes
+# are listed; Forge fills in every other key with its default on first load.
+# Kept: graves, the Grave's Key, the Receptacle of Familiar (pets), the
+# Christmas hat. Off: every Tombstone enchantment (Apotheosis and Tinkers own
+# enchanting and modifiers), its potions (Serene Seasons and the kitchen own
+# crop growth and buffs) and the magic items that would add power, travel,
+# repair, salvage or free loot beside Tinkers, Waystones and the Market.
+
+[player_death]
+	#The time in minutes before a grave is unlocked to anyone [-1..MAX|default:-1|disabled:-1]
+	decay_time = -1
+	#Experience lost on death [0..100|default:95]
+	xp_loss_on_death = 0
+
+[enchantments]
+	enable_enchantment_spectral_bite = false
+	enable_enchantment_soulbound = false
+	enable_enchantment_magic_siphon = false
+	enable_enchantment_plague_bringer = false
+	enable_enchantment_curse_of_bones = false
+	enable_enchantment_blessing = false
+	enable_enchantment_frostbite = false
+	enable_enchantment_spectral_conjurer = false
+	enable_enchantment_incurable_wounds = false
+	enable_enchantment_decrepitude = false
+	enable_enchantment_sanctified = false
+	enable_enchantment_ruthless_strike = false
+	soulbound_enchanting_table = false
+	spectral_bite_enchanting_table = false
+	magic_siphon_enchanting_table = false
+	plague_bringer_enchanting_table = false
+	curse_of_bones_enchanting_table = false
+	blessing_enchanting_table = false
+	frostbite_enchanting_table = false
+	spectral_conjurer_enchanting_table = false
+	incurable_wounds_enchanting_table = false
+	decrepitude_enchanting_table = false
+	sanctified_enchanting_table = false
+	ruthless_strike_enchanting_table = false
+
+[potions]
+	allow_earthly_garden = false
+	allow_bait = false
+	allow_frostbite = false
+	allow_darkness = false
+	allow_discretion = false
+	allow_restoration = false
+
+[magic_item]
+	#Chance for players to obtain an enchanted Grave's Key on death (-1 disables the Perk Jailer) [-1..100|default:0]
+	chance_enchanted_grave_key = 0
+
+[allowedMagicItems]
+	allow_grave_key = true
+	allow_receptacle_of_familiar = true
+	allow_christmas_hat = true
+	allow_voodoo_poppet = false
+	allow_book_of_disenchantment = false
+	allow_scroll_of_preservation = false
+	allow_scroll_of_knowledge = false
+	allow_tablet_of_recall = false
+	allow_tablet_of_home = false
+	allow_tablet_of_assistance = false
+	allow_tablet_of_guard = false
+	allow_tablet_of_cupidity = false
+	allow_scroll_of_unstable_intangibility = false
+	allow_scroll_of_feather_fall = false
+	allow_scroll_of_purification = false
+	allow_scroll_of_true_sight = false
+	allow_lost_tablet = false
+	allow_scroll_of_reach = false
+	allow_scroll_of_lightning_resistance = false
+	allow_scroll_of_frost_resistance = false
+	allow_scroll_of_aquatic_life = false
+	allow_scroll_of_mercy = false
+	allow_dust_of_vanishing = false
+	allow_dust_of_frost = false
+	allow_enchanted_bundle = false
+	allow_book_of_recycling = false
+	allow_book_of_repairing = false
+	allow_book_of_magic_impregnation = false
+	allow_book_of_scribe = false
+	allow_book_of_soulbound = false
+	allow_book_of_oblivion = false
+	allow_smoke_ball = false
+	allow_seeker_rod = false
+	allow_bag_of_seeds = false
+	allow_magic_scroll = false
+	allow_gemstone_of_familiar = false
+	allow_gemstone_of_merchant = false
+	allow_gemstone_of_prayer = false
+	allow_gemstone_of_guardian = false
