@@ -1378,7 +1378,7 @@ hash = "7a1162d709751b2628358ad224c38badd6e6f615ca0ba24c1b4abc1f623891f1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/noise_settings/overworld.json"
-hash = "eeff085fe211a6a1dba19f4bd020a0d7160b16df815a4ae66b82a3c4ecd98bd8"
+hash = "5d1a6790c743215bfa4d051adbb1a90c1c78f02eb5c4b06078c2c610c10d28ce"
 
 [[files]]
 file = "kubejs/data/modpack/default_villager_trades/armorer.json"
@@ -1478,15 +1478,15 @@ hash = "418904929a5b0ce95b141aaa0c419e200304ca971faf3276c06537524e0fbf7a"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_ponds.json"
-hash = "61f991fd371f036f70155679e516424a3e5e0d7626bac5ed48cc0fc77a6ccde8"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_water.json"
-hash = "9157a6029acd012e75b76f34dd9d97a40dd1aff89f5e547580126c8ad888c1a7"
+hash = "8b84e27d67e9ff867af607be5cd9a32e4efd00b34ceb401b53d680aae2a3c6d9"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/l25_waystones_wilds_only.json"
 hash = "8e82616fe117c58750532c0e7af6364da41e0f66f372ea46f8438d723714a35e"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/remove_fluid_springs.json"
+hash = "50191e6b01ece9526e750da02acf8a242f647f1767913bce65efb92c4de68eab"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
@@ -1777,16 +1777,16 @@ file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_woodland
 hash = "5e619a91b031d2d65aef07a1f5ccf1b6880ab7ade736ab2846af412704179e60"
 
 [[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/sky_spring.json"
-hash = "9ed9fcca77080d3afc3caafb1fe963c67a69828ff32e4eaf7930b4d049a25ba1"
-
-[[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/altitude.json"
 hash = "2c4eaa3960fd7cdf894d8c9abfd931e4061dc7f37fcf2d4887f03211b04c622a"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/bottom.json"
 hash = "c9d9c8eb9571f4041e9f69e167cdc8c3ef62add0bfa8fbac8d54421746159953"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/column_mask.json"
+hash = "641bd028a813a7bb1358e1e2e5c1ffcc6fc6f9fbf71e81d2368b118c3272d590"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/continents.json"
@@ -1798,7 +1798,7 @@ hash = "7a2a17950b9fafb9ec47a74dba0ebef9c8b94abdd7f5d9bd6d0bab6402fd2364"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/final_density.json"
-hash = "ecd9be52bfb81f879cd990ca11a9a785d775ca4d3a0929e7a484c8b69b770cb7"
+hash = "01666c89c297ea6a57a22abf2c29c1c7a532918489e74efcc67c7a1a32c0c74e"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/island_mask.json"
@@ -1809,12 +1809,56 @@ file = "kubejs/data/modpack/worldgen/density_function/archipelago/islands.json"
 hash = "aa6b3c3422ea8fd501aa2db570946f72fb3970204a93937a11148b685beebe3c"
 
 [[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/islands_noise.json"
+hash = "97414368f439f8bf161a9d12d711c94b74bfa0a81a10779959c401563318c4a5"
+
+[[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/land.json"
 hash = "947b5982e1489c21e022129fc020c4b411bd37ab506344fdf24f20596ad3e931"
 
 [[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_banks.json"
+hash = "89d0733129a863c6de08f506bd2a4e3e33d33006329832746f01af29cbe6f878"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_channel.json"
+hash = "55684621f00b245ab2cbdbc164fa0bbf873c12445621428a07a31b737dc56a24"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_far.json"
+hash = "0ea32c100326c7be7ba999feba4e3acdcd111305c7c5f91dfc7fe83e72e3ca5d"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_level.json"
+hash = "422efa2e06d73ca0b3a816d26a00ef04f7a1f8ae578ed395053770ade1efebfa"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_near.json"
+hash = "63402ec7c04405b90685b73a96c03fedbb0ac576f2ab0ac7b0c869fdc9584302"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_noise.json"
+hash = "8d1de7f4316c7a233dce12d244dc220383e1cae24391280449af88f886a15d47"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_surface.json"
+hash = "7b0133bd67369076b6b0990a011e74e279483859109b78b1cbe51cca06d0929f"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_weak.json"
+hash = "3229ecf4a8fed2b30765c03e2419d2b07c1f4c364a65a024ec13d719722d7320"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_weir.json"
+hash = "5a6d79e007f5ed99e90f00fcfa2618dad80e1e8064cdbaab987d8e6faae12810"
+
+[[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/rocks.json"
-hash = "1d5457af16b3395dc475af749a9737e3627f280f79a43501a91d1df8cf438669"
+hash = "a60316b4389e31958c8455c79ac5f4364a0b56c3d7f1a2cc4d54aab20aacd498"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/terrain.json"
+hash = "ecd9be52bfb81f879cd990ca11a9a785d775ca4d3a0929e7a484c8b69b770cb7"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/top.json"
@@ -1846,7 +1890,11 @@ hash = "3b95c22d328b4ba74299810cea4fcde43fb9121c166b02c77d8d6f288d13efc4"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/noise/archipelago/rocks.json"
-hash = "5cccd905664c921e9a7abc4d81478da873737da5142d0b136a749a5798ae2e10"
+hash = "1b15d3180755d4305e85ae2511cad3de8894f180cb86a561ba82c791700997c4"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/creek_pool.json"
+hash = "4b1523104258eac3914ec064f9be532008afc643837797d70df0f37221b1100c"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/dark_forest_trees.json"
@@ -1871,10 +1919,6 @@ hash = "8a891dd10be9bf646bae0a6b96e50fdeb8ef4438e7a8f77192048dff3b6293e9"
 [[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_woodland.json"
 hash = "30620bfee6499da9313a287f60c5b5ec4be3ea8a2851d09e4e989b0cf3746282"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/sky_spring.json"
-hash = "89b463c3ed4ac692eb089de8880e192eba377d371e95d31d959c42dee3205ea7"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/processor_list/wilds/hoard_swap.json"
