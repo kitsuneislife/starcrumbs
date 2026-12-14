@@ -89,11 +89,19 @@
     }
     let out = []
     let check = (ok, what) => out.push(`TEST ${ok ? 'PASS' : 'FAIL'} ${what}`)
-    // 1. The Commons: no land between the hub and 1000 blocks (the hub is a
-    // template, not terrain, so the generator itself must say void).
-    let land = 0
-    grid(64, 40, 990).forEach(p => { if (height(p[0], p[1]) > minY) land++ })
-    check(land == 0, `the Commons is void within 1000 blocks (${land} land samples)`)
+    // 1. The Commons: no land where a player builds (the hub is a template,
+    // not terrain, so the generator itself must say void). The only land
+    // inside 1000 blocks is the stepping stones (D-361): one per corner of the
+    // island grid, past 480 blocks, so none within 480 blocks of the hub,
+    // 144 of any island slot middle (slot x 256 + 6; home radius 128) or 64
+    // of an axis (the lighthouses at the Commons edge).
+    let slotMid = v => { let m = ((v - 6) % 256 + 256) % 256; return Math.min(m, 256 - m) }
+    let keepOut = p => p[0] * p[0] + p[1] * p[1] < 480 * 480
+      || slotMid(p[0]) * slotMid(p[0]) + slotMid(p[1]) * slotMid(p[1]) < 144 * 144
+      || Math.min(Math.abs(p[0]), Math.abs(p[1])) < 64
+    let land = 0, kept = 0
+    grid(32, 40, 990).forEach(p => { if (keepOut(p)) { kept++; if (height(p[0], p[1]) > minY) land++ } })
+    check(kept > 0 && land == 0, `the Commons is void at the hub, every home and the axes (${land} land samples of ${kept})`)
     // Holder.is(TagKey) is ambiguous for Rhino, so membership goes through
     // the registry's named holder set.
     let biomes = level.registryAccess().registryOrThrow(Registries.BIOME)
@@ -103,9 +111,32 @@
     }
     let isSky = inTag('open_sky'), isWild = inTag('wilds')
     let skyMiss = 0
-    let skyPoints = grid(200, 100, 990)
+    let skyPoints = grid(200, 100, 990).filter(p => height(p[0], p[1]) <= minY)
     skyPoints.forEach(p => { if (!isSky(level.getUncachedNoiseBiome(p[0] >> 2, 16, p[1] >> 2))) skyMiss++ })
-    check(skyMiss == 0, `the Commons sky is #modpack:open_sky (${skyMiss} of ${skyPoints.length} points are not)`)
+    check(skyMiss == 0, `the Commons sky is #modpack:open_sky (${skyMiss} of ${skyPoints.length} void points are not)`)
+    // Every grid corner from 480 to 1000 blocks holds a stepping stone in a
+    // #modpack:wilds biome (searched within 8 blocks: the stone centre wanders
+    // up to 6 blocks off the corner).
+    let corners = 0, stones = 0, stoneWild = 0
+    for (let cx = -1146; cx <= 1146; cx += 256) {
+      for (let cz = -1146; cz <= 1146; cz += 256) {
+        let d = cx * cx + cz * cz
+        if (d < 480 * 480 || d >= 1000 * 1000) continue
+        corners++
+        let hit = null
+        for (let dx = -8; dx <= 8 && !hit; dx += 4) {
+          for (let dz = -8; dz <= 8 && !hit; dz += 4) {
+            let y = height(cx + dx, cz + dz)
+            if (y > minY) hit = [cx + dx, y, cz + dz]
+          }
+        }
+        if (!hit) continue
+        stones++
+        if (isWild(level.getUncachedNoiseBiome(hit[0] >> 2, (hit[1] - 1) >> 2, hit[2] >> 2))) stoneWild++
+      }
+    }
+    check(corners > 0 && stones == corners, `a stepping stone at every grid corner from 480 to 1000 blocks (${stones}/${corners})`)
+    check(stones > 0 && stoneWild == stones, `every stepping stone is in #modpack:wilds (${stoneWild}/${stones})`)
     // 2. The Wilds: find land on rings beyond the Commons edge.
     let found = null, samples = 0, landSamples = 0, wild = 0
     grid(100, 1300, 3000).forEach(p => {
