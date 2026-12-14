@@ -43,3 +43,14 @@ function creaturesIceologerMayJoin(entity, winter) {
 EntityEvents.spawned('friendsandfoes:iceologer', event => {
   if (!creaturesIceologerMayJoin(event.entity, creaturesIsWinter(event.level))) event.cancel()
 })
+
+// Mooblooms (D-348) bloom with the flowers: the world spawns them in flower
+// forests only in spring and summer. Breeding and eggs are left alone.
+function creaturesMoobloomSeason(season) {
+  return String(season) == 'SPRING' || String(season) == 'SUMMER'
+}
+
+EntityEvents.checkSpawn('friendsandfoes:moobloom', event => {
+  if (CREATURES_WORLD_SPAWNS.indexOf(String(event.type)) < 0) return
+  if (!creaturesMoobloomSeason(CreaturesSeasonHelper.getSeasonState(event.level).getSeason())) event.cancel()
+})
