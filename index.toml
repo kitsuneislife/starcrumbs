@@ -33,10 +33,6 @@ file = "config/cataclysm-common.toml"
 hash = "9113868bf60fa36145c0d1030f16fa5b9a4b10fb619519e8e3d9286db1b323e0"
 
 [[files]]
-file = "config/chunksfadein.properties"
-hash = "a648bf872956948f0c94fb1ce8f8895077acde3c3402fad4b9498469ec4d96ff"
-
-[[files]]
 file = "config/cosycritters.json"
 hash = "e3741388f9627a902f5ac9f3cd57bb7236535ac13c6a8a065951ff0f3720ac2b"
 
@@ -239,6 +235,10 @@ hash = "6f47fb17a59c432a2eb210ce9636531c75dd9c25f02e18d655dc876c6f1c6513"
 [[files]]
 file = "config/integrated_villages-forge-1_20.toml"
 hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
+
+[[files]]
+file = "config/luxium-client.toml"
+hash = "b926b6e451074d0095a64ad853a9623e16f30c3411358cd2e46c53cb124e5e26"
 
 [[files]]
 file = "config/moogs_paths.json"
@@ -3076,11 +3076,6 @@ hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
 metafile = true
 
 [[files]]
-file = "mods/chunks-fade-in.pw.toml"
-hash = "12527c5501841e6aeb787ddfdd38287c73e944d4ab01a1a216cd5c2a37c2e054"
-metafile = true
-
-[[files]]
 file = "mods/chunky.pw.toml"
 hash = "2274e08910d949f9962383e2314e8d42490f2e8195782786392614d0f0879629"
 metafile = true
@@ -3418,6 +3413,11 @@ metafile = true
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "66bcfe786e6bbdee6f7ea0805ec3d2561b41285a5c77f1e465e80f4c2fd9200c"
+metafile = true
+
+[[files]]
+file = "mods/luxium.pw.toml"
+hash = "53b6b14f6beaf9d6ce3ff998058cc4a9a3afb41e8fe718c84a93b238856c6d1e"
 metafile = true
 
 [[files]]

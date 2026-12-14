@@ -5,9 +5,14 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Luxium (pre-alpha lighting mod, client only) is on by default with sky shadows; its alpha notice is pre-acknowledged (D-522).
+
 - Smoother play with nothing changed on screen: ImmediatelyFast draws the HUD, minimap, tooltips and menus in fewer calls; Particle Core skips particles you cannot see; Dynamic FPS drops to 15 FPS and half volume when the window is in the background and stops drawing when it is minimized; Embeddium Extra adds per-feature toggles (particles, animations, fog, sky) to the video settings for slower PCs.
 - A lighter server tick: Async Locator finds structures for explorer maps, treasure maps, dolphins and eyes of ender without pausing the server; Let Me Despawn lets mobs that picked something up despawn again.
 - Server owners: Chunky for pregenerating the Wilds, the Nether and the End, plus JVM flags, server.properties keys and start scripts in `tools/server/` (see `docs/knowledge/performance.md`).
+
+### Removed
+- Chunks Fade In: it breaks Luxium's chunk shader on world load (D-522).
 
 ### Changed
 - The Prism instance starts Java with tuned G1 garbage collector flags. Players who imported v0.1.0 get them by importing the new `Starcrumbs.zip` or by pasting `tools/client-jvm-args.txt` into the instance's JVM arguments.
