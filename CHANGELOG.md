@@ -101,6 +101,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - The Wilds no longer sits at the bottom of the quest book: hubs follow the acts in the order they open (Wilds, Seasons & Kitchen, Bestiary, Market, Workshop, Co-op, Dungeons), and the locked Finale and Ascension move to the end (D-313).
 
 ### Changed
+- A new player finds a quest book in the first hotbar slot on reaching their island (once, also when joining a friend's island), and Littlestar tells them to open it. Tinkers' and Apotheosis' guide books no longer come in the starting inventory: the quests that introduce those mods give them, and they stay craftable (D-350, D-351).
 - The hub is a small, cozy sky island: the waystone "The Commons" at the centre of a stone plaza, a spruce gate with the welcome sign, paper lanterns, flowers, a flowering azalea tree with benches, and the Forge ranking plaque. Still fully protected; stray fire is put out (D-320, D-321). New worlds only.
 - Polish (P12): a title card and chime when an event night falls, a countdown to the next event on quiet nights, festival pennant next to the date while the season festival is open, and an island birthday each season with fireworks and a cake.
 - HUD (P12): a small HUD of our own replaces Stardew HUD: top left a round sky window tinted by the time of day with the sun, the weather or tonight's moon in it, season and day, weekday and time, and a coloured line on event nights; top right a gold coin with the emeralds carried ("Something stirs tonight..." until the act unlocks it).
