@@ -2398,7 +2398,7 @@ hash = "212bb19d57b13fda0402f12a6e84486f1edd3c87c3e5a6d26cd7490ce129bb1b"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
-hash = "0e097f67350f0a58383278a1eed1e1aa61beac36eb81e164f13fe579e76ef51e"
+hash = "1b741ffea8f822395253bfb1bf2baf7738ac2dc52a03ab9f1b848fc74e70d4bc"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
