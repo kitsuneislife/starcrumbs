@@ -2314,7 +2314,7 @@ hash = "57b0ec2355388e33230373da48ecc72f09656ac2067b69a7ca160bc21f9cda1a"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/depth.json"
-hash = "7a2a17950b9fafb9ec47a74dba0ebef9c8b94abdd7f5d9bd6d0bab6402fd2364"
+hash = "b75484886cd15932fe5ad5d1f66663274ac2d33e9a7c8527a4325461ace79f73"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/final_density.json"
@@ -2383,6 +2383,10 @@ hash = "84091070b6a3ca4bac2c3c3e324b500a804db7882d831e13d1aecad530adf6a8"
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_bottom.json"
 hash = "1b8ed1c3ae2dbdb45d5216d843431183d7608062380da90fe48879a82c13125c"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_cover.json"
+hash = "bee80104446b0b6e0f5cf34095b1941b2d6abebd4233e4c6aff916d551f8b0c8"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_dx.json"
@@ -2782,7 +2786,7 @@ hash = "09b6603ea5aec0581a52a610c4866e7aa224d9e6dc6bd9d852163caf738d07f0"
 
 [[files]]
 file = "kubejs/server_scripts/world_map.js"
-hash = "19acf449f022ad07992e037df5101185409970460935c1e4de99d2a50efcbbfd"
+hash = "f709a268c29fd13f73a5bc5dd20d1068d705e41025188df051961692600e438a"
 
 [[files]]
 file = "kubejs/server_scripts/world_wilds.js"

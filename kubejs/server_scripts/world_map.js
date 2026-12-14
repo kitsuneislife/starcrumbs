@@ -119,7 +119,10 @@
     // Every grid corner from 480 to 1000 blocks holds a stepping stone in a
     // #modpack:wilds biome (searched within 8 blocks: the stone centre wanders
     // up to 6 blocks off the corner).
-    let corners = 0, stones = 0, stoneWild = 0
+    // Every land column of a stone, its rim included, is wild too: a biome is
+    // read at the corner of its 4x4 cell, which can lie past the rim (D-414),
+    // so the sweep steps by 3 to land off the cell corners.
+    let corners = 0, stones = 0, stoneWild = 0, rimLand = 0, rimSky = 0
     for (let cx = -1146; cx <= 1146; cx += 256) {
       for (let cz = -1146; cz <= 1146; cz += 256) {
         let d = cx * cx + cz * cz
@@ -134,6 +137,14 @@
         }
         if (!hit) continue
         stones++
+        for (let dx = -30; dx <= 30; dx += 3) {
+          for (let dz = -30; dz <= 30; dz += 3) {
+            let y = height(cx + dx, cz + dz)
+            if (y <= minY) continue
+            rimLand++
+            if (!isWild(level.getUncachedNoiseBiome((cx + dx) >> 2, (y - 1) >> 2, (cz + dz) >> 2))) rimSky++
+          }
+        }
         let stoneBiome = level.getUncachedNoiseBiome(hit[0] >> 2, (hit[1] - 1) >> 2, hit[2] >> 2)
         if (isWild(stoneBiome)) stoneWild++
         else console.info(`world_map: stepping stone at ${hit.join(' ')} sits in ${stoneBiome.unwrapKey().get().location()}`)
@@ -141,6 +152,7 @@
     }
     check(corners > 0 && stones == corners, `a stepping stone at every grid corner from 480 to 1000 blocks (${stones}/${corners})`)
     check(stones > 0 && stoneWild == stones, `every stepping stone is in #modpack:wilds (${stoneWild}/${stones})`)
+    check(rimLand > 0 && rimSky == 0, `every land column of the stepping stones is in #modpack:wilds (${rimSky} of ${rimLand} are not)`)
     // 2. The Wilds: find land on rings beyond the Commons edge.
     let found = null, samples = 0, landSamples = 0, wild = 0
     grid(100, 1300, 3000).forEach(p => {
