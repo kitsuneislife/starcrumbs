@@ -216,7 +216,7 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Neighbours, then the Wilds.** Own islands about 256 blocks apart around the hub, so friends see each other and bridge or train across; past about 1000 blocks, wild floating islands with Integrated villages and dungeons whose loot pays sideways (more of the current act, decor, seeds, relics for the Market, stickers), never ahead. Full plan: [world-archipelago.md](world-archipelago.md). [inferred, needs a terrain prototype]
 
 ## P13 L24 (terrain, see [world-terrain.md](world-terrain.md))
-- **Rainbow over the falls.** A faint rainbow particle arc where a sky spring's waterfall catches the sun, client side (L28) [inferred]. Dropped by D-309: no sky springs.
+- **Rainbow over the falls.** A faint rainbow particle arc where a sky spring's waterfall catches the sun, client side (L28) [inferred]. Dropped by D-314: no sky springs.
 - **Sky whales over the void.** A rare, harmless creature drifting through Open Sky between the Commons and the Wilds, so the empty disc feels alive; Open Sky has no spawns today [inferred].
 - **Island names.** A title card with a generated name ("Maple Reach", "Bayou Drift") the first time a player lands on a wild island, from its biome and size [inferred].
 - **Season-tinted islands.** Serene Seasons already tints foliage; autumn on the maple and magnolia islands could be the screenshot moment of the pack [inferred].
@@ -249,4 +249,4 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Slime trails on the Slime Moon.** Subtle Effects had slime trail particles; a client particle under slimes during the Slime Moon would tie the event to the ambience without the mod [inferred].
 - **Connected paths.** Revisit when Fusion (Forge connected textures) has a path pack, or with our own Fusion-format pack for dirt paths and Create casings [inferred].
 - **Our own AmbientSounds region.** AmbientSounds is data-driven: a "void" region under the islands (low wind and distant chimes) and a hub region with market chatter, shipped as a resource pack [inferred, `assets/ambientsounds/basic` format].
-- **Season-tuned waterfall mist.** Particular cascades in winter could spray snow-coloured mist; config has only one mist colour today [inferred]. Moot since D-309 (no waterfalls in the Wilds).
+- **Season-tuned waterfall mist.** Particular cascades in winter could spray snow-coloured mist; config has only one mist colour today [inferred]. Moot since D-314 (no waterfalls in the Wilds).
