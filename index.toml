@@ -242,7 +242,7 @@ hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
-hash = "0cc69bafa4007134840618b45e2920bd5cce07dbd564b458701b63289a097317"
+hash = "024c9f7a8fce3ced8974e3fc77b84908e7391f586069cd87989eb272784c37a6"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json.defaults.json"
@@ -250,7 +250,7 @@ hash = "5150f6322f6c941ab22c26ca395bf4a94ca5a9df0e3104db9b7bed6ff1639f7c"
 
 [[files]]
 file = "config/tooltipoverhaul/tooltipoverhaul.toml"
-hash = "fb70d3b4dfad7ff3810412ae9f7710ae361830c6fdcb0123de37e6f823f92a87"
+hash = "e2b0a27b6ba6ec918a09a856d4e980bbc8ecf1a929ff1d1988e11a58b09db553"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -538,31 +538,31 @@ hash = "21ca459da2f30136fedcfc8a495f687b30e7aca2ec5c82b6ac60ba107e2185f0"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/act1_frame.png"
-hash = "22d46c111010dba18eea2bafc91ee9f788e93a3b2472421de24289a3683a19ae"
+hash = "719dec13ea6d2eb715126aff44b42fed1b38cdd1a465230b0a2d99ffddd04261"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/act2_frame.png"
-hash = "e87eab9dc1dbd34079534a00e96d7700a662001d7272c33b7099b29c2744bbd6"
+hash = "f6dbcad2df6b46e7509d80f7d23cd7a0fd82b434b623243864a4ec1c3069a564"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/act3_frame.png"
-hash = "02dc022e989934dc07cd538b38fcb06b354912e77ef4447f3e0db320239d891a"
+hash = "355909ac3ed529d59a21e3bd162bc08297b7bd965559683d89b89ca311d261a1"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/act4_frame.png"
-hash = "699f181e1d75ddc626d198cabb175d4685f7982b26072c26e3eb1c89d2bde6ed"
+hash = "8d53728428df2c8813134fd6825c1ec8cc8bf9f0b3519d7eda5c95f9b4413fac"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/act5_frame.png"
-hash = "6e21bf5902848ac453b590aaa667453ce99c3b4e78b97ce224ec53c1cf25235a"
+hash = "51fbd01d9931365afa15b99ea769e9446df78d9d855d9be4d13f5f0a3396b0fb"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/act6_frame.png"
-hash = "6ae5844a41c354fb0e7b64d57431ae20da4841f8cd8e3ff83778e26c49a2eb88"
+hash = "05165d23b3e5dff5fff779c1d6f58b4f3cc8ba62388e59c820d1b7e3d43a9074"
 
 [[files]]
 file = "kubejs/assets/modpack/textures/tooltip/littlestar_frame.png"
-hash = "9e45ec352cbeb1af01cacb2794202a15d5da16f6225f75b92e11f784effe39af"
+hash = "225d51829eacda7a9ab3ea369c68315365158b777f70628b400a7c236fc3b9db"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
