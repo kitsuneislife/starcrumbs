@@ -4,6 +4,16 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+### Added
+- Smoother play with nothing changed on screen: ImmediatelyFast draws the HUD, minimap, tooltips and menus in fewer calls; Particle Core skips particles you cannot see; Dynamic FPS drops to 15 FPS and half volume when the window is in the background and stops drawing when it is minimized; Embeddium Extra adds per-feature toggles (particles, animations, fog, sky) to the video settings for slower PCs.
+- A lighter server tick: Async Locator finds structures for explorer maps, treasure maps, dolphins and eyes of ender without pausing the server; Let Me Despawn lets mobs that picked something up despawn again.
+- Server owners: Chunky for pregenerating the Wilds, the Nether and the End, plus JVM flags, server.properties keys and start scripts in `tools/server/` (see `docs/knowledge/performance.md`).
+
+### Changed
+- The Prism instance starts Java with tuned G1 garbage collector flags. Players who imported v0.1.0 get them by importing the new `Starcrumbs.zip` or by pasting `tools/client-jvm-args.txt` into the instance's JVM arguments.
+- New installs start at render distance 12 and simulation distance 8.
+- In every world: villagers in a one-block cell think once a second, breeding stops at 32 animals of a kind nearby, and players can no longer fly into unloaded chunks.
+
 ## [0.1.0] - 2026-12-14
 First public version: six acts, the Archipelago, Littlestar and her album, Wish Night and the Magic Jukebox, Regions Unexplored Nether biomes and Nullscape End. Needs a new world.
 

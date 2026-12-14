@@ -26,6 +26,7 @@ CHANGELOG.md  README.md  AGENTS.md
 1. One-time: `pwsh tools/setup-prism-instance.ps1` creates the Prism instance `modpack-dev` (versions and Java 17 read from `pack.toml`). Run it from a real terminal, not a sandboxed agent shell, so the files land in the real `%APPDATA%\PrismLauncher`.
 2. Launch `modpack-dev` in Prism: its pre-launch command runs `packwiz-installer-bootstrap.jar` against `file:///C:/Users/kitsu/Documents/modpack/pack.toml`, so every launch syncs mods and configs straight from the working tree; no `packwiz serve` needed [measured].
 3. Headless check (agent): `pwsh tools/smoke-server.ps1 -AcceptEula` installs the Forge server in `run/server`, syncs only server-side mods (`-s server`), starts a Skyblock Builder world and reports whether it reached `Done`, new crash reports and ERROR lines. `-AcceptEula` writes `eula=true` and is only passed with kitsuneislife's consent. Rendering and client mods still need a manual launch.
+4. Performance check: add `-Bench -Seed 20261214` for the bench in `tools/perf/bench.txt` (startup time, mspt, live heap, ms per new chunk in the Commons, Wilds, Nether and End, and a structure census that must match between runs on the same seed); `-JvmArgs` swaps the JVM flags and `-Affinity 0xFF` pins the server to the P-cores (unpinned runs on a hybrid CPU vary 1.7x). Compare only pinned runs on the same machine; method and numbers in [performance.md](performance.md#measurements-d-500).
 
 
 ## Versions and updates (GitHub)
@@ -35,7 +36,8 @@ The repo is public at [kitsuneislife/starcrumbs](https://github.com/kitsuneislif
 - Players: `Starcrumbs.zip` from the latest release, imported in Prism (Add Instance > Import). It holds only `instance.cfg`, the star icon and packwiz-installer-bootstrap; mods and configs always come from `main`. Built by `pwsh tools/build-prism-zip.ps1`.
 - kitsuneislife playing: the same instance, or `pwsh tools/setup-prism-instance.ps1 -FromGitHub` (instance "Starcrumbs").
 - Development: `pwsh tools/setup-prism-instance.ps1` (instance "modpack-dev") reads the working tree, so unpushed changes can be tried first.
-- A dedicated server syncs the same way before it starts: `java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml` in the server folder.
+- A dedicated server syncs the same way before it starts: `java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml` in the server folder. `tools/server/start.sh` and `start.ps1` do that and then start Forge with the pack's JVM flags; the server profile and Chunky pregeneration are in [performance.md](performance.md#server-profile-d-505-d-506).
+- JVM flags: the client set lives in `tools/client-jvm-args.txt` (both Prism scripts read it), the server set in `tools/server/user_jvm_args.txt`.
 
 **Version numbers** (semver, in `pack.toml` `version` and the git tag `vX.Y.Z`):
 - Patch (`0.1.1`): fixes, balance, configs, text, recipes; safe on an existing world.

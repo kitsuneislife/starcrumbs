@@ -57,7 +57,7 @@ Target: a fresh install keeps the frame rate of the pack before L28 within rough
 3. **Wakes, Cosy Critters, FWA, Soft Imprints, Presence Footsteps, AmbientSounds** (small CPU; Wakes draws only near water). AmbientSounds adds RAM for its sound engine; its 52 MB is mostly on disk.
 
 ### The low profile
-For a weak PC, in this order, each step in game and saved per instance:
+For a weak PC, in this order, each step in game and saved per instance (render distance and the Embeddium Extra toggles come first, see [performance.md](performance.md#low-profile-for-a-weak-pc)):
 1. Wakes: its config screen (Catalogue), turn wakes off or lower their resolution.
 2. Particle Rain: `/particlerain` screen (Mod Menu or Catalogue config), lower particle amount and distance.
 3. Particular: in `config/particular-common.toml` set `fallingLeaves`, `cascadeMist` and `pollen` to false (fireflies are cheap and worth keeping).
