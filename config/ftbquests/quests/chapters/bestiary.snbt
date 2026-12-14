@@ -817,6 +817,114 @@
 			tasks: [{ id: "64A0CEEA77EC233C", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
 			rewards: [{ id: "31CE2DFBF9360527", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "116D78D19EE779B2", type: "xp_levels", xp_levels: 10 }]
 		}
+		{
+			id: "2098370C7CACA0FD"
+			x: 0.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "cataclysm:koboleton_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_koboleton.title}"
+			description: ["{modpack.quest.bestiary.p14_koboleton.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "4841D352FC170993", type: "kill", entity: "cataclysm:koboleton", value: 3L }]
+			rewards: [{ id: "0C005DAEB15ED0E1", type: "item", item: "minecraft:bone", count: 8 }]
+		}
+		{
+			id: "5A456CA88A870DAF"
+			x: 2.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "friendsandfoes:mauler_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_mauler.title}"
+			description: ["{modpack.quest.bestiary.p14_mauler.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "079A6A859FAB0FE9", type: "kill", entity: "friendsandfoes:mauler", value: 3L }]
+			rewards: [{ id: "09586E5EEBFC899D", type: "item", item: "minecraft:emerald", count: 2 }]
+		}
+		{
+			id: "5783D5C4B88A581A"
+			x: 4.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "friendsandfoes:glare_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_glare.title}"
+			description: ["{modpack.quest.bestiary.p14_glare.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "5F3B25F5F7253FEA", type: "item", item: "minecraft:glow_berries", count: 4L }]
+			rewards: [{ id: "08664BD401128388", type: "item", item: "minecraft:moss_block", count: 8 }]
+		}
+		{
+			id: "46D1E2C9B63E3F48"
+			x: 6.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "mowziesmobs:naga_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_naga.title}"
+			description: ["{modpack.quest.bestiary.p14_naga.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "152A258BF7573130", type: "kill", entity: "mowziesmobs:naga", value: 3L }]
+			rewards: [{ id: "6BF4040E4B226C5B", type: "item", item: "minecraft:prismarine_shard", count: 6 }]
+		}
+		{
+			id: "2A795145E0BA3ECC"
+			x: 8.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "mowziesmobs:foliaath_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_foliaath.title}"
+			description: ["{modpack.quest.bestiary.p14_foliaath.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "101DE5012E73B695", type: "kill", entity: "mowziesmobs:foliaath", value: 3L }]
+			rewards: [{ id: "6C048E4470E85B3E", type: "item", item: "minecraft:slime_ball", count: 6 }]
+		}
+		{
+			id: "01BC9F3FD59E0FFD"
+			x: 10.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "mowziesmobs:umvuthana_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_umvuthana.title}"
+			description: ["{modpack.quest.bestiary.p14_umvuthana.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "4507DE8E4007ACC2", type: "kill", entity: "mowziesmobs:umvuthana", value: 3L }]
+			rewards: [{ id: "17E158D39D8F3479", type: "item", item: "minecraft:gold_nugget", count: 18 }]
+		}
+		{
+			id: "1DB877254F4BF1E1"
+			x: 12.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "mowziesmobs:elokosa_howler_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_elokosa.title}"
+			description: ["{modpack.quest.bestiary.p14_elokosa.desc0}"]
+			dependencies: ["6C7404ACC001CD2A"]
+			tasks: [{ id: "69752F85DC63C7E3", type: "kill", entity: "mowziesmobs:elokosa_howler", value: 3L }]
+			rewards: [{ id: "7A0E7807BE5790A3", type: "item", item: "minecraft:soul_sand", count: 8 }]
+		}
+		{
+			id: "337800AE87D173A9"
+			x: 14.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "quark:foxhound_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_foxhound.title}"
+			description: ["{modpack.quest.bestiary.p14_foxhound.desc0}"]
+			dependencies: ["05253650B4898A85"]
+			tasks: [{ id: "1025EE84990F216B", type: "kill", entity: "quark:foxhound", value: 3L }]
+			rewards: [{ id: "7ECEC110D8AE3402", type: "item", item: "minecraft:quartz", count: 8 }]
+		}
+		{
+			id: "7102162E709A21E9"
+			x: 16.0d
+			y: 28.5d
+			shape: "circle"
+			icon: "quark:wraith_spawn_egg"
+			title: "{modpack.quest.bestiary.p14_wraith.title}"
+			description: ["{modpack.quest.bestiary.p14_wraith.desc0}"]
+			dependencies: ["05253650B4898A85"]
+			tasks: [{ id: "7B35D8FB10D52790", type: "kill", entity: "quark:wraith", value: 3L }]
+			rewards: [{ id: "05B1D735D473C8BC", type: "item", item: "minecraft:soul_soil", count: 8 }]
+		}
 	]
 	quest_links: [ ]
 }

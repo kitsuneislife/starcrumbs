@@ -205,6 +205,125 @@
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:the_leviathan", "value": 1 } ],
       "rewards": [ { "type": "item", "item": "tconstruct:ender_slime_crystal", "count": 8 }, { "type": "xp_levels", "value": 10 } ]
+    },
+    // P14 wildlife (D-348 to D-350): Wilds and Nether monsters at y 28.5, one
+    // kill tier of 3. Each page says where it lives and what it melts into.
+    {
+      "key": "p14_koboleton",
+      "x": 0, "y": 28.5, "shape": "circle",
+      "icon": "cataclysm:koboleton_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Koboleton", "pt": "Koboleton" },
+      "description": {
+        "en": ["Little skeletal raiders of the Wilds deserts, quick to swarm. Melts into &bmolten gold&r."],
+        "pt": ["Pequenos saqueadores esqueléticos dos desertos selvagens, rápidos em cercar. Derrete em &bouro derretido&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:koboleton", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone", "count": 8 } ]
+    },
+    {
+      "key": "p14_mauler",
+      "x": 2, "y": 28.5, "shape": "circle",
+      "icon": "friendsandfoes:mauler_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Mauler", "pt": "Mordedor" },
+      "description": {
+        "en": ["A desert and savanna lurker that swallows the emeralds it finds and grows with them. Feed it, or take them back."],
+        "pt": ["Um espreitador do deserto e da savana que engole as esmeraldas que acha e cresce com elas. Alimente-o, ou pegue-as de volta."]
+      },
+      "tasks": [ { "type": "kill", "entity": "friendsandfoes:mauler", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 2 } ]
+    },
+    {
+      "key": "p14_glare",
+      "x": 4, "y": 28.5, "shape": "circle",
+      "icon": "friendsandfoes:glare_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Glare", "pt": "Glare" },
+      "description": {
+        "en": ["A mossy floater of the dark forests. Tame it with glow berries and it frowns at every dark spot where monsters could spawn."],
+        "pt": ["Uma flutuante musgosa das florestas escuras. Domestique com frutas brilhantes e ela franze a testa para cada canto escuro onde monstros poderiam nascer."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:glow_berries", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:moss_block", "count": 8 } ]
+    },
+    {
+      "key": "p14_naga",
+      "x": 6, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:naga_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Naga", "pt": "Naga" },
+      "description": {
+        "en": ["Winged sea serpents that dive at night over Wilds beaches and spit venom. Melts into &bvenom&r."],
+        "pt": ["Serpentes marinhas aladas que mergulham à noite sobre praias selvagens e cospem veneno. Derrete em &bveneno&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:naga", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:prismarine_shard", "count": 6 } ]
+    },
+    {
+      "key": "p14_foliaath",
+      "x": 8, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:foliaath_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Foliaath", "pt": "Foliaath" },
+      "description": {
+        "en": ["A jungle flower with teeth that hides among the leaves. Melts into &bearth slime&r; its seed grows a tame one."],
+        "pt": ["Uma flor da selva com dentes, escondida entre as folhas. Derrete em &bslime de terra&r; sua semente cria uma mansa."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:foliaath", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:slime_ball", "count": 6 } ]
+    },
+    {
+      "key": "p14_umvuthana",
+      "x": 10, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:umvuthana_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Umvuthana", "pt": "Umvuthana" },
+      "description": {
+        "en": ["Masked bands roam the Wilds savannas, led by a raptor. Melts into &bmolten gold&r; their masks are trophies."],
+        "pt": ["Bandos mascarados vagam pelas savanas selvagens, liderados por um raptor. Derrete em &bouro derretido&r; as máscaras são troféus."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:umvuthana", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gold_nugget", "count": 18 } ]
+    },
+    {
+      "key": "p14_elokosa",
+      "x": 12, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:elokosa_howler_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Elokosa Howler", "pt": "Uivador Elokosa" },
+      "description": {
+        "en": ["A spirit hound that howls in Wilds forests on dark nights and calls its pack. Melts into &bliquid soul&r."],
+        "pt": ["Um cão espiritual que uiva nas florestas selvagens em noites escuras e chama a matilha. Derrete em &balma líquida&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:elokosa_howler", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:soul_sand", "count": 8 } ]
+    },
+    {
+      "key": "p14_foxhound",
+      "x": 14, "y": 28.5, "shape": "circle",
+      "icon": "quark:foxhound_spawn_egg",
+      "deps": ["act4_nether/crossing"],
+      "title": { "en": "Foxhound", "pt": "Raposa Infernal" },
+      "description": {
+        "en": ["Fiery hounds of the Nether wastes. Tame one with coal and it fights fire with fire. Melts into &bmolten quartz&r."],
+        "pt": ["Cães ardentes dos ermos do Nether. Domestique com carvão e ele luta fogo com fogo. Derrete em &bquartzo derretido&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "quark:foxhound", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:quartz", "count": 8 } ]
+    },
+    {
+      "key": "p14_wraith",
+      "x": 16, "y": 28.5, "shape": "circle",
+      "icon": "quark:wraith_spawn_egg",
+      "deps": ["act4_nether/crossing"],
+      "title": { "en": "Wraith", "pt": "Espectro" },
+      "description": {
+        "en": ["Hooded ghosts drift through the soul sand valleys. Melts into &bliquid soul&r; they drop soul beads."],
+        "pt": ["Fantasmas encapuzados vagam pelos vales de areia das almas. Derrete em &balma líquida&r; derrubam contas de alma."]
+      },
+      "tasks": [ { "type": "kill", "entity": "quark:wraith", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:soul_soil", "count": 8 } ]
     }
   ]
 }
