@@ -1,0 +1,7 @@
+# Default Options key defaults (D-370): Xaero's keys that clash with the pack.
+# B opens a Sophisticated Backpack, Z is Quark's hotbar changer, Y is a
+# Cataclysm armor ability. Waypoints stay on U (list) and keypad + (instant);
+# the minimap settings open from the world map settings (M) or the mod list.
+key_gui.xaero_new_waypoint:key.keyboard.unknown
+key_gui.xaero_enlarge_map:key.keyboard.unknown
+key_gui.xaero_minimap_settings:key.keyboard.unknown

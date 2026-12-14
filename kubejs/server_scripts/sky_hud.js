@@ -7,7 +7,8 @@
 // other days that line counts the nights to the next event the player knows.
 // A red pennant glyph follows the date while the team's season festival is open,
 // and a title card with a chime marks the dusk of an event night.
-// Top right: the Market coin and the emeralds carried; it steps down below the
+// Top right: Xaero's round minimap in the corner, and under it the Market coin
+// with the emeralds carried and Littlestar's stars; all step down below the
 // vanilla potion icons when they show.
 // The sky shows the same moon (kubejs/assets/minecraft/.../moon_phases.png).
 // Drawn with the KubeJS Painter from the server, so it knows act stages; only
@@ -111,8 +112,15 @@
     return raining ? row[2] : row[1]
   }
 
-  // Vanilla draws beneficial effect icons at y 1 and harmful ones at y 27,
-  // 24 px tall, from the right edge; the coin moves under whichever rows show.
+  // Xaero's Minimap holds the top-right corner (D-370; its pack defaults are in
+  // defaultconfigs/xaero/minimap/profiles/default.cfg and defaultconfigs/xaerohud.txt).
+  // In GUI pixels its HUD box is 74 px (a 56 px map plus a 9 px margin) at the
+  // corner, and its round frame ends 5 px inside the box, so the frame spans
+  // y 5 to 69 and its right edge sits 5 px from the screen edge. Vanilla draws the
+  // effect icons from the right edge (beneficial at y 1, harmful at y 27, 24 px
+  // tall); Xaero's push box moves the map below them, to y 27 or 53. The coin and
+  // the stars hang 3 px under the frame, right edges in line with it.
+  let MAP_FRAME_BOTTOM = 69, MAP_FRAME_RIGHT = -5
   function coinTop(player) {
     let good = false, bad = false
     player.getActiveEffects().forEach(e => {
@@ -120,7 +128,7 @@
       if (e.getEffect().isBeneficial()) good = true
       else bad = true
     })
-    return bad ? 55 : good ? 29 : Y
+    return (bad ? 53 : good ? 27 : 0) + MAP_FRAME_BOTTOM + 3
   }
 
   // Every object the HUD should show now; null means "not shown".
@@ -128,8 +136,8 @@
     let all = {}
     IDS.forEach(id => { all[id] = null })
     let top = coinTop(player)
-    all.hud_coin = { type: 'rectangle', x: -4, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/coin.png', draw: 'ingame' }
-    all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, -19, top + 2, true)
+    all.hud_coin = { type: 'rectangle', x: MAP_FRAME_RIGHT, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/coin.png', draw: 'ingame' }
+    all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, MAP_FRAME_RIGHT - 15, top + 2, true)
     // Littlestar's gold stars under the coin: the island's album count
     // (little_star/album.js); her face once the album has 9, asleep once all three
     // secrets are found (D-241).
@@ -138,8 +146,8 @@
     let sleepy = stars >= FACE_AT && rewards != null && rewards.sleepy(player)
     if (stars >= 0) {
       let face = stars < FACE_AT ? 'star' : sleepy ? 'star_sleepy' : 'star_face'
-      all.hud_star = { type: 'rectangle', x: -4.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `modpack:textures/font/${face}.png`, draw: 'ingame' }
-      all.hud_stars = text({ text: String(stars), color: STAR_INK }, -19, top + 17, true)
+      all.hud_star = { type: 'rectangle', x: MAP_FRAME_RIGHT - 0.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `modpack:textures/font/${face}.png`, draw: 'ingame' }
+      all.hud_stars = text({ text: String(stars), color: STAR_INK }, MAP_FRAME_RIGHT - 15, top + 17, true)
     }
 
     let level = player.level

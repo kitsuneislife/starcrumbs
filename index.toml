@@ -41,6 +41,10 @@ file = "config/defaultoptions-common.toml"
 hash = "cc270d432bc013d1c342e786438ea1367cd824cb255e9f0838b346d822ac97c8"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "28b71dc20f4f2ae6a410fa2200595c3f644d161d600cc947c33790b3abb148e4"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
@@ -259,6 +263,34 @@ hash = "add95b0b8a3779ba84b5f5c631a24d0ac895cce27a00a9fa9183fa19923194ba"
 [[files]]
 file = "defaultconfigs/tinkerslevellingaddon-server.toml"
 hash = "b2073b753a477920da48ce12bdda7b7a9279437ac380a4bcacfb797e1d7ee52e"
+
+[[files]]
+file = "defaultconfigs/xaero/minimap/client.cfg"
+hash = "d9d126c87b6ecea7f9a26e18828f133317cb7720c37ff9069ae976c2b9f67dd5"
+
+[[files]]
+file = "defaultconfigs/xaero/minimap/profiles/default.cfg"
+hash = "d4b37e9c5ce461d44ece9a5283a5757e94f2b34d284af56991b5d644dbb2089c"
+
+[[files]]
+file = "defaultconfigs/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "159eeca61504f25ad044bea20fc9d609891344e32fd1baa45f9a302595f39624"
+
+[[files]]
+file = "defaultconfigs/xaero/minimap/server_profiles/default.cfg"
+hash = "b4515ab2c74ba0595535891a92c23ab4150dad9e8f1c10520d7903c823bc7532"
+
+[[files]]
+file = "defaultconfigs/xaero/world-map/client.cfg"
+hash = "d9d126c87b6ecea7f9a26e18828f133317cb7720c37ff9069ae976c2b9f67dd5"
+
+[[files]]
+file = "defaultconfigs/xaero/world-map/server_profiles/default.cfg"
+hash = "07e2d5ae2100ddcf7ae946f3f0c7339fea1832301fe2d30d17ff48c4227a4b28"
+
+[[files]]
+file = "defaultconfigs/xaerohud.txt"
+hash = "8d13c5f398016036aa4fdefb366ef3926d89f96ca104155bc9f6e5a7ec682ecd"
 
 [[files]]
 file = "kubejs/assets/botania/textures/misc/planet0.png"
@@ -2170,7 +2202,7 @@ hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "c0491dd4ef262d9f645cfe30e0f24b07f911a45bbfb08badff573397b17dd1e6"
+hash = "c06d087cb8fe783c85878c7fe313fb6c9a9ae4cb55b304be1d06e4599c00f679"
 
 [[files]]
 file = "kubejs/server_scripts/void_rescue.js"
@@ -2847,6 +2879,16 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1dc6ca31c7b6912c494caa2a4f5f9f7250af50fbeb9ce9141ae9b741f9861987"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "7f87fe777d2f09bf5f19f06dc69b60023bc8caf34cba74ab6b62005cf184b348"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "5290b1a5c4624ba20a080385052eb55cfdc42170dfc5cd5aeecd570115d5f947"
 metafile = true
 
 [[files]]
