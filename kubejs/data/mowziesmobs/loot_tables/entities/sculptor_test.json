@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "name": "sculptor_test_zinc",
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "create:zinc_ingot", "functions": [{ "function": "minecraft:set_count", "count": 8 }] }]
+    },
+    {
+      "name": "sculptor_test_pig_iron",
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "tconstruct:pig_iron_ingot", "functions": [{ "function": "minecraft:set_count", "count": 4 }] }]
+    },
+    {
+      "name": "sculptor_test_manasteel",
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "botania:manasteel_ingot", "functions": [{ "function": "minecraft:set_count", "count": 2 }] }]
+    }
+  ]
+}
