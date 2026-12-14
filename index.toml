@@ -38,7 +38,7 @@ hash = "e3741388f9627a902f5ac9f3cd57bb7236535ac13c6a8a065951ff0f3720ac2b"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "e5497cba21f4bd69daa85b7dbf8b25a1cc5dd5a6f7a001d1a4a09f84c597318e"
+hash = "45471c3c25f930cffe3969b41e63514d67b601664e47619d1d1883e6afe1bb08"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"

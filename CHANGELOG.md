@@ -4,6 +4,10 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-14
+### Changed
+- The Starcrumbs Music resource pack is on by default in new instances when its zip or folder is in `resourcepacks/`. The songs are still not part of the pack (D-474); an existing instance enables it once in Options > Resource Packs.
+
 ## [0.2.1] - 2026-12-14
 The pack's own items now show the mod name Starcrumbs. Worlds from 0.2.0 or older lose those items and quest progress: start a new world.
 
