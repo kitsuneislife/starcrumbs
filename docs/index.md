@@ -43,6 +43,7 @@
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge and the P11 review).
+- [tests/](tests/): in-game test scripts for kitsuneislife (`2026-12-13-ingame-checklist.md`: hub, quest book, HUD, void and graves, flora, islets, lighthouses, paths, Wilds mobs, tooltips, Dungeons and keys).
 - [knowledge/research/notes/](knowledge/research/notes/): raw research with sources, one file per study and date:
   - `2026-12-12-loaders-versions.md`, `-tooling-distribution.md`, `-customization-modding.md`: foundation studies.
   - `2026-12-12-tinkers-apotheosis.md`: Tinkers' Construct, armor, addons and Apotheosis per version.
