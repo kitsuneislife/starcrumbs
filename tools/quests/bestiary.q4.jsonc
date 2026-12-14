@@ -1,0 +1,108 @@
+// Q4 (D-440 to D-444, docs/knowledge/hub-bestiary.md): the last boss pages and
+// the Boss Hunter. The Burning Arena's guard joins the Nether row (y 6), the
+// Ascension's factory machines the End row (y 25.5), and the Boss Hunter opens
+// row y 30. Its tasks are the boss stickers of Littlestar's album (stages
+// album_<key>, tools/album/album.jsonc); a task's "lang" names the sticker
+// title, so the boss names have one home.
+{
+  "extends": "bestiary",
+  "quests": [
+    {
+      "key": "q4_ignited",
+      "x": 18, "y": 6, "shape": "circle",
+      "icon": "cataclysm:ignited_revenant_spawn_egg",
+      "deps": ["a4_ghast", "act4_nether/flame_eye"],
+      "title": { "en": "Ignited Revenant", "pt": "Renascido Inflamado" },
+      "description": {
+        "en": [
+          "Ignited revenants, burning husks of old knights, guard the &6Burning Arena&r where Ignis waits; the flame eye flies toward it.",
+          "",
+          "&7They are Ignis's honour guard: clear them before you wake him.&r"
+        ],
+        "pt": [
+          "Renascidos inflamados, cascas ardentes de cavaleiros antigos, guardam a &6Arena Ardente&r onde Ignis espera; o olho da chama voa até ela.",
+          "",
+          "&7São a guarda de honra de Ignis: limpe-os antes de acordá-lo.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ignited_revenant", "value": 2 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:blaze_rod", "count": 4 }, { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "q4_machines",
+      "x": 10, "y": 25.5, "shape": "circle",
+      "icon": "cataclysm:mech_eye",
+      "deps": ["l22_chaos_guardian", "ascension/key"],
+      "title": { "en": "The Factory Machines", "pt": "As Máquinas da Fábrica" },
+      "description": {
+        "en": [
+          "The Ancient Factory never rises in the sky, but its machines answer the &dAscension&r: a &6Watcher&r drone after every third wave, a &6Prowler&r after every eighth.",
+          "The Watcher fires a laser from afar; the Prowler saws and launches rockets up close. Bring them both down in your runs.",
+          "",
+          "&7Harbinger-era machines: they drop no gear, only the pride.&r"
+        ],
+        "pt": [
+          "A Fábrica Antiga nunca aparece no céu, mas as máquinas dela respondem à &dAscensão&r: um drone &6Vigia&r a cada três ondas, um &6Espreitador&r a cada oito.",
+          "O Vigia dispara um laser de longe; o Espreitador serra e lança foguetes de perto. Derrube os dois nas suas corridas.",
+          "",
+          "&7Máquinas da era do Arauto: não deixam equipamento, só o orgulho.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "kill", "entity": "cataclysm:the_watcher", "value": 1 },
+        { "type": "kill", "entity": "cataclysm:the_prowler", "value": 1 }
+      ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 16 }, { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "q4_boss_hunter",
+      "x": 8, "y": 30, "shape": "gear", "size": 1.5,
+      "icon": "minecraft:golden_helmet",
+      "deps": ["intro"],
+      "title": { "en": "Boss Hunter", "pt": "Caça-Chefes" },
+      "subtitle": { "en": "Every boss in the sky", "pt": "Todo chefe do céu" },
+      "description": {
+        "en": [
+          "Every boss of the pack, from the Sun Chief of Act II to the machines of the Ascension. Each one you beat puts a sticker in &6Littlestar's Album&r, on the boss pages; this page fills as they do.",
+          "Where they live: the Bestiary page of each boss names its gate, call or structure. The King Slime comes only under the Slime Moon.",
+          "",
+          "&7The island earns the stickers together: a friend's kill counts for everyone who lives there.&r"
+        ],
+        "pt": [
+          "Todos os chefes do pacote, do Chefe do Sol do Ato II às máquinas da Ascensão. Cada um que você vence põe uma figurinha no &6Álbum da Estrelinha&r, nas páginas de chefes; esta página enche junto.",
+          "Onde eles vivem: a página do Bestiário de cada chefe diz o portal, o chamado ou a estrutura. O Rei Slime só vem na Lua de Slime.",
+          "",
+          "&7A ilha ganha as figurinhas junta: a vitória de um amigo conta para todos que moram nela.&r"
+        ]
+      },
+      "tasks": [
+        { "type": "gamestage", "stage": "album_boss_umvuthi", "lang": "modpack.album.boss_umvuthi.title", "icon": "mowziesmobs:sol_visage" },
+        { "type": "gamestage", "stage": "album_boss_wroughtnaut", "lang": "modpack.album.boss_wroughtnaut.title", "icon": "mowziesmobs:wrought_helmet" },
+        { "type": "gamestage", "stage": "album_boss_frostmaw", "lang": "modpack.album.boss_frostmaw.title", "icon": "minecraft:blue_ice" },
+        { "type": "gamestage", "stage": "album_slime_moon", "lang": "modpack.album.slime_moon.title", "icon": "minecraft:slime_block" },
+        { "type": "gamestage", "stage": "album_boss_sculptor", "lang": "modpack.album.boss_sculptor.title", "icon": "modpack:sculptor_call" },
+        { "type": "gamestage", "stage": "album_boss_wildfire", "lang": "modpack.album.boss_wildfire.title", "icon": "friendsandfoes:wildfire_crown_fragment" },
+        { "type": "gamestage", "stage": "album_boss_ignis", "lang": "modpack.album.boss_ignis.title", "icon": "cataclysm:ignitium_ingot" },
+        { "type": "gamestage", "stage": "album_boss_monstrosity", "lang": "modpack.album.boss_monstrosity.title", "icon": "cataclysm:monstrous_horn" },
+        { "type": "gamestage", "stage": "album_boss_tyros", "lang": "modpack.album.boss_tyros.title", "icon": "irons_spellbooks:divine_soulshard" },
+        { "type": "gamestage", "stage": "album_boss_dead_king", "lang": "modpack.album.boss_dead_king.title", "icon": "irons_spellbooks:necronomicon_spell_book" },
+        { "type": "gamestage", "stage": "album_boss_wither", "lang": "modpack.album.boss_wither.title", "icon": "minecraft:wither_skeleton_skull" },
+        { "type": "gamestage", "stage": "album_boss_remnant", "lang": "modpack.album.boss_remnant.title", "icon": "cataclysm:remnant_skull" },
+        { "type": "gamestage", "stage": "album_boss_scylla", "lang": "modpack.album.boss_scylla.title", "icon": "cataclysm:essence_of_the_storm" },
+        { "type": "gamestage", "stage": "album_boss_gaia", "lang": "modpack.album.boss_gaia.title", "icon": "botania:life_essence" },
+        { "type": "gamestage", "stage": "album_boss_dragon", "lang": "modpack.album.boss_dragon.title", "icon": "minecraft:dragon_breath" },
+        { "type": "gamestage", "stage": "album_boss_ender_guardian", "lang": "modpack.album.boss_ender_guardian.title", "icon": "cataclysm:gauntlet_of_guard" },
+        { "type": "gamestage", "stage": "album_boss_chaos_guardian", "lang": "modpack.album.boss_chaos_guardian.title", "icon": "draconicevolution:chaos_shard" },
+        { "type": "gamestage", "stage": "album_boss_maledictus", "lang": "modpack.album.boss_maledictus.title", "icon": "cataclysm:cursium_ingot" },
+        { "type": "gamestage", "stage": "album_boss_leviathan", "lang": "modpack.album.boss_leviathan.title", "icon": "cataclysm:abyssal_egg" },
+        { "type": "gamestage", "stage": "album_boss_harbinger", "lang": "modpack.album.boss_harbinger.title", "icon": "cataclysm:witherite_ingot" },
+        { "type": "gamestage", "stage": "album_boss_machines", "lang": "modpack.album.boss_machines.title", "icon": "cataclysm:mech_eye" }
+      ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:emerald", "count": 32 },
+        { "type": "command", "command": "/dimdungeons givekey advanced {p}", "elevate": true, "team": true },
+        { "type": "xp_levels", "value": 10 }
+      ]
+    }
+  ]
+}

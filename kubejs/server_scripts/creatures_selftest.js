@@ -57,6 +57,20 @@
       called.addTag(CREATURES_BOSS_TAG)
       return !global.act6IsGateMonster(wild) && global.act6IsGateMonster(called)
     })
+    // Q4 boss stickers (D-440, D-441): each boss has one, and a trial page
+    // earns both its boss sticker and "Uninvited Guests".
+    let album = global.littleStar && global.littleStar.album
+    let questId = key => (global.littleStarQuestIds || {})[key]
+    check('every boss has an album sticker', () =>
+      ['umvuthi', 'wroughtnaut', 'frostmaw', 'sculptor', 'wildfire', 'ignis', 'monstrosity', 'tyros', 'dead_king',
+        'wither', 'remnant', 'scylla', 'gaia', 'dragon', 'ender_guardian', 'chaos_guardian', 'maledictus',
+        'leviathan', 'harbinger', 'machines', 'hunter'].every(k => album.known(`boss_${k}`)))
+    check('a trial page earns its boss sticker and Uninvited Guests', () => {
+      let keys = album.questStickers(questId('bestiary/p14_umvuthi'))
+      return keys.indexOf('boss_umvuthi') >= 0 && keys.indexOf('boss_trial') >= 0
+    })
+    check('the first Ignis kill earns his sticker', () =>
+      album.questStickers(questId('act4_nether/ignis')).indexOf('boss_ignis') >= 0)
     try {
       let creaturesGateways = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')
       ;['wrought_chamber', 'frozen_throne'].concat(Object.keys(CREATURES_BOSS_GATES)).forEach(g =>

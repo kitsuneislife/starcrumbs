@@ -5,6 +5,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Every boss in Littlestar's album: three new boss pages with one sticker per boss (Umvuthi to the Harbinger, the Ender Dragon, Wither, Gaia and the Chaos Guardian included), each with her own reaction to your first win. New Bestiary pages for Ignis's Ignited Revenants and the Ascension's factory machines, and a "Boss Hunter" capstone that fills as the stickers do (emeralds, an advanced dungeon key, levels). Boss pages that paid only XP now add emeralds.
 - Starcrumbs look in every screen: Smooth Font 32x for all text, and our own soft lilac buttons and sliders (amber on hover).
 - Starcrumbs title screen, loading screen and window: the day sky with our logo and splash lines, a night-sky loading screen with a star-gold bar (FancyMenu, Drippy Loading Screen), the night sky behind world loading, Littlestar napping in the pause menu, and the window title and icon "Starcrumbs"; the Prism instance takes the star icon.
 - Xaero's Minimap and World Map: a small round map in the top-right corner, north up, with the coin and star counters under it; no coordinates, no mob radar, cave maps only in the Nether; discovered waystones and teammates show on the map; the world map opens with M. Its B, Z and Y keys are unbound so backpacks, Quark's hotbar changer and Cataclysm armor keep theirs.

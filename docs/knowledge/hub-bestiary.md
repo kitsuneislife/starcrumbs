@@ -1,4 +1,4 @@
-> **Summary.** The Bestiary hub as built (P9 L7, 2026-12-12; boss trials and Wilds wildlife P14, 2026-12-13): an optional chapter with one page per monster and kill tiers at 10, 50 and 250. This doc lists every creature the pack adds (Friends & Foes, Mowzie's Mobs, Mutant Monsters, Cataclysm and Iron's bosses, Quark), with its act, its spawn rule and what it melts into; the full per-mod inventory is the [creature audit](research/notes/2026-12-13-creature-audit.md). Checked by the server smoke test and console tests; spawns in a live world are [unverified in game].
+> **Summary.** The Bestiary hub as built (P9 L7, 2026-12-12; boss trials and Wilds wildlife P14, 2026-12-13): an optional chapter with one page per monster and kill tiers at 10, 50 and 250. This doc lists every creature the pack adds (Friends & Foes, Mowzie's Mobs, Mutant Monsters, Cataclysm and Iron's bosses, Quark), with its act, its spawn rule and what it melts into; the full per-mod inventory is the [creature audit](research/notes/2026-12-13-creature-audit.md), and the boss roster (Q4, 2026-12-14) maps every boss to its quests and album sticker. Checked by the server smoke test and console tests; spawns in a live world are [unverified in game].
 
 # Bestiary hub
 
@@ -13,6 +13,7 @@ Quests: `tools/quests/bestiary.jsonc` ("intro" opens the chapter after the act 2
 - y 6 continues with the Nether bosses: Ignis (x 12) and the Netherite Monstrosity (x 14), P11-L23 (D-230), each a second kill after its act 4 quest, so the Dungeons rematches have a page; then the Wither (x 16, D-227), the act 4 source of nether stars, with a warning to summon it in the Nether.
 - y 25.5: the Ender and Chaos Guardians (P11-L22) under the ender golem, moved from y 69 in P11-L23 (D-229).
 - y 27 (P14, D-340): the boss trials in act order: Umvuthi (x 0), the Sculptor (x 2), the Dead King (x 4), Tyros (x 6), the Ancient Remnant (x 8), Scylla (x 10), the Guardian of Gaia (x 12), Maledictus (x 14), the Leviathan (x 16). Each page opens with the act quest that brings its materials.
+- Q4 (D-440 to D-444, `bestiary.q4.jsonc`): the Ignited Revenant at y 6, x 18 (after the Wither); the Factory Machines (watcher and prowler) at y 25.5, x 10; the **Boss Hunter** capstone at y 30, x 8. See [Boss roster](#boss-roster-q4).
 
 Tier rewards are raw materials of the same mob (iron, copper, bone meal, string, gunpowder, slime, zinc), and a creeper head at 250 creepers; nothing skips an act.
 
@@ -49,6 +50,43 @@ Tier rewards are raw materials of the same mob (iron, copper, bone meal, string,
 
 Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpack:entity_melting/creatures/<id>`). The Friends & Foes illusioner joins `forge:illagers` and the moobloom `tconstruct:meltable/farm_animals`, so both melt like their vanilla kin. Gate-only creatures (trial minions and bosses) do not melt: their gate pays (D-066).
 
+## Boss roster (Q4)
+
+Every boss the pack's jars register, read from their `en_us.json` entity names (Cataclysm 3.16, Mowzie's 1.8.2, Iron's 3.16.4, Friends & Foes 5.0.7, Cataclysm: Spellbooks 1.2.9) [measured 2026-12-14]. Each boss has a quest that asks for the kill, a Littlestar sticker on the boss pages of her album whose line is her reaction (D-440), and is one task of the Boss Hunter. Rewards are the quests' own; the bosses' drops come on top.
+
+| Boss | Act | Home (decision) | Kill quests | Sticker (page) |
+|---|---|---|---|---|
+| Umvuthi | II | Sun Grove gate (D-341) | `bestiary/p14_umvuthi` (8 rose gold) | `boss_umvuthi` (Boss Fights) |
+| Ferrous Wroughtnaut | III | Wrought Chamber gate (D-067) | `bestiary/c_wroughtnaut`, `coop/l7_back_to_back` | `boss_wroughtnaut` |
+| Frostmaw | III | Frozen Throne gate (D-067) | `bestiary/c_frostmaw`, `coop/l7_cold_shoulder` | `boss_frostmaw` |
+| King Slime | III | Slime Moon on the home farm (D-130) | `act3_slime_brass` repeatable, `bestiary/c_king_slime` | `slime_moon` (Sky & Stars) |
+| Sculptor | III | Sculptor's Call (D-342) | `bestiary/p14_sculptor` (crafts the call) | `boss_sculptor`, at his arrival (D-441) |
+| Wildfire | IV | F&F citadel, Nether | `bestiary/c_wildfire` | `boss_wildfire` |
+| Ignis | IV | Burning Arena, Nether; Altar of Fire (D-091) | `act4_nether/ignis`, `act5_blaze` together, `dungeons/ignis_rekindled`, `bestiary/l23_ignis` (8 emeralds) | `boss_ignis`; `rematch` (Legends) |
+| Netherite Monstrosity | IV | Soul Black Smith, Nether | `act4_nether/monstrosity`, `dungeons/monstrosity_rematch`, `bestiary/l23_monstrosity` (8 emeralds) | `boss_monstrosity`; `rematch` |
+| Tyros | IV | Iron's Citadel, Nether (D-347) | `bestiary/p14_tyros` | `boss_tyros` |
+| Dead King | IV | Bone Court gate (D-343) | `bestiary/p14_dead_king` | `boss_dead_king` (Bigger Fights) |
+| Wither | IV | Summoned in the Nether (D-227) | `bestiary/l23_wither` (8 emeralds) | `boss_wither` |
+| Ancient Remnant | V | Cursed Sands gate (D-344) | `bestiary/p14_remnant` | `boss_remnant` |
+| Scylla | V | Storm Spire gate (D-344) | `bestiary/p14_scylla` | `boss_scylla` |
+| Guardian of Gaia | V | Botania ritual (D-347) | `bestiary/p14_gaia` | `boss_gaia` |
+| Ender Dragon | VI | The End | `act6_end/dragon` | `boss_dragon` |
+| Ender Guardian | VI | Ruined Citadel, End (D-043) | `act6_end/guardian` (its gauntlet), `dungeons/guardian`, `bestiary/l22_ender_guardian` (16 emeralds) | `boss_ender_guardian` |
+| Chaos Guardian | VI | Draconic chaos islands | `act6_end/chaos`, `bestiary/l22_chaos_guardian` (16 emeralds) | `boss_chaos_guardian` |
+| Maledictus | VI | Frosted Prison gate (D-345) | `bestiary/p14_maledictus` | `boss_maledictus` (The Biggest) |
+| Leviathan | VI | Abyssal Rift gate (D-345) | `bestiary/p14_leviathan` | `boss_leviathan` |
+| Harbinger | finale | The Last Gate; Ascension wave 15 (D-099) | `finale/last_gate`, `bestiary/harbinger` (16 emeralds) | `boss_harbinger` |
+| Watcher and Prowler | post-game | Ascension extras (D-352) | `bestiary/q4_machines` (16 emeralds) | `boss_machines` |
+| All of the above | post-game | | `bestiary/q4_boss_hunter` (32 emeralds, an advanced dungeon key, 10 levels) | `boss_hunter` |
+
+Every trial page also earns "Uninvited Guests" (Legends); one quest may now earn two stickers (D-444). Event tie-ins: the King Slime rises only on the Slime Moon, Ignis and the Monstrosity return in the Dungeons rematches and in Ascension waves 5 and 10, and the Comet of Comet Night keeps its own Sky sticker.
+
+Not on the roster, and why (D-443):
+- Mini-bosses inside a trial (kobolediator, wadjet, aptrgangr, coralssus, the umvuthana raptor) and the ender golem: they are waves or guards of a boss already listed; the golem and the Ignited Revenant keep their own Bestiary pages.
+- Warden and Elder Guardian: no home. Ancient cities and monuments are off (D-250) and the deep dark is the void's Open Sky biome (D-245).
+- Netherite Ministrosity (a pet from the netherite effigy), the legacy ancient ancient remnant and old netherite monstrosity (off, D-355); Cataclysm: Spellbooks registers only summons, no boss.
+- The Mimic (Artifacts) is a dungeon chest monster with its own pages, not a boss.
+
 ## Turned off
 - Friends & Foes: barnacle, illusioner and rascal spawns (D-355); illusioner shack, illusioner training grounds and iceologer cabin structures; the zombie horse trap (crash, D-071). Config: `config/friendsandfoes.json`.
 - Mowzie's Mobs: every structure; the bosses and the bluff have empty biome lists (they come by gate or call). Config: `config/mowziesmobs-common.toml`.
@@ -58,6 +96,7 @@ Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpa
 ## How it was checked
 - `/creatures selftest` (in `tools/tests/act3.txt`) checks the spawn rule, every melting recipe, all eight gate pearl recipes and gateways, the Sculptor's call, the removed armor and weapon recipes and the island guard on a called Sculptor [measured by the smoke test]. `tools/tests/p14-creatures.txt` checks the Leviathan and Sculptor test loot and the Nether citadel.
 - Console tests: an iceologer survives only in winter; an endersoul hand item becomes 4 pearls; the Wroughtnaut and Frostmaw keep `active` from the gateway NBT; both boss loot tables drop the helm and iron, or blue ice, and never the axe or the crystal [measured by the smoke test].
+- `/creatures selftest` also checks that every boss has an album sticker, that a trial page earns both its boss sticker and "Uninvited Guests", and that the first Ignis kill earns his (Q4).
 - Needs a client: the gateway fights, the lantern's look at night, an iceologer patrol in a real winter, the hulk hammer's power, the quest book layout.
 
 ## Review (P11, L19)

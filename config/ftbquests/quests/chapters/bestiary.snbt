@@ -583,7 +583,7 @@
 			description: ["{modpack.quest.bestiary.ender_golem.desc0}"]
 			dependencies: ["2B60F5F9C92C7796", "428AA53168701AFC"]
 			tasks: [{ id: "264E1999C3E72ED4", type: "kill", entity: "cataclysm:ender_golem", value: 1L }]
-			rewards: [{ id: "35B8DF998023EEF5", type: "xp", xp: 200 }]
+			rewards: [{ id: "35B8DF998023EEF5", type: "item", item: "minecraft:emerald", count: 8 }, { id: "1260D403B2189BDD", type: "xp", xp: 200 }]
 		}
 		{
 			id: "46D3CB784091CE7D"
@@ -595,7 +595,7 @@
 			description: ["{modpack.quest.bestiary.harbinger.desc0}"]
 			dependencies: ["12F209DAA290594D", "17A48DF805A809FD"]
 			tasks: [{ id: "2E7FADE65D96EBBF", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
-			rewards: [{ id: "6E0D9C2D0F951A9F", type: "xp", xp: 300 }]
+			rewards: [{ id: "6E0D9C2D0F951A9F", type: "item", item: "minecraft:emerald", count: 16 }, { id: "22D65F583CAFCFD5", type: "xp", xp: 300 }]
 		}
 		{
 			id: "637E67C2AC40DA73"
@@ -607,7 +607,7 @@
 			description: ["{modpack.quest.bestiary.l22_ender_guardian.desc0}"]
 			dependencies: ["12F209DAA290594D"]
 			tasks: [{ id: "04412F4239F7790D", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
-			rewards: [{ id: "37A7B6E9009D6B20", type: "xp", xp: 200 }]
+			rewards: [{ id: "37A7B6E9009D6B20", type: "item", item: "minecraft:emerald", count: 16 }, { id: "3B7476A7F6660866", type: "xp", xp: 200 }]
 		}
 		{
 			id: "1CECED8DEEFA046A"
@@ -619,7 +619,7 @@
 			description: ["{modpack.quest.bestiary.l22_chaos_guardian.desc0}"]
 			dependencies: ["637E67C2AC40DA73"]
 			tasks: [{ id: "18172FA183CAEEFD", type: "kill", entity: "draconicevolution:draconic_guardian", value: 1L }]
-			rewards: [{ id: "76B933631B242984", type: "xp", xp: 400 }]
+			rewards: [{ id: "76B933631B242984", type: "item", item: "minecraft:emerald", count: 16 }, { id: "481D343429C4D523", type: "xp", xp: 400 }]
 		}
 		{
 			id: "4FFA531A20474AD5"
@@ -631,7 +631,7 @@
 			description: ["{modpack.quest.bestiary.l23_ignis.desc0}"]
 			dependencies: ["51CCD539F2D41FE5", "5F19AE3F441A8708"]
 			tasks: [{ id: "43F0F07C085A51A6", type: "kill", entity: "cataclysm:ignis", value: 2L }]
-			rewards: [{ id: "43E6B834328BCFA1", type: "xp", xp: 300 }]
+			rewards: [{ id: "43E6B834328BCFA1", type: "item", item: "minecraft:emerald", count: 8 }, { id: "1424550E6264653A", type: "xp", xp: 300 }]
 		}
 		{
 			id: "5685C9075A8E3AB2"
@@ -643,7 +643,7 @@
 			description: ["{modpack.quest.bestiary.l23_monstrosity.desc0}"]
 			dependencies: ["4FFA531A20474AD5", "55D0E2A8A0E73530"]
 			tasks: [{ id: "7B5DA51FB1300C21", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 2L }]
-			rewards: [{ id: "7EE933CA11A27619", type: "xp", xp: 400 }]
+			rewards: [{ id: "7EE933CA11A27619", type: "item", item: "minecraft:emerald", count: 8 }, { id: "7FDA63047DDA5B04", type: "xp", xp: 400 }]
 		}
 		{
 			id: "5529EBAD1AB64B2E"
@@ -655,7 +655,7 @@
 			description: ["{modpack.quest.bestiary.l23_wither.desc0}"]
 			dependencies: ["29F606D62F5714CE"]
 			tasks: [{ id: "72BF2432835B9A64", type: "kill", entity: "minecraft:wither", value: 1L }]
-			rewards: [{ id: "008D9E799E586ECF", type: "xp", xp: 300 }]
+			rewards: [{ id: "008D9E799E586ECF", type: "item", item: "minecraft:emerald", count: 8 }, { id: "36870512AC6D3511", type: "xp", xp: 300 }]
 		}
 		{
 			id: "66F1D4758CC65B8C"
@@ -924,6 +924,44 @@
 			dependencies: ["05253650B4898A85"]
 			tasks: [{ id: "7B35D8FB10D52790", type: "kill", entity: "quark:wraith", value: 3L }]
 			rewards: [{ id: "05B1D735D473C8BC", type: "item", item: "minecraft:soul_soil", count: 8 }]
+		}
+		{
+			id: "2960CFFA665DFDA6"
+			x: 18.0d
+			y: 6.0d
+			shape: "circle"
+			icon: "cataclysm:ignited_revenant_spawn_egg"
+			title: "{modpack.quest.bestiary.q4_ignited.title}"
+			description: ["{modpack.quest.bestiary.q4_ignited.desc0}", "", "{modpack.quest.bestiary.q4_ignited.desc2}"]
+			dependencies: ["51CCD539F2D41FE5", "249B6A500F1BFA8E"]
+			tasks: [{ id: "419420C358DB124A", type: "kill", entity: "cataclysm:ignited_revenant", value: 2L }]
+			rewards: [{ id: "4F9466FD943A29C7", type: "item", item: "minecraft:blaze_rod", count: 4 }, { id: "1A0792F797718C25", type: "xp", xp: 100 }]
+		}
+		{
+			id: "45EC6B3F74EB348A"
+			x: 10.0d
+			y: 25.5d
+			shape: "circle"
+			icon: "cataclysm:mech_eye"
+			title: "{modpack.quest.bestiary.q4_machines.title}"
+			description: ["{modpack.quest.bestiary.q4_machines.desc0}", "{modpack.quest.bestiary.q4_machines.desc1}", "", "{modpack.quest.bestiary.q4_machines.desc3}"]
+			dependencies: ["1CECED8DEEFA046A", "0681F726E23C7409"]
+			tasks: [{ id: "66CEC42CD6D44FBA", type: "kill", entity: "cataclysm:the_watcher", value: 1L }, { id: "698B36923618B35A", type: "kill", entity: "cataclysm:the_prowler", value: 1L }]
+			rewards: [{ id: "6FAE628B7D96F198", type: "item", item: "minecraft:emerald", count: 16 }, { id: "21806C5664787250", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "689FA0F73D660B34"
+			x: 8.0d
+			y: 30.0d
+			shape: "gear"
+			size: 1.5d
+			icon: "minecraft:golden_helmet"
+			title: "{modpack.quest.bestiary.q4_boss_hunter.title}"
+			subtitle: "{modpack.quest.bestiary.q4_boss_hunter.subtitle}"
+			description: ["{modpack.quest.bestiary.q4_boss_hunter.desc0}", "{modpack.quest.bestiary.q4_boss_hunter.desc1}", "", "{modpack.quest.bestiary.q4_boss_hunter.desc3}"]
+			dependencies: ["22E7F76697E5B5A2"]
+			tasks: [{ id: "7A5CB8AAF1AA1F65", type: "gamestage", title: "{modpack.album.boss_umvuthi.title}", icon: "mowziesmobs:sol_visage", stage: "album_boss_umvuthi" }, { id: "43BCC7CE062F06FE", type: "gamestage", title: "{modpack.album.boss_wroughtnaut.title}", icon: "mowziesmobs:wrought_helmet", stage: "album_boss_wroughtnaut" }, { id: "4E5F7E165B2100F0", type: "gamestage", title: "{modpack.album.boss_frostmaw.title}", icon: "minecraft:blue_ice", stage: "album_boss_frostmaw" }, { id: "6341642F81CC3113", type: "gamestage", title: "{modpack.album.slime_moon.title}", icon: "minecraft:slime_block", stage: "album_slime_moon" }, { id: "6830F467C0C041B6", type: "gamestage", title: "{modpack.album.boss_sculptor.title}", icon: "modpack:sculptor_call", stage: "album_boss_sculptor" }, { id: "7733A7D02933F4BA", type: "gamestage", title: "{modpack.album.boss_wildfire.title}", icon: "friendsandfoes:wildfire_crown_fragment", stage: "album_boss_wildfire" }, { id: "72E172F8C98D524B", type: "gamestage", title: "{modpack.album.boss_ignis.title}", icon: "cataclysm:ignitium_ingot", stage: "album_boss_ignis" }, { id: "739618CD93650243", type: "gamestage", title: "{modpack.album.boss_monstrosity.title}", icon: "cataclysm:monstrous_horn", stage: "album_boss_monstrosity" }, { id: "45974BC527F40129", type: "gamestage", title: "{modpack.album.boss_tyros.title}", icon: "irons_spellbooks:divine_soulshard", stage: "album_boss_tyros" }, { id: "0C1AAAB5178D3E90", type: "gamestage", title: "{modpack.album.boss_dead_king.title}", icon: "irons_spellbooks:necronomicon_spell_book", stage: "album_boss_dead_king" }, { id: "6C210A46BF56C9B8", type: "gamestage", title: "{modpack.album.boss_wither.title}", icon: "minecraft:wither_skeleton_skull", stage: "album_boss_wither" }, { id: "194B131ACAF5F360", type: "gamestage", title: "{modpack.album.boss_remnant.title}", icon: "cataclysm:remnant_skull", stage: "album_boss_remnant" }, { id: "1DE1552DF955A50C", type: "gamestage", title: "{modpack.album.boss_scylla.title}", icon: "cataclysm:essence_of_the_storm", stage: "album_boss_scylla" }, { id: "202D65B828DD3C61", type: "gamestage", title: "{modpack.album.boss_gaia.title}", icon: "botania:life_essence", stage: "album_boss_gaia" }, { id: "6EBC4B3E4980966B", type: "gamestage", title: "{modpack.album.boss_dragon.title}", icon: "minecraft:dragon_breath", stage: "album_boss_dragon" }, { id: "3317F064BD8954D3", type: "gamestage", title: "{modpack.album.boss_ender_guardian.title}", icon: "cataclysm:gauntlet_of_guard", stage: "album_boss_ender_guardian" }, { id: "297A9B12E86CC655", type: "gamestage", title: "{modpack.album.boss_chaos_guardian.title}", icon: "draconicevolution:chaos_shard", stage: "album_boss_chaos_guardian" }, { id: "2831003E72E90FAF", type: "gamestage", title: "{modpack.album.boss_maledictus.title}", icon: "cataclysm:cursium_ingot", stage: "album_boss_maledictus" }, { id: "15E50FB983266C26", type: "gamestage", title: "{modpack.album.boss_leviathan.title}", icon: "cataclysm:abyssal_egg", stage: "album_boss_leviathan" }, { id: "6B057DA00FD78DFF", type: "gamestage", title: "{modpack.album.boss_harbinger.title}", icon: "cataclysm:witherite_ingot", stage: "album_boss_harbinger" }, { id: "58F8B1CF9498EC19", type: "gamestage", title: "{modpack.album.boss_machines.title}", icon: "cataclysm:mech_eye", stage: "album_boss_machines" }]
+			rewards: [{ id: "0CE7723766C8C12F", type: "item", item: "minecraft:emerald", count: 32 }, { id: "5EF38A0608430020", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }, { id: "2717AA7FC85A071A", type: "xp_levels", xp_levels: 10 }]
 		}
 	]
 	quest_links: [ ]

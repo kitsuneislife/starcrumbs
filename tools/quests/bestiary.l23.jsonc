@@ -16,7 +16,7 @@
         "pt": ["Um cavaleiro de fogo vivo na Arena Ardente. Com metade da vida as chamas dele viram fogo das almas e ele bate mais forte. Cada abate deixa &6ignitium&r, o coração da Brasa do Despertar que acorda a forja do Ato V."]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:ignis", "value": 2 } ],
-      "rewards": [ { "type": "xp", "value": 300 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "xp", "value": 300 } ]
     },
     {
       "key": "l23_monstrosity",
@@ -29,7 +29,7 @@
         "pt": ["O ferreiro das almas, de pedra-negra e lava. Ele arremessa magma e faz o chão tremer: lutem com resistência ao fogo. O &4chifre&r coroa um elmo de mago; o disco de música deixa uma ferramenta do Tinkers Harmoniosa."]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:netherite_monstrosity", "value": 2 } ],
-      "rewards": [ { "type": "xp", "value": 400 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "xp", "value": 400 } ]
     },
     // D-227: the Wither is the act 4 source of nether stars (beacon,
     // augmenting table, the Gaia ritual). The island guard does not cover it,
@@ -45,7 +45,7 @@
         "pt": ["Três crânios de esqueleto wither sobre um T de areia das almas o despertam. Ele quebra todo bloco que toca, então montem o altar no Nether, nunca na ilha. Ele deixa uma &bestrela do Nether&r: um sinalizador, a mesa de aumento do Apotheosis e, mais tarde, o ritual de Gaia do Botania."]
       },
       "tasks": [ { "type": "kill", "entity": "minecraft:wither", "value": 1 } ],
-      "rewards": [ { "type": "xp", "value": 300 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "xp", "value": 300 } ]
     }
   ]
 }

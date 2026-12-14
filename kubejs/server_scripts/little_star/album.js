@@ -33,7 +33,11 @@
   DATA.stickers.forEach(s => {
     BY_KEY[s.key] = s
     if (s.trigger.stage) BY_STAGE.push(s)
-    ;(s.trigger.quests || []).forEach(id => { BY_QUEST[String(id).toUpperCase()] = s.key })
+    // One quest can earn several stickers (a boss page and "Uninvited Guests").
+    ;(s.trigger.quests || []).forEach(id => {
+      let hex = String(id).toUpperCase()
+      ;(BY_QUEST[hex] = BY_QUEST[hex] || []).push(s.key)
+    })
   })
   // P13-L27: a "planned" sticker has no hook yet, so it cannot be earned and
   // does not count toward a complete album until it is hooked.
@@ -153,9 +157,9 @@
   FTBQuestsEvents.completed(event => {
     try {
       let code = String(event.object.codeString).replace(/[^0-9a-fA-F]/g, '').toUpperCase()
-      let key = BY_QUEST[code]
-      if (!key) return
-      event.onlineMembers.forEach(p => award(p, key))
+      let keys = BY_QUEST[code]
+      if (!keys) return
+      event.onlineMembers.forEach(p => keys.forEach(key => award(p, key)))
     } catch (err) {
       console.error(`little_star: album quest trigger failed: ${err}`)
     }
@@ -226,5 +230,7 @@
   })
 
   global.littleStar = global.littleStar || {}
-  global.littleStar.album = { award: award, count: count, has: has, islandOf: islandOf, total: TOTAL, onAward: fn => listeners.push(fn) }
+  // questStickers(hex): the sticker keys a quest id earns (for selftests).
+  let questStickers = hex => (BY_QUEST[String(hex).toUpperCase()] || []).slice()
+  global.littleStar.album = { award: award, count: count, has: has, islandOf: islandOf, total: TOTAL, onAward: fn => listeners.push(fn), questStickers: questStickers, known: key => !!BY_KEY[key] }
 })()
