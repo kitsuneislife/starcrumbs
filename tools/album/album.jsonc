@@ -220,6 +220,12 @@
       "title": { "en": "The Monument", "pt": "O Monumento" },
       "hint": { "en": "Leave a mark the island will keep.", "pt": "Deixa uma marca que a ilha vai guardar." },
       "line": { "en": "Now everyone will know what we did.", "pt": "Agora todo mundo vai saber o que a gente fez." } },
+    // P14 (D-340): the boss trials of the Bestiary; any one of them.
+    { "key": "boss_trial", "page": "legends", "icon": "gateways:gate_pearl",
+      "trigger": { "quests": ["bestiary/p14_umvuthi", "bestiary/p14_dead_king", "bestiary/p14_remnant", "bestiary/p14_scylla", "bestiary/p14_maledictus", "bestiary/p14_leviathan"] },
+      "title": { "en": "Uninvited Guests", "pt": "Visitas Sem Convite" },
+      "hint": { "en": "A pearl can call a boss to your island.", "pt": "Uma pérola pode chamar um chefe pra sua ilha." },
+      "line": { "en": "You invited THAT to our island? And won?!", "pt": "Você convidou AQUILO pra nossa ilha? E venceu?!" } },
 
     // -------------------------------------------------------------- wilds
     // P13-L27 (docs/knowledge/hub-wilds.md). The stages come from

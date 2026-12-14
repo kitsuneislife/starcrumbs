@@ -709,6 +709,114 @@
 			tasks: [{ id: "4BE7242C55AD8A7B", type: "kill", entity: "artifacts:mimic", value: 1L }]
 			rewards: [{ id: "16740E0AFD45DC05", type: "item", item: "dimdungeons:item_homeward_pearl", count: 1 }]
 		}
+		{
+			id: "686C21A7EC22CBE2"
+			x: 0.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "mowziesmobs:sol_visage"
+			title: "{modpack.quest.bestiary.p14_umvuthi.title}"
+			description: ["{modpack.quest.bestiary.p14_umvuthi.desc0}", "{modpack.quest.bestiary.p14_umvuthi.desc1}", "", "{modpack.quest.bestiary.p14_umvuthi.desc3}"]
+			dependencies: ["71CC5C02DBFC2E36"]
+			tasks: [{ id: "6D380B60001EA06E", type: "kill", entity: "mowziesmobs:umvuthi", value: 1L }]
+			rewards: [{ id: "51112A3A10CFD4EA", type: "item", item: "tconstruct:rose_gold_ingot", count: 8 }, { id: "7085385674B899F1", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "20608577E028C987"
+			x: 2.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "modpack:sculptor_call"
+			title: "{modpack.quest.bestiary.p14_sculptor.title}"
+			description: ["{modpack.quest.bestiary.p14_sculptor.desc0}", "{modpack.quest.bestiary.p14_sculptor.desc1}", "", "{modpack.quest.bestiary.p14_sculptor.desc3}"]
+			dependencies: ["2D1F5F2D79176014"]
+			tasks: [{ id: "057807F673BC3751", type: "item", item: "modpack:sculptor_call", count: 1L }]
+			rewards: [{ id: "542634BD01760070", type: "item", item: "create:zinc_ingot", count: 8 }, { id: "39DA1633A2B2E268", type: "xp_levels", xp_levels: 3 }]
+		}
+		{
+			id: "079016438E59DB31"
+			x: 4.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "irons_spellbooks:necronomicon_spell_book"
+			title: "{modpack.quest.bestiary.p14_dead_king.title}"
+			description: ["{modpack.quest.bestiary.p14_dead_king.desc0}", "{modpack.quest.bestiary.p14_dead_king.desc1}", "", "{modpack.quest.bestiary.p14_dead_king.desc3}"]
+			dependencies: ["1F3AB45910BF370B"]
+			tasks: [{ id: "0C293E39E1BCBF2B", type: "kill", entity: "irons_spellbooks:dead_king", value: 1L }]
+			rewards: [{ id: "64B53658E5271818", type: "item", item: "irons_spellbooks:arcane_essence", count: 16 }, { id: "543BB09E0064D0E8", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "258AE01ABB2CFD2E"
+			x: 6.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "irons_spellbooks:divine_soulshard"
+			title: "{modpack.quest.bestiary.p14_tyros.title}"
+			description: ["{modpack.quest.bestiary.p14_tyros.desc0}", "{modpack.quest.bestiary.p14_tyros.desc1}"]
+			dependencies: ["578F2DC6FF385246"]
+			tasks: [{ id: "01D2052893F78D7C", type: "kill", entity: "irons_spellbooks:fire_boss", value: 1L }]
+			rewards: [{ id: "44DF1CE62F0D47E7", type: "item", item: "irons_spellbooks:cinder_essence", count: 8 }, { id: "4226A290BAFD9F17", type: "xp_levels", xp_levels: 5 }]
+		}
+		{
+			id: "1A4B4BAACD10A8BB"
+			x: 8.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "cataclysm:remnant_skull"
+			title: "{modpack.quest.bestiary.p14_remnant.title}"
+			description: ["{modpack.quest.bestiary.p14_remnant.desc0}", "{modpack.quest.bestiary.p14_remnant.desc1}", "", "{modpack.quest.bestiary.p14_remnant.desc3}"]
+			dependencies: ["3AEAC2261004FC11"]
+			tasks: [{ id: "568617FD975B45DB", type: "kill", entity: "cataclysm:ancient_remnant", value: 1L }]
+			rewards: [{ id: "75922B35DA57D833", type: "item", item: "botania:mana_diamond", count: 2 }, { id: "77C668AC3B669E78", type: "xp_levels", xp_levels: 8 }]
+		}
+		{
+			id: "59034A6BD3709531"
+			x: 10.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "cataclysm:essence_of_the_storm"
+			title: "{modpack.quest.bestiary.p14_scylla.title}"
+			description: ["{modpack.quest.bestiary.p14_scylla.desc0}", "{modpack.quest.bestiary.p14_scylla.desc1}", "", "{modpack.quest.bestiary.p14_scylla.desc3}"]
+			dependencies: ["5E08286403C30530"]
+			tasks: [{ id: "1D17A315BB3F24AF", type: "kill", entity: "cataclysm:scylla", value: 1L }]
+			rewards: [{ id: "332CF8C010FCA7C1", type: "item", item: "draconicevolution:draconium_ingot", count: 2 }, { id: "22E59CBDD17A8BFE", type: "xp_levels", xp_levels: 8 }]
+		}
+		{
+			id: "20DE7A7C1572FB5B"
+			x: 12.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "botania:life_essence"
+			title: "{modpack.quest.bestiary.p14_gaia.title}"
+			description: ["{modpack.quest.bestiary.p14_gaia.desc0}", "", "{modpack.quest.bestiary.p14_gaia.desc2}"]
+			dependencies: ["398240537E2B341A"]
+			tasks: [{ id: "6BE5E0983142967C", type: "kill", entity: "botania:doppleganger", value: 1L }]
+			rewards: [{ id: "7BBC5E7CAD69A37E", type: "item", item: "botania:mana_diamond", count: 2 }, { id: "512FFCC7E97A2E90", type: "xp_levels", xp_levels: 8 }]
+		}
+		{
+			id: "5696FA17D3ACEE39"
+			x: 14.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "cataclysm:cursium_ingot"
+			title: "{modpack.quest.bestiary.p14_maledictus.title}"
+			description: ["{modpack.quest.bestiary.p14_maledictus.desc0}", "{modpack.quest.bestiary.p14_maledictus.desc1}", "", "{modpack.quest.bestiary.p14_maledictus.desc3}"]
+			dependencies: ["234140F154E731B9"]
+			tasks: [{ id: "3F622761DA0F8314", type: "kill", entity: "cataclysm:maledictus", value: 1L }]
+			rewards: [{ id: "427DFAC8B68ADBCD", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "384B4BBB089B760C", type: "xp_levels", xp_levels: 10 }]
+		}
+		{
+			id: "00389AF8FCA50D78"
+			x: 16.0d
+			y: 27.0d
+			shape: "circle"
+			icon: "cataclysm:abyssal_egg"
+			title: "{modpack.quest.bestiary.p14_leviathan.title}"
+			description: ["{modpack.quest.bestiary.p14_leviathan.desc0}", "{modpack.quest.bestiary.p14_leviathan.desc1}", "", "{modpack.quest.bestiary.p14_leviathan.desc3}"]
+			dependencies: ["0297F537A3D4DD70"]
+			tasks: [{ id: "64A0CEEA77EC233C", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
+			rewards: [{ id: "31CE2DFBF9360527", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "116D78D19EE779B2", type: "xp_levels", xp_levels: 10 }]
+		}
 	]
 	quest_links: [ ]
 }
