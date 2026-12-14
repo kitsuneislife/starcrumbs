@@ -5,7 +5,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
-- The Archipelago (P13): an empty sky disc around the hub where every player gets an own island 256 blocks from the next, and beyond 1000 blocks the Wilds, floating islands of 60+ biomes (Regions Unexplored) with rivers and waterfalls into the void.
+- The Archipelago (P13): an empty sky disc around the hub where every player gets an own island 256 blocks from the next, and beyond 1000 blocks the Wilds, floating islands of 60+ biomes (Regions Unexplored) with creek beds and pools.
 - Wild structures: ten Integrated Villages, a curated set of 54 IDAS buildings, cozy villager trades that never pay emeralds, and Act 1 spawners only.
 - Wild loot that pays sideways, never ahead: tables keyed to the opener's act, five relics the Market buys, guides that lead to wild structures, an optional Wilds chapter and a Littlestar album page.
 - Neighbour care: Withers keep off a neighbour's island, Nether portals always lead home, waystones in the Wilds and villages.
@@ -82,6 +82,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Grassier Grass: the flowers, bushes and logs above give the floor its life at a fraction of the GPU cost (D-305).
 
 ### Fixed
+- The Wilds sky was full of 1 to 5 block specks: the floating rocks are now islets of about 20 to 80 blocks, a few per square kilometre, only in the gaps between islands; big islands are unchanged (D-309). Needs a new world.
+- Water no longer pours off islands into the void: springs are gone, rivers became mud creek beds with sand or gravel banks and pools strung along them, only on island interiors, and every pool and pond is enclosed when placed. Sand and gravel banks never sit over air, so they no longer fall off rims (D-309). Needs a new world.
 - Creating a singleplayer world crashed: More Density Functions was server-only, so the client lacked `moredfs:radius` that the Archipelago terrain uses. It now installs on both sides.
 - Quest titles and chapters with "&" (Slime & Brass, Seasons & Kitchen) showed "Invalid formatting": the generator escapes "& " for the quest book.
 - Littlestar never greeted a new player: the onboarding, the stall guide, her bubble and her chat lines failed on Java calls that only run with a player online; the Commons island check failed the same way. All five calls fixed.

@@ -12,9 +12,9 @@ Side: client unless noted. Sizes are the Forge 1.20.1 files [measured]. "Ties" n
 |---|---|---|---|---|---|
 | Serene Shrubbery (D-305) | 2.4.0 | ARR (Modrinth) | 863 KB | **side both.** 28 wild flowers and flowering bushes in vanilla plains, forest, meadow, taiga, savanna and badlands; two or three flowers placed together cross-pollinate into 17 hybrid colours; bloom baskets | Commons plains and Wilds forests (worldgen); Littlestar album (`cross_pollinated` sticker); `#minecraft:flowers` (dyes, bees) |
 | Quark Fallen Logs and Fairy Rings (D-305) | (in pack) | CC-BY-NC-SA 3.0 | 0 | fallen logs in forests, mushroom rings in forests and plains; ring ores set to stone, hollow logs off | Wilds forests and Commons plains (worldgen); mushroom stew and Farmer's Delight cooking |
-| Wakes Reforged (D-305) | 1.4.1 | GPL-3.0 | 223 KB | **side both.** wakes behind boats, swimmers and mobs in water | Aquaculture fishing by boat; Wilds rivers and waterfalls |
+| Wakes Reforged (D-305) | 1.4.1 | GPL-3.0 | 223 KB | **side both.** wakes behind boats, swimmers and mobs in water | Aquaculture fishing by boat; Wilds ponds and creek pools |
 | Simple Grass Flowers (rp) | 2.0.0 | CC-BY-NC-ND 4.0, linked not rehosted | 203 KB | clovers, small flowers and pebbles on grass, podzol, mycelium and nylium | Wilds biomes (podzol and mushroom islands); seasons (its colormap is the base Serene Seasons tints) [inferred] |
-| Particular Reforged | 1.6.2 | LGPL-3.0 | 564 KB | **side both.** Fireflies on summer-warm nights, falling leaves with ripples, waterfall cascades and mist, cold breath, footstep dust, pollen, spores, embers, chest and barrel bubbles, rain ripples, tumbleweeds | moon/sky calendar (fireflies only at night, never in rain); Wilds (waterfalls off island edges get cascades, forest islands drop leaves); seasons (cold breath in cold biomes) |
+| Particular Reforged | 1.6.2 | LGPL-3.0 | 564 KB | **side both.** Fireflies on summer-warm nights, falling leaves with ripples, waterfall cascades and mist, cold breath, footstep dust, pollen, spores, embers, chest and barrel bubbles, rain ripples, tumbleweeds | moon/sky calendar (fireflies only at night, never in rain); Wilds (forest islands drop leaves; no waterfalls off island edges since D-309); seasons (cold breath in cold biomes) |
 | Cosy Critters | 0.3.3 | MIT | 716 KB | flocks of tiny birds that land on leaves in forest, taiga, jungle and plains (D-300); moths at lamps open to the sky; little spiders from cobwebs | Wilds biomes (birds only in forest-type islands); lighting on own islands (moths at lanterns) |
 | Particle Rain | 4.0.4 | MIT | 1.2 MB | rain and snow as particles that blow in the wind, mist and fog in wet and spooky biomes, wind sound | seasons (Serene Seasons decides rain or snow through the same biome call) [inferred]; summer storms that make gold (D-009) |
 | Soft Imprints | 2.8.0 | MIT | 592 KB | footprints in snow, snow layers, sand and red sand | seasons (winter snow on islands); Wilds desert islands |
@@ -82,7 +82,7 @@ Creative, op, on an island with grass and a few trees; Wilds checks on a forest 
 5. **Storm.** `/weather thunder`: heavier rain; the sky HUD shows the storm icon.
 6. **Autumn.** `/season set mid_autumn`, `/time set 1000`: leaves falling and lying flat, orange tints from Serene Seasons on leaves and grass.
 7. **Winter.** `/season set mid_winter`, `/weather rain`: snow particles, snow layers, footprints in snow, cold breath.
-8. **Island edge.** Stand at the edge of the island at dusk (`/time set 12500`): wind sound from the void; a waterfall off the edge shows cascades and mist.
+8. **Island edge.** Stand at the edge of the island at dusk (`/time set 12500`): wind sound from the void; no water falls off the edge (D-309).
 9. **Mobs.** `/summon minecraft:zombie`, `cow`, `sheep`, `slime`: Fresh Animations movements; open the Bestiary quest page, the HUD stays clean.
 10. **Blocks.** Open a chest, a door, a trapdoor, a lectern; a Create sliding door still uses Create's animation.
 11. **Performance.** F3 at noon on the home island in summer, then in rain: note FPS before and after the low profile.
