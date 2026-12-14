@@ -24,6 +24,13 @@
       creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'SPAWN_EGG'))
     check('vanilla mobs keep their spawns', () =>
       creaturesWorldSpawnAllowed('minecraft:zombie', 'minecraft:overworld', 'NATURAL'))
+    check('mutant zombies, skeletons and endermen roam the Wilds past 1000 blocks', () =>
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'NATURAL', 1500, 200) &&
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_enderman', 'minecraft:overworld', 'NATURAL', -800, -900) &&
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_skeleton', 'minecraft:overworld', 'NATURAL', 600, 600))
+    check('mutant creepers never spawn in the Wilds', () =>
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_creeper', 'minecraft:overworld', 'NATURAL', 3000, 0) &&
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_snow_golem', 'minecraft:overworld', 'NATURAL', 3000, 0))
     check('mooblooms bloom only in spring and summer', () =>
       creaturesMoobloomSeason('SPRING') && creaturesMoobloomSeason('SUMMER') &&
       !creaturesMoobloomSeason('AUTUMN') && !creaturesMoobloomSeason('WINTER'))

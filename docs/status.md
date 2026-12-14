@@ -8,7 +8,7 @@
   - Hubs: Seasons & Kitchen, Co-op, Bestiary tiers, Dungeons, Market contracts, Ascension post-game, Workshop; [index.md](index.md) lists their docs.
   - Cross-mod chains and the moon calendar (phases 0, 1, 2, 4 and 7 taken): [progression-chains.md](knowledge/progression-chains.md).
 - P12 fine polish started: the GoG sky as the moon calendar, act planets, Better Clouds and our own corner HUD replacing Stardew HUD ([polish-p12.md](knowledge/polish-p12.md)); art from `tools/art/`, judged on mock-ups only so far.
-- Decisions D-001…D-314, D-320…D-323, D-330…D-332 and D-340…D-352 (P14 creatures) in [decisions.md](knowledge/decisions.md).
+- Decisions D-001…D-314, D-320…D-323, D-330…D-332 and D-340…D-353 (P14 creatures) in [decisions.md](knowledge/decisions.md).
 - Deaths cost no items: Forgiving Void drops a void fall back over the last ground (overworld, End; `void_rescue.js`), Corail Tombstone replaces Corpse with owner-only graves, its magic extras off (D-330–D-332).
 - Littlestar (Estrelinha): voice, sticker album, rewards and companion (onboarding, journey, guide) built and verified against the real jars (pacing, double lines, client queue and resets fixed); server loads all 45 scripts clean; client test with the section 9 checklist next ([little-star.md](knowledge/little-star.md), D-241).
 - P14 creatures: every boss has a home (six new gateways, the Sculptor's Call), Wilds wildlife and Quark Nether mobs at low weights ([creature audit](knowledge/research/notes/2026-12-13-creature-audit.md), [hub-bestiary.md](knowledge/hub-bestiary.md)).

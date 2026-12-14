@@ -28,9 +28,9 @@ Tier rewards are raw materials of the same mob (iron, copper, bone meal, string,
 | King Slime | vanilla slime, named (P10 L13) | 3 | Only under the Slime Moon (every full moon), near a player on their own slime farm (KubeJS, D-130) | Like any slime | The king drops 4 earth and 2 sky slime crystals and 8 slime balls; its splits are plain slimes. The page (y 13.75) and the repeatable act 3 quest read the stage `act3_slime_king`. |
 | Wildfire | Friends & Foes | 4 | Its citadel in the real Nether (F&F default) | Cinder essence, 25 mb per 2 | Drops crown fragments for the Wildfire Crown. |
 | Grottol | Mowzie's Mobs | 4 | Nether only, on base Nether stone, rate 5 | No melting recipe (a shy, harmless crab; its diamond is the prize) | A diamond on a pickaxe kill (Mowzie's default). |
-| Mutant skeleton | Mutant Monsters | 4 | Nether only in the wild (weight 0.05 % of vanilla); Chemical X anywhere | Molten zinc, 10 mb per 2 | Drops skull and bones; the armor recipes are removed. |
-| Mutant enderman | Mutant Monsters | 4 | Nether only in the wild; Chemical X anywhere | Liquid ender, 25 mb per 2 | A dropped endersoul hand becomes 4 ender pearls (dupe fix). |
-| Mutant zombie | Mutant Monsters | 4 | Chemical X only (world spawns cancelled outside the Nether) | Molten iron, 10 mb per 2 | Drops the hulk hammer. |
+| Mutant skeleton | Mutant Monsters | 4 | Nether and the Wilds past 1000 blocks in the wild (weight 0.05 % of vanilla, D-353); Chemical X anywhere | Molten zinc, 10 mb per 2 | Drops skull and bones; the armor recipes are removed. |
+| Mutant enderman | Mutant Monsters | 4 | Nether and the Wilds in the wild (D-353); Chemical X anywhere | Liquid ender, 25 mb per 2 | A dropped endersoul hand becomes 4 ender pearls (dupe fix). |
+| Mutant zombie | Mutant Monsters | 4 | Nether and the Wilds in the wild (D-353); Chemical X anywhere | Molten iron, 10 mb per 2 | Drops the hulk hammer. |
 | Mutant creeper (and creeper minion) | Mutant Monsters | 4 | Chemical X only | Molten glass, 50 mb per 2 | Drops a creeper shard. |
 | Mutant snow golem | Mutant Monsters | 4 | Chemical X only | Powder snow, 100 mb per 2 | |
 | Spider pig | Mutant Monsters | 4 | Chemical X only | Venom, 25 mb per 2 | |
@@ -53,7 +53,7 @@ Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpa
 - Friends & Foes: barnacle, illusioner and rascal spawns (D-351); illusioner shack, illusioner training grounds and iceologer cabin structures; the zombie horse trap (crash, D-071). Config: `config/friendsandfoes.json`.
 - Mowzie's Mobs: every structure; the bosses and the bluff have empty biome lists (they come by gate or call). Config: `config/mowziesmobs-common.toml`.
 - Quark: crabs, forgotten, stonelings and toretoises (D-350, D-351). Cataclysm: amethyst crab, deep-ocean wild spawns, legacy duplicates. Tinkers: terracube (D-351).
-- Mutant Monsters: configs unchanged; world spawns are cancelled outside the Nether by `kubejs/server_scripts/creatures_spawns.js`.
+- Mutant Monsters: configs unchanged; world spawns are cancelled outside the Nether and the Wilds, and the mutant creeper and snow golem only come from Chemical X (`kubejs/server_scripts/creatures_spawns.js`, D-353).
 
 ## How it was checked
 - `/creatures selftest` (in `tools/tests/act3.txt`) checks the spawn rule, every melting recipe, all eight gate pearl recipes and gateways, the Sculptor's call, the removed armor and weapon recipes and the island guard on a called Sculptor [measured by the smoke test]. `tools/tests/p14-creatures.txt` checks the trial bosses' wake keys, the Leviathan and Sculptor test loot and the Nether citadel.
