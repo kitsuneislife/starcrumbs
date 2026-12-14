@@ -1,0 +1,18 @@
+# Q3 gate timers and the gate safety net (D-430 to D-433), run by: pwsh tools/smoke-server.ps1 -Tests
+# Design: docs/knowledge/hub-bestiary.md#the-gate-safety-net; code: kubejs/server_scripts/gates_resilience.js.
+# `gates selftest` checks every loaded gateway's timers, the refund rules, then
+# opens five magma tide gates as a fake summoner on this platform: four fail on
+# the clock (fresh pearl with no wave cleared, fresh pearl after a wave,
+# second-chance pearl after a wave, no pearl) and one is killed with a wave mob
+# beside it. A refund nobody can take drops after 100 ticks; `selftest_check`
+# reads the drops and the sweep. Lightning from a failure would leave fire.
+forceload add 216 0 264 16
+fill 216 200 0 264 200 16 minecraft:stone
+gamerule doFireTick false
+gates selftest
+@wait 120
+gates selftest_check
+gamerule doFireTick true
+fill 216 201 0 264 204 16 minecraft:air
+fill 216 200 0 264 200 16 minecraft:air
+forceload remove 216 0 264 16
