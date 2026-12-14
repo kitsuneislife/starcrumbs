@@ -1,0 +1,55 @@
+// Wish Night and the Magic Jukebox (D-475, D-476, docs/knowledge/jukebox.md):
+// the quest book explains them; the deeds themselves are album stickers, so
+// these quests complete on the sticker stages and give nothing (the sky and
+// Littlestar give the gifts).
+{
+  "extends": "seasons_kitchen",
+  "quests": [
+    {
+      "key": "wish_night",
+      "x": 12, "y": -4, "shape": "circle",
+      "icon": "modpack:fallen_star",
+      "deps": ["almanac"],
+      "title": { "en": "Wish Night", "pt": "Noite dos Desejos" },
+      "subtitle": { "en": "The thinnest moon", "pt": "A lua mais fininha" },
+      "description": {
+        "en": [
+          "On the waning crescent, the night before the new moon, the sky listens. Toss a &6fallen star&r into water (press Q over a pond, a river or the sea) and make a wish.",
+          "",
+          "Littlestar carries it up. At dawn the sky writes back: something for the season, and a &dStarlit Record&r your island does not have yet. Your island's first wish also brings the &dMagic Jukebox&r.",
+          "&7One wish per player each Wish Night. The sky HUD names the night when it comes.&r"
+        ],
+        "pt": [
+          "Na lua minguante, a noite antes da lua nova, o céu escuta. Jogue uma &6estrela caída&r na água (aperte Q sobre um lago, rio ou o mar) e faça um pedido.",
+          "",
+          "A Estrelinha leva o pedido lá pra cima. De manhã o céu responde: um presente da estação e um &dDisco Estrelado&r que sua ilha ainda não tem. O primeiro pedido da ilha também traz o &dToca-Discos Mágico&r.",
+          "&7Um pedido por jogador a cada Noite dos Desejos. O HUD do céu avisa quando ela chega.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "album_wish_made", "lang": "modpack.album.wish_made.title", "icon": "minecraft:heart_of_the_sea" } ]
+    },
+    {
+      "key": "magic_jukebox",
+      "x": 12, "y": -2, "shape": "circle",
+      "icon": "modpack:magic_jukebox",
+      "deps": ["almanac"],
+      "title": { "en": "The Magic Jukebox", "pt": "O Toca-Discos Mágico" },
+      "subtitle": { "en": "Littlestar dances", "pt": "A Estrelinha dança" },
+      "description": {
+        "en": [
+          "Use a record on the Magic Jukebox to play it, and use it again to take the record out. The song's name floats above it, with the words of the song when your game has them, and Littlestar dances round it.",
+          "",
+          "&dStarlit Records&r come from Wish Night, from each season's festival, and from the curio dealer at the Market. Vanilla discs play on it too.",
+          "&7Hear every Starlit Record for the album's last song sticker.&r"
+        ],
+        "pt": [
+          "Use um disco no Toca-Discos Mágico para tocar, e use de novo para tirar. O nome da música flutua em cima, com a letra quando o seu jogo tem, e a Estrelinha dança em volta.",
+          "",
+          "&dDiscos Estrelados&r vêm da Noite dos Desejos, da festa de cada estação e do antiquário do Mercado. Discos comuns também tocam nele.",
+          "&7Ouça todos os Discos Estrelados para a última figurinha de música do álbum.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "album_first_song", "lang": "modpack.album.first_song.title", "icon": "minecraft:music_disc_cat" } ]
+    }
+  ]
+}

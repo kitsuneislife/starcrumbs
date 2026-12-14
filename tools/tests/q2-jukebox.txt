@@ -1,0 +1,15 @@
+# Q2 Magic Jukebox and Wish Night checks (D-470 to D-476,
+# docs/knowledge/jukebox.md), run by: pwsh tools/smoke-server.ps1 -Tests
+# Each check ends in `say TEST PASS ...` or `say TEST FAIL ...`.
+forceload add 0 0 32 32
+
+# The discs, sound events, tags and block; lyrics read from local/; a record
+# played, shown, ejected, and stopped when its block is gone (at 8 200 8).
+jukebox selftest
+kill @e[type=minecraft:text_display,tag=modpack_lyrics]
+
+# Wish Night: the moon phase window, the star, the season gifts, the album.
+wishnight selftest
+
+
+forceload remove 0 0 32 32

@@ -32,7 +32,7 @@
   let HINTS = [0, 4, 3, 2, 3, 3, 2, 2]   // hints per CHAIN index (lang keys hint.<index>.<n>)
   // Event nights as the sky HUD knows them (sky_hud.js EVENTS): the stage that
   // unlocks the name (null = always known) and whether rain hides it.
-  let SKY = { 0: { stage: null }, 1: { stage: null, clear: true }, 2: { stage: 'act2_iron_tide' }, 4: { stage: 'nether' }, 7: { stage: 'blaze' } }
+  let SKY = { 0: { stage: null }, 1: { stage: null, clear: true }, 2: { stage: 'act2_iron_tide' }, 3: { stage: null }, 4: { stage: 'nether' }, 7: { stage: 'blaze' } }
   let lastAsk = {}   // player uuid -> ms of the last answer
 
   function star() {

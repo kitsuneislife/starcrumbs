@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "modpack:block/magic_jukebox_top",
+    "side": "modpack:block/magic_jukebox_side",
+    "bottom": "modpack:block/magic_jukebox_bottom",
+    "particle": "modpack:block/magic_jukebox_side"
+  }
+}

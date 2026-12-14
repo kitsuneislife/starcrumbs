@@ -20,3 +20,9 @@ Thumbs.db
 # agent worktrees
 .claude/
 tools/art/out/
+
+# kitsuneislife's own song files, covers and .lrc lyrics for the Starlit Records,
+# and their built resource pack (tools/jukebox/music.ps1). Copyrighted: they
+# stay on his machine and never enter git or the pack (D-474).
+music/
+local/

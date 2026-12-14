@@ -576,6 +576,34 @@
 			tasks: [{ id: "6118C785BE3CE4FA", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(modpack:wilds/far_saplings)" } }, count: 16L, consume_items: true }]
 			rewards: [{ id: "75AFCA0EF1741529", type: "item", item: "minecraft:emerald", count: 8 }, { id: "2839C1D7A9153AE5", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "196AC5C4DF6E54CF", type: "xp", xp: 20 }]
 		}
+		{
+			id: "3AC8A79F114AD55C"
+			x: 7.0d
+			y: 77.0d
+			shape: "rsquare"
+			icon: "modpack:disc_caramelldansen"
+			title: "{modpack.quest.market.q2_record.title}"
+			description: ["{modpack.quest.market.q2_record.desc0}", "{modpack.quest.market.q2_record.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "66D4B341EAE15518", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
+			rewards: [{ id: "4E5F6C7EA2897FCD", type: "command", command: "/jukebox gift {p}", elevate_perms: true, team_reward: false, silent: true }]
+		}
+		{
+			id: "75514E76A754685B"
+			x: 8.0d
+			y: 77.0d
+			shape: "rsquare"
+			icon: "modpack:magic_jukebox"
+			title: "{modpack.quest.market.q2_jukebox.title}"
+			description: ["{modpack.quest.market.q2_jukebox.desc0}", "{modpack.quest.market.q2_jukebox.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "32129BBE17F124B2", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
+			rewards: [{ id: "4C9514979AC863E0", type: "item", item: "modpack:magic_jukebox", count: 1 }]
+		}
 	]
 	quest_links: [ ]
 }

@@ -34,6 +34,7 @@
 - [knowledge/polish-p12.md](knowledge/polish-p12.md): P12 sky and HUD polish: GoG sky, moon calendar in the sky, act planets, Better Clouds, the corner HUD, client polish mods and tooltip frames (D-380 to D-385).
 - [knowledge/identity.md](knowledge/identity.md): the pack identity: the name Starcrumbs, palette, tone, logo concept and menu art (D-400+).
 - [knowledge/little-star.md](knowledge/little-star.md): Littlestar (Estrelinha): her story, synthesized voice, sticker album, rewards and companion; commands and the in-game test checklist (D-241, built).
+- [knowledge/jukebox.md](knowledge/jukebox.md): Wish Night (moon phase 3) and the Magic Jukebox: Starlit Records, lyrics above the box, kitsuneislife's steps to add songs with `tools/jukebox/music.ps1` (D-470 to D-476).
 - [knowledge/world-archipelago.md](knowledge/world-archipelago.md): the Archipelago design (D-242): close player islands around the hub, wild floating islands with Integrated structures, loot "sideways, never ahead".
 - [knowledge/expansion-p13.md](knowledge/expansion-p13.md): P13 charter: five lotes (terrain, Commons, structures, Wilds loot, ambience) and the L29 integration.
 - [knowledge/expansion-p15.md](knowledge/expansion-p15.md): proposed P15 charter (not approved): Cataclysm lairs on Wilds islands and Cataclysm themes for the Dungeons hub, behind three spikes.
@@ -67,3 +68,4 @@
   - `2026-12-13-wilds-structures-dungeons.md`: every mod structure, how it is switched off, the Wilds terrain, fit verdicts for Wilds, Nether/End and instances.
   - `2026-12-14-q3-gateways.md`: Gateways 4.2.6 wave clocks and failure paths read from source, before the Q3 timers and safety net.
   - `2026-12-14-punchy-3d-items.md`: Punchy! family, 3D item packs and outline mods checked for Forge 1.20.1, registry counts, searches and dead ends.
+  - `2026-12-14-q2-jukebox-lyrics.md`: what the Lyrics mod (LyricsPlus) really hooks, the alternatives, KubeJS record items and vanilla record playback, before the Magic Jukebox.
