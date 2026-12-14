@@ -65,6 +65,10 @@ file = "config/drippyloadingscreen/options.txt"
 hash = "c2f9e5104e8e438006358247711f75c4ec27f26772ad40246eaca20508cfb543"
 
 [[files]]
+file = "config/dynamic_fps.json"
+hash = "a301ccc3d010f0483fef803cbaf5c0165bf818d6220d6e29b3737e38240adda4"
+
+[[files]]
 file = "config/fancymenu/assets/starcrumbs/bar_fill.png"
 hash = "cfeed8ab236bd88b64c87988ed55cf2fe6601c0c6df1878fa8efeb47fe5d5f27"
 
@@ -3174,6 +3178,11 @@ hash = "06fa5b6eda399646a4d57953b6a21578811364c68843888732e742db90ac0b61"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "b67251b53eb4685d349bda68fde30b021e99900fe4d445e6c0f3e9fa0a908580"
+metafile = true
+
+[[files]]
 file = "mods/embeddium.pw.toml"
 hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
@@ -3259,6 +3268,11 @@ hash = "0722f78b7f430fd296deb1b75beac359141c79304bdae3a0edc34e2da968f0e0"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "dd18fd6bae21df582b4fffc3dd18a4972e783a859c0295e5ea8582a6617dceb5"
+metafile = true
+
+[[files]]
 file = "mods/gateways-to-eternity.pw.toml"
 hash = "7080af459bc242400750fbd611f29b0a644cba59ca81fb57976e042491ff3ac0"
 metafile = true
@@ -3286,6 +3300,11 @@ metafile = true
 [[files]]
 file = "mods/idas.pw.toml"
 hash = "d1d2f471ef09edfebf48ee7e52f4586152b5960ed585b87c0fe73a4a6f1bdf3a"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "1a9564ded8e9cd1f843f9de7fc87ffbf73033aab51494205458b0e58cc0ab194"
 metafile = true
 
 [[files]]
@@ -3449,6 +3468,11 @@ hash = "e5e76b305f6e8fd611fb70695f42014c62e5f46b926d626eaf5ca0c78e394c5c"
 metafile = true
 
 [[files]]
+file = "mods/particle-core.pw.toml"
+hash = "cc71ab4296fffdfca0a373adba4c7721ccad228f305fda8566507063de65e40e"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "4fb5b8c12c5b5fd652b46fabaa69c1005d10bea2353a58b2afd488e1a2d66eda"
 metafile = true
@@ -3501,6 +3525,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "5b92406160d9ea8a61ddf111caaecb7f6283678e2c40b08b72dce3eeaf20dc96"
+metafile = true
+
+[[files]]
+file = "mods/rubidium-extra.pw.toml"
+hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
 metafile = true
 
 [[files]]
