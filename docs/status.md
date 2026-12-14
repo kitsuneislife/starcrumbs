@@ -5,8 +5,7 @@
 ## State
 - All six acts are built (P2–P7), expanded by P9 ([expansion-p9.md](knowledge/expansion-p9.md)), deepened by P10 ([expansion-p10.md](knowledge/expansion-p10.md)) and reviewed by P11 ([expansion-p11.md](knowledge/expansion-p11.md): one review per act, then the vertical integration review in [integration-review.md](knowledge/integration-review.md)); nothing is playtested yet. Forge 1.20.1 (D-001), packwiz, 98 mods (9 client-only).
   - Acts 1–6: [act1-spark.md](knowledge/act1-spark.md), [act2-smeltery.md](knowledge/act2-smeltery.md), [act3-slime-brass.md](knowledge/act3-slime-brass.md), [act4-nether.md](knowledge/act4-nether.md), [act5-blaze.md](knowledge/act5-blaze.md), [act6-end.md](knowledge/act6-end.md); each has a `Review (P11)` section.
-  - Hubs: Seasons & Kitchen, Co-op, Bestiary tiers, Dungeons, Market contracts, Ascension post-game, Workshop; [index.md](index.md) lists their docs.
-  - Cross-mod chains and the moon calendar (phases 0, 1, 2, 4 and 7 taken): [progression-chains.md](knowledge/progression-chains.md).
+  - Hubs: Seasons & Kitchen, Co-op, Bestiary tiers, Dungeons, Market contracts, Ascension post-game, Workshop; cross-mod chains and the moon calendar in [progression-chains.md](knowledge/progression-chains.md); [index.md](index.md) lists them.
 - P12 fine polish started: the GoG sky as the moon calendar, act planets, Better Clouds and our own corner HUD replacing Stardew HUD ([polish-p12.md](knowledge/polish-p12.md)); art from `tools/art/`, judged on mock-ups only so far.
 - Decisions D-001…D-314, D-320…D-323, D-330…D-332 and D-340…D-353 (P14 creatures) in [decisions.md](knowledge/decisions.md).
 - Deaths cost no items: Forgiving Void drops a void fall back over the last ground (overworld, End; `void_rescue.js`), Corail Tombstone replaces Corpse with owner-only graves, its magic extras off (D-330–D-332).

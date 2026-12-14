@@ -2130,11 +2130,11 @@ hash = "e6d0b2a8f00ae30971470cdaea377cd9e52cf2e50c2682737d14483becb814be"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "9fdfd856d079dfa5f68b6951cf43119d69dbe54eb3d66bee4c5f6e80eb7e258f"
+hash = "fa7e2dd0399880df2792db4bf997d967cf96f7e9a6b28c944d0b0941e289e77c"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
-hash = "2820c9700a01fcc97eba211add3bde2aebe6c629ebe6ba2c41242faccf4be2a8"
+hash = "c319b7f5d7b95a3832d69d33386fa0cce810e023f841d6382439bbeb406da3d0"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"

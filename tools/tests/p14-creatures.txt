@@ -13,6 +13,9 @@ execute if entity @e[type=cataclysm:ancient_remnant,tag=p14boss,nbt={sleep:0b}] 
 execute unless entity @e[type=cataclysm:ancient_remnant,tag=p14boss,nbt={sleep:0b}] run say TEST FAIL the ancient remnant has no sleep key or sleeps
 execute if entity @e[type=cataclysm:scylla,tag=p14boss,nbt={sleep:0b}] run say TEST PASS scylla saves her sleep key awake
 execute unless entity @e[type=cataclysm:scylla,tag=p14boss,nbt={sleep:0b}] run say TEST FAIL scylla has no sleep key or sleeps
+data get entity @e[type=mowziesmobs:umvuthi,tag=p14boss,limit=1]
+data get entity @e[type=cataclysm:ancient_remnant,tag=p14boss,limit=1]
+data get entity @e[type=cataclysm:scylla,tag=p14boss,limit=1]
 tp @e[tag=p14boss] 0 -200 0
 kill @e[tag=p14boss]
 # Boss loot: the Leviathan keeps its egg and loses its claws; the Sculptor's
