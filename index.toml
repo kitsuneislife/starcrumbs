@@ -3205,8 +3205,8 @@ hash = "b67251b53eb4685d349bda68fde30b021e99900fe4d445e6c0f3e9fa0a908580"
 metafile = true
 
 [[files]]
-file = "mods/e4mc.pw.toml"
-hash = "e7f4f64ac84d839b087508fcdf12f75c7be8d5e238d02f3e0289fde70f2af1dc"
+file = "mods/e4all.pw.toml"
+hash = "67c70fffd79a3a76c0e7667974275aa2e6519ac4d530861fc1508e989f47bb1c"
 metafile = true
 
 [[files]]

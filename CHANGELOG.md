@@ -4,6 +4,10 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-12-14
+### Changed
+- Replaced e4mc with e4all 2.6.0 for hosting co-op worlds through Open to LAN.
+
 ## [0.2.4] - 2026-12-14
 ### Changed
 - New instances default to 8 chunks of render distance, 5 chunks of simulation distance and Decreased particles. Embeddium Extra shows the FPS counter with extended statistics off.

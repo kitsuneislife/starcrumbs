@@ -28,7 +28,7 @@
 
 The instance updates itself from this repository every time it starts, so you always play the newest version. Give it 6 GB of RAM (already set); Prism finds or downloads Java 17 on its own. New worlds start as Skyblock.
 
-**Playing with friends.** Everyone imports the same zip. The host opens a world, presses **Esc → Open to LAN → Start LAN World**, and sends the address that appears in chat (e4mc makes it reachable over the internet). Friends paste it in **Multiplayer → Direct Connection**. On the island, `/skyblock invite <name>` and `/skyblock accept` put everyone on one team with shared quests. For a server that stays online, see [tools/server](tools/server).
+**Playing with friends.** Everyone imports the same zip. The host opens a world, presses **Esc → Open to LAN → Start LAN World**, and sends the address that appears in chat (e4all makes it reachable over the internet). Friends paste it in **Multiplayer → Direct Connection**. On the island, `/skyblock invite <name>` and `/skyblock accept` put everyone on one team with shared quests. For a server that stays online, see [tools/server](tools/server).
 
 **Music.** Packwiz downloads Starcrumbs Music.zip from Catbox on the client. New instances enable it automatically. In an existing instance, enable the ZIP under Options > Resource Packs and disable any older folder copy.
 

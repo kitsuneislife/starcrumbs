@@ -1,0 +1,13 @@
+name = "e4all"
+filename = "e4all-forge-legacy-2.6.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fB1gJLGX/versions/rZNlsFZC/e4all-forge-legacy-2.6.0.jar"
+hash-format = "sha512"
+hash = "397858d35f45755c875a7169818aea841e0192ee36396ecae7859b79a55afe9975ef700862a407e6891bed0f45c60a3362efca64210587c0c1602fc943044e0a"
+
+[update]
+[update.modrinth]
+mod-id = "fB1gJLGX"
+version = "rZNlsFZC"
