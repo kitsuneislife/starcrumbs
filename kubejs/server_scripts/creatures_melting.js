@@ -21,7 +21,7 @@ let CREATURES_MELTING = [
   { id: 'mutant_enderman', entity: 'mutantmonsters:mutant_enderman', result: { tag: 'forge:ender', amount: 25 }, damage: 2 },
   { id: 'mutant_snow_golem', entity: 'mutantmonsters:mutant_snow_golem', result: { tag: 'forge:powdered_snow', amount: 100 }, damage: 2 },
   { id: 'spider_pig', entity: 'mutantmonsters:spider_pig', result: { fluid: 'tconstruct:venom', amount: 25 }, damage: 2 },
-  // P14 Wilds monsters (D-348 to D-350). Koboletons of the Wilds deserts and
+  // P14 Wilds monsters (D-348, D-349 and D-354). Koboletons of the Wilds deserts and
   // the sun-masked umvuthana carry gold; the beach naga is venom; the jungle
   // foliaath is a slime-sapped plant; howlers and wraiths are bound souls; the
   // Nether foxhound burns quartz-hot.

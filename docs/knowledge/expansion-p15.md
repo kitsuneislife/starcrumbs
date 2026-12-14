@@ -7,7 +7,7 @@
 - The Dungeons system feels thin. Expand it mainly with L_Ender's Cataclysm structures and bosses, tied to Dungeon keys, Bestiary pages, act progression and the loot audit, with griefing contained. Also look at Moog's End Structures, YUNG's, Iron's Spells and IDAS / Integrated Villages.
 
 ## What P14 already settled
-- Spawns: Friends & Foes, Mowzie's and Quark wildlife in the Wilds (D-348 to D-350), and mutants in the Wilds (D-353). What stays off and why is D-351.
+- Spawns: Friends & Foes, Mowzie's and Quark wildlife in the Wilds (D-348, D-349 and D-354), and mutants in the Wilds (D-353). What stays off and why is D-351.
 - Bosses: every Cataclysm overworld boss has a gateway trial, with Scylla, the Remnant, Maledictus, the Leviathan and the Harbinger. The Nether lairs (Burning Arena, Soul Black Smith, Iron's Citadel) and the End's Ruined Citadel are live. P15 adds places to visit, not new boss homes.
 
 ## Findings that shape the plan

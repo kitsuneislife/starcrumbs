@@ -100,9 +100,9 @@ Legend: **on** spawns or is reachable now; **gate** only from a Gateways trial; 
 The whole `mobs` category is off (`config/quark-common.toml`, D-266).
 | Entity | Kind | Proposal |
 |---|---|---|
-| foxhound | hostile, Nether | **on: Nether wastes, basalt deltas, soul sand valley** (D-350) |
-| wraith | hostile, Nether | **on: soul sand valley** (D-350) |
-| shiba | passive | **on: Wilds mountains** (D-350) |
+| foxhound | hostile, Nether | **on: Nether wastes, basalt deltas, soul sand valley** (D-354) |
+| wraith | hostile, Nether | **on: soul sand valley** (D-354) |
+| shiba | passive | **on: Wilds mountains** (D-354) |
 | crab | passive | **keep off**: Friends & Foes already gives the beaches a crab |
 | stoneling, toretoise, forgotten | various | **keep off**: they spawn only below y 0, where the sky has nothing; stonelings carry diamonds and golden apples and toretoises drop ores, both outside any act |
 

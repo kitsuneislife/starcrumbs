@@ -206,7 +206,7 @@
       "tasks": [ { "type": "kill", "entity": "cataclysm:the_leviathan", "value": 1 } ],
       "rewards": [ { "type": "item", "item": "tconstruct:ender_slime_crystal", "count": 8 }, { "type": "xp_levels", "value": 10 } ]
     },
-    // P14 wildlife (D-348 to D-350): Wilds and Nether monsters at y 28.5, one
+    // P14 wildlife (D-348, D-349 and D-354): Wilds and Nether monsters at y 28.5, one
     // kill tier of 3. Each page says where it lives and what it melts into.
     {
       "key": "p14_koboleton",

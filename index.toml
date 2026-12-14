@@ -2270,7 +2270,7 @@ hash = "5eba8a859c4ba943eeefb96d5ae26e6f7a6c37ad106ddd1cda38008c7b2ea126"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
-hash = "e6d0b2a8f00ae30971470cdaea377cd9e52cf2e50c2682737d14483becb814be"
+hash = "af1cc9ce6da618b384ebe487c91aa1b17b825e003a585c9c7b8a8da6e0cbd1d9"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"

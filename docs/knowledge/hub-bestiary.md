@@ -37,7 +37,7 @@ Tier rewards are raw materials of the same mob (iron, copper, bone meal, string,
 | Koboleton | L_Ender's Cataclysm | any | Wilds deserts (Cataclysm's own spawn rule: dry, hot, sandy, not badlands) | Molten gold, 5 mb per 2 | Was already live (found by the P14 audit) |
 | Crab, penguin, moobloom, mauler, glare | Friends & Foes | any | Wilds only: crab on beaches and mangroves (weight 4), penguin on snowy beaches and stony shores (4), moobloom in flower forests in spring and summer (4), mauler in deserts, badlands, savannas (2, 3, 4), glare in dark forests (3, griefing off) (D-348) | Blood (Tinkers default); the moobloom like a cow | |
 | Naga, foliaath, umvuthana, Elokosa howler | Mowzie's Mobs | any | Wilds only, by vanilla biome tag: naga on beaches at night (rate 10), foliaath in jungles (20), umvuthana in savannas (3), howler in forests at night (3) (D-349) | Venom; earth slime; molten gold, 10 mb per 4; liquid soul (25 mb per 2) | Masks stay trophies; the naga fang dagger has no recipe |
-| Foxhound, wraith | Quark | 4 | Nether: foxhound in wastes and basalt deltas (weight 10) and soul sand valley; wraith in soul sand valley (D-350) | Molten quartz, 25 mb per 2; liquid soul, 50 mb per 2 | Shiba (passive) tames in Wilds mountains (weight 8) |
+| Foxhound, wraith | Quark | 4 | Nether: foxhound in wastes and basalt deltas (weight 10) and soul sand valley; wraith in soul sand valley (D-354) | Molten quartz, 25 mb per 2; liquid soul, 50 mb per 2 | Shiba (passive) tames in Wilds mountains (weight 8) |
 | Umvuthi | Mowzie's Mobs | 2 | The Sun Grove gateway (D-341) | Does not melt (gate boss) | Sol Visage trophy |
 | Sculptor | Mowzie's Mobs | 3 | The Sculptor's Call, blown in the overworld (D-342) | Does not melt | Test pays zinc, pig iron, manasteel |
 | Dead King | Iron's Spells | 4 | The Bone Court gateway (D-343) | Does not melt | Necronomicon, blood staff |
@@ -50,9 +50,9 @@ Tier rewards are raw materials of the same mob (iron, copper, bone meal, string,
 Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpack:entity_melting/creatures/<id>`). The Friends & Foes illusioner joins `forge:illagers` and the moobloom `tconstruct:meltable/farm_animals`, so both melt like their vanilla kin. Gate-only creatures (trial minions and bosses) do not melt: their gate pays (D-066).
 
 ## Turned off
-- Friends & Foes: barnacle, illusioner and rascal spawns (D-351); illusioner shack, illusioner training grounds and iceologer cabin structures; the zombie horse trap (crash, D-071). Config: `config/friendsandfoes.json`.
+- Friends & Foes: barnacle, illusioner and rascal spawns (D-355); illusioner shack, illusioner training grounds and iceologer cabin structures; the zombie horse trap (crash, D-071). Config: `config/friendsandfoes.json`.
 - Mowzie's Mobs: every structure; the bosses and the bluff have empty biome lists (they come by gate or call). Config: `config/mowziesmobs-common.toml`.
-- Quark: crabs, forgotten, stonelings and toretoises (D-350, D-351). Cataclysm: amethyst crab, deep-ocean wild spawns, legacy duplicates. Tinkers: terracube (D-351).
+- Quark: crabs, forgotten, stonelings and toretoises (D-354, D-355). Cataclysm: amethyst crab, deep-ocean wild spawns, legacy duplicates. Tinkers: terracube (D-355).
 - Mutant Monsters: configs unchanged; world spawns are cancelled outside the Nether and the Wilds, and the mutant creeper and snow golem only come from Chemical X (`kubejs/server_scripts/creatures_spawns.js`, D-353).
 
 ## How it was checked
