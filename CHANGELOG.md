@@ -82,6 +82,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Grassier Grass: the flowers, bushes and logs above give the floor its life at a fraction of the GPU cost (D-305).
 
 ### Fixed
+- New players were whisked to their island 15 seconds after joining, before they could see the hub or its waystone. Now Littlestar points at the waystone, touching it takes them home (or she does after 2 minutes), and the hub waystone is always remembered so they can come back (D-322).
+- The Ancient Forge ranking no longer floats in the sky near spawn: it hangs on a plaque at the hub, seen only up close (D-323).
 - Creating a singleplayer world crashed: More Density Functions was server-only, so the client lacked `moredfs:radius` that the Archipelago terrain uses. It now installs on both sides.
 - Quest titles and chapters with "&" (Slime & Brass, Seasons & Kitchen) showed "Invalid formatting": the generator escapes "& " for the quest book.
 - Littlestar never greeted a new player: the onboarding, the stall guide, her bubble and her chat lines failed on Java calls that only run with a player online; the Commons island check failed the same way. All five calls fixed.
@@ -94,5 +96,6 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - The Wilds no longer sits at the bottom of the quest book: hubs follow the acts in the order they open (Wilds, Seasons & Kitchen, Bestiary, Market, Workshop, Co-op, Dungeons), and the locked Finale and Ascension move to the end (D-310).
 
 ### Changed
+- The hub is a small, cozy sky island: the waystone "The Commons" at the centre of a stone plaza, a spruce gate with the welcome sign, paper lanterns, flowers, a flowering azalea tree with benches, and the Forge ranking plaque. Still fully protected; stray fire is put out (D-320, D-321). New worlds only.
 - Polish (P12): a title card and chime when an event night falls, a countdown to the next event on quiet nights, festival pennant next to the date while the season festival is open, and an island birthday each season with fireworks and a cake.
 - HUD (P12): a small HUD of our own replaces Stardew HUD: top left a round sky window tinted by the time of day with the sun, the weather or tonight's moon in it, season and day, weekday and time, and a coloured line on event nights; top right a gold coin with the emeralds carried ("Something stirs tonight..." until the act unlocks it).

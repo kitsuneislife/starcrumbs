@@ -176,7 +176,7 @@ kitsuneislife asked for her to walk with the player through the whole pack: onbo
 
 ### As built (2026-12-13)
 All three lotes are merged; the server loads all 45 scripts clean [measured]. Nothing has run with a player [unverified].
-- **Onboarding** (`onboarding.js`): a hub greeting 5 s after the first login; two first-day tips (cobble, dusk) at least 10 quiet minutes apart; a line when the island is claimed; and a hello when someone moves into an island. `/littlestar tour reset` (op). Players who already saw the old hello skip it all.
+- **Onboarding** (`onboarding.js`): a hub greeting 5 s after the first login, then a pointer at the hub waystone (`hub.waystone`; `commons.js` says `hub.off` when the player touches it or after 2 minutes, D-322); two first-day tips (cobble, dusk) at least 10 quiet minutes apart; a line when the island is claimed; and a hello when someone moves into an island. `/littlestar tour reset` (op). Players who already saw the old hello skip it all.
 - **Journey** (`journey.js`): one line per act gate, the Key, the Fellowship, the walk home, the victory and the Ascension summit (tier IV). Each beat plays once per island. Quest ids come from the generated `quest_ids.js`. In the credits she says goodbye, the last line sleepy, then each member's own sticker count (`rewards.memberCounts`).
 - **Guide** (`guide.js`): "ask her" by right-clicking a fallen star or with `/littlestar ask`. She names the next open quest by its title, then says tonight's event if the island knows it, else the album count. The client translates `{lang.key}` arguments, behind the flag `global.littleStar.keyArgs`.
   - A stall hint comes after 3 in-game days without progress in an act, at a calm moment, at most once per hint.
