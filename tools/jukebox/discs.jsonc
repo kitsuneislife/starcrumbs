@@ -1,0 +1,54 @@
+// Starlit Records: the music discs of the Magic Jukebox (D-470 to D-476,
+// docs/knowledge/jukebox.md). `pwsh tools/build-quests.ps1` turns this file
+// into the disc items (kubejs/startup_scripts/jukebox_data.js), their names
+// and Littlestar lines (lang), and their 16x16 textures.
+//
+// No song audio or lyrics live in this repo: kitsuneislife supplies them from his
+// own copies with `pwsh tools/jukebox/music.ps1`, which builds a local
+// resource pack that git and packwiz never see. A disc without its audio
+// still plays: the jukebox floats its title and Littlestar still dances.
+//
+// Fields:
+//   id       stable key: item modpack:disc_<id>, sound event modpack:music.<id>,
+//            audio file music/<id>.<ext>. Never rename it once players own the disc.
+//   title, artist   shown as "Artist - Title" on the disc and the now-playing line
+//   seconds  song length; music.ps1 rewrites it from the real audio file
+//   colors   [label, label ring, accent] as #RRGGBB for the disc art
+//   motif    the accent mark on the disc: star, heart, note, moon, wave, sparkle
+//   first    the disc that comes with the Magic Jukebox (exactly one)
+//   line     Littlestar's reaction the first time the island plays it
+//            (her own words about the mood, never the song's lyrics; 50 chars max)
+{
+  "discs": [
+    { "id": "caramelldansen", "title": "Caramelldansen", "artist": "Caramella Girls", "seconds": 175,
+      "colors": ["#FFB3C1", "#FF6F9C", "#FFD966"], "motif": "heart", "first": true,
+      "line": { "en": "Hands up, hop hop! I can dance to this!", "pt": "Mãos pra cima, pula pula! Essa eu danço!" } },
+    { "id": "let_the_light_in", "title": "Let the Light In", "artist": "Lana Del Rey", "seconds": 277,
+      "colors": ["#FFF6E0", "#E9A23B", "#FFD966"], "motif": "sparkle",
+      "line": { "en": "Slow and golden. Like a sunset indoors.", "pt": "Lenta e dourada. Um pôr do sol aqui dentro." } },
+    { "id": "bershy", "title": "Bershy", "artist": "radio", "seconds": 180,
+      "colors": ["#6FD3C1", "#3A9A8E", "#FFF6E0"], "motif": "wave",
+      "line": { "en": "Sounds like a radio far out at sea.", "pt": "Parece um rádio lá longe no mar." } },
+    { "id": "oddloop", "title": "Oddloop", "artist": "Frederic", "seconds": 226,
+      "colors": ["#FF9A4A", "#C2552E", "#8FD3F4"], "motif": "note",
+      "line": { "en": "Loop, loop, loop! My head won't stop.", "pt": "Volta, volta, volta! Minha cabeça não para." } },
+    { "id": "otsukare_summer", "title": "Otsukare Summer", "artist": "Halcali", "seconds": 250,
+      "colors": ["#8FD3F4", "#8BC867", "#FFD966"], "motif": "star",
+      "line": { "en": "Summer in a song! I can smell the sea.", "pt": "Verão numa música! Dá pra sentir o mar." } },
+    { "id": "wuthering_heights", "title": "Wuthering Heights", "artist": "Kate Bush", "seconds": 269,
+      "colors": ["#C8324A", "#7A1E3A", "#B8A1E3"], "motif": "moon",
+      "line": { "en": "Spinny and windy. I'm twirling on the moor!", "pt": "Rodopia e venta. Tô girando no campo!" } },
+    { "id": "tricky_sped_up", "title": "Tricky (sped up)", "artist": "Shoffy, Sabrina Carpenter", "seconds": 150,
+      "colors": ["#B8A1E3", "#8B78C9", "#FFB3C1"], "motif": "sparkle",
+      "line": { "en": "So fast! My twinkle can't keep up.", "pt": "Tão rápido! Meu brilho não acompanha." } },
+    { "id": "headphones_on", "title": "Headphones On", "artist": "Addison Rae", "seconds": 160,
+      "colors": ["#4A4458", "#FF5FA2", "#FFF6E0"], "motif": "note",
+      "line": { "en": "Pretend I'm wearing tiny headphones.", "pt": "Finge que eu tô de fone bem pequenininho." } },
+    // The ninth, picked for the pack (D-471): dream pop that sounds like the
+    // night sky over the islands, slow enough to fall asleep to.
+    { "id": "space_song", "title": "Space Song", "artist": "Beach House", "seconds": 320,
+      "colors": ["#5B5FA8", "#8FD3F4", "#FFD966"], "motif": "star",
+      "line": { "en": "This one sounds like home. Up there.", "pt": "Essa parece minha casa. Lá em cima." } }
+    // ---- discs added by music.ps1 go above this line ----
+  ]
+}

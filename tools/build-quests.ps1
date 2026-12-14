@@ -81,6 +81,9 @@ foreach ($frag in $sources | Where-Object { $_.extends }) {
 . (Join-Path $PSScriptRoot 'album/album.ps1')
 $album = Read-Album
 $chapters += Get-AlbumChapter $album
+# Starlit Records (D-470): the Magic Jukebox discs from tools/jukebox/discs.jsonc.
+. (Join-Path $PSScriptRoot 'jukebox/jukebox.ps1')
+$discs = Read-Discs
 foreach ($ch in $chapters) {
   $cells = @{}
   foreach ($q in $ch.quests) {
@@ -259,6 +262,9 @@ foreach ($sf in $stringFiles) {
   }
 }
 
+Add-DiscText $discs
+Write-DiscData $discs $root
+Write-JukeboxArt $discs $root
 Write-AlbumData $album $questIds $root
 # Quest ids by "chapter/quest" for scripts that react to quest completions
 # (little_star/journey.js); the ids are stable while the keys are.

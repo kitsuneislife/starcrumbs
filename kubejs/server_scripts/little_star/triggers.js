@@ -22,7 +22,7 @@
   // Joining within this many ticks of dusk still counts as being there at the start.
   let SHOWER_GRACE = 400
   // Quiet moon phases (no event) and midnight, as in album.js noteMoon.
-  let QUIET_PHASES = [3, 5, 6]
+  let QUIET_PHASES = [5, 6]   // phase 3 is Wish Night since D-475 (wish_night.js)
   let MIDNIGHT_FROM = 17000
   let MIDNIGHT_TO = 19000
   // A look straight up is pitch -90; -80 leaves some slack. Samples are one second apart.

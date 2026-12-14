@@ -46,6 +46,7 @@
     0: { stage: null, ink: '#8fe04a' },                  // Slime Moon, announced to all
     1: { stage: null, ink: '#ffe58a', clear: true },     // Star Shower needs a clear sky
     2: { stage: 'act2_iron_tide', ink: '#ff9a5a' },
+    3: { stage: null, ink: '#a8d8ff' },                  // Wish Night (wish_night.js), open to all
     4: { stage: 'nether', ink: '#d08aff' },              // Arcane Convergence
     7: { stage: 'blaze', ink: '#ffb050' }                // Comet Night
   }

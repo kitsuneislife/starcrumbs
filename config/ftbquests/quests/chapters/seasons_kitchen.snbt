@@ -265,6 +265,30 @@
 			tasks: [{ id: "0C90166E21C39B1D", type: "item", item: "farmersdelight:rich_soil", count: 4L }]
 			rewards: [{ id: "4D622C4E6BB95918", type: "item", item: "minecraft:bone_meal", count: 16 }]
 		}
+		{
+			id: "564A79DFB1A33FDD"
+			x: 12.0d
+			y: -4.0d
+			shape: "circle"
+			icon: "modpack:fallen_star"
+			title: "{modpack.quest.seasons_kitchen.wish_night.title}"
+			subtitle: "{modpack.quest.seasons_kitchen.wish_night.subtitle}"
+			description: ["{modpack.quest.seasons_kitchen.wish_night.desc0}", "", "{modpack.quest.seasons_kitchen.wish_night.desc2}", "{modpack.quest.seasons_kitchen.wish_night.desc3}"]
+			dependencies: ["0F601D40CDA7051C"]
+			tasks: [{ id: "3813BACDAA9A835C", type: "gamestage", title: "{modpack.album.wish_made.title}", icon: "minecraft:heart_of_the_sea", stage: "album_wish_made" }]
+		}
+		{
+			id: "292EA746194A34AE"
+			x: 12.0d
+			y: -2.0d
+			shape: "circle"
+			icon: "modpack:magic_jukebox"
+			title: "{modpack.quest.seasons_kitchen.magic_jukebox.title}"
+			subtitle: "{modpack.quest.seasons_kitchen.magic_jukebox.subtitle}"
+			description: ["{modpack.quest.seasons_kitchen.magic_jukebox.desc0}", "", "{modpack.quest.seasons_kitchen.magic_jukebox.desc2}", "{modpack.quest.seasons_kitchen.magic_jukebox.desc3}"]
+			dependencies: ["0F601D40CDA7051C"]
+			tasks: [{ id: "71D6F040EC237C45", type: "gamestage", title: "{modpack.album.first_song.title}", icon: "minecraft:music_disc_cat", stage: "album_first_song" }]
+		}
 	]
 	quest_links: [ ]
 }

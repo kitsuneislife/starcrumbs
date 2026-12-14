@@ -30,6 +30,8 @@
     { "key": "biggest_fights", "icon": "minecraft:dragon_head", "title": { "en": "The Biggest", "pt": "As Maiores" } },
     { "key": "wilds", "icon": "modpack:wayfinder_village", "title": { "en": "The Wilds", "pt": "As Terras Selvagens" } },
     { "key": "archipelago", "icon": "minecraft:filled_map", "title": { "en": "The Archipelago", "pt": "O Arquipélago" } },
+    // Q2 (D-475, D-476): Wish Night and the Magic Jukebox.
+    { "key": "songs", "icon": "minecraft:jukebox", "title": { "en": "Songs & Wishes", "pt": "Músicas e Desejos" } },
     { "key": "secrets", "icon": "minecraft:spyglass", "title": { "en": "Secrets", "pt": "Segredos" } }
   ],
   "stickers": [
@@ -419,6 +421,33 @@
       "title": { "en": "The Far Shore", "pt": "A Margem Distante" },
       "hint": { "en": "Stand 2500 blocks from the hub.", "pt": "Pisa a 2500 blocos do hub." },
       "line": { "en": "Home is a tiny dot now. Wave!", "pt": "A casa virou um pontinho. Dá tchau!" } },
+
+    // -------------------------------------------------------------- songs
+    { "key": "wish_made", "page": "songs", "icon": "minecraft:heart_of_the_sea",
+      "trigger": { "script": "wish_night.js (a fallen star tossed into water on Wish Night)" },
+      "title": { "en": "A Wish on the Water", "pt": "Um Desejo na Água" },
+      "hint": { "en": "On the thinnest moon, stars float. Wish?", "pt": "Na lua mais fininha, estrela boia. Pede?" },
+      "line": { "en": "Up it goes! I hope it comes true.", "pt": "Lá vai ele! Tomara que se realize." } },
+    { "key": "wish_together", "page": "songs", "icon": "minecraft:lantern",
+      "trigger": { "script": "wish_night.js (two of an island wish on the same Wish Night)" },
+      "title": { "en": "Wishing Together", "pt": "Desejando Juntos" },
+      "hint": { "en": "Wishes weigh less when two carry them.", "pt": "Desejo pesa menos quando dois carregam." },
+      "line": { "en": "Two wishes, one sky. It heard you both.", "pt": "Dois desejos, um céu. Ele ouviu vocês dois." } },
+    { "key": "first_song", "page": "songs", "icon": "minecraft:music_disc_cat",
+      "trigger": { "script": "jukebox.js (the first record played on a Magic Jukebox)" },
+      "title": { "en": "First Song", "pt": "Primeira Música" },
+      "hint": { "en": "The sky sends music to those who wish.", "pt": "O céu manda música pra quem deseja." },
+      "line": { "en": "Music on the island! Watch me dance!", "pt": "Música na ilha! Olha eu dançando!" } },
+    { "key": "dance_party", "page": "songs", "icon": "minecraft:note_block",
+      "trigger": { "script": "jukebox.js (two players by a playing Magic Jukebox)" },
+      "title": { "en": "Dance Party", "pt": "Festa Dançante" },
+      "hint": { "en": "A song is better with a friend nearby.", "pt": "Música é melhor com um amigo perto." },
+      "line": { "en": "Everybody dance! Even me!", "pt": "Todo mundo dançando! Até eu!" } },
+    { "key": "record_box", "page": "songs", "icon": "minecraft:chiseled_bookshelf",
+      "trigger": { "script": "jukebox.js (every Starlit Record heard on the island)" },
+      "title": { "en": "A Full Record Box", "pt": "Uma Caixa Cheia de Discos" },
+      "hint": { "en": "Every record has its own little dance.", "pt": "Cada disco tem sua dancinha." },
+      "line": { "en": "Every song, every dance. Encore!", "pt": "Toda música, toda dança. Bis!" } },
 
     // ------------------------------------------------------------ secrets
     { "key": "her_name", "page": "secrets", "icon": "minecraft:name_tag", "secret": true,

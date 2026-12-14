@@ -1,0 +1,35 @@
+// The record stall (D-476, docs/knowledge/jukebox.md): the curio dealer also
+// sells Starlit Records and Magic Jukeboxes, once an hour each like his other
+// offers (D-276). A record is one the island lacks, or any once it has them all
+// (jukebox.js gift 'market'); an island's first buy also brings a jukebox.
+{
+  "extends": "market",
+  "quests": [
+    {
+      "key": "q2_record",
+      "x": 7, "y": 77, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "modpack:disc_caramelldansen",
+      "deps": ["l27_curios"],
+      "title": { "en": "A Starlit Record · 16 emeralds", "pt": "Um Disco Estrelado · 16 esmeraldas" },
+      "description": {
+        "en": [ "He flips through a crate of records. \"This one you don't have. Trust me.\"", "&7A record your island has not been given yet, until you own them all. Once an hour.&r" ],
+        "pt": [ "Ele folheia um caixote de discos. \"Esse você não tem. Confia.\"", "&7Um disco que sua ilha ainda não ganhou, até ter todos. Uma vez por hora.&r" ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 16, "consume": true } ],
+      "rewards": [ { "type": "command", "command": "/jukebox gift {p}", "elevate": true, "silent": true } ]
+    },
+    {
+      "key": "q2_jukebox",
+      "x": 8, "y": 77, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "modpack:magic_jukebox",
+      "deps": ["l27_curios"],
+      "title": { "en": "Magic Jukebox · 12 emeralds", "pt": "Toca-Discos Mágico · 12 esmeraldas" },
+      "description": {
+        "en": [ "\"For the other room. Every room wants a song.\"", "&7Once an hour.&r" ],
+        "pt": [ "\"Pro outro cômodo. Todo cômodo quer uma música.\"", "&7Uma vez por hora.&r" ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 12, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "modpack:magic_jukebox" } ]
+    }
+  ]
+}
