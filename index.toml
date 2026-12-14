@@ -241,10 +241,6 @@ file = "config/integrated_villages-forge-1_20.toml"
 hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
 [[files]]
-file = "config/modernfix-mixins.properties"
-hash = "0eaec86f3b7e4824e80ab301c0ebcd1788303e05cdd9c61c0585a1420144a48d"
-
-[[files]]
 file = "config/moogs_paths.json"
 hash = "674b8d5c0581c35adccd17df19a0b5524ff2ad2daa42a3095ed77e078e32e4d8"
 
