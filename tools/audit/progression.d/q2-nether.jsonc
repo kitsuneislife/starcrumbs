@@ -1,0 +1,35 @@
+// Lote Q2 (D-460): Regions Unexplored Nether biomes. Everything they grow or
+// hold is an Act 4 source, so the audit checks that none of it opens a later
+// act. Redstone is already an Act 1 source (witch drops), so the redstone
+// abyss only shortens chores.
+{
+  "sources": {
+    "4": [
+      // Infernal holt: brim willows, magma-veined logs, brimsprout.
+      "regions_unexplored:brimwood_log", "regions_unexplored:brimwood_log_magma",
+      "regions_unexplored:brimwood_leaves", "regions_unexplored:brimwood_sapling",
+      "regions_unexplored:brimwood_shrub", "regions_unexplored:brimsprout",
+      "regions_unexplored:brimsprout_nylium", "regions_unexplored:dorcel",
+      // Blackstone basin: cobalt trees, earlights, obsidian spires.
+      "regions_unexplored:cobalt_log", "regions_unexplored:cobalt_sapling",
+      "regions_unexplored:cobalt_nylium", "regions_unexplored:cobalt_roots",
+      "regions_unexplored:cobalt_earlight", "regions_unexplored:tall_cobalt_earlight",
+      "regions_unexplored:hanging_earlight", "regions_unexplored:cobalt_obsidian",
+      "regions_unexplored:blackstone_cluster",
+      // Glistering meadow.
+      "regions_unexplored:glistering_nylium", "regions_unexplored:glistering_sprout",
+      "regions_unexplored:glistering_fern", "regions_unexplored:glistering_bloom",
+      "regions_unexplored:glistering_ivy", "regions_unexplored:glistering_wart",
+      "regions_unexplored:glister_bulb", "regions_unexplored:glister_spire",
+      // Mycotoxic undergrowth: yellow bioshrooms.
+      "regions_unexplored:mycotoxic_grass", "regions_unexplored:mycotoxic_moss",
+      "regions_unexplored:mycotoxic_daisy", "regions_unexplored:mycotoxic_mushrooms",
+      "regions_unexplored:yellow_bioshroom", "regions_unexplored:tall_yellow_bioshroom",
+      "regions_unexplored:yellow_bioshroom_block", "regions_unexplored:glowing_yellow_bioshroom_block",
+      "regions_unexplored:yellow_bioshroom_stem",
+      // Redstone abyss.
+      "regions_unexplored:pointed_redstone", "regions_unexplored:redstone_bud",
+      "regions_unexplored:redstone_bulb", "regions_unexplored:raw_redstone_block"
+    ]
+  }
+}

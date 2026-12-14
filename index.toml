@@ -266,7 +266,7 @@ hash = "5f47bbf15cef8eefdeb609e919a08c9529207e39878b27c08536727fba4d938f"
 
 [[files]]
 file = "config/regions_unexplored/ru-common.toml"
-hash = "06da9cbcaf791d122e4211a62f35551d168e3ff898d7021e62dd7ed3e4490ef9"
+hash = "b236cd5e631075a2431c9af92792f103191c69809bab5f7231557f06b4c01b73"
 
 [[files]]
 file = "config/sereneseasons/fertility.toml"
@@ -801,6 +801,10 @@ file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ancient_factory_
 hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
+hash = "e77f0588f78532d49d4c8aeaf7370bf18bc97b4c6081b1de44e6129fa78738ec"
+
+[[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
 hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
@@ -811,6 +815,10 @@ hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ruined_citadel_biomes.json"
 hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/soul_black_smith_biomes.json"
+hash = "d92e8ce9a2b224ae10458ee3c1e00b9503e687f9f6967d56259a1e14cc54b744"
 
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/sunken_city_biomes.json"
@@ -2747,6 +2755,10 @@ hash = "72a1c010597a9f66564b4f52a12c536c259d388dece9ab2ccc9fb4687e7beb1e"
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
 hash = "ab5eb8cc818f6da3abeafbb524dcc95975aa36631f2e970d7edf8abc1ffa3a37"
+
+[[files]]
+file = "kubejs/server_scripts/nether_biomes.js"
+hash = "3b1a5d97fd8a736617338cf47df1bc62b4e6bc2cac228c7285da96abb02bcd73"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_almanac.js"
