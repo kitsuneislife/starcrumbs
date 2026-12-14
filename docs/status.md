@@ -3,7 +3,7 @@
 # Status (2026-12-14)
 
 ## State
-- All six acts are built (P2–P7), expanded by P9, deepened by P10 and reviewed by P11 ([expansion-p11.md](knowledge/expansion-p11.md), [integration-review.md](knowledge/integration-review.md)); nothing is playtested yet. Forge 1.20.1 (D-001), packwiz, 100 mods (9 client-only). Act docs and hubs are listed in [index.md](index.md); cross-mod chains and the moon calendar in [progression-chains.md](knowledge/progression-chains.md).
+- All six acts are built (P2–P7), expanded by P9, deepened by P10 and reviewed by P11 ([expansion-p11.md](knowledge/expansion-p11.md), [integration-review.md](knowledge/integration-review.md)); nothing is playtested yet. Forge 1.20.1 (D-001), packwiz, 125 mods in `mods/` (18 client-only). Act docs and hubs are listed in [index.md](index.md); cross-mod chains and the moon calendar in [progression-chains.md](knowledge/progression-chains.md).
 - P12 fine polish started: the GoG sky as the moon calendar, act planets, Better Clouds, our corner HUD, Xaero's round minimap and World Map (D-370) ([polish-p12.md](knowledge/polish-p12.md)); art judged on mock-ups only so far.
 - P13 The Archipelago is merged: own islands on a 256-block grid, the Wilds past 1000 blocks, islets, stepping stones, Moog's Paths and four Wilds lighthouses (D-360–D-362, D-390–D-393, [hub-wilds.md](knowledge/hub-wilds.md)).
 - Deaths cost no items: Forgiving Void drops a void fall back over the last ground, Corail Tombstone keeps owner-only graves (D-330–D-332).
