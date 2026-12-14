@@ -241,6 +241,10 @@ file = "config/integrated_villages-forge-1_20.toml"
 hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
 [[files]]
+file = "config/modernfix-mixins.properties"
+hash = "0eaec86f3b7e4824e80ab301c0ebcd1788303e05cdd9c61c0585a1420144a48d"
+
+[[files]]
 file = "config/moogs_paths.json"
 hash = "674b8d5c0581c35adccd17df19a0b5524ff2ad2daa42a3095ed77e078e32e4d8"
 
@@ -283,6 +287,10 @@ hash = "e67138d1168068fa5a5ab66f90f9583b87dea826b7e6c0bb77730fe76b275c06"
 [[files]]
 file = "config/sereneseasons/seasons.toml"
 hash = "3a5f963a6897a713957f26ad2ead697890d0da9bca457479957a8924abf2df45"
+
+[[files]]
+file = "config/servercore/config.yml"
+hash = "069f962ca8283b550cca5ffd2199b69bd22a9a20c1b30f473043c983f17727a4"
 
 [[files]]
 file = "config/skyblockbuilder/dimensions.json5"
