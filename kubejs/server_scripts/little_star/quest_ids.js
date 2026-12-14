@@ -513,6 +513,7 @@ global.littleStarQuestIds = {
   "market/name_tag":"09DA32553E81F220",
   "market/netherite_template":"1DD0EC22094A1012",
   "market/pigstep":"1F75644E0DA735FE",
+  "market/q2_rockets":"2406BCA11174C8E9",
   "market/rib_trim":"46FFA7981FF1811A",
   "market/saddle":"5869629DF00E76F0",
   "market/shulker_shell":"78DA6C146340C632",

@@ -1,0 +1,23 @@
+// Lote Q2 (D-482, docs/knowledge/wilds-flight.md): rockets for the slimelytra.
+// Gunpowder before Act 4 comes only from creepers, so the Market sells flight
+// rockets for emeralds once a player has made the Act 3 wings. Rockets are
+// Act 1 items for the progression audit (gunpowder and paper), so nothing
+// opens early; the offer is a sink for emeralds, never a source.
+{
+  "extends": "market",
+  "quests": [
+    {
+      "key": "q2_rockets",
+      "x": 3, "y": 2, "shape": "circle", "repeatable": true,
+      "icon": "minecraft:firework_rocket",
+      "deps": ["stall", "act3_slime_brass/q2_slimelytra"],
+      "title": { "en": "Flight Rockets · 16 for 4 emeralds", "pt": "Foguetes de Voo · 16 por 4 esmeraldas" },
+      "description": {
+        "en": [ "Rockets for your slime wings: hold one while gliding and use it to climb.", "&7Make your own from paper and gunpowder: a creeper farm, the Bestiary rewards, and later ghasts and Botania's alchemy (flint into gunpowder).&r" ],
+        "pt": [ "Foguetes para suas asas de slime: segure um enquanto plana e use para subir.", "&7Faça os seus com papel e pólvora: uma fazenda de creepers, as recompensas do Bestiário, e depois os ghasts e a alquimia do Botania (sílex em pólvora).&r" ]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 4, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:firework_rocket{Fireworks:{Flight:1b}}", "count": 16 } ]
+    }
+  ]
+}

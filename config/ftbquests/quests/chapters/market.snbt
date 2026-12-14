@@ -576,6 +576,19 @@
 			tasks: [{ id: "6118C785BE3CE4FA", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(modpack:wilds/far_saplings)" } }, count: 16L, consume_items: true }]
 			rewards: [{ id: "75AFCA0EF1741529", type: "item", item: "minecraft:emerald", count: 8 }, { id: "2839C1D7A9153AE5", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "196AC5C4DF6E54CF", type: "xp", xp: 20 }]
 		}
+		{
+			id: "2406BCA11174C8E9"
+			x: 3.0d
+			y: 2.0d
+			shape: "circle"
+			icon: "minecraft:firework_rocket"
+			title: "{modpack.quest.market.q2_rockets.title}"
+			description: ["{modpack.quest.market.q2_rockets.desc0}", "{modpack.quest.market.q2_rockets.desc1}"]
+			dependencies: ["26031B1CF88B3DBD", "26CE4F5831230A14"]
+			can_repeat: true
+			tasks: [{ id: "510FF2837FC1B82E", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
+			rewards: [{ id: "02F5D10FF7C2C1AB", type: "item", item: { Count: 1b, id: "minecraft:firework_rocket", tag: {Fireworks:{Flight:1b}} }, count: 16 }]
+		}
 	]
 	quest_links: [ ]
 }
