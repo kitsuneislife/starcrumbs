@@ -1746,7 +1746,7 @@ hash = "947b5982e1489c21e022129fc020c4b411bd37ab506344fdf24f20596ad3e931"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/rocks.json"
-hash = "1d5457af16b3395dc475af749a9737e3627f280f79a43501a91d1df8cf438669"
+hash = "a60316b4389e31958c8455c79ac5f4364a0b56c3d7f1a2cc4d54aab20aacd498"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/top.json"
@@ -1778,7 +1778,7 @@ hash = "3b95c22d328b4ba74299810cea4fcde43fb9121c166b02c77d8d6f288d13efc4"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/noise/archipelago/rocks.json"
-hash = "5cccd905664c921e9a7abc4d81478da873737da5142d0b136a749a5798ae2e10"
+hash = "1b15d3180755d4305e85ae2511cad3de8894f180cb86a561ba82c791700997c4"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/creek_pool.json"
