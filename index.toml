@@ -2935,7 +2935,7 @@ metafile = true
 
 [[files]]
 file = "mods/lionfish-api.pw.toml"
-hash = "f3b6b7cd660a91a34a4e18010c9eaacaeb7ff306cadfee14431fa25a15b041ec"
+hash = "90943e19f5d25a224076e8e19e45c6881901ed97be0fc1aa72ee9aaa8c805cc6"
 metafile = true
 
 [[files]]
