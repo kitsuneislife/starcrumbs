@@ -178,7 +178,7 @@ hash = "8498e788ee181129d6c123b2b1514ea745f1defd8ec556de0326d48a12dc2698"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "374fa13a6d12b16c4f27902d5fa86882bc7c6d4271606ff166ba088df63d0022"
+hash = "fc582868b4e17a90c4d5dcd69e38d0d2c2bc926efa156243f03697eb9f7f8f82"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"

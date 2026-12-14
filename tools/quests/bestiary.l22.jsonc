@@ -16,7 +16,7 @@
         "pt": ["Ele dorme no coração da Cidadela Arruinada até um &bolho do vazio&r acordá-lo. Os punhos puxam vocês e as runas do vazio sobem do chão: continuem se movendo. Ele derruba a &bManopla da Guarda&r, que a chave do Último Portal consome."]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:ender_guardian", "value": 1 } ],
-      "rewards": [ { "type": "xp", "value": 200 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 16 }, { "type": "xp", "value": 200 } ]
     },
     {
       "key": "l22_chaos_guardian",
@@ -29,7 +29,7 @@
         "pt": ["O irmão mais sombrio do dragão guarda as ilhas do caos, em y 80 a cada 10.000 blocos no Fim. Os cristais do caos o protegem e o curam: quebrem-nos primeiro. Ele deixa fragmentos do caos, o último material do nível draconium."]
       },
       "tasks": [ { "type": "kill", "entity": "draconicevolution:draconic_guardian", "value": 1 } ],
-      "rewards": [ { "type": "xp", "value": 400 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 16 }, { "type": "xp", "value": 400 } ]
     }
   ]
 }

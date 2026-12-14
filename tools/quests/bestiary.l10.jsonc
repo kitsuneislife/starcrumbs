@@ -55,7 +55,7 @@
         "pt": ["A guarda da cidadela: lento, enorme e blindado. Derruba &5núcleos do vazio&r, que o Último Portal e a chave da Ascensão precisam."]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:ender_golem", "value": 1 } ],
-      "rewards": [ { "type": "xp", "value": 200 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "xp", "value": 200 } ]
     },
     {
       "key": "harbinger",
@@ -68,7 +68,7 @@
         "pt": ["A máquina de guerra por trás do Último Portal. Derruba um &8bloco de witherita&r: nove lingotes, o coração da chave da Ascensão. Ela mede o grupo: quanto menos vocês forem, mais fraca ela vem."]
       },
       "tasks": [ { "type": "kill", "entity": "cataclysm:the_harbinger", "value": 1 } ],
-      "rewards": [ { "type": "xp", "value": 300 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 16 }, { "type": "xp", "value": 300 } ]
     }
   ]
 }
