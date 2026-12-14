@@ -21,6 +21,7 @@
 3. kitsuneislife reviews the P11 calls that change how the game feels: D-164 smeltery gate, D-184 the Nether Sigil on a Create line, D-195 wizard armor to act 5, D-204 and D-225 Botania gear removed for Tinkers, D-214 the 7-wave Last Gate, D-216 infused breath mana cost, D-227 the Wither as the nether star source, D-210 and D-232 Market prices. The P10 calls (D-116, D-122, D-126, D-138, D-145–163) are still open.
 4. P13 The Archipelago is built and merged (not playtested): run the screenshot checklist in [integration-review.md](knowledge/integration-review.md#screenshot-checklist-for-kitsuneislife-needs-a-client) on a fresh world; P13 needs a new world.
 5. P8 polish: balance from the playtest, branding, a performance pass with spark, then the first release (D-003 decides public or private).
+6. P15 Lairs and Deeps is proposed in [expansion-p15.md](knowledge/expansion-p15.md): kitsuneislife answers its three questions, then spikes S1 to S3 run.
 
 ## Open risks
 - The 2026-12-13 playtest fixes (D-309–D-332) need a new world and a client: islets and level-pool rivers from the air and through a freeze and thaw (D-314); FA add-ons, Better Leaves and Wilds shrubbery (D-309–D-311; an old instance enables the packs by hand); the hub, its waystone trip and the board plaque (D-320–D-323); the star sprite and chapter order (D-312, D-313); void drops and graves (D-330–D-332). Each decision lists its checks.
