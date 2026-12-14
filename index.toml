@@ -874,7 +874,7 @@ hash = "f6cb9359ed721c502fbfe5e859ede6d94c24361698084cc2c57e391ced917e81"
 
 [[files]]
 file = "kubejs/data/gateways/gateways/emerald_grove.json"
-hash = "f7d70ab84ccc01a418d922fac7cd4eb5dcf87cb149bd44c2ea9d7c69080d32a6"
+hash = "5ace512ce442fd4c63da8377bf451246fe4ed7e10459e15035c88e4802c63754"
 
 [[files]]
 file = "kubejs/data/gateways/gateways/endless/blaze.json"
@@ -882,7 +882,7 @@ hash = "04a1d70123462dc23a835911fb6b866154a8a686cead37edbd37f8c98073cb43"
 
 [[files]]
 file = "kubejs/data/gateways/gateways/hellish_fortress.json"
-hash = "d8b7debd1b526b6fd92e7b217a9b01d6f0f0dc9b3fc1394bc70e9f8d145d04c6"
+hash = "d584f29f1b15d2b132e486881d0f34abf18105843472b6b0327160498cdc63ef"
 
 [[files]]
 file = "kubejs/data/gateways/gateways/overworldian_nights.json"

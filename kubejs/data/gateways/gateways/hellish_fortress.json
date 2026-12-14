@@ -318,8 +318,8 @@
         {
             "type": "gateways:explosion",
             "strength": 4,
-            "fire": true,
-            "block_damage": true
+            "fire": false,
+            "block_damage": false
         },
         {
             "type": "gateways:summon",

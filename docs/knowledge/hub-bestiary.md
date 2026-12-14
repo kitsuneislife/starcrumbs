@@ -122,7 +122,7 @@ Q3 (2026-12-14, D-430 to D-433; [notes](research/notes/2026-12-14-q3-gateways.md
 
 | Case | Gateways 4.2.6 | Outcome in the pack |
 |---|---|---|
-| Wave clock runs out | Fails: message, lightning, mobs removed (`remove_mobs_on_failure` defaults to true), the gate's failure effects (an explosion, without block damage except on the jar's Emerald Grove and Hellish Fortress, which also set fire; Weakness on some) | The pearl comes back once (below) |
+| Wave clock runs out | Fails: message, lightning, mobs removed (`remove_mobs_on_failure` defaults to true), the gate's failure effects (an explosion that never breaks blocks or sets fire (D-434 turned it off on the jar's Emerald Grove and Hellish Fortress); Weakness on some) | The pearl comes back once (below) |
 | Summoner dies | Nothing: the gate keeps its clock while its chunk is loaded | Graves keep the items (D-331); the longer clocks leave time to walk back |
 | Summoner logs out or walks away | The gate and its mobs stop with the chunk; on reload the clock resumes. A wave mob whose chunk is not loaded then drops off the gate's list | The orphan sweep removes such mobs when the gate closes (D-432) |
 | Wave mob past the leash | Put back near the gate (`fail_on_out_of_bounds` is false in every gate); fails only if no spot is found | Refund as for a failure |

@@ -276,8 +276,8 @@
         {
             "type": "gateways:explosion",
             "strength": 2,
-            "fire": true,
-            "block_damage": true
+            "fire": false,
+            "block_damage": false
         }
     ]
 }

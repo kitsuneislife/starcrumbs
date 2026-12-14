@@ -94,6 +94,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Grassier Grass: the flowers, bushes and logs above give the floor its life at a fraction of the GPU cost (D-305).
 
 ### Fixed
+- Gate failures no longer break blocks or set fire: Emerald Grove and Hellish Fortress now match every other gate (D-434).
 - The game no longer crashes when a Cataclysm item, block or boss is drawn (hovering a Cataclysm item in JEI, a boss in the world): Lionfish API is back on 2.8, the version L_Ender's Cataclysm 3.16 was built for (D-450).
 - The Sculptor's Call no longer summons the Sculptor over the void or into a wall: it needs firm ground and three free blocks where you look (D-342).
 - Stepping stones and islets no longer get a thin horizontal slit every 16 blocks where a river line crosses them. Needs a new world.
