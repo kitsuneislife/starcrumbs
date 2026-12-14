@@ -1,0 +1,15 @@
+{
+  "path_type": "modpack:wilds_road",
+  "biomes": "#modpack:wilds",
+  "weight": 1,
+  "region_size": 22,
+  "structure_sets": [
+    "modpack:road_roadside",
+    "modpack:road_signs"
+  ],
+  "feature_decorator_sets": [
+    "modpack:grass_tufts"
+  ],
+  "bush_decorator_sets": []
+}
+

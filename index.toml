@@ -233,6 +233,10 @@ file = "config/integrated_villages-forge-1_20.toml"
 hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
 [[files]]
+file = "config/moogs_paths.json"
+hash = "674b8d5c0581c35adccd17df19a0b5524ff2ad2daa42a3095ed77e078e32e4d8"
+
+[[files]]
 file = "config/mowziesmobs-common.toml"
 hash = "1281347e61f0cc7cb8ffed973568cbc40590c8df179d7e54d6b0b9be144e185b"
 
@@ -1877,12 +1881,252 @@ file = "kubejs/data/modpack/loot_tables/wilds/rare_act6.json"
 hash = "ae8ce6b4b9bfee646513a0c4c180522d38aac6ba5c0fa5ed444f3b47c0613ea1"
 
 [[files]]
+file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/cherry_bushes.json"
+hash = "949324ed89fafab826694aeea962229d2cbda5f87e3968ce8effca13d31f891c"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/leaf_bushes.json"
+hash = "52aab2446360d787359e6ad241a271ce057b801e414e1c084af6d4503ce7aa76"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/mangrove_bushes.json"
+hash = "6393e4219d77207563dd1d77cf49f888333749c51d7fd59a62abfd9cd77918af"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/moss_bushes.json"
+hash = "355a050ba402479ac026df70b809d6b8a45905f1b02f0d87201222a0e85c6e78"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/spruce_bushes.json"
+hash = "76e1d05715b1413b6938e825f9c954a265e5d9d37ce706bde8d170b2863a36f4"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/dead_bushes.json"
+hash = "78884eb4c0d2cf0c395d91be4cae69fdefdc380d6ecf99a9380a4062e903e096"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/ferns_and_flowers.json"
+hash = "201342dbafe7dbc3209c6847168bbd03fe50046104d2da2dbc305c59337551b9"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/grass_tufts.json"
+hash = "97ff1ce6f37e3907020720c6ff50ddd0c37de51b0f4d96c8d2367cf6a2e80897"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/petals.json"
+hash = "a9c056a996c59eb09a306d2da88f9753b41520dea35d02b846b437beeee8afcf"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/stone_flowers.json"
+hash = "a7e1bdfbdf3f2710b7a253ca2e8b752cce3b1cda3e129aa0fc1df623953b3c93"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_blossom.json"
+hash = "bf9708794bb89f36f47fa5889b155b26c754d114ca18ebd9ecd3f5e93e64fff9"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_dry.json"
+hash = "73add4162cdd94b4b474da9b1c46e0a2cd2c536ef799862063c7269084e0c156"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_meadow.json"
+hash = "c0289629328ff55527cb4057936e0749e5643dca8962ce62b07abe83b693f700"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_snowy.json"
+hash = "9d9d4c0e2280a608cc4b493516e69ed346387513021904e432953faa5fedbfd1"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_stone.json"
+hash = "daeea49825bd28318782fd1a0f3106e5b5b566b824b57130f565c965313241b9"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_wet.json"
+hash = "7c82ceab92ffdf57cc4b5b1e2528ae75ddf363f3f4b18235b37194c34ae96514"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/trail_woodland.json"
+hash = "a4405de52d8dc6e4f6cf89fe81e3f77d76aa21a9b6b1b05528be93b691420793"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/wilds_road.json"
+hash = "83c4c5b60cf2626615f6381daaecadd661682c48b21ba915c1d137ae423b9001"
+
+[[files]]
 file = "kubejs/data/modpack/moogs_paths/path_network/wilds_structure_trails.json"
-hash = "332345eaf7dac67e552ae26abecdcde0dbb84f7958fcefbb8b97cbf999a16e34"
+hash = "db15e7df4aa28b1fec50da2ce1b2af99df9786419c97a716428643588b0030ef"
 
 [[files]]
 file = "kubejs/data/modpack/moogs_paths/path_network/wilds_village_roads.json"
-hash = "80e10811df711185c60e5b3d360e93c8a0f99ee413d7bfd9fb24b7b007b0ecf0"
+hash = "e9bc7534ff6ba2aca7279305c32e6aade9821d2f4cae661cecc91b5d6e285d11"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/wilds_way_sign_forks.json"
+hash = "3283559ea89ada5ccaa687357ecc3d1b5f27185d03fda86601003e8d67f86993"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_blossom.json"
+hash = "00beb28b7101f5cd0e1d3b7ee48ebcabc1b3af44e7274ca028ecf22ec6f6351c"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_dry.json"
+hash = "52aea1b6306699dc44bb957871def5432a2b8f7efb830ab16127da06c2bbb3df"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_meadow.json"
+hash = "4b13f4339537b7622fcc4ac0a338a9b92386e29848356f8b6ea3be400325a57b"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_snowy.json"
+hash = "306eddba3851b80a1991cdc58384fdc6a99e8d43f0a5b1ccaac526a118a2dbd0"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_stone.json"
+hash = "08e38b5d79e73c13c2484970c31835bafde5badf126b97941ff58f4f9f5afc59"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_wet.json"
+hash = "6d9a5bbb552a15e6332fa48939f6cda99f871f0bdf4d1199768294156586f6e8"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/trail_woodland.json"
+hash = "5c533354b30f2bf435ca7efcb8ee33ef2d5070be8ee81aeb41b52cb277525f1f"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_type/wilds_road.json"
+hash = "14ca2632a3ff20b10428d4ee2bc654fb2a4f213386919a0e88db3382b585e2c0"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/blossom_roadside.json"
+hash = "261ae044671c1e34dc0b582fb97b14562b4f559dc50c1222ffc0a0f6c4a3afc2"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/dry_roadside.json"
+hash = "d7f6d735f8688c66725c5f207a69407396888700e19c114d239b5b68707c7d89"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/meadow_roadside.json"
+hash = "a3d02929db96314050f7de32b7f2e0eb475d2cde08d1383b653bde0b5d4b46ab"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/pebbles.json"
+hash = "dcf6d38e409aaa3e4d5bc244026724cf91052f979a32310e8ec690a3b3d6eed8"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/pebbles_sand.json"
+hash = "90f82fed8969de6289380c9fb34232da12eed77d65ad2bb71582dea17f733a93"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/road_roadside.json"
+hash = "4d948af8641ea24331550591528f9c02c286d329050c2bcd721b000b2d7c5c84"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/road_signs.json"
+hash = "210d2c36e850eb57bca4eab1819966b6753ac29b264bb00b028182e5920c3ff2"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/signs_birch.json"
+hash = "ef48b3906c157c46ea52e6c3afa84c916c4e61feb459fdd356e5c3c60b574627"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/signs_cherry.json"
+hash = "4c16cc5f0072d6b294f4728471ade353abbe6f41faf1f35289f8cab78b6b105d"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/signs_oak.json"
+hash = "79dccdf3aa549003ae489405685d1eebc4937625ffc5d3002135c66fa83100c7"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/signs_spruce.json"
+hash = "884c763fe3d511df83a11ffd46c9a1e64da8316c074aa7b2a197322472291a97"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/snowy_roadside.json"
+hash = "83c14f6bd4cbceb75b690dc12375db7141d2ef155d18c34d4bc3c3c55c9f56b9"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/stone_roadside.json"
+hash = "2b414d9c0c45ae4da7c475fa0691c3547e72454ff7a6586ff43d3149d86350a4"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/wet_roadside.json"
+hash = "d7a9238e4eca782944b3df6c7f105f9415c294e8a52553e361317813dc61e2b8"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/structure_set/woodland_roadside.json"
+hash = "c161c013fa9ec8fa42036b164484bbaebac1afca3ca721e9fe861a71d54338a4"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/barrels.nbt"
+hash = "ce4af35777b804f5106609ccafdb976f352675d72de1802e832fdd46475474fe"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/bench_oak.nbt"
+hash = "9b639f0af9533f21cfdff853a4a255eeddba8f4295f9505e9b657845ed7a103c"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/bench_spruce.nbt"
+hash = "704f8f12202b17da6bacfac5d81ffd25a031a91cc2deba4a6bc89f82730f6b82"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/crates.nbt"
+hash = "95c7655e517c4687a0a163f16b73c358272a98179a11cd9aa5b79c1d4c1a7625"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_cherry.nbt"
+hash = "a004338ca4307cccea63e4ab579a4bf87b9a9557266ad2d6f8eaa7b32b50ba15"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_dark_oak.nbt"
+hash = "abc8a3db52c328879e6e51c68c6bbdc73b4e927813d422c0465b744b07e559ac"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_mangrove.nbt"
+hash = "65ce6988f715ab4dce6553eac777f3b006871a555ec46412226a9d05f0283cc5"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_oak.nbt"
+hash = "c7dbcc575dcd8d85222de0ac2f7e4e77eca2e42d7e9ca8bfbeaa07b78ff0fa4a"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_sandstone.nbt"
+hash = "d58a63907e4df6a5c8d3215c9a13b14aaa0aa61e010730dee9a5a49d472e45b6"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_spruce.nbt"
+hash = "5824c6203e07d7b047bb266c7c16add41f9abb0b4f5cac2b28d5d218de6b8be8"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/lantern_post_stone.nbt"
+hash = "8dbdeda2088270ce50046779eca4a81e57c70c3514aed8cfd6ff578be41d5132"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/pebbles.nbt"
+hash = "5949b47d91f4fa7087f3fec677fee36cc27c70d2c4a2bef752e3452ab88c8a25"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/pebbles_mossy.nbt"
+hash = "8ea041bf958548df2810c16f866bd294791e7918d59db0e0faf85462d768850d"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/pebbles_sand.nbt"
+hash = "9d7baee1d2b3ff973b9205d40bb6a26f6caeb0261152b606fc94a66aa9e0e467"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/signpost_birch.nbt"
+hash = "f47788917e0887f621416dfb9eb0d5221102096c18259a303354207c2de488ad"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/signpost_cherry.nbt"
+hash = "aa9fea2a791a8aae82bb620626920121cf3879823855c5aad8c5965f0d1848f2"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/signpost_oak.nbt"
+hash = "f749e2ee6d16535ad3c141e7dc7bd611264a62ee6b941afdc422067863b35b6a"
+
+[[files]]
+file = "kubejs/data/modpack/structures/paths/signpost_spruce.nbt"
+hash = "196fb1172cba93d4979eba06ad75eea612de52751b3ba3001cd96b15beff1b0b"
 
 [[files]]
 file = "kubejs/data/modpack/tags/items/wilds/decor.json"
@@ -1907,6 +2151,34 @@ hash = "388958575733f6800c1077938dd2dc492fdd171e68f884a15c25f670a3083020"
 [[files]]
 file = "kubejs/data/modpack/tags/worldgen/biome/open_sky.json"
 hash = "05a0d91e3f2dcd4a39622026b83fda3b82a559a33157c644386ccb5bf18bc126"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/blossom.json"
+hash = "c8c331bb387f9259ac044ebc01983a0709d7f2f7d423137bb1e454d4f9ac844f"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/dry.json"
+hash = "8e873954f4109a17251044c8f653c5e29597de333306a6c345f140767ab7e584"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/meadow.json"
+hash = "42a646685527c70d6d3d0512b19835fcb2ce98ffbc75517d92f3f33a5240c88d"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/snowy.json"
+hash = "50a37a323687aa695d71b5b39aef4dd80a6230a7bc5a60d32b2999e44f4165ed"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/stone.json"
+hash = "1ec0f0b11601e012fc5f6849b8c0a3ecc16237a7a4641b8c98567bf520805b0b"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/wet.json"
+hash = "8287182a25d98d4d7103e1d3cb102ec5ef9bda0e07b3e941b10c179fcc646881"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/biome/paths/woodland.json"
+hash = "a4bb4fa86e1fd25996b8e06a6906e1cd3375f3dd9788067b69f4d5240f67112a"
 
 [[files]]
 file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/dry.json"

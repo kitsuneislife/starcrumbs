@@ -1,0 +1,18 @@
+{
+  "path_type": "modpack:trail_woodland",
+  "biomes": "#modpack:paths/woodland",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "modpack:woodland_roadside",
+    "modpack:signs_spruce",
+    "modpack:pebbles"
+  ],
+  "feature_decorator_sets": [
+    "modpack:ferns_and_flowers"
+  ],
+  "bush_decorator_sets": [
+    "modpack:moss_bushes"
+  ]
+}
+

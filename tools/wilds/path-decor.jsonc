@@ -1,0 +1,93 @@
+// Roadside decorations of the wild paths (lote Q1, D-411,
+// docs/knowledge/wilds-paths.md). tools/wilds/build-path-decor.ps1 writes each
+// entry as a structure template, kubejs/data/modpack/structures/paths/<name>.nbt,
+// that Moog's Paths places beside a path (kubejs/data/modpack/moogs_paths/structure_set).
+//
+// Layer y 0 is the ground the path runs on and stays empty: Moog's sets the
+// template one block into the surface, so blocks at y 1 stand on the grass.
+// Each block is [state, x, y, z] or [state, x, y, z, {block entity}]. In block
+// entity data a string is a string, an integer an int, true/false a byte, a
+// list of strings a string list, an object a compound.
+// Signs carry arrows only, so they read the same in every language; they are
+// waxed, so a click does not open the editor.
+{
+  // Lantern posts: a two-block post and a standing lantern.
+  "lantern_post_oak": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:oak_fence", 0, 1, 0], ["minecraft:oak_fence", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+  "lantern_post_spruce": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:stripped_spruce_log[axis=y]", 0, 1, 0], ["minecraft:spruce_fence", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+  "lantern_post_dark_oak": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:dark_oak_fence", 0, 1, 0], ["minecraft:dark_oak_fence", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+  "lantern_post_cherry": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:stripped_cherry_log[axis=y]", 0, 1, 0], ["minecraft:cherry_fence", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+  "lantern_post_mangrove": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:mangrove_fence", 0, 1, 0], ["minecraft:mangrove_fence", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+  "lantern_post_stone": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:mossy_cobblestone_wall[up=true]", 0, 1, 0], ["minecraft:cobblestone_wall[up=true]", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+  "lantern_post_sandstone": { "size": [1, 4, 1], "blocks": [
+    ["minecraft:sandstone_wall[up=true]", 0, 1, 0], ["minecraft:sandstone_wall[up=true]", 0, 2, 0], ["minecraft:lantern[hanging=false]", 0, 3, 0] ] },
+
+  // Signposts at the ends of a path (an island entry, a fork, a structure):
+  // a post with two arms and a hanging sign under each, pointing both ways.
+  "signpost_oak": { "size": [1, 4, 3], "blocks": [
+    ["minecraft:oak_fence", 0, 1, 1], ["minecraft:oak_fence", 0, 2, 1],
+    ["minecraft:oak_fence[north=true,south=true]", 0, 3, 1],
+    ["minecraft:oak_fence[south=true]", 0, 3, 0], ["minecraft:oak_fence[north=true]", 0, 3, 2],
+    ["minecraft:oak_hanging_sign[rotation=4,attached=true]", 0, 2, 0, "$sign_left"],
+    ["minecraft:oak_hanging_sign[rotation=4,attached=true]", 0, 2, 2, "$sign_right"] ] },
+  "signpost_spruce": { "size": [1, 4, 3], "blocks": [
+    ["minecraft:spruce_fence", 0, 1, 1], ["minecraft:spruce_fence", 0, 2, 1],
+    ["minecraft:spruce_fence[north=true,south=true]", 0, 3, 1],
+    ["minecraft:spruce_fence[south=true]", 0, 3, 0], ["minecraft:spruce_fence[north=true]", 0, 3, 2],
+    ["minecraft:spruce_hanging_sign[rotation=4,attached=true]", 0, 2, 0, "$sign_left"],
+    ["minecraft:spruce_hanging_sign[rotation=4,attached=true]", 0, 2, 2, "$sign_right"] ] },
+  "signpost_birch": { "size": [1, 4, 3], "blocks": [
+    ["minecraft:birch_fence", 0, 1, 1], ["minecraft:birch_fence", 0, 2, 1],
+    ["minecraft:birch_fence[north=true,south=true]", 0, 3, 1],
+    ["minecraft:birch_fence[south=true]", 0, 3, 0], ["minecraft:birch_fence[north=true]", 0, 3, 2],
+    ["minecraft:birch_hanging_sign[rotation=4,attached=true]", 0, 2, 0, "$sign_left"],
+    ["minecraft:birch_hanging_sign[rotation=4,attached=true]", 0, 2, 2, "$sign_right"] ] },
+  "signpost_cherry": { "size": [1, 4, 3], "blocks": [
+    ["minecraft:cherry_fence", 0, 1, 1], ["minecraft:cherry_fence", 0, 2, 1],
+    ["minecraft:cherry_fence[north=true,south=true]", 0, 3, 1],
+    ["minecraft:cherry_fence[south=true]", 0, 3, 0], ["minecraft:cherry_fence[north=true]", 0, 3, 2],
+    ["minecraft:cherry_hanging_sign[rotation=4,attached=true]", 0, 2, 0, "$sign_left"],
+    ["minecraft:cherry_hanging_sign[rotation=4,attached=true]", 0, 2, 2, "$sign_right"] ] },
+
+  // Things left by the path: barrels and a crate pile, two benches.
+  "barrels": { "size": [2, 3, 1], "blocks": [
+    ["minecraft:barrel[facing=up]", 0, 1, 0], ["minecraft:barrel[facing=east]", 1, 1, 0],
+    ["minecraft:barrel[facing=up]", 0, 2, 0] ] },
+  "crates": { "size": [2, 3, 2], "blocks": [
+    ["minecraft:barrel[facing=north]", 0, 1, 0], ["minecraft:spruce_planks", 1, 1, 0],
+    ["minecraft:spruce_trapdoor[half=bottom,facing=north]", 1, 2, 0],
+    ["minecraft:barrel[facing=up]", 0, 1, 1], ["minecraft:lantern[hanging=false]", 0, 2, 1] ] },
+  "bench_oak": { "size": [3, 2, 1], "blocks": [
+    ["minecraft:oak_trapdoor[facing=west,open=true,half=bottom]", 0, 1, 0],
+    ["minecraft:oak_stairs[facing=north,half=bottom,shape=straight]", 1, 1, 0],
+    ["minecraft:oak_trapdoor[facing=east,open=true,half=bottom]", 2, 1, 0] ] },
+  "bench_spruce": { "size": [4, 2, 1], "blocks": [
+    ["minecraft:spruce_trapdoor[facing=west,open=true,half=bottom]", 0, 1, 0],
+    ["minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]", 1, 1, 0],
+    ["minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]", 2, 1, 0],
+    ["minecraft:spruce_trapdoor[facing=east,open=true,half=bottom]", 3, 1, 0] ] },
+
+  // Pebbles and stones at the edge: buttons, moss, slabs.
+  "pebbles": { "size": [3, 2, 2], "blocks": [
+    ["minecraft:stone_button[face=floor,facing=north]", 0, 1, 0], ["minecraft:stone_button[face=floor,facing=east]", 2, 1, 1],
+    ["minecraft:polished_blackstone_button[face=floor,facing=west]", 1, 1, 1] ] },
+  "pebbles_mossy": { "size": [3, 2, 2], "blocks": [
+    ["minecraft:stone_button[face=floor,facing=north]", 0, 1, 0], ["minecraft:moss_carpet", 1, 1, 0],
+    ["minecraft:moss_carpet", 1, 1, 1], ["minecraft:stone_button[face=floor,facing=east]", 2, 1, 1] ] },
+  "pebbles_sand": { "size": [2, 2, 2], "blocks": [
+    ["minecraft:smooth_sandstone_slab[type=bottom]", 0, 1, 0], ["minecraft:smooth_sandstone_slab[type=bottom]", 1, 1, 1],
+    ["minecraft:dead_bush", 1, 1, 0] ] },
+
+  // Shared block entity data, referenced as "$name".
+  "$sign_left": { "id": "minecraft:hanging_sign", "is_waxed": true,
+    "front_text": { "color": "black", "has_glowing_text": false, "messages": ["{\"text\":\"\"}", "{\"text\":\"←\"}", "{\"text\":\"\"}", "{\"text\":\"\"}"] },
+    "back_text": { "color": "black", "has_glowing_text": false, "messages": ["{\"text\":\"\"}", "{\"text\":\"→\"}", "{\"text\":\"\"}", "{\"text\":\"\"}"] } },
+  "$sign_right": { "id": "minecraft:hanging_sign", "is_waxed": true,
+    "front_text": { "color": "black", "has_glowing_text": false, "messages": ["{\"text\":\"\"}", "{\"text\":\"→\"}", "{\"text\":\"\"}", "{\"text\":\"\"}"] },
+    "back_text": { "color": "black", "has_glowing_text": false, "messages": ["{\"text\":\"\"}", "{\"text\":\"←\"}", "{\"text\":\"\"}", "{\"text\":\"\"}"] } }
+}

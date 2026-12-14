@@ -1,11 +1,11 @@
 {
-  "path_type": "moogs_paths:dirt_trail",
+  "path_type": "modpack:trail_meadow",
   "biomes": "#modpack:wilds",
-  "structure_sets": ["moogs_paths:overworld_cairns"],
-  "feature_decorator_sets": ["moogs_paths:forest_flowers_left"],
-  "bush_decorator_sets": [],
+  "structure_sets": ["modpack:meadow_roadside", "modpack:signs_oak", "modpack:pebbles"],
+  "feature_decorator_sets": ["modpack:grass_tufts"],
+  "bush_decorator_sets": ["modpack:leaf_bushes"],
   "origin": {
     "structure_set": ["idas:idas_common", "idas:idas_rare", "idas:idas_small"],
-    "path_count": 1
+    "path_count": 2
   }
 }

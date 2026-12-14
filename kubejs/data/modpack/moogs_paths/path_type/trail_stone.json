@@ -1,0 +1,53 @@
+{
+  "surface_blocks": [
+    {
+      "block": "minecraft:cobblestone",
+      "weight": 3
+    },
+    {
+      "block": "minecraft:gravel",
+      "weight": 2
+    },
+    {
+      "block": "minecraft:mossy_cobblestone",
+      "weight": 2
+    },
+    {
+      "block": "minecraft:andesite",
+      "weight": 1
+    }
+  ],
+  "edge_blocks": [
+    {
+      "block": "minecraft:mossy_cobblestone",
+      "weight": 1
+    },
+    {
+      "block": "minecraft:stone",
+      "weight": 1
+    },
+    {
+      "block": "minecraft:structure_void",
+      "weight": 3
+    }
+  ],
+  "fill_block": "minecraft:cobblestone",
+  "width": {
+    "min": 1,
+    "max": 2
+  },
+  "rigidness": 0.2,
+  "carver": 0.35,
+  "length": {
+    "type": "minecraft:uniform",
+    "value": {
+      "min_inclusive": 140,
+      "max_inclusive": 340
+    }
+  },
+  "fade": {
+    "start_blocks": 4,
+    "end_blocks": 6
+  }
+}
+

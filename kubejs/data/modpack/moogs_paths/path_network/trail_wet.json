@@ -1,0 +1,17 @@
+{
+  "path_type": "modpack:trail_wet",
+  "biomes": "#modpack:paths/wet",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "modpack:wet_roadside",
+    "modpack:signs_birch"
+  ],
+  "feature_decorator_sets": [
+    "modpack:grass_tufts"
+  ],
+  "bush_decorator_sets": [
+    "modpack:mangrove_bushes"
+  ]
+}
+
