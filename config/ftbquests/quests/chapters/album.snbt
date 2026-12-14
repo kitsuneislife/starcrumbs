@@ -99,48 +99,99 @@
 		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_trial.hint}"] }
 		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0142ECD1E77BF493" }
 		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 14.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
-		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 12.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.wilds}"] }
-		{ image: "item:modpack:wayfinder_village", x: 11.625d, y: 11.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.wilds}"] }
-		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_first_flight.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2B92CEC2A70B0520" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_first_chest.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "4F237A70C1552DEB" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_village.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "14991E96DF4846CC" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_dungeon.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "27C93205E3F4A63F" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_relic.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "63CFFBD389B1116B" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_compass.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7FEE9EADD40C106A" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_cartographer.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "174C195C702CB89E" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_waystone.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "517EF7C4A0937B14" }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 12.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.boss_fights}"] }
+		{ image: "item:minecraft:iron_sword", x: 11.625d, y: 11.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.boss_fights}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_umvuthi.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "690BDEFAA39C2A6B" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_wroughtnaut.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "29836F75EB8B5BAD" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_frostmaw.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7533E509826B7A64" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_sculptor.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 13.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7BE1F30B1576B2D7" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_wildfire.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3F1BDA7992580C7E" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_ignis.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "5E890C8F30258A1E" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_monstrosity.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2C69F25BB6508861" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_tyros.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "51D109425E315CE9" }
 		{ image: "modpack:textures/gui/album/page.png", x: 2.625d, y: 20.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
-		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 18.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.archipelago}"] }
-		{ image: "item:minecraft:filled_map", x: 2.625d, y: 17.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.archipelago}"] }
-		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.all_aboard.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7CADE0A901DC953A" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.tinkers_workshop.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7B53BA7A9EB9D879" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.bazaar.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "33FDD67AD811660E" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.warm_night.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "02BA2374EA8EBA56" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.lighthouse_lit.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1CBF0B8A5DD3DEA8" }
-		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.far_shore.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3609740994476C99" }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 18.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.bigger_fights}"] }
+		{ image: "item:minecraft:diamond_sword", x: 2.625d, y: 17.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.bigger_fights}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_dead_king.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6DEE54B0EFBF4FEE" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_wither.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "63DB87BB82B25D18" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_remnant.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "271A1BD7A878AA9F" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_scylla.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "24D3F5F5119B1D0A" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_gaia.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3F2825A910600FC8" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_dragon.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3B8401B18A49D836" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_ender_guardian.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "38906697D3AC2677" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_chaos_guardian.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "249F7C8822F9F649" }
 		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 20.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
-		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 18.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.secrets}"] }
-		{ image: "item:minecraft:spyglass", x: 11.625d, y: 17.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.secrets}"] }
-		{ image: "modpack:textures/gui/album/slot_secret.png", x: 9.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.her_name.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6324990423DE8C20" }
-		{ image: "modpack:textures/gui/album/slot_secret.png", x: 10.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.stargazer.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0B28AEA62617500C" }
-		{ image: "modpack:textures/gui/album/slot_secret.png", x: 12.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.after_rain.hint}"] }
-		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "76E327E10BD22BB3" }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 18.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.biggest_fights}"] }
+		{ image: "item:minecraft:dragon_head", x: 11.625d, y: 17.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.biggest_fights}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_maledictus.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "088E82756084B373" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_leviathan.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "128FF980300C9F46" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_harbinger.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "4819A3AEA999B360" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_machines.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "58E42E2394B6BCEE" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_hunter.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7053B3FEC334BB8D" }
+		{ image: "modpack:textures/gui/album/page.png", x: 2.625d, y: 26.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 24.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.wilds}"] }
+		{ image: "item:modpack:wayfinder_village", x: 2.625d, y: 23.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.wilds}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_first_flight.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2B92CEC2A70B0520" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_first_chest.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "4F237A70C1552DEB" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_village.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "14991E96DF4846CC" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_dungeon.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "27C93205E3F4A63F" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_relic.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "63CFFBD389B1116B" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_compass.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7FEE9EADD40C106A" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_cartographer.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "174C195C702CB89E" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.wilds_waystone.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "517EF7C4A0937B14" }
+		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 26.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 24.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.archipelago}"] }
+		{ image: "item:minecraft:filled_map", x: 11.625d, y: 23.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.archipelago}"] }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.all_aboard.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7CADE0A901DC953A" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.tinkers_workshop.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "7B53BA7A9EB9D879" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 12.5d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.bazaar.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 12.5d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "33FDD67AD811660E" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 14.25d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.warm_night.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 14.25d, y: 25.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "02BA2374EA8EBA56" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 9.0d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.lighthouse_lit.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 9.0d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1CBF0B8A5DD3DEA8" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 10.75d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.far_shore.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 10.75d, y: 27.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3609740994476C99" }
+		{ image: "modpack:textures/gui/album/page.png", x: 2.625d, y: 32.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
+		{ image: "modpack:textures/gui/album/ribbon.png", x: 2.625d, y: 30.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.secrets}"] }
+		{ image: "item:minecraft:spyglass", x: 2.625d, y: 29.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.secrets}"] }
+		{ image: "modpack:textures/gui/album/slot_secret.png", x: 0.0d, y: 31.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.her_name.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 31.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "6324990423DE8C20" }
+		{ image: "modpack:textures/gui/album/slot_secret.png", x: 1.75d, y: 31.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.stargazer.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 31.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0B28AEA62617500C" }
+		{ image: "modpack:textures/gui/album/slot_secret.png", x: 3.5d, y: 31.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.after_rain.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 31.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "76E327E10BD22BB3" }
 		{ image: "modpack:textures/gui/album/cover.png", x: 7.125d, y: -1.9d, width: 1.6d, height: 2.0d, rotation: 0.0d, order: -3, hover: ["{modpack.album.cover}"] }
 		{ image: "modpack:textures/gui/album/cover_gold.png", x: 7.125d, y: -1.9d, width: 1.6d, height: 2.0d, rotation: 0.0d, order: -2, hover: ["{modpack.album.cover.gold}"], dependency: "29CDDD038229EEAA" }
 	]
@@ -590,9 +641,261 @@
 			tasks: [{ id: "12B16CC6FF352805", type: "gamestage", stage: "album_boss_trial" }]
 		}
 		{
-			id: "2B92CEC2A70B0520"
+			id: "690BDEFAA39C2A6B"
 			x: 9.0d
 			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "mowziesmobs:sol_visage"
+			title: "{modpack.quest.album.boss_umvuthi.title}"
+			description: ["{modpack.quest.album.boss_umvuthi.desc0}"]
+			invisible: true
+			tasks: [{ id: "6EC60B5545DB96DA", type: "gamestage", stage: "album_boss_umvuthi" }]
+		}
+		{
+			id: "29836F75EB8B5BAD"
+			x: 10.75d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "mowziesmobs:wrought_helmet"
+			title: "{modpack.quest.album.boss_wroughtnaut.title}"
+			description: ["{modpack.quest.album.boss_wroughtnaut.desc0}"]
+			invisible: true
+			tasks: [{ id: "64927486D89AA9C6", type: "gamestage", stage: "album_boss_wroughtnaut" }]
+		}
+		{
+			id: "7533E509826B7A64"
+			x: 12.5d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:blue_ice"
+			title: "{modpack.quest.album.boss_frostmaw.title}"
+			description: ["{modpack.quest.album.boss_frostmaw.desc0}"]
+			invisible: true
+			tasks: [{ id: "464E6537B1D43E47", type: "gamestage", stage: "album_boss_frostmaw" }]
+		}
+		{
+			id: "7BE1F30B1576B2D7"
+			x: 14.25d
+			y: 13.5d
+			shape: "none"
+			size: 1.0d
+			icon: "modpack:sculptor_call"
+			title: "{modpack.quest.album.boss_sculptor.title}"
+			description: ["{modpack.quest.album.boss_sculptor.desc0}"]
+			invisible: true
+			tasks: [{ id: "6F5319DC7E46EBC4", type: "gamestage", stage: "album_boss_sculptor" }]
+		}
+		{
+			id: "3F1BDA7992580C7E"
+			x: 9.0d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "friendsandfoes:wildfire_crown_fragment"
+			title: "{modpack.quest.album.boss_wildfire.title}"
+			description: ["{modpack.quest.album.boss_wildfire.desc0}"]
+			invisible: true
+			tasks: [{ id: "40405DE9FA7908D2", type: "gamestage", stage: "album_boss_wildfire" }]
+		}
+		{
+			id: "5E890C8F30258A1E"
+			x: 10.75d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:ignitium_ingot"
+			title: "{modpack.quest.album.boss_ignis.title}"
+			description: ["{modpack.quest.album.boss_ignis.desc0}"]
+			invisible: true
+			tasks: [{ id: "7D710341D182721A", type: "gamestage", stage: "album_boss_ignis" }]
+		}
+		{
+			id: "2C69F25BB6508861"
+			x: 12.5d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:monstrous_horn"
+			title: "{modpack.quest.album.boss_monstrosity.title}"
+			description: ["{modpack.quest.album.boss_monstrosity.desc0}"]
+			invisible: true
+			tasks: [{ id: "010A74FCC98272E1", type: "gamestage", stage: "album_boss_monstrosity" }]
+		}
+		{
+			id: "51D109425E315CE9"
+			x: 14.25d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "irons_spellbooks:divine_soulshard"
+			title: "{modpack.quest.album.boss_tyros.title}"
+			description: ["{modpack.quest.album.boss_tyros.desc0}"]
+			invisible: true
+			tasks: [{ id: "4B1B5DB9E3BC5AC8", type: "gamestage", stage: "album_boss_tyros" }]
+		}
+		{
+			id: "6DEE54B0EFBF4FEE"
+			x: 0.0d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "irons_spellbooks:necronomicon_spell_book"
+			title: "{modpack.quest.album.boss_dead_king.title}"
+			description: ["{modpack.quest.album.boss_dead_king.desc0}"]
+			invisible: true
+			tasks: [{ id: "6F7E9F25EE30BFE7", type: "gamestage", stage: "album_boss_dead_king" }]
+		}
+		{
+			id: "63DB87BB82B25D18"
+			x: 1.75d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:wither_skeleton_skull"
+			title: "{modpack.quest.album.boss_wither.title}"
+			description: ["{modpack.quest.album.boss_wither.desc0}"]
+			invisible: true
+			tasks: [{ id: "5273798BEB1E3A17", type: "gamestage", stage: "album_boss_wither" }]
+		}
+		{
+			id: "271A1BD7A878AA9F"
+			x: 3.5d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:remnant_skull"
+			title: "{modpack.quest.album.boss_remnant.title}"
+			description: ["{modpack.quest.album.boss_remnant.desc0}"]
+			invisible: true
+			tasks: [{ id: "6A86C39CEAC4A99F", type: "gamestage", stage: "album_boss_remnant" }]
+		}
+		{
+			id: "24D3F5F5119B1D0A"
+			x: 5.25d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:essence_of_the_storm"
+			title: "{modpack.quest.album.boss_scylla.title}"
+			description: ["{modpack.quest.album.boss_scylla.desc0}"]
+			invisible: true
+			tasks: [{ id: "2E6E65BE16FA4E3A", type: "gamestage", stage: "album_boss_scylla" }]
+		}
+		{
+			id: "3F2825A910600FC8"
+			x: 0.0d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "botania:life_essence"
+			title: "{modpack.quest.album.boss_gaia.title}"
+			description: ["{modpack.quest.album.boss_gaia.desc0}"]
+			invisible: true
+			tasks: [{ id: "1227C54615369795", type: "gamestage", stage: "album_boss_gaia" }]
+		}
+		{
+			id: "3B8401B18A49D836"
+			x: 1.75d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:dragon_breath"
+			title: "{modpack.quest.album.boss_dragon.title}"
+			description: ["{modpack.quest.album.boss_dragon.desc0}"]
+			invisible: true
+			tasks: [{ id: "639FC8A0423362EE", type: "gamestage", stage: "album_boss_dragon" }]
+		}
+		{
+			id: "38906697D3AC2677"
+			x: 3.5d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:gauntlet_of_guard"
+			title: "{modpack.quest.album.boss_ender_guardian.title}"
+			description: ["{modpack.quest.album.boss_ender_guardian.desc0}"]
+			invisible: true
+			tasks: [{ id: "1D92D6407E50A47F", type: "gamestage", stage: "album_boss_ender_guardian" }]
+		}
+		{
+			id: "249F7C8822F9F649"
+			x: 5.25d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "draconicevolution:chaos_shard"
+			title: "{modpack.quest.album.boss_chaos_guardian.title}"
+			description: ["{modpack.quest.album.boss_chaos_guardian.desc0}"]
+			invisible: true
+			tasks: [{ id: "5A5330C1A6C6F0E6", type: "gamestage", stage: "album_boss_chaos_guardian" }]
+		}
+		{
+			id: "088E82756084B373"
+			x: 9.0d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:cursium_ingot"
+			title: "{modpack.quest.album.boss_maledictus.title}"
+			description: ["{modpack.quest.album.boss_maledictus.desc0}"]
+			invisible: true
+			tasks: [{ id: "0EA91AFCA4601795", type: "gamestage", stage: "album_boss_maledictus" }]
+		}
+		{
+			id: "128FF980300C9F46"
+			x: 10.75d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:abyssal_egg"
+			title: "{modpack.quest.album.boss_leviathan.title}"
+			description: ["{modpack.quest.album.boss_leviathan.desc0}"]
+			invisible: true
+			tasks: [{ id: "1CF74F52EA9EA451", type: "gamestage", stage: "album_boss_leviathan" }]
+		}
+		{
+			id: "4819A3AEA999B360"
+			x: 12.5d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:witherite_ingot"
+			title: "{modpack.quest.album.boss_harbinger.title}"
+			description: ["{modpack.quest.album.boss_harbinger.desc0}"]
+			invisible: true
+			tasks: [{ id: "1BDD9E3D6A38B538", type: "gamestage", stage: "album_boss_harbinger" }]
+		}
+		{
+			id: "58E42E2394B6BCEE"
+			x: 14.25d
+			y: 19.5d
+			shape: "none"
+			size: 1.0d
+			icon: "cataclysm:mech_eye"
+			title: "{modpack.quest.album.boss_machines.title}"
+			description: ["{modpack.quest.album.boss_machines.desc0}"]
+			invisible: true
+			tasks: [{ id: "180EC7F00C41ECD9", type: "gamestage", stage: "album_boss_machines" }]
+		}
+		{
+			id: "7053B3FEC334BB8D"
+			x: 9.0d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:golden_helmet"
+			title: "{modpack.quest.album.boss_hunter.title}"
+			description: ["{modpack.quest.album.boss_hunter.desc0}"]
+			invisible: true
+			tasks: [{ id: "575A03A8D5A47EAC", type: "gamestage", stage: "album_boss_hunter" }]
+		}
+		{
+			id: "2B92CEC2A70B0520"
+			x: 0.0d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:feather"
@@ -603,8 +906,8 @@
 		}
 		{
 			id: "4F237A70C1552DEB"
-			x: 10.75d
-			y: 13.5d
+			x: 1.75d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:chest"
@@ -615,8 +918,8 @@
 		}
 		{
 			id: "14991E96DF4846CC"
-			x: 12.5d
-			y: 13.5d
+			x: 3.5d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:bell"
@@ -627,8 +930,8 @@
 		}
 		{
 			id: "27C93205E3F4A63F"
-			x: 14.25d
-			y: 13.5d
+			x: 5.25d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:mossy_stone_bricks"
@@ -639,8 +942,8 @@
 		}
 		{
 			id: "63CFFBD389B1116B"
-			x: 9.0d
-			y: 15.25d
+			x: 0.0d
+			y: 27.25d
 			shape: "none"
 			size: 1.0d
 			icon: "modpack:relic_starglass"
@@ -651,8 +954,8 @@
 		}
 		{
 			id: "7FEE9EADD40C106A"
-			x: 10.75d
-			y: 15.25d
+			x: 1.75d
+			y: 27.25d
 			shape: "none"
 			size: 1.0d
 			icon: "modpack:wayfinder_dungeon"
@@ -663,8 +966,8 @@
 		}
 		{
 			id: "174C195C702CB89E"
-			x: 12.5d
-			y: 15.25d
+			x: 3.5d
+			y: 27.25d
 			shape: "none"
 			size: 1.0d
 			icon: "modpack:wild_chart"
@@ -675,8 +978,8 @@
 		}
 		{
 			id: "517EF7C4A0937B14"
-			x: 14.25d
-			y: 15.25d
+			x: 5.25d
+			y: 27.25d
 			shape: "none"
 			size: 1.0d
 			icon: "waystones:waystone"
@@ -687,8 +990,8 @@
 		}
 		{
 			id: "7CADE0A901DC953A"
-			x: 0.0d
-			y: 19.5d
+			x: 9.0d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "create:propeller"
@@ -699,8 +1002,8 @@
 		}
 		{
 			id: "7B53BA7A9EB9D879"
-			x: 1.75d
-			y: 19.5d
+			x: 10.75d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "tconstruct:tinker_station"
@@ -711,8 +1014,8 @@
 		}
 		{
 			id: "33FDD67AD811660E"
-			x: 3.5d
-			y: 19.5d
+			x: 12.5d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:red_banner"
@@ -723,8 +1026,8 @@
 		}
 		{
 			id: "02BA2374EA8EBA56"
-			x: 5.25d
-			y: 19.5d
+			x: 14.25d
+			y: 25.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:glowstone_dust"
@@ -735,8 +1038,8 @@
 		}
 		{
 			id: "1CBF0B8A5DD3DEA8"
-			x: 0.0d
-			y: 21.25d
+			x: 9.0d
+			y: 27.25d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:redstone_lamp"
@@ -747,8 +1050,8 @@
 		}
 		{
 			id: "3609740994476C99"
-			x: 1.75d
-			y: 21.25d
+			x: 10.75d
+			y: 27.25d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:spyglass"
@@ -759,8 +1062,8 @@
 		}
 		{
 			id: "6324990423DE8C20"
-			x: 9.0d
-			y: 19.5d
+			x: 0.0d
+			y: 31.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:name_tag"
@@ -771,8 +1074,8 @@
 		}
 		{
 			id: "0B28AEA62617500C"
-			x: 10.75d
-			y: 19.5d
+			x: 1.75d
+			y: 31.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:spyglass"
@@ -783,8 +1086,8 @@
 		}
 		{
 			id: "76E327E10BD22BB3"
-			x: 12.5d
-			y: 19.5d
+			x: 3.5d
+			y: 31.5d
 			shape: "none"
 			size: 1.0d
 			icon: "minecraft:prismarine_crystals"

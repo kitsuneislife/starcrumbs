@@ -150,6 +150,8 @@ ItemEvents.rightClicked(CREATURES_SCULPTOR_CALL, event => {
     event.item.shrink(1)
     player.setStatusMessage(Text.translate('modpack.creatures.sculptor.arrives').gold())
     player.server.runCommandSilent(`execute as ${player.username} at @s run playsound minecraft:item.goat_horn.sound.1 player @a ~ ~ ~ 1 0.8`)
+    // His album sticker (D-441): meeting him is the deed, test or fight.
+    if (global.littleStar && global.littleStar.album) global.littleStar.album.award(player, 'boss_sculptor')
   } catch (err) {
     console.error(`creatures_bosses: the Sculptor's call failed: ${err}`)
   }
