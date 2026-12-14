@@ -31,7 +31,7 @@
 - [knowledge/hub-endgame.md](knowledge/hub-endgame.md): the post-game: monument, Ascension endless gate, tiers and board, boss party scaling, AE2 megaprojects (P9 L10).
 - [knowledge/hub-workshop.md](knowledge/hub-workshop.md): the Workshop automation hub, its Act II row and the layout bands per lote (P10 L12).
 - [knowledge/progression-chains.md](knowledge/progression-chains.md): every cross-mod progression chain, act by act, and the moon calendar of night events (P10).
-- [knowledge/polish-p12.md](knowledge/polish-p12.md): P12 sky and HUD polish: GoG sky, moon calendar in the sky, act planets, Better Clouds, the corner HUD, client polish mods and tooltip frames (D-380 to D-384).
+- [knowledge/polish-p12.md](knowledge/polish-p12.md): P12 sky and HUD polish: GoG sky, moon calendar in the sky, act planets, Better Clouds, the corner HUD, client polish mods and tooltip frames (D-380 to D-385).
 - [knowledge/little-star.md](knowledge/little-star.md): Littlestar (Estrelinha): her story, synthesized voice, sticker album, rewards and companion; commands and the in-game test checklist (D-241, built).
 - [knowledge/world-archipelago.md](knowledge/world-archipelago.md): the Archipelago design (D-242): close player islands around the hub, wild floating islands with Integrated structures, loot "sideways, never ahead".
 - [knowledge/expansion-p13.md](knowledge/expansion-p13.md): P13 charter: five lotes (terrain, Commons, structures, Wilds loot, ambience) and the L29 integration.
