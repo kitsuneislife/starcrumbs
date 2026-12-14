@@ -1,0 +1,77 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  layout_index = 0
+}
+
+menu_background {
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/starcrumbs/bg_day.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = starcrumbs_logo
+  source = [source:local]/config/fancymenu/assets/starcrumbs/logo.png
+  anchor_point = top-centered
+  x = -150
+  y = 10
+  width = 300
+  height = 100
+  stay_on_screen = true
+}
+
+element {
+  element_type = splash_text
+  instance_identifier = starcrumbs_splash
+  source_mode = text_file
+  source = [source:local]/config/fancymenu/assets/starcrumbs/splashes.txt
+  base_color = #3B2A4AFF
+  rotation = -20.0
+  scale = 1.0
+  shadow = false
+  bouncing = true
+  refresh = false
+  anchor_point = top-centered
+  x = 110
+  y = 80
+  width = 100
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+

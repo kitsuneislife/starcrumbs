@@ -11,8 +11,9 @@ text and the corner radius stays at 4 GUI pixels.
   uv run --with pillow tools/art/menu_art.py VANILLA_GUI_DIR [repo_root] [preview_dir]
 VANILLA_GUI_DIR holds widgets.png and slider.png from the 1.20.1 client jar
 (assets/minecraft/textures/gui). Writes kubejs/assets/minecraft/textures/gui/,
-config/fancymenu/assets/starcrumbs/bar_track.png and bar_fill.png (the loading bar,
-nine-slice border 4 GUI px) and a preview sheet (default tools/art/out/menu/, git-ignored).
+config/fancymenu/assets/starcrumbs/bar_track.png and bar_fill.png (the 200x10 GUI px
+loading bar; FancyMenu draws them whole and crops the fill, its nine-slice borders
+would be in texels, too big at 4x) and a preview sheet (default tools/art/out/menu/, git-ignored).
 """
 import sys
 from pathlib import Path
@@ -92,8 +93,8 @@ def main():
 
     assets = ROOT / "config" / "fancymenu" / "assets" / "starcrumbs"
     assets.mkdir(parents=True, exist_ok=True)
-    track = sticker(32, 10, BAR_TRACK, radius=4.0)
-    fill = sticker(32, 10, BAR_FILL, radius=4.0)
+    track = sticker(200, 10, BAR_TRACK, radius=4.0)
+    fill = sticker(200, 10, BAR_FILL, radius=4.0)
     track.save(assets / "bar_track.png")
     fill.save(assets / "bar_fill.png")
 

@@ -53,6 +53,82 @@ file = "config/dimdungeons-common-r207.toml"
 hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
 [[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "c2f9e5104e8e438006358247711f75c4ec27f26772ad40246eaca20508cfb543"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/bar_fill.png"
+hash = "cfeed8ab236bd88b64c87988ed55cf2fe6601c0c6df1878fa8efeb47fe5d5f27"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/bar_track.png"
+hash = "5dea9c217a27cd9c51211e43ab1839cf3a22bf8264882baedf117596c382e34a"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/bg_day.png"
+hash = "0b77f2d7aa06b723b8be530ef94bf3bdc80a8ecfa253390138c6f6afa8aeb353"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/bg_night.png"
+hash = "a9168706780371ef465cbdd43c7e4d45f5609f1cd120bedb7720ddce4d39bf25"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/icon_16.png"
+hash = "b62141b657308c36b093049618e291726b4907e89bca27c976af37f1d19fa1ae"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/icon_256.png"
+hash = "24acf79aedb0301da6c0f420a512b6d6cdf9cd99025ee5f8439516cc32579be4"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/icon_32.png"
+hash = "e51e2a57a72eaf7f40ff101f647ef1197fb7efc2c8657489de7c860315cec6d2"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/logo.png"
+hash = "53b2bd213e67215b2522452e010d3dcaf5511ea759cf9e01dbf1ce545e55549d"
+
+[[files]]
+file = "config/fancymenu/assets/starcrumbs/splashes.txt"
+hash = "a53e53ae3cfa8d87ae0299620c8b3507e135548a44a165cac06ef1d7f89ca606"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "31c56b145ff0e8dc9747498c4c9e125c00ef1598391554d6768bd07491db9d6e"
+
+[[files]]
+file = "config/fancymenu/customization/generic_dirt_message_screen.txt"
+hash = "0ad7ebc39c3e22e29cf8bcf28b30b0bc3ba99429521ec2599c44530d1fbd18ad"
+
+[[files]]
+file = "config/fancymenu/customization/level_loading_screen.txt"
+hash = "03c8f14a7db2ecf7bdd1dd6ccb663234eac9b5da16c66c1945dcd3246e5c123f"
+
+[[files]]
+file = "config/fancymenu/customization/loading_overlay.txt"
+hash = "db88a87afbdd9d856dedcf5a846964fdd882522086667a01f2f650aa9ee86fe5"
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen.txt"
+hash = "66e0cee59737ae038ab711280f2078322a9d9bda5d9db3471fd0dea49116fc00"
+
+[[files]]
+file = "config/fancymenu/customization/progress_screen.txt"
+hash = "1076124787ba13169675f66e22ae64c38396be0a5f6323c48d9fcb4114238345"
+
+[[files]]
+file = "config/fancymenu/customization/receiving_level_screen.txt"
+hash = "8d2f228f34d0d956171d5151e058034c36a7289c1d790594bf11526550494a7d"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen.txt"
+hash = "f06cee590ceb40c193cf593db17b5cf9d29914a2afeb0f06556497fd5787afb4"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "82ff3010319ca74fe41b7c4acebc23b93f794268e072a9598d7ad4d857ccb55a"
+
+[[files]]
 file = "config/farmersdelight-common.toml"
 hash = "bc6f1081c7f27d982905884380ac22e4c61832dd469563c4993cf40d69cfa169"
 
@@ -2495,6 +2571,11 @@ hash = "bd39c958001bcdf13acd853692e21d57c34b199ffb5343a14f38eb657a84d65b"
 metafile = true
 
 [[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "06fa5b6eda399646a4d57953b6a21578811364c68843888732e742db90ac0b61"
+metafile = true
+
+[[files]]
 file = "mods/embeddium.pw.toml"
 hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
@@ -2517,6 +2598,11 @@ metafile = true
 [[files]]
 file = "mods/extended-ae.pw.toml"
 hash = "5736f5e97d55b11b47aba1ef93c9c15bfcd107223aa9026a181212d26485c80a"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "00ac8500047ee3d68d529fb2acbf57be3c0f622531ab0434bf192b2d3760937e"
 metafile = true
 
 [[files]]
@@ -2640,6 +2726,11 @@ hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "646e07186d74573a2fbe26164fb39f037ae614c9ddcda21e969603d825d2aae5"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "4ddbcb4b40cfb767f4b57e031c9e7c2aabd99b3ee172e9639f79367428f1fd0c"
 metafile = true
@@ -2677,6 +2768,11 @@ metafile = true
 [[files]]
 file = "mods/mega.pw.toml"
 hash = "d9d3fe576eb7a4e3a2c7c08ecade6a000ca15cc07a1fe9444d2a37cce8f27f2f"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "c9f8bce06b85e4dbfdaecc7d0930bf7f4fabccc7967f867b7eb7acb8dd5b77a7"
 metafile = true
 
 [[files]]

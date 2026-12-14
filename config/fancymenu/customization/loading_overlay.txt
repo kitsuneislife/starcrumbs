@@ -1,0 +1,62 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  is_enabled = true
+}
+
+menu_background {
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/starcrumbs/bg_night.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = starcrumbs_loading_logo
+  source = [source:local]/config/fancymenu/assets/starcrumbs/logo.png
+  anchor_point = mid-centered
+  x = -120
+  y = -70
+  width = 240
+  height = 80
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = starcrumbs_loading_bar
+  background_texture = [source:local]/config/fancymenu/assets/starcrumbs/bar_track.png
+  background_nine_slice = false
+  bar_texture = [source:local]/config/fancymenu/assets/starcrumbs/bar_fill.png
+  bar_nine_slice = false
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"game_loading_progress"}
+  smooth_filling_animation = true
+  anchor_point = mid-centered
+  x = -100
+  y = 30
+  width = 200
+  height = 10
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
