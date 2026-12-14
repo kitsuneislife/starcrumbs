@@ -17,6 +17,10 @@ archipelago gen -900 400 -388
 archipelago gen 1300 -1500 1812
 netherbiomes gen 3000 3000 3512
 endbiomes gen 5000 -5000 5512
+# Parity and jigsaw planning: structure starts (no terrain) in a 1 km square
+# of the Wilds. On the same seed the counts must match between runs; a change
+# means a mod changed world generation. The ms is the jigsaw planning cost.
+archipelago census 1024 -3072 1024
 # Load: hold a 9x9 chunk square in the Wilds and on the home grid for 30 s.
 forceload add 1300 1300 1428 1428
 forceload add 0 0 128 128

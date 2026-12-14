@@ -192,7 +192,7 @@ try {
         $first = & $stamp (Get-Content logs\latest.log -TotalCount 1)
         $doneAt = & $stamp ((Select-String -Path logs\latest.log -Pattern 'Done \([\d.]+s\)!' | Select-Object -First 1).Line)
         if ($first -and $doneAt) { Write-Host ('  startup to Done: {0:N1} s' -f ($doneAt - $first).TotalSeconds) }
-        Select-String -Path logs\latest.log -Pattern '(archipelago|netherbiomes|endbiomes) (gen|mspt)|TPS from last|Tick durations|Memory usage|CPU usage' -Context 0, 1 |
+        Select-String -Path logs\latest.log -Pattern '(archipelago|netherbiomes|endbiomes) (gen|mspt)|archipelago census |TPS from last|Tick durations|Memory usage|CPU usage' -Context 0, 1 |
             ForEach-Object {
                 Write-Host ('  ' + ($_.Line -replace '^.*?\]: ', ''))
                 if ($_.Line -match 'TPS from|Tick durations|Memory usage|CPU usage') { $_.Context.PostContext | ForEach-Object { Write-Host ('    ' + ($_ -replace '^.*?\]: ', '').Trim()) } }
