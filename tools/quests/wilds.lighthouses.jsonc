@@ -1,0 +1,66 @@
+// The Wilds lighthouses (D-390 to D-393, docs/knowledge/hub-wilds.md
+// "Lighthouses"): four lighthouse islets just past the ring of home islands,
+// each with a Global waystone that is a one-way door to the Wilds edge in its
+// direction. The door opens with Act II, because the Wilds are an Act II trip
+// for the progression audit (tools/audit/progression.d/l26.jsonc). Stages come
+// from kubejs/server_scripts/lighthouses.js (lighthouse_visited,
+// lighthouse_all, wilds_far_shore); the keeper quest gives lighthouse_keeper.
+{
+  "extends": "wilds",
+  "quests": [
+    {
+      "key": "lighthouse",
+      "x": 0, "y": -2, "shape": "hexagon", "optional": true,
+      "icon": "minecraft:redstone_lamp",
+      "deps": ["call", "act1_spark/smeltery"],
+      "title": { "en": "The Lighthouse Keeper", "pt": "O Faroleiro" },
+      "description": {
+        "en": [
+          "Four lighthouses stand just past the ring of home islands, one at each point of the compass. At dusk their lamps wake and sweep the sky; look for the turning light from your island.",
+          "Visit one to become its keeper. After that, using a lighthouse waystone carries you over the void to a safe island at the edge of the Wilds, in that lighthouse's direction.",
+          "&7To get there: /skyblock spawn to the hub, then pick a Light in the hub waystone (or fly the gap). Sneak while using a lighthouse waystone to open its normal menu. To come home from the Wilds, use any waystone and pick \"The Commons\".&r",
+          "&7On a Star Shower night, stars fall where you land.&r"
+        ],
+        "pt": [
+          "Quatro faróis ficam logo depois do anel de ilhas, um em cada ponto da bússola. Ao anoitecer as lâmpadas acordam e varrem o céu; procure a luz girando da sua ilha.",
+          "Visite um para virar o faroleiro. Daí em diante, usar a pedra-guia de um farol leva você por cima do vazio até uma ilha segura na borda das Terras Selvagens, na direção daquele farol.",
+          "&7Para chegar: /skyblock spawn até o hub, depois escolha um Farol na pedra-guia do hub (ou atravesse o vão). Agache ao usar a pedra-guia de um farol para abrir o menu normal. Para voltar das Terras Selvagens, use qualquer pedra-guia e escolha \"The Commons\".&r",
+          "&7Numa noite de Chuva de Estrelas, estrelas caem onde você pousa.&r"
+        ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "lighthouse_visited" } ],
+      "rewards": [
+        { "type": "command", "command": "/kubejs stages add {p} lighthouse_keeper", "elevate": true, "silent": true },
+        { "type": "item", "item": "modpack:wild_chart" },
+        { "type": "item", "item": "minecraft:bread", "count": 8 },
+        { "type": "xp", "value": 30 }
+      ]
+    },
+    {
+      "key": "four_lights",
+      "x": 2, "y": -2, "shape": "circle", "optional": true,
+      "icon": "minecraft:lightning_rod",
+      "deps": ["lighthouse"],
+      "title": { "en": "All Four Lights", "pt": "Os Quatro Faróis" },
+      "description": {
+        "en": [ "Sail from every lighthouse once: north, east, south and west. Four edges of the same wild sky." ],
+        "pt": [ "Parta de cada farol uma vez: norte, leste, sul e oeste. Quatro bordas do mesmo céu selvagem." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "lighthouse_all" } ],
+      "rewards": [ { "type": "item", "item": "minecraft:music_disc_far" }, { "type": "xp", "value": 100 } ]
+    },
+    {
+      "key": "far_shore",
+      "x": 1, "y": -3.5, "shape": "diamond", "optional": true,
+      "icon": "minecraft:spyglass",
+      "deps": ["lighthouse"],
+      "title": { "en": "The Far Shore", "pt": "A Margem Distante" },
+      "description": {
+        "en": [ "Stand on an island 2500 blocks from the hub. Out there the lighthouses are only a story you tell." ],
+        "pt": [ "Pise numa ilha a 2500 blocos do hub. Lá longe os faróis são só uma história que você conta." ]
+      },
+      "tasks": [ { "type": "gamestage", "stage": "wilds_far_shore" } ],
+      "rewards": [ { "type": "item", "item": "modpack:wild_chart", "count": 2 }, { "type": "xp", "value": 150 } ]
+    }
+  ]
+}

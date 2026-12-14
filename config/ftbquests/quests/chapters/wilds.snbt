@@ -190,6 +190,45 @@
 			tasks: [{ id: "5868C924155E35E2", type: "gamestage", stage: "wilds_waystone" }]
 			rewards: [{ id: "09990496758515E8", type: "xp", xp: 50 }]
 		}
+		{
+			id: "0FB252E97DDE2A9A"
+			x: 0.0d
+			y: -2.0d
+			shape: "hexagon"
+			icon: "minecraft:redstone_lamp"
+			title: "{modpack.quest.wilds.lighthouse.title}"
+			description: ["{modpack.quest.wilds.lighthouse.desc0}", "{modpack.quest.wilds.lighthouse.desc1}", "{modpack.quest.wilds.lighthouse.desc2}", "{modpack.quest.wilds.lighthouse.desc3}"]
+			dependencies: ["56C691D67349A49C", "2200197409C56117"]
+			optional: true
+			tasks: [{ id: "77DD8AF9AE524A78", type: "gamestage", stage: "lighthouse_visited" }]
+			rewards: [{ id: "315AB8BDDD0A921E", type: "command", command: "/kubejs stages add {p} lighthouse_keeper", elevate_perms: true, team_reward: false, silent: true }, { id: "2A6A1763AC8BE252", type: "item", item: "modpack:wild_chart", count: 1 }, { id: "130C81D97EDBF9E9", type: "item", item: "minecraft:bread", count: 8 }, { id: "1D8308D0600F3207", type: "xp", xp: 30 }]
+		}
+		{
+			id: "041A58EC77BF0344"
+			x: 2.0d
+			y: -2.0d
+			shape: "circle"
+			icon: "minecraft:lightning_rod"
+			title: "{modpack.quest.wilds.four_lights.title}"
+			description: ["{modpack.quest.wilds.four_lights.desc0}"]
+			dependencies: ["0FB252E97DDE2A9A"]
+			optional: true
+			tasks: [{ id: "3FB6E6FB6CD36892", type: "gamestage", stage: "lighthouse_all" }]
+			rewards: [{ id: "177BBA34400D5C00", type: "item", item: "minecraft:music_disc_far", count: 1 }, { id: "4A46610DCD4C66E0", type: "xp", xp: 100 }]
+		}
+		{
+			id: "2AE71C6E81612CFD"
+			x: 1.0d
+			y: -3.5d
+			shape: "diamond"
+			icon: "minecraft:spyglass"
+			title: "{modpack.quest.wilds.far_shore.title}"
+			description: ["{modpack.quest.wilds.far_shore.desc0}"]
+			dependencies: ["0FB252E97DDE2A9A"]
+			optional: true
+			tasks: [{ id: "612C178DAA50D455", type: "gamestage", stage: "wilds_far_shore" }]
+			rewards: [{ id: "10E0842F84166BB0", type: "item", item: "modpack:wild_chart", count: 2 }, { id: "6C74EAB9E06B382B", type: "xp", xp: 150 }]
+		}
 	]
 	quest_links: [ ]
 }

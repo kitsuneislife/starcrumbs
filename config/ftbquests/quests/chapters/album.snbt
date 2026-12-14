@@ -126,6 +126,10 @@
 		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "33FDD67AD811660E" }
 		{ image: "modpack:textures/gui/album/slot.png", x: 5.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.warm_night.hint}"] }
 		{ image: "modpack:textures/gui/album/sticker.png", x: 5.25d, y: 19.5d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "02BA2374EA8EBA56" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 0.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.lighthouse_lit.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "1CBF0B8A5DD3DEA8" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.far_shore.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 21.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "3609740994476C99" }
 		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 20.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
 		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 18.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.secrets}"] }
 		{ image: "item:minecraft:spyglass", x: 11.625d, y: 17.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.secrets}"] }
@@ -714,6 +718,30 @@
 			description: ["{modpack.quest.album.warm_night.desc0}"]
 			invisible: true
 			tasks: [{ id: "62C417A0076AFEF9", type: "gamestage", stage: "album_warm_night" }]
+		}
+		{
+			id: "1CBF0B8A5DD3DEA8"
+			x: 0.0d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:redstone_lamp"
+			title: "{modpack.quest.album.lighthouse_lit.title}"
+			description: ["{modpack.quest.album.lighthouse_lit.desc0}"]
+			invisible: true
+			tasks: [{ id: "7FD2E5AA3F1B88F9", type: "gamestage", stage: "album_lighthouse_lit" }]
+		}
+		{
+			id: "3609740994476C99"
+			x: 1.75d
+			y: 21.25d
+			shape: "none"
+			size: 1.0d
+			icon: "minecraft:spyglass"
+			title: "{modpack.quest.album.far_shore.title}"
+			description: ["{modpack.quest.album.far_shore.desc0}"]
+			invisible: true
+			tasks: [{ id: "23D859F2DCC6E978", type: "gamestage", stage: "album_far_shore" }]
 		}
 		{
 			id: "6324990423DE8C20"

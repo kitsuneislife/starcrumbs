@@ -288,6 +288,16 @@
       "title": { "en": "A Warm Night", "pt": "Uma Noite Morna" },
       "hint": { "en": "Stay out in the grass on a summer night.", "pt": "Fica na grama numa noite de verão." },
       "line": { "en": "Shh... crickets. Are those fireflies?", "pt": "Shh... grilos. Aquilo são vaga-lumes?" } },
+    { "key": "lighthouse_lit", "page": "archipelago", "icon": "minecraft:redstone_lamp",
+      "trigger": { "stage": "lighthouse_trip" },
+      "title": { "en": "Where the Light Points", "pt": "Para Onde a Luz Aponta" },
+      "hint": { "en": "Sail from a lighthouse to the Wilds.", "pt": "Parte de um farol para as Terras Selvagens." },
+      "line": { "en": "Whoosh! The lighthouse threw us!", "pt": "Vuuush! O farol jogou a gente!" } },
+    { "key": "far_shore", "page": "archipelago", "icon": "minecraft:spyglass",
+      "trigger": { "stage": "wilds_far_shore" },
+      "title": { "en": "The Far Shore", "pt": "A Margem Distante" },
+      "hint": { "en": "Stand 2500 blocks from the hub.", "pt": "Pisa a 2500 blocos do hub." },
+      "line": { "en": "Home is a tiny dot now. Wave!", "pt": "A casa virou um pontinho. Dá tchau!" } },
 
     // ------------------------------------------------------------ secrets
     { "key": "her_name", "page": "secrets", "icon": "minecraft:name_tag", "secret": true,
