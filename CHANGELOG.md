@@ -3,6 +3,9 @@
 All notable changes to the pack. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow semver.
 
 ## [Unreleased]
+
+## [0.3.0] - 2026-12-14
+Every tool is Tinkers now, saplings grow when you crouch, and lava drips are faster to multiply. Existing worlds keep working.
 ### Added
 - Squat Grow: sneak repeatedly next to a sapling to grow it faster. Only saplings, so crops still follow the seasons (D-526).
 - Two stone and two clay make a dripstone block, and the stonecutter splits one into four pointed dripstones, so you can run several lava drips at once (D-528).
