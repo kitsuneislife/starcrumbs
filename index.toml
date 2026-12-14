@@ -33,6 +33,10 @@ file = "config/cataclysm-common.toml"
 hash = "9113868bf60fa36145c0d1030f16fa5b9a4b10fb619519e8e3d9286db1b323e0"
 
 [[files]]
+file = "config/chunksfadein.properties"
+hash = "096f804ff18708ff42936cc7d8b52682fd0e2e7512f3bfbfa6df6710ad04b707"
+
+[[files]]
 file = "config/cosycritters.json"
 hash = "e3741388f9627a902f5ac9f3cd57bb7236535ac13c6a8a065951ff0f3720ac2b"
 
@@ -145,6 +149,10 @@ file = "config/grassiergrass-client.toml"
 hash = "dae6afb8840ec9eb51fa64b6ea03f5724f1082c6a48294bb57ff8d0f0e0b7c63"
 
 [[files]]
+file = "config/immersiveui.yaml"
+hash = "6f47fb17a59c432a2eb210ce9636531c75dd9c25f02e18d655dc876c6f1c6513"
+
+[[files]]
 file = "config/integrated_villages-forge-1_20.toml"
 hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
@@ -163,6 +171,10 @@ hash = "e392c33b7f08309120bc31ad5e63f47ed45085ba35d009ad06ed072bd32ecb10"
 [[files]]
 file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
+
+[[files]]
+file = "config/obscuria/loot_journal-client.toml"
+hash = "36b1ed453773f26fa2b761f39f727385dd78f1d67bdc4c61cc6dff7602225b7d"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -235,6 +247,18 @@ hash = "ad90a78bec26f61683317cbcc42be30275e0d8d8a1cf0e4e1b45f99806a63544"
 [[files]]
 file = "config/tombstone-server.toml"
 hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
+
+[[files]]
+file = "config/tooltipoverhaul/custom_frames.json"
+hash = "024c9f7a8fce3ced8974e3fc77b84908e7391f586069cd87989eb272784c37a6"
+
+[[files]]
+file = "config/tooltipoverhaul/custom_frames.json.defaults.json"
+hash = "5150f6322f6c941ab22c26ca395bf4a94ca5a9df0e3104db9b7bed6ff1639f7c"
+
+[[files]]
+file = "config/tooltipoverhaul/tooltipoverhaul.toml"
+hash = "e2b0a27b6ba6ec918a09a856d4e980bbc8ecf1a929ff1d1988e11a58b09db553"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -547,6 +571,34 @@ hash = "92fa73503082b304a77d8c146b1bebb04c6f56aa681bdfc00443ff23372b5ba5"
 [[files]]
 file = "kubejs/assets/modpack/textures/item/wild_chart.png"
 hash = "21ca459da2f30136fedcfc8a495f687b30e7aca2ec5c82b6ac60ba107e2185f0"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act1_frame.png"
+hash = "719dec13ea6d2eb715126aff44b42fed1b38cdd1a465230b0a2d99ffddd04261"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act2_frame.png"
+hash = "f6dbcad2df6b46e7509d80f7d23cd7a0fd82b434b623243864a4ec1c3069a564"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act3_frame.png"
+hash = "355909ac3ed529d59a21e3bd162bc08297b7bd965559683d89b89ca311d261a1"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act4_frame.png"
+hash = "8d53728428df2c8813134fd6825c1ec8cc8bf9f0b3519d7eda5c95f9b4413fac"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act5_frame.png"
+hash = "51fbd01d9931365afa15b99ea769e9446df78d9d855d9be4d13f5f0a3396b0fb"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act6_frame.png"
+hash = "05165d23b3e5dff5fff779c1d6f58b4f3cc8ba62388e59c820d1b7e3d43a9074"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/littlestar_frame.png"
+hash = "225d51829eacda7a9ab3ea369c68315365158b777f70628b400a7c236fc3b9db"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -2498,6 +2550,11 @@ hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
 metafile = true
 
 [[files]]
+file = "mods/chunks-fade-in.pw.toml"
+hash = "12527c5501841e6aeb787ddfdd38287c73e944d4ab01a1a216cd5c2a37c2e054"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
@@ -2643,6 +2700,11 @@ hash = "7e46c4f7183e122b18e0539bdc2a10554647bee36af197894c0919a33cc06276"
 metafile = true
 
 [[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "30fdfebd69586a1ccad63720bf885341977de93b75624088175e3006dcf0950b"
+metafile = true
+
+[[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
 hash = "01eb0f86cfd5aabede980df14b7eb80518d6cecd0113eae1e0caeffd62b74141"
 metafile = true
@@ -2708,6 +2770,11 @@ hash = "d1d2f471ef09edfebf48ee7e52f4586152b5960ed585b87c0fe73a4a6f1bdf3a"
 metafile = true
 
 [[files]]
+file = "mods/immersive-ui.pw.toml"
+hash = "db67b75db18d2ce8bebe92b72f5d5a3f64de4077edfd4439e8f633517c6f53c1"
+metafile = true
+
+[[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "a908fe2cad31045ceffbdc0fc3a7f0179faf404383e654def9f16d24316e8012"
 metafile = true
@@ -2770,6 +2837,11 @@ metafile = true
 [[files]]
 file = "mods/lionfish-api.pw.toml"
 hash = "f3b6b7cd660a91a34a4e18010c9eaacaeb7ff306cadfee14431fa25a15b041ec"
+metafile = true
+
+[[files]]
+file = "mods/loot-journal.pw.toml"
+hash = "bb05935c9b37dfd19da8ea28ff4287a78f677ebd2270917a531289c5738db9d4"
 metafile = true
 
 [[files]]
@@ -2918,6 +2990,11 @@ hash = "517915b57bfe0877d5c252e0f79084b545627770082ccdbe769c39b4031378b9"
 metafile = true
 
 [[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "9f5ca44365c6b2dc73cf90e7c201a881a60a71060dace6bc963d052941d8204e"
+metafile = true
+
+[[files]]
 file = "mods/skyblock-builder.pw.toml"
 hash = "24a6f971c37b4d8c0649bdc76758e0a65ee7306961697adc031d0519e0283dcd"
 metafile = true
@@ -2980,6 +3057,11 @@ metafile = true
 [[files]]
 file = "mods/tinkers-with-enchants.pw.toml"
 hash = "c49cdb921c1759fb6b25748ddbd7aff7e3f8c45a4e14618a7a1a50a97e7eaf67"
+metafile = true
+
+[[files]]
+file = "mods/tooltip-overhaul.pw.toml"
+hash = "cc67d28f4f0f2a7d2da67905bc537f925e6a7b7dc9f6968f5d2b989a2cca8b0e"
 metafile = true
 
 [[files]]

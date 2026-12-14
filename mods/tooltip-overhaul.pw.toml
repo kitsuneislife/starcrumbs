@@ -1,0 +1,13 @@
+name = "Tooltip Overhaul"
+filename = "tooltipoverhaul-forge-1.20.1-2.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vRFcG5n6/versions/WX25SJDP/tooltipoverhaul-forge-1.20.1-2.2.0.jar"
+hash-format = "sha512"
+hash = "26a9eacbc3570c3f27e9fe536494d3f8c524e099e7d67919ca67166732367f84d65c6c9063d3feb7f65c66a73595bc4a348456879306561de524d42a2cc61704"
+
+[update]
+[update.modrinth]
+mod-id = "vRFcG5n6"
+version = "WX25SJDP"

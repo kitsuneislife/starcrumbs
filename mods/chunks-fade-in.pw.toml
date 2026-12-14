@@ -1,0 +1,13 @@
+name = "Chunks fade in"
+filename = "chunksfadein-forge-3.0.30-1.20.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/JaNmzvA8/versions/NvAjiNUA/chunksfadein-forge-3.0.30-1.20.jar"
+hash-format = "sha512"
+hash = "2b9f2e5c16de1a35ca3df664405b46f4e94f6e6b713e2eb5b8a55e4d9caf5e9b763bd8e33334a6b2bbdc18899a1496b3f9f438c897d943e07535622f1668bc7b"
+
+[update]
+[update.modrinth]
+mod-id = "JaNmzvA8"
+version = "NvAjiNUA"

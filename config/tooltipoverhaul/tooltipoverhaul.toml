@@ -1,0 +1,43 @@
+# Tooltip Overhaul global style (client only). Any key left out is filled with
+# the mod's default on first launch. The per-item frames live in
+# custom_frames.json beside this file; why: docs/knowledge/decisions.md D-383.
+
+[preview]
+# No 3D item or armor-stand model beside the tooltip: it crowds JEI and the
+# quest book, and our frames already carry the item's story.
+TIERED_ITEMS_RENDERER = false
+ARMOR_ITEMS_RENDERER = false
+
+[general]
+# FTB Quests draws its own item tooltips; leave them plain.
+FTB_QUESTS_ITEM_TOOLTIPS = false
+
+[layout]
+TOOLTIP_LAYOUT = "classic"
+
+[style]
+# Vanilla's plum-black, so plain tooltips look like Minecraft and the KubeJS
+# purpose lines keep their contrast.
+DEFAULT_BACKGROUND_COLOR = "#F0100010"
+SHOW_TOOLTIP_SHADOW = true
+
+[icon]
+# Plain tooltips keep a still icon; each frame family in custom_frames.json
+# picks its own icon background and appear animation (D-385).
+ICON_APPEAR_ANIMATION = "none"
+
+[animations]
+TOOLTIP_APPEAR_ANIMATION = "fade"
+TOOLTIP_ANIMATION_DURATION = 0.12
+TOOLTIP_ANIMATE_ON_SWITCH = false
+
+[effects]
+# No global effects or vignettes: sparkle is earned per frame family.
+EFFECTS = ""
+VIGNETTES = ""
+# Effects draw over the background but under the text, icon and frame, so
+# every family's motion stays behind readable text (D-385).
+EFFECTS_BEHIND_TEXT = true
+# Players who want stillness turn this on in the mod's config screen; it
+# freezes effects and icon and tooltip motion, frame overrides included.
+REDUCED_MOTION = false

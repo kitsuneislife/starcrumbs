@@ -1,0 +1,852 @@
+{
+  "templates": {
+    "base": {
+      "showSecondPanel": false,
+      "gradientType": "custom",
+      "borderType": "gradient"
+    },
+
+    "littlestar": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/littlestar_frame.png",
+      "gradientColors": ["#FFF1A8", "#FFD966", "#D9952B"],
+      "borderType": "glint",
+      "innerFrameCornerType": "gem",
+      "dividerLineType": "gradient_ornament",
+      "dividerLineColor": "#FFD23A",
+      "titleAlignment": "middle",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#90FFD966",
+      "iconAppearAnimation": "hover_pop",
+      "iconRotatingSpeed": 0.6,
+      "tooltipAppearAnimation": "unfold",
+      "specialEffect": "floating_stars,stars",
+      "effectSettings": {
+        "floating_stars": { "colors": ["#FFF1A8", "#BFEFFF", "#FFFFFF"], "density": 0.8, "speed": 0.6,
+          "twinkleSpeed": 1.4, "twinkleDepth": 0.8, "size": 1.0, "glow": 1.4 },
+        "stars": { "colors": ["#FFFFFF", "#FFE9A8", "#BFEFFF"], "density": 0.5, "speed": 0.7,
+          "starPoints": 5, "burstDuration": 1.6, "size": 1.2, "thickness": 1.0, "glow": 1.6 }
+      },
+      "vignettes": [
+        "(ellipse, top_middle, #55FFD966, 0.55, 0, 0)",
+        "(circular, bottom_right, #35BFEFFF, 0.35, 0, 0)",
+        "(circular, bottom_left, #30FFF1A8, 0.3, 0, 0)"
+      ]
+    },
+
+    "act": {
+      "extends": "base",
+      "innerFrameCornerType": "bevel",
+      "dividerLineType": "ornament",
+      "iconBackgroundType": "focus",
+      "iconAppearAnimation": "zoom"
+    },
+    "act1": {
+      "extends": "act",
+      "texture": "modpack:textures/tooltip/act1_frame.png",
+      "gradientColors": ["#A9DCFF", "#5AA6EC", "#17458F"],
+      "dividerLineColor": "#5AA6EC",
+      "iconBackgroundColor": "#605AA6EC",
+      "specialEffect": "ripples",
+      "effectSettings": { "ripples": { "colors": ["#A9DCFF", "#5AA6EC", "#E6F6FF"], "density": 0.6, "speed": 0.6,
+        "waveCount": 2, "expansion": 1.2, "thickness": 0.8, "glow": 0.8 } },
+      "vignettes": ["(ellipse, bottom_middle, #405AA6EC, 0.5, 0, 0)"]
+    },
+    "act2": {
+      "extends": "act",
+      "texture": "modpack:textures/tooltip/act2_frame.png",
+      "gradientColors": ["#FFB43C", "#8F8F9E", "#4A4A57"],
+      "dividerLineColor": "#FF7A14",
+      "iconBackgroundColor": "#60FF7A14",
+      "specialEffect": "cinder",
+      "effectSettings": { "cinder": { "colors": ["#FFE0A0", "#FFB43C", "#FF7A14"], "density": 0.6, "speed": 0.7,
+        "trailLength": 0.8, "turbulence": 0.8, "size": 0.9, "glow": 1.2 } },
+      "vignettes": ["(ellipse, bottom_middle, #45FF7A14, 0.5, 0, 0)"]
+    },
+    "act3": {
+      "extends": "act",
+      "texture": "modpack:textures/tooltip/act3_frame.png",
+      "gradientColors": ["#D8FFA3", "#97D94F", "#2F6A1C"],
+      "dividerLineColor": "#8FE04A",
+      "iconBackgroundColor": "#6097D94F",
+      "iconAppearAnimation": "bounce",
+      "specialEffect": "bubbles",
+      "effectSettings": { "bubbles": { "colors": ["#D8FFA3", "#97D94F", "#B8F0FF"], "density": 0.6, "speed": 0.6,
+        "size": 1.1, "travel": 0.8, "turbulence": 1.2, "stretch": 1.2, "thickness": 1.0 } },
+      "vignettes": ["(ellipse, bottom_middle, #4097D94F, 0.5, 0, 0)"]
+    },
+    "act4": {
+      "extends": "act",
+      "texture": "modpack:textures/tooltip/act4_frame.png",
+      "gradientColors": ["#8AF4FF", "#E07050", "#8A1C1C"],
+      "dividerLineColor": "#E07050",
+      "iconBackgroundColor": "#60E07050",
+      "specialEffect": "wisps",
+      "effectSettings": { "wisps": { "colors": ["#8AF4FF", "#E07050", "#FFFFFF"], "density": 0.5, "speed": 0.6,
+        "trailLength": 1.2, "size": 0.9, "glow": 1.2 } },
+      "vignettes": ["(ellipse, bottom_middle, #508A1C1C, 0.55, 0, 0)"]
+    },
+    "act5": {
+      "extends": "act",
+      "texture": "modpack:textures/tooltip/act5_frame.png",
+      "gradientColors": ["#FFFBE8", "#FFC23C", "#B84A08"],
+      "dividerLineColor": "#FFB050",
+      "iconBackgroundColor": "#60FFC23C",
+      "specialEffect": "sunbeams",
+      "effectSettings": { "sunbeams": { "colors": ["#FFFBE8", "#FFD08A", "#FFC23C"], "density": 0.7, "speed": 0.5,
+        "bandWidth": 1.2, "slant": 0.55, "glow": 1.0 } },
+      "vignettes": ["(ellipse, top_middle, #45FFC23C, 0.55, 0, 0)"]
+    },
+    "act6": {
+      "extends": "act",
+      "texture": "modpack:textures/tooltip/act6_frame.png",
+      "gradientColors": ["#E6D0F8", "#B88AD8", "#5A2A78"],
+      "dividerLineColor": "#B88AD8",
+      "iconBackgroundColor": "#60B88AD8",
+      "specialEffect": "nebula",
+      "effectSettings": { "nebula": { "colors": ["#E6D0F8", "#B88AD8", "#2A1438"], "density": 0.7, "speed": 0.5,
+        "orbitRadius": 1.0, "twist": 1.2 } },
+      "vignettes": ["(ellipse, bottom_middle, #505A2A78, 0.55, 0, 0)"]
+    },
+
+    "boss": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/battle_frame.png",
+      "gradientColors": ["#FF8A6A", "#C8281A", "#4A0A0A"],
+      "dividerLineColor": "#C8281A",
+      "innerFrameCornerType": "notch",
+      "iconBackgroundType": "void",
+      "iconAppearAnimation": "vibration",
+      "specialEffect": "rim_light",
+      "effectSettings": { "rim_light": { "colors": ["#FF8A6A", "#C8281A", "#FFD0C0"], "speed": 0.7,
+        "arcLength": 1.0, "thickness": 1.0 } },
+      "vignettes": ["(ellipse, bottom_middle, #60C8281A, 0.6, 0, 0)"]
+    },
+    "cataclysm": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/cataclysm_frame.png",
+      "borderType": "static",
+      "gradientColors": ["#3D3A5E", "#3D3A5E", "#3D3A5E"],
+      "dividerLineColor": "#6A66A0",
+      "innerFrameCornerType": "cut",
+      "iconBackgroundType": "void",
+      "iconAppearAnimation": "zoom_snap",
+      "specialEffect": "steel_shining",
+      "effectSettings": { "steel_shining": { "density": 1.0, "thickness": 1.0, "bandWidth": 0.74579644, "dutyCycle": 0.4 } },
+      "vignettes": ["(ellipse, bottom_middle, #80383A47, 0.59186405, 0, -39)"]
+    },
+    "king": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/king_frame.png",
+      "gradientColors": ["#FFF0A0", "#FFC83A", "#8A5A0A"],
+      "borderType": "glint",
+      "dividerLineType": "gradient_ornament",
+      "dividerLineColor": "#FFC83A",
+      "innerFrameCornerType": "gem",
+      "titleAlignment": "middle",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#80FFC83A",
+      "iconAppearAnimation": "rotate_zoom",
+      "iconRotatingSpeed": 0.4,
+      "tooltipAppearAnimation": "emerge",
+      "specialEffect": "fireworks",
+      "effectSettings": { "fireworks": { "colors": ["#FFE08A", "#FFC83A", "#FFF8E8"], "density": 0.3, "speed": 0.5,
+        "burstDuration": 1.6, "trailLength": 0.8, "size": 0.8, "thickness": 0.8, "glow": 1.2 } },
+      "vignettes": ["(ellipse, top_middle, #50FFD23A, 0.6, 0, 0)"]
+    },
+    "frost": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/frost_frame.png",
+      "gradientColors": ["#F2FAFF", "#A9CEEF", "#3A6A9A"],
+      "dividerLineColor": "#A9CEEF",
+      "innerFrameCornerType": "inner",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#70BFEFFF",
+      "iconAppearAnimation": "tilt_wave",
+      "specialEffect": "snowfall",
+      "effectSettings": { "snowfall": { "colors": ["#F2F3F5", "#BDCADA", "#A9CEEF"], "density": 0.7, "speed": 0.5,
+        "rotationSpeed": 0.6, "turbulence": 0.6, "size": 1.1, "glow": 0.8 } },
+      "vignettes": ["(ellipse, top_middle, #45BFEFFF, 0.6, 0, 0)"]
+    },
+    "fire": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/fire_frame.png",
+      "gradientColors": ["#FFE08A", "#FF7A2A", "#7A1A04"],
+      "dividerLineColor": "#FF7A2A",
+      "innerFrameCornerType": "thick",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#70FF7A2A",
+      "iconAppearAnimation": "pulse",
+      "specialEffect": "eruption",
+      "effectSettings": { "eruption": { "colors": ["#FF7A2A", "#FFD36B", "#FFF4C8"], "density": 0.5, "speed": 0.7,
+        "trailLength": 0.8, "turbulence": 0.8, "size": 0.9, "glow": 1.2 } },
+      "vignettes": ["(ellipse, bottom_middle, #55FF6A1F, 0.6, 0, 0)"]
+    },
+    "soul": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/neon_fire_frame.png",
+      "gradientColors": ["#D8FFFA", "#5FE8D8", "#0E4A5A"],
+      "dividerLineColor": "#5FE8D8",
+      "innerFrameCornerType": "thick",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#705FE8D8",
+      "iconAppearAnimation": "pulse",
+      "specialEffect": "echo",
+      "effectSettings": { "echo": { "colors": ["#5FE8D8", "#8ECFE4", "#E8FFFC"], "speed": 0.5,
+        "expansion": 1.0, "thickness": 0.8, "distortion": 0.6 } },
+      "vignettes": ["(ellipse, bottom_middle, #505FE8D8, 0.55, 0, 0)"]
+    },
+
+    "dungeon": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/greek_temple_frame.png",
+      "gradientColors": ["#F0D890", "#B89A5A", "#5A4628"],
+      "dividerLineColor": "#B89A5A",
+      "iconBackgroundType": "slot_border",
+      "iconBorderColor": "#B89A5A",
+      "iconAppearAnimation": "go_down",
+      "specialEffect": "searchlights",
+      "effectSettings": { "searchlights": { "colors": ["#FFF4D0", "#F0D890", "#FFFFFF"], "density": 0.5, "speed": 0.5,
+        "bandWidth": 0.8, "glow": 0.8 } },
+      "vignettes": ["(ellipse, top_middle, #40F0D890, 0.55, 0, 0)"]
+    },
+    "market": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/emerald_frame.png",
+      "gradientColors": ["#9AF0B0", "#2FBF6A", "#0E5A2E"],
+      "dividerLineColor": "#2FBF6A",
+      "iconBackgroundType": "slot",
+      "iconBackgroundColor": "#502FBF6A",
+      "iconAppearAnimation": "hover_pop",
+      "specialEffect": "opal",
+      "effectSettings": { "opal": { "colors": ["#77DDA0", "#2FBF6A", "#D8FFE6"], "speed": 0.5,
+        "fieldScale": 1.2, "sharpness": 0.8, "intensity": 0.5 } }
+    },
+    "wilds": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/skyland_frame.png",
+      "gradientColors": ["#DFF4FF", "#8AC8F0", "#3A6A9A"],
+      "dividerLineColor": "#8AC8F0",
+      "iconBackgroundType": "focus",
+      "iconBackgroundColor": "#508AC8F0",
+      "iconAppearAnimation": "pendulum",
+      "specialEffect": "comets",
+      "effectSettings": { "comets": { "colors": ["#DFF4FF", "#8AC8F0", "#FFF1C8"], "density": 0.4, "speed": 0.6,
+        "direction": 200, "trailLength": 1.4, "turbulence": 0.5, "size": 0.9, "thickness": 0.9, "glow": 1.0 } },
+      "vignettes": ["(ellipse, top_middle, #408AC8F0, 0.55, 0, 0)"]
+    },
+    "waystone": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/medieval_crossroads_frame.png",
+      "gradientColors": ["#F0D8C0", "#B0583A", "#4A1E14"],
+      "dividerLineColor": "#C8603A",
+      "iconBackgroundType": "focus",
+      "iconBackgroundColor": "#50A86AE0",
+      "iconAppearAnimation": "fan_in",
+      "specialEffect": "spiral",
+      "effectSettings": { "spiral": { "colors": ["#C8A8FF", "#8AE0F0", "#F0E8FF"], "density": 0.5, "speed": 0.5,
+        "twist": 1.2, "size": 0.9, "thickness": 0.8 } },
+      "vignettes": ["(ellipse, bottom_middle, #40A86AE0, 0.5, 0, 0)"]
+    },
+
+    "arsenal": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/guns_and_wires_frame.png",
+      "gradientColors": ["#E0E0E8", "#8A8A9A", "#2A2A34"],
+      "dividerLineColor": "#C87A3A",
+      "innerFrameCornerType": "block",
+      "iconBackgroundType": "slot_border",
+      "iconBorderColor": "#C87A3A",
+      "iconAppearAnimation": "barrel_roll",
+      "specialEffect": "missiles",
+      "effectSettings": { "missiles": { "colors": ["#FFC994", "#DA8967", "#B9BBC4"], "density": 0.3, "speed": 0.6,
+        "trailLength": 1.0, "turbulence": 0.6, "size": 0.8, "thickness": 0.8, "glow": 0.8 } },
+      "vignettes": ["(ellipse, bottom_middle, #40C87A3A, 0.5, 0, 0)"]
+    },
+
+    "spell": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/pure_alchemy_frame.png",
+      "gradientColors": ["#F0D8FF", "#A86AE0", "#4A2478"],
+      "dividerLineColor": "#A86AE0",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#60A86AE0",
+      "iconAppearAnimation": "rotate",
+      "vignettes": ["(ellipse, bottom_middle, #40A86AE0, 0.5, 0, 0)"]
+    },
+    "gaia": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/angelical_frame.png",
+      "gradientColors": ["#FFFFFF", "#F2B8E8", "#8A4A90"],
+      "dividerLineColor": "#F2B8E8",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#70F2B8E8",
+      "iconAppearAnimation": "hover_pop",
+      "specialEffect": "white_dust",
+      "effectSettings": { "white_dust": { "colors": ["#FFFFFF", "#F2B8E8", "#FFF0FA"], "density": 0.7, "speed": 0.6,
+        "glyphSize": 1.0 } },
+      "vignettes": ["(ellipse, top_middle, #45F2B8E8, 0.55, 0, 0)"]
+    },
+    "terra": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/garden_frame.png",
+      "gradientColors": ["#C8F8A8", "#3FBF4A", "#145A1E"],
+      "dividerLineColor": "#3FBF4A",
+      "iconBackgroundType": "focus",
+      "iconBackgroundColor": "#503FBF4A",
+      "iconAppearAnimation": "zoom",
+      "specialEffect": "aurora",
+      "effectSettings": { "aurora": { "colors": ["#6CDFB8", "#3FBF4A", "#C8F8A8"], "speed": 0.5,
+        "curtainHeight": 1.0, "fieldScale": 1.2, "glow": 0.8 } },
+      "vignettes": ["(ellipse, top_middle, #403FBF4A, 0.55, 0, 0)"]
+    },
+    "flora": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/flower_frame.png",
+      "gradientColors": ["#FFF4B0", "#C8D870", "#4A6A1E"],
+      "dividerLineColor": "#C8D870",
+      "backgroundCornerType": "rounded",
+      "innerFrameCornerType": "rounded",
+      "iconBackgroundType": "focus",
+      "iconBackgroundColor": "#50FFE680",
+      "iconAppearAnimation": "pendulum",
+      "specialEffect": "fireflies",
+      "effectSettings": { "fireflies": { "colors": ["#FFF2B8", "#D8E86A", "#FFF2B8"], "density": 0.6, "speed": 0.5,
+        "twinkleSpeed": 1.0, "twinkleDepth": 0.8, "orbitRadius": 0.8, "glow": 1.2 } },
+      "vignettes": ["(ellipse, bottom_middle, #40FFE680, 0.5, 0, 0)"]
+    },
+
+    "wyvern": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/amethyst_frame.png",
+      "gradientColors": ["#D8B8FF", "#8A4AE0", "#3A1A6A"],
+      "dividerLineColor": "#8A4AE0",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#608A4AE0",
+      "iconAppearAnimation": "zoom_snap",
+      "specialEffect": "astral",
+      "effectSettings": { "astral": { "colors": ["#D8B8FF", "#8A4AE0", "#FFFFFF"], "density": 0.8, "speed": 0.5,
+        "sharpness": 0.8, "fieldScale": 1.2 } }
+    },
+    "draconic": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/draconic_fire_frame.png",
+      "gradientColors": ["#FFE0A0", "#FF8A1A", "#7A2A04"],
+      "dividerLineColor": "#FF8A1A",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#70FF8A1A",
+      "iconAppearAnimation": "zoom_snap",
+      "specialEffect": "firebreath",
+      "effectSettings": { "firebreath": { "colors": ["#FF6A1F", "#FFC23A", "#FFF5C2"], "density": 0.4, "speed": 0.6,
+        "turbulence": 0.8, "size": 0.9, "thickness": 0.9, "glow": 1.0 } },
+      "vignettes": ["(ellipse, bottom_middle, #50FF8A1A, 0.55, 0, 0)"]
+    },
+    "chaotic": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/demonic_frame.png",
+      "gradientColors": ["#FF6A6A", "#8A0E1E", "#1A0206"],
+      "dividerLineColor": "#C8142A",
+      "iconBackgroundType": "void",
+      "iconAppearAnimation": "vibration",
+      "specialEffect": "storm",
+      "effectSettings": { "storm": { "colors": ["#FF4A5A", "#C8142A", "#FFD0D8"], "density": 0.5, "speed": 0.6,
+        "forks": 2, "turbulence": 1.0, "thickness": 0.8, "glow": 1.2 } },
+      "vignettes": ["(ellipse, bottom_middle, #60C8142A, 0.6, 0, 0)"]
+    },
+    "energy": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/plasma_lamp_frame.png",
+      "gradientColors": ["#C8FFF0", "#3AD8B0", "#0E4A40"],
+      "dividerLineColor": "#3AD8B0",
+      "dividerLineType": "dashed",
+      "innerFrameCornerType": "cut",
+      "backgroundCornerType": "notch",
+      "iconBackgroundType": "glow",
+      "iconBackgroundColor": "#603AD8B0",
+      "iconAppearAnimation": "pulse",
+      "specialEffect": "lasers",
+      "effectSettings": { "lasers": { "colors": ["#3AD8B0", "#B8FFF4", "#FFFFFF"], "density": 0.3, "speed": 0.5,
+        "size": 0.8, "thickness": 0.7, "glow": 1.0 } },
+      "vignettes": ["(ellipse, bottom_middle, #403AD8B0, 0.5, 0, 0)"]
+    },
+    "reactor": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/nuclear_alarm_frame.png",
+      "gradientColors": ["#E8FF8A", "#7AD03A", "#2A4A0E"],
+      "dividerLineColor": "#9CFF3A",
+      "dividerLineType": "dashed",
+      "innerFrameCornerType": "cut",
+      "backgroundCornerType": "notch",
+      "iconBackgroundType": "slot_border",
+      "iconBorderColor": "#9CFF3A",
+      "iconAppearAnimation": "vibration",
+      "specialEffect": "sonar",
+      "effectSettings": { "sonar": { "colors": ["#9CFF3A", "#E8FF8A", "#FFFFFF"], "speed": 0.6,
+        "waveSpacing": 1.2, "originX": 0.5, "originY": 0.85, "thickness": 0.8, "glow": 1.0 } },
+      "vignettes": ["(ellipse, bottom_middle, #4A9CFF3A, 0.55, 0, 0)"]
+    },
+    "storage": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/futuristic_frame.png",
+      "gradientColors": ["#C8F0FF", "#3AA8FF", "#0E2A5A"],
+      "dividerLineColor": "#3AA8FF",
+      "dividerLineType": "dashed",
+      "innerFrameCornerType": "cut",
+      "backgroundCornerType": "notch",
+      "iconBackgroundType": "slot_border",
+      "iconBorderColor": "#3AA8FF",
+      "iconAppearAnimation": "fan_in",
+      "specialEffect": "matrix",
+      "effectSettings": { "matrix": { "colors": ["#3AA8FF", "#0E4A8A", "#C8F0FF"], "density": 0.4, "speed": 0.5,
+        "size": 0.8 } },
+      "vignettes": ["(ellipse, top_middle, #403AA8FF, 0.55, 0, 0)"]
+    },
+
+    "create_gear": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/gear_frame.png",
+      "gradientColors": ["#F8E0A0", "#C8963A", "#5A3A14"],
+      "dividerLineColor": "#C8963A",
+      "dividerLineType": "dotted",
+      "innerFrameCornerType": "weld",
+      "iconBackgroundType": "slot",
+      "iconBackgroundColor": "#50C8963A",
+      "iconAppearAnimation": "rotate",
+      "specialEffect": "metal_shining",
+      "effectSettings": { "metal_shining": { "colors": ["#F8E0A0", "#FFECCB", "#FFF3DC"], "density": 0.6, "speed": 0.5,
+        "bandWidth": 0.8, "slant": 0.55, "dutyCycle": 0.3 } }
+    },
+    "create_steam": {
+      "extends": "create_gear",
+      "texture": "tooltipoverhaul:textures/overlay/steampunk_frame.png",
+      "gradientColors": ["#FFD8A8", "#D07A2A", "#5A2A0A"],
+      "dividerLineColor": "#D07A2A",
+      "iconAppearAnimation": "go_down",
+      "specialEffect": "bubbles",
+      "effectSettings": { "bubbles": { "colors": ["#E8E8F0", "#C0C0CC", "#FFFFFF"], "density": 0.4, "speed": 0.6,
+        "size": 1.3, "travel": 1.4, "turbulence": 1.6, "stretch": 1.0, "thickness": 0.6 } }
+    },
+    "create_tool": {
+      "extends": "create_gear",
+      "texture": "tooltipoverhaul:textures/overlay/construction_punk_frame.png",
+      "gradientColors": ["#FFF0A0", "#E0B020", "#5A4A0A"],
+      "dividerLineColor": "#E0B020",
+      "iconAppearAnimation": "flip",
+      "specialEffect": "speed_lines",
+      "effectSettings": { "speed_lines": { "colors": ["#FFF0A0", "#E0B020", "#FFFFFF"], "density": 0.4, "speed": 0.6,
+        "trailLength": 1.0, "thickness": 0.7, "glow": 0.6 } }
+    },
+
+    "kitchen": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/gummy_bear_frame.png",
+      "gradientColors": ["#FFE0EC", "#FF8AB4", "#8A2A4A"],
+      "dividerLineColor": "#FF8AB4",
+      "dividerLineType": "dotted",
+      "backgroundCornerType": "rounded",
+      "innerFrameCornerType": "rounded",
+      "iconBackgroundType": "slot",
+      "iconBackgroundColor": "#50FF9EC4",
+      "iconAppearAnimation": "bounce",
+      "specialEffect": "hearts",
+      "effectSettings": { "hearts": { "colors": ["#FF4D6D", "#FF9EC4", "#FFFFFF"], "density": 0.3, "speed": 0.5 } },
+      "vignettes": ["(circular, bottom_right, #40FF9EC4, 0.35, 0, 0)"]
+    },
+    "mob_drop": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/zombie_brain_frame.png",
+      "gradientColors": ["#E0F0C0", "#7AA04A", "#2A3A14"],
+      "dividerLineColor": "#C87080",
+      "iconBackgroundType": "slot",
+      "iconBackgroundColor": "#407AA04A",
+      "iconAppearAnimation": "tilt_wave",
+      "specialEffect": "fireflies_2",
+      "effectSettings": { "fireflies_2": { "colors": ["#CFDF83", "#7AA04A", "#E0F0C0"], "density": 0.4, "speed": 0.5,
+        "twinkleSpeed": 0.8, "twinkleDepth": 0.7, "turbulence": 0.8, "glow": 0.8 } },
+      "vignettes": ["(ellipse, bottom_middle, #407AA04A, 0.5, 0, 0)"]
+    },
+    "caveman": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/cavemen_frame.png",
+      "gradientColors": ["#E8D0A8", "#A07A4A", "#4A3218"],
+      "dividerLineColor": "#A07A4A",
+      "iconBackgroundType": "slot",
+      "iconBackgroundColor": "#40A07A4A",
+      "iconAppearAnimation": "skew",
+      "specialEffect": "cinder",
+      "effectSettings": { "cinder": { "colors": ["#FFD08A", "#FF8A3A", "#9C4840"], "density": 0.3, "speed": 0.5,
+        "trailLength": 0.6, "turbulence": 1.0, "size": 0.8, "glow": 0.8 } }
+    },
+
+    "tinkers": {
+      "extends": "base",
+      "dividerLineColor": "#B0B0C0",
+      "iconBackgroundType": "slot_border",
+      "iconAppearAnimation": "skew",
+      "specialEffect": "metal_shining",
+      "effectSettings": { "metal_shining": { "density": 0.5, "speed": 0.5, "bandWidth": 0.7, "dutyCycle": 0.25 } }
+    }
+  },
+
+  "frames": [
+    { "id": "littlestar", "extends": "littlestar", "priority": 30,
+      "items": ["modpack:fallen_star", "modpack:star_lamp"] },
+
+    { "id": "last_gate_pearl", "extends": "act6", "priority": 26,
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:last_gate"],
+      "specialEffect": "galaxy",
+      "effectSettings": { "galaxy": { "colors": ["#4A2080", "#B88AD8", "#FFFFDD"], "density": 0.8, "speed": 0.5,
+        "armCount": 3, "twist": 1.4, "twinkleSpeed": 1.0, "twinkleDepth": 0.8, "glow": 1.2 } } },
+
+    { "id": "king_trophies", "extends": "king", "priority": 24,
+      "items": [
+        "minecraft:dragon_egg",
+        "dimdungeons:item_trophy_1", "dimdungeons:item_trophy_2", "dimdungeons:item_trophy_3",
+        "dimdungeons:item_trophy_4", "dimdungeons:item_trophy_5", "dimdungeons:item_trophy_6",
+        "dimdungeons:item_trophy_7", "dimdungeons:item_trophy_8"
+      ] },
+
+    { "id": "boss_trophies", "extends": "boss", "priority": 22,
+      "items": [
+        "minecraft:nether_star", "minecraft:dragon_head",
+        "mowziesmobs:wrought_helmet", "mowziesmobs:wrought_axe", "mowziesmobs:sol_visage",
+        "mowziesmobs:earthrend_gauntlet",
+        "friendsandfoes:totem_of_illusion", "friendsandfoes:wildfire_crown", "friendsandfoes:wildfire_crown_fragment",
+        "mutantmonsters:hulk_hammer", "mutantmonsters:creeper_shard",
+        "mutantmonsters:mutant_skeleton_skull", "mutantmonsters:endersoul_hand",
+        "cataclysm:ignitium_ingot", "cataclysm:cursium_ingot", "cataclysm:witherite_ingot",
+        "cataclysm:ancient_metal_ingot", "cataclysm:black_steel_ingot", "cataclysm:enderite_ingot",
+        "cataclysm:void_core", "cataclysm:monstrous_horn",
+        "cataclysm:essence_of_the_storm", "cataclysm:chain_of_soul_binding",
+        "cataclysm:void_eye", "cataclysm:flame_eye", "cataclysm:monstrous_eye", "cataclysm:abyss_eye",
+        "cataclysm:storm_eye", "cataclysm:desert_eye", "cataclysm:cursed_eye", "cataclysm:mech_eye"
+      ] },
+
+    { "id": "arsenal", "extends": "arsenal", "priority": 22,
+      "items": [
+        "cataclysm:laser_gatling", "cataclysm:wither_assault_shoulder_weapon", "cataclysm:void_assault_shoulder_weapon",
+        "create:potato_cannon", "mowziesmobs:blowgun"
+      ] },
+
+    { "id": "cataclysm_gear", "extends": "cataclysm", "priority": 21,
+      "items": [
+        "cataclysm:the_incinerator", "cataclysm:soul_render", "cataclysm:ceraunus", "cataclysm:astrape",
+        "cataclysm:gauntlet_of_guard", "cataclysm:gauntlet_of_bulwark", "cataclysm:gauntlet_of_maelstrom",
+        "cataclysm:monstrous_helm", "cataclysm:bone_reptile_helmet", "cataclysm:bone_reptile_chestplate",
+        "cataclysm:ignitium_helmet", "cataclysm:ignitium_chestplate", "cataclysm:ignitium_elytra_chestplate",
+        "cataclysm:ignitium_leggings", "cataclysm:ignitium_boots",
+        "cataclysm:cursium_helmet", "cataclysm:cursium_chestplate", "cataclysm:cursium_leggings", "cataclysm:cursium_boots",
+        "cataclysm:meat_shredder", "cataclysm:zweiender", "cataclysm:the_annihilator",
+        "cataclysm:tidal_claws", "cataclysm:coral_spear", "cataclysm:coral_bardiche", "cataclysm:ancient_spear",
+        "cataclysm:cursed_bow", "cataclysm:wrath_of_the_desert", "cataclysm:final_fractal",
+        "cataclysm:bulwark_of_the_flame", "cataclysm:black_steel_targe", "cataclysm:azure_sea_shield",
+        "cataclysm:infernal_forge", "cataclysm:void_forge", "cataclysm:blazing_grips", "cataclysm:sticky_gloves",
+        "cataclysm:sandstorm_in_a_bottle"
+      ] },
+
+    { "id": "act1_spark", "extends": "act1", "priority": 20,
+      "items": ["tconstruct:smeltery_controller", "tconstruct:seared_melter", "tconstruct:seared_heater"] },
+    { "id": "act2_smeltery", "extends": "act2", "priority": 20,
+      "items": ["create:andesite_alloy", "create:andesite_casing", "tconstruct:rose_gold_ingot"] },
+    { "id": "act3_slime_brass", "extends": "act3", "priority": 20,
+      "items": [
+        "modpack:nether_sigil", "modpack:incomplete_nether_sigil",
+        "tconstruct:slimesteel_ingot", "create:brass_ingot", "create:brass_casing",
+        "botania:rune_water", "botania:rune_fire", "botania:rune_earth", "botania:rune_air",
+        "botania:rune_spring", "botania:rune_summer", "botania:rune_autumn", "botania:rune_winter",
+        "botania:rune_mana"
+      ] },
+    { "id": "act4_nether", "extends": "act4", "priority": 20,
+      "items": ["tconstruct:cobalt_ingot", "tconstruct:amethyst_bronze_ingot", "modpack:blazing_heart", "modpack:wakening_ember"] },
+    { "id": "act5_blaze", "extends": "act5", "priority": 20,
+      "items": [
+        "tconstruct:manyullyn_ingot", "tconstruct:hepatizon_ingot", "tconstruct:queens_slime_ingot",
+        "tconstruct:knightslime_ingot", "tconstruct:cinderslime_ingot",
+        "minecraft:netherite_upgrade_smithing_template", "minecraft:end_portal_frame",
+        "create:precision_mechanism"
+      ] },
+    { "id": "act6_end", "extends": "act6", "priority": 20,
+      "items": [
+        "minecraft:elytra", "minecraft:shulker_shell", "tconstruct:ender_slime_ball",
+        "draconicevolution:draconium_ingot", "draconicevolution:awakened_draconium_ingot",
+        "modpack:molten_draconium", "modpack:molten_awakened_draconium"
+      ] },
+
+    { "id": "frost", "extends": "frost", "priority": 19,
+      "items": [
+        "irons_spellbooks:ice_staff", "irons_spellbooks:ice_spell_book", "irons_spellbooks:frozen_bone",
+        "irons_spellbooks:permafrost_shard", "irons_spellbooks:frostward_ring", "irons_spellbooks:affinity_ring_ice",
+        "irons_spellbooks:ice_rune", "irons_spellbooks:ice_venom_vial", "irons_spellbooks:frosted_helve",
+        "irons_spellbooks:cryomancer_helmet", "irons_spellbooks:cryomancer_chestplate",
+        "irons_spellbooks:cryomancer_leggings", "irons_spellbooks:cryomancer_boots",
+        "cataclysm_spellbooks:frozen_tablet", "cataclysm_spellbooks:frozen_knowledge_fragment",
+        "mowziesmobs:ice_crystal", "friendsandfoes:totem_of_freezing", "friendsandfoes:penguin_feather",
+        "artifacts:snowshoes"
+      ] },
+    { "id": "nether_fire", "extends": "fire", "priority": 19,
+      "items": [
+        "minecraft:blaze_rod", "minecraft:ghast_tear", "minecraft:magma_cream",
+        "create:blaze_burner", "create:blaze_cake",
+        "tconstruct:blaze_head", "cataclysm:blazing_bone",
+        "artifacts:fire_gauntlet", "artifacts:flame_pendant", "artifacts:obsidian_skull",
+        "irons_spellbooks:blaze_spell_book", "irons_spellbooks:firebrand", "irons_spellbooks:fireward_ring",
+        "irons_spellbooks:affinity_ring_fire", "irons_spellbooks:fire_rune", "irons_spellbooks:cinder_essence",
+        "irons_spellbooks:fire_cloth", "irons_spellbooks:infernal_sorcerer_chestplate",
+        "quark:flamerang"
+      ] },
+    { "id": "nether_soul", "extends": "soul", "priority": 19,
+      "items": [
+        "tconstruct:soulsteel_ingot", "tconstruct:soulsteel_block", "quark:soul_bead",
+        "irons_spellbooks:cinderous_soul_rune", "irons_spellbooks:cinderous_soulcaller",
+        "irons_spellbooks:divine_soulshard", "cataclysm_spellbooks:soul_brazier"
+      ] },
+
+    { "id": "dungeon_keys", "extends": "dungeon", "priority": 18,
+      "items": [
+        "dimdungeons:item_portal_key", "dimdungeons:item_key_level1", "dimdungeons:item_key_level2",
+        "dimdungeons:item_key_teleporter", "dimdungeons:item_key_build",
+        "dimdungeons:item_blank_advanced_key", "dimdungeons:item_blank_teleporter_key",
+        "dimdungeons:item_blank_build_key", "dimdungeons:item_blank_theme_key",
+        "cataclysm:strange_key", "gateways:gate_pearl"
+      ] },
+    { "id": "market", "extends": "market", "priority": 18,
+      "items": ["minecraft:emerald"] },
+    { "id": "wilds", "extends": "wilds", "priority": 18,
+      "items": [
+        "modpack:relic_wind_feather", "modpack:relic_starglass", "modpack:relic_clockwork_heart",
+        "modpack:relic_moon_idol", "modpack:relic_drift_crown",
+        "modpack:wayfinder_village", "modpack:wayfinder_dungeon", "modpack:wild_chart"
+      ] },
+    { "id": "waystones", "extends": "waystone", "priority": 18,
+      "items": [
+        "waystones:waystone", "waystones:mossy_waystone", "waystones:sandy_waystone",
+        "waystones:deepslate_waystone", "waystones:blackstone_waystone", "waystones:end_stone_waystone",
+        "waystones:sharestone", "waystones:white_sharestone", "waystones:orange_sharestone",
+        "waystones:magenta_sharestone", "waystones:light_blue_sharestone", "waystones:yellow_sharestone",
+        "waystones:lime_sharestone", "waystones:pink_sharestone", "waystones:gray_sharestone",
+        "waystones:light_gray_sharestone", "waystones:cyan_sharestone", "waystones:purple_sharestone",
+        "waystones:blue_sharestone", "waystones:brown_sharestone", "waystones:green_sharestone",
+        "waystones:red_sharestone", "waystones:black_sharestone", "waystones:scoped_sharestone",
+        "waystones:portstone", "waystones:warp_stone", "waystones:warp_scroll", "waystones:bound_scroll",
+        "waystones:return_scroll", "waystones:attuned_shard", "waystones:crumbling_attuned_shard",
+        "waystones:warp_dust"
+      ] },
+
+    { "id": "draconic_chaotic", "extends": "chaotic", "priority": 16,
+      "items": [
+        "draconicevolution:chaotic_core", "draconicevolution:chaos_shard", "draconicevolution:large_chaos_frag",
+        "draconicevolution:chaotic_axe", "draconicevolution:chaotic_bow", "draconicevolution:chaotic_chestpiece",
+        "draconicevolution:chaotic_hoe", "draconicevolution:chaotic_pickaxe", "draconicevolution:chaotic_shovel",
+        "draconicevolution:chaotic_staff", "draconicevolution:chaotic_sword", "draconicevolution:chaotic_capacitor"
+      ] },
+    { "id": "draconic_draconic", "extends": "draconic", "priority": 16,
+      "items": [
+        "draconicevolution:awakened_core", "draconicevolution:dragon_heart",
+        "draconicevolution:draconic_axe", "draconicevolution:draconic_bow", "draconicevolution:draconic_chestpiece",
+        "draconicevolution:draconic_hoe", "draconicevolution:draconic_pickaxe", "draconicevolution:draconic_shovel",
+        "draconicevolution:draconic_staff", "draconicevolution:draconic_sword", "draconicevolution:draconic_capacitor"
+      ] },
+    { "id": "draconic_wyvern", "extends": "wyvern", "priority": 16,
+      "items": [
+        "draconicevolution:wyvern_core",
+        "draconicevolution:wyvern_axe", "draconicevolution:wyvern_bow", "draconicevolution:wyvern_chestpiece",
+        "draconicevolution:wyvern_hoe", "draconicevolution:wyvern_pickaxe", "draconicevolution:wyvern_shovel",
+        "draconicevolution:wyvern_sword", "draconicevolution:wyvern_capacitor"
+      ] },
+    { "id": "draconic_reactor", "extends": "reactor", "priority": 16,
+      "items": [
+        "draconicevolution:reactor_core", "draconicevolution:reactor_stabilizer", "draconicevolution:reactor_injector",
+        "draconicevolution:reactor_prt_focus_ring", "draconicevolution:reactor_prt_in_rotor",
+        "draconicevolution:reactor_prt_out_rotor", "draconicevolution:reactor_prt_rotor_full",
+        "draconicevolution:reactor_prt_stab_frame"
+      ] },
+    { "id": "draconic_energy", "extends": "energy", "priority": 16,
+      "items": [
+        "draconicevolution:energy_core", "draconicevolution:energy_core_stabilizer", "draconicevolution:energy_pylon",
+        "draconicevolution:energy_transfuser",
+        "draconicevolution:wyvern_energy_core", "draconicevolution:draconic_energy_core",
+        "draconicevolution:chaotic_energy_core",
+        "draconicevolution:basic_io_crystal", "draconicevolution:wyvern_io_crystal", "draconicevolution:draconic_io_crystal",
+        "draconicevolution:basic_relay_crystal", "draconicevolution:wyvern_relay_crystal", "draconicevolution:draconic_relay_crystal",
+        "draconicevolution:basic_wireless_crystal", "draconicevolution:wyvern_wireless_crystal",
+        "draconicevolution:draconic_wireless_crystal",
+        "draconicevolution:basic_crafting_injector", "draconicevolution:wyvern_crafting_injector",
+        "draconicevolution:awakened_crafting_injector", "draconicevolution:chaotic_crafting_injector",
+        "createaddition:tesla_coil", "createaddition:accumulator", "createaddition:modular_accumulator"
+      ] },
+    { "id": "ae2_storage", "extends": "storage", "priority": 15,
+      "items": [
+        "ae2:controller", "ae2:singularity", "ae2:quantum_entangled_singularity", "ae2:quantum_ring", "ae2:quantum_link",
+        "ae2:item_storage_cell_64k", "ae2:item_storage_cell_256k",
+        "ae2:fluid_storage_cell_64k", "ae2:fluid_storage_cell_256k",
+        "ae2:portable_item_cell_64k", "ae2:portable_item_cell_256k",
+        "ae2:portable_fluid_cell_64k", "ae2:portable_fluid_cell_256k",
+        "ae2:cell_component_64k", "ae2:cell_component_256k", "ae2:64k_crafting_storage", "ae2:256k_crafting_storage",
+        "ae2:wireless_terminal", "ae2:wireless_crafting_terminal",
+        "ae2wtlib:wireless_universal_terminal", "ae2wtlib:wireless_pattern_access_terminal",
+        "ae2wtlib:wireless_pattern_encoding_terminal",
+        "megacells:bulk_item_cell", "megacells:bulk_cell_component", "megacells:mega_energy_cell",
+        "megacells:mega_item_cell_housing", "megacells:mega_fluid_cell_housing", "megacells:cell_dock",
+        "expatternprovider:infinity_cell", "expatternprovider:assembler_matrix_crafter",
+        "expatternprovider:wireless_connect", "expatternprovider:wireless_hub"
+      ] },
+
+    { "id": "botania_gaia", "extends": "gaia", "priority": 14,
+      "items": [
+        "botania:gaia_ingot", "botania:life_essence", "botania:king_key", "botania:flugel_eye",
+        "botania:odin_ring", "botania:thor_ring", "botania:loki_ring", "botania:infinite_fruit", "botania:dice"
+      ] },
+    { "id": "botania_terra", "extends": "terra", "priority": 14,
+      "items": [
+        "botania:terrasteel_ingot", "botania:terrasteel_helmet", "botania:terrasteel_chestplate",
+        "botania:terrasteel_leggings", "botania:terrasteel_boots", "botania:terra_sword",
+        "botania:terra_pick", "botania:terra_axe"
+      ] },
+    { "id": "create_mechanisms", "extends": "create_gear", "priority": 14,
+      "items": [
+        "create:mechanical_crafter", "create:rotation_speed_controller", "create:sequenced_gearshift",
+        "create:mechanical_arm", "create:brass_hand", "create:schematicannon"
+      ] },
+    { "id": "create_steam", "extends": "create_steam", "priority": 14,
+      "items": [
+        "create:steam_engine", "create:steam_whistle",
+        "createaddition:electric_motor", "createaddition:alternator"
+      ] },
+    { "id": "create_tools", "extends": "create_tool", "priority": 14,
+      "items": [
+        "create:wrench", "create:goggles", "create:extendo_grip",
+        "create:handheld_worldshaper", "create:wand_of_symmetry", "create:linked_controller",
+        "create:copper_backtank", "create:copper_diving_helmet", "create:copper_diving_boots",
+        "create:netherite_backtank", "create:netherite_diving_helmet", "create:netherite_diving_boots"
+      ] },
+
+    { "id": "botania_flora", "extends": "flora", "priority": 13,
+      "tags": ["botania:special_flowers"] },
+    { "id": "botania_seeds", "extends": "flora", "priority": 13,
+      "items": [
+        "botania:overgrowth_seed", "botania:grass_seeds", "botania:podzol_seeds", "botania:mycelium_seeds",
+        "botania:dry_seeds", "botania:golden_seeds", "botania:vivid_seeds", "botania:scorched_seeds",
+        "botania:infused_seeds", "botania:mutated_seeds", "botania:world_seed"
+      ] },
+    { "id": "kitchen", "extends": "kitchen", "priority": 13,
+      "items": [
+        "farmersdelight:roast_chicken_block", "farmersdelight:stuffed_pumpkin_block",
+        "farmersdelight:honey_glazed_ham_block", "farmersdelight:shepherds_pie_block",
+        "farmersdelight:rice_roll_medley_block", "farmersdelight:gleaming_salad_block",
+        "farmersdelight:apple_pie", "farmersdelight:sweet_berry_cheesecake", "farmersdelight:chocolate_pie",
+        "minecraft:cake", "solcarrot:food_book",
+        "artifacts:eternal_steak", "artifacts:everlasting_beef", "artifacts:onion_ring"
+      ] },
+    { "id": "mob_drops", "extends": "mob_drop", "priority": 13,
+      "tags": ["forge:heads"] },
+    { "id": "mob_drop_items", "extends": "mob_drop", "priority": 13,
+      "items": [
+        "minecraft:phantom_membrane", "minecraft:rabbit_foot",
+        "friendsandfoes:crab_claw", "friendsandfoes:barnacle_tooth",
+        "mowziesmobs:naga_fang", "mowziesmobs:foliaath_seed", "mowziesmobs:glowing_jelly",
+        "mutantmonsters:chemical_x", "mutantmonsters:mutant_skeleton_arms", "mutantmonsters:mutant_skeleton_limb",
+        "mutantmonsters:mutant_skeleton_pelvis", "mutantmonsters:mutant_skeleton_rib",
+        "mutantmonsters:mutant_skeleton_rib_cage", "mutantmonsters:mutant_skeleton_shoulder_pad",
+        "irons_spellbooks:ice_spider_pheromones"
+      ] },
+
+    { "id": "spell_books", "extends": "spell", "priority": 12,
+      "tags": ["curios:spellbook", "irons_spellbooks:staff"],
+      "specialEffect": "magic_orbs",
+      "effectSettings": { "magic_orbs": { "colors": ["#C3A0EA", "#8BDAEF", "#F0D8FF"], "density": 0.6, "speed": 0.6,
+        "orbitRadius": 0.9, "trailLength": 1.0, "size": 0.9, "glow": 1.2 } } },
+    { "id": "spell_upgrades", "extends": "spell", "priority": 12,
+      "specialEffect": "crystals",
+      "effectSettings": { "crystals": { "colors": ["#A995DD", "#9FD2E0", "#ECE7FF"], "density": 0.5, "speed": 0.5,
+        "rotationSpeed": 0.8, "stretch": 1.2, "size": 0.9, "glow": 1.0 } },
+      "items": [
+        "irons_spellbooks:upgrade_orb", "irons_spellbooks:legendary_ink",
+        "irons_spellbooks:blood_upgrade_orb", "irons_spellbooks:cooldown_upgrade_orb",
+        "irons_spellbooks:ender_upgrade_orb", "irons_spellbooks:evocation_upgrade_orb",
+        "irons_spellbooks:fire_upgrade_orb", "irons_spellbooks:holy_upgrade_orb",
+        "irons_spellbooks:ice_upgrade_orb", "irons_spellbooks:lightning_upgrade_orb",
+        "irons_spellbooks:mana_upgrade_orb", "irons_spellbooks:nature_upgrade_orb",
+        "irons_spellbooks:protection_upgrade_orb"
+      ] },
+
+    { "id": "tinkers_manyullyn", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:manyullyn"],
+      "gradientColors": ["#E8B8FF", "#A04AD8", "#4A1A6A"] },
+    { "id": "tinkers_hepatizon", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:hepatizon"],
+      "gradientColors": ["#B8C8FF", "#5A6ACF", "#22285A"] },
+    { "id": "tinkers_queens_slime", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:queens_slime"],
+      "gradientColors": ["#F0FFB0", "#7AD03A", "#2A6A1A"] },
+    { "id": "tinkers_cobalt", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:cobalt"],
+      "gradientColors": ["#A8D8FF", "#2A7AE0", "#0E2A6A"] },
+    { "id": "tinkers_amethyst_bronze", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:amethyst_bronze"],
+      "gradientColors": ["#F8D0FF", "#C87AD8", "#5A2A6A"] },
+    { "id": "tinkers_slimesteel", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:slimesteel"],
+      "gradientColors": ["#C0FFF8", "#3AC8C0", "#145A5A"] },
+    { "id": "caveman_flint", "extends": "caveman", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:flint"] },
+    { "id": "caveman_rock", "extends": "caveman", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:rock"] },
+    { "id": "caveman_bone", "extends": "caveman", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:bone"] },
+    { "id": "caveman_copper", "extends": "caveman", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:copper"] },
+
+    { "id": "amethyst", "priority": 6,
+      "texture": "tooltipoverhaul:textures/overlay/amethyst_frame.png",
+      "showSecondPanel": false, "gradientType": "custom", "borderType": "static",
+      "gradientColors": ["#C551C3", "#C551C3", "#C551C3"],
+      "specialEffect": "metal_shining",
+      "items": ["minecraft:enchanted_golden_apple"] },
+    { "id": "diamond", "priority": 5,
+      "texture": "tooltipoverhaul:textures/overlay/diamond_frame.png",
+      "showSecondPanel": false, "gradientType": "rare", "borderType": "gradient",
+      "items": [
+        "minecraft:end_crystal", "minecraft:beacon", "minecraft:conduit", "minecraft:golden_apple",
+        "minecraft:music_disc_13", "minecraft:music_disc_cat", "minecraft:music_disc_blocks",
+        "minecraft:music_disc_chirp", "minecraft:music_disc_far", "minecraft:music_disc_mall",
+        "minecraft:music_disc_mellohi", "minecraft:music_disc_stal", "minecraft:music_disc_strad",
+        "minecraft:music_disc_ward", "minecraft:music_disc_11", "minecraft:music_disc_wait",
+        "minecraft:music_disc_otherside", "minecraft:music_disc_5", "minecraft:music_disc_relic",
+        "minecraft:music_disc_pigstep"
+      ] },
+    { "id": "silver", "priority": 4,
+      "texture": "tooltipoverhaul:textures/overlay/silver_frame.png",
+      "showSecondPanel": false, "gradientType": "common", "borderType": "gradient",
+      "gradientColors": ["#A9A9A9", "#545454", "#303030"],
+      "dividerLineColor": "#A2A2A2",
+      "items": [
+        "minecraft:netherite_ingot", "minecraft:netherite_scrap",
+        "minecraft:netherite_sword", "minecraft:netherite_shovel", "minecraft:netherite_pickaxe",
+        "minecraft:netherite_axe", "minecraft:netherite_hoe", "minecraft:netherite_helmet",
+        "minecraft:netherite_chestplate", "minecraft:netherite_leggings", "minecraft:netherite_boots",
+        "minecraft:diamond", "minecraft:diamond_sword", "minecraft:diamond_shovel", "minecraft:diamond_pickaxe",
+        "minecraft:diamond_axe", "minecraft:diamond_hoe", "minecraft:diamond_helmet", "minecraft:diamond_chestplate",
+        "minecraft:diamond_leggings", "minecraft:diamond_boots", "minecraft:diamond_horse_armor",
+        "minecraft:saddle", "minecraft:shield", "minecraft:turtle_helmet", "minecraft:crossbow", "minecraft:bow",
+        "minecraft:ender_pearl", "minecraft:ender_eye"
+      ] },
+    { "id": "trident", "priority": 4,
+      "texture": "tooltipoverhaul:textures/overlay/silver_frame.png",
+      "showSecondPanel": false, "gradientType": "common", "borderType": "gradient",
+      "gradientColors": ["#A9E0E8", "#4A8A9A", "#1A3A4A"],
+      "specialEffect": "bubbles",
+      "effectSettings": { "bubbles": { "density": 0.710216, "thickness": 1.0, "size": 1.0, "variation": 23,
+        "travel": 1.6142118, "turbulence": 3.0, "stretch": 1.0 } },
+      "items": ["minecraft:trident"] },
+    { "id": "amber", "priority": 3,
+      "texture": "tooltipoverhaul:textures/overlay/amber_frame.png",
+      "showSecondPanel": false, "gradientType": "custom", "borderType": "gradient",
+      "gradientColors": ["#9EA41A", "#696D0D", "#434509"],
+      "dividerLineColor": "#9BA323",
+      "items": [
+        "minecraft:experience_bottle", "minecraft:enchanted_book", "minecraft:dragon_breath",
+        "minecraft:totem_of_undying", "minecraft:heart_of_the_sea",
+        "minecraft:creeper_banner_pattern", "minecraft:skull_banner_pattern"
+      ] },
+
+    { "id": "rarity_epic", "priority": 2, "rarity": ["epic"],
+      "texture": "tooltipoverhaul:textures/overlay/amethyst_frame.png",
+      "showSecondPanel": false, "gradientType": "epic", "borderType": "gradient" },
+    { "id": "rarity_rare", "priority": 2, "rarity": ["rare"],
+      "texture": "tooltipoverhaul:textures/overlay/diamond_frame.png",
+      "showSecondPanel": false, "gradientType": "rare", "borderType": "gradient" },
+    { "id": "rarity_uncommon", "priority": 1, "rarity": ["uncommon"],
+      "texture": "tooltipoverhaul:textures/overlay/amber_frame.png",
+      "showSecondPanel": false, "gradientType": "uncommon", "borderType": "gradient" }
+  ]
+}

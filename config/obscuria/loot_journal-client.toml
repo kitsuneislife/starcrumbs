@@ -1,0 +1,25 @@
+# Loot Journal client config (Forge config spec: any key left out is filled
+# with the mod's default on first launch). Why these values:
+# docs/knowledge/decisions.md D-384.
+#
+# Screen map it must respect (docs/knowledge/polish-p12.md):
+#   top left   sky window (y 4..44) and the Littlestar bubble (y 56+)
+#   top right  coin/star counters, Xaero's minimap and the sticker toast
+#   bottom     the hotbar (centred)
+# The bottom-right corner is the only one the pack leaves free.
+
+[general]
+	enable_loot_journal = true
+	show_item_pickups = true
+	show_xp_pickups = false
+	show_overflow_pickups = true
+	abbreviate_numbers = true
+
+[layout]
+	screen_anchor = "BOTTOM_RIGHT"
+
+[filtering]
+	enable_filtering = true
+	# Cobblestone-generator output is mined by the stack in Act 1-2: announcing
+	# every block would bury the drops worth seeing.
+	item_id_blacklist = ["minecraft:cobblestone", "minecraft:cobbled_deepslate", "minecraft:stone", "minecraft:basalt", "minecraft:smooth_basalt", "minecraft:blackstone"]

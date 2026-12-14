@@ -167,7 +167,10 @@ try {
     # 3x3 chunk window; vanilla logs that as an ERROR and still places the rest.
     # Only that exact line from that feature is ignored.
     $benignFarChunk = 'Detected setBlock in a far chunk .*placed_feature / tconstruct:ichor_geode\]'
-    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue | Where-Object { $_.Line -notmatch [regex]::Escape($benign) -and $_.Line -notmatch $benignFarChunk })
+    # D-384: Fragmentum (Loot Journal's library, side both) bundles YACL 3.6.6,
+    # whose mixin config lacks "minVersion"; Mixin logs that at ERROR and goes on.
+    $benignYaclMixin = 'Mixin config yacl\.mixins\.json does not specify "minVersion" property'
+    $errors = @(Select-String -Path logs\latest.log -Pattern '/(ERROR|FATAL)\]' -ErrorAction SilentlyContinue | Where-Object { $_.Line -notmatch [regex]::Escape($benign) -and $_.Line -notmatch $benignFarChunk -and $_.Line -notmatch $benignYaclMixin })
     $kjsErrors = @(Select-String -Path logs\kubejs\server.log -Pattern '\[(ERROR|FATAL)\]' -ErrorAction SilentlyContinue)
     foreach ($e in $errors + $kjsErrors) { Write-Host "  $($e.Line.Trim())" }
     Write-Host "Minecraft $mc / Forge $forge"
