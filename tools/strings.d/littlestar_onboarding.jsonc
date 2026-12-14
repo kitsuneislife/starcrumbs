@@ -3,8 +3,10 @@
 // Short, direct and playful: 50 characters or fewer a line.
 {
   "modpack.onboarding.hub.hello": { "en": "Hi! I'm Littlestar. I fell from the sky too!", "pt": "Oi! Sou a Estrelinha. Também caí do céu!" },
-  // P13 L25 (D-254): the island now comes by itself a few seconds after the first join.
-  "modpack.onboarding.hub.claim": { "en": "Hold tight, your island is on its way!", "pt": "Segura aí, sua ilha já está vindo!" },
+  // D-322: the player stays at the hub until they touch its waystone (or 2
+  // minutes pass); then commons.js says hub.off and takes them to their island.
+  "modpack.onboarding.hub.waystone": { "en": "Touch the waystone, so you can come back!", "pt": "Toca na pedra-guia pra poder voltar aqui!" },
+  "modpack.onboarding.hub.off": { "en": "It remembers you now. Off to your island!", "pt": "Ela lembra de você. Bora pra sua ilha!" },
 
   "modpack.onboarding.quest.claim": { "en": "Our very own island! Cozy, right?", "pt": "Nossa própria ilha! Aconchegante, né?" },
 

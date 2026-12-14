@@ -3,7 +3,7 @@
 # Act 1 "Spark" (as built)
 
 ## First minutes
-1. **Spawn hub.** The player lands on a small protected platform: stone bricks, mossy bricks and a polished andesite floor, with spruce fences and lanterns. A sign says to open the quest book from the inventory (top-left button) and claim an island. Design: `tools/islands/hub.txt`; spawn protection radius 1 (`config/skyblockbuilder/spawn.json5`).
+1. **Spawn hub.** The player lands on a small protected sky island facing the waystone "The Commons" at its centre; the welcome sign and Littlestar say to touch it, and touching it takes them to their own island (D-320, D-322). Design: `tools/islands/hub.txt`, described in [world-commons.md](world-commons.md#the-hub-d-320-d-321); spawn protection radius 1 (`config/skyblockbuilder/spawn.json5`).
 2. **Welcome chapter.** Four short quests:
    - *hello*: a checkmark, rewarded with 3 apples.
    - *claim*: runs `/skyblock create` for the player.

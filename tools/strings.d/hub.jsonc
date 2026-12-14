@@ -1,0 +1,8 @@
+// The spawn hub "The Commons" (D-320, tools/islands/hub.txt): the welcome sign
+// on the north gate. A wall sign line holds about 15 characters.
+{
+  "modpack.hub.sign.1": { "en": "Welcome to", "pt": "Boas-vindas a" },
+  "modpack.hub.sign.2": { "en": "The Commons", "pt": "The Commons" },
+  "modpack.hub.sign.3": { "en": "Touch the", "pt": "Toque na" },
+  "modpack.hub.sign.4": { "en": "waystone!", "pt": "pedra-guia!" }
+}

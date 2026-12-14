@@ -82,7 +82,9 @@
     if (tour.getBoolean('hub') || !loginReady(player)) return
     player.persistentData.putBoolean('littleStarHello', true)
     say(player, 'hub.hello')
-    say(player, 'hub.claim')
+    // commons.js takes the player home once they touch the hub waystone
+    // (D-322); one who already did needs no pointer.
+    if (!player.persistentData.getBoolean('commonsLeaving')) say(player, 'hub.waystone')
     mark(player, tour, 'hub')
   }
 
