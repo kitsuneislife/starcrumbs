@@ -9,8 +9,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "minecraft:magma_cube", "rolls": 8 }
       ],
-      "max_wave_time": 900,
-      "setup_time": 100
+      "max_wave_time": 1600,
+      "setup_time": 160
     },
     {
       "entities": [
@@ -22,8 +22,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "minecraft:magma_cube", "rolls": 12 }
       ],
-      "max_wave_time": 1100,
-      "setup_time": 160
+      "max_wave_time": 1900,
+      "setup_time": 240
     },
     {
       "entities": [
@@ -39,8 +39,8 @@
         { "type": "gateways:stack", "stack": { "item": "minecraft:magma_block", "count": 8 } },
         { "type": "gateways:experience", "experience": 120, "orb_size": 10 }
       ],
-      "max_wave_time": 1400,
-      "setup_time": 200
+      "max_wave_time": 2500,
+      "setup_time": 300
     }
   ],
   "rewards": [

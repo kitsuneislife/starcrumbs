@@ -10,8 +10,8 @@
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:ferrous_wroughtnaut", "rolls": 1 },
         { "type": "gateways:experience", "experience": 150, "orb_size": 10 }
       ],
-      "max_wave_time": 3600,
-      "setup_time": 100
+      "max_wave_time": 7200,
+      "setup_time": 160
     }
   ],
   "rewards": [

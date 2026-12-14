@@ -25,7 +25,7 @@
 - [knowledge/integration-review.md](knowledge/integration-review.md): the climb act by act, what each act hands to the next, and the P11 L23 cross-act decisions.
 - [knowledge/hub-seasons-kitchen.md](knowledge/hub-seasons-kitchen.md): Seasons & Kitchen hub, Island Almanac, festivals, kitchen, fishing, seed sources (P9 L5).
 - [knowledge/hub-coop.md](knowledge/hub-coop.md): the Co-op hub chapter, its stages, scripts and layout bands for other lotes (P9 L6).
-- [knowledge/hub-bestiary.md](knowledge/hub-bestiary.md): Bestiary hub, kill tiers, every new creature (act, spawn rule, what it melts into) (P9 L7) and the boss roster with quests and album stickers (Q4).
+- [knowledge/hub-bestiary.md](knowledge/hub-bestiary.md): Bestiary hub, kill tiers, every new creature (act, spawn rule, what it melts into) (P9 L7); the boss roster with quests and album stickers (Q4); the gate timers and failure safety net (Q3).
 - [knowledge/hub-dungeons.md](knowledge/hub-dungeons.md): dungeon tiers per act, bosses, Artifacts, affix salvage, Lootr, the Dungeons chapter (P9 L8).
 - [knowledge/hub-market.md](knowledge/hub-market.md): Market shop offers and Island Contracts, bounds and risks (P9 L9).
 - [knowledge/hub-endgame.md](knowledge/hub-endgame.md): the post-game: monument, Ascension endless gate, tiers and board, boss party scaling, AE2 megaprojects (P9 L10).
@@ -62,3 +62,4 @@
   - `2026-12-13-wilds-islets-paths.md`: islet threshold sweep, stepping-stone model, path and signpost mods, Moog's Paths internals.
   - `2026-12-13-creature-audit.md`: every entity of the pack's creature mods, boss homes (P14 gateways and calls), Wilds wildlife and what stays off.
   - `2026-12-13-wilds-structures-dungeons.md`: every mod structure, how it is switched off, the Wilds terrain, fit verdicts for Wilds, Nether/End and instances.
+  - `2026-12-14-q3-gateways.md`: Gateways 4.2.6 wave clocks and failure paths read from source, before the Q3 timers and safety net.

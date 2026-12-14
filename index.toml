@@ -442,11 +442,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "091b0a3f5785ee9ce626828c281265228f9289ebc7371834563b5d93b3da31a1"
+hash = "72b99883ac8148ecb21c2acb15e599dd660c7e34a7517d95b9f37aed8a08e368"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "533f95d01e1383b1eb3f0cbc5b0eb41731d58b3ae74949141955ff2f724d1a7a"
+hash = "f72bae0a56b4237b4b868cfde85165a8cda9e457b23a3e06d25cb38e750cbb68"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -859,6 +859,34 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 [[files]]
 file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_structure/illusioner_training_grounds.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/basic/blaze.json"
+hash = "1afe7a291e55c51bd529c1d0780a904aefbda9bc1d8d1d5df66e5a5ffe206fba"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/basic/enderman.json"
+hash = "11fcc91094372c7548600a17d11adbbb57da625988e78ea6571f588d51736dd8"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/basic/slime.json"
+hash = "f6cb9359ed721c502fbfe5e859ede6d94c24361698084cc2c57e391ced917e81"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/emerald_grove.json"
+hash = "f7d70ab84ccc01a418d922fac7cd4eb5dcf87cb149bd44c2ea9d7c69080d32a6"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/endless/blaze.json"
+hash = "04a1d70123462dc23a835911fb6b866154a8a686cead37edbd37f8c98073cb43"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/hellish_fortress.json"
+hash = "d8b7debd1b526b6fd92e7b217a9b01d6f0f0dc9b3fc1394bc70e9f8d145d04c6"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/overworldian_nights.json"
+hash = "83af45c536d16fff96fcb8a1dab5ea4a0b39fd98b6f88ae31c08c02d8ce813af"
 
 [[files]]
 file = "kubejs/data/idas/integrated_structure_spawners/archmages_tower.json"
@@ -1678,51 +1706,51 @@ hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/abyssal_rift.json"
-hash = "09f421102c88898ab82d2cb37cca08c385c3e130126dcfab550189c0bf6a9e9b"
+hash = "dd0f024e270d0f6a74a0468a0afe1d39778672bdda4bc42bb92311b84e0c55fb"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
-hash = "abf9d114fa1af7d3e148ee98d1df184faba79d5d06ff975d2f8962c5af3cb566"
+hash = "296a6d2e8c7d8df5b861495c93d2593be39427d6708b683cfc8f6e90665f89af"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
-hash = "b02664bf56273bf1e78031acfbb78e885a920bac95339e2bcbe9b1ec1db8a6dd"
+hash = "5fd18d8f6523988ace57529c6433643880650b993655761ad0c5ca153e01bbc0"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/bone_court.json"
-hash = "c337e48487fb2dc6a68264674e218c554928a25eab43e1f7c49ddd3de50dc2aa"
+hash = "d50b1b53feedb85bda62fbee22e8eaea3bae08e96f1c0b52cf1c0740f41b3bc0"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/cursed_sands.json"
-hash = "b3430e0b607ec44b7c162655bffc0900a0a5c6637de4244e5969f9792a6f3a3a"
+hash = "97f1f95c48967ef62da028f371633b1a5fc04782d8bef435df1234a24bd2601f"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/frosted_prison.json"
-hash = "3222ab5b3d96856db0404635715559b2b0aceb8944e44f96391a80f417fe8eae"
+hash = "30abc14ccf21d4900e020d53c804063ebbbf2301cfb3112b0317f8656c969a59"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/frozen_throne.json"
-hash = "3dabad04090fb24cb85d5af94c8124c3194a845b802c11d4273ee0cd4e03e441"
+hash = "f4474011537df327ef4983833af2c2b7f88d7a3bab9dcd3a20dd4e73479f2c80"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
-hash = "ed7744773682e46d2496337f28dca69ad53f359f3b6dfddc7b27304e9bdb6276"
+hash = "b9252784e44a3034864a47116757f5716d51bced6ddaa14832949c5cd30f5839"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/magma_tide.json"
-hash = "761600053c031aa89455be2015230b9b31792ef6b0cad6262ddd02cea335200f"
+hash = "10a7e3265427ee139dbc5bddf3f74d5a4c1fc3c2e804832edb6b6e33869f3c20"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/storm_spire.json"
-hash = "7c94988b39238cd4f618b8ce0c757910b3ffe641427b4a68f514f303bfc47b6f"
+hash = "0b0b259dd25900cb8c64ba6cc0ec736816c234289f18ee8c7d2ae1d9da3207f5"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/sun_grove.json"
-hash = "6a229bc23e2d9f7cd03d24b75f5edbb0ecc0645db7799d4e6a5f7d51546a399b"
+hash = "a220415a722cb9e4d322d45b1dd7460c86152f593b856f8166bb335bcef470d9"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/wrought_chamber.json"
-hash = "5ec6d23d03bccd690d59d1ca9c544715d72469d1cd2b38920de7f01dc0256e3f"
+hash = "008c262c7aaf69587d0402c3e9790c3a8bc1955a6f25f7b5fe9030d5c2f487d1"
 
 [[files]]
 file = "kubejs/data/modpack/loot_modifiers/act4_fortress_magic.json"
@@ -2369,6 +2397,10 @@ file = "kubejs/server_scripts/dungeons_loot.js"
 hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
 
 [[files]]
+file = "kubejs/server_scripts/gates_resilience.js"
+hash = "48965fef620db442bda996d9840c4e86c5c1107e3750f8f2aed78ad73dd86a22"
+
+[[files]]
 file = "kubejs/server_scripts/graves.js"
 hash = "11b225900814aad7565b060a4415cd89cb0fb1755c30c22d6ff05e1efabc139e"
 
@@ -2531,6 +2563,10 @@ hash = "e294848b84a1955c9f7e913e0d9764f5656891793decd6638eb024652cee7e08"
 [[files]]
 file = "kubejs/startup_scripts/creatures_items.js"
 hash = "45c024ef55b0ff928a855c372b029ae6d9bd5c0511c14c5a92d95f59917731a2"
+
+[[files]]
+file = "kubejs/startup_scripts/gates_events.js"
+hash = "ace96ff984ba391a5fbebf42b8d9e9fd37f9edf7194275e6c433e8ab0f490753"
 
 [[files]]
 file = "kubejs/startup_scripts/lighthouse_guard.js"
