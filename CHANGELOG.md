@@ -5,8 +5,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 ### Added
 - Squat Grow: sneak repeatedly next to a sapling to grow it faster. Only saplings, so crops still follow the seasons (D-526).
-- FTB Ultimine: hold the Ultimine key to break up to 32 connected blocks with a tool in hand (D-527).
 - Two stone and two clay make a dripstone block, and the stonecutter splits one into four pointed dripstones, so you can run several lava drips at once (D-528).
+- Crouching repeatedly near a hanging pointed dripstone speeds up its drips: lava into a cauldron and mud into clay (D-529).
 
 ### Changed
 - Vanilla pickaxes, axes, shovels, hoes and swords can no longer be crafted or upgraded to netherite: every tool is made with Tinkers' Construct (D-525). Vanilla tools found as loot still work.
