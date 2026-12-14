@@ -11,6 +11,8 @@ spark health --memory
 # Chunk generation, one line of 33 fresh chunks per place (away from the
 # lines the tests generate, so -Tests -Bench still measures fresh chunks).
 # Commons (inside r 1000) and Wilds (past r 1000) in the overworld.
+# Warm-up line (JIT and caches), not compared.
+archipelago gen -2000 2000 -1488
 archipelago gen -900 400 -388
 archipelago gen 1300 -1500 1812
 netherbiomes gen 3000 3000 3512
