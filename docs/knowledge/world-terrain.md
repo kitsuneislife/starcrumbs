@@ -34,7 +34,7 @@ Skyblock Builder still owns the hub, the teams and island placement. The terrain
    - `top` and `bottom`: the surface is `altitude` (120 ± 45, a slow noise) plus up to 60 blocks of plateau and 10 of relief. The underside drops 160 blocks under full land and tapers to the rim, which gives the hanging, layered shape. A `carve` noise roughens both faces.
    - `rocks`: the islets, flattened blobs of a 3D noise (`noise/archipelago/rocks`, first octave -7, `y_scale` 2, threshold 0.73), kept between y 40 and 230, only in the Wilds, and only in the gaps where `island_mask` is negative (D-314, D-360).
    - `terrain`: the larger of islands and rocks, scaled and interpolated. `final_density` is `terrain` with the river stairs cut in (item 5).
-   - `depth`: 0 on land, 10 in the void. Depth 10 selects the deepest biome slot, `minecraft:deep_dark` (D-245).
+   - `depth`: 0 on land, 10 in the void. Stepping stones count by footprint (`stone_cover`, D-414), since a 3D test at the biome cell corner can miss a stone rim. Depth 10 selects the deepest biome slot, `minecraft:deep_dark` (D-245).
    - `continents`: vanilla continents clamped to [-0.15, 0.6], so no ocean, deep ocean or mushroom field biome is chosen.
    - `initial_density_without_jaggedness`: positive only below y -40. Grass surface rules need the "above preliminary surface" condition, and with this every island block meets it.
 3. **Open Sky (D-245).** `kubejs/data/minecraft/worldgen/biome/deep_dark.json` overrides the vanilla deep dark into an empty sky biome: pale sky and fog, no features, carvers or spawners. The tag `#modpack:open_sky` lists it, and `tools/strings.d/l24.jsonc` renames it "Open Sky". The overworld has no caves below the islands, so the real deep dark is never needed. Ancient cities are off as well.
@@ -75,9 +75,9 @@ A field of islets fills the empty sky between the player islands and the Wilds, 
 | 1000 to 1250 | 24 | 45 (31 to 49) | 39 | 120 to 130 |
 | 1250 to 1300 corners | 3 to 4 | 44 (35 to 47) | 39 | 122 to 130 |
 
-- **Look.** A stone counts as land (`depth`), so it takes a Wilds biome from the same biome noise: grass, flowers and a tree or two from that biome's features, and the same underside bands as an island. Beyond 1000 blocks its chests and structures follow the Wilds rules; inside 1000 there are no structures (every wild structure set starts at 1200).
+- **Look.** A stone counts as land in `depth` over its whole footprint plus about 6 blocks (`stone_cover.json`, a 2D flag; D-414), so every column of it, rim included, takes a Wilds biome from the same biome noise: grass, flowers and a tree or two from that biome's features, and the same underside bands as an island. Beyond 1000 blocks its chests and structures follow the Wilds rules; inside 1000 there are no structures (every wild structure set starts at 1200).
 - **Rivers.** Stones never hold water: water needs `islands` 0.3 or more in its column, and a stone needs a negative mask (`islands` under 0.1, always true inside 1000), with the same 12-block gap as the islets (D-360).
-- **Files.** `rocks.json` takes the larger of the islets and `stones.json`; `stones.json` is `min(stone_gate, top - y, y - bottom)`; every other `stone_*` file is a `flat_cache` 2D helper (eleven in all). `/worldmap selftest` checks that the hub, every home disk and the axes stay void, and that every grid corner from 480 to 1000 holds a stone in a `#modpack:wilds` biome.
+- **Files.** `rocks.json` takes the larger of the islets and `stones.json`; `stones.json` is `min(stone_gate, top - y, y - bottom)`; every other `stone_*` file is a `flat_cache` 2D helper (twelve in all); `depth.json` reads `stone_cover` beside `island_mask` and `rocks`. `/worldmap selftest` checks that the hub, every home disk and the axes stay void, that every grid corner from 480 to 1000 holds a stone in a `#modpack:wilds` biome, and that every land column of those stones (step 3, off the 4x4 biome cell corners) is wild.
 
 ## How to tune it
 | To change | Edit | Notes |
