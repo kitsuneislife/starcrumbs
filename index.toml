@@ -150,7 +150,7 @@ hash = "23839b185dc202d64b1ad36ff636aceff8d0e93ef65d13eba9858dd52dc71551"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "3263b2f882d83752506336ef6f6eb948745d4dd6dbca9ff902ea0cdee5da4b09"
+hash = "c004352705ce16cd19c9335bf79d7b3dcce1b85f5be47ae953ddb90d875f8e3c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -329,6 +329,10 @@ file = "config/sodium-extra-options.json"
 hash = "849b38b06bcac7010cbeab4bd842cb9b7f0c1447b0deab9e1d317532d01261f6"
 
 [[files]]
+file = "config/squatgrow-common.yaml"
+hash = "a04160865ce92210c295e89a1b136ba61fee41f08c3f977b179339679666f2af"
+
+[[files]]
 file = "config/supplementaries-common.toml"
 hash = "48467ef94503d1abb03009e468386726b68805067829104d3fde6f49fd893e46"
 
@@ -375,6 +379,10 @@ hash = "132c7bdfcdf81179e4354c0c582de3f1720bf803d07b3e012df849fc16116ec3"
 [[files]]
 file = "defaultconfigs/dimdungeons-server.toml"
 hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
+
+[[files]]
+file = "defaultconfigs/ftbultimine/ftbultimine-server.snbt"
+hash = "aa0bcd587c1d2729f7376aede93c4378d6848da6c49fa037d8d942eba3adbed9"
 
 [[files]]
 file = "defaultconfigs/irons_spellbooks-server.toml"
@@ -470,11 +478,11 @@ hash = "d3c8c3c60718b3c7d3d12570e090a62b7e7e08567d92905e9175d8d7d3c7deef"
 
 [[files]]
 file = "kubejs/assets/starcrumbs/lang/en_us.json"
-hash = "3970c843f61f57cc9334205c2a7b6ddf05d82018f54db414a2784db0fb06751d"
+hash = "ed895303b228eab592dcffa2921d199682c910371a9f0aa92a6ba2d3b6d3c8a1"
 
 [[files]]
 file = "kubejs/assets/starcrumbs/lang/pt_br.json"
-hash = "d94fe89ed9cfea25ee67828c53a2613940423b36d707a3cd5b88b361ef440883"
+hash = "39fe8c1a2d4028e9a8f10f31c3367ca0df31393791bc4c20a81e73b5a28ff6c7"
 
 [[files]]
 file = "kubejs/assets/starcrumbs/models/block/magic_jukebox.json"
@@ -2630,11 +2638,11 @@ hash = "3a8a1f0f7f4e94a2712a371eb2c39b1011a807f13e31341c5ecf5067b9781e70"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
-hash = "30f610fd0101989790ddf7f8b58fda1ed248c1dbf5886a26ffaf379197d3b9f0"
+hash = "3d9b6f43633d5fe2a91ff6418b7fea60dd025183cc5e298a9a8fe8725be7ff2d"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "3cd7a8f39e0a707f6c8de31a9edb6c733eca0393f6df41045b650fca259dfb2d"
+hash = "3c3dcdde7e5877e19f0ab70277033db04661e22da974b992b0d66e720eafbb5a"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
@@ -3285,6 +3293,11 @@ hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
 metafile = true
 
 [[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "7bf6963cff9dbef5e273d29bdea0106060c3079acfed974e1eb73ae95430afbe"
+metafile = true
+
+[[files]]
 file = "mods/ftb-xmod-compat.pw.toml"
 hash = "39e65bf3c47517cdb2f9b4b49c6632dd56db797744faaf8b1a3726b1b95aacb4"
 metafile = true
@@ -3627,6 +3640,11 @@ metafile = true
 [[files]]
 file = "mods/spice-of-life-carrot-edition.pw.toml"
 hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
+metafile = true
+
+[[files]]
+file = "mods/squat-grow.pw.toml"
+hash = "f1991c50d193d66409bdf2efd2cc3e36d9abcc9e566e35da5e07d631fce83e7b"
 metafile = true
 
 [[files]]

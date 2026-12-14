@@ -1,0 +1,25 @@
+# Starcrumbs (D-526): twerking grows saplings only. Crops, Mystical
+# Agriculture, AE2 crystals and grass stay on their own clocks, so seasons and
+# the act gates keep their meaning.
+debug: false
+requireHoe: false
+hoeTakesDamage: false
+useWhitelist: true
+range: 3
+chance: 0.5
+sugarcaneMultiplier: 4
+randomTickMultiplier: 4
+ignoreList:
+- '#minecraft:saplings'
+allowAdventureTwerking: true
+enableMysticalCrops: false
+enableAE2Accelerator: false
+ae2Multiplier: 4
+enableDirtToGrass: false
+requirements:
+  enabled: true
+  heldItemRequirement: []
+  equipmentRequirement: {}
+  requiredItemTakesDamage: false
+  durabilityDamage: 1
+  requiredEnchantment: ''

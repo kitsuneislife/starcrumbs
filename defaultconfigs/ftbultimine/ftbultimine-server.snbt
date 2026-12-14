@@ -1,0 +1,4 @@
+{
+	max_blocks: 32
+	require_tool: true
+}
