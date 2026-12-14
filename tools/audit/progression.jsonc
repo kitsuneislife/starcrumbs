@@ -190,7 +190,10 @@
     // Mods of Acts 3-6 (docs/knowledge/mods-acts3-6.md): each entry at its act.
     "botania:fertilizer": 3, "botania:apothecary_default": 3, "botania:livingrock": 3, "botania:mana_pool": 3,
     "botania:runic_altar": 3, "botania:terra_plate": 5, "botania:terrasteel_ingot": 5, "botania:orechid": 5,
-    "dimdungeons:block_portal_keyhole": 3, "gateways:gate_pearl": 4,
+    "dimdungeons:block_portal_keyhole": 3,
+    // Gate pearls are one item told apart by NBT; each trial's own recipe holds its act
+    // (D-340). The Sun Grove (act 2) is the first.
+    "gateways:gate_pearl": 2,
     "irons_spellbooks:arcane_essence": 4, "material:constructs_casting:arcanium": 4, "irons_spellbooks:scroll_forge": 4, "irons_spellbooks:alchemist_cauldron": 4,
     "apotheosis:salvaging_table": 4, "apotheosis:gem_cutting_table": 4, "apotheosis:simple_reforging_table": 4,
     "mysticalagriculture:prosperity_shard": 4, "mysticalagriculture:infusion_altar": 4,
