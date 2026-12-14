@@ -1,0 +1,25 @@
+// Lote Q2 (D-490): Nullscape End terrain. Its biomes and features place only
+// vanilla blocks; everything a player can mine there is an Act 6 source, so
+// the audit checks that none of it opens a later step. Budding amethyst is
+// left out (it never drops). Amethyst blocks drop 1 in 8 in the End
+// (Nullscape's loot override), which is still a source.
+{
+  "sources": {
+    "6": [
+      // Crystal peaks: amethyst and calcite spires, crying obsidian.
+      "minecraft:amethyst_block", "minecraft:amethyst_shard", "minecraft:calcite",
+      "minecraft:crying_obsidian", "minecraft:obsidian", "minecraft:smooth_quartz",
+      // Shadowlands: blackstone, basalt, bone trees, soul sand, dead coral.
+      "minecraft:blackstone", "minecraft:gilded_blackstone", "minecraft:basalt",
+      "minecraft:smooth_basalt", "minecraft:bone_block", "minecraft:soul_sand",
+      "minecraft:coal_block",
+      "minecraft:dead_tube_coral_block", "minecraft:dead_brain_coral_block",
+      "minecraft:dead_bubble_coral_block", "minecraft:dead_fire_coral_block",
+      "minecraft:dead_horn_coral_block",
+      // Highlands: glowstone trees and patches.
+      "minecraft:glowstone", "minecraft:glowstone_dust",
+      // Shadowlands spawn phantoms (membranes).
+      "entity:minecraft:phantom", "minecraft:phantom_membrane"
+    ]
+  }
+}

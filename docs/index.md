@@ -44,6 +44,7 @@
 - [knowledge/wilds-flight.md](knowledge/wilds-flight.md): Act 3 slime wings from a brass wing frame, Market flight rockets, what stays Act 6.
 - [knowledge/wilds-paths.md](knowledge/wilds-paths.md): the road, biome trails and anchored paths of the Wilds (Moog's Paths), their roadside decorations, limits, `/wildpaths` checks and before/after numbers.
 - [knowledge/nether-biomes.md](knowledge/nether-biomes.md): the Q2 Nether study: options compared (Regions Unexplored, the BetterNether port, Amplified Nether, Incendium, BOP), the RU Nether taken in D-460, `/netherbiomes` checks, performance, and the BetterNether strip plan kept as fallback.
+- [knowledge/end-terrain.md](knowledge/end-terrain.md): the Q2 End study: what Act 6 needs from the End (End cities: yes), options compared (Nullscape, Stellarity Lite, Astrological, the BetterEnd port and others), Nullscape taken in D-490, `/endbiomes` checks, performance and findability.
 - [knowledge/hub-wilds.md](knowledge/hub-wilds.md): Wilds loot (sideways, never ahead), the chest swap, relics at the Market, structure guides, the Wilds chapter and album page.
 - [knowledge/ambience.md](knowledge/ambience.md): client ambience without shaders: mods, resource packs, performance budget, low profile, screenshot checklist.
 - [knowledge/punchy-3d-items.md](knowledge/punchy-3d-items.md): study (not applied): Punchy! and Punchy! Moves in place of the FA Player Extension, 3D item and enchantment-outline options, coverage counted on the pack's items, Tinkers verdict, performance and a client test plan.
@@ -73,3 +74,4 @@
   - `2026-12-14-punchy-3d-items.md`: Punchy! family, 3D item packs and outline mods checked for Forge 1.20.1, registry counts, searches and dead ends.
   - `2026-12-14-q2-jukebox-lyrics.md`: what the Lyrics mod (LyricsPlus) really hooks, the alternatives, KubeJS record items and vanilla record playback, before the Magic Jukebox.
   - `2026-12-14-nether-biomes.md`: every Nether mod checked for Forge 1.20.1 (versions, licenses, issues), the Skyblock Builder Nether generator read from its jar, the RU Nether contents, dead ends.
+  - `2026-12-14-end-terrain.md`: Act 6 End needs, the Skyblock Builder End generator, every End mod checked for Forge 1.20.1, Nullscape's data and issues, dead ends.

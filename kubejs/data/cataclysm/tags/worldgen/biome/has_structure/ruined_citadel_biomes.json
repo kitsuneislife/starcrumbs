@@ -1,1 +1,7 @@
-{ "replace": true, "values": [] }
+{
+  "replace": false,
+  "values": [
+    { "id": "nullscape:void_barrens", "required": false },
+    { "id": "nullscape:shadowlands", "required": false }
+  ]
+}
