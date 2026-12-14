@@ -1362,7 +1362,7 @@ hash = "7a1162d709751b2628358ad224c38badd6e6f615ca0ba24c1b4abc1f623891f1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/noise_settings/overworld.json"
-hash = "eeff085fe211a6a1dba19f4bd020a0d7160b16df815a4ae66b82a3c4ecd98bd8"
+hash = "8895203e05cbf74b5195a01d3be7a3e97539f03ad579ee2873183e0f55deb4db"
 
 [[files]]
 file = "kubejs/data/modpack/default_villager_trades/armorer.json"
@@ -1446,15 +1446,15 @@ hash = "418904929a5b0ce95b141aaa0c419e200304ca971faf3276c06537524e0fbf7a"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_ponds.json"
-hash = "61f991fd371f036f70155679e516424a3e5e0d7626bac5ed48cc0fc77a6ccde8"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_water.json"
-hash = "9157a6029acd012e75b76f34dd9d97a40dd1aff89f5e547580126c8ad888c1a7"
+hash = "8b84e27d67e9ff867af607be5cd9a32e4efd00b34ceb401b53d680aae2a3c6d9"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/l25_waystones_wilds_only.json"
 hash = "8e82616fe117c58750532c0e7af6364da41e0f66f372ea46f8438d723714a35e"
+
+[[files]]
+file = "kubejs/data/modpack/forge/biome_modifier/remove_fluid_springs.json"
+hash = "50191e6b01ece9526e750da02acf8a242f647f1767913bce65efb92c4de68eab"
 
 [[files]]
 file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
@@ -1713,10 +1713,6 @@ file = "kubejs/data/modpack/worldgen/configured_feature/wilds/pond.json"
 hash = "4acd1bc2134a57a394afee69b2c0fbbb600abda917c44b7236474cde2c22b82a"
 
 [[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/sky_spring.json"
-hash = "9ed9fcca77080d3afc3caafb1fe963c67a69828ff32e4eaf7930b4d049a25ba1"
-
-[[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/altitude.json"
 hash = "2c4eaa3960fd7cdf894d8c9abfd931e4061dc7f37fcf2d4887f03211b04c622a"
 
@@ -1785,16 +1781,16 @@ file = "kubejs/data/modpack/worldgen/noise/archipelago/rocks.json"
 hash = "5cccd905664c921e9a7abc4d81478da873737da5142d0b136a749a5798ae2e10"
 
 [[files]]
+file = "kubejs/data/modpack/worldgen/placed_feature/wilds/creek_pool.json"
+hash = "4b1523104258eac3914ec064f9be532008afc643837797d70df0f37221b1100c"
+
+[[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/dark_forest_trees.json"
 hash = "bb22ba29a6731d2a54562c354441cf014dd8bc149f4a69bf3b7ae9f1e54ad5f7"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/placed_feature/wilds/pond.json"
 hash = "b8c33b59eee0936a359e7f080a0a8f438e554c09840318220e801014e39c2531"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/sky_spring.json"
-hash = "89b463c3ed4ac692eb089de8880e192eba377d371e95d31d959c42dee3205ea7"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/processor_list/wilds/hoard_swap.json"
