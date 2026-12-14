@@ -43,6 +43,7 @@
 - [knowledge/wilds-paths.md](knowledge/wilds-paths.md): the road, biome trails and anchored paths of the Wilds (Moog's Paths), their roadside decorations, limits, `/wildpaths` checks and before/after numbers.
 - [knowledge/hub-wilds.md](knowledge/hub-wilds.md): Wilds loot (sideways, never ahead), the chest swap, relics at the Market, structure guides, the Wilds chapter and album page.
 - [knowledge/ambience.md](knowledge/ambience.md): client ambience without shaders: mods, resource packs, performance budget, low profile, screenshot checklist.
+- [knowledge/punchy-3d-items.md](knowledge/punchy-3d-items.md): study (not applied): Punchy! and Punchy! Moves in place of the FA Player Extension, 3D item and enchantment-outline options, coverage counted on the pack's items, Tinkers verdict, performance and a client test plan.
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
 - [knowledge/pitfalls.md](knowledge/pitfalls.md): technical traps (packwiz, PowerShell, KubeJS, FTB Quests, test server) and their fixes.
 - [log/](log/): append-only history, one file per work day (`2026-12-12.md`: foundation, Acts 1–6, the audit, the P9 lotes; `2026-12-13.md`: the P10 merge and the P11 review).
@@ -65,3 +66,4 @@
   - `2026-12-13-creature-audit.md`: every entity of the pack's creature mods, boss homes (P14 gateways and calls), Wilds wildlife and what stays off.
   - `2026-12-13-wilds-structures-dungeons.md`: every mod structure, how it is switched off, the Wilds terrain, fit verdicts for Wilds, Nether/End and instances.
   - `2026-12-14-q3-gateways.md`: Gateways 4.2.6 wave clocks and failure paths read from source, before the Q3 timers and safety net.
+  - `2026-12-14-punchy-3d-items.md`: Punchy! family, 3D item packs and outline mods checked for Forge 1.20.1, registry counts, searches and dead ends.
