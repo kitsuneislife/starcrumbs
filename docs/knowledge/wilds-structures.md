@@ -41,7 +41,7 @@ Over the void the surface heightmap is the empty world floor, so a surface struc
 | quark/minka_village | 13 | (default) | regular_villages | 1 | its theme (cherry) |
 | airship_village | 30 | 125 | air_villages | 1 | `#modpack:wilds`; starts at absolute y 190 (box y 165 to 230 measured) |
 
-- `regular_villages`: spacing 22, separation 14 (was 26 / 19; L26 28 / 20, L29 denser because islands reject most starts, D-295). `air_villages`: spacing 64, separation 40 (was 115 / 90): an airship needs no island, so it is the one structure that can greet a player crossing open sky.
+- `regular_villages`: spacing 18, separation 10 (D-413; was 22 / 14, 26 / 19; L26 28 / 20, L29 denser because islands reject most starts, D-295). `air_villages`: spacing 56, separation 32 (D-413; was 64 / 40, 115 / 90): an airship needs no island, so it is the one structure that can greet a player crossing open sky.
 - Off: pirate, pirate ocean, sunken, swamp and mangrove villages. They need sea level or water to stand on (`integrated_api:disabled_structures`, empty biome tags).
 - Max radius 128 means a village can reach 128 blocks from its centre; on a small island the jigsaw stops where pieces fail the terrain check. L24 islands of about 100 blocks across hold a compact village [inferred].
 
@@ -49,9 +49,9 @@ Over the void the surface heightmap is the empty world floor, so a surface struc
 
 | Set | Spacing / separation | Kept |
 |---|---|---|
-| `idas_common` | 18 / 10 (was 21 / 12; L26 24 / 14) | abandoned_vineyard, abandonedhouse, apothecary_abode, bearclaw_inn, beekeepers_house, botanist, brickhouse, castle, desert_ruins, dig_site (2), enchantingtower, farmhouse, hermits_hollow, hunters_cabin, mason_house, redhorn_guild, ruined_church, ruined_fort, ruined_well, the_log, treetop_tavern, tudor_pub, wacky_wares, winter_wagon, witches_treestump, wizard_tower |
-| `idas_small` | 20 / 12 (was 26 / 20; L26 28 / 18) | abandoned_lighthouse, ancient_statue (3), forest_den, polar_bear_den, cottage, desert_camp (4), desert_market (3), frozen_crypt, lumber_camp (acacia, birch, dark_oak, jungle, oak, spruce), snifferhenge, train_ruins, washing_camp |
-| `idas_rare` | 48 / 24 (was 45 / 20) | bazaar, tinkers_workshop, windswept_shrine |
+| `idas_common` | 14 / 7 (D-413; was 18 / 10, 21 / 12; L26 24 / 14) | abandoned_vineyard, abandonedhouse, apothecary_abode, bearclaw_inn, beekeepers_house, botanist, brickhouse, castle, desert_ruins, dig_site (2), enchantingtower, farmhouse, hermits_hollow, hunters_cabin, mason_house, redhorn_guild, ruined_church, ruined_fort, ruined_well, the_log, treetop_tavern, tudor_pub, wacky_wares, winter_wagon, witches_treestump, wizard_tower |
+| `idas_small` | 15 / 8 (D-413; was 20 / 12, 26 / 20; L26 28 / 18) | abandoned_lighthouse, ancient_statue (3), forest_den, polar_bear_den, cottage, desert_camp (4), desert_market (3), frozen_crypt, lumber_camp (acacia, birch, dark_oak, jungle, oak, spruce), snifferhenge, train_ruins, washing_camp |
+| `idas_rare` | 36 / 18 (D-413; was 48 / 24, 45 / 20) | bazaar, tinkers_workshop, windswept_shrine |
 
 IDAS jigsaw sizes are 1 to 4 for almost all of them (one building), 5 for windswept_shrine, 8 for tinkers_workshop and 9 for the bazaar. Each keeps its own `#idas:has_structure/*` biome tag.
 
@@ -116,14 +116,8 @@ Kept on purpose: lanterns, chains, iron bars, rails, iron doors and trapdoors, h
 - Quark: all ten categories off in `config/quark-common.toml`, plus the Q button, onboarding and the Terrablender region. Zeta hides disabled content. The blocks stay registered for the templates (tested). Every Quark module off means no Quark worldgen, mobs, recipes or tweaks.
 - Supplementaries: cave urns and the red merchant off; wild flax and way signs on. Its recipes are decor and pass the audit with 0 skips.
 
-## Paths (D-362)
-Moog's Paths (`mods/mp-moogs-paths.pw.toml`, server logic, CC0) lays paths on the islands after the terrain, from the noise heights, so it never steps off an island or builds over the void; a path whose goal lies past the rim ends at the rim.
-
-- `kubejs/data/modpack/moogs_paths/path_network/wilds_village_roads.json`: three coarse-dirt roads lead out of every Integrated Villages village (`regular_villages`), lit by brick lanterns with the odd oak sign, grass along them. The village's own waystone (D-259) and the Supplementaries way signs (D-294) make the crossing point.
-- `wilds_structure_trails.json`: one footpath of dirt path leads out of every IDAS building (`idas_common`, `idas_rare`, `idas_small`) with cairns and flowers, so a trail on an island hints at a ruin or camp at its end.
-- Both stay in `#modpack:wilds`. The mod's own biome networks (trails, brick roads, desert and jungle paths) stay on and give Regions Unexplored islands their paths. `moogs_paths:has_no_paths` also takes `#modpack:open_sky`.
-- Airship villages (`air_villages`) get no roads: they float, so a road from them would start in the air or on whatever lies below.
-- Tune per network in `config/moogs_paths.json` (0 to 100, written on first start); `/paths debug networks` and `/paths debug structures` show what loaded.
+## Paths (D-362, D-410 to D-412)
+Moog's Paths (`mods/mp-moogs-paths.pw.toml`, server logic, CC0) lays our own road and seven biome-family trails across the islands, plus paths out of every village, IDAS building and Supplementaries way sign, with our roadside decorations. The mod's own networks are off. Airship villages get no roads: they float. Everything about them, with numbers and how to tune: [wilds-paths.md](wilds-paths.md).
 
 ## Ties to existing systems (pillar 6)
 

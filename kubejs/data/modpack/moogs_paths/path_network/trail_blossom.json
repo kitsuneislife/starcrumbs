@@ -1,0 +1,17 @@
+{
+  "path_type": "modpack:trail_blossom",
+  "biomes": "#modpack:paths/blossom",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "modpack:blossom_roadside",
+    "modpack:signs_cherry"
+  ],
+  "feature_decorator_sets": [
+    "modpack:petals"
+  ],
+  "bush_decorator_sets": [
+    "modpack:cherry_bushes"
+  ]
+}
+

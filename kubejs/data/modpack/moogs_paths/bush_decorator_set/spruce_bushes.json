@@ -1,0 +1,15 @@
+{
+  "blocks": [
+    {
+      "block": "minecraft:spruce_leaves",
+      "weight": 1
+    }
+  ],
+  "density": 0.08,
+  "side": "both",
+  "min_offset": 2,
+  "max_offset": 4,
+  "min_size": 1,
+  "max_size": 2,
+  "min_spacing": 9
+}

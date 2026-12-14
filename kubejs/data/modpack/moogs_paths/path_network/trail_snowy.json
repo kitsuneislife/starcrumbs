@@ -1,0 +1,16 @@
+{
+  "path_type": "modpack:trail_snowy",
+  "biomes": "#modpack:paths/snowy",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "modpack:snowy_roadside",
+    "modpack:signs_spruce",
+    "modpack:pebbles"
+  ],
+  "feature_decorator_sets": [],
+  "bush_decorator_sets": [
+    "modpack:spruce_bushes"
+  ]
+}
+
