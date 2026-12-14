@@ -41,6 +41,7 @@
 - [knowledge/world-commons.md](knowledge/world-commons.md): the Commons: islands 256 apart, own island on first join, plains at home, home radius, neighbour guards, waystones, co-op quests.
 - [knowledge/wilds-structures.md](knowledge/wilds-structures.md): Integrated Villages and the curated IDAS set in the Wilds, cozy villager trades, spawners, metal swap.
 - [knowledge/wilds-paths.md](knowledge/wilds-paths.md): the road, biome trails and anchored paths of the Wilds (Moog's Paths), their roadside decorations, limits, `/wildpaths` checks and before/after numbers.
+- [knowledge/nether-biomes.md](knowledge/nether-biomes.md): the Q2 Nether study: options compared (Regions Unexplored, the BetterNether port, Amplified Nether, Incendium, BOP), the RU Nether taken in D-460, `/netherbiomes` checks, performance, and the BetterNether strip plan kept as fallback.
 - [knowledge/hub-wilds.md](knowledge/hub-wilds.md): Wilds loot (sideways, never ahead), the chest swap, relics at the Market, structure guides, the Wilds chapter and album page.
 - [knowledge/ambience.md](knowledge/ambience.md): client ambience without shaders: mods, resource packs, performance budget, low profile, screenshot checklist.
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
@@ -65,3 +66,4 @@
   - `2026-12-13-creature-audit.md`: every entity of the pack's creature mods, boss homes (P14 gateways and calls), Wilds wildlife and what stays off.
   - `2026-12-13-wilds-structures-dungeons.md`: every mod structure, how it is switched off, the Wilds terrain, fit verdicts for Wilds, Nether/End and instances.
   - `2026-12-14-q3-gateways.md`: Gateways 4.2.6 wave clocks and failure paths read from source, before the Q3 timers and safety net.
+  - `2026-12-14-nether-biomes.md`: every Nether mod checked for Forge 1.20.1 (versions, licenses, issues), the Skyblock Builder Nether generator read from its jar, the RU Nether contents, dead ends.
