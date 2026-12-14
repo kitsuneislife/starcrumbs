@@ -25,7 +25,8 @@ if (-not $Out) { $Out = Join-Path $repo 'dist/Starcrumbs.zip' }
 $pack = Get-Content (Join-Path $repo 'pack.toml') -Raw
 $mc = [regex]::Match($pack, '(?m)^minecraft\s*=\s*"([^"]+)"').Groups[1].Value
 $forge = [regex]::Match($pack, '(?m)^forge\s*=\s*"([^"]+)"').Groups[1].Value
-if (-not $mc -or -not $forge) { throw 'Could not read minecraft/forge versions from pack.toml' }
+$ver = [regex]::Match($pack, '(?m)^version\s*=\s*"([^"]+)"').Groups[1].Value
+if (-not $mc -or -not $forge -or -not $ver) { throw 'Could not read minecraft/forge/pack versions from pack.toml' }
 
 $stage = Join-Path ([IO.Path]::GetTempPath()) ("starcrumbs-zip-" + [guid]::NewGuid())
 $game = Join-Path $stage 'minecraft'
@@ -36,7 +37,7 @@ try {
 [General]
 ConfigVersion=1.2
 InstanceType=OneSix
-name=Starcrumbs
+name=Starcrumbs $ver
 iconKey=starcrumbs
 OverrideCommands=true
 PreLaunchCommand="\"`$INST_JAVA\" -jar packwiz-installer-bootstrap.jar \"$PackUrl\""

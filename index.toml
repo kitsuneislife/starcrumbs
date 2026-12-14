@@ -53,6 +53,10 @@ file = "config/defaultoptions/options.txt"
 hash = "a7af33e3c1a2ed24843456e7f23dd882a2e4ebd485a94747550b006f36df76dc"
 
 [[files]]
+file = "config/defaultworldtype/client-config.toml"
+hash = "dbcfca7f8127fc6b552bf342d468d81e7453dc6232677015c3982b52f8173e22"
+
+[[files]]
 file = "config/dimdungeons-common-r207.toml"
 hash = "5c5c154ec0eae96e4bbb1b9dd1abc895ae99714d4fd932e8dd4e517e15c59973"
 
@@ -3147,6 +3151,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "6311134242af3f639923e825caea40821c7e7ee7caadf4105234f5d7fa44ec8b"
+metafile = true
+
+[[files]]
+file = "mods/defaultworldtype.pw.toml"
+hash = "3e4642e97f9fcc8cc686798f8eec5ea530913ec3ee7305d6f4dec38efd66fe0a"
 metafile = true
 
 [[files]]

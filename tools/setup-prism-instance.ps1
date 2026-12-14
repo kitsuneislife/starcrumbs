@@ -21,7 +21,10 @@ if (-not (Test-Path $prismData)) { throw "Prism Launcher data folder not found: 
 $pack = Get-Content $packToml -Raw
 $mc = [regex]::Match($pack, '(?m)^minecraft\s*=\s*"([^"]+)"').Groups[1].Value
 $forge = [regex]::Match($pack, '(?m)^forge\s*=\s*"([^"]+)"').Groups[1].Value
+$ver = [regex]::Match($pack, '(?m)^version\s*=\s*"([^"]+)"').Groups[1].Value
 if (-not $mc -or -not $forge) { throw "Could not read minecraft/forge versions from $packToml" }
+# Prism shows the display name; the folder keeps $InstanceName so re-runs update it in place.
+$displayName = if ($FromGitHub) { "Starcrumbs $ver" } else { "Starcrumbs $ver (dev)" }
 
 $inst = Join-Path $prismData "instances\$InstanceName"
 $gameDir = Join-Path $inst 'minecraft'
@@ -39,7 +42,7 @@ $packUrl = if ($FromGitHub) { $PackUrl } else { 'file:///' + ($packToml -replace
 [General]
 ConfigVersion=1.2
 InstanceType=OneSix
-name=$InstanceName
+name=$displayName
 iconKey=starcrumbs
 OverrideJavaLocation=true
 JavaPath=$javaw
