@@ -14,6 +14,16 @@ ServerEvents.recipes(event => {
     ['pickaxe', 'axe', 'shovel', 'hoe', 'sword'].forEach(kind =>
       event.remove({ output: `minecraft:${tier}_${kind}` })))
 
+  // D-528: more lava drips in parallel. A dripstone block from stone and
+  // clay, and the stonecutter splits one into four pointed dripstones (the
+  // vanilla 4 -> 1 recipe back, so nothing duplicates).
+  event.shaped('minecraft:dripstone_block', ['SC', 'CS'], {
+    S: 'minecraft:stone',
+    C: 'minecraft:clay_ball'
+  }).id('starcrumbs:dripstone_block_from_clay')
+  event.stonecutting('4x minecraft:pointed_dripstone', 'minecraft:dripstone_block')
+    .id('starcrumbs:pointed_dripstone_from_block')
+
   // Stonecutter from flint (island gravel) instead of iron, which comes in Act 2.
   event.remove({ output: 'minecraft:stonecutter' })
   event.shaped('minecraft:stonecutter', [' F ', 'SSS'], {

@@ -365,11 +365,13 @@
       "description": {
         "en": [
           "Put a lava source on top of a dripstone block, hang a pointed dripstone under it, and place a cauldron below. Every so often a drop of lava falls in.",
-          "Cauldrons can be made from smooth stone here."
+          "Cauldrons can be made from smooth stone here.",
+          "Want more drips at once? Two stone and two clay make a dripstone block, and the stonecutter splits one into four pointed dripstones."
         ],
         "pt": [
           "Coloque uma fonte de lava em cima de um bloco de espeleotema, pendure uma ponta de espeleotema embaixo e ponha um caldeirão abaixo. De tempos em tempos cai uma gota de lava.",
-          "Aqui o caldeirão pode ser feito de pedra lisa."
+          "Aqui o caldeirão pode ser feito de pedra lisa.",
+          "Quer mais gotas ao mesmo tempo? Duas pedras e duas bolas de argila fazem um bloco de espeleotema, e o cortador de pedras divide um em quatro pontas de espeleotema."
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:cauldron" } ],

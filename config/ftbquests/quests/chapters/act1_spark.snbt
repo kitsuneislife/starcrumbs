@@ -224,7 +224,7 @@
 			shape: "circle"
 			icon: "minecraft:pointed_dripstone"
 			title: "{starcrumbs.quest.act1_spark.lava_farm.title}"
-			description: ["{starcrumbs.quest.act1_spark.lava_farm.desc0}", "{starcrumbs.quest.act1_spark.lava_farm.desc1}"]
+			description: ["{starcrumbs.quest.act1_spark.lava_farm.desc0}", "{starcrumbs.quest.act1_spark.lava_farm.desc1}", "{starcrumbs.quest.act1_spark.lava_farm.desc2}"]
 			dependencies: ["57ED41E59B5D0195"]
 			optional: true
 			tasks: [{ id: "479C3F38F37A9EF7", type: "item", item: "minecraft:cauldron", count: 1L }]
