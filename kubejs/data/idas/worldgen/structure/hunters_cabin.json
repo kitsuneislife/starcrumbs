@@ -3,7 +3,7 @@
   "start_pool": "idas:hunters_cabin",
   "size": 1,
   "terrain_height_radius_check": 1,
-  "allowed_terrain_height_range": 10,
+  "allowed_terrain_height_range": 16,
   "valid_biome_radius_check": 1,
   "biomes": "#idas:has_structure/hunters_cabin_biomes",
   "step": "surface_structures",

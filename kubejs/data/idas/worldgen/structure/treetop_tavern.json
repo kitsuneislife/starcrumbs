@@ -3,7 +3,7 @@
   "start_pool": "idas:treetop_tavern/treetop_tavern1",
   "size": 4,
   "terrain_height_radius_check": 1,
-  "allowed_terrain_height_range": 12,
+  "allowed_terrain_height_range": 16,
   "valid_biome_radius_check": 1,
   "biomes": "#idas:has_structure/treetop_tavern_biomes",
   "step": "surface_structures",

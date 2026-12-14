@@ -3,7 +3,7 @@
   "start_pool": "idas:apothecary_abode/apothecary_abode1",
   "size": 3,
   "terrain_height_radius_check": 1,
-  "allowed_terrain_height_range": 10,
+  "allowed_terrain_height_range": 16,
   "valid_biome_radius_check": 1,
   "biomes": "#idas:has_structure/apothecary_abode_biomes",
   "step": "surface_structures",

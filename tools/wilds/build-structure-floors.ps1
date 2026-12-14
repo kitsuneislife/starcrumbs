@@ -10,6 +10,13 @@
 #   "terrain_height_radius_check": 1   when the structure had none
 # and floats the airship village at a fixed height instead of 100 blocks
 # above a surface that may be the floor.
+# Q2 (D-480): the mods' checks were tuned for continents. A radius of 2 or 3
+# chunks asks for a 5x5 or 7x7 chunk square of land within 20 blocks of
+# height, which a floating island rarely has (1 village start in 157 land
+# and void candidates over 16 km2). Every check radius is capped at
+#   -MaxRadius 1   (3x3 chunks, 48 blocks)
+# and every allowed height range is at least
+#   -MinRange 16   (IDAS shipped 10, which refused a third of land starts)
 # A structure L26 already overrides in kubejs/data is edited in place, so its
 # own changes stay. Structures listed in #integrated_api:disabled_structures
 # are skipped. Run after a mod update:
@@ -19,7 +26,9 @@
 param(
   [string]$Mods = (Join-Path $PSScriptRoot '../../run/server/mods'),
   [int]$MinY = 40,
-  [int]$AirshipY = 190
+  [int]$AirshipY = 190,
+  [int]$MaxRadius = 1,
+  [int]$MinRange = 16
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -51,6 +60,10 @@ foreach ($ns in $jars.Keys) {
       } else {
         if (-not $s.terrain_height_radius_check) { $s | Add-Member -NotePropertyName terrain_height_radius_check -NotePropertyValue 1 }
         $s | Add-Member -Force -NotePropertyName min_y_allowed -NotePropertyValue $MinY
+        foreach ($k in 'terrain_height_radius_check', 'valid_biome_radius_check') {
+          if ($s.$k -gt $MaxRadius) { $s.$k = $MaxRadius }
+        }
+        if ($s.allowed_terrain_height_range -and $s.allowed_terrain_height_range -lt $MinRange) { $s.allowed_terrain_height_range = $MinRange }
       }
       New-Item -ItemType Directory -Force (Split-Path $target) | Out-Null
       [IO.File]::WriteAllText($target, (($s | ConvertTo-Json -Depth 64) -replace "`r`n", "`n") + "`n", [Text.UTF8Encoding]::new($false))

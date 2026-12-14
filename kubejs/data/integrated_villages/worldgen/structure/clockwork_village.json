@@ -4,7 +4,7 @@
   "size": 16,
   "max_distance_from_center": 125,
   "valid_biome_radius_check": 1,
-  "terrain_height_radius_check": 2,
+  "terrain_height_radius_check": 1,
   "allowed_terrain_height_range": 23,
   "biomes": "#integrated_villages:has_structure/clockwork_village_biomes",
   "step": "surface_structures",

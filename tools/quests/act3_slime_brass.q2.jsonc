@@ -1,0 +1,33 @@
+// Lote Q2 (D-481, docs/knowledge/wilds-flight.md): wings for the Wilds in
+// Act 3. A wing frame (feathers, leather, a brass sheet) cast in liquid slime
+// becomes Tinkers' slimelytra; the End elytra stays Act 6. Recipes:
+// kubejs/server_scripts/wilds_flight.js.
+{
+  "extends": "act3_slime_brass",
+  "quests": [
+    {
+      "key": "q2_slimelytra",
+      "x": 8, "y": -5, "shape": "circle", "size": 1.25, "optional": true,
+      "icon": "tconstruct:slime_wings",
+      "deps": ["slimesuit", "brass"],
+      "title": { "en": "Slime Wings", "pt": "Asas de Slime" },
+      "description": {
+        "en": [
+          "Four feathers, two leather and a brass sheet make a &awing frame&r. Set it in a casting basin and pour liquid slime over it: the &aslimelytra&r.",
+          "Jump from a high island and jump again in the air to glide. A firework rocket pushes you along; the Market sells them.",
+          "&7It is a chestplate with no armor, and it wears down as you fly: repair it with slime or phantom membranes. The real elytra waits in the End, where it becomes &6Wings&r on an armored chestplate.&r"
+        ],
+        "pt": [
+          "Quatro penas, dois couros e uma chapa de latão fazem uma &aarmação de asa&r. Ponha numa bacia de fundição e despeje slime líquido por cima: os &aSlimélitros&r.",
+          "Pule de uma ilha alta e pule de novo no ar para planar. Um foguete de fogos de artifício empurra você adiante; o Mercado vende.",
+          "&7É um peitoral sem armadura, e se gasta enquanto você voa: conserte com slime ou membrana de phantom. O élitro de verdade espera no Fim, onde vira &6Asas&r num peitoral com armadura.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "tconstruct:slime_wings" } ],
+      "rewards": [
+        { "type": "item", "item": "minecraft:firework_rocket{Fireworks:{Flight:1b}}", "count": 16 },
+        { "type": "xp", "value": 60 }
+      ]
+    }
+  ]
+}
