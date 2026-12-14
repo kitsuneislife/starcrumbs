@@ -40,6 +40,7 @@
 - [knowledge/world-terrain.md](knowledge/world-terrain.md): how the archipelago overworld is generated (Commons disc, floating islands, rivers, Open Sky biome) and how to tune it; map previews in `knowledge/img/`.
 - [knowledge/world-commons.md](knowledge/world-commons.md): the Commons: islands 256 apart, own island on first join, plains at home, home radius, neighbour guards, waystones, co-op quests.
 - [knowledge/wilds-structures.md](knowledge/wilds-structures.md): Integrated Villages and the curated IDAS set in the Wilds, cozy villager trades, spawners, metal swap.
+- [knowledge/wilds-paths.md](knowledge/wilds-paths.md): the road, biome trails and anchored paths of the Wilds (Moog's Paths), their roadside decorations, limits, `/wildpaths` checks and before/after numbers.
 - [knowledge/hub-wilds.md](knowledge/hub-wilds.md): Wilds loot (sideways, never ahead), the chest swap, relics at the Market, structure guides, the Wilds chapter and album page.
 - [knowledge/ambience.md](knowledge/ambience.md): client ambience without shaders: mods, resource packs, performance budget, low profile, screenshot checklist.
 - [knowledge/ideas.md](knowledge/ideas.md): design notebook of fun mechanics and quest ideas, built and proposed, by act.
@@ -60,5 +61,6 @@
   - `2026-12-13-little-star-album-voice.md`: sticker albums in other games, talking blip voices, Forge/KubeJS/FTB Quests feasibility.
   - `2026-12-13-world-archipelago.md`: Skyblock Builder overworld internals, Integrated mods and deps, floating-island terrain, trades and loot control.
   - `2026-12-13-wilds-islets-paths.md`: islet threshold sweep, stepping-stone model, path and signpost mods, Moog's Paths internals.
+  - `2026-12-14-q1-wilds-paths.md`: why Moog's Paths laid so few paths (origins, network pick, vanilla-only lists), the baseline census, biome size and river knobs, what was rejected.
   - `2026-12-13-creature-audit.md`: every entity of the pack's creature mods, boss homes (P14 gateways and calls), Wilds wildlife and what stays off.
   - `2026-12-13-wilds-structures-dungeons.md`: every mod structure, how it is switched off, the Wilds terrain, fit verdicts for Wilds, Nether/End and instances.
