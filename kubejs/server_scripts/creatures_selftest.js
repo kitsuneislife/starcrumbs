@@ -24,6 +24,9 @@
       creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'SPAWN_EGG'))
     check('vanilla mobs keep their spawns', () =>
       creaturesWorldSpawnAllowed('minecraft:zombie', 'minecraft:overworld', 'NATURAL'))
+    check('mooblooms bloom only in spring and summer', () =>
+      creaturesMoobloomSeason('SPRING') && creaturesMoobloomSeason('SUMMER') &&
+      !creaturesMoobloomSeason('AUTUMN') && !creaturesMoobloomSeason('WINTER'))
 
     CREATURES_MELTING.forEach(m =>
       check(`${m.id} melting recipe is loaded`, () => recipe(`modpack:entity_melting/creatures/${m.id}`)))
