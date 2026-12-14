@@ -169,6 +169,10 @@ file = "config/mysticalagriculture-common.toml"
 hash = "38878c4d81240ddea7603d4a29a1d6b797c3403c1a280e146abbaaa28c1757d7"
 
 [[files]]
+file = "config/obscuria/loot_journal-client.toml"
+hash = "36b1ed453773f26fa2b761f39f727385dd78f1d67bdc4c61cc6dff7602225b7d"
+
+[[files]]
 file = "config/particular-common.toml"
 hash = "81719cb21c37064f1925f1bde170a63e9fac6679e07abeecbd1f018d2ab079ef"
 
@@ -2504,6 +2508,11 @@ hash = "7e46c4f7183e122b18e0539bdc2a10554647bee36af197894c0919a33cc06276"
 metafile = true
 
 [[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "30fdfebd69586a1ccad63720bf885341977de93b75624088175e3006dcf0950b"
+metafile = true
+
+[[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
 hash = "01eb0f86cfd5aabede980df14b7eb80518d6cecd0113eae1e0caeffd62b74141"
 metafile = true
@@ -2636,6 +2645,11 @@ metafile = true
 [[files]]
 file = "mods/lionfish-api.pw.toml"
 hash = "f3b6b7cd660a91a34a4e18010c9eaacaeb7ff306cadfee14431fa25a15b041ec"
+metafile = true
+
+[[files]]
+file = "mods/loot-journal.pw.toml"
+hash = "bb05935c9b37dfd19da8ea28ff4287a78f677ebd2270917a531289c5738db9d4"
 metafile = true
 
 [[files]]
