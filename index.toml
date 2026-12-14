@@ -90,7 +90,7 @@ hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/album.snbt"
-hash = "f8aec00e43f900685eccde7c9715f0eb1e25c8f690615020204c512248009945"
+hash = "a82e8f19f95a6219f5eeac242fb32e43254f75872e42f65edc93f5ddc926aeaf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -114,7 +114,7 @@ hash = "8834d3526a766e61946a6b5ec947061e6f20fc3c78ba6e9d01354a3a620402fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "3f493b6ee52d2ddad754eeb293a2a54137f31ac5d3c77fb362a9fdd05d97fc9d"
+hash = "df6a583ae72f72648d195297c5a9ed341bd01e315683ca5ef5e8db1b40030ce4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
@@ -126,7 +126,7 @@ hash = "554851bdf1f74b3860a56e9b27ca9afb60063053bab77502c486a6efa3cc7d9f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wilds.snbt"
-hash = "20bd91a0000091343ffcb2d56efecf9909cfa44f9d6a37411ac49d04d48e02e1"
+hash = "51ca556fb323308c558a7fb3e64898a5226175a7aeee8c5c7edc19d33f855b9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
@@ -334,11 +334,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "52161e551dd296cebc04c067be7658bf495b7c9b3dec23a87f145f0465aac015"
+hash = "d6e175898874af61b3c87943b9acc67eba2f0987c9f5dfad434bef32ad051cc5"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "cbf8a12cc359d8b3d7d72402c2ff4de89a4a8176eac0b66a6ce3c5e049a4165f"
+hash = "2432915c38c7442112caa89efc76a1b7a93208eb7d85914033d2c5d18592d30a"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -2066,7 +2066,7 @@ hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "45d977d894934922a3f8f7278819e12fc81fac1e229a3e2ad1b0a7d8a878ed5a"
+hash = "33a557a1ecbf15c633f63336a7f299ec1b5c2ab4ca20fd6539f10e42e713a6ae"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
@@ -2209,12 +2209,20 @@ file = "kubejs/server_scripts/island_teams.js"
 hash = "f4199771cbb539c8eb434f624a4b1734613e795cbc7fe036a8c8e6f3070f9453"
 
 [[files]]
+file = "kubejs/server_scripts/islands/lighthouse.js"
+hash = "f7df97b15ae328454b4d8db05c6d6dd4e12dcf0ef5649d11a1e98c6573a463d1"
+
+[[files]]
+file = "kubejs/server_scripts/lighthouses.js"
+hash = "5113a524718b6e9755595c6d358aa91590b7179643d2a917ac2ab48c7894bd2a"
+
+[[files]]
 file = "kubejs/server_scripts/little_star/album.js"
 hash = "0e097f67350f0a58383278a1eed1e1aa61beac36eb81e164f13fe579e76ef51e"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
-hash = "230b55bd7a8365a1bcaf3034b77c4f1f06ce13ee432a5248841bc2e2b5e85ab9"
+hash = "b49a10668a5c61ae3bb9c95b414dcc29db0434550530add108728b1a46f518c3"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"
@@ -2234,7 +2242,7 @@ hash = "9c28c38bb5fc7f6d62b5a52751113652606de0605d9765e1e7b9f4af4247b872"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "d8e786a18181de1329488ec7570547d91d038b377bc284605683a5b23f476fab"
+hash = "c69ed7959c49d0aa30535bd32dfb08150eed8c3cf82614d6cd5900860586190a"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
@@ -2339,6 +2347,10 @@ hash = "a3bfd516565b7c4d5c707d10d9f5e130252122dcf4b71e30bfdc403b6cc51d77"
 [[files]]
 file = "kubejs/startup_scripts/coop_events.js"
 hash = "e294848b84a1955c9f7e913e0d9764f5656891793decd6638eb024652cee7e08"
+
+[[files]]
+file = "kubejs/startup_scripts/lighthouse_guard.js"
+hash = "135fc719785d855c06841a404152e2e2050aad2eaec3e809001fbd46660b06af"
 
 [[files]]
 file = "kubejs/startup_scripts/little_star_blocks.js"
