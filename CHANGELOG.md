@@ -5,6 +5,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Starcrumbs look in every screen: Smooth Font 32x for all text, and our own soft lilac buttons and sliders (amber on hover).
 - Xaero's Minimap and World Map: a small round map in the top-right corner, north up, with the coin and star counters under it; no coordinates, no mob radar, cave maps only in the Nether; discovered waystones and teammates show on the map; the world map opens with M. Its B, Z and Y keys are unbound so backpacks, Quark's hotbar changer and Cataclysm armor keep theirs.
 - Falling into the void no longer kills: Forgiving Void drops you back from the sky over the last ground you stood on (overworld and End), for 2 hearts of damage; Littlestar gives her edge tip after the first such fall.
 - Corail Tombstone replaces Corpse: a death leaves a grave on the nearest solid ground that only its owner can open, with every item and all XP; its enchantments, potions, magic items, merchant and abandoned-grave structure are off.

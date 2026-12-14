@@ -38,7 +38,7 @@ hash = "e3741388f9627a902f5ac9f3cd57bb7236535ac13c6a8a065951ff0f3720ac2b"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "cc270d432bc013d1c342e786438ea1367cd824cb255e9f0838b346d822ac97c8"
+hash = "e5497cba21f4bd69daa85b7dbf8b25a1cc5dd5a6f7a001d1a4a09f84c597318e"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
@@ -327,6 +327,14 @@ hash = "aab62704e2affdcb0f4c2e7923a63ae7f7f998f6f5ca928b448dc247c9549f35"
 [[files]]
 file = "kubejs/assets/minecraft/textures/environment/sun.png"
 hash = "add0bb6e790624938be16728c87dfe5d12bf2626e2cc734b1ab1a60212a2acb7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/slider.png"
+hash = "c1e56c85f95b4cc22a6d580fa75ae9dcc32fb0f34558d707194570854a57b48c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/widgets.png"
+hash = "1dceeeef65132be35b7252cd100740512cdab48855a1836aab259678b6b03b0d"
 
 [[files]]
 file = "kubejs/assets/modpack/font/hud.json"
@@ -2939,4 +2947,9 @@ metafile = true
 [[files]]
 file = "resourcepacks/simple-grass-flowers.pw.toml"
 hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/smooth-font-32x.pw.toml"
+hash = "2f35f14033e281f71213ae72d536562a87ca644779eb41fd27fd5b9820ef7dda"
 metafile = true
