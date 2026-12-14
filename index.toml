@@ -2246,7 +2246,7 @@ hash = "09b6603ea5aec0581a52a610c4866e7aa224d9e6dc6bd9d852163caf738d07f0"
 
 [[files]]
 file = "kubejs/server_scripts/world_map.js"
-hash = "d22d82e4a35261e1b2c70f502e41f565d6384abe79890afa7a395e00a644f7ae"
+hash = "2f21665a427f5366e2ad57da55cffefddca6294297f1f5913de65df099abadbd"
 
 [[files]]
 file = "kubejs/server_scripts/world_wilds.js"

@@ -111,9 +111,11 @@
     }
     let isSky = inTag('open_sky'), isWild = inTag('wilds')
     let skyMiss = 0
-    let skyPoints = grid(200, 100, 990).filter(p => height(p[0], p[1]) <= minY)
+    // A stone counts as land a few blocks past its rim (`depth` >= -6), so the
+    // sky check skips points within 48 blocks of a grid corner (128 - slotMid).
+    let skyPoints = grid(200, 100, 990).filter(p => Math.hypot(128 - slotMid(p[0]), 128 - slotMid(p[1])) >= 48)
     skyPoints.forEach(p => { if (!isSky(level.getUncachedNoiseBiome(p[0] >> 2, 16, p[1] >> 2))) skyMiss++ })
-    check(skyMiss == 0, `the Commons sky is #modpack:open_sky (${skyMiss} of ${skyPoints.length} void points are not)`)
+    check(skyMiss == 0, `the Commons sky is #modpack:open_sky (${skyMiss} of ${skyPoints.length} points away from the stones are not)`)
     // Every grid corner from 480 to 1000 blocks holds a stepping stone in a
     // #modpack:wilds biome (searched within 8 blocks: the stone centre wanders
     // up to 6 blocks off the corner).
