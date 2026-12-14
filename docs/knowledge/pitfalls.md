@@ -34,6 +34,11 @@
 - `DamageSource.getMsgId()` and `EntityType.getCategory()` are not reachable from scripts in this pack; read the damage id from `String(source)` ("DamageSource (<id>)") and use `entity.isMonster()` (P10-L12).
 - Overloaded Java methods fail from Rhino with "The choice of Java method ... is ambiguous" when KubeJS can coerce the argument to two overloads (a string or a player to both `String` and `UUID`; JS numbers to `int` and `float`). Name the overload: `obj['teamExists(java.lang.String)'](name)`, `file['getOrCreateTeamData(net.minecraft.world.entity.Entity)'](player)`, `g['drawString(net.minecraft.client.gui.Font,java.lang.String,float,float,int,boolean)'](...)`. This works on instances only and only under the runtime name; obfuscated `m_…` names and static methods such as `Component.Serializer.fromJson` are not reachable that way, so build styled text with `Text.of({ text, font, color })` instead. `Level.getGameTime()` is not found at runtime; use `level.getLevelData().getGameTime()` [measured by a probe script, 2026-12-13].
 
+- `Entity.setYRot` is not reachable from Rhino either; set a summoned entity's yaw through its `Rotation:[yawf,0f]` NBT (`act5_forge_board.js`).
+
+## Worldgen (1.20.1)
+- `minecraft:clamp` takes its `input` only inline: a reference such as `"modpack:archipelago/column_mask"` fails the registry with "Unbound values ... Not a JSON object". Use `max(min, min(max, ref))`, which accept references. JSON parsing and the C# noise model do not catch it; only a server start does.
+
 ## FTB Quests 2001.4.x
 - Ids are quoted 16-digit hex strings in the range 2 to 7FFFFFFFFFFFFFFF. An invalid or duplicate id is replaced at random, which breaks progress. `build-quests.ps1` hashes stable keys instead. Never rename a quest key once players have a world.
 - Item tag tasks need FTB Filter System (`ftbfiltersystem:item_tag(...)`). There is no built-in tag task on this version.

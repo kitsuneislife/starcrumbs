@@ -23,11 +23,8 @@
 5. P8 polish: balance from the playtest, branding, a performance pass with spark, then the first release (D-003 decides public or private).
 
 ## Open risks
-- D-314 (islets instead of specks, rivers as level pools) needs a new world and a look from the air: islet count and size, stepped river pools and weirs, no water or sand falling off rims, pools that stay still through a freeze and thaw, chunk generation time in the Wilds; the `l24` map pictures predate it [unverified in game, measured in a noise model].
-- Flora and animation pass (D-309–D-311), needs a client: FA Extensions, FA Player and Better Leaves on by default (an existing instance enables them by hand: Default Options applies its list once); the player animations against Iron's Spells casting poses; FA Objects and FWA both animating chests; Serene Shrubbery in the Wilds only in new chunks; Better Leaves' GPU cost ([ambience.md](knowledge/ambience.md) checklist items 1, 10, 12).
+- The 2026-12-13 playtest fixes (D-309–D-332) need a new world and a client: islets and level-pool rivers from the air and through a freeze and thaw (D-314); FA add-ons, Better Leaves and Wilds shrubbery (D-309–D-311; an old instance enables the packs by hand); the hub, its waystone trip and the board plaque (D-320–D-323); the star sprite and chapter order (D-312, D-313); void drops and graves (D-330–D-332). Each decision lists its checks.
 - New since 2026-12-13 evening (D-303–D-308): world creation, quest "&" titles, Littlestar on join (five Rhino interop calls, see pitfalls.md), the calendar start and planets off the moon track, the fallen star texture; Amendments, Serene Shrubbery, Wakes, Quark fallen logs and fairy rings. Needs a second Prism run to confirm she greets and the bubble draws [unverified].
-- Hub and first join (D-320–D-323, [world-commons.md](knowledge/world-commons.md#the-hub-d-320-d-321)): the new hub, the touch-the-waystone trip and the Debris Board plaque are unseen in a client and need a new world; check the sign, the board facing east, the paper lanterns and the 2-minute fallback [unverified].
-- Quest-book review fixes (D-312, D-313): the fallen star sprite row, star-free album sticker icons, the chapter order (Wilds up, Finale and Ascension last). Unseen in a client [unverified].
 - P13 needs a fresh world and a client check: the Wilds may feel sparse (~20 structure starts per 2000-block square), a cartographer levelling deep in explored Wilds can pause the server a few seconds, and Regions Unexplored colours under the seasons are unseen. Full list: [integration-review.md](knowledge/integration-review.md) "P13 integration (L29)".
 - Smoke runs share one server on primarina (mutex), so parallel lotes queue for it; P13 waited hours. Next time run some lotes' smoke on rotom.
 - Nothing has been played by a real player; the server never runs a client [unverified]. Watch first:
@@ -36,7 +33,6 @@
   - Act 4: the Convergence drop on a real kill; the Wither breaks blocks and only its warning text protects islands.
   - Act 5–6: Comet Night, the Forgemaster wave, infused breath in a mana pool, Market prices, bloodshroom growth conditions.
   - Everything client-side: purpose tooltips, JEI hiding and pages, quest layout.
-- Void falls and graves are unseen in a client [unverified]: the drop onto a small island, rubber-banding while falling (Forgiving Void's anti-cheat option is off), the edge tip after landing, a Nether grave over lava, and that Tombstone's disabled enchantments and items never show up in Apotheosis tables or loot.
 - Licenses for a public release (D-003): FTB mods, Tinkers With Enchants and Spice of Life: Carrot are CurseForge-only; Friends & Foes is CC-BY-NC-ND; Create: Wizardry is ARR.
 - The corner HUD has run only on a server without players: the Painter text, `countItem` and Serene Seasons calls are unchecked until a client joins [unverified].
 - `-Fresh` smoke runs download Forge and the packwiz jars; the jars are cached in `run/cache`, which a worktree must copy before its first run.

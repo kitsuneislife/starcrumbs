@@ -58,7 +58,7 @@ hash = "884c217eb9b1991d94682a2999a65004332165765e22dd335a13bf88732ed12d"
 
 [[files]]
 file = "config/friendsandfoes.json"
-hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
+hash = "23839b185dc202d64b1ad36ff636aceff8d0e93ef65d13eba9858dd52dc71551"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
@@ -146,7 +146,7 @@ hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
-hash = "e0c4ce436083f0580a34b5526bb98ecd2e0ed5bc56050850406fe6143641d3b9"
+hash = "1281347e61f0cc7cb8ffed973568cbc40590c8df179d7e54d6b0b9be144e185b"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
@@ -166,7 +166,7 @@ hash = "81719cb21c37064f1925f1bde170a63e9fac6679e07abeecbd1f018d2ab079ef"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "723fdd010a09c5c699386d1767e8e8dd3a459fa521d1f269e9f66cde3e2acf61"
+hash = "5f47bbf15cef8eefdeb609e919a08c9529207e39878b27c08536727fba4d938f"
 
 [[files]]
 file = "config/regions_unexplored/ru-common.toml"
@@ -667,6 +667,10 @@ hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 [[files]]
 file = "kubejs/data/forge/loot_modifiers/global_loot_modifiers.json"
 hash = "7d10e282fb29f212f30ca550badfb73534b8aa4221c976cf8ad7ecb34f079fe8"
+
+[[files]]
+file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_glare.json"
+hash = "f27631b8c8493ac83f96ac743f5f874915c4383758cad374cb9eb7f85a2b7d77"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_iceologer.json"
@@ -1510,7 +1514,7 @@ hash = "abf9d114fa1af7d3e148ee98d1df184faba79d5d06ff975d2f8962c5af3cb566"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
-hash = "cd28fd9ac7456fec9d4c4c74ea6604761f88bda484aee37c9089be193f8295ef"
+hash = "b02664bf56273bf1e78031acfbb78e885a920bac95339e2bcbe9b1ec1db8a6dd"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/bone_court.json"
@@ -1874,7 +1878,7 @@ hash = "8d1de7f4316c7a233dce12d244dc220383e1cae24391280449af88f886a15d47"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_surface.json"
-hash = "7b0133bd67369076b6b0990a011e74e279483859109b78b1cbe51cca06d0929f"
+hash = "24bb3e9b0ee293ad44bcf8ef8ecb9f2f01f3da49f66e60798d0cbcdc5a6bbb22"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_weak.json"
@@ -2122,7 +2126,7 @@ hash = "5eba8a859c4ba943eeefb96d5ae26e6f7a6c37ad106ddd1cda38008c7b2ea126"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
-hash = "280f54256f6774cc75f12461b28a32c1bb973e6e634cecd3e2160aeabc1aaa3e"
+hash = "29ec7ad8bdcad9129820a54a71623db85a2f0c90c489219212d0dbc5dfc4a9fb"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
@@ -2130,7 +2134,7 @@ hash = "ebc098bb355e7d0a578d559bca3a38e99c4c7bfa6adf8fec493997498a809fc9"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
-hash = "160a8e7cd01799572d6a049aefddf3be97cea90354272ba5f10627a1d1c6c57d"
+hash = "2820c9700a01fcc97eba211add3bde2aebe6c629ebe6ba2c41242faccf4be2a8"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
