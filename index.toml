@@ -302,11 +302,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "4e8d081ebcfb0ec1fe86456dc42983c0068911f224dfcce6489dae6306bcd454"
+hash = "52161e551dd296cebc04c067be7658bf495b7c9b3dec23a87f145f0465aac015"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "a1f6c3baa77c17ec5f0d1fbb7224d628df12937a76c965d41839b6e902ecc338"
+hash = "cbf8a12cc359d8b3d7d72402c2ff4de89a4a8176eac0b66a6ce3c5e049a4165f"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -2142,7 +2142,7 @@ hash = "e85ec0b58a028e4db499966b2bdf98300a50ba08fb5234baa50654017ab065c9"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/onboarding.js"
-hash = "54572d585ecfca1c90805a6550989d0a4955e8d3a856f437e7eb99b61f1efc74"
+hash = "9c28c38bb5fc7f6d62b5a52751113652606de0605d9765e1e7b9f4af4247b872"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"

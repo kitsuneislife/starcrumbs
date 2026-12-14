@@ -28,6 +28,10 @@
     // Only the claim is a key moment; the other welcome quests speak for themselves.
     '14687BAD28151243': 'claim'
   }
+  let BOOK = 'ftbquests:book'
+  let BOOK_KEY = 'questBookGiven'   // player.persistentData, survives respawn
+  let MAIN_SLOTS = 36               // hotbar 0-8, then the main inventory
+  let ALL_SLOTS = 41                // plus armour 36-39 and the off hand 40
   let loginAt = {}   // player uuid -> game time of the login
 
   function say(player, key, args, opts) {
@@ -111,6 +115,36 @@
     if (!done('cobble') && (holdingLava(player) || (t - tour.getLong('arrived') >= COBBLE_FALLBACK && carriesLava(player)))) return fire('cobble', 'tour.cobble')
   }
 
+  // The quest book (D-350): on the player's first island, however they got
+  // there (the hub trip, the Welcome quest, a friend's invite), once per
+  // player. It goes to the first hotbar slot; whatever the starter kit put
+  // there moves to the first free slot. A full inventory gets it like any
+  // gift. A player who already carries one only gets the flag. The flag is
+  // set first, so a failure cannot repeat every sweep; it falls back to give.
+  function questBook(player, tour) {
+    let pd = player.persistentData
+    if (pd.getBoolean(BOOK_KEY)) return
+    pd.putBoolean(BOOK_KEY, true)
+    let inv = player.inventory
+    try {
+      for (let i = 0; i < ALL_SLOTS; i++) if (String(inv.getStackInSlot(i).id) == BOOK) return
+      let first = inv.getStackInSlot(0)
+      let free = first.isEmpty() ? 0 : -1
+      for (let i = 1; i < MAIN_SLOTS && free < 0; i++) if (inv.getStackInSlot(i).isEmpty()) free = i
+      if (free < 0) {
+        player.give(Item.of(BOOK))
+      } else {
+        if (free > 0) inv.setStackInSlot(free, first.copy())
+        inv.setStackInSlot(0, Item.of(BOOK))
+      }
+    } catch (err) {
+      console.error(`little_star: quest book slot failed for ${player.getName().getString()}: ${err}`)
+      player.give(Item.of(BOOK))
+    }
+    say(player, 'island.quest_book')
+    tour.putLong('last', now(player.server))
+  }
+
   // A friend moved in: the newcomer is greeted, the island hears the name.
   function moved(player, tour, id) {
     let team = islandTeam(player)
@@ -145,8 +179,10 @@
           tour.putLong('arrived', now(server))
           // A friend's island that already has company: a move-in, not a claim.
           moved(player, tour, id)
+          questBook(player, tour)
           return
         }
+        questBook(player, tour)
         tourStep(player, tour)
       } catch (err) {
         console.error(`little_star: onboarding sweep failed for ${player.getName().getString()}: ${err}`)

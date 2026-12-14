@@ -1,5 +1,6 @@
 // Littlestar's onboarding lines (little_star/onboarding.js, docs/knowledge/little-star.md section 8):
-// the hub greeting, the island claim, two first-day tips and a friend moving in.
+// the hub greeting, the island claim, the quest book, two first-day tips and a
+// friend moving in.
 // Short, direct and playful: 50 characters or fewer a line.
 {
   "modpack.onboarding.hub.hello": { "en": "Hi! I'm Littlestar. I fell from the sky too!", "pt": "Oi! Sou a Estrelinha. Também caí do céu!" },
@@ -7,6 +8,11 @@
   // minutes pass); then commons.js says hub.off and takes them to their island.
   "modpack.onboarding.hub.waystone": { "en": "Touch the waystone, so you can come back!", "pt": "Toca na pedra-guia pra poder voltar aqui!" },
   "modpack.onboarding.hub.off": { "en": "It remembers you now. Off to your island!", "pt": "Ela lembra de você. Bora pra sua ilha!" },
+
+  // D-350: once per player, on their first island, with the book in hotbar
+  // slot 1. FTB Quests binds no key to the quest book by default, so she
+  // names the item.
+  "modpack.onboarding.island.quest_book": { "en": "Open your quest book! It's on your hotbar.", "pt": "Abre seu livro de quests! Tá na sua barra." },
 
   "modpack.onboarding.quest.claim": { "en": "Our very own island! Cozy, right?", "pt": "Nossa própria ilha! Aconchegante, né?" },
 
