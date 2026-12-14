@@ -1701,6 +1701,14 @@ file = "kubejs/data/modpack/loot_tables/wilds/rare_act6.json"
 hash = "ae8ce6b4b9bfee646513a0c4c180522d38aac6ba5c0fa5ed444f3b47c0613ea1"
 
 [[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/wilds_structure_trails.json"
+hash = "332345eaf7dac67e552ae26abecdcde0dbb84f7958fcefbb8b97cbf999a16e34"
+
+[[files]]
+file = "kubejs/data/modpack/moogs_paths/path_network/wilds_village_roads.json"
+hash = "80e10811df711185c60e5b3d360e93c8a0f99ee413d7bfd9fb24b7b007b0ecf0"
+
+[[files]]
 file = "kubejs/data/modpack/tags/items/wilds/decor.json"
 hash = "5af20b1f36e7c3a32da421de3396b20ec47b600face0eb0e1b21fb341315af9f"
 
@@ -1890,7 +1898,51 @@ hash = "5a6d79e007f5ed99e90f00fcfa2618dad80e1e8064cdbaab987d8e6faae12810"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/rocks.json"
-hash = "a60316b4389e31958c8455c79ac5f4364a0b56c3d7f1a2cc4d54aab20aacd498"
+hash = "692efb0ed4c159297db8fc72a56ac2c17baeaa385f6c239a3a082dad5dc89c33"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_base.json"
+hash = "84091070b6a3ca4bac2c3c3e324b500a804db7882d831e13d1aecad530adf6a8"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_bottom.json"
+hash = "1b8ed1c3ae2dbdb45d5216d843431183d7608062380da90fe48879a82c13125c"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_dx.json"
+hash = "c6f3e6af4e653955dc12b26e894d1acda4fd83a772b0db89afb7d91dec6f601c"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_dz.json"
+hash = "ba868de673b6bfde9b1236bdb9ab9ba2d527fa50c351091694865d523ee84deb"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_gate.json"
+hash = "b3aa8311ced5e2f26811fa81315ade244f43a2b8144e0793af06b154c7f73be0"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_r.json"
+hash = "789d8f5a2cbbbe1a05798432f6bdba807cb526d14e3446fa48293adb653f1e01"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_rc.json"
+hash = "cba90a12dbb8ca3a27d8289b15f04a68f38fcd472ae2bc05461bb8d68d7969af"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_t.json"
+hash = "6217848326ac2fcf6b17b584896389fffe9c36a726c92d5764ab066a839bf512"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_top.json"
+hash = "57d78ad99744a5f1daf5265e6e5ae0af5b9a77b912f05c913d7073abb1dae7f4"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_u.json"
+hash = "ad8f3bc95f4189baeecce65d2ed6f834c57569ab2bdcd81902430124aee96160"
+
+[[files]]
+file = "kubejs/data/modpack/worldgen/density_function/archipelago/stones.json"
+hash = "aeec5e7614ab8446ef770973823fe6dcdb09fe33a19a0ed351d6c38661bb44c1"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/terrain.json"
@@ -1959,6 +2011,10 @@ hash = "30620bfee6499da9313a287f60c5b5ec4be3ea8a2851d09e4e989b0cf3746282"
 [[files]]
 file = "kubejs/data/modpack/worldgen/processor_list/wilds/hoard_swap.json"
 hash = "1f512a8f0319e98eaa2f75c2dfe394fcc8ac18a3ec628b3fc2ffebab8bec9176"
+
+[[files]]
+file = "kubejs/data/moogs_paths/tags/worldgen/biome/has_no_paths.json"
+hash = "d02d611e42cbc8dcbf1f92de310dfb0357aa9345712c440c9524597c6cd31051"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
@@ -2226,7 +2282,7 @@ hash = "09b6603ea5aec0581a52a610c4866e7aa224d9e6dc6bd9d852163caf738d07f0"
 
 [[files]]
 file = "kubejs/server_scripts/world_map.js"
-hash = "228f1c08a0a674e5cb99c9477b832a8226c71fac4a94902d9192171d9a89ce0e"
+hash = "2f21665a427f5366e2ad57da55cffefddca6294297f1f5913de65df099abadbd"
 
 [[files]]
 file = "kubejs/server_scripts/world_wilds.js"
@@ -2709,6 +2765,11 @@ metafile = true
 [[files]]
 file = "mods/mowzies-mobs.pw.toml"
 hash = "0e6b04ea03c95a193b564aee5c67b8912c52c1de61cd2bd43222c494e26bbbe9"
+metafile = true
+
+[[files]]
+file = "mods/mp-moogs-paths.pw.toml"
+hash = "7099e18bc65d1cd362cd99e59bab50cde2c0cc624f815b3c48f6a477e27f4bd2"
 metafile = true
 
 [[files]]

@@ -1,0 +1,11 @@
+{
+  "path_type": "moogs_paths:dirt_road",
+  "biomes": "#modpack:wilds",
+  "structure_sets": ["moogs_paths:brick_lantern_and_oak_sign"],
+  "feature_decorator_sets": ["moogs_paths:plains_grass_both"],
+  "bush_decorator_sets": [],
+  "origin": {
+    "structure_set": "integrated_villages:regular_villages",
+    "path_count": 3
+  }
+}

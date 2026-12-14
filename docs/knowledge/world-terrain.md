@@ -1,4 +1,4 @@
-> **Summary.** How the overworld is generated since P13 L24: an empty sky disc of 1000 blocks around the hub (the Commons, where player islands sit), then a sky archipelago of floating islands (the Wilds) with Regions Unexplored biomes, rivers of level pools, creek pools and ponds (no water can flow, so none reaches an island edge), and no ores or vanilla structures. It is built from a datapack noise router plus three small mods. This page covers how it works, how to tune it, how to check it, and what it costs. Decisions D-243 to D-252 and D-314; research in [research/notes/2026-12-13-p13-l24-terrain.md](research/notes/2026-12-13-p13-l24-terrain.md).
+> **Summary.** How the overworld is generated since P13 L24: an empty sky disc of 1000 blocks around the hub (the Commons, where player islands sit, with a field of stepping-stone islets between the homes from r 525 outwards), then a sky archipelago of floating islands (the Wilds) with Regions Unexplored biomes, rivers of level pools, creek pools and ponds (no water can flow, so none reaches an island edge), and no ores or vanilla structures. It is built from a datapack noise router plus three small mods. This page covers how it works, how to tune it, how to check it, and what it costs. Decisions D-243 to D-252 and D-314; research in [research/notes/2026-12-13-p13-l24-terrain.md](research/notes/2026-12-13-p13-l24-terrain.md).
 
 # World terrain (the Archipelago)
 
@@ -32,7 +32,7 @@ Skyblock Builder still owns the hub, the teams and island placement. The terrain
    - `wilds`: 0 inside r 1000, rising to 1 at r 1250. It uses `moredfs:radius` from More Density Functions (D-244).
    - `island_mask`: the island noise (`noise/archipelago/islands`, first octave -8, so features are about 256 blocks across) minus 0.1, pushed far below zero inside the Commons. Land is where it is positive.
    - `top` and `bottom`: the surface is `altitude` (120 ± 45, a slow noise) plus up to 60 blocks of plateau and 10 of relief. The underside drops 160 blocks under full land and tapers to the rim, which gives the hanging, layered shape. A `carve` noise roughens both faces.
-   - `rocks`: the islets, flattened blobs of a 3D noise (`noise/archipelago/rocks`, first octave -7, `y_scale` 2, threshold 0.8), kept between y 40 and 230, only in the Wilds, and only in the gaps where `island_mask` is negative (D-314).
+   - `rocks`: the islets, flattened blobs of a 3D noise (`noise/archipelago/rocks`, first octave -7, `y_scale` 2, threshold 0.73), kept between y 40 and 230, only in the Wilds, and only in the gaps where `island_mask` is negative (D-314, D-360).
    - `terrain`: the larger of islands and rocks, scaled and interpolated. `final_density` is `terrain` with the river stairs cut in (item 5).
    - `depth`: 0 on land, 10 in the void. Depth 10 selects the deepest biome slot, `minecraft:deep_dark` (D-245).
    - `continents`: vanilla continents clamped to [-0.15, 0.6], so no ocean, deep ocean or mushroom field biome is chosen.
@@ -58,6 +58,27 @@ Skyblock Builder still owns the hub, the teams and island placement. The terrain
    - What the Wilds still give (woods, flowers, animals, pigs, bees, melons) is listed as act 1 sources in `tools/audit/progression.d/l24.jsonc`, and the progression audit shows no skip from them.
    - Vanilla structure tags (`has_structure/*`), Cataclysm's overworld arenas, Tinkers' slime islands and AE2 meteorites are emptied. Nether and End structures stay.
 
+## Stepping stones (D-361)
+A field of islets fills the empty sky between the player islands and the Wilds, so the horizon from the hub or a home shows land, and a player can hop or bridge out. One stone sits at each corner of the 256-block island grid (x and z = 134 + 256k), where it is farthest from the four island slots around it.
+
+- **Where.** Only corners whose distance from 0,0 lies in 480 to 1300 hold a stone. The nearest corners are 543 blocks out, so the first stones begin at about r 525; ring-1 homes end at r 499. The field runs through rings 2 and 3, where homes and stones alternate, and ends inside the Wilds fade (1000 to 1250).
+- **Keep-out.** Every stone block stays at least 144 blocks from every island slot middle (home radius 128 plus 16), at least 64 from both axes (the Wilds lighthouses), at least 300 from the hub, and only where `island_mask` is negative, like the islets [all as gates in `stone_gate.json`]. Measured: at least 152 from a slot middle, 98 from an axis, 525 from the hub [measured: `tools/world/model/stones.py`, 3 seeds].
+- **Shape.** A dome over a cone, like a small island: radius 8 at the inner edge growing to 24 at r 1112 and beyond (`stone_t`, `stone_r`), the top at y 68 to 128 rising outwards plus ±10 from the slow altitude noise, a dome of 3 + 0.2 radius, a cone 1.3 radii deep. Its centre wanders up to 6 blocks off the corner and the outline is squashed up to 30% by the relief noise, so no two look alike.
+- **Size by band** [measured: `stones.py`, three model seeds, 1-block voxels after cell interpolation; one body per corner, none under 10 blocks across]:
+
+| Distance from 0,0 | Stones | Across (median, range) | Height (median) | Top y |
+|---|---|---|---|---|
+| under 480 | 0 | | | |
+| 480 to 640 | 4 | 15 (12 to 17) | 16 | 71 to 79 |
+| 640 to 800 | 16 | 22 (18 to 29) | 22 | 79 to 99 |
+| 800 to 1000 | 20 | 36 (31 to 41) | 31 | 101 to 120 |
+| 1000 to 1250 | 24 | 45 (31 to 49) | 39 | 120 to 130 |
+| 1250 to 1300 corners | 3 to 4 | 44 (35 to 47) | 39 | 122 to 130 |
+
+- **Look.** A stone counts as land (`depth`), so it takes a Wilds biome from the same biome noise: grass, flowers and a tree or two from that biome's features, and the same underside bands as an island. Beyond 1000 blocks its chests and structures follow the Wilds rules; inside 1000 there are no structures (every wild structure set starts at 1200).
+- **Rivers.** Stones never hold water: water needs `islands` 0.3 or more in its column, and a stone needs a negative mask (`islands` under 0.1, always true inside 1000), with the same 12-block gap as the islets (D-360).
+- **Files.** `rocks.json` takes the larger of the islets and `stones.json`; `stones.json` is `min(stone_gate, top - y, y - bottom)`; every other `stone_*` file is a `flat_cache` 2D helper (eleven in all). `/worldmap selftest` checks that the hub, every home disk and the axes stay void, and that every grid corner from 480 to 1000 holds a stone in a `#modpack:wilds` biome.
+
 ## How to tune it
 | To change | Edit | Notes |
 |---|---|---|
@@ -66,7 +87,8 @@ Skyblock Builder still owns the hub, the teams and island placement. The terrain
 | Island size | `noise/archipelago/islands.json`: `firstOctave` | -8 gives features about 256 blocks across, -9 gives landmasses about twice as wide. |
 | Island height | `altitude.json` (120 ± 45), `top.json` (plateau 60, relief 10) | Keep tops under about 260, so there is room for trees under the build limit of 320. |
 | Underside depth | `bottom.json`: `-160 x land` | Deeper looks grander but costs generation time. |
-| Islets | `density_function/archipelago/rocks.json`: the `-0.8` offset, `y_scale` 2 and the y window 40 to 230; `noise/archipelago/rocks.json`: `firstOctave` -7 | Closer to zero means more islets. A higher first octave (-6, -5) makes them smaller and far more numerous: -5 with -0.86 gave about 390 rocks per km², three quarters under 10 x 10 blocks (D-314). |
+| Islets | `density_function/archipelago/rocks.json`: the `-0.73` offset (D-360; was -0.8), `y_scale` 2 and the y window 40 to 230; `noise/archipelago/rocks.json`: `firstOctave` -7 | Closer to zero means more islets. A higher first octave (-6, -5) makes them smaller and far more numerous: -5 with -0.86 gave about 390 rocks per km², three quarters under 10 x 10 blocks (D-314). Model: `tools/world/model/islets.py` (0.8: 14.5 bodies per km²; 0.73: 25.8; 0.70: 31.1, D-360). |
+| Stepping stones | `stone_gate.json` (band 480 to 1300, keep-outs 144, 64 and 300), `stone_t.json` (growth from r 512 over 600 blocks), `stone_r.json` (radius 8 + 16t), `stone_base.json` (y 68 + 50t), `stone_top.json` and `stone_bottom.json` (dome and cone) | The keep-out of 144 must stay above the home radius 128 (D-256). Keep the selftest in `world_map.js` and `tools/world/model/stones.py` in step, and re-run the model after a change (D-361). |
 | Rivers | `density_function/archipelago/final_density.json` (band ±0.022, `islands` ≥ 0.28), `river_banks.json` (±0.05), `river_surface.json` (the -3 margin), `river_level.json` (step 4, weir fraction 0.25); `noise_settings/overworld.json`: the river rule after the tuff band (±0.018 core, ±0.03 banks, the y list 40 to 280 step 4) | Keep the rule inside the density band (core ±0.018 within ±0.022, `islands` 0.3 above 0.28), the step in both files equal, and twice the weir fraction above the largest q jump (0.282). Re-run the flow model after any change; never let water follow the slope. |
 | Ponds and creek pools | `placed_feature/wilds/pond.json` (rarity 6), `creek_pool.json` (count 3) | Both are enclosed lakes; creek pools sit on the mud weirs. |
 | Biomes | `config/regions_unexplored/ru-common.toml` | Region weights and per-biome toggles. Keep `#modpack:wilds` in step. |
@@ -93,8 +115,11 @@ The noise settings file is long (it embeds the vanilla surface rule), so edit it
 - **Pregeneration.** Not shipped (D-302). The pack has no Chunky; an admin can add it on the server side only and pregenerate a ring, for example `chunky center 0 0`, `chunky radius 3000`, `chunky start`: about 141,000 chunks, most of them Open Sky void, at roughly 30 to 40 ms each on one thread [inferred from the per-chunk cost], so plan on an hour or more and several GB of region files.
 - **Mods.** More Density Functions (server only), Regions Unexplored with TerraBlender (both sides, needed for the client's biome colours and blocks).
 - **Lost options.** Dynamic Waters cannot run on this terrain (D-249). The vanilla deep dark biome is gone from the overworld, and with it ancient cities, which were off anyway.
+- **Stepping stones and more islets (D-360, D-361).** Eleven `flat_cache` 2D helpers, evaluated once per quart column (25 per chunk), and two y gradients per cell corner; the 3D rocks noise was already sampled everywhere. Expected cost: about the same per chunk as before in both regions, plus surface rules and features on the new land [inferred, not measured: the smoke server was busy; re-run `/archipelago gen` on a new world].
 
 ## Open risks
+- Stepping stones inside 1000 blocks carry Wilds biomes, so a wild waystone (one try per 25 chunks) can generate on one: about 3 to 5 per world inside the Commons [inferred: about 40 stones covering some 200 chunks, half of each chunk land]. Touching it gives no Wilds stage (`waystones.js` checks 1000 blocks), and it sits at least 24 blocks outside any home. This bends D-259 ("none spawn in the Commons"); accepted as a stepping-stone landmark, see D-361.
+- The stones have not been seen in game: their silhouette from the hub and from a ring-2 home, trees on the small inner stones, and the rims for sand or gravel over air [unverified].
 - Regions Unexplored surface rules are merged by TerraBlender. They have not been seen to override our prepended river and underside rules, but an RU update could change the order [inferred]. If an RU biome ever shows sand, gravel or river water on a rim, that is the cause: its own rules run before ours for its biomes [unverified].
 - Structures still find few islands: about 20 starts in a 2000-block square of Wilds [measured]. Spacing was tightened in L29 (D-295); if the Wilds feel empty, tighten it again rather than lowering `min_y_allowed`. (Other mods' overworld structures are off since D-294.)
 - `forceSkyblockCheck` is global. If Skyblock Builder ever adds a check that relies on a real skyblock generator, revisit D-243.

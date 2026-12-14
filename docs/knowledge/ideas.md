@@ -251,3 +251,9 @@ kitsuneislife wants this kind of detail in every pass (2026-12-13): small custom
 - **Connected paths.** Revisit when Fusion (Forge connected textures) has a path pack, or with our own Fusion-format pack for dirt paths and Create casings [inferred].
 - **Our own AmbientSounds region.** AmbientSounds is data-driven: a "void" region under the islands (low wind and distant chimes) and a hub region with market chatter, shipped as a resource pack [inferred, `assets/ambientsounds/basic` format].
 - **Season-tuned waterfall mist.** Particular cascades in winter could spray snow-coloured mist; config has only one mist colour today [inferred]. Moot since D-314 (no waterfalls in the Wilds).
+
+## Stepping stones and paths (D-360 to D-362)
+- **First Bridge sticker.** A Littlestar album sticker and a quiet line the first time a player stands on a stepping stone reached without flying or an ender pearl (a bridge or a boat-free hop). [inferred]
+- **Stone shrines.** A tiny datapack feature on stepping stones only (one lone tree, a broken pillar or a lantern post), placed by a placed feature gated to the stone band, so each stone reads as a waymark from the hub. [inferred]
+- **Moog's Paths style per region.** Our own `path_type` of Create casing or andesite for roads near the Commons, mossy cobble deep in the Wilds, so the road surface tells how far out you are. [inferred]
+- **Trail ends at a lookout.** A Moog's Paths `structure_set` with an `endpoint` placement that drops a bench or telescope where a trail meets an island rim. [inferred]
