@@ -2742,7 +2742,7 @@ hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
 
 [[files]]
 file = "kubejs/server_scripts/end_biomes.js"
-hash = "9612fdb4903480e9bcb6b0f34aaa7d808ddafdb181c1f17ebc6d12fe1542f07d"
+hash = "341cd55206f3d7893efb17a2ba2b7f725a8327d9be0154ea52c9186997257196"
 
 [[files]]
 file = "kubejs/server_scripts/gates_resilience.js"
