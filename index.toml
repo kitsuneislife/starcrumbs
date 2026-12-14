@@ -2741,6 +2741,10 @@ file = "kubejs/server_scripts/wilds_loot.js"
 hash = "7806c788ce991a0100159838e3553ef9c7a0f460d13084f789578dc01679a45f"
 
 [[files]]
+file = "kubejs/server_scripts/wilds_paths.js"
+hash = "f906e8adac2bf4265e69fa817cefb8b36d97885adb24be0f65b8706c40f9082c"
+
+[[files]]
 file = "kubejs/server_scripts/wilds_structures.js"
 hash = "09b6603ea5aec0581a52a610c4866e7aa224d9e6dc6bd9d852163caf738d07f0"
 

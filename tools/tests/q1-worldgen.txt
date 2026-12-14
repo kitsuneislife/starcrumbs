@@ -1,0 +1,7 @@
+# Lote Q1, wild paths and water (docs/knowledge/wilds-paths.md, D-410 to D-413).
+# Run by pwsh tools/smoke-server.ps1 -Tests.
+
+# Our path networks and roadside templates load, the built-in networks are off,
+# a wild road is found from a Wilds point, and the water on a generated Wilds
+# square is still: no flowing water and no source beside or over air.
+wildpaths selftest
