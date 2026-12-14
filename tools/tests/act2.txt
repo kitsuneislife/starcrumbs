@@ -30,20 +30,29 @@ forceload remove 0 0 32 32
 # Season loop (kubejs/server_scripts/act2_island_life.js): it reads the
 # Serene Seasons sub-season every 100 ticks (EARLY_SUMMER = 3, LATE_AUTUMN = 8)
 # and counts summers for the repeatable Summer Rush.
+# The count lives in world data, so compare against a baseline: a reused
+# smoke world has already seen summers in earlier runs.
+season set early_spring
+@wait 120
+scoreboard players operation #summers0 modpack_l6 = #summers modpack_l6
 season set early_summer
 @wait 120
+scoreboard players operation #dsummers modpack_l6 = #summers modpack_l6
+scoreboard players operation #dsummers modpack_l6 -= #summers0 modpack_l6
 execute if score #subseason modpack_l6 matches 3 run say TEST PASS season loop reads early summer
 execute unless score #subseason modpack_l6 matches 3 run say TEST FAIL season loop did not read early summer
-execute if score #summers modpack_l6 matches 1 run say TEST PASS first summer counted
-execute unless score #summers modpack_l6 matches 1 run say TEST FAIL first summer not counted
+execute if score #dsummers modpack_l6 matches 1 run say TEST PASS first summer counted
+execute unless score #dsummers modpack_l6 matches 1 run say TEST FAIL first summer not counted
 season set late_autumn
 @wait 120
 execute if score #subseason modpack_l6 matches 8 run say TEST PASS season loop reads late autumn
 execute unless score #subseason modpack_l6 matches 8 run say TEST FAIL season loop did not read late autumn
 season set mid_summer
 @wait 120
-execute if score #summers modpack_l6 matches 2 run say TEST PASS a new summer opens a new rush
-execute unless score #summers modpack_l6 matches 2 run say TEST FAIL second summer not counted
+scoreboard players operation #dsummers modpack_l6 = #summers modpack_l6
+scoreboard players operation #dsummers modpack_l6 -= #summers0 modpack_l6
+execute if score #dsummers modpack_l6 matches 2 run say TEST PASS a new summer opens a new rush
+execute unless score #dsummers modpack_l6 matches 2 run say TEST FAIL second summer not counted
 season set early_spring
 
 # Iron Tide (P10-L12, kubejs/server_scripts/act2_automation.js): a forced tide
