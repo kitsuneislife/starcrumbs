@@ -27,6 +27,13 @@ CHANGELOG.md  README.md  AGENTS.md
 2. Launch `modpack-dev` in Prism: its pre-launch command runs `packwiz-installer-bootstrap.jar` against `file:///C:/Users/kitsu/Documents/modpack/pack.toml`, so every launch syncs mods and configs straight from the working tree; no `packwiz serve` needed [measured].
 3. Headless check (agent): `pwsh tools/smoke-server.ps1 -AcceptEula` installs the Forge server in `run/server`, syncs only server-side mods (`-s server`), starts a Skyblock Builder world and reports whether it reached `Done`, new crash reports and ERROR lines. `-AcceptEula` writes `eula=true` and is only passed with kitsuneislife's consent. Rendering and client mods still need a manual launch.
 
+
+## Players: sync from GitHub
+- The repo is public at `kitsuneislife/starcrumbs`; `main` is what players get. Their Prism instance runs packwiz-installer-bootstrap against `https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml` before every launch, so a push to `main` reaches them at their next launch [inferred: raw.githubusercontent caches for about 5 minutes].
+- `pwsh tools/build-prism-zip.ps1` builds `dist/Starcrumbs.zip` (instance.cfg, the star icon, the bootstrap jar; no mods). Pushing a `v*` tag runs `.github/workflows/release.yml`, which attaches that zip to a GitHub release.
+- `pwsh tools/setup-prism-instance.ps1 -FromGitHub` makes the same play instance ("Starcrumbs") locally; without the switch it stays the dev instance reading the working tree.
+- Only push `main` after the gates pass: every push is live for players.
+
 ## Releases
 - Semver tags (`v0.1.0`), one `CHANGELOG.md` entry per change (Keep a Changelog).
 - CI on release: `packwiz modrinth export` → `.mrpack` (and a server zip) → publish with `Kira-NT/mc-publish`.

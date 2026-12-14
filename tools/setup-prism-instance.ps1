@@ -1,12 +1,15 @@
-# Creates (or updates) the Prism Launcher dev instance for this pack.
-# The instance syncs mods and configs from this repo on every launch through
-# packwiz-installer reading pack.toml straight from disk (file:// URL).
-# Run from any folder: pwsh tools/setup-prism-instance.ps1
+# Creates (or updates) a Prism Launcher instance for this pack.
+# The instance syncs mods and configs on every launch through packwiz-installer.
+#   pwsh tools/setup-prism-instance.ps1              dev instance "modpack-dev", reads this working tree (file:// URL)
+#   pwsh tools/setup-prism-instance.ps1 -FromGitHub  play instance "Starcrumbs", reads main on GitHub (what friends get)
 [CmdletBinding()]
 param(
-    [string]$InstanceName = 'modpack-dev',
-    [int]$MaxMemoryMB = 6144
+    [string]$InstanceName,
+    [int]$MaxMemoryMB = 6144,
+    [switch]$FromGitHub,
+    [string]$PackUrl = 'https://raw.githubusercontent.com/kitsuneislife/starcrumbs/main/pack.toml'
 )
+if (-not $InstanceName) { $InstanceName = if ($FromGitHub) { 'Starcrumbs' } else { 'modpack-dev' } }
 $ErrorActionPreference = 'Stop'
 
 $repo = Split-Path -Parent $PSScriptRoot
@@ -31,7 +34,7 @@ if (-not $java) { throw 'Temurin 17 not found: winget install EclipseAdoptium.Te
 $javaw = (Join-Path $java.FullName 'bin\javaw.exe') -replace '\\', '/'
 
 # Values are written in QSettings INI form: quoted, with inner quotes escaped.
-$packUrl = 'file:///' + ($packToml -replace '\\', '/')
+$packUrl = if ($FromGitHub) { $PackUrl } else { 'file:///' + ($packToml -replace '\\', '/') }
 @"
 [General]
 ConfigVersion=1.2

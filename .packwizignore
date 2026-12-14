@@ -11,3 +11,4 @@ kubejs/probe/
 .claude/
 music/
 local/
+dist/

@@ -1,0 +1,27 @@
+# On a v* tag: build the Prism instance zip (tools/build-prism-zip.ps1) and
+# attach it to a GitHub release with the CHANGELOG as notes. The zip only
+# points the launcher at main; mods and configs sync from pack.toml.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Starcrumbs.zip
+        shell: pwsh
+        run: ./tools/build-prism-zip.ps1 -Out dist/Starcrumbs.zip
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/Starcrumbs.zip \
+            --title "Starcrumbs $GITHUB_REF_NAME" \
+            --notes "Import Starcrumbs.zip in Prism Launcher (Add Instance > Import). It updates itself from main on every launch. Changes: see CHANGELOG.md."

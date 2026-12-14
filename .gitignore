@@ -26,3 +26,4 @@ tools/art/out/
 # stay on his machine and never enter git or the pack (D-474).
 music/
 local/
+dist/
