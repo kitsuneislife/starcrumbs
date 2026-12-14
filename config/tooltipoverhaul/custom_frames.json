@@ -1,0 +1,258 @@
+{
+  "templates": {
+    "base": {
+      "showSecondPanel": false,
+      "gradientType": "custom",
+      "borderType": "gradient"
+    },
+    "littlestar": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/littlestar_frame.png",
+      "gradientColors": ["#FFF1A8", "#FFD966", "#D9952B"],
+      "dividerLineColor": "#FFD23A",
+      "specialEffect": "floating_stars"
+    },
+    "act1": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/act1_frame.png",
+      "gradientColors": ["#A9DCFF", "#5AA6EC", "#17458F"],
+      "dividerLineColor": "#5AA6EC"
+    },
+    "act2": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/act2_frame.png",
+      "gradientColors": ["#FFB43C", "#8F8F9E", "#4A4A57"],
+      "dividerLineColor": "#FF7A14"
+    },
+    "act3": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/act3_frame.png",
+      "gradientColors": ["#D8FFA3", "#97D94F", "#2F6A1C"],
+      "dividerLineColor": "#8FE04A"
+    },
+    "act4": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/act4_frame.png",
+      "gradientColors": ["#8AF4FF", "#E07050", "#8A1C1C"],
+      "dividerLineColor": "#E07050"
+    },
+    "act5": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/act5_frame.png",
+      "gradientColors": ["#FFFBE8", "#FFC23C", "#B84A08"],
+      "dividerLineColor": "#FFB050"
+    },
+    "act6": {
+      "extends": "base",
+      "texture": "modpack:textures/tooltip/act6_frame.png",
+      "gradientColors": ["#E6D0F8", "#B88AD8", "#5A2A78"],
+      "dividerLineColor": "#B88AD8"
+    },
+    "boss": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/battle_frame.png",
+      "gradientColors": ["#FF8A6A", "#C8281A", "#4A0A0A"],
+      "dividerLineColor": "#C8281A",
+      "specialEffect": "rim_light"
+    },
+    "dungeon": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/greek_temple_frame.png",
+      "gradientColors": ["#F0D890", "#B89A5A", "#5A4628"],
+      "dividerLineColor": "#B89A5A"
+    },
+    "market": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/emerald_frame.png",
+      "gradientColors": ["#9AF0B0", "#2FBF6A", "#0E5A2E"],
+      "dividerLineColor": "#2FBF6A"
+    },
+    "wilds": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/skyland_frame.png",
+      "gradientColors": ["#DFF4FF", "#8AC8F0", "#3A6A9A"],
+      "dividerLineColor": "#8AC8F0"
+    },
+    "spell": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/pure_alchemy_frame.png",
+      "gradientColors": ["#F0D8FF", "#A86AE0", "#4A2478"],
+      "dividerLineColor": "#A86AE0"
+    },
+    "gaia": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/angelical_frame.png",
+      "gradientColors": ["#FFFFFF", "#F2B8E8", "#8A4A90"],
+      "dividerLineColor": "#F2B8E8",
+      "specialEffect": "white_dust"
+    },
+    "terra": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/garden_frame.png",
+      "gradientColors": ["#C8F8A8", "#3FBF4A", "#145A1E"],
+      "dividerLineColor": "#3FBF4A"
+    },
+    "wyvern": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/amethyst_frame.png",
+      "gradientColors": ["#D8B8FF", "#8A4AE0", "#3A1A6A"],
+      "dividerLineColor": "#8A4AE0"
+    },
+    "draconic": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/draconic_fire_frame.png",
+      "gradientColors": ["#FFE0A0", "#FF8A1A", "#7A2A04"],
+      "dividerLineColor": "#FF8A1A"
+    },
+    "chaotic": {
+      "extends": "base",
+      "texture": "tooltipoverhaul:textures/overlay/demonic_frame.png",
+      "gradientColors": ["#FF6A6A", "#8A0E1E", "#1A0206"],
+      "dividerLineColor": "#C8142A",
+      "specialEffect": "cinder"
+    },
+    "tinkers": {
+      "extends": "base",
+      "dividerLineColor": "#B0B0C0"
+    }
+  },
+  "frames": [
+    { "id": "littlestar", "extends": "littlestar", "priority": 30,
+      "items": ["modpack:fallen_star", "modpack:star_lamp"] },
+
+    { "id": "last_gate_pearl", "extends": "act6", "priority": 26,
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:last_gate"] },
+
+    { "id": "boss_trophies", "extends": "boss", "priority": 22,
+      "items": [
+        "minecraft:nether_star", "minecraft:dragon_egg", "minecraft:dragon_head",
+        "mowziesmobs:wrought_helmet", "mowziesmobs:wrought_axe", "mowziesmobs:sol_visage",
+        "mowziesmobs:earthrend_gauntlet", "mowziesmobs:ice_crystal",
+        "friendsandfoes:totem_of_freezing", "friendsandfoes:totem_of_illusion",
+        "friendsandfoes:wildfire_crown", "friendsandfoes:wildfire_crown_fragment",
+        "mutantmonsters:hulk_hammer", "mutantmonsters:creeper_shard",
+        "mutantmonsters:mutant_skeleton_skull", "mutantmonsters:endersoul_hand",
+        "cataclysm:ignitium_ingot", "cataclysm:cursium_ingot", "cataclysm:witherite_ingot",
+        "cataclysm:ancient_metal_ingot", "cataclysm:black_steel_ingot", "cataclysm:enderite_ingot",
+        "cataclysm:gauntlet_of_guard", "cataclysm:gauntlet_of_bulwark", "cataclysm:gauntlet_of_maelstrom",
+        "cataclysm:the_incinerator", "cataclysm:soul_render", "cataclysm:void_core",
+        "cataclysm:monstrous_helm", "cataclysm:ignitium_helmet", "cataclysm:cursium_helmet",
+        "cataclysm:meat_shredder", "cataclysm:laser_gatling", "cataclysm:zweiender",
+        "cataclysm:wither_assault_shoulder_weapon", "cataclysm:tidal_claws", "cataclysm:astrape",
+        "cataclysm:ceraunus", "cataclysm:coral_spear", "cataclysm:coral_bardiche",
+        "cataclysm:essence_of_the_storm", "cataclysm:chain_of_soul_binding",
+        "cataclysm:void_eye", "cataclysm:flame_eye", "cataclysm:monstrous_eye", "cataclysm:abyss_eye",
+        "cataclysm:storm_eye", "cataclysm:desert_eye", "cataclysm:cursed_eye", "cataclysm:mech_eye"
+      ] },
+
+    { "id": "dungeon_keys", "extends": "dungeon", "priority": 18,
+      "items": [
+        "dimdungeons:item_portal_key", "dimdungeons:item_key_level1", "dimdungeons:item_key_level2",
+        "dimdungeons:item_key_teleporter", "dimdungeons:item_key_build",
+        "dimdungeons:item_blank_advanced_key", "dimdungeons:item_blank_teleporter_key",
+        "dimdungeons:item_blank_build_key", "dimdungeons:item_blank_theme_key",
+        "dimdungeons:item_trophy_1", "dimdungeons:item_trophy_2", "dimdungeons:item_trophy_3",
+        "dimdungeons:item_trophy_4", "dimdungeons:item_trophy_5", "dimdungeons:item_trophy_6",
+        "dimdungeons:item_trophy_7", "dimdungeons:item_trophy_8",
+        "cataclysm:strange_key", "gateways:gate_pearl"
+      ] },
+
+    { "id": "market", "extends": "market", "priority": 18,
+      "items": ["minecraft:emerald"] },
+
+    { "id": "wilds", "extends": "wilds", "priority": 18,
+      "items": [
+        "modpack:relic_wind_feather", "modpack:relic_starglass", "modpack:relic_clockwork_heart",
+        "modpack:relic_moon_idol", "modpack:relic_drift_crown",
+        "modpack:wayfinder_village", "modpack:wayfinder_dungeon", "modpack:wild_chart"
+      ] },
+
+    { "id": "act1_spark", "extends": "act1", "priority": 20,
+      "items": ["tconstruct:smeltery_controller", "tconstruct:seared_melter", "tconstruct:seared_heater"] },
+    { "id": "act2_smeltery", "extends": "act2", "priority": 20,
+      "items": ["create:andesite_alloy", "create:andesite_casing", "tconstruct:rose_gold_ingot"] },
+    { "id": "act3_slime_brass", "extends": "act3", "priority": 20,
+      "items": [
+        "modpack:nether_sigil", "modpack:incomplete_nether_sigil",
+        "tconstruct:slimesteel_ingot", "create:brass_ingot", "create:brass_casing",
+        "botania:rune_water", "botania:rune_fire", "botania:rune_earth", "botania:rune_air",
+        "botania:rune_spring", "botania:rune_summer", "botania:rune_autumn", "botania:rune_winter",
+        "botania:rune_mana"
+      ] },
+    { "id": "act4_nether", "extends": "act4", "priority": 20,
+      "items": ["tconstruct:cobalt_ingot", "tconstruct:amethyst_bronze_ingot", "modpack:blazing_heart", "modpack:wakening_ember"] },
+    { "id": "act5_blaze", "extends": "act5", "priority": 20,
+      "items": [
+        "tconstruct:manyullyn_ingot", "tconstruct:hepatizon_ingot", "tconstruct:queens_slime_ingot",
+        "tconstruct:knightslime_ingot", "tconstruct:cinderslime_ingot",
+        "minecraft:netherite_upgrade_smithing_template", "minecraft:end_portal_frame",
+        "create:precision_mechanism"
+      ] },
+    { "id": "act6_end", "extends": "act6", "priority": 20,
+      "items": [
+        "minecraft:elytra", "minecraft:shulker_shell", "tconstruct:ender_slime_ball",
+        "draconicevolution:draconium_ingot", "draconicevolution:awakened_draconium_ingot",
+        "modpack:molten_draconium", "modpack:molten_awakened_draconium"
+      ] },
+
+    { "id": "draconic_chaotic", "extends": "chaotic", "priority": 16,
+      "items": [
+        "draconicevolution:chaotic_core", "draconicevolution:chaos_shard", "draconicevolution:large_chaos_frag",
+        "draconicevolution:chaotic_axe", "draconicevolution:chaotic_bow", "draconicevolution:chaotic_chestpiece",
+        "draconicevolution:chaotic_hoe", "draconicevolution:chaotic_pickaxe", "draconicevolution:chaotic_shovel",
+        "draconicevolution:chaotic_staff", "draconicevolution:chaotic_sword", "draconicevolution:chaotic_capacitor"
+      ] },
+    { "id": "draconic_draconic", "extends": "draconic", "priority": 16,
+      "items": [
+        "draconicevolution:awakened_core", "draconicevolution:dragon_heart",
+        "draconicevolution:draconic_axe", "draconicevolution:draconic_bow", "draconicevolution:draconic_chestpiece",
+        "draconicevolution:draconic_hoe", "draconicevolution:draconic_pickaxe", "draconicevolution:draconic_shovel",
+        "draconicevolution:draconic_staff", "draconicevolution:draconic_sword", "draconicevolution:draconic_capacitor"
+      ] },
+    { "id": "draconic_wyvern", "extends": "wyvern", "priority": 16,
+      "items": [
+        "draconicevolution:wyvern_core",
+        "draconicevolution:wyvern_axe", "draconicevolution:wyvern_bow", "draconicevolution:wyvern_chestpiece",
+        "draconicevolution:wyvern_hoe", "draconicevolution:wyvern_pickaxe", "draconicevolution:wyvern_shovel",
+        "draconicevolution:wyvern_sword", "draconicevolution:wyvern_capacitor"
+      ] },
+
+    { "id": "botania_gaia", "extends": "gaia", "priority": 14,
+      "items": [
+        "botania:gaia_ingot", "botania:life_essence", "botania:king_key", "botania:flugel_eye",
+        "botania:odin_ring", "botania:thor_ring", "botania:loki_ring", "botania:infinite_fruit", "botania:dice"
+      ] },
+    { "id": "botania_terra", "extends": "terra", "priority": 14,
+      "items": [
+        "botania:terrasteel_ingot", "botania:terrasteel_helmet", "botania:terrasteel_chestplate",
+        "botania:terrasteel_leggings", "botania:terrasteel_boots", "botania:terra_sword",
+        "botania:terra_pick", "botania:terra_axe"
+      ] },
+
+    { "id": "spell_books", "extends": "spell", "priority": 12, "specialEffect": "magic_orbs",
+      "tags": ["curios:spellbook", "irons_spellbooks:staff"] },
+    { "id": "spell_upgrades", "extends": "spell", "priority": 12,
+      "items": [
+        "irons_spellbooks:upgrade_orb", "irons_spellbooks:legendary_ink",
+        "irons_spellbooks:blood_upgrade_orb", "irons_spellbooks:cooldown_upgrade_orb",
+        "irons_spellbooks:ender_upgrade_orb", "irons_spellbooks:evocation_upgrade_orb",
+        "irons_spellbooks:fire_upgrade_orb", "irons_spellbooks:holy_upgrade_orb",
+        "irons_spellbooks:ice_upgrade_orb", "irons_spellbooks:lightning_upgrade_orb",
+        "irons_spellbooks:mana_upgrade_orb", "irons_spellbooks:nature_upgrade_orb",
+        "irons_spellbooks:protection_upgrade_orb"
+      ] },
+
+    { "id": "tinkers_manyullyn", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:manyullyn"],
+      "gradientColors": ["#E8B8FF", "#A04AD8", "#4A1A6A"] },
+    { "id": "tinkers_hepatizon", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:hepatizon"],
+      "gradientColors": ["#B8C8FF", "#5A6ACF", "#22285A"] },
+    { "id": "tinkers_queens_slime", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:queens_slime"],
+      "gradientColors": ["#F0FFB0", "#7AD03A", "#2A6A1A"] },
+    { "id": "tinkers_cobalt", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:cobalt"],
+      "gradientColors": ["#A8D8FF", "#2A7AE0", "#0E2A6A"] },
+    { "id": "tinkers_amethyst_bronze", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:amethyst_bronze"],
+      "gradientColors": ["#F8D0FF", "#C87AD8", "#5A2A6A"] },
+    { "id": "tinkers_slimesteel", "extends": "tinkers", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:slimesteel"],
+      "gradientColors": ["#C0FFF8", "#3AC8C0", "#145A5A"] }
+  ]
+}

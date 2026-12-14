@@ -241,6 +241,18 @@ file = "config/tombstone-server.toml"
 hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
 
 [[files]]
+file = "config/tooltipoverhaul/custom_frames.json"
+hash = "0cc69bafa4007134840618b45e2920bd5cce07dbd564b458701b63289a097317"
+
+[[files]]
+file = "config/tooltipoverhaul/custom_frames.json.defaults.json"
+hash = "5150f6322f6c941ab22c26ca395bf4a94ca5a9df0e3104db9b7bed6ff1639f7c"
+
+[[files]]
+file = "config/tooltipoverhaul/tooltipoverhaul.toml"
+hash = "fb70d3b4dfad7ff3810412ae9f7710ae361830c6fdcb0123de37e6f823f92a87"
+
+[[files]]
 file = "config/waystones-common.toml"
 hash = "3ee9167fc142ddfa4e898a242a9ad799e3ed6aae30d745017053b5c85fab8090"
 
@@ -523,6 +535,34 @@ hash = "92fa73503082b304a77d8c146b1bebb04c6f56aa681bdfc00443ff23372b5ba5"
 [[files]]
 file = "kubejs/assets/modpack/textures/item/wild_chart.png"
 hash = "21ca459da2f30136fedcfc8a495f687b30e7aca2ec5c82b6ac60ba107e2185f0"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act1_frame.png"
+hash = "22d46c111010dba18eea2bafc91ee9f788e93a3b2472421de24289a3683a19ae"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act2_frame.png"
+hash = "e87eab9dc1dbd34079534a00e96d7700a662001d7272c33b7099b29c2744bbd6"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act3_frame.png"
+hash = "02dc022e989934dc07cd538b38fcb06b354912e77ef4447f3e0db320239d891a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act4_frame.png"
+hash = "699f181e1d75ddc626d198cabb175d4685f7982b26072c26e3eb1c89d2bde6ed"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act5_frame.png"
+hash = "6e21bf5902848ac453b590aaa667453ce99c3b4e78b97ce224ec53c1cf25235a"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/act6_frame.png"
+hash = "6ae5844a41c354fb0e7b64d57431ae20da4841f8cd8e3ff83778e26c49a2eb88"
+
+[[files]]
+file = "kubejs/assets/modpack/textures/tooltip/littlestar_frame.png"
+hash = "9e45ec352cbeb1af01cacb2794202a15d5da16f6225f75b92e11f784effe39af"
 
 [[files]]
 file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
@@ -2860,6 +2900,11 @@ metafile = true
 [[files]]
 file = "mods/tinkers-with-enchants.pw.toml"
 hash = "c49cdb921c1759fb6b25748ddbd7aff7e3f8c45a4e14618a7a1a50a97e7eaf67"
+metafile = true
+
+[[files]]
+file = "mods/tooltip-overhaul.pw.toml"
+hash = "cc67d28f4f0f2a7d2da67905bc537f925e6a7b7dc9f6968f5d2b989a2cca8b0e"
 metafile = true
 
 [[files]]
