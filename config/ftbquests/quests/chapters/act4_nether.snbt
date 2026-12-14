@@ -292,7 +292,7 @@
 			description: ["{modpack.quest.act4_nether.enchanting.desc0}", "{modpack.quest.act4_nether.enchanting.desc1}"]
 			dependencies: ["29D3B68FEF9263A1", "2CE35FFE21CE8BEF"]
 			tasks: [{ id: "5259FCAACD505B5C", type: "item", item: "minecraft:enchanting_table", count: 1L }]
-			rewards: [{ id: "1EF70880EFE24F26", type: "item", item: "minecraft:lapis_lazuli", count: 32 }]
+			rewards: [{ id: "1EF70880EFE24F26", type: "item", item: "minecraft:lapis_lazuli", count: 32 }, { id: "25A76DB4788CA9AF", type: "item", item: { Count: 1b, id: "patchouli:guide_book", tag: {"patchouli:book":"apotheosis:apoth_chronicle"} }, count: 1 }]
 		}
 		{
 			id: "44E3B4C0B9F61C9A"

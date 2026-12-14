@@ -10,7 +10,7 @@ hash = "4d4fdc4902ce260d572dc300d5ed0cde07821abd78712de6b411d5b02df512dd"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
-hash = "8a15b94eebcaca509e84bc5fbf8e234c4f1114718c6fd30b36c61adbaf71837c"
+hash = "84d23cbfdc8a9638c422dffd53822e9379cc871ab56f53426ad83b84ddcd307c"
 
 [[files]]
 file = "config/aquaculture-common.toml"
@@ -62,7 +62,7 @@ hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "c23145ec7aef04895e7023b24bd1d7da8410249732fe396d3e2f65f14de6fd80"
+hash = "867d4cdcd2de60a615942f823cf148a465830d6604cd2b64c29c286af67784c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
@@ -74,7 +74,7 @@ hash = "1289cdf2ca646548567b2e8ac963cbdece7c0b9baf57068b3944f28933bbee17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "a3b1c5b2c56b728d5bbaf301c6ba5a3d148b4e1f4d06a183af05280b2123ae8b"
+hash = "497ab8834207e05dcd683a176221280414eb3b475bc868283dacb51607c3b311"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
@@ -221,6 +221,10 @@ file = "config/supplementaries-common.toml"
 hash = "48467ef94503d1abb03009e468386726b68805067829104d3fde6f49fd893e46"
 
 [[files]]
+file = "config/tconstruct-common.toml"
+hash = "f83dc8e62f9d22fd0960671c680e360f71f47a0fd94e1c42b7ee625eb6e9c429"
+
+[[files]]
 file = "config/tombstone-common.toml"
 hash = "ad90a78bec26f61683317cbcc42be30275e0d8d8a1cf0e4e1b45f99806a63544"
 
@@ -298,11 +302,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "997dba9d80634e1092b5de20f92095e5629017f943e7d85c5ac1b8f95c21a4f2"
+hash = "4e8d081ebcfb0ec1fe86456dc42983c0068911f224dfcce6489dae6306bcd454"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "f0516acdf56878d9e4bb3ccb4c1cbdee2fec0ad06f53634c644b1cf9df4f90ca"
+hash = "a1f6c3baa77c17ec5f0d1fbb7224d628df12937a76c965d41839b6e902ecc338"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"

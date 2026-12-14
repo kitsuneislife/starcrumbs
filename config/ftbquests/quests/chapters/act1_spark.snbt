@@ -41,7 +41,7 @@
 			description: ["{modpack.quest.act1_spark.station.desc0}", "{modpack.quest.act1_spark.station.desc1}"]
 			dependencies: ["58DE25D4F63EB3F8"]
 			tasks: [{ id: "48616A569C9E5C96", type: "item", item: "tconstruct:crafting_station", count: 1L }]
-			rewards: [{ id: "09B1850979FAB201", type: "item", item: "minecraft:chest", count: 1 }]
+			rewards: [{ id: "09B1850979FAB201", type: "item", item: "minecraft:chest", count: 1 }, { id: "0BB4FE9E501FE612", type: "item", item: "tconstruct:materials_and_you", count: 1 }]
 		}
 		{
 			id: "40EB9C568E35D405"

@@ -488,15 +488,15 @@
       "description": {
         "en": [
           "Two foundry diamonds, obsidian and a book make an &5enchanting table&r. Apotheosis rebuilds it: bookshelves add power, other shelves add more.",
-          "Tinkers With Enchants lets it enchant your Tinkers tools. The simple reforging table rerolls affixes."
+          "Tinkers With Enchants lets it enchant your Tinkers tools. The simple reforging table rerolls affixes. The reward's &6Chronicle of Shadows&r explains it all."
         ],
         "pt": [
           "Dois diamantes da fundição, obsidiana e um livro fazem uma &5mesa de encantamento&r. O Apotheosis a refaz: estantes dão poder, outras prateleiras dão mais.",
-          "O Tinkers With Enchants deixa ela encantar as ferramentas do Tinkers. A mesa de reforja simples rerrola afixos."
+          "O Tinkers With Enchants deixa ela encantar as ferramentas do Tinkers. A mesa de reforja simples rerrola afixos. A &6Crônica das Sombras&r da recompensa explica tudo."
         ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:enchanting_table" } ],
-      "rewards": [ { "type": "item", "item": "minecraft:lapis_lazuli", "count": 32 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:lapis_lazuli", "count": 32 }, { "type": "item", "item": "patchouli:guide_book", "nbt": "{\"patchouli:book\":\"apotheosis:apoth_chronicle\"}" } ]
     },
     {
       "key": "prosperity",

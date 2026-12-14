@@ -59,15 +59,15 @@
       "description": {
         "en": [
           "A crafting station keeps its items when you walk away, and it reaches into chests next to it.",
-          "Your Tinkers' book, &6Materials and You&r, explains everything that follows."
+          "The reward is the Tinkers' book, &6Materials and You&r: it explains everything that follows."
         ],
         "pt": [
           "A estação de criação guarda os itens quando você sai, e alcança baús encostados nela.",
-          "Seu livro do Tinkers, &6Materials and You&r, explica tudo o que vem a seguir."
+          "A recompensa é o livro do Tinkers, &6Materiais & Você&r: ele explica tudo o que vem a seguir."
         ]
       },
       "tasks": [ { "type": "item", "item": "tconstruct:crafting_station" } ],
-      "rewards": [ { "type": "item", "item": "minecraft:chest", "count": 1 } ]
+      "rewards": [ { "type": "item", "item": "minecraft:chest", "count": 1 }, { "type": "item", "item": "tconstruct:materials_and_you" } ]
     },
     {
       "key": "parts",
