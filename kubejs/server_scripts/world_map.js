@@ -11,12 +11,22 @@
 // tools/world/render-map.ps1 (docs/knowledge/world-terrain.md).
 // The /worldmap stats <x0> <z0> <size> <step> form prints island cover and the
 // biome mix to the console, for tuning without a render.
+// /worldmap structures <name> <x0> <z0> <size> <step> (W1, D-480) is the noise
+// sample plus every structure start in the area, for density checks: for each
+// overworld structure set it asks the placement which chunks are candidates
+// (one per spacing cell, no chunk loaded), then loads only those chunks to the
+// STRUCTURE_STARTS step (no terrain, no features) and reads the starts. A
+// candidate with no start is classed as void (no land at the chunk corner),
+// biome (land, but no structure of the set takes that biome) or terrain (the
+// biome fits, the structure's own height or terrain check refused it). Cost:
+// one chunk per candidate on the server thread; see wilds-structures.md.
 (() => {
   const Heightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
   const BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
   const TagKey = Java.loadClass('net.minecraft.tags.TagKey')
   const Registries = Java.loadClass('net.minecraft.core.registries.Registries')
   const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  const ArrayList = Java.loadClass('java.util.ArrayList')
 
   function biomeId(level, x, y, z) {
     let holder = level.getUncachedNoiseBiome(x >> 2, y >> 2, z >> 2)
@@ -25,6 +35,7 @@
 
   // One sample: [surface y (min build height when void), biome, top block].
   function sample(level, mode, x, z) {
+    if (mode == 'structures') mode = 'noise'
     let source = level.getChunkSource()
     if (mode == 'blocks') {
       let chunk = level.getChunk(x >> 4, z >> 4)
@@ -35,6 +46,102 @@
     let y = source.getGenerator().getBaseHeight(x, z, Heightmap.WORLD_SURFACE_WG, level, source.randomState())
     let void_ = y <= level.getMinBuildHeight()
     return [y, biomeId(level, x, void_ ? 64 : y - 1, z), void_ ? 'minecraft:air' : 'minecraft:stone']
+  }
+
+  // Structure starts and failed candidates in a square (see the header).
+  // Returns {starts: [[id, set, x, y, z]], misses: [[set, reason, x, z]],
+  // sets: {set: {candidates, starts, void, biome, terrain}}, stats, ms}.
+  function structures(level, x0, z0, size) {
+    const ChunkStatus = Java.loadClass('net.minecraft.world.level.chunk.ChunkStatus')
+    let started = Date.now()
+    let source = level.getChunkSource()
+    let state = source.getGeneratorState()
+    let generator = source.getGenerator()
+    let structReg = level.registryAccess().registryOrThrow(Registries.STRUCTURE)
+    let setReg = level.registryAccess().registryOrThrow(Registries.STRUCTURE_SET)
+    let minY = level.getMinBuildHeight()
+    let c0x = x0 >> 4, c0z = z0 >> 4, c1x = (x0 + size - 1) >> 4, c1z = (z0 + size - 1) >> 4
+    let inArea = (cx, cz) => cx >= c0x && cx <= c1x && cz >= c0z && cz <= c1z
+    // 1. Candidate chunks per set, from the placement alone.
+    let candidates = {}, sets = {}, setStructures = {}
+    // Copy JDK immutable lists into an ArrayList: Rhino cannot reflect on them.
+    let holders = new ArrayList(state.possibleStructureSets())
+    for (let i = 0; i < holders.size(); i++) {
+      let holder = holders.get(i)
+      let setId = String(setReg.getKey(holder.value()))
+      let placement = holder.value().placement()
+      let found = []
+      if (typeof placement.spacing === 'function' && typeof placement.getPotentialStructureChunk === 'function') {
+        // Random spread: one potential chunk per spacing cell.
+        let sp = placement.spacing()
+        let floorDiv = (a, b) => Math.floor(a / b)
+        for (let gx = floorDiv(c0x, sp); gx <= floorDiv(c1x, sp); gx++) {
+          for (let gz = floorDiv(c0z, sp); gz <= floorDiv(c1z, sp); gz++) {
+            let pc = placement.getPotentialStructureChunk(level.getSeed(), gx * sp, gz * sp)
+            if (inArea(pc.x, pc.z) && placement.isStructureChunk(state, pc.x, pc.z)) found.push([pc.x, pc.z])
+          }
+        }
+      } else {
+        for (let cx = c0x; cx <= c1x; cx++) for (let cz = c0z; cz <= c1z; cz++) {
+          if (placement.isStructureChunk(state, cx, cz)) found.push([cx, cz])
+        }
+      }
+      if (!found.length) continue
+      sets[setId] = { candidates: found.length, starts: 0, void: 0, biome: 0, terrain: 0 }
+      let entries = new ArrayList(holder.value().structures()), list = []
+      for (let k = 0; k < entries.size(); k++) list.push(entries.get(k).structure().value())
+      setStructures[setId] = list
+      found.forEach(c => (candidates[`${c[0]},${c[1]}`] = candidates[`${c[0]},${c[1]}`] || []).push(setId))
+    }
+    // 2. Load each candidate chunk to STRUCTURE_STARTS and read its starts.
+    let starts = [], misses = []
+    Object.keys(candidates).forEach(key => {
+      let cx = parseInt(key.split(',')[0]), cz = parseInt(key.split(',')[1])
+      let chunk = level.getChunk(cx, cz, ChunkStatus.STRUCTURE_STARTS, true)
+      let entries = new ArrayList(chunk.getAllStarts().entrySet())
+      let hit = {}
+      for (let i = 0; i < entries.size(); i++) {
+        let start = entries.get(i).getValue()
+        if (!start.isValid()) continue
+        let structure = entries.get(i).getKey()
+        let id = String(structReg.getKey(structure))
+        let setId = candidates[key].find(s => setStructures[s].some(st => st.equals(structure))) || 'other'
+        hit[setId] = true
+        if (sets[setId]) sets[setId].starts++
+        let box = start.getBoundingBox()
+        let c = box.getCenter()
+        starts.push([id, setId, c.getX(), box.minY(), c.getZ()])
+      }
+      candidates[key].forEach(setId => {
+        if (hit[setId]) return
+        let bx = cx << 4, bz = cz << 4
+        let y = generator.getBaseHeight(bx, bz, Heightmap.WORLD_SURFACE_WG, level, source.randomState())
+        let reason = 'void'
+        if (y > minY) {
+          let biome = level.getUncachedNoiseBiome(bx >> 2, (y - 1) >> 2, bz >> 2)
+          reason = setStructures[setId].some(st => st.biomes().contains(biome)) ? 'terrain' : 'biome'
+        }
+        sets[setId][reason]++
+        misses.push([setId, reason, bx + 8, bz + 8])
+      })
+    })
+    // 3. Density: starts per km², distinct structures, mean distance from
+    // each start to its nearest neighbour (any structure).
+    let km2 = size * size / 1e6
+    let nn = 0
+    starts.forEach((a, i) => {
+      let best = Infinity
+      starts.forEach((b, j) => { if (i != j) best = Math.min(best, Math.hypot(a[2] - b[2], a[4] - b[4])) })
+      nn += best
+    })
+    let distinct = {}
+    starts.forEach(s => (distinct[s[0]] = (distinct[s[0]] || 0) + 1))
+    let stats = {
+      km2: km2, starts: starts.length, per_km2: Math.round(100 * starts.length / km2) / 100,
+      distinct: Object.keys(distinct).length, nearest_mean: starts.length > 1 ? Math.round(nn / starts.length) : null,
+      candidates: Object.keys(candidates).length, by_structure: distinct
+    }
+    return { starts: starts, misses: misses, sets: sets, stats: stats, ms: Date.now() - started }
   }
 
   function run(server, mode, name, x0, z0, size, step) {
@@ -57,10 +164,20 @@
     let summary = `worldmap ${mode} ${name}: ${total} samples, ${Math.round(100 * land / total)}% land, ${Date.now() - started} ms`
     let mix = Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 12)
       .map(k => `${k.replace('minecraft:', '')} ${Math.round(100 * counts[k] / Math.max(1, land))}%`).join(', ')
-    if (name) {
-      JsonIO.write(`local/worldmap-${name}.json`, { x0: x0, z0: z0, size: size, step: step, mode: mode, biomes: biomes, blocks: blocks, rows: rows })
+    let out = { x0: x0, z0: z0, size: size, step: step, mode: mode, biomes: biomes, blocks: blocks, rows: rows }
+    let lines = [summary, `worldmap land biomes: ${mix}`]
+    if (mode == 'structures') {
+      let st = structures(level, x0, z0, size)
+      out.structures = st.starts; out.misses = st.misses; out.sets = st.sets; out.stats = st.stats
+      let s = st.stats
+      lines.push(`worldmap structures ${name}: ${s.starts} starts in ${s.km2} km2 (${s.per_km2}/km2), ${s.distinct} distinct, nearest neighbour ${s.nearest_mean} blocks, ${s.candidates} candidate chunks, ${st.ms} ms`)
+      Object.keys(st.sets).sort().forEach(id => {
+        let t = st.sets[id]
+        lines.push(`worldmap set ${id}: ${t.starts} of ${t.candidates} candidates (void ${t.void}, biome ${t.biome}, terrain ${t.terrain})`)
+      })
     }
-    return [summary, `worldmap land biomes: ${mix}`]
+    if (name) JsonIO.write(`local/worldmap-${name}.json`, out)
+    return lines
   }
 
 
@@ -207,6 +324,8 @@
         .then(Commands.argument('name', Arguments.STRING.create(event)).then(area('noise', true))))
       .then(Commands.literal('blocks').requires(s => s.hasPermission(2))
         .then(Commands.argument('name', Arguments.STRING.create(event)).then(area('blocks', true))))
+      .then(Commands.literal('structures').requires(s => s.hasPermission(2))
+        .then(Commands.argument('name', Arguments.STRING.create(event)).then(area('structures', true))))
       .then(Commands.literal('stats').requires(s => s.hasPermission(2)).then(area('noise', false)))
       .then(Commands.literal('selftest').requires(s => s.hasPermission(2)).executes(ctx => {
         let server = ctx.source.getServer()
