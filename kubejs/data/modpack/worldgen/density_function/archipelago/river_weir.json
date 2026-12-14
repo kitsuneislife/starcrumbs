@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:add",
+  "argument1": 1.0,
+  "argument2": { "type": "minecraft:mul", "argument1": 4.0, "argument2": { "type": "moredfs:floor", "argument": { "type": "minecraft:add", "argument1": 0.5, "argument2": { "type": "minecraft:mul", "argument1": 0.25, "argument2": "modpack:archipelago/river_surface" } } } }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:range_choice",
+  "input": { "type": "moredfs:radius" },
+  "min_inclusive": 0.0,
+  "max_exclusive": 1250.0,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": "modpack:archipelago/river_noise",
+    "min_inclusive": 0.0,
+    "max_exclusive": 0.022,
+    "when_in_range": {
+      "type": "minecraft:range_choice",
+      "input": "modpack:archipelago/islands_noise",
+      "min_inclusive": 0.28,
+      "max_exclusive": 1000.0,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "modpack:archipelago/column_mask",
+        "min_inclusive": 0.12,
+        "max_exclusive": 1000.0,
+        "when_in_range": "modpack:archipelago/terrain",
+        "when_out_of_range": "modpack:archipelago/river_weak"
+      },
+      "when_out_of_range": "modpack:archipelago/terrain"
+    },
+    "when_out_of_range": "modpack:archipelago/terrain"
+  },
+  "when_out_of_range": "modpack:archipelago/terrain"
+}
