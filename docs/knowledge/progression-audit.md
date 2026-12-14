@@ -10,7 +10,7 @@ Two hand-picked recipe changes (the flint stonecutter and the stone cauldron) ea
 pwsh tools/smoke-server.ps1 -Dump
 pwsh tools/audit/audit.ps1
 ```
-- `-Dump` adds `tools/audit/dump.js` to the test server for that run only. After every script has run, it writes `run/server/kubejs/probe/recipes.json` (every live recipe as JSON), `tags.json` (item tags used by recipes) and `entity_tags.json` (entity tags used by recipes) [measured: 3,291 recipes, 425 item tags, 23 entity tags].
+- `-Dump` adds `tools/audit/dump.js` to the test server for that run only. After every script has run, it writes `run/server/kubejs/probe/recipes.json` (every live recipe as JSON), `tags.json` (item tags used by recipes) and `entity_tags.json` (entity tags used by recipes) [measured: 3,291 recipes, 425 item tags, 23 entity tags], plus `items.json`, every registered item with its rarity, block flags and data-pack item tags, for `tooltip_frames.ps1` (D-421) [measured 2026-12-14: 8,265 items, 1,556 item tags].
 - `audit.ps1` writes `run/audit-report.md`: skips with the cheapest recipe chain behind each one, late or unreachable key items, and everything reachable in one act (`-ListAct 2` for another). It exits 1 when there is a skip.
 - The map is `tools/audit/progression.jsonc`. It holds the sources per act (island, kit, mob drops, fishing, dimensions), the expected act of key items, and `ignore_recipes` (each with the reason it is not a real route).
 
