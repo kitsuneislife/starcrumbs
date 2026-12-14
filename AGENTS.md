@@ -1,5 +1,6 @@
 # Agent rules for this repo
 
+- Starcrumbs is a personal project: in every file, doc and commit the author is `kitsuneislife`, never "kitsuneislife" or "Kit" (kitsuneislife, 2026-12-14; overrides the global work-name rule).
 - Read `docs/status.md` first, then only what the task needs via `docs/index.md`.
 - Every mod or feature must serve `docs/vision.md`; record choices in `docs/knowledge/decisions.md`.
 - Mods enter only through packwiz (`packwiz modrinth add`, then `packwiz refresh`). Prefer Modrinth; never commit jars; never hand-edit `index.toml`.

@@ -34,7 +34,7 @@ hash = "9113868bf60fa36145c0d1030f16fa5b9a4b10fb619519e8e3d9286db1b323e0"
 
 [[files]]
 file = "config/chunksfadein.properties"
-hash = "e8d711257638edb59c9a629c2b3eac91325179cd50439233b4e432fa675a096a"
+hash = "a648bf872956948f0c94fb1ce8f8895077acde3c3402fad4b9498469ec4d96ff"
 
 [[files]]
 file = "config/cosycritters.json"
@@ -2774,7 +2774,7 @@ hash = "f7df97b15ae328454b4d8db05c6d6dd4e12dcf0ef5649d11a1e98c6573a463d1"
 
 [[files]]
 file = "kubejs/server_scripts/jukebox.js"
-hash = "5a94e650d653bdd45b1e5a9b0bed028e727bda27d9153220e449e99df06f3bb3"
+hash = "7cb76a1835a77c012af72518a25df1e2331ced0b5567956f0810d64b0f3c1e5e"
 
 [[files]]
 file = "kubejs/server_scripts/lighthouses.js"
