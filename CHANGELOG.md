@@ -4,6 +4,10 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-14
+### Changed
+- New instances default to 8 chunks of render distance, 5 chunks of simulation distance and Decreased particles. Embeddium Extra shows the FPS counter with extended statistics off.
+
 ## [0.2.3] - 2026-12-14
 ### Changed
 - Clients now download Starcrumbs Music.zip from Catbox through packwiz. Existing players can enable it in Options > Resource Packs.

@@ -46,7 +46,7 @@ hash = "28b71dc20f4f2ae6a410fa2200595c3f644d161d600cc947c33790b3abb148e4"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "dbfe4d8f52b7dc6117a7aaeabb45eeb8e8ef66970abdfebaa4eb6053a89bede4"
+hash = "c8a2af2f0c7bc761748d71b7042f1141997296b6697f2b637dfc0a7b1cdf9162"
 
 [[files]]
 file = "config/defaultworldtype/client-config.toml"
@@ -323,6 +323,10 @@ hash = "381eaa52477a473298f0d9469018ae175d9c8b8aa9ad5d1ffb658d2146a732cf"
 [[files]]
 file = "config/skyblockbuilder/world.json5"
 hash = "7b4d42e220513180dd946057d9c4f773b5f922c1d6efe896c0720383e60e1e43"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "849b38b06bcac7010cbeab4bd842cb9b7f0c1447b0deab9e1d317532d01261f6"
 
 [[files]]
 file = "config/supplementaries-common.toml"
