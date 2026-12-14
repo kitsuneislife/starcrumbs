@@ -25,6 +25,18 @@
       ]
     },
     {
+      "application_mode": { "type": "gateways:after_every_n_waves", "waves": 3, "max": 4 },
+      "entities": [
+        { "entity": "cataclysm:the_watcher", "count": 1 }
+      ]
+    },
+    {
+      "application_mode": { "type": "gateways:after_every_n_waves", "waves": 8, "max": 2 },
+      "entities": [
+        { "entity": "cataclysm:the_prowler", "count": 1 }
+      ]
+    },
+    {
       "application_mode": { "type": "gateways:after_every_n_waves", "waves": 1, "max": 40 },
       "modifiers": [
         { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.12 },
