@@ -1,0 +1,20 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = receiving_level_screen
+  is_enabled = true
+}
+
+menu_background {
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/starcrumbs/bg_night.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}

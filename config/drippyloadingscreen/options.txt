@@ -1,0 +1,17 @@
+##[general]
+B:early_fade_out_elements = 'true';
+B:wait_for_textures_in_loading = 'true';
+B:fade_out_loading_screen = 'true';
+
+##[early_loading]
+S:early_loading_window_title = 'Starcrumbs';
+S:early_loading_background_texture_path = '/config/fancymenu/assets/starcrumbs/bg_night.png';
+B:early_loading_background_preserve_aspect_ratio = 'true';
+S:early_loading_background_color = '#2B2F5E';
+S:early_loading_logo_texture_path = '/config/fancymenu/assets/starcrumbs/logo.png';
+I:early_loading_logo_width = '240';
+I:early_loading_logo_height = '80';
+S:early_loading_bar_background_texture_path = '/config/fancymenu/assets/starcrumbs/bar_track.png';
+S:early_loading_bar_progress_texture_path = '/config/fancymenu/assets/starcrumbs/bar_fill.png';
+S:early_loading_bar_frame_color = '#FFF6E0';
+S:early_loading_bar_fill_color = '#FFD966';

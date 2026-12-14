@@ -1,0 +1,11 @@
+##[customization]
+B:show_customization_overlay = 'false';
+
+##[tutorial]
+B:show_welcome_screen = 'false';
+
+##[window]
+B:show_custom_window_icon = 'true';
+S:custom_window_icon_16 = '/config/fancymenu/assets/starcrumbs/icon_16.png';
+S:custom_window_icon_32 = '/config/fancymenu/assets/starcrumbs/icon_32.png';
+S:custom_window_title = 'Starcrumbs';

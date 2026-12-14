@@ -37,7 +37,7 @@ $packUrl = 'file:///' + ($packToml -replace '\\', '/')
 ConfigVersion=1.2
 InstanceType=OneSix
 name=$InstanceName
-iconKey=default
+iconKey=starcrumbs
 OverrideJavaLocation=true
 JavaPath=$javaw
 OverrideCommands=true
@@ -56,6 +56,11 @@ MaxMemAlloc=$MaxMemoryMB
     "formatVersion": 1
 }
 "@ | Set-Content (Join-Path $inst 'mmc-pack.json') -Encoding utf8
+
+# The Starcrumbs star as the instance icon (docs/knowledge/identity.md).
+$icons = Join-Path $prismData 'icons'
+New-Item -ItemType Directory -Force $icons | Out-Null
+Copy-Item (Join-Path $repo 'config/fancymenu/assets/starcrumbs/icon_256.png') (Join-Path $icons 'starcrumbs.png') -Force
 
 $bootstrap = Join-Path $gameDir 'packwiz-installer-bootstrap.jar'
 if (-not (Test-Path $bootstrap)) {

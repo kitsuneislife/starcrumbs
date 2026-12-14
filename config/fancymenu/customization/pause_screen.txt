@@ -1,0 +1,17 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = pause_screen
+  is_enabled = true
+}
+
+element {
+  element_type = image
+  instance_identifier = starcrumbs_pause_star
+  source = [source:local]/config/fancymenu/assets/starcrumbs/icon_256.png
+  anchor_point = bottom-right
+  x = -52
+  y = -52
+  width = 44
+  height = 44
+}
