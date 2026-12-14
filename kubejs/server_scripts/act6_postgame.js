@@ -24,7 +24,7 @@
   let BOSS_TYPES = ['cataclysm:the_harbinger', 'cataclysm:ignis', 'cataclysm:netherite_monstrosity']
   let SCALED_TAG = 'modpack_scaled'
   // Any boss a creature trial brings (creatures_bosses.js) carries this tag
-  // and scales whatever its type (D-343).
+  // and scales whatever its type (D-346).
   let GATE_BOSS_TAG = 'modpack_gate_boss'
   let PARTY_RADIUS = 48
 

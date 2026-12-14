@@ -2238,7 +2238,7 @@ hash = "f48f37d5f44c213c733de3aa214227f2756ad879d1797ea879d80979559a0ac2"
 
 [[files]]
 file = "kubejs/server_scripts/act6_postgame.js"
-hash = "ca11b2cda9435a4d905e5ab06cc009e3b8b6e3fb076248228d95a25ed19cc19a"
+hash = "928a20e252f1d1ef11e0783f41f0420041545c6bed3725c7b95c507bd017090d"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_checks.js"

@@ -1,4 +1,4 @@
-# P14 creature checks (D-340 to D-352), run by: pwsh tools/smoke-server.ps1 -Tests
+# P14 creature checks (boss loot D-340, D-342 and D-345, Tyros D-347), run by: pwsh tools/smoke-server.ps1 -Tests
 # Design: docs/knowledge/hub-bestiary.md; audit: docs/knowledge/research/notes/2026-12-13-creature-audit.md.
 forceload add 160 0 192 32
 fill 160 200 0 192 200 32 minecraft:stone
@@ -21,7 +21,7 @@ execute unless entity @e[type=minecraft:item,x=176,y=201,z=20,distance=..3,nbt={
 kill @e[type=minecraft:item,x=176,y=201,z=20,distance=..3]
 fill 160 200 0 192 200 32 minecraft:air
 forceload remove 160 0 192 32
-# Tyros' home (D-349): Iron's Spells' Citadel generates in the Nether among
+# Tyros' home (D-347): Iron's Spells' Citadel generates in the Nether among
 # the bastions, so the Bestiary page can send players there.
 execute in minecraft:the_nether store success storage modpack:p14 citadel byte 1 run locate structure irons_spellbooks:citadel
 @wait 100
