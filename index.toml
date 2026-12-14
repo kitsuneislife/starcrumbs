@@ -3077,6 +3077,11 @@ hash = "12527c5501841e6aeb787ddfdd38287c73e944d4ab01a1a216cd5c2a37c2e054"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "2274e08910d949f9962383e2314e8d42490f2e8195782786392614d0f0879629"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
