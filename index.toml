@@ -30,7 +30,7 @@ hash = "3e05c980d430446591e159f6c92af581134b61104695ad481145482287c85b32"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "4e3d96667a2e88c9798dba0f0bc78af879b1aa8d1cd8f5494cf9e81173548c51"
+hash = "9113868bf60fa36145c0d1030f16fa5b9a4b10fb619519e8e3d9286db1b323e0"
 
 [[files]]
 file = "config/cosycritters.json"
@@ -62,7 +62,7 @@ hash = "884c217eb9b1991d94682a2999a65004332165765e22dd335a13bf88732ed12d"
 
 [[files]]
 file = "config/friendsandfoes.json"
-hash = "759fae5d9ca53b59dcb61fe571dbaa1813dbde67e2d52c1a0f9efc0fbe9f567c"
+hash = "23839b185dc202d64b1ad36ff636aceff8d0e93ef65d13eba9858dd52dc71551"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
@@ -90,7 +90,7 @@ hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/album.snbt"
-hash = "a82e8f19f95a6219f5eeac242fb32e43254f75872e42f65edc93f5ddc926aeaf"
+hash = "f089ab434de76c02eb2b6281dd00b983b042874de9c45ef35d995da294a5f5bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -98,7 +98,7 @@ hash = "8498e788ee181129d6c123b2b1514ea745f1defd8ec556de0326d48a12dc2698"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "13098df2bd58c9f6a53a77ab88af7292c5cb87ff234b1016228806baa78ecf6e"
+hash = "9fb5c2b995bfc99ef15491447d97cb3da1527a365238c21719ad583050b5021f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
@@ -150,7 +150,7 @@ hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
-hash = "e0c4ce436083f0580a34b5526bb98ecd2e0ed5bc56050850406fe6143641d3b9"
+hash = "1281347e61f0cc7cb8ffed973568cbc40590c8df179d7e54d6b0b9be144e185b"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
@@ -170,7 +170,7 @@ hash = "81719cb21c37064f1925f1bde170a63e9fac6679e07abeecbd1f018d2ab079ef"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "723fdd010a09c5c699386d1767e8e8dd3a459fa521d1f269e9f66cde3e2acf61"
+hash = "5f47bbf15cef8eefdeb609e919a08c9529207e39878b27c08536727fba4d938f"
 
 [[files]]
 file = "config/regions_unexplored/ru-common.toml"
@@ -334,11 +334,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "d6e175898874af61b3c87943b9acc67eba2f0987c9f5dfad434bef32ad051cc5"
+hash = "9accb74e4e8f4ca166a981ab791019c494faa20e1f99d984c5b9496ba4e52c3d"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "2432915c38c7442112caa89efc76a1b7a93208eb7d85914033d2c5d18592d30a"
+hash = "e26feef1aa301dd1cf7697e8e39bff9d62d4b3323e5b46df44f74276f92f86b8"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -645,6 +645,10 @@ file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
 hash = "df68dae74393eb65ec7690b5f5fd5434ad7b36ace152838f165b43d6d5f39b2e"
 
 [[files]]
+file = "kubejs/data/cataclysm/loot_tables/entities/the_leviathan.json"
+hash = "4b01e5ee0d37fce5e7316c8247400ea407aa0174ada831fa648650d5cd922b0f"
+
+[[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
 hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
@@ -699,6 +703,10 @@ hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 [[files]]
 file = "kubejs/data/forge/loot_modifiers/global_loot_modifiers.json"
 hash = "7d10e282fb29f212f30ca550badfb73534b8aa4221c976cf8ad7ecb34f079fe8"
+
+[[files]]
+file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_glare.json"
+hash = "f27631b8c8493ac83f96ac743f5f874915c4383758cad374cb9eb7f85a2b7d77"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_iceologer.json"
@@ -1257,6 +1265,10 @@ file = "kubejs/data/integrated_villages/worldgen/structure_set/regular_villages.
 hash = "ff7014349007e5039cf884f8e9ba67c3a4e86c949b1a2e2479243e2d3942ff6d"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/loot_tables/entities/fire_boss.json"
+hash = "14254a99bd90b10f171c2fd68977ec584cdb919dc9dd9ae8b4d69774afdea1a6"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/tags/worldgen/biome/has_structure/catacombs.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -1529,16 +1541,32 @@ file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
 hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/abyssal_rift.json"
+hash = "09f421102c88898ab82d2cb37cca08c385c3e130126dcfab550189c0bf6a9e9b"
+
+[[files]]
 file = "kubejs/data/modpack/gateways/ancient_forge.json"
 hash = "abf9d114fa1af7d3e148ee98d1df184faba79d5d06ff975d2f8962c5af3cb566"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/ascension.json"
-hash = "cd28fd9ac7456fec9d4c4c74ea6604761f88bda484aee37c9089be193f8295ef"
+hash = "b02664bf56273bf1e78031acfbb78e885a920bac95339e2bcbe9b1ec1db8a6dd"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/bone_court.json"
+hash = "c337e48487fb2dc6a68264674e218c554928a25eab43e1f7c49ddd3de50dc2aa"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/cursed_sands.json"
+hash = "b3430e0b607ec44b7c162655bffc0900a0a5c6637de4244e5969f9792a6f3a3a"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/frosted_prison.json"
+hash = "3222ab5b3d96856db0404635715559b2b0aceb8944e44f96391a80f417fe8eae"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/frozen_throne.json"
-hash = "847a885c9e01d8719e3166ff1f24187e34aec7dbc3d306c0ae1de9d6d2e5b6dd"
+hash = "3dabad04090fb24cb85d5af94c8124c3194a845b802c11d4273ee0cd4e03e441"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/last_gate.json"
@@ -1549,8 +1577,16 @@ file = "kubejs/data/modpack/gateways/magma_tide.json"
 hash = "761600053c031aa89455be2015230b9b31792ef6b0cad6262ddd02cea335200f"
 
 [[files]]
+file = "kubejs/data/modpack/gateways/storm_spire.json"
+hash = "7c94988b39238cd4f618b8ce0c757910b3ffe641427b4a68f514f303bfc47b6f"
+
+[[files]]
+file = "kubejs/data/modpack/gateways/sun_grove.json"
+hash = "6a229bc23e2d9f7cd03d24b75f5edbb0ecc0645db7799d4e6a5f7d51546a399b"
+
+[[files]]
 file = "kubejs/data/modpack/gateways/wrought_chamber.json"
-hash = "3b175f6a518b6ae38dfdccc3ed8c135dce018683911c31b97ad31f83fb71edd3"
+hash = "5ec6d23d03bccd690d59d1ca9c544715d72469d1cd2b38920de7f01dc0256e3f"
 
 [[files]]
 file = "kubejs/data/modpack/loot_modifiers/act4_fortress_magic.json"
@@ -2025,6 +2061,10 @@ file = "kubejs/data/mowziesmobs/loot_tables/entities/frostmaw.json"
 hash = "91238b666fb2431beb687e1eef2dde50a5851df38ecff421ef62c717c89393e9"
 
 [[files]]
+file = "kubejs/data/mowziesmobs/loot_tables/entities/sculptor_test.json"
+hash = "631e1581b390f5c2bdb3d3e782e0a2c3274183f3dcc84e6c3dd94a406ccfc695"
+
+[[files]]
 file = "kubejs/data/mowziesmobs/tags/worldgen/biome/has_structure/has_mowzie_structure.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -2146,7 +2186,7 @@ hash = "f48f37d5f44c213c733de3aa214227f2756ad879d1797ea879d80979559a0ac2"
 
 [[files]]
 file = "kubejs/server_scripts/act6_postgame.js"
-hash = "51d6a425f4851f5171f8699ce86fff1bbebba4ed89df47928cf93c9ccfa4a407"
+hash = "ca11b2cda9435a4d905e5ab06cc009e3b8b6e3fb076248228d95a25ed19cc19a"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_checks.js"
@@ -2169,20 +2209,24 @@ file = "kubejs/server_scripts/coop_hub.js"
 hash = "d43dc10a0c572706a22c81509794d0f3bb0e120acd295ff69ae8f7e218883cb2"
 
 [[files]]
+file = "kubejs/server_scripts/creatures_bosses.js"
+hash = "e484475aa24bce4d6edb8a72978481da9ffdd1e018da6055a56b48cffc5e74b5"
+
+[[files]]
 file = "kubejs/server_scripts/creatures_gates.js"
 hash = "5eba8a859c4ba943eeefb96d5ae26e6f7a6c37ad106ddd1cda38008c7b2ea126"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
-hash = "280f54256f6774cc75f12461b28a32c1bb973e6e634cecd3e2160aeabc1aaa3e"
+hash = "e6d0b2a8f00ae30971470cdaea377cd9e52cf2e50c2682737d14483becb814be"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "728377baaaace2de0c8d1775b60bfca0e898601d62416994f3c7bcf4b62128c1"
+hash = "fa7e2dd0399880df2792db4bf997d967cf96f7e9a6b28c944d0b0941e289e77c"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
-hash = "160a8e7cd01799572d6a049aefddf3be97cea90354272ba5f10627a1d1c6c57d"
+hash = "c319b7f5d7b95a3832d69d33386fa0cce810e023f841d6382439bbeb406da3d0"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
@@ -2222,7 +2266,7 @@ hash = "0e097f67350f0a58383278a1eed1e1aa61beac36eb81e164f13fe579e76ef51e"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
-hash = "b49a10668a5c61ae3bb9c95b414dcc29db0434550530add108728b1a46f518c3"
+hash = "dff98f99d8ff7e16e32a29aa6d7c0e3b026fc5adbeef089b66f9aa3a614e576e"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"
@@ -2242,7 +2286,7 @@ hash = "9c28c38bb5fc7f6d62b5a52751113652606de0605d9765e1e7b9f4af4247b872"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "c69ed7959c49d0aa30535bd32dfb08150eed8c3cf82614d6cd5900860586190a"
+hash = "d9be374e8d306f1a22ce7037bf0e4d5e6d764c189c2ace4c912265469e618049"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
@@ -2338,7 +2382,7 @@ hash = "489bc54e1e73385012ce10a37094ef051c05d19de1a065aaed42b8f7800d4d3a"
 
 [[files]]
 file = "kubejs/startup_scripts/act6_island_guard.js"
-hash = "dfe3527919effea6791ffb15adc909ac42a4df402309a47605cc330da43755da"
+hash = "8a227f2dd684fff1855bf2be89d7e2eb57051520df741b28977d146178f991b0"
 
 [[files]]
 file = "kubejs/startup_scripts/commons_guard.js"
@@ -2347,6 +2391,10 @@ hash = "a3bfd516565b7c4d5c707d10d9f5e130252122dcf4b71e30bfdc403b6cc51d77"
 [[files]]
 file = "kubejs/startup_scripts/coop_events.js"
 hash = "e294848b84a1955c9f7e913e0d9764f5656891793decd6638eb024652cee7e08"
+
+[[files]]
+file = "kubejs/startup_scripts/creatures_items.js"
+hash = "45c024ef55b0ff928a855c372b029ae6d9bd5c0511c14c5a92d95f59917731a2"
 
 [[files]]
 file = "kubejs/startup_scripts/lighthouse_guard.js"

@@ -96,6 +96,8 @@
 		{ image: "modpack:textures/gui/album/sticker.png", x: 0.0d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "602E13173BC1E8FC" }
 		{ image: "modpack:textures/gui/album/slot.png", x: 1.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.monument.hint}"] }
 		{ image: "modpack:textures/gui/album/sticker.png", x: 1.75d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "2E7D8F5589ACE6B0" }
+		{ image: "modpack:textures/gui/album/slot.png", x: 3.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -4, hover: ["{modpack.album.boss_trial.hint}"] }
+		{ image: "modpack:textures/gui/album/sticker.png", x: 3.5d, y: 15.25d, width: 1.5d, height: 1.5d, rotation: 0.0d, order: -3, dependency: "0142ECD1E77BF493" }
 		{ image: "modpack:textures/gui/album/page.png", x: 11.625d, y: 14.1d, width: 7.6d, height: 5.6d, rotation: 0.0d, order: -5 }
 		{ image: "modpack:textures/gui/album/ribbon.png", x: 11.625d, y: 12.0d, width: 4.8d, height: 1.2d, rotation: 0.0d, order: -4, hover: ["{modpack.album.page.wilds}"] }
 		{ image: "item:modpack:wayfinder_village", x: 11.625d, y: 11.95d, width: 0.75d, height: 0.75d, rotation: 0.0d, order: -3, hover: ["{modpack.album.page.wilds}"] }
@@ -574,6 +576,18 @@
 			description: ["{modpack.quest.album.monument.desc0}"]
 			invisible: true
 			tasks: [{ id: "1DDF748E2120A3EF", type: "gamestage", stage: "album_monument" }]
+		}
+		{
+			id: "0142ECD1E77BF493"
+			x: 3.5d
+			y: 15.25d
+			shape: "none"
+			size: 1.0d
+			icon: "gateways:gate_pearl"
+			title: "{modpack.quest.album.boss_trial.title}"
+			description: ["{modpack.quest.album.boss_trial.desc0}"]
+			invisible: true
+			tasks: [{ id: "12B16CC6FF352805", type: "gamestage", stage: "album_boss_trial" }]
 		}
 		{
 			id: "2B92CEC2A70B0520"

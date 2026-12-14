@@ -1,0 +1,329 @@
+// P14: the boss trials (D-340 to D-346, docs/knowledge/hub-bestiary.md). One
+// row at y 27, in act order. Each page opens with the act quest that brings
+// the trial's materials, names the pearl or call, and asks for the kill.
+// Gate bosses scale to the party (D-100) and spare the island (D-103).
+{
+  "extends": "bestiary",
+  "quests": [
+    {
+      "key": "p14_umvuthi",
+      "x": 0, "y": 27, "shape": "circle",
+      "icon": "mowziesmobs:sol_visage",
+      "deps": ["act2_smeltery/rose_gold"],
+      "title": { "en": "Umvuthi, the Sun Chief", "pt": "Umvuthi, o Chefe do Sol" },
+      "description": {
+        "en": [
+          "Gold blocks, rose gold and a sunflower make the pearl of &6The Sun Grove&r. The masked Umvuthana dance in first; their raptor leads the second band.",
+          "Then &6Umvuthi&r comes down in a burst of sunlight. Break his healers' line and stay out of his solar beam.",
+          "",
+          "&7He leaves the Sol Visage, a mask that calls a band of your own; the gate pays emeralds for the Market.&r"
+        ],
+        "pt": [
+          "Blocos de ouro, ouro rosé e um girassol fazem a pérola do &6Bosque do Sol&r. Os Umvuthana mascarados entram dançando; o raptor deles lidera o segundo bando.",
+          "Então &6Umvuthi&r desce numa explosão de sol. Quebre a linha dos curandeiros e fique fora do raio solar.",
+          "",
+          "&7Ele deixa a Máscara Solar, que chama um bando seu; o portal paga esmeraldas para o Mercado.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:umvuthi", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:rose_gold_ingot", "count": 8 }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "p14_sculptor",
+      "x": 2, "y": 27, "shape": "circle",
+      "icon": "modpack:sculptor_call",
+      "deps": ["act3_slime_brass/brass"],
+      "title": { "en": "The Sculptor's Test", "pt": "O Desafio do Escultor" },
+      "description": {
+        "en": [
+          "Calcite, andesite alloy, brass and an earth slime crystal make the &6Sculptor's Call&r. Blow it on your island and the &6Sculptor&r comes, with a bluff at his heels.",
+          "Talk to him: he raises a pillar of stone and you must climb it before time runs out, while he throws boulders. Reaching the top pays zinc, pig iron and manasteel.",
+          "",
+          "&7You may fight him instead; he leaves one piece of the geomancer's set or his staff.&r"
+        ],
+        "pt": [
+          "Calcita, liga de andesito, latão e um cristal de slime da terra fazem o &6Chamado do Escultor&r. Sopre na sua ilha e o &6Escultor&r vem, com um bluff atrás.",
+          "Fale com ele: ele ergue um pilar de pedra e você precisa escalá-lo antes do tempo acabar, enquanto ele joga pedregulhos. Chegar ao topo paga zinco, ferro-gusa e aço-de-mana.",
+          "",
+          "&7Você pode lutar com ele em vez disso; ele deixa uma peça do conjunto do geomante ou o cajado.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "modpack:sculptor_call" } ],
+      "rewards": [ { "type": "item", "item": "create:zinc_ingot", "count": 8 }, { "type": "xp_levels", "value": 3 } ]
+    },
+    {
+      "key": "p14_dead_king",
+      "x": 4, "y": 27, "shape": "circle",
+      "icon": "irons_spellbooks:necronomicon_spell_book",
+      "deps": ["act4_nether/arcane"],
+      "title": { "en": "The Dead King", "pt": "O Rei Morto" },
+      "description": {
+        "en": [
+          "Bone blocks, soul sand, arcane essence and a wither skeleton skull make the pearl of &6The Bone Court&r: the catacombs rise, then cultists, then the mage court of fire, frost and evocation.",
+          "Last, the &6Dead King&r. He curses, summons and blinks; fight him with a shield and a cleric's patience.",
+          "",
+          "&7He may leave the Necronomicon or the blood staff, and always runes, ink and a scroll; the gate pays cobalt.&r"
+        ],
+        "pt": [
+          "Blocos de osso, areia das almas, essência arcana e um crânio de esqueleto wither fazem a pérola da &6Corte de Ossos&r: as catacumbas se erguem, depois cultistas, depois a corte de magos de fogo, gelo e evocação.",
+          "Por último, o &6Rei Morto&r. Ele amaldiçoa, invoca e teleporta; lute com escudo e paciência de clérigo.",
+          "",
+          "&7Ele pode deixar o Necronomicon ou o cajado de sangue, e sempre runas, tinta e um pergaminho; o portal paga cobalto.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "irons_spellbooks:dead_king", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:arcane_essence", "count": 16 }, { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "p14_tyros",
+      "x": 6, "y": 27, "shape": "circle",
+      "icon": "irons_spellbooks:divine_soulshard",
+      "deps": ["act4_nether/cinder"],
+      "title": { "en": "Tyros of the Citadel", "pt": "Tyros da Cidadela" },
+      "description": {
+        "en": [
+          "In the Nether, among the bastions, stands a burning &6Citadel&r. Its keepers guard &6Tyros&r, a fallen paladin of fire.",
+          "He drops cinder essence, his betrayer's signet and a &bdivine soulshard&r: Construct's Casting turns the shard into Swiftcasting for a Tinkers tool."
+        ],
+        "pt": [
+          "No Nether, entre os bastiões, ergue-se uma &6Cidadela&r em chamas. Seus guardiões protegem &6Tyros&r, um paladino caído do fogo.",
+          "Ele deixa essência de cinza, o anel do traidor e um &bfragmento de alma divino&r: o Construct's Casting transforma o fragmento em Conjuração Rápida para uma ferramenta do Tinkers."
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "irons_spellbooks:fire_boss", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "irons_spellbooks:cinder_essence", "count": 8 }, { "type": "xp_levels", "value": 5 } ]
+    },
+    {
+      "key": "p14_remnant",
+      "x": 8, "y": 27, "shape": "circle",
+      "icon": "cataclysm:remnant_skull",
+      "deps": ["act5_blaze/hepatizon"],
+      "title": { "en": "The Ancient Remnant", "pt": "O Remanescente Antigo" },
+      "description": {
+        "en": [
+          "Chiseled sandstone, gold, hepatizon and a mana diamond make the pearl of &6The Cursed Sands&r. Koboletons and a wadjet come first, then a kobolediator.",
+          "Then the &6Ancient Remnant&r, a bone pharaoh-beast that stomps, charges and calls sandstorms. Spread out: its tail sweeps behind it.",
+          "",
+          "&7Its skull hatches a small remnant of your own; the gate pays two ancient debris.&r"
+        ],
+        "pt": [
+          "Arenito cinzelado, ouro, hepatizon e um diamante de mana fazem a pérola das &6Areias Amaldiçoadas&r. Koboletons e uma wadjet vêm primeiro, depois um kobolediador.",
+          "Então o &6Remanescente Antigo&r, uma fera-faraó de ossos que pisoteia, investe e chama tempestades de areia. Espalhem-se: a cauda varre atrás dele.",
+          "",
+          "&7O crânio dele choca um pequeno remanescente seu; o portal paga dois detritos ancestrais.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:ancient_remnant", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "botania:mana_diamond", "count": 2 }, { "type": "xp_levels", "value": 8 } ]
+    },
+    {
+      "key": "p14_scylla",
+      "x": 10, "y": 27, "shape": "circle",
+      "icon": "cataclysm:essence_of_the_storm",
+      "deps": ["act5_blaze/draconium_ingot"],
+      "title": { "en": "Scylla", "pt": "Cila" },
+      "description": {
+        "en": [
+          "Lightning rods, manyullyn and a draconium ingot make the pearl of &6The Storm Spire&r: a clawdian and urchinkins, then hippocamtus and cindaria.",
+          "Then &6Scylla&r, who throws lightning spears and anchors you to her chain. She parries: wait for her to swing first.",
+          "",
+          "&7She leaves the essence of the storm; the gate pays draconium.&r"
+        ],
+        "pt": [
+          "Para-raios, manyullyn e um lingote de dracônio fazem a pérola da &6Torre da Tempestade&r: um clawdian e ouriços, depois hipocamtus e cindárias.",
+          "Então &6Cila&r, que arremessa lanças de raio e prende você na corrente da âncora. Ela apara golpes: espere ela atacar primeiro.",
+          "",
+          "&7Ela deixa a essência da tempestade; o portal paga dracônio.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:scylla", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "draconicevolution:draconium_ingot", "count": 2 }, { "type": "xp_levels", "value": 8 } ]
+    },
+    {
+      "key": "p14_gaia",
+      "x": 12, "y": 27, "shape": "circle",
+      "icon": "botania:life_essence",
+      "deps": ["act5_blaze/terrasteel"],
+      "title": { "en": "The Guardian of Gaia", "pt": "A Guardiã de Gaia" },
+      "description": {
+        "en": [
+          "A beacon on gaia pylons (natura, mana) and a terrasteel ingot dropped on it call the &6Guardian of Gaia&r, Botania's own boss. Clear the arena around the beacon first: she will not fight where blocks hem her in.",
+          "",
+          "&7She leaves gaia spirit and runes: the gaia ingot, the elementium gear and the last Botania tier.&r"
+        ],
+        "pt": [
+          "Um sinalizador sobre pilares de gaia (natura, mana) e um lingote de terraço jogado nele chamam a &6Guardiã de Gaia&r, o chefe do próprio Botania. Limpe a arena ao redor do sinalizador antes: ela não luta onde os blocos a cercam.",
+          "",
+          "&7Ela deixa espírito de gaia e runas: o lingote de gaia, o equipamento de elementium e o último nível do Botania.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "botania:doppleganger", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "botania:mana_diamond", "count": 2 }, { "type": "xp_levels", "value": 8 } ]
+    },
+    {
+      "key": "p14_maledictus",
+      "x": 14, "y": 27, "shape": "circle",
+      "icon": "cataclysm:cursium_ingot",
+      "deps": ["act6_end/breath"],
+      "title": { "en": "Maledictus", "pt": "Maledictus" },
+      "description": {
+        "en": [
+          "Blue ice, shulker shells, ender slime crystals and dragon's breath make the pearl of &6The Frosted Prison&r: draugr and ice spiders, then the royal guard and an aptrgangr.",
+          "Then &6Maledictus&r, a cursed warlord with halberd, bow and wings. When he leaps, move: his landing is the hardest hit of the fight.",
+          "",
+          "&7He leaves cursium for the cursium mage armor and the codex of malice; the gate pays a void core.&r"
+        ],
+        "pt": [
+          "Gelo azul, cascos de shulker, cristais de slime do End e bafo de dragão fazem a pérola da &6Prisão Congelada&r: draugr e aranhas de gelo, depois a guarda real e um aptrgangr.",
+          "Então &6Maledictus&r, um senhor da guerra amaldiçoado com alabarda, arco e asas. Quando ele saltar, mova-se: a queda é o golpe mais forte da luta.",
+          "",
+          "&7Ele deixa cursium para a armadura de mago de cursium e o códice da malícia; o portal paga um núcleo do vazio.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:maledictus", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:ender_slime_crystal", "count": 8 }, { "type": "xp_levels", "value": 10 } ]
+    },
+    {
+      "key": "p14_leviathan",
+      "x": 16, "y": 27, "shape": "circle",
+      "icon": "cataclysm:abyssal_egg",
+      "deps": ["act6_end/shulker"],
+      "title": { "en": "The Leviathan", "pt": "O Leviatã" },
+      "description": {
+        "en": [
+          "Ender slime crystals, shulker shells, eyes of ender and a water bucket make the pearl of &6The Abyssal Rift&r. Open it beside a pool: the deeplings, the coral golems and the coralssus fight on land, but the &6Leviathan&r is a sea beast.",
+          "It bites, sweeps and pulls you in with its tentacles; stay out of the water when it dives.",
+          "",
+          "&7It leaves the abyssal egg, a small leviathan of your own; the gate pays a void core and ender slime.&r"
+        ],
+        "pt": [
+          "Cristais de slime do End, cascos de shulker, olhos do Ender e um balde de água fazem a pérola da &6Fenda Abissal&r. Abra ao lado de uma piscina: os deeplings, os golems de coral e o colosso de coral lutam em terra, mas o &6Leviatã&r é uma fera do mar.",
+          "Ele morde, varre e puxa você com os tentáculos; saia da água quando ele mergulhar.",
+          "",
+          "&7Ele deixa o ovo abissal, um pequeno leviatã seu; o portal paga um núcleo do vazio e slime do End.&r"
+        ]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:the_leviathan", "value": 1 } ],
+      "rewards": [ { "type": "item", "item": "tconstruct:ender_slime_crystal", "count": 8 }, { "type": "xp_levels", "value": 10 } ]
+    },
+    // P14 wildlife (D-348 to D-350): Wilds and Nether monsters at y 28.5, one
+    // kill tier of 3. Each page says where it lives and what it melts into.
+    {
+      "key": "p14_koboleton",
+      "x": 0, "y": 28.5, "shape": "circle",
+      "icon": "cataclysm:koboleton_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Koboleton", "pt": "Koboleton" },
+      "description": {
+        "en": ["Little skeletal raiders of the Wilds deserts, quick to swarm. Melts into &bmolten gold&r."],
+        "pt": ["Pequenos saqueadores esqueléticos dos desertos selvagens, rápidos em cercar. Derrete em &bouro derretido&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "cataclysm:koboleton", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:bone", "count": 8 } ]
+    },
+    {
+      "key": "p14_mauler",
+      "x": 2, "y": 28.5, "shape": "circle",
+      "icon": "friendsandfoes:mauler_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Mauler", "pt": "Mordedor" },
+      "description": {
+        "en": ["A desert and savanna lurker that swallows the emeralds it finds and grows with them. Feed it, or take them back."],
+        "pt": ["Um espreitador do deserto e da savana que engole as esmeraldas que acha e cresce com elas. Alimente-o, ou pegue-as de volta."]
+      },
+      "tasks": [ { "type": "kill", "entity": "friendsandfoes:mauler", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 2 } ]
+    },
+    {
+      "key": "p14_glare",
+      "x": 4, "y": 28.5, "shape": "circle",
+      "icon": "friendsandfoes:glare_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Glare", "pt": "Glare" },
+      "description": {
+        "en": ["A mossy floater of the dark forests. Tame it with glow berries and it frowns at every dark spot where monsters could spawn."],
+        "pt": ["Uma flutuante musgosa das florestas escuras. Domestique com frutas brilhantes e ela franze a testa para cada canto escuro onde monstros poderiam nascer."]
+      },
+      "tasks": [ { "type": "item", "item": "minecraft:glow_berries", "count": 4 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:moss_block", "count": 8 } ]
+    },
+    {
+      "key": "p14_naga",
+      "x": 6, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:naga_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Naga", "pt": "Naga" },
+      "description": {
+        "en": ["Winged sea serpents that dive at night over Wilds beaches and spit venom. Melts into &bvenom&r."],
+        "pt": ["Serpentes marinhas aladas que mergulham à noite sobre praias selvagens e cospem veneno. Derrete em &bveneno&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:naga", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:prismarine_shard", "count": 6 } ]
+    },
+    {
+      "key": "p14_foliaath",
+      "x": 8, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:foliaath_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Foliaath", "pt": "Foliaath" },
+      "description": {
+        "en": ["A jungle flower with teeth that hides among the leaves. Melts into &bearth slime&r; its seed grows a tame one."],
+        "pt": ["Uma flor da selva com dentes, escondida entre as folhas. Derrete em &bslime de terra&r; sua semente cria uma mansa."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:foliaath", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:slime_ball", "count": 6 } ]
+    },
+    {
+      "key": "p14_umvuthana",
+      "x": 10, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:umvuthana_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Umvuthana", "pt": "Umvuthana" },
+      "description": {
+        "en": ["Masked bands roam the Wilds savannas, led by a raptor. Melts into &bmolten gold&r; their masks are trophies."],
+        "pt": ["Bandos mascarados vagam pelas savanas selvagens, liderados por um raptor. Derrete em &bouro derretido&r; as máscaras são troféus."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:umvuthana", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:gold_nugget", "count": 18 } ]
+    },
+    {
+      "key": "p14_elokosa",
+      "x": 12, "y": 28.5, "shape": "circle",
+      "icon": "mowziesmobs:elokosa_howler_spawn_egg",
+      "deps": ["wilds/far"],
+      "title": { "en": "Elokosa Howler", "pt": "Uivador Elokosa" },
+      "description": {
+        "en": ["A spirit hound that howls in Wilds forests on dark nights and calls its pack. Melts into &bliquid soul&r."],
+        "pt": ["Um cão espiritual que uiva nas florestas selvagens em noites escuras e chama a matilha. Derrete em &balma líquida&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "mowziesmobs:elokosa_howler", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:soul_sand", "count": 8 } ]
+    },
+    {
+      "key": "p14_foxhound",
+      "x": 14, "y": 28.5, "shape": "circle",
+      "icon": "quark:foxhound_spawn_egg",
+      "deps": ["act4_nether/crossing"],
+      "title": { "en": "Foxhound", "pt": "Raposa Infernal" },
+      "description": {
+        "en": ["Fiery hounds of the Nether wastes. Tame one with coal and it fights fire with fire. Melts into &bmolten quartz&r."],
+        "pt": ["Cães ardentes dos ermos do Nether. Domestique com carvão e ele luta fogo com fogo. Derrete em &bquartzo derretido&r."]
+      },
+      "tasks": [ { "type": "kill", "entity": "quark:foxhound", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:quartz", "count": 8 } ]
+    },
+    {
+      "key": "p14_wraith",
+      "x": 16, "y": 28.5, "shape": "circle",
+      "icon": "quark:wraith_spawn_egg",
+      "deps": ["act4_nether/crossing"],
+      "title": { "en": "Wraith", "pt": "Espectro" },
+      "description": {
+        "en": ["Hooded ghosts drift through the soul sand valleys. Melts into &bliquid soul&r; they drop soul beads."],
+        "pt": ["Fantasmas encapuzados vagam pelos vales de areia das almas. Derrete em &balma líquida&r; derrubam contas de alma."]
+      },
+      "tasks": [ { "type": "kill", "entity": "quark:wraith", "value": 3 } ],
+      "rewards": [ { "type": "item", "item": "minecraft:soul_soil", "count": 8 } ]
+    }
+  ]
+}

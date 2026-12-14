@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "irons_spellbooks:divine_soulshard", "conditions": [{ "condition": "minecraft:killed_by_player" }] }]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        { "condition": "minecraft:killed_by_player" },
+        { "condition": "minecraft:random_chance_with_looting", "chance": 0.55, "looting_multiplier": 0.05 }
+      ],
+      "entries": [{ "type": "minecraft:item", "name": "irons_spellbooks:betrayer_signet" }]
+    },
+    {
+      "rolls": 2,
+      "entries": [{
+        "type": "minecraft:item",
+        "name": "irons_spellbooks:arcane_essence",
+        "functions": [
+          { "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 28.0, "max": 45.0 } },
+          { "function": "minecraft:looting_enchant", "count": { "type": "minecraft:uniform", "min": 2.0, "max": 6.0 } }
+        ]
+      }]
+    },
+    {
+      "rolls": 1,
+      "entries": [{
+        "type": "minecraft:item",
+        "name": "irons_spellbooks:cinder_essence",
+        "functions": [{ "function": "minecraft:looting_enchant", "count": { "type": "minecraft:uniform", "min": 8.0, "max": 16.0 } }]
+      }]
+    }
+  ]
+}

@@ -20,7 +20,18 @@ let CREATURES_MELTING = [
   { id: 'mutant_creeper', entity: ['mutantmonsters:mutant_creeper', 'mutantmonsters:creeper_minion'], result: { fluid: 'tconstruct:molten_glass', amount: 50 }, damage: 2 },
   { id: 'mutant_enderman', entity: 'mutantmonsters:mutant_enderman', result: { tag: 'forge:ender', amount: 25 }, damage: 2 },
   { id: 'mutant_snow_golem', entity: 'mutantmonsters:mutant_snow_golem', result: { tag: 'forge:powdered_snow', amount: 100 }, damage: 2 },
-  { id: 'spider_pig', entity: 'mutantmonsters:spider_pig', result: { fluid: 'tconstruct:venom', amount: 25 }, damage: 2 }
+  { id: 'spider_pig', entity: 'mutantmonsters:spider_pig', result: { fluid: 'tconstruct:venom', amount: 25 }, damage: 2 },
+  // P14 Wilds monsters (D-348 to D-350). Koboletons of the Wilds deserts and
+  // the sun-masked umvuthana carry gold; the beach naga is venom; the jungle
+  // foliaath is a slime-sapped plant; howlers and wraiths are bound souls; the
+  // Nether foxhound burns quartz-hot.
+  { id: 'koboleton', entity: 'cataclysm:koboleton', result: { tag: 'forge:molten_gold', amount: 5 }, damage: 2 },
+  { id: 'umvuthana', entity: ['mowziesmobs:umvuthana', 'mowziesmobs:umvuthana_raptor', 'mowziesmobs:umvuthana_crane'], result: { tag: 'forge:molten_gold', amount: 10 }, damage: 4 },
+  { id: 'naga', entity: 'mowziesmobs:naga', result: { fluid: 'tconstruct:venom', amount: 25 }, damage: 2 },
+  { id: 'foliaath', entity: 'mowziesmobs:foliaath', result: { tag: 'forge:slime', amount: 25 }, damage: 2 },
+  { id: 'elokosa', entity: 'mowziesmobs:elokosa_howler', result: { fluid: 'tconstruct:liquid_soul', amount: 25 }, damage: 2 },
+  { id: 'wraith', entity: 'quark:wraith', result: { fluid: 'tconstruct:liquid_soul', amount: 50 }, damage: 2 },
+  { id: 'foxhound', entity: 'quark:foxhound', result: { fluid: 'tconstruct:molten_quartz', amount: 25 }, damage: 2 }
 ]
 
 ServerEvents.recipes(event => {

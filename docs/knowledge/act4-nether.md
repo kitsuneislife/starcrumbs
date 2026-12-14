@@ -97,3 +97,6 @@ Lote L20 of P11 ([expansion-p11.md](expansion-p11.md)) reviewed the act as a pla
 - **Tests.** `/act4 selftest` grows from 8 to 13 checks (trims, netherite armor, the three links).
 - **Not testable from the console** [unverified in game]: the convergence drop (needs a player kill), tooltips, JEI pages and hiding, the Construct's Casting spell book in a curio slot.
 - **Checked (2026-12-13)** [measured]: `build-quests` 15 chapters, 425 quests; smoke `-AcceptEula -Fresh -Dump -Tests` Done, 0 crashes, 0 ERROR/FATAL, 209 TEST PASS, 0 fail (13 from `/act4 selftest`); audit 0 skips, 0 late or unreachable, 0 unmapped, 9308 of 9919 recipes. A first smoke run caught a selftest line whose template literal a shell heredoc had stripped (a Rhino parse error); fixed before the commit.
+
+## Boss trials (P14)
+- The Bone Court gateway (D-343): catacomb undead, Iron's mages, then the Dead King. Tyros keeps Iron's Citadel in the Nether, without the scythe (D-347). Bestiary pages at y 27.

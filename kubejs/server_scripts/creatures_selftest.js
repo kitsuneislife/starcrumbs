@@ -24,6 +24,16 @@
       creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'SPAWN_EGG'))
     check('vanilla mobs keep their spawns', () =>
       creaturesWorldSpawnAllowed('minecraft:zombie', 'minecraft:overworld', 'NATURAL'))
+    check('mutant zombies, skeletons and endermen roam the Wilds past 1000 blocks', () =>
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_zombie', 'minecraft:overworld', 'NATURAL', 1500, 200) &&
+      creaturesWorldSpawnAllowed('mutantmonsters:mutant_enderman', 'minecraft:overworld', 'NATURAL', -800, -900) &&
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_skeleton', 'minecraft:overworld', 'NATURAL', 600, 600))
+    check('mutant creepers never spawn in the Wilds', () =>
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_creeper', 'minecraft:overworld', 'NATURAL', 3000, 0) &&
+      !creaturesWorldSpawnAllowed('mutantmonsters:mutant_snow_golem', 'minecraft:overworld', 'NATURAL', 3000, 0))
+    check('mooblooms bloom only in spring and summer', () =>
+      creaturesMoobloomSeason('SPRING') && creaturesMoobloomSeason('SUMMER') &&
+      !creaturesMoobloomSeason('AUTUMN') && !creaturesMoobloomSeason('WINTER'))
 
     CREATURES_MELTING.forEach(m =>
       check(`${m.id} melting recipe is loaded`, () => recipe(`modpack:entity_melting/creatures/${m.id}`)))
@@ -31,9 +41,22 @@
     check('frozen throne pearl recipe is loaded', () => recipe('modpack:act3/gate_frozen_throne'))
     check('mutant skeleton armor recipes are gone', () =>
       ['arms', 'boots', 'chestplate', 'leggings', 'rib_cage'].every(p => !recipe(`mutantmonsters:mutant_skeleton_${p}`)))
+    // P14 boss trials (creatures_bosses.js, D-340 to D-346).
+    Object.keys(CREATURES_BOSS_GATES).forEach(g =>
+      check(`${g} pearl recipe is loaded`, () => recipe(CREATURES_BOSS_GATES[g].id)))
+    check('sculptor call recipe is loaded', () => recipe('modpack:act3/sculptor_call'))
+    check('new boss weapon recipes are gone', () =>
+      ['cataclysm:soul_render', 'cataclysm:smithing/cursium_helmet', 'cataclysm:black_steel_sword', 'cataclysm:astrape',
+        'cataclysm:laser_gatling', 'cataclysm:weapon_infusion/void_forge', 'mowziesmobs:naga_fang_dagger'].every(id => !recipe(id)))
+    check('island guard knows a called sculptor from a wild one', () => {
+      let wild = server.overworld().createEntity('mowziesmobs:sculptor')
+      let called = server.overworld().createEntity('mowziesmobs:sculptor')
+      called.addTag(CREATURES_BOSS_TAG)
+      return !global.act6IsGateMonster(wild) && global.act6IsGateMonster(called)
+    })
     try {
       let creaturesGateways = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')
-      ;['wrought_chamber', 'frozen_throne'].forEach(g =>
+      ;['wrought_chamber', 'frozen_throne'].concat(Object.keys(CREATURES_BOSS_GATES)).forEach(g =>
         check(`${g} gateway is loaded`, () => creaturesGateways.INSTANCE.getValue(new ResourceLocation('modpack', g)) != null))
     } catch (err) {
       check(`gateway lookup (${err})`, () => false)

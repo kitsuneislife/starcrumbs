@@ -35,6 +35,7 @@
 - [knowledge/little-star.md](knowledge/little-star.md): Littlestar (Estrelinha): her story, synthesized voice, sticker album, rewards and companion; commands and the in-game test checklist (D-241, built).
 - [knowledge/world-archipelago.md](knowledge/world-archipelago.md): the Archipelago design (D-242): close player islands around the hub, wild floating islands with Integrated structures, loot "sideways, never ahead".
 - [knowledge/expansion-p13.md](knowledge/expansion-p13.md): P13 charter: five lotes (terrain, Commons, structures, Wilds loot, ambience) and the L29 integration.
+- [knowledge/expansion-p15.md](knowledge/expansion-p15.md): proposed P15 charter (not approved): Cataclysm lairs on Wilds islands and Cataclysm themes for the Dungeons hub, behind three spikes.
 - [knowledge/world-terrain.md](knowledge/world-terrain.md): how the archipelago overworld is generated (Commons disc, floating islands, rivers, Open Sky biome) and how to tune it; map previews in `knowledge/img/`.
 - [knowledge/world-commons.md](knowledge/world-commons.md): the Commons: islands 256 apart, own island on first join, plains at home, home radius, neighbour guards, waystones, co-op quests.
 - [knowledge/wilds-structures.md](knowledge/wilds-structures.md): Integrated Villages and the curated IDAS set in the Wilds, cozy villager trades, spawners, metal swap.
@@ -57,3 +58,5 @@
   - `2026-12-13-little-star-album-voice.md`: sticker albums in other games, talking blip voices, Forge/KubeJS/FTB Quests feasibility.
   - `2026-12-13-world-archipelago.md`: Skyblock Builder overworld internals, Integrated mods and deps, floating-island terrain, trades and loot control.
   - `2026-12-13-wilds-islets-paths.md`: islet threshold sweep, stepping-stone model, path and signpost mods, Moog's Paths internals.
+  - `2026-12-13-creature-audit.md`: every entity of the pack's creature mods, boss homes (P14 gateways and calls), Wilds wildlife and what stays off.
+  - `2026-12-13-wilds-structures-dungeons.md`: every mod structure, how it is switched off, the Wilds terrain, fit verdicts for Wilds, Nether/End and instances.

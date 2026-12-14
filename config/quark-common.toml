@@ -45,7 +45,7 @@
 	tools = false
 	tweaks = false
 	world = true
-	mobs = false
+	mobs = true
 	client = false
 	experimental = false
 	oddities = false
@@ -1344,12 +1344,12 @@
 				"Is Blacklist" = false
 
 [mobs]
-	Crabs = true
-	Forgotten = true
+	Crabs = false
+	Forgotten = false
 	Foxhound = true
 	Shiba = true
-	Stonelings = true
-	Toretoise = true
+	Stonelings = false
+	Toretoise = false
 	Wraith = true
 
 	[mobs.crabs]
@@ -1391,7 +1391,7 @@
 
 		[mobs.foxhound.spawn_config]
 			#Allowed values: (0,)
-			"Spawn Weight" = 30
+			"Spawn Weight" = 10
 			#Allowed values: [1,)
 			"Min Group Size" = 1
 			#Allowed values: [1,)
@@ -1436,7 +1436,7 @@
 
 		[mobs.shiba.spawn_config]
 			#Allowed values: (0,)
-			"Spawn Weight" = 40
+			"Spawn Weight" = 8
 			#Allowed values: [1,)
 			"Min Group Size" = 1
 			#Allowed values: [1,)

@@ -1,0 +1,50 @@
+{
+  "size": "large",
+  "color": "#D9B26F",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "cataclysm:koboleton", "count": 6 },
+        { "entity": "cataclysm:wadjet", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "cataclysm:wadjet", "rolls": 1 }
+      ],
+      "max_wave_time": 1200,
+      "setup_time": 100
+    },
+    {
+      "entities": [
+        { "entity": "cataclysm:kobolediator", "count": 1 },
+        { "entity": "cataclysm:koboleton", "count": 4 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "cataclysm:kobolediator", "rolls": 1 }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 160
+    },
+    {
+      "entities": [
+        { "entity": "cataclysm:ancient_remnant", "nbt": { "Tags": ["modpack_gate_boss"], "PersistenceRequired": 1 } }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "cataclysm:ancient_remnant", "rolls": 1 },
+        { "type": "gateways:experience", "experience": 400, "orb_size": 10 }
+      ],
+      "max_wave_time": 6000,
+      "setup_time": 200
+    }
+  ],
+  "rewards": [
+    { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 2 } }
+  ],
+  "failures": [
+    { "type": "gateways:explosion", "strength": 2.0, "fire": false, "block_damage": false }
+  ],
+  "rules": {
+    "player_damage_only": false,
+    "spawn_range": 8,
+    "leash_range": 40
+  }
+}
