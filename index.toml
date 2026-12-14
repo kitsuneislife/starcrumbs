@@ -357,6 +357,10 @@ file = "config/waystones-common.toml"
 hash = "3ee9167fc142ddfa4e898a242a9ad799e3ed6aae30d745017053b5c85fab8090"
 
 [[files]]
+file = "defaultconfigs/asynclocator-server.toml"
+hash = "7984c2381f2beb5dbf232c76010f1da58f769f478b00d37c37fe7eb013f36a3f"
+
+[[files]]
 file = "defaultconfigs/create_enchantment_industry-server.toml"
 hash = "132c7bdfcdf81179e4354c0c582de3f1720bf803d07b3e012df849fc16116ec3"
 
@@ -2978,6 +2982,11 @@ hash = "327ae6465d0d39a9286dbc4cd267ccdf9c761290dca4f19d16b1e48b32dfa175"
 metafile = true
 
 [[files]]
+file = "mods/almanac.pw.toml"
+hash = "e9f5bfa10a5e00b98493e7c8d1c1068cdbc2f0209f8aaed498fa59196c763e42"
+metafile = true
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "a480d2c76afa8b80df4ac3cc318267d8bb652fbd851649645705ea32cc4c536b"
 metafile = true
@@ -3020,6 +3029,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "f2cfd748f6563a086f3194561b54e02728d26d1d53584fbb5ca0901baa4c229e"
+metafile = true
+
+[[files]]
+file = "mods/async-locator.pw.toml"
+hash = "50e84c4b402d1772d2fea803812074b2946dac2a6b85944bfb5af37fd0db082c"
 metafile = true
 
 [[files]]
@@ -3380,6 +3394,11 @@ metafile = true
 [[files]]
 file = "mods/lionfish-api.pw.toml"
 hash = "90943e19f5d25a224076e8e19e45c6881901ed97be0fc1aa72ee9aaa8c805cc6"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "de6a270edf45c1cd6745ce5916944fd8a643e789f96c790856bab00de92e35c8"
 metafile = true
 
 [[files]]
