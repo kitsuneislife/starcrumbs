@@ -20,10 +20,6 @@
 - **Seasons, moon nights and festivals** shown in a small HUD, plus dungeons, gateways and bosses with homes of their own.
 - **Light by design:** about 135 mods, each tied into the rest instead of sitting on its own.
 
-<p align="center">
-  <img src="config/fancymenu/assets/starcrumbs/bg_night.png" alt="Littlestar asleep on the moon over the islands" width="720">
-</p>
-
 ## Play
 
 1. Install [Prism Launcher](https://prismlauncher.org/).
