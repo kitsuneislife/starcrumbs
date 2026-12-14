@@ -1,0 +1,20 @@
+# Immersive UI (client only, OctoLib YAML). Any key left out falls back to the
+# mod's default. Why these values: docs/knowledge/decisions.md D-382.
+enableHotbarSelectorAnimation: true
+hotbarSelectorSpeed: 3.0
+renderHotbarSelectorAboveItems: false
+enableFloatingItemRotation: true
+floatingItemEasingSpeed: 0.75
+floatingItemRotationAmplitude: 0.6
+hoveredItemScale: 1.25
+enableMatchingItemHovering: true
+matchingItemHoverAmplitude: 0.8
+enableVanillaSlotHighlighting: true
+enableRarityParticles: true
+enableEnchantParticles: true
+enableCurseFormatting: true
+enableAdvancementToastItems: true
+# Shake on hurt: kept, but softer, so the cozy pace is not jolted.
+enableScreenShake: true
+shakeTimer: 8
+shakeAmplitude: 0.8

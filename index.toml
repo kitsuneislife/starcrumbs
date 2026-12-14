@@ -33,6 +33,10 @@ file = "config/cataclysm-common.toml"
 hash = "4e3d96667a2e88c9798dba0f0bc78af879b1aa8d1cd8f5494cf9e81173548c51"
 
 [[files]]
+file = "config/chunksfadein.properties"
+hash = "096f804ff18708ff42936cc7d8b52682fd0e2e7512f3bfbfa6df6710ad04b707"
+
+[[files]]
 file = "config/cosycritters.json"
 hash = "e3741388f9627a902f5ac9f3cd57bb7236535ac13c6a8a065951ff0f3720ac2b"
 
@@ -139,6 +143,10 @@ hash = "86c6fcf73b38e4e75898706f45a55feedbb6d690c56da4e7d644c3d932137a4d"
 [[files]]
 file = "config/grassiergrass-client.toml"
 hash = "dae6afb8840ec9eb51fa64b6ea03f5724f1082c6a48294bb57ff8d0f0e0b7c63"
+
+[[files]]
+file = "config/immersiveui.yaml"
+hash = "6f47fb17a59c432a2eb210ce9636531c75dd9c25f02e18d655dc876c6f1c6513"
 
 [[files]]
 file = "config/integrated_villages-forge-1_20.toml"
@@ -2346,6 +2354,11 @@ hash = "a7ba514a40fce692ccd896b49727ff1db3975aa284a2adf3c04f9dd7b6fdc82f"
 metafile = true
 
 [[files]]
+file = "mods/chunks-fade-in.pw.toml"
+hash = "12527c5501841e6aeb787ddfdd38287c73e944d4ab01a1a216cd5c2a37c2e054"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
@@ -2556,6 +2569,11 @@ hash = "d1d2f471ef09edfebf48ee7e52f4586152b5960ed585b87c0fe73a4a6f1bdf3a"
 metafile = true
 
 [[files]]
+file = "mods/immersive-ui.pw.toml"
+hash = "db67b75db18d2ce8bebe92b72f5d5a3f64de4077edfd4439e8f633517c6f53c1"
+metafile = true
+
+[[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "a908fe2cad31045ceffbdc0fc3a7f0179faf404383e654def9f16d24316e8012"
 metafile = true
@@ -2758,6 +2776,11 @@ metafile = true
 [[files]]
 file = "mods/servercore.pw.toml"
 hash = "517915b57bfe0877d5c252e0f79084b545627770082ccdbe769c39b4031378b9"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "9f5ca44365c6b2dc73cf90e7c201a881a60a71060dace6bc963d052941d8204e"
 metafile = true
 
 [[files]]
