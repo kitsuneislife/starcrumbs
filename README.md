@@ -30,7 +30,9 @@
 2. Download `Starcrumbs.zip` from the [latest release](../../releases/latest).
 3. In Prism: **Add Instance → Import**, pick the zip, then **Launch**.
 
-The instance updates itself from this repository every time it starts, so you always play the newest version. Give it 6 GB of RAM (already set); Prism finds or downloads Java 17 on its own. Friends join your server or LAN world with the same instance.
+The instance updates itself from this repository every time it starts, so you always play the newest version. Give it 6 GB of RAM (already set); Prism finds or downloads Java 17 on its own. New worlds start as Skyblock.
+
+**Playing with friends.** Everyone imports the same zip. The host opens a world, presses **Esc → Open to LAN → Start LAN World**, and sends the address that appears in chat (e4mc makes it reachable over the internet). Friends paste it in **Multiplayer → Direct Connection**. On the island, `/skyblock invite <name>` and `/skyblock accept` put everyone on one team with shared quests. For a server that stays online, see [tools/server](tools/server).
 
 **Music (optional).** The Starlit Records ship without audio. If you have the `Starcrumbs Music.zip` resource pack, drop it into the instance's `resourcepacks` folder and turn it on.
 

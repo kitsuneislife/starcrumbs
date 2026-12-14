@@ -4,7 +4,11 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-14
+Smoother and ready for friends: optimization pass, Luxium lighting, Skyblock as the default world type, internet LAN with e4mc, and the Prism instance named with its version and the star icon. Existing 0.1.0 worlds keep working; re-import the zip to get the new name, icon and Java flags.
+
 ### Added
+- Play with friends over the internet: Open to LAN gives an address anyone can join (e4mc, client only).
 - Luxium (pre-alpha lighting mod, client only) is on by default with sky shadows; its alpha notice is pre-acknowledged (D-522).
 
 - Smoother play with nothing changed on screen: ImmediatelyFast draws the HUD, minimap, tooltips and menus in fewer calls; Particle Core skips particles you cannot see; Dynamic FPS drops to 15 FPS and half volume when the window is in the background and stops drawing when it is minimized; Embeddium Extra adds per-feature toggles (particles, animations, fog, sky) to the video settings for slower PCs.

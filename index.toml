@@ -3201,6 +3201,11 @@ hash = "b67251b53eb4685d349bda68fde30b021e99900fe4d445e6c0f3e9fa0a908580"
 metafile = true
 
 [[files]]
+file = "mods/e4mc.pw.toml"
+hash = "e7f4f64ac84d839b087508fcdf12f75c7be8d5e238d02f3e0289fde70f2af1dc"
+metafile = true
+
+[[files]]
 file = "mods/embeddium.pw.toml"
 hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
