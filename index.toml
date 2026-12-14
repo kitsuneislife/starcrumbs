@@ -238,7 +238,7 @@ hash = "c1ef423d7f120999392d08eb9c1cf251da21d6bddeb400e36d66f17dd5344cab"
 
 [[files]]
 file = "config/luxium-client.toml"
-hash = "b926b6e451074d0095a64ad853a9623e16f30c3411358cd2e46c53cb124e5e26"
+hash = "b28656741eb98a4a8dbbcd1cc82f6b3e3ba30b0952b7a7a8c720af0cf941bbe8"
 
 [[files]]
 file = "config/moogs_paths.json"
@@ -3743,4 +3743,9 @@ metafile = true
 [[files]]
 file = "resourcepacks/smooth-font-32x.pw.toml"
 hash = "2f35f14033e281f71213ae72d536562a87ca644779eb41fd27fd5b9820ef7dda"
+metafile = true
+
+[[files]]
+file = "resourcepacks/starcrumbs-music.pw.toml"
+hash = "5bc2e57b0b8e53670e080f6a866f36d441805c2617f5b5b9bb52e35391d6ddab"
 metafile = true

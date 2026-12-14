@@ -1,0 +1,8 @@
+name = "Starcrumbs Music"
+filename = "Starcrumbs Music.zip"
+side = "client"
+
+[download]
+url = "https://files.catbox.moe/6xe122.zip"
+hash-format = "sha256"
+hash = "1bd0aff8c114bf85178f47499666d00d5a3164498b58b74e4f1423f448a91860"
