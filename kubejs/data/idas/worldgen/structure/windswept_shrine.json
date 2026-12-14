@@ -4,7 +4,7 @@
   "size": 5,
   "rotation_fixed": true,
   "biomes": "#idas:has_structure/windswept_shrine_biomes",
-  "terrain_height_radius_check": 3,
+  "terrain_height_radius_check": 1,
   "allowed_terrain_height_range": 20,
   "step": "surface_structures",
   "enhanced_terrain_adaptation": {

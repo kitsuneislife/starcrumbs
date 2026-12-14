@@ -3,7 +3,7 @@
   "start_pool": "integrated_villages:mediterranean_village/house/cathedral",
   "size": 16,
   "valid_biome_radius_check": 1,
-  "terrain_height_radius_check": 3,
+  "terrain_height_radius_check": 1,
   "allowed_terrain_height_range": 20,
   "allowed_y_range_from_start": 90,
   "max_distance_from_center": 128,

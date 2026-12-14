@@ -4,7 +4,7 @@
   "size": 8,
   "rotation_fixed": true,
   "terrain_height_radius_check": 1,
-  "allowed_terrain_height_range": 10,
+  "allowed_terrain_height_range": 16,
   "valid_biome_radius_check": 1,
   "biomes": "#idas:has_structure/tinkers_workshop_biomes",
   "step": "surface_structures",

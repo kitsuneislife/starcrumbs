@@ -4,7 +4,7 @@
   "size": 2,
   "biomes": "#idas:has_structure/frozen_crypt_biomes",
   "terrain_height_radius_check": 1,
-  "allowed_terrain_height_range": 10,
+  "allowed_terrain_height_range": 16,
   "step": "surface_structures",
   "enhanced_terrain_adaptation": {
     "type": "integrated_api:none"
