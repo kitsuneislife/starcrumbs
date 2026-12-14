@@ -1218,15 +1218,15 @@ hash = "27495ab71eeb8d4387360f7f763f933d2316267c7eff4a920c970c03fa51c566"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/structure_set/idas_common.json"
-hash = "4eea71b02c5fdfd1c7c05a3aeb8f26b3f0aeaa41fd24c814d7b2d4d7dc74d8e0"
+hash = "fe48568956952f9c21b4ed0504f84072af6b02a12f78a1c5d4009bfb2a14962f"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/structure_set/idas_rare.json"
-hash = "c1242034f8ec75573aab271e0dfdfa36ed1141af04ff3b41d81597effe0123f9"
+hash = "404bc62b19f8f8543b14d3e0e04aee127c6b89a2b880d2007425ea8fe8befdb9"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/structure_set/idas_small.json"
-hash = "2772e85a696b26553df2d3b2b4596419493c5cd8c0492b9f1f658dd7fa4dd915"
+hash = "ae2872cadb510d2184eb168c5677ba3f77f1b2a653097faeba33510070cca15d"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/template_pool/enchantingtower/ars_enchantingtower.json"
@@ -1398,11 +1398,11 @@ hash = "f94d8102f3c3594aeaf44dc992ee52732652fb3909dae081a0dff5115a3f551d"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure_set/air_villages.json"
-hash = "3a2c5c0493e5b3b1cd780fdf579cdbfd6f177a07330adf68f448eb71fab5f947"
+hash = "7f30744f4366d578bb0c45d0e9912efbf20fee061b1f8efdae5c3e02e3e51ed1"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure_set/regular_villages.json"
-hash = "ff7014349007e5039cf884f8e9ba67c3a4e86c949b1a2e2479243e2d3942ff6d"
+hash = "f302b8d4eaa0db93054c8b5bcb07c2aa64a0050d0217eeb734f388cffd65bbca"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/loot_tables/entities/fire_boss.json"
