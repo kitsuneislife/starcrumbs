@@ -93,6 +93,7 @@ global.littleStarQuestIds = {
   "act3_slime_brass/pig_iron":"1C52B58FD8BE1846",
   "act3_slime_brass/precision":"401F7C271074066E",
   "act3_slime_brass/pure_daisy":"21503C478122D2B7",
+  "act3_slime_brass/q2_slimelytra":"26CE4F5831230A14",
   "act3_slime_brass/rune_air":"3A31FAD9FF7E5299",
   "act3_slime_brass/rune_earth":"530815A630701F07",
   "act3_slime_brass/rune_summer":"68F781EDF78452DE",

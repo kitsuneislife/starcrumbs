@@ -683,6 +683,20 @@
 			tasks: [{ id: "265438A8B2D035F3", type: "gamestage", stage: "act3_slime_king" }]
 			rewards: [{ id: "37BBC77FC13A3907", type: "xp_levels", xp_levels: 3 }, { id: "3A67F3E5DDAAD72B", type: "item", item: "tconstruct:sky_slime_crystal", count: 2 }, { id: "218D4AE8F2359E5B", type: "command", command: "/act3 slime_moon claim {p}", elevate_perms: true, team_reward: true, silent: true }]
 		}
+		{
+			id: "26CE4F5831230A14"
+			x: 8.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.25d
+			icon: "tconstruct:slime_wings"
+			title: "{modpack.quest.act3_slime_brass.q2_slimelytra.title}"
+			description: ["{modpack.quest.act3_slime_brass.q2_slimelytra.desc0}", "{modpack.quest.act3_slime_brass.q2_slimelytra.desc1}", "{modpack.quest.act3_slime_brass.q2_slimelytra.desc2}"]
+			dependencies: ["48D07813BA345E18", "2D1F5F2D79176014"]
+			optional: true
+			tasks: [{ id: "2F160FED69685F62", type: "item", item: "tconstruct:slime_wings", count: 1L }]
+			rewards: [{ id: "78F9808770C23494", type: "item", item: { Count: 1b, id: "minecraft:firework_rocket", tag: {Fireworks:{Flight:1b}} }, count: 16 }, { id: "0734308525A80ED3", type: "xp", xp: 60 }]
+		}
 	]
 	quest_links: [ ]
 }

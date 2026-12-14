@@ -1,0 +1,9 @@
+// Lote Q2 (flight for the Wilds): docs/knowledge/wilds-flight.md.
+{
+  // D-481: the wing frame needs a brass sheet (brass waits for the slime flux)
+  // and the slimelytra a basin of liquid slime, so both are Act 3. The End
+  // elytra and the Wings modifier stay Act 6 (progression.jsonc).
+  "expect": {
+    "modpack:wing_frame": 3, "tconstruct:slime_wings": 3
+  }
+}

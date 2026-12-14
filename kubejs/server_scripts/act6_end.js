@@ -79,6 +79,9 @@
       if (mods.length == 0) return false
       if (mods.indexOf('tconstruct:dragonborn') < 0 && mods.indexOf('tconstruct:shulking') < 0) return false
       if (i == 1 && mods.indexOf('tconstruct:wings') < 0) return false
+      // The Act 3 slimelytra (D-481) carries Wings as a trait but no armor:
+      // the legend needs the End elytra on an armored chestplate.
+      if (i == 1 && String(pieces[i].id) == 'tconstruct:slime_wings') return false
     }
     return pieces.length == 4
   }
@@ -506,6 +509,8 @@
     check('full end armor is legendary', () => isLegendaryArmor(set))
     let noWings = [set[0], armor('chestplate', ['shulking']), set[2], set[3]]
     check('armor without wings is not legendary', () => !isLegendaryArmor(noWings))
+    let slimeWings = [set[0], Item.of('tconstruct:slime_wings', '{tic_modifiers:[{name:"tconstruct:wings",level:1},{name:"tconstruct:shulking",level:1}]}'), set[2], set[3]]
+    check('slime wings are not a legendary chestplate', () => !isLegendaryArmor(slimeWings))
     let bareBoots = [set[0], set[1], set[2], armor('boots', ['reinforced'])]
     check('armor with a bare piece is not legendary', () => !isLegendaryArmor(bareBoots))
     check('mythic affix is detected', () => isMythic(Item.of('tconstruct:cleaver', '{tic_modifiers:[],affix_data:{rarity:"apotheosis:mythic"}}')))
