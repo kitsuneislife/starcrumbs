@@ -94,7 +94,7 @@ hash = "8498e788ee181129d6c123b2b1514ea745f1defd8ec556de0326d48a12dc2698"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "263b85d13fcd78195f1a4efd60e419f8ced9c4e06f6837fe7aed50f25d47181c"
+hash = "9fb5c2b995bfc99ef15491447d97cb3da1527a365238c21719ad583050b5021f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
@@ -298,11 +298,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "22dd97b5479947cf6400dca362e0a87c1947f519aaf2c7d335cb14ff292c7d42"
+hash = "d958af3af3fdca6cf9acfc03f1300ec698f21f3025ed92b7cf46cbeb0c1313c3"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "1a666b48684beab61aa5f57b762a93a9692b8ba33b40a2a1c3e31382aef0aa9a"
+hash = "2272484e79c1986508d03e7dbf1722790f62b3b92b0962d78af6708344741373"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -2126,11 +2126,11 @@ hash = "5eba8a859c4ba943eeefb96d5ae26e6f7a6c37ad106ddd1cda38008c7b2ea126"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
-hash = "29ec7ad8bdcad9129820a54a71623db85a2f0c90c489219212d0dbc5dfc4a9fb"
+hash = "e6d0b2a8f00ae30971470cdaea377cd9e52cf2e50c2682737d14483becb814be"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "ebc098bb355e7d0a578d559bca3a38e99c4c7bfa6adf8fec493997498a809fc9"
+hash = "9fdfd856d079dfa5f68b6951cf43119d69dbe54eb3d66bee4c5f6e80eb7e258f"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
@@ -2186,7 +2186,7 @@ hash = "54572d585ecfca1c90805a6550989d0a4955e8d3a856f437e7eb99b61f1efc74"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "f2def80d7a21a1da717b6b7dfa19a57661a512807cace059440aedbdfc0a0731"
+hash = "fce2be295d4254b6cfdb5c25900efbee1da04a80174e4b22bed49b140af5a432"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
