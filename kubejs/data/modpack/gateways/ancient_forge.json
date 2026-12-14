@@ -11,8 +11,8 @@
         { "type": "gateways:entity_loot", "entity": "minecraft:wither_skeleton", "rolls": 6 },
         { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 1 } }
       ],
-      "max_wave_time": 1000,
-      "setup_time": 120
+      "max_wave_time": 1800,
+      "setup_time": 180
     },
     {
       "entities": [
@@ -27,8 +27,8 @@
         { "type": "gateways:entity_loot", "entity": "minecraft:blaze", "rolls": 8 },
         { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 1 } }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 200
+      "max_wave_time": 2100,
+      "setup_time": 300
     },
     {
       "entities": [
@@ -59,8 +59,8 @@
         { "type": "gateways:entity_loot", "entity": "minecraft:piglin_brute", "rolls": 3 },
         { "type": "gateways:experience", "experience": 300, "orb_size": 20 }
       ],
-      "max_wave_time": 1800,
-      "setup_time": 300
+      "max_wave_time": 3600,
+      "setup_time": 460
     }
   ],
   "rewards": [

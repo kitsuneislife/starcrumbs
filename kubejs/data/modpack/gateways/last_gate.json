@@ -14,8 +14,8 @@
       "rewards": [
         { "type": "gateways:stack", "stack": { "item": "minecraft:torch", "count": 16 } }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 100
+      "max_wave_time": 2100,
+      "setup_time": 160
     },
     {
       "entities": [
@@ -29,8 +29,8 @@
       "rewards": [
         { "type": "gateways:stack", "stack": { "item": "minecraft:gold_ingot", "count": 4 } }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 200
+      "max_wave_time": 2100,
+      "setup_time": 300
     },
     {
       "entities": [
@@ -43,8 +43,8 @@
       "rewards": [
         { "type": "gateways:stack", "stack": { "item": "minecraft:slime_ball", "count": 8 } }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 200
+      "max_wave_time": 2100,
+      "setup_time": 300
     },
     {
       "entities": [
@@ -58,8 +58,8 @@
       "rewards": [
         { "type": "gateways:stack", "stack": { "item": "minecraft:golden_apple", "count": 2 } }
       ],
-      "max_wave_time": 1600,
-      "setup_time": 200
+      "max_wave_time": 2800,
+      "setup_time": 300
     },
     {
       "entities": [
@@ -90,8 +90,8 @@
         { "type": "gateways:stack", "stack": { "item": "minecraft:blaze_rod", "count": 4 } },
         { "type": "gateways:experience", "experience": 300, "orb_size": 20 }
       ],
-      "max_wave_time": 1800,
-      "setup_time": 200
+      "max_wave_time": 3600,
+      "setup_time": 300
     },
     {
       "entities": [
@@ -105,8 +105,8 @@
         { "type": "gateways:stack", "stack": { "item": "minecraft:ender_pearl", "count": 8 } },
         { "type": "gateways:stack", "stack": { "item": "minecraft:golden_apple", "count": 2 } }
       ],
-      "max_wave_time": 2400,
-      "setup_time": 300
+      "max_wave_time": 4200,
+      "setup_time": 460
     },
     {
       "entities": [
@@ -125,8 +125,8 @@
       ],
       "modifiers": [],
       "rewards": [],
-      "max_wave_time": 6000,
-      "setup_time": 400
+      "max_wave_time": 12000,
+      "setup_time": 600
     }
   ],
   "rewards": [

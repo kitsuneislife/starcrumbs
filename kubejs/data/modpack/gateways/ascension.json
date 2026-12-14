@@ -14,8 +14,8 @@
     "rewards": [
       { "type": "gateways:stack", "stack": { "item": "minecraft:experience_bottle", "count": 4 } }
     ],
-    "max_wave_time": 1200,
-    "setup_time": 160
+    "max_wave_time": 2100,
+    "setup_time": 240
   },
   "modifiers": [
     {
@@ -68,7 +68,7 @@
           "nbt": { "Tags": ["modpack_ascension"], "PersistenceRequired": 1 }
         }
       ],
-      "max_wave_time": 4800
+      "max_wave_time": 9900
     },
     {
       "application_mode": { "type": "gateways:only_on_wave", "wave": 10 },
@@ -84,7 +84,7 @@
       "rewards": [
         { "type": "gateways:stack", "stack": { "item": "minecraft:elytra", "count": 1 } }
       ],
-      "max_wave_time": 4800
+      "max_wave_time": 9900
     },
     {
       "application_mode": { "type": "gateways:only_on_wave", "wave": 15 },
@@ -105,7 +105,7 @@
       "rewards": [
         { "type": "gateways:stack", "stack": { "item": "minecraft:dragon_head", "count": 1 } }
       ],
-      "max_wave_time": 6000
+      "max_wave_time": 12300
     },
     {
       "application_mode": { "type": "gateways:only_on_wave", "wave": 20 },

@@ -10,8 +10,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "cataclysm:deepling", "rolls": 4 }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 100
+      "max_wave_time": 2100,
+      "setup_time": 160
     },
     {
       "entities": [
@@ -23,8 +23,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "cataclysm:coral_golem", "rolls": 1 }
       ],
-      "max_wave_time": 2400,
-      "setup_time": 160
+      "max_wave_time": 4200,
+      "setup_time": 240
     },
     {
       "entities": [
@@ -33,8 +33,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "cataclysm:coralssus", "rolls": 1 }
       ],
-      "max_wave_time": 2400,
-      "setup_time": 160
+      "max_wave_time": 4200,
+      "setup_time": 240
     },
     {
       "entities": [
@@ -44,8 +44,8 @@
         { "type": "gateways:entity_loot", "entity": "cataclysm:the_leviathan", "rolls": 1 },
         { "type": "gateways:experience", "experience": 600, "orb_size": 10 }
       ],
-      "max_wave_time": 6000,
-      "setup_time": 200
+      "max_wave_time": 12000,
+      "setup_time": 300
     }
   ],
   "rewards": [

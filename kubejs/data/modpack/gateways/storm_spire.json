@@ -10,8 +10,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "cataclysm:clawdian", "rolls": 1 }
       ],
-      "max_wave_time": 1800,
-      "setup_time": 100
+      "max_wave_time": 3200,
+      "setup_time": 160
     },
     {
       "entities": [
@@ -21,8 +21,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "cataclysm:hippocamtus", "rolls": 2 }
       ],
-      "max_wave_time": 1800,
-      "setup_time": 160
+      "max_wave_time": 3200,
+      "setup_time": 240
     },
     {
       "entities": [
@@ -32,8 +32,8 @@
         { "type": "gateways:entity_loot", "entity": "cataclysm:scylla", "rolls": 1 },
         { "type": "gateways:experience", "experience": 400, "orb_size": 10 }
       ],
-      "max_wave_time": 6000,
-      "setup_time": 200
+      "max_wave_time": 12000,
+      "setup_time": 300
     }
   ],
   "rewards": [

@@ -10,8 +10,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:umvuthana", "rolls": 4 }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 100
+      "max_wave_time": 2100,
+      "setup_time": 160
     },
     {
       "entities": [
@@ -21,8 +21,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:umvuthana_raptor", "rolls": 1 }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 160
+      "max_wave_time": 2100,
+      "setup_time": 240
     },
     {
       "entities": [
@@ -32,8 +32,8 @@
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:umvuthi", "rolls": 1 },
         { "type": "gateways:experience", "experience": 120, "orb_size": 10 }
       ],
-      "max_wave_time": 3600,
-      "setup_time": 160
+      "max_wave_time": 7200,
+      "setup_time": 240
     }
   ],
   "rewards": [

@@ -9,8 +9,8 @@
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "minecraft:stray", "rolls": 6 }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 100
+      "max_wave_time": 2100,
+      "setup_time": 160
     },
     {
       "entities": [
@@ -20,8 +20,8 @@
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:frostmaw", "rolls": 1 },
         { "type": "gateways:experience", "experience": 200, "orb_size": 10 }
       ],
-      "max_wave_time": 4800,
-      "setup_time": 160
+      "max_wave_time": 9600,
+      "setup_time": 240
     }
   ],
   "rewards": [
