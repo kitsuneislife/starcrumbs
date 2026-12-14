@@ -109,7 +109,7 @@ Acts, as in [progression.md](progression.md): 3 Slime & Brass, 4 Nether, 5 Blaze
 
 ## L_Ender's Cataclysm (bosses, act 4 to 6)
 
-- **Version:** 3.31, with Lionfish API 3.0. It is the heaviest jar (70.5 MB) and the only boss mod.
+- **Version:** 3.16 (pinned for Cataclysm: Spellbooks, see [pitfalls](pitfalls.md)), with Lionfish API 2.8 (pinned, D-450). It is the heaviest jar (70.5 MB) and the only boss mod.
 - **Why:** big scripted bosses with their own arenas, one mob mod instead of three. Its Nether structures (Soul Black Smith, Burning Arena with Ignis) and End structure (Ruined Citadel with the Ender Guardian) are the ones a skyblock Nether and End can host [unverified in game: `locate structure cataclysm:soul_black_smith` from the overworld finds none, as expected; check from the Nether in act 4]. The overworld and ocean bosses (Leviathan, Harbinger, Remnant, Maledictus, Scylla) have no structure in the void.
 - **Entry:** no recipe gate; its stations need boss loot. The structure-finding eyes reach act 4 (`cataclysm:flame_eye`, `mech_eye`, `monstrous_eye`) and act 6 (`cataclysm:void_eye`).
 - **Recipe types:** `cataclysm:weapon_fusion` (mechanical fusion anvil), `cataclysm:amethyst_bless` (altar of amethyst).
