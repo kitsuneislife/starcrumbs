@@ -26,7 +26,7 @@
     },
     {
       "entities": [
-        { "entity": "mowziesmobs:umvuthi", "nbt": { "active": 1, "Tags": ["modpack_gate_boss"], "PersistenceRequired": 1 } }
+        { "entity": "mowziesmobs:umvuthi", "nbt": { "Tags": ["modpack_gate_boss"], "PersistenceRequired": 1 } }
       ],
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:umvuthi", "rolls": 1 },

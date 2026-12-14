@@ -7,7 +7,7 @@
 - Drops: every `data/*/loot_tables/entities/*.json` in the jars [measured]; the pack's overrides in `kubejs/data/*/loot_tables/entities/`.
 - Spawns: `config/*.toml|json`, the generated defaults in `run/server/config` and `run/server/world/serverconfig`, the jars' `forge/biome_modifier`, `worldgen/structure`, `worldgen/structure_set` and `tags/worldgen/biome/has_structure` files, and the pack's overrides in `kubejs/data/*/tags/worldgen` and `kubejs/data/modpack/forge/biome_modifier` [measured].
 - Recipes that use boss drops: the main dump `run/server/kubejs/probe/recipes.json` [measured].
-- Wake-up keys: the string tables of Mowzie's `EntityUmvuthi`, `EntitySculptor`, `EntityWroughtnaut`, `EntityFrostmaw` classes (`active`, `alwaysActive`, the Sculptor's `testing`, `pillar`, `customer`) [measured].
+- Wake-up keys: the string tables of Mowzie's `EntityUmvuthi`, `EntitySculptor`, `EntityWroughtnaut`, `EntityFrostmaw` classes (`active`, `alwaysActive`, the Sculptor's `testing`, `pillar`, `customer`) [measured]. The 2026-12-13 smoke run showed the saved NBT: Scylla saves `Sleep` (capital S); Umvuthi and the Remnant save no wake key at all [measured].
 - Decisions read: D-027, D-038, D-065 to D-072, D-078, D-091, D-100, D-103, D-204, D-214, D-217, D-227, D-230, D-257, D-267, D-272, D-294; docs: hub-bestiary, hub-dungeons, hub-endgame, act4 to act6, world-terrain, wilds-structures, integration-review, ideas.
 
 ## Findings that were not in any doc

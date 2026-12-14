@@ -1522,7 +1522,7 @@ hash = "c337e48487fb2dc6a68264674e218c554928a25eab43e1f7c49ddd3de50dc2aa"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/cursed_sands.json"
-hash = "bd2ff995974e38c0c7b4ee903fdcbbe6a86e67a8a42fdb2abd0f18d86ab24e12"
+hash = "b3430e0b607ec44b7c162655bffc0900a0a5c6637de4244e5969f9792a6f3a3a"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/frosted_prison.json"
@@ -1542,11 +1542,11 @@ hash = "761600053c031aa89455be2015230b9b31792ef6b0cad6262ddd02cea335200f"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/storm_spire.json"
-hash = "be454ff295dac6f07f1481ab27325fc562e064ef00987a915883354c0757cd27"
+hash = "9e6ebd8e9bcd38b1937ab6c0b08bc630967be48df87a42efba9dac1dcd006be6"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/sun_grove.json"
-hash = "fc5699aa314edcd080e1d63295b51008f978cedee7b52d0861394dd73cef7991"
+hash = "6a229bc23e2d9f7cd03d24b75f5edbb0ecc0645db7799d4e6a5f7d51546a399b"
 
 [[files]]
 file = "kubejs/data/modpack/gateways/wrought_chamber.json"

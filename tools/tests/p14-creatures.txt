@@ -2,20 +2,13 @@
 # Design: docs/knowledge/hub-bestiary.md; audit: docs/knowledge/research/notes/2026-12-13-creature-audit.md.
 forceload add 160 0 192 32
 fill 160 200 0 192 200 32 minecraft:stone
-# The trial bosses keep the keys their gateway sets: a key the entity does not
-# save would be dropped and the boss would wake in its structure state.
-summon mowziesmobs:umvuthi 164 201 4 {active:1b,NoAI:1b,Tags:["p14boss"]}
-summon cataclysm:ancient_remnant 172 201 4 {sleep:0b,NoAI:1b,Tags:["p14boss"]}
-summon cataclysm:scylla 182 201 4 {sleep:0b,NoAI:1b,Tags:["p14boss"]}
-execute if entity @e[type=mowziesmobs:umvuthi,tag=p14boss,nbt={active:1b}] run say TEST PASS umvuthi takes the active tag
-execute unless entity @e[type=mowziesmobs:umvuthi,tag=p14boss,nbt={active:1b}] run say TEST FAIL umvuthi ignores the active tag
-execute if entity @e[type=cataclysm:ancient_remnant,tag=p14boss,nbt={sleep:0b}] run say TEST PASS the ancient remnant saves its sleep key awake
-execute unless entity @e[type=cataclysm:ancient_remnant,tag=p14boss,nbt={sleep:0b}] run say TEST FAIL the ancient remnant has no sleep key or sleeps
-execute if entity @e[type=cataclysm:scylla,tag=p14boss,nbt={sleep:0b}] run say TEST PASS scylla saves her sleep key awake
-execute unless entity @e[type=cataclysm:scylla,tag=p14boss,nbt={sleep:0b}] run say TEST FAIL scylla has no sleep key or sleeps
-data get entity @e[type=mowziesmobs:umvuthi,tag=p14boss,limit=1]
-data get entity @e[type=cataclysm:ancient_remnant,tag=p14boss,limit=1]
-data get entity @e[type=cataclysm:scylla,tag=p14boss,limit=1]
+# Scylla saves her wake state as "Sleep" (read from her saved NBT in the
+# 2026-12-13 smoke run); the Storm Spire sets it to 0 so she fights at once.
+# Umvuthi and the Ancient Remnant save no wake key: they spawn in their
+# default state, which needs a client check (D-341, D-344).
+summon cataclysm:scylla 182 201 4 {Sleep:0b,NoAI:1b,Tags:["p14boss"]}
+execute if entity @e[type=cataclysm:scylla,tag=p14boss,nbt={Sleep:0b}] run say TEST PASS scylla wakes from the storm spire key
+execute unless entity @e[type=cataclysm:scylla,tag=p14boss,nbt={Sleep:0b}] run say TEST FAIL scylla stays asleep despite the storm spire key
 tp @e[tag=p14boss] 0 -200 0
 kill @e[tag=p14boss]
 # Boss loot: the Leviathan keeps its egg and loses its claws; the Sculptor's

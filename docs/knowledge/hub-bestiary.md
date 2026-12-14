@@ -56,8 +56,8 @@ Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpa
 - Mutant Monsters: configs unchanged; world spawns are cancelled outside the Nether and the Wilds, and the mutant creeper and snow golem only come from Chemical X (`kubejs/server_scripts/creatures_spawns.js`, D-353).
 
 ## How it was checked
-- `/creatures selftest` (in `tools/tests/act3.txt`) checks the spawn rule, every melting recipe, all eight gate pearl recipes and gateways, the Sculptor's call, the removed armor and weapon recipes and the island guard on a called Sculptor [measured by the smoke test]. `tools/tests/p14-creatures.txt` checks the trial bosses' wake keys, the Leviathan and Sculptor test loot and the Nether citadel.
-- Console tests: an iceologer survives only in winter; an endersoul hand item becomes 4 pearls; both bosses keep `active` from the gateway NBT; both boss loot tables drop the helm and iron, or blue ice, and never the axe or the crystal [measured by the smoke test].
+- `/creatures selftest` (in `tools/tests/act3.txt`) checks the spawn rule, every melting recipe, all eight gate pearl recipes and gateways, the Sculptor's call, the removed armor and weapon recipes and the island guard on a called Sculptor [measured by the smoke test]. `tools/tests/p14-creatures.txt` checks Scylla's `Sleep` key, the Leviathan and Sculptor test loot and the Nether citadel.
+- Console tests: an iceologer survives only in winter; an endersoul hand item becomes 4 pearls; the Wroughtnaut and Frostmaw keep `active` from the gateway NBT; both boss loot tables drop the helm and iron, or blue ice, and never the axe or the crystal [measured by the smoke test].
 - Needs a client: the gateway fights, the lantern's look at night, an iceologer patrol in a real winter, the hulk hammer's power, the quest book layout.
 
 ## Review (P11, L19)
