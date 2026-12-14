@@ -1954,11 +1954,11 @@ hash = "89d0733129a863c6de08f506bd2a4e3e33d33006329832746f01af29cbe6f878"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_channel.json"
-hash = "55684621f00b245ab2cbdbc164fa0bbf873c12445621428a07a31b737dc56a24"
+hash = "27e81dc6529a1cec3258fd5612f21c6c46b3be684fcfaae31d5c18446d3a2c82"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_far.json"
-hash = "0ea32c100326c7be7ba999feba4e3acdcd111305c7c5f91dfc7fe83e72e3ca5d"
+hash = "9cc32e72ce35bccce7b59e757e4305a45e730ea9e369e0e30a38ee5b87da0adb"
 
 [[files]]
 file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_level.json"

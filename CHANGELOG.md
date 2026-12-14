@@ -92,6 +92,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ### Fixed
 - The Sculptor's Call no longer summons the Sculptor over the void or into a wall: it needs firm ground and three free blocks where you look (D-342).
+- Stepping stones and islets no longer get a thin horizontal slit every 16 blocks where a river line crosses them. Needs a new world.
 - A lighthouse waystone trip no longer fails after it is granted: the trip and the lamp beams used a constant KubeJS does not have, so the teleport got no facing (D-390).
 - New players were whisked to their island 15 seconds after joining, before they could see the hub or its waystone. Now Littlestar points at the waystone, touching it takes them home (or she does after 2 minutes), and the hub waystone is always remembered so they can come back (D-322).
 - The Ancient Forge ranking no longer floats in the sky near spawn: it hangs on a plaque at the hub, seen only up close (D-323).

@@ -72,6 +72,7 @@
    - Bom: uma pedra-ponte (ilhota de uns 15 blocos, topo em y 71 a 79) perto deste ponto; nenhuma dentro de uma casa de jogador.
 2. `/tp @s 902 140 390`, depois `/tp @s 1158 160 134`.
    - Bom: as pedras crescem perto das Terras Selvagens (até uns 45 blocos, topo em y 120 a 130).
+   - Bom: nenhuma pedra-ponte nem ilhota tem uma fenda fina horizontal de 1 bloco a cada 16 blocos de altura (corrigido em 2026-12-14; se aparecer, anote as coordenadas).
 3. `/tp @s 1600 200 0` e olhe para baixo e em volta.
    - Bom: ilhas grandes e médias, ilhotas de 20 a 80 blocos entre elas, quase nenhum cisco de 1 a 5 blocos.
    - Bom: rios e lagos são poças niveladas; **nenhuma coluna de água caindo no vazio** e nenhuma areia caindo da borda enquanto os chunks carregam.
