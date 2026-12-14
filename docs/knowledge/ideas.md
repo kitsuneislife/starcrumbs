@@ -114,7 +114,7 @@ The "Act 4/5 split" entry is settled: blazes stay in act 4, blazing blood waits 
 - **Built: every item says why.** Gold "Act N:" lines on locked items, aqua "Used for:" lines on intermediates, JEI pages for in-world tricks; the pattern every act can copy (D-106). [needs a client launch to see]
 - **Built: Starfall.** Clear nights can drop a Fallen Star near a team; it bottles into experience for Tinkers Experienced (D-107). [console-tested]
 - **Built (P11 L17): meteor showers.** Built as the Star Shower: on moon phase 1 every team gets three stars, warned in the morning and called at dusk (D-168). Kept to the moon calendar instead of once a season.
-- **Proposed: wish on a star.** Right-clicking a fallen star at night grants a short buff tied to the season (spring: Luck, winter: Fire Resistance). Risk: needs a use action on a KubeJS item, untested here [unverified].
+- **Built as Wish Night (D-475, [jukebox.md](jukebox.md)): wish on a star.** A fallen star dropped into water on moon phase 3; the answer is a dawn gift, not a buff. The original proposal: right-clicking a fallen star at night grants a short buff tied to the season (spring: Luck, winter: Fire Resistance). Risk: needs a use action on a KubeJS item, untested here [unverified].
 - **Proposed: star dust for Tinkers.** Melting a fallen star in the smeltery into a little liquid experience, so a Tinkers player can bottle it by casting. Risk: a melting recipe for a custom item, check the audit fluid mapping [unverified].
 - **Proposed: purpose lines for every act.** Copy the D-106 maps for Acts 2 to 6 at the P10 merge, then a `/kubejs` check that every item in the act lists has a line. Risk: string volume [inferred].
 
