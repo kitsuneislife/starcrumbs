@@ -12,5 +12,5 @@
       "argument2": { "type": "minecraft:add", "argument1": { "type": "minecraft:add", "argument1": 18.5, "argument2": { "type": "minecraft:mul", "argument1": -1.0, "argument2": "modpack:archipelago/river_level" } }, "argument2": { "type": "minecraft:y_clamped_gradient", "from_y": -64, "to_y": 320, "from_value": -64.0, "to_value": 320.0 } }
     }
   },
-  "when_out_of_range": "modpack:archipelago/river_weak"
+  "when_out_of_range": { "type": "minecraft:range_choice", "input": "modpack:archipelago/column_mask", "min_inclusive": 0.0, "max_exclusive": 0.12, "when_in_range": "modpack:archipelago/river_weak", "when_out_of_range": "modpack:archipelago/terrain" }
 }
