@@ -1,0 +1,17 @@
+# The Wilds lighthouses (D-390 to D-393, docs/knowledge/hub-wilds.md
+# "Lighthouses"). Run by pwsh tools/smoke-server.ps1 -Tests.
+
+# kubejs/server_scripts/lighthouses.js places one site every 2 s after tick
+# 100 and searches each landing one column a second (up to 205 columns each),
+# so wait before the checks.
+@wait 600
+
+# The north lighthouse stands: its waystone on the plaza and a lamp in the lamp room.
+execute if block 128 65 -332 waystones:waystone[half=lower] run say TEST PASS the north lighthouse waystone stands on its plaza
+execute unless block 128 65 -332 waystones:waystone[half=lower] run say TEST FAIL the north lighthouse waystone is missing
+execute if block 128 79 -337 minecraft:redstone_lamp run say TEST PASS the north lighthouse has its lamp room
+execute unless block 128 79 -337 minecraft:redstone_lamp run say TEST FAIL the north lighthouse lamp room is missing
+
+# Sites clear of every home island, placed, Global waystones, docks toward the
+# hub, a safe landing at the Wilds edge for each, and the void refused.
+lighthouses selftest
