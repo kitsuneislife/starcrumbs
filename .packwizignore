@@ -9,3 +9,5 @@ run/
 .packwizignore
 kubejs/probe/
 .claude/
+music/
+local/
