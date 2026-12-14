@@ -2254,5 +2254,10 @@
   "modpack.hud.weekday.3": "Thu %s",
   "modpack.hud.weekday.4": "Fri %s",
   "modpack.hud.weekday.5": "Sat %s",
-  "modpack.hud.weekday.6": "Sun %s"
+  "modpack.hud.weekday.6": "Sun %s",
+  "modpack.gates.refund": "The gate slipped away, but I caught its pearl for you! It has one more try in it.",
+  "modpack.gates.refund_free": "The gate closed before anything was won, so your pearl is back, good as new.",
+  "modpack.gates.spent": "That was the pearl's second chance, so it faded with the gate. Rest a little, then craft a new one when you're ready.",
+  "modpack.gates.endless_over": "The endless gate closes after %s waves. Every wave you cleared still counts!",
+  "modpack.gates.second_chance.lore": "Second chance: if this gate slips away again, the pearl is spent."
 }

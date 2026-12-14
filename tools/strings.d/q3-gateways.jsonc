@@ -1,0 +1,9 @@
+// Q3 gate safety net (D-431 to D-433): Littlestar's lines when a gate fails
+// and the lore of a second-chance pearl (kubejs/server_scripts/gates_resilience.js).
+{
+  "modpack.gates.refund": { "en": "The gate slipped away, but I caught its pearl for you! It has one more try in it.", "pt": "O portal escapou, mas eu peguei a pérola para você! Ela ainda tem mais uma chance." },
+  "modpack.gates.refund_free": { "en": "The gate closed before anything was won, so your pearl is back, good as new.", "pt": "O portal fechou antes de qualquer prêmio, então sua pérola voltou novinha." },
+  "modpack.gates.spent": { "en": "That was the pearl's second chance, so it faded with the gate. Rest a little, then craft a new one when you're ready.", "pt": "Essa era a segunda chance da pérola, então ela sumiu com o portal. Descanse um pouco e faça outra quando estiver pronto." },
+  "modpack.gates.endless_over": { "en": "The endless gate closes after %s waves. Every wave you cleared still counts!", "pt": "O portal sem fim fecha depois de %s ondas. Cada onda que você venceu ainda conta!" },
+  "modpack.gates.second_chance.lore": { "en": "Second chance: if this gate slips away again, the pearl is spent.", "pt": "Segunda chance: se este portal escapar de novo, a pérola se perde." }
+}

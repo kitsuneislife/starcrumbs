@@ -442,11 +442,11 @@ hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "c18b4988403b5a38ed9177a6a1d48a4f1450d4e1155c443ca05dfe27a89a9190"
+hash = "dd30479e45ec9d7571b16d59742a3ab50c0275ad3d10846c423d63f4e5f292c3"
 
 [[files]]
 file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "5722f0db085fc7930015cb74cf7af131e83126dc903e3e508627dcd86d6a5227"
+hash = "04e2228b4da6d737e97a1070b1921d6fc59478da6e5290f30953e732043d98c0"
 
 [[files]]
 file = "kubejs/assets/modpack/models/block/star_lamp.json"
@@ -2397,6 +2397,10 @@ file = "kubejs/server_scripts/dungeons_loot.js"
 hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
 
 [[files]]
+file = "kubejs/server_scripts/gates_resilience.js"
+hash = "48965fef620db442bda996d9840c4e86c5c1107e3750f8f2aed78ad73dd86a22"
+
+[[files]]
 file = "kubejs/server_scripts/graves.js"
 hash = "11b225900814aad7565b060a4415cd89cb0fb1755c30c22d6ff05e1efabc139e"
 
@@ -2559,6 +2563,10 @@ hash = "e294848b84a1955c9f7e913e0d9764f5656891793decd6638eb024652cee7e08"
 [[files]]
 file = "kubejs/startup_scripts/creatures_items.js"
 hash = "45c024ef55b0ff928a855c372b029ae6d9bd5c0511c14c5a92d95f59917731a2"
+
+[[files]]
+file = "kubejs/startup_scripts/gates_events.js"
+hash = "ace96ff984ba391a5fbebf42b8d9e9fd37f9edf7194275e6c433e8ab0f490753"
 
 [[files]]
 file = "kubejs/startup_scripts/lighthouse_guard.js"
