@@ -190,6 +190,19 @@
     // straw (FD knife tag) but is no cutting-board knife.
     check('fish bones are tinkers bones', () => inTag('tconstruct:bones', 'aquaculture:fish_bones'))
     check('kama gathers straw but is no board knife', () => inTag('farmersdelight:tools/knives', 'tconstruct:kama') && !inTag('forge:tools/knives', 'tconstruct:kama'))
+    // D-525: no vanilla tool is crafted or smithed.
+    check('vanilla tools have no recipe', () => {
+      let left = []
+      ;['wooden', 'stone', 'iron', 'golden', 'diamond'].forEach(tier =>
+        ['pickaxe', 'axe', 'shovel', 'hoe', 'sword'].forEach(kind => {
+          if (has(`minecraft:${tier}_${kind}`)) left.push(`${tier}_${kind}`)
+        }))
+      ;['pickaxe', 'axe', 'shovel', 'hoe', 'sword'].forEach(kind => {
+        if (has(`minecraft:netherite_${kind}_smithing`)) left.push(`netherite_${kind}`)
+      })
+      if (left.length > 0) throw left.join(',')
+      return true
+    })
     return results
   }
 

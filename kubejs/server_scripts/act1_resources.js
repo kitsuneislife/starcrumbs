@@ -8,6 +8,12 @@
 // the Melter; see docs/knowledge/progression.md.
 
 ServerEvents.recipes(event => {
+  // D-525: vanilla tools are never crafted or smithed; Tinkers makes every
+  // pickaxe, axe, shovel, hoe and sword. Looted ones still work and melt.
+  ;['wooden', 'stone', 'iron', 'golden', 'diamond', 'netherite'].forEach(tier =>
+    ['pickaxe', 'axe', 'shovel', 'hoe', 'sword'].forEach(kind =>
+      event.remove({ output: `minecraft:${tier}_${kind}` })))
+
   // Stonecutter from flint (island gravel) instead of iron, which comes in Act 2.
   event.remove({ output: 'minecraft:stonecutter' })
   event.shaped('minecraft:stonecutter', [' F ', 'SSS'], {

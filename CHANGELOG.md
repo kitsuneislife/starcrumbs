@@ -3,6 +3,8 @@
 All notable changes to the pack. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow semver.
 
 ## [Unreleased]
+### Changed
+- Vanilla pickaxes, axes, shovels, hoes and swords can no longer be crafted or upgraded to netherite: every tool is made with Tinkers' Construct (D-525). Vanilla tools found as loot still work.
 
 ## [0.2.5] - 2026-12-14
 ### Changed
