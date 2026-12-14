@@ -148,6 +148,10 @@
     })
   }
 
+  // For the Wilds lighthouses' Star Shower bonus (kubejs/server_scripts/lighthouses.js, D-393).
+  global.isStarShowerNight = isShowerNight
+  global.starfallAt = starfallAt
+
   ServerEvents.tick(event => {
     if (++ticks < CHECK_TICKS) return
     ticks = 0

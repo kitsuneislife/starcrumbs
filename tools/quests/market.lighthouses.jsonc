@@ -1,0 +1,28 @@
+// The wild garden contract (D-393, docs/knowledge/hub-wilds.md "Lighthouses"):
+// the curio dealer also buys saplings that grow only in the Wilds, so a trip
+// through a lighthouse in early Act II pays in emeralds as well as stories.
+// Same hourly rhythm as his relic offers (D-276).
+{
+  "extends": "market",
+  "quests": [
+    {
+      "key": "lh_wild_garden",
+      "x": 6, "y": 77, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
+      "icon": "minecraft:cherry_sapling",
+      "deps": ["l27_curios"],
+      "title": { "en": "Sell · 16 wild saplings · 8 emeralds", "pt": "Vender · 16 mudas selvagens · 8 esmeraldas" },
+      "description": {
+        "en": [
+          "\"Cherry, jungle, acacia, dark oak, mangrove, azalea. Gardeners in the hub pay well for trees that never grew here.\"",
+          "&7Any mix of saplings from far-off islands. Once an hour.&r"
+        ],
+        "pt": [
+          "\"Cerejeira, selva, acácia, carvalho-escuro, mangue, azaleia. Os jardineiros do hub pagam bem por árvores que nunca cresceram aqui.\"",
+          "&7Qualquer mistura de mudas de ilhas distantes. Uma vez por hora.&r"
+        ]
+      },
+      "tasks": [ { "type": "item", "item": "#modpack:wilds/far_saplings", "count": 16, "consume": true } ],
+      "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "item", "item": "minecraft:bone_meal", "count": 16 }, { "type": "xp", "value": 20 } ]
+    }
+  ]
+}

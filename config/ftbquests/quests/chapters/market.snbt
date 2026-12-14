@@ -562,6 +562,20 @@
 			tasks: [{ id: "32583DB0E203CB71", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
 			rewards: [{ id: "0E12B96A84119716", type: "item", item: "modpack:wild_chart", count: 1 }]
 		}
+		{
+			id: "3E150713070325EF"
+			x: 6.0d
+			y: 77.0d
+			shape: "rsquare"
+			icon: "minecraft:cherry_sapling"
+			title: "{modpack.quest.market.lh_wild_garden.title}"
+			description: ["{modpack.quest.market.lh_wild_garden.desc0}", "{modpack.quest.market.lh_wild_garden.desc1}"]
+			dependencies: ["319D83810D58E285"]
+			can_repeat: true
+			repeat_cooldown: 3600
+			tasks: [{ id: "6118C785BE3CE4FA", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(modpack:wilds/far_saplings)" } }, count: 16L, consume_items: true }]
+			rewards: [{ id: "75AFCA0EF1741529", type: "item", item: "minecraft:emerald", count: 8 }, { id: "2839C1D7A9153AE5", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "196AC5C4DF6E54CF", type: "xp", xp: 20 }]
+		}
 	]
 	quest_links: [ ]
 }

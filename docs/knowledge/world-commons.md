@@ -53,6 +53,9 @@ Island middles 256 apart are 32 apart in the Nether. Going in, vanilla takes the
 - **Protection:** Skyblock Builder's spawn protection (`spawn.json5`, one chunk around chunk 0,0: x and z -16 to 31) cancels breaking, placing, using blocks and entities (all but the waystone and graves), explosions and mob griefing for non-operators. Fluids and pistons cannot reach the hub from outside that square. `hub.js` puts out fire in the hub box every 5 seconds (lightning on the leaves). Operators bypass the protection.
 - A new hub reaches only new worlds; an existing world keeps the hub it was made with.
 
+## Lighthouses (D-390)
+Four lighthouse islets at (128, -336), (336, 128), (-128, 336) and (-336, -128), where four island cells meet, 48 blocks toward the hub: 151 blocks from the nearest island middles, so outside every home radius and plains square. Their waystones carry Act II players to the Wilds; details in [hub-wilds.md](hub-wilds.md#lighthouses-d-390-to-d-393).
+
 ## Co-op across the sky (D-260)
 Neighbours are close enough to bridge, so lines between islands run in the overworld (the Nether line of D-126 now serves fortresses and bastions; the co-op "Neighbour Line" follows the Parcel Train). `tools/quests/coop.l25.jsonc` (band y 72) adds three quests, stages from `commons.js` every 5 seconds:
 - **Neighbours** (`coop_neighbours`): stand within 24 blocks of another island's middle. Cake.
