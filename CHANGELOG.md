@@ -5,6 +5,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 ## [Unreleased]
 
 ### Added
+- Tooltips speak the pack's language (Tooltip Overhaul): Littlestar's gold star frame, one frame per act with that act's planet, battle frames on boss drops, and frames for dungeon keys, the Market emerald, Wilds relics, Draconic, Botania, spell and Tinkers tiers; common items stay plain and no 3D preview shows.
+- Client polish: distant chunks fade in and rise from below (Chunks Fade In), a sliding hotbar selector and livelier slots (Immersive UI), and a pickup list in the bottom-right corner that skips cobblestone-generator blocks (Loot Journal, optional on the server for exact counts and backpack pickups).
 - Falling into the void no longer kills: Forgiving Void drops you back from the sky over the last ground you stood on (overworld and End), for 2 hearts of damage; Littlestar gives her edge tip after the first such fall.
 - Corail Tombstone replaces Corpse: a death leaves a grave on the nearest solid ground that only its owner can open, with every item and all XP; its enchantments, potions, magic items, merchant and abandoned-grave structure are off.
 - The Archipelago (P13): an empty sky disc around the hub where every player gets an own island 256 blocks from the next, and beyond 1000 blocks the Wilds, floating islands of 60+ biomes (Regions Unexplored) with rivers and waterfalls into the void.

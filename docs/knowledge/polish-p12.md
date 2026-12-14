@@ -1,4 +1,4 @@
-> **Summary.** P12, the first fine-polish pass: the sky becomes the moon calendar. Botania's Garden of Glass sky (planets, aurora, rainbow, extra stars) runs in our normal worlds, the vanilla moon shows each phase's night event, the planets are the six acts, Better Clouds softens the clouds, and a small corner HUD (our own, replacing Stardew HUD) shows the season, the time, the emeralds and tonight's moon. Research and dead ends are in [research/notes/2026-12-13-p12-sky-hud.md](research/notes/2026-12-13-p12-sky-hud.md).
+> **Summary.** P12, the first fine-polish pass: the sky becomes the moon calendar. Botania's Garden of Glass sky (planets, aurora, rainbow, extra stars) runs in our normal worlds, the vanilla moon shows each phase's night event, the planets are the six acts, Better Clouds softens the clouds, and a small corner HUD (our own, replacing Stardew HUD) shows the season, the time, the emeralds and tonight's moon. Research and dead ends are in [research/notes/2026-12-13-p12-sky-hud.md](research/notes/2026-12-13-p12-sky-hud.md). Four client mods round it off (D-380 to D-384): chunks fade in, smoother screens, the pack's own tooltip frames per act and family, and a pickup list in the free corner.
 
 # P12: sky and HUD polish
 
@@ -68,3 +68,21 @@ Second review (2026-12-13): the coin goes top right as in Harvest Valley, and th
 Third review (2026-12-13): the icon always centred in the window (an arc path read as off-centre), a plain classic coin instead of one with an emerald, a snowflake instead of a snowy cloud, and a cloud, snowflake and sun redrawn by hand as pixel maps after his references (scalloped cloud with a shaded base; a round disc with rays set apart and no dark outline). Lesson: at 12 px, hand-placed pixel maps beat shapes computed from circles and angles.
 Fourth pass (2026-12-13, "with calm and attention"): sun, snowflake and coin redrawn and checked at 16x on the sky, sunset, rain and dark backgrounds (`tools/art/out/icons_zoom.png`). Sun: an 8 px disc ringed in deep orange, lit top left, eight rays one pixel apart. Coin: dark outline, a rim lit top left and shaded bottom right, a flat face and a raised centred slot (the classic coin). Snowflake: one arm (2 px stem, V tip) turned four times about the centre, with a bottom-right drop shadow; a full outline was tried and rejected because it filled the gaps between arms into a dark square. Every icon is symmetric about the centre of its 12x12 square, so it sits exactly in the middle of the window.
 Fifth pass (2026-12-13): kitsuneislife still found the snowflake bad, so snow became a little snowman (coal eyes, carrot nose, red scarf). Six-armed flakes after his references were tried at 12 to 15 px; with 1 or 2 px arms they read as insects or crosses, so the idea was dropped. Lesson: below about 16 px pick a subject with a solid silhouette over a line drawing.
+
+## Client polish mods (D-380 to D-384)
+
+Four client mods smooth what the player touches most; each is configured, not left on defaults.
+
+- **Chunks Fade In** (D-381): far chunks fade out of the haze and rise from below; the chunks around the player never move.
+- **Immersive UI** (D-382): the hotbar selector slides, hovered items lift and turn, rare items sparkle; a softer shake. It never touches the Painter HUD, Littlestar's bubble or the sticker toast (all ours, none a vanilla toast or slot).
+- **Tooltip Overhaul** (D-383): the pack's tooltip language. A frame tells where an item belongs: Littlestar's gold star, the act's planet and colour on act key and gate items (the same planets as the sky), red battle frames on boss drops, the temple on dungeon keys, emerald on the Market currency, skyland on Wilds relics, Draconic, Botania, spell and Tinkers tiers. Common items stay plain. No 3D preview beside the tooltip. Frames: `config/tooltipoverhaul/custom_frames.json` (one line per new item); art: `tools/art/tooltip_frames.py` writes `kubejs/assets/modpack/textures/tooltip/`.
+- **Loot Journal** (D-384): pickups listed bottom right, the free corner; cobblestone-generator blocks are not announced.
+
+Screen corners, so nothing overlaps: top left the sky window and Littlestar's bubble, top right the counters, Xaero's minimap and the sticker toast, bottom centre the hotbar, bottom right Loot Journal.
+
+### Screenshot checklist for kitsuneislife (needs a client)
+1. Fly toward the Wilds: chunks fade in and rise from below, none near you moves; no flicker with Embeddium.
+2. Hotbar: scroll it; the selector slides. Open a chest: hovered item lifts, a rare item sparkles; JEI and the quest book still behave.
+3. Tooltips, one shot each: a fallen star (gold star frame, floating stars), an Act I to VI item (smeltery controller, andesite alloy, nether sigil, cobalt ingot, manyullyn ingot, elytra; planet on the top edge, not over the title), a boss drop (nether star), a dungeon key, an emerald, a relic, a Wyvern tool, a spell book, a Tinkers manyullyn pickaxe, then cobblestone (plain). Check that KubeJS purpose lines and JEI's mod name read well inside a frame and that no 3D model shows beside a sword or armor piece.
+4. Mine a stack from the cobble generator: no Loot Journal entries. Pick up a drop: one entry bottom right, clear of the hotbar and the offhand slot, with the minimap and toast untouched.
+5. Earn a sticker while picking items up: the sticker toast and the pickup list never meet.
