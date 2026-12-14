@@ -6,7 +6,7 @@ forceload add 0 0 32 32
 # The discs, sound events, tags and block; lyrics read from local/; a record
 # played, shown, ejected, and stopped when its block is gone (at 8 200 8).
 jukebox selftest
-kill @e[type=minecraft:text_display,tag=modpack_lyrics]
+kill @e[type=minecraft:text_display,tag=starcrumbs_lyrics]
 
 # Wish Night: the moon phase window, the star, the season gifts, the album.
 wishnight selftest

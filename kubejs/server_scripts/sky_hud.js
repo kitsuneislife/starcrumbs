@@ -67,9 +67,9 @@
   function eventLine(player, phase, night, raining) {
     let ev = EVENTS[phase]
     if (ev == null) return countdown(player, phase)
-    if (!known(player, ev)) return { translate: 'modpack.sky.status.mystery', color: MYSTERY_INK }
+    if (!known(player, ev)) return { translate: 'starcrumbs.sky.status.mystery', color: MYSTERY_INK }
     let status = !night ? 'tonight' : ev.clear && raining ? 'clouded' : 'now'
-    return { translate: `modpack.sky.status.${status}`, with: [{ translate: `modpack.sky.moon.${phase}` }], color: ev.ink }
+    return { translate: `starcrumbs.sky.status.${status}`, with: [{ translate: `starcrumbs.sky.moon.${phase}` }], color: ev.ink }
   }
 
   // On a quiet night: the next event the player knows, and how many nights away.
@@ -79,9 +79,9 @@
       let p = (phase + n) % 8
       let ev = EVENTS[p]
       if (ev == null || !known(player, ev)) continue
-      let moon = { translate: `modpack.sky.moon.${p}` }
-      if (n == 1) return { translate: 'modpack.sky.status.tomorrow', with: [moon], color: ev.ink }
-      return { translate: 'modpack.sky.status.soon', with: [moon, String(n)], color: ev.ink }
+      let moon = { translate: `starcrumbs.sky.moon.${p}` }
+      if (n == 1) return { translate: 'starcrumbs.sky.status.tomorrow', with: [moon], color: ev.ink }
+      return { translate: 'starcrumbs.sky.status.soon', with: [moon, String(n)], color: ev.ink }
     }
     return null
   }
@@ -92,8 +92,8 @@
     let ev = EVENTS[phase]
     if (ev == null || phase == 4 || !known(player, ev) || (ev.clear && raining)) return
     let id = String(player.getUuid())
-    let title = JSON.stringify({ translate: `modpack.sky.moon.${phase}`, color: ev.ink })
-    let subtitle = JSON.stringify({ translate: `modpack.sky.card.${phase}`, color: 'gray' })
+    let title = JSON.stringify({ translate: `starcrumbs.sky.moon.${phase}`, color: ev.ink })
+    let subtitle = JSON.stringify({ translate: `starcrumbs.sky.card.${phase}`, color: 'gray' })
     let server = player.server
     server.runCommandSilent(`title ${id} times 10 70 20`)
     server.runCommandSilent(`title ${id} subtitle ${subtitle}`)
@@ -137,7 +137,7 @@
     let all = {}
     IDS.forEach(id => { all[id] = null })
     let top = coinTop(player)
-    all.hud_coin = { type: 'rectangle', x: MAP_FRAME_RIGHT, y: top, w: 12, h: 12, alignX: 'right', texture: 'modpack:textures/gui/coin.png', draw: 'ingame' }
+    all.hud_coin = { type: 'rectangle', x: MAP_FRAME_RIGHT, y: top, w: 12, h: 12, alignX: 'right', texture: 'starcrumbs:textures/gui/coin.png', draw: 'ingame' }
     all.hud_cash = text({ text: String(player.inventory.countItem(EMERALD)), color: CASH_INK }, MAP_FRAME_RIGHT - 15, top + 2, true)
     // Littlestar's gold stars under the coin: the island's album count
     // (little_star/album.js); her face once the album has 9, asleep once all three
@@ -147,7 +147,7 @@
     let sleepy = stars >= FACE_AT && rewards != null && rewards.sleepy(player)
     if (stars >= 0) {
       let face = stars < FACE_AT ? 'star' : sleepy ? 'star_sleepy' : 'star_face'
-      all.hud_star = { type: 'rectangle', x: MAP_FRAME_RIGHT - 0.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `modpack:textures/font/${face}.png`, draw: 'ingame' }
+      all.hud_star = { type: 'rectangle', x: MAP_FRAME_RIGHT - 0.5, y: top + 15, w: 11, h: 11, alignX: 'right', texture: `starcrumbs:textures/font/${face}.png`, draw: 'ingame' }
       all.hud_stars = text({ text: String(stars), color: STAR_INK }, MAP_FRAME_RIGHT - 15, top + 17, true)
     }
 
@@ -167,28 +167,28 @@
     if (nightSeen[uuid] === false && night) eventCard(player, phase, raining)
     nightSeen[uuid] = night
 
-    all.hud_sky = { type: 'rectangle', x: X, y: Y, w: WIN, h: WIN, color: skyTint(tod, raining, thundering), texture: 'modpack:textures/gui/sky/window_sky.png', draw: 'ingame' }
+    all.hud_sky = { type: 'rectangle', x: X, y: Y, w: WIN, h: WIN, color: skyTint(tod, raining, thundering), texture: 'starcrumbs:textures/gui/sky/window_sky.png', draw: 'ingame' }
     // Islands are all plains (D-007): Serene Seasons turns winter rain to snow.
     let weather = !night && (thundering ? 'storm' : raining ? (season == 3 ? 'snow' : 'rain') : null)
     let icon = night ? `moon_${phase}` : weather || 'sun'
     // Centred: the 12x12 icon at 2x inside the 20x20 window at 2x.
-    all.hud_icon = { type: 'rectangle', x: X + 8, y: Y + 8, z: 1, w: 24, h: 24, texture: `modpack:textures/gui/sky/${icon}.png`, draw: 'ingame' }
-    all.hud_frame = { type: 'rectangle', x: X, y: Y, z: 2, w: WIN, h: WIN, texture: `modpack:textures/gui/sky/window_${night ? 'night' : 'day'}.png`, draw: 'ingame' }
+    all.hud_icon = { type: 'rectangle', x: X + 8, y: Y + 8, z: 1, w: 24, h: 24, texture: `starcrumbs:textures/gui/sky/${icon}.png`, draw: 'ingame' }
+    all.hud_frame = { type: 'rectangle', x: X, y: Y, z: 2, w: WIN, h: WIN, texture: `starcrumbs:textures/gui/sky/window_${night ? 'night' : 'day'}.png`, draw: 'ingame' }
 
     let seasonDays = Math.max(1, Math.floor(state.getSeasonDuration() / state.getDayDuration()))
     let seasonDay = state.getDay() % seasonDays + 1
-    let date = { translate: `modpack.hud.season.${season}`, with: [String(seasonDay)], color: SEASON_INK[season] }
+    let date = { translate: `starcrumbs.hud.season.${season}`, with: [String(seasonDay)], color: SEASON_INK[season] }
     // A pennant after the date while the team's festival for this season is still
     // to be held (seasons_almanac.js grants the stage); a glyph of the hud font,
     // white so the text colour does not tint it.
-    if (player.stages.has(`festival_${SEASON_KEYS[season]}`)) date.extra = [{ text: ' ' }, { text: stars >= PENNANT_STAR_AT ? PENNANT_STAR_GLYPH : PENNANT_GLYPH, font: 'modpack:hud', color: '#ffffff' }]
+    if (player.stages.has(`festival_${SEASON_KEYS[season]}`)) date.extra = [{ text: ' ' }, { text: stars >= PENNANT_STAR_AT ? PENNANT_STAR_GLYPH : PENNANT_GLYPH, font: 'starcrumbs:hud', color: '#ffffff' }]
     all.hud_date = text(date, TEXT_X, Y + 6)
 
     // Day starts at 06:00 (tick 0); minutes step by ten, as on a Stardew clock.
     let hours = (Math.floor(tod / 1000) + 6) % 24
     let minutes = Math.floor((tod % 1000) * 6 / 1000) * 10
     let clock = `${hours < 10 ? '0' : ''}${hours}:${minutes < 10 ? '0' : ''}${minutes}`
-    all.hud_clock = text({ translate: `modpack.hud.weekday.${weekday(player.server, dayTime)}`, with: [clock], color: CLOCK_INK }, TEXT_X, Y + 17)
+    all.hud_clock = text({ translate: `starcrumbs.hud.weekday.${weekday(player.server, dayTime)}`, with: [clock], color: CLOCK_INK }, TEXT_X, Y + 17)
 
     let line = eventLine(player, phase, night, raining)
     if (line != null) all.hud_event = text(line, TEXT_X, Y + 28)

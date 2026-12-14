@@ -4,7 +4,7 @@
 // Dimensional Dungeons builds theme dungeons as BASIC dungeons, so their
 // chests point at dimdungeons:chests/chestloot_basic_easy|hard, the act 3
 // tables. The first time anyone opens such a chest or barrel inside a room
-// of theme 1 (burning), it is pointed at modpack:chests/act5_burning_easy|hard
+// of theme 1 (burning), it is pointed at starcrumbs:chests/act5_burning_easy|hard
 // instead. Lootr keeps the table in "LootTable" and honours setLootTable,
 // so per-player chests still roll once per player, from the new table.
 //
@@ -23,8 +23,8 @@
   let Vec3 = Java.loadClass('net.minecraft.world.phys.Vec3')
   let BURNING_THEME = 1
   let SWAP = {
-    'dimdungeons:chests/chestloot_basic_easy': 'modpack:chests/act5_burning_easy',
-    'dimdungeons:chests/chestloot_basic_hard': 'modpack:chests/act5_burning_hard'
+    'dimdungeons:chests/chestloot_basic_easy': 'starcrumbs:chests/act5_burning_easy',
+    'dimdungeons:chests/chestloot_basic_hard': 'starcrumbs:chests/act5_burning_hard'
   }
   // Act 6 items (and gate skips) that must never come out of these chests.
   let FORBIDDEN = [
@@ -88,7 +88,7 @@
       check(`${table} holds no act 6 items${bad.length ? ' (' + bad.join(' ') + ')' : ''}`, () => bad.length == 0)
       check(`${table} rolls act 5 loot`, () => ids.some(id => id == 'create:blaze_cake' || id == 'tconstruct:blazing_blood_bucket'))
     })
-    check('burning rooms swap the basic hard table', () => swapFor('dimdungeons:chests/chestloot_basic_hard', 1) == 'modpack:chests/act5_burning_hard')
+    check('burning rooms swap the basic hard table', () => swapFor('dimdungeons:chests/chestloot_basic_hard', 1) == 'starcrumbs:chests/act5_burning_hard')
     check('other themes keep their tables', () => swapFor('dimdungeons:chests/chestloot_basic_easy', 0) == null && swapFor('dimdungeons:chests/chestloot_advanced_hard', 1) == null)
     check('dungeon room lookup answers', () => typeof themeAt(DungeonUtils.getDungeonWorld(server), new BlockPos(0, 64, 0)) == 'number')
     return results

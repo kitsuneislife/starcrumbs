@@ -1,0 +1,17 @@
+{
+  "path_type": "starcrumbs:trail_wet",
+  "biomes": "#starcrumbs:paths/wet",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "starcrumbs:wet_roadside",
+    "starcrumbs:signs_birch"
+  ],
+  "feature_decorator_sets": [
+    "starcrumbs:grass_tufts"
+  ],
+  "bush_decorator_sets": [
+    "starcrumbs:mangrove_bushes"
+  ]
+}
+

@@ -183,7 +183,7 @@
 
   // /worldmap selftest: seed-independent checks of the terrain contract
   // (tools/tests/p13-l24.txt). The Commons disc is void, its sky is in
-  // #modpack:open_sky, the Wilds have land in #modpack:wilds biomes, and the
+  // #starcrumbs:open_sky, the Wilds have land in #starcrumbs:wilds biomes, and the
   // ground of a wild island holds no ore.
   function selftest(server) {
     let level = server.getLevel('minecraft:overworld')
@@ -223,7 +223,7 @@
     // the registry's named holder set.
     let biomes = level.registryAccess().registryOrThrow(Registries.BIOME)
     let inTag = name => {
-      let set = biomes.getTag(TagKey.create(Registries.BIOME, new ResourceLocation('modpack', name)))
+      let set = biomes.getTag(TagKey.create(Registries.BIOME, new ResourceLocation('starcrumbs', name)))
       return holder => set.isPresent() && set.get().contains(holder)
     }
     let isSky = inTag('open_sky'), isWild = inTag('wilds')
@@ -232,9 +232,9 @@
     // sky check skips points within 48 blocks of a grid corner (128 - slotMid).
     let skyPoints = grid(200, 100, 990).filter(p => Math.hypot(128 - slotMid(p[0]), 128 - slotMid(p[1])) >= 48)
     skyPoints.forEach(p => { if (!isSky(level.getUncachedNoiseBiome(p[0] >> 2, 16, p[1] >> 2))) skyMiss++ })
-    check(skyMiss == 0, `the Commons sky is #modpack:open_sky (${skyMiss} of ${skyPoints.length} points away from the stones are not)`)
+    check(skyMiss == 0, `the Commons sky is #starcrumbs:open_sky (${skyMiss} of ${skyPoints.length} points away from the stones are not)`)
     // Every grid corner from 480 to 1000 blocks holds a stepping stone in a
-    // #modpack:wilds biome (searched within 8 blocks: the stone centre wanders
+    // #starcrumbs:wilds biome (searched within 8 blocks: the stone centre wanders
     // up to 6 blocks off the corner).
     // Every land column of a stone, its rim included, is wild too: a biome is
     // read at the corner of its 4x4 cell, which can lie past the rim (D-414),
@@ -268,8 +268,8 @@
       }
     }
     check(corners > 0 && stones == corners, `a stepping stone at every grid corner from 480 to 1000 blocks (${stones}/${corners})`)
-    check(stones > 0 && stoneWild == stones, `every stepping stone is in #modpack:wilds (${stoneWild}/${stones})`)
-    check(rimLand > 0 && rimSky == 0, `every land column of the stepping stones is in #modpack:wilds (${rimSky} of ${rimLand} are not)`)
+    check(stones > 0 && stoneWild == stones, `every stepping stone is in #starcrumbs:wilds (${stoneWild}/${stones})`)
+    check(rimLand > 0 && rimSky == 0, `every land column of the stepping stones is in #starcrumbs:wilds (${rimSky} of ${rimLand} are not)`)
     // 2. The Wilds: find land on rings beyond the Commons edge.
     let found = null, samples = 0, landSamples = 0, wild = 0
     grid(100, 1300, 3000).forEach(p => {
@@ -281,7 +281,7 @@
       if (!found) found = [p[0], y, p[1]]
     })
     check(landSamples > samples * 0.15, `the Wilds have land (${landSamples}/${samples} samples beyond 1300 blocks)`)
-    check(landSamples > 0 && wild == landSamples, `every wild land sample is in #modpack:wilds (${wild}/${landSamples})`)
+    check(landSamples > 0 && wild == landSamples, `every wild land sample is in #starcrumbs:wilds (${wild}/${landSamples})`)
     // 3. No ore in the chunk of the first island found (generated for real).
     if (found) {
       let ores = 0, solid = 0

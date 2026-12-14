@@ -1,293 +1,293 @@
 {
-	id: "5370EA1D85D6D4DF"
+	id: "03F8C6E66C13A9A5"
 	filename: "seasons_kitchen"
 	group: ""
 	order_index: 21
 	icon: "sereneseasons:calendar"
-	title: "{modpack.chapter.seasons_kitchen.title}"
-	subtitle: ["{modpack.chapter.seasons_kitchen.subtitle}"]
+	title: "{starcrumbs.chapter.seasons_kitchen.title}"
+	subtitle: ["{starcrumbs.chapter.seasons_kitchen.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "0F601D40CDA7051C"
+			id: "47EF3B8977133DCE"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "sereneseasons:calendar"
-			title: "{modpack.quest.seasons_kitchen.almanac.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.almanac.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.almanac.desc0}", "", "{modpack.quest.seasons_kitchen.almanac.desc2}", "", "{modpack.quest.seasons_kitchen.almanac.desc4}"]
-			dependencies: ["615E7BC6DED0C60C"]
-			tasks: [{ id: "2FF29CAA1B266705", type: "checkmark" }]
-			rewards: [{ id: "4936A8DDA3CB30DD", type: "item", item: "minecraft:potato", count: 2 }, { id: "787F8BC9A260A837", type: "item", item: "minecraft:beetroot_seeds", count: 4 }, { id: "3BF15A8AE9D59C26", type: "item", item: "farmersdelight:onion", count: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.almanac.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.almanac.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.almanac.desc0}", "", "{starcrumbs.quest.seasons_kitchen.almanac.desc2}", "", "{starcrumbs.quest.seasons_kitchen.almanac.desc4}"]
+			dependencies: ["2F50934AE9557A56"]
+			tasks: [{ id: "3A62204DF48CA241", type: "checkmark" }]
+			rewards: [{ id: "1A4B60FEF9B8E6B3", type: "item", item: "minecraft:potato", count: 2 }, { id: "16776BED58044B7E", type: "item", item: "minecraft:beetroot_seeds", count: 4 }, { id: "1DE582AD580EF3FE", type: "item", item: "farmersdelight:onion", count: 2 }]
 		}
 		{
-			id: "1DE63B83FFC1CE41"
+			id: "37EB4D809E058D75"
 			x: 2.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "minecraft:carrot"
-			title: "{modpack.quest.seasons_kitchen.first_spring.title}"
-			description: ["{modpack.quest.seasons_kitchen.first_spring.desc0}"]
-			dependencies: ["0F601D40CDA7051C"]
-			tasks: [{ id: "5C13A6B04722D051", type: "gamestage", stage: "season_spring" }]
-			rewards: [{ id: "48D10E448E488A93", type: "item", item: "minecraft:carrot", count: 2 }, { id: "0C0AF1A479C847E0", type: "item", item: "farmersdelight:onion", count: 1 }]
+			title: "{starcrumbs.quest.seasons_kitchen.first_spring.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.first_spring.desc0}"]
+			dependencies: ["47EF3B8977133DCE"]
+			tasks: [{ id: "6FD0536325DCFB0B", type: "gamestage", stage: "season_spring" }]
+			rewards: [{ id: "15E90A987B0FCAB6", type: "item", item: "minecraft:carrot", count: 2 }, { id: "0FC1272F0EEB0D70", type: "item", item: "farmersdelight:onion", count: 1 }]
 		}
 		{
-			id: "166F2A67F2926B5B"
+			id: "65D0A23AD1B71DA3"
 			x: 4.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "farmersdelight:tomato"
-			title: "{modpack.quest.seasons_kitchen.first_summer.title}"
-			description: ["{modpack.quest.seasons_kitchen.first_summer.desc0}"]
-			dependencies: ["1DE63B83FFC1CE41"]
-			tasks: [{ id: "4DB5271BB8AA1573", type: "gamestage", stage: "season_summer" }]
-			rewards: [{ id: "0AD1D0CE746ABD45", type: "item", item: "farmersdelight:tomato_seeds", count: 2 }, { id: "09442B4B3F708198", type: "item", item: "farmersdelight:rice", count: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.first_summer.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.first_summer.desc0}"]
+			dependencies: ["37EB4D809E058D75"]
+			tasks: [{ id: "00C74F70A9FE37C1", type: "gamestage", stage: "season_summer" }]
+			rewards: [{ id: "79A8E81317A09BC9", type: "item", item: "farmersdelight:tomato_seeds", count: 2 }, { id: "1A4A810D98BA619A", type: "item", item: "farmersdelight:rice", count: 2 }]
 		}
 		{
-			id: "7C6B77A7F2AD327E"
+			id: "578B5B43173C04C9"
 			x: 6.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "minecraft:pumpkin"
-			title: "{modpack.quest.seasons_kitchen.first_autumn.title}"
-			description: ["{modpack.quest.seasons_kitchen.first_autumn.desc0}"]
-			dependencies: ["166F2A67F2926B5B"]
-			tasks: [{ id: "6FB748E415C653C1", type: "gamestage", stage: "season_autumn" }]
-			rewards: [{ id: "3454D3B54FAC6A4B", type: "item", item: "minecraft:pumpkin_seeds", count: 2 }, { id: "4833753E233456D5", type: "item", item: "farmersdelight:cabbage_seeds", count: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.first_autumn.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.first_autumn.desc0}"]
+			dependencies: ["65D0A23AD1B71DA3"]
+			tasks: [{ id: "577E56B54CD093D1", type: "gamestage", stage: "season_autumn" }]
+			rewards: [{ id: "0A5060910ECEEE67", type: "item", item: "minecraft:pumpkin_seeds", count: 2 }, { id: "761E967390A7E241", type: "item", item: "farmersdelight:cabbage_seeds", count: 2 }]
 		}
 		{
-			id: "3BC72771ADEF5B50"
+			id: "56C0530466DEC8B6"
 			x: 8.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "farmersdelight:carrot_crate"
-			title: "{modpack.quest.seasons_kitchen.before_frost.title}"
-			description: ["{modpack.quest.seasons_kitchen.before_frost.desc0}", "{modpack.quest.seasons_kitchen.before_frost.desc1}"]
-			dependencies: ["7C6B77A7F2AD327E"]
-			tasks: [{ id: "3BD40D9BC2A0E103", type: "item", item: "farmersdelight:carrot_crate", count: 1L }, { id: "0BF90BF45DC07255", type: "item", item: "farmersdelight:potato_crate", count: 1L }, { id: "4BCA72BFAD509EF8", type: "item", item: "farmersdelight:beetroot_crate", count: 1L }]
-			rewards: [{ id: "7F3027028DF159F7", type: "item", item: "farmersdelight:cabbage_seeds", count: 4 }, { id: "1FA205208C607E1F", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.before_frost.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.before_frost.desc0}", "{starcrumbs.quest.seasons_kitchen.before_frost.desc1}"]
+			dependencies: ["578B5B43173C04C9"]
+			tasks: [{ id: "2FBB2D3B891BA92F", type: "item", item: "farmersdelight:carrot_crate", count: 1L }, { id: "74BBF1EBAA6359D2", type: "item", item: "farmersdelight:potato_crate", count: 1L }, { id: "2629398F25F1F162", type: "item", item: "farmersdelight:beetroot_crate", count: 1L }]
+			rewards: [{ id: "21FC18AF1B08BDEB", type: "item", item: "farmersdelight:cabbage_seeds", count: 4 }, { id: "0D0C7148E9A0467B", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "0AB60BC860554993"
+			id: "22BB50DBB3F177ED"
 			x: 10.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "minecraft:snowball"
-			title: "{modpack.quest.seasons_kitchen.first_winter.title}"
-			description: ["{modpack.quest.seasons_kitchen.first_winter.desc0}", "{modpack.quest.seasons_kitchen.first_winter.desc1}"]
-			dependencies: ["3BC72771ADEF5B50"]
-			tasks: [{ id: "7D576F66951D3024", type: "gamestage", stage: "season_winter" }]
-			rewards: [{ id: "2A37AF06B1108358", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "16ADB3F09626DEBC", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.first_winter.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.first_winter.desc0}", "{starcrumbs.quest.seasons_kitchen.first_winter.desc1}"]
+			dependencies: ["56C0530466DEC8B6"]
+			tasks: [{ id: "5AE5F8EB08FF2CEA", type: "gamestage", stage: "season_winter" }]
+			rewards: [{ id: "02E5F2E01C382251", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "278E50F3D0DFD5F4", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "4DAA30C3B0A63EC9"
+			id: "7204C6D0D9187A95"
 			x: 2.0d
 			y: -4.0d
 			shape: "rsquare"
 			icon: "farmersdelight:egg_sandwich"
-			title: "{modpack.quest.seasons_kitchen.festival_spring.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.festival_spring.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.festival_spring.desc0}"]
-			dependencies: ["1DE63B83FFC1CE41"]
+			title: "{starcrumbs.quest.seasons_kitchen.festival_spring.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.festival_spring.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.festival_spring.desc0}"]
+			dependencies: ["37EB4D809E058D75"]
 			can_repeat: true
-			tasks: [{ id: "0889F462061B794C", type: "gamestage", stage: "festival_spring" }, { id: "01BB05592B3C7C9E", type: "item", item: "farmersdelight:egg_sandwich", count: 2L, consume_items: true }, { id: "7B641713EA9BD108", type: "item", item: "minecraft:baked_potato", count: 4L, consume_items: true }]
-			rewards: [{ id: "5EDD3DA8FA5D5BA1", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "608EBF8620A87426", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "2BF8F23685A318BB", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "0482C14D47B9C6B6", type: "gamestage", stage: "festival_spring" }, { id: "0B2DB96F3F512D75", type: "item", item: "farmersdelight:egg_sandwich", count: 2L, consume_items: true }, { id: "44DC459DE2C1AB9F", type: "item", item: "minecraft:baked_potato", count: 4L, consume_items: true }]
+			rewards: [{ id: "7D0CADFA78EB492D", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "5243973B1B3A1FA2", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "709A73629CB52AEF", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "3C3C42F8C1D52801"
+			id: "195F2CD04FC9F2A9"
 			x: 4.0d
 			y: -4.0d
 			shape: "rsquare"
 			icon: "farmersdelight:barbecue_stick"
-			title: "{modpack.quest.seasons_kitchen.festival_summer.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.festival_summer.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.festival_summer.desc0}"]
-			dependencies: ["166F2A67F2926B5B"]
+			title: "{starcrumbs.quest.seasons_kitchen.festival_summer.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.festival_summer.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.festival_summer.desc0}"]
+			dependencies: ["65D0A23AD1B71DA3"]
 			can_repeat: true
-			tasks: [{ id: "44D01288D4745779", type: "gamestage", stage: "festival_summer" }, { id: "717B1E2C5F4D31CC", type: "item", item: "farmersdelight:barbecue_stick", count: 4L, consume_items: true }]
-			rewards: [{ id: "54AEDFCE4EBB7210", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "0D28EF62B1BBD5CC", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "4D57EE9370855608", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "0676A8A8E517EB92", type: "gamestage", stage: "festival_summer" }, { id: "5A9C850271011B85", type: "item", item: "farmersdelight:barbecue_stick", count: 4L, consume_items: true }]
+			rewards: [{ id: "21D963831A545912", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "6A3E00798157F197", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "3E2D6E5C3CAD6254", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "27ED857FF5D071F9"
+			id: "3B7F38EA8AE13D6C"
 			x: 6.0d
 			y: -4.0d
 			shape: "rsquare"
 			icon: "farmersdelight:apple_pie"
-			title: "{modpack.quest.seasons_kitchen.festival_autumn.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.festival_autumn.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.festival_autumn.desc0}", "{modpack.quest.seasons_kitchen.festival_autumn.desc1}"]
-			dependencies: ["7C6B77A7F2AD327E"]
+			title: "{starcrumbs.quest.seasons_kitchen.festival_autumn.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.festival_autumn.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.festival_autumn.desc0}", "{starcrumbs.quest.seasons_kitchen.festival_autumn.desc1}"]
+			dependencies: ["578B5B43173C04C9"]
 			can_repeat: true
-			tasks: [{ id: "1317E421E50FF020", type: "gamestage", stage: "festival_autumn" }, { id: "6FABC84256C7D046", type: "item", item: "farmersdelight:apple_pie", count: 1L, consume_items: true }, { id: "57DCFBE738D37F91", type: "item", item: "minecraft:pumpkin_pie", count: 2L, consume_items: true }]
-			rewards: [{ id: "0DA8E2E036BD5D32", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "00F5137CF6C822F9", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "5024C2BE58F69892", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "3CFA1FA8ED5713C6", type: "gamestage", stage: "festival_autumn" }, { id: "251F935D69777FA2", type: "item", item: "farmersdelight:apple_pie", count: 1L, consume_items: true }, { id: "4CD80567623C5DB6", type: "item", item: "minecraft:pumpkin_pie", count: 2L, consume_items: true }]
+			rewards: [{ id: "32CEE1A73275138A", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "1ECF64FD9B221E37", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "69E0FC4ECAB16C00", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "5A8C035306A69848"
+			id: "6978C61F6951EF80"
 			x: 8.0d
 			y: -4.0d
 			shape: "circle"
 			icon: "minecraft:sugar"
-			title: "{modpack.quest.seasons_kitchen.sugar_beet.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.sugar_beet.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.sugar_beet.desc0}", "{modpack.quest.seasons_kitchen.sugar_beet.desc1}"]
-			dependencies: ["7C6B77A7F2AD327E", "38E8147E8977583D"]
+			title: "{starcrumbs.quest.seasons_kitchen.sugar_beet.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.sugar_beet.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.sugar_beet.desc0}", "{starcrumbs.quest.seasons_kitchen.sugar_beet.desc1}"]
+			dependencies: ["578B5B43173C04C9", "521DBD5B4918C785"]
 			optional: true
-			tasks: [{ id: "6F5DFD09B5EB2AFB", type: "item", item: "minecraft:sugar", count: 4L }]
-			rewards: [{ id: "07AE9C907FEEE0BB", type: "item", item: "minecraft:apple", count: 3 }]
+			tasks: [{ id: "48CCE7D64581B001", type: "item", item: "minecraft:sugar", count: 4L }]
+			rewards: [{ id: "43FE42610E49B9C0", type: "item", item: "minecraft:apple", count: 3 }]
 		}
 		{
-			id: "2C50FCFB9DC7CB38"
+			id: "49838CFF736D15FB"
 			x: 10.0d
 			y: -4.0d
 			shape: "rsquare"
 			icon: "farmersdelight:roast_chicken_block"
-			title: "{modpack.quest.seasons_kitchen.festival_winter.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.festival_winter.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.festival_winter.desc0}"]
-			dependencies: ["0AB60BC860554993"]
+			title: "{starcrumbs.quest.seasons_kitchen.festival_winter.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.festival_winter.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.festival_winter.desc0}"]
+			dependencies: ["22BB50DBB3F177ED"]
 			can_repeat: true
-			tasks: [{ id: "4A6D4A55D39496FF", type: "gamestage", stage: "festival_winter" }, { id: "401D0605D2C16140", type: "item", item: "farmersdelight:roast_chicken_block", count: 1L, consume_items: true }]
-			rewards: [{ id: "11705F4CDC52E90D", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "37D9A800232B9AFB", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "46B053605C80B16D", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "14497C03A923912C", type: "gamestage", stage: "festival_winter" }, { id: "1DEAB932FC28362E", type: "item", item: "farmersdelight:roast_chicken_block", count: 1L, consume_items: true }]
+			rewards: [{ id: "5F3F0ED3CF8B6B03", type: "command", command: "/execute at {p} run summon minecraft:wandering_trader ~ ~ ~ {DespawnDelay:24000}", elevate_perms: true, team_reward: false }, { id: "3699359A48FE3BD0", type: "item", item: "minecraft:bone_meal", count: 8 }, { id: "68283D2B8EDB9170", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "38E8147E8977583D"
+			id: "521DBD5B4918C785"
 			x: 2.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "farmersdelight:cutting_board"
-			title: "{modpack.quest.seasons_kitchen.cutting_board.title}"
-			description: ["{modpack.quest.seasons_kitchen.cutting_board.desc0}", "{modpack.quest.seasons_kitchen.cutting_board.desc1}", "{modpack.quest.seasons_kitchen.cutting_board.desc2}"]
-			dependencies: ["0F601D40CDA7051C"]
-			tasks: [{ id: "059B5950DC41887A", type: "item", item: "farmersdelight:cutting_board", count: 1L }]
-			rewards: [{ id: "0C366EE8496898F8", type: "item", item: "minecraft:egg", count: 4 }]
+			title: "{starcrumbs.quest.seasons_kitchen.cutting_board.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.cutting_board.desc0}", "{starcrumbs.quest.seasons_kitchen.cutting_board.desc1}", "{starcrumbs.quest.seasons_kitchen.cutting_board.desc2}"]
+			dependencies: ["47EF3B8977133DCE"]
+			tasks: [{ id: "69E01426E501DCE6", type: "item", item: "farmersdelight:cutting_board", count: 1L }]
+			rewards: [{ id: "77B40A307FD005C1", type: "item", item: "minecraft:egg", count: 4 }]
 		}
 		{
-			id: "665AB33CDB85615C"
+			id: "60D7DD3D9B460430"
 			x: 4.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "tconstruct:dagger"
-			title: "{modpack.quest.seasons_kitchen.dagger.title}"
-			description: ["{modpack.quest.seasons_kitchen.dagger.desc0}", "{modpack.quest.seasons_kitchen.dagger.desc1}", "{modpack.quest.seasons_kitchen.dagger.desc2}"]
-			dependencies: ["38E8147E8977583D", "65491E4F009BAF86"]
-			tasks: [{ id: "47AC0822541751AC", type: "item", item: "tconstruct:dagger", count: 1L }]
-			rewards: [{ id: "7E11317618303859", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.dagger.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.dagger.desc0}", "{starcrumbs.quest.seasons_kitchen.dagger.desc1}", "{starcrumbs.quest.seasons_kitchen.dagger.desc2}"]
+			dependencies: ["521DBD5B4918C785", "3C4C35AAD33CB337"]
+			tasks: [{ id: "598545793D12BC95", type: "item", item: "tconstruct:dagger", count: 1L }]
+			rewards: [{ id: "64C613401A15A1EB", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "6A2509DBA16C36BD"
+			id: "5D30870A4DBE748D"
 			x: 6.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "farmersdelight:cooking_pot"
-			title: "{modpack.quest.seasons_kitchen.cooking_pot.title}"
-			description: ["{modpack.quest.seasons_kitchen.cooking_pot.desc0}", "{modpack.quest.seasons_kitchen.cooking_pot.desc1}"]
-			dependencies: ["665AB33CDB85615C", "23D3D95BBB729E92"]
-			tasks: [{ id: "5EBB1A4E1F22086E", type: "item", item: "farmersdelight:cooking_pot", count: 1L }]
-			rewards: [{ id: "3C241F36BE445E82", type: "item", item: "farmersdelight:rice", count: 4 }, { id: "5306A139EDFEDC72", type: "item", item: "farmersdelight:tomato_seeds", count: 2 }]
+			title: "{starcrumbs.quest.seasons_kitchen.cooking_pot.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.cooking_pot.desc0}", "{starcrumbs.quest.seasons_kitchen.cooking_pot.desc1}"]
+			dependencies: ["60D7DD3D9B460430", "64ABD5828B0C367A"]
+			tasks: [{ id: "15A7DA7651096D45", type: "item", item: "farmersdelight:cooking_pot", count: 1L }]
+			rewards: [{ id: "4596F8B9026B7905", type: "item", item: "farmersdelight:rice", count: 4 }, { id: "6B66CA6821942C90", type: "item", item: "farmersdelight:tomato_seeds", count: 2 }]
 		}
 		{
-			id: "38CE6792D5C400FD"
+			id: "35DD7B583B93AD75"
 			x: 8.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "sliceanddice:slicer"
-			title: "{modpack.quest.seasons_kitchen.slicer.title}"
-			description: ["{modpack.quest.seasons_kitchen.slicer.desc0}", "{modpack.quest.seasons_kitchen.slicer.desc1}"]
-			dependencies: ["6A2509DBA16C36BD", "4F8E515B479D0EC4"]
-			tasks: [{ id: "11123F475A7167C5", type: "item", item: "sliceanddice:slicer", count: 1L }]
-			rewards: [{ id: "62CEE972C5463286", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.seasons_kitchen.slicer.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.slicer.desc0}", "{starcrumbs.quest.seasons_kitchen.slicer.desc1}"]
+			dependencies: ["5D30870A4DBE748D", "145272C0985239D6"]
+			tasks: [{ id: "5CBE05AD0644EF39", type: "item", item: "sliceanddice:slicer", count: 1L }]
+			rewards: [{ id: "43864E9B1959EB91", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "1B6F9B62D4E3CCA2"
+			id: "37AA36C8137ACF1B"
 			x: 2.0d
 			y: 4.0d
 			shape: "circle"
 			icon: "minecraft:cake"
-			title: "{modpack.quest.seasons_kitchen.variety.title}"
-			description: ["{modpack.quest.seasons_kitchen.variety.desc0}", "{modpack.quest.seasons_kitchen.variety.desc1}"]
-			dependencies: ["0F601D40CDA7051C"]
+			title: "{starcrumbs.quest.seasons_kitchen.variety.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.variety.desc0}", "{starcrumbs.quest.seasons_kitchen.variety.desc1}"]
+			dependencies: ["47EF3B8977133DCE"]
 			optional: true
-			tasks: [{ id: "463D23E6182226E6", type: "checkmark" }]
-			rewards: [{ id: "74AA4D4015B3B5FB", type: "item", item: "minecraft:cake", count: 1 }]
+			tasks: [{ id: "15D061BDA08A5527", type: "checkmark" }]
+			rewards: [{ id: "4B5958ECB5917D61", type: "item", item: "minecraft:cake", count: 1 }]
 		}
 		{
-			id: "52ACE2B4153F2904"
+			id: "057994475BD000A2"
 			x: 4.0d
 			y: 4.0d
 			shape: "circle"
 			icon: "aquaculture:worm_farm"
-			title: "{modpack.quest.seasons_kitchen.worm_farm.title}"
-			description: ["{modpack.quest.seasons_kitchen.worm_farm.desc0}", "{modpack.quest.seasons_kitchen.worm_farm.desc1}"]
-			dependencies: ["0F601D40CDA7051C", "7C3D15C2937086DB"]
+			title: "{starcrumbs.quest.seasons_kitchen.worm_farm.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.worm_farm.desc0}", "{starcrumbs.quest.seasons_kitchen.worm_farm.desc1}"]
+			dependencies: ["47EF3B8977133DCE", "58320E334C6FB31A"]
 			optional: true
-			tasks: [{ id: "10F1D8AB4C4DCF3E", type: "item", item: "aquaculture:worm_farm", count: 1L }]
-			rewards: [{ id: "121CF0CE728D08AB", type: "item", item: "aquaculture:worm", count: 8 }]
+			tasks: [{ id: "7F6A38F6717D0047", type: "item", item: "aquaculture:worm_farm", count: 1L }]
+			rewards: [{ id: "048B919B82332C99", type: "item", item: "aquaculture:worm", count: 8 }]
 		}
 		{
-			id: "5D54B18B7B774D41"
+			id: "44513FE22A5DFBA3"
 			x: 6.0d
 			y: 4.0d
 			shape: "circle"
 			icon: "aquaculture:fish_fillet_raw"
-			title: "{modpack.quest.seasons_kitchen.fillets.title}"
-			description: ["{modpack.quest.seasons_kitchen.fillets.desc0}"]
-			dependencies: ["52ACE2B4153F2904"]
+			title: "{starcrumbs.quest.seasons_kitchen.fillets.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.fillets.desc0}"]
+			dependencies: ["057994475BD000A2"]
 			optional: true
-			tasks: [{ id: "06E4F2E952A25DC7", type: "item", item: "aquaculture:fish_fillet_raw", count: 8L }]
-			rewards: [{ id: "0B75A6588E238DE8", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ id: "544D053DA7F3B89E", type: "item", item: "aquaculture:fish_fillet_raw", count: 8L }]
+			rewards: [{ id: "66F9249B1BBC90D2", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "4E364A33A1A5BC80"
+			id: "579DAE00D619B46E"
 			x: 2.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "farmersdelight:canvas"
-			title: "{modpack.quest.seasons_kitchen.straw.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.straw.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.straw.desc0}", "{modpack.quest.seasons_kitchen.straw.desc1}"]
-			dependencies: ["38E8147E8977583D"]
-			tasks: [{ id: "523E9B8A4AC493CE", type: "item", item: "farmersdelight:canvas", count: 4L }, { id: "2FEEC66554C50CC2", type: "item", item: "farmersdelight:rope", count: 8L }]
-			rewards: [{ id: "0ED4C4D955D6FE66", type: "item", item: "farmersdelight:straw", count: 16 }]
+			title: "{starcrumbs.quest.seasons_kitchen.straw.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.straw.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.straw.desc0}", "{starcrumbs.quest.seasons_kitchen.straw.desc1}"]
+			dependencies: ["521DBD5B4918C785"]
+			tasks: [{ id: "47D15155711618D9", type: "item", item: "farmersdelight:canvas", count: 4L }, { id: "6D475AF1D191AFD5", type: "item", item: "farmersdelight:rope", count: 8L }]
+			rewards: [{ id: "75B3410ABD07B0E9", type: "item", item: "farmersdelight:straw", count: 16 }]
 		}
 		{
-			id: "15224CB4A464EF67"
+			id: "06C6D5BC90ED7654"
 			x: 4.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "farmersdelight:rich_soil"
-			title: "{modpack.quest.seasons_kitchen.rich_soil.title}"
-			description: ["{modpack.quest.seasons_kitchen.rich_soil.desc0}", "{modpack.quest.seasons_kitchen.rich_soil.desc1}"]
-			dependencies: ["4E364A33A1A5BC80"]
+			title: "{starcrumbs.quest.seasons_kitchen.rich_soil.title}"
+			description: ["{starcrumbs.quest.seasons_kitchen.rich_soil.desc0}", "{starcrumbs.quest.seasons_kitchen.rich_soil.desc1}"]
+			dependencies: ["579DAE00D619B46E"]
 			optional: true
-			tasks: [{ id: "0C90166E21C39B1D", type: "item", item: "farmersdelight:rich_soil", count: 4L }]
-			rewards: [{ id: "4D622C4E6BB95918", type: "item", item: "minecraft:bone_meal", count: 16 }]
+			tasks: [{ id: "712FB27C5BE0B704", type: "item", item: "farmersdelight:rich_soil", count: 4L }]
+			rewards: [{ id: "219C4DE588A434BA", type: "item", item: "minecraft:bone_meal", count: 16 }]
 		}
 		{
-			id: "564A79DFB1A33FDD"
+			id: "1BE75FDB655B30DC"
 			x: 12.0d
 			y: -4.0d
 			shape: "circle"
-			icon: "modpack:fallen_star"
-			title: "{modpack.quest.seasons_kitchen.wish_night.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.wish_night.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.wish_night.desc0}", "", "{modpack.quest.seasons_kitchen.wish_night.desc2}", "{modpack.quest.seasons_kitchen.wish_night.desc3}"]
-			dependencies: ["0F601D40CDA7051C"]
-			tasks: [{ id: "3813BACDAA9A835C", type: "gamestage", title: "{modpack.album.wish_made.title}", icon: "minecraft:heart_of_the_sea", stage: "album_wish_made" }]
+			icon: "starcrumbs:fallen_star"
+			title: "{starcrumbs.quest.seasons_kitchen.wish_night.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.wish_night.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.wish_night.desc0}", "", "{starcrumbs.quest.seasons_kitchen.wish_night.desc2}", "{starcrumbs.quest.seasons_kitchen.wish_night.desc3}"]
+			dependencies: ["47EF3B8977133DCE"]
+			tasks: [{ id: "193BC7F0FC31994E", type: "gamestage", title: "{starcrumbs.album.wish_made.title}", icon: "minecraft:heart_of_the_sea", stage: "album_wish_made" }]
 		}
 		{
-			id: "292EA746194A34AE"
+			id: "2334379A64AB6FE0"
 			x: 12.0d
 			y: -2.0d
 			shape: "circle"
-			icon: "modpack:magic_jukebox"
-			title: "{modpack.quest.seasons_kitchen.magic_jukebox.title}"
-			subtitle: "{modpack.quest.seasons_kitchen.magic_jukebox.subtitle}"
-			description: ["{modpack.quest.seasons_kitchen.magic_jukebox.desc0}", "", "{modpack.quest.seasons_kitchen.magic_jukebox.desc2}", "{modpack.quest.seasons_kitchen.magic_jukebox.desc3}"]
-			dependencies: ["0F601D40CDA7051C"]
-			tasks: [{ id: "71D6F040EC237C45", type: "gamestage", title: "{modpack.album.first_song.title}", icon: "minecraft:music_disc_cat", stage: "album_first_song" }]
+			icon: "starcrumbs:magic_jukebox"
+			title: "{starcrumbs.quest.seasons_kitchen.magic_jukebox.title}"
+			subtitle: "{starcrumbs.quest.seasons_kitchen.magic_jukebox.subtitle}"
+			description: ["{starcrumbs.quest.seasons_kitchen.magic_jukebox.desc0}", "", "{starcrumbs.quest.seasons_kitchen.magic_jukebox.desc2}", "{starcrumbs.quest.seasons_kitchen.magic_jukebox.desc3}"]
+			dependencies: ["47EF3B8977133DCE"]
+			tasks: [{ id: "110DB3B7EEE4997D", type: "gamestage", title: "{starcrumbs.album.first_song.title}", icon: "minecraft:music_disc_cat", stage: "album_first_song" }]
 		}
 	]
 	quest_links: [ ]

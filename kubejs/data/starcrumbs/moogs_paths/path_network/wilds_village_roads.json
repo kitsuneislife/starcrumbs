@@ -1,0 +1,11 @@
+{
+  "path_type": "starcrumbs:wilds_road",
+  "biomes": "#starcrumbs:wilds",
+  "structure_sets": ["starcrumbs:road_roadside", "starcrumbs:road_signs"],
+  "feature_decorator_sets": ["starcrumbs:grass_tufts"],
+  "bush_decorator_sets": [],
+  "origin": {
+    "structure_set": "integrated_villages:regular_villages",
+    "path_count": 4
+  }
+}

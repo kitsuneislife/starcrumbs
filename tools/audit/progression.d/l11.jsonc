@@ -5,7 +5,7 @@
   "sources": {
     "1": [
       // Starfall drops a fallen star on clear nights (act1_starfall.js).
-      "modpack:fallen_star",
+      "starcrumbs:fallen_star",
       // Placed organic compost ripens into rich soil in the world.
       "farmersdelight:rich_soil"
     ]

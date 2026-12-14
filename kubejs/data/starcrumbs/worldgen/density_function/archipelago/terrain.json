@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:interpolated",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": 0.0625,
+    "argument2": { "type": "minecraft:max", "argument1": "starcrumbs:archipelago/islands", "argument2": "starcrumbs:archipelago/rocks" }
+  }
+}

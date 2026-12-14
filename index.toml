@@ -150,75 +150,75 @@ hash = "23839b185dc202d64b1ad36ff636aceff8d0e93ef65d13eba9858dd52dc71551"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act1_spark.snbt"
-hash = "867d4cdcd2de60a615942f823cf148a465830d6604cd2b64c29c286af67784c2"
+hash = "3263b2f882d83752506336ef6f6eb948745d4dd6dbca9ff902ea0cdee5da4b09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act2_smeltery.snbt"
-hash = "3520b23e63a3180359e05ac4f9402d018d657c81e81bd7e6425abb37a5dd1854"
+hash = "cec3ceee80890ba62c9f477e05fc1bfd83a46aa4a57b86e0bf80aecb961c566b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act3_slime_brass.snbt"
-hash = "a70334f46e311dd254afc86b83aa1e35fe6d1eeb7452b6c5b87328a523d685b0"
+hash = "972010e4a99135d4e36ce444dacc6bcb56654509d74eebcdff1d04abeff03445"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act4_nether.snbt"
-hash = "497ab8834207e05dcd683a176221280414eb3b475bc868283dacb51607c3b311"
+hash = "e7c39eaac1fadfeb5d496c394c77bd30d9d0223d78b7ee6685bc8d329d11c970"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act5_blaze.snbt"
-hash = "a9028b160255f1989713cd980a802b321d43180d025fcc781387b78e3f77c5f9"
+hash = "235dff1ba0516d0d2014415a14a5864aeaefeaa3605f7cb072482f79174f7985"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/act6_end.snbt"
-hash = "3a85e220d7948c62fa0a2d2622b83e2ae604a6bc9678dc5db1f26a9c25050e3d"
+hash = "6a519fc5a1a2de90409f10e528bf5fa7f0164b7a48ee3de0832ab55e0a67e10e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/album.snbt"
-hash = "6a242803364ff5711f48161f080ad6567b0a5dffab905104bdb84196dbbf0a39"
+hash = "b4f96b849918a2dc249a082d187933a351a7be390d8f9c50a2685efd1b0cf8b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "8498e788ee181129d6c123b2b1514ea745f1defd8ec556de0326d48a12dc2698"
+hash = "3d83fe5887a928104394e2bf31645d53931af59a0a00b7ca08d7c2e39d89e222"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestiary.snbt"
-hash = "fc582868b4e17a90c4d5dcd69e38d0d2c2bc926efa156243f03697eb9f7f8f82"
+hash = "bebd080ff8996966a6dbb8e8df355fa6b09708ca4a3c6a9a3a5d5c4d10d252de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/coop.snbt"
-hash = "e0f234ba6d6384e90bbbac89577bd96083e6f216c9d822a1c0d3d494403051c2"
+hash = "581e141c7620dc5e13d6ccb0ecda57a4e092e8c510877c4c52612542373f736c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeons.snbt"
-hash = "10e6bbad78530b76e7fe41a1f243a29a5ce8c11d5e8a56a47b74010402691b7b"
+hash = "79a7373c86051007c667ab077a7a3e6d12787da9451b52b690d7c43cef34b84c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/finale.snbt"
-hash = "8834d3526a766e61946a6b5ec947061e6f20fc3c78ba6e9d01354a3a620402fa"
+hash = "71f2076a26c70263216313e663f46b4069211de4cd9c9ab2f8bfa8adc2a9b99c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
-hash = "f2ce525996e8924efc1870cd66227272d340139cb43f4c67c067fcc469f1d02b"
+hash = "b9b2a73a5f280ca3345a259ab718c5c65cc2dccc9ffbba0014b5299ea56b60cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/seasons_kitchen.snbt"
-hash = "10947597a305846cf5d8b5f6bffbd6b96251f79eab13a091761747430e6aa0b3"
+hash = "4ff9b695538a4396da4a3c62644f4c74787df5b8cef19263b20fb8202a360d43"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "554851bdf1f74b3860a56e9b27ca9afb60063053bab77502c486a6efa3cc7d9f"
+hash = "6a01b7a2fa865640511268c0e3aff4927c9b94233979a76dd1525602503e3a31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wilds.snbt"
-hash = "51ca556fb323308c558a7fb3e64898a5226175a7aeee8c5c7edc19d33f855b9d"
+hash = "b00218fc27e9f885041546a49f31dbd2e285c8668fefb74112104fa8fe4a606a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "037a137e12118d0f61425271be64fb8e5dbef4731796201d89e0396383170eab"
+hash = "99d8dc8555ba7895a005e773fd509306c89d980aa7269737dd5b7762d4d224cc"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "9a040e3ece0336a01d931cf43ee3eda9c734e375b552a3e01031e40b197f6df0"
+hash = "d4a9d07edc741e98d819caee13378e44bc9533666ab314c3727b6c05325e5c71"
 
 [[files]]
 file = "config/fwa-blacklist.json"
@@ -242,7 +242,7 @@ hash = "b926b6e451074d0095a64ad853a9623e16f30c3411358cd2e46c53cb124e5e26"
 
 [[files]]
 file = "config/moogs_paths.json"
-hash = "674b8d5c0581c35adccd17df19a0b5524ff2ad2daa42a3095ed77e078e32e4d8"
+hash = "6d1c3d39219623f52e1f33ad25149efda8cebdcc47c1e3c77e41c804356ed1c6"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
@@ -314,7 +314,7 @@ hash = "54d7dd342095ee95869c3dfb4536a0d5393cbb8ebb20db324dbdd356beebe901"
 
 [[files]]
 file = "config/skyblockbuilder/templates/hub.snbt"
-hash = "ba283dec2b8cb8465b5e48cbae32eaad239a1a558eb61e13da71f21334118e81"
+hash = "f91a55168b028435e716f7fa486a13252abee03f34f77c67005486b50f9f252f"
 
 [[files]]
 file = "config/skyblockbuilder/templates/spark.snbt"
@@ -346,7 +346,7 @@ hash = "427543bdd10458b22af278dcd665a74e4aa92bdaafb36066f13659a0ace259df"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
-hash = "fba52fb09efe9fcf7d9592c6441fdf40af5359cafbdf2c6bb1029feb91505377"
+hash = "d873dbe799e3ad6300171e3fd2e8e5174e39dc59f4d2ec3bbbde7a0750bb8363"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json.defaults.json"
@@ -461,336 +461,336 @@ file = "kubejs/assets/minecraft/textures/gui/widgets.png"
 hash = "1dceeeef65132be35b7252cd100740512cdab48855a1836aab259678b6b03b0d"
 
 [[files]]
-file = "kubejs/assets/modpack/font/hud.json"
-hash = "863bb036745bba2bda99a29d0e1469c6370e1e8f6012595aca12f92f513c15f6"
+file = "kubejs/assets/starcrumbs/font/hud.json"
+hash = "d3c8c3c60718b3c7d3d12570e090a62b7e7e08567d92905e9175d8d7d3c7deef"
 
 [[files]]
-file = "kubejs/assets/modpack/lang/en_us.json"
-hash = "97ae18f2018db5efb0c66bf314c0e5bc621a1ada1ad9afc3dce2834895a51fbb"
+file = "kubejs/assets/starcrumbs/lang/en_us.json"
+hash = "3970c843f61f57cc9334205c2a7b6ddf05d82018f54db414a2784db0fb06751d"
 
 [[files]]
-file = "kubejs/assets/modpack/lang/pt_br.json"
-hash = "24ab722f22d6aba98792a42c9564432d11dd72a3dbd633955d4d71888d375947"
+file = "kubejs/assets/starcrumbs/lang/pt_br.json"
+hash = "d94fe89ed9cfea25ee67828c53a2613940423b36d707a3cd5b88b361ef440883"
 
 [[files]]
-file = "kubejs/assets/modpack/models/block/magic_jukebox.json"
-hash = "e7f9e9b0f3a5e45e02a1380c87bf3f7eb3a222dd2609376495eced7dcd987490"
+file = "kubejs/assets/starcrumbs/models/block/magic_jukebox.json"
+hash = "3bff1b93c0b2621831d7f1310f7fb2794c82effbf98fa36e856ec8d11618946c"
 
 [[files]]
-file = "kubejs/assets/modpack/models/block/star_lamp.json"
-hash = "960adf6c3ca34d0995ca8b500dbe4503817643d9c1a0e2a39a6f0dfd21d8c2e5"
+file = "kubejs/assets/starcrumbs/models/block/star_lamp.json"
+hash = "7bea65f3902c9a326bdb29e1cb6af3ea81c04d34eff44a5f24e1d41542ce0560"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds.json"
-hash = "97cb3f665ffed2eeb211e0a0b812fbf160d90741407614e9c15ce517abc78e52"
+file = "kubejs/assets/starcrumbs/sounds.json"
+hash = "24ac9f63990c70a6fea3fa33f503ea992e38c0399a84aafe8e4a30e565bb4c83"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/bang.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/bang.ogg"
 hash = "d3136de75286aa7867e6bf8f397fedf8a9593fbacf79857ff3cd0a7bb3a13b76"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/end.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/end.ogg"
 hash = "486a39d6158475a030a15140af0bad2916c7ab33f2ec74d67877546169695ae1"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/lu.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/lu.ogg"
 hash = "49b2d1eb68c1bace03f861ff0cafcd8fe0c14c33f05e6dcf663efff4cd71ce9d"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/na.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/na.ogg"
 hash = "879261d13a1f0d5122dfe37bcbfd427e174dd58532124256b3806852072ae034"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/pi.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/pi.ogg"
 hash = "31a7dfcb9ab14e87d5d05e6edf6873acf14283a48e52c908d447512d7bce4e68"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/sleepy_end.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/sleepy_end.ogg"
 hash = "2f004cb33ae0879d44151547a6e357c01b8201eeaa04cbf8d38c0e8ca79b0b28"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/sleepy_lu.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/sleepy_lu.ogg"
 hash = "427886e09811754aba1347e6bd4ef1957390657ab22e0e88c857d4b84e02b6f8"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/sleepy_na.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/sleepy_na.ogg"
 hash = "aab8a2c7f549fe1eff518d1a85376bed1eb4fae2968569433cb57aae5bc95940"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/sleepy_pi.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/sleepy_pi.ogg"
 hash = "c722754a397ebb83196bd85d1cfbd8687bf3f44ea57eeb1145ba2a78ea988c3b"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/sleepy_ti.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/sleepy_ti.ogg"
 hash = "860d52a62d4e198529ca887122af3997e8fe248e8565c4adc55cb475089ddbca"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/sticker.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/sticker.ogg"
 hash = "1757a3998be8a2469978dd153faf189ff8c2730af4d47312ea46e249efbfe046"
 
 [[files]]
-file = "kubejs/assets/modpack/sounds/star/ti.ogg"
+file = "kubejs/assets/starcrumbs/sounds/star/ti.ogg"
 hash = "25c3a894c099595a465478596af08159fdf80bf7fadb16c10216250b43e33777"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/block/magic_jukebox_bottom.png"
+file = "kubejs/assets/starcrumbs/textures/block/magic_jukebox_bottom.png"
 hash = "b492684db1c805175ebdb4f11b006fd2017e55b678639f0749662250599baafa"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/block/magic_jukebox_side.png"
+file = "kubejs/assets/starcrumbs/textures/block/magic_jukebox_side.png"
 hash = "515942b9bfdb3b0291fcddfea318909a99a5ace88e3c395b781682d5253a503b"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/block/magic_jukebox_top.png"
+file = "kubejs/assets/starcrumbs/textures/block/magic_jukebox_top.png"
 hash = "c6dd966a3e3423ced154744b159b341c9df117de79bc17e8724dca2451b737e4"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/block/star_lamp.png"
+file = "kubejs/assets/starcrumbs/textures/block/star_lamp.png"
 hash = "7010c0959e96bf467de19e893cf9a3d25b1dc9168ba61f3a3f760d8e69b8ed5f"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/font/bunting.png"
+file = "kubejs/assets/starcrumbs/textures/font/bunting.png"
 hash = "1dc4cd03cb2ecc0a097d88b552fe4624e44925e99d7ba1f7761f553ebaa6e4f0"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/font/bunting_star.png"
+file = "kubejs/assets/starcrumbs/textures/font/bunting_star.png"
 hash = "b9d4e4f8a693ffbb98e4aa52e93e21178cfe9f7863729d5388a4e52e5d332ac0"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/font/star.png"
+file = "kubejs/assets/starcrumbs/textures/font/star.png"
 hash = "de604c2a4f2a8e6210db8c9aa29d69bc098855cb97137e99fdea6231650765d0"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/font/star_face.png"
+file = "kubejs/assets/starcrumbs/textures/font/star_face.png"
 hash = "23dfee980ee9505350f42fd42e65aceeb975e8fb473ef91dabb2cb3ad43db66b"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/font/star_sleepy.png"
+file = "kubejs/assets/starcrumbs/textures/font/star_sleepy.png"
 hash = "b80f4cfec41e1f86fb8b42c342e95125010d43868a0389630952fd694f94b00f"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/cover.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/cover.png"
 hash = "f45f27866e8117330b48e3f8bc21bacbfb360ad58373014ebff3efd0ee139d42"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/cover_gold.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/cover_gold.png"
 hash = "3664910b655bd27487d2e8ba40a2699170059cdd8a4d40ce654174230acd2e0b"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/page.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/page.png"
 hash = "57dbe1d6007f9b29138b5dd9855904957c356e131d99e1301aa98b731f62f84d"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/ribbon.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/ribbon.png"
 hash = "39f52f63cc9e4984e1dc3a70d366e6c4c4ead0a16a3f86ad1072c77a959367ef"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/slot.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/slot.png"
 hash = "e28455d4221c305200efda8fd4cb27cbefd6d81b8d4b7e822c63bd9e144e5d69"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/slot_secret.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/slot_secret.png"
 hash = "76483596a0ffbcab9d02c36a42fce45d9ee17efda78d8ef234e23dd8deba71c6"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/album/sticker.png"
+file = "kubejs/assets/starcrumbs/textures/gui/album/sticker.png"
 hash = "162f70c0d371b90208a9b5828beec42b14c1b7b3c205919b84225baab832c65d"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/coin.png"
+file = "kubejs/assets/starcrumbs/textures/gui/coin.png"
 hash = "a0e17099c46679cfdff102b5423435a26a123ad51e652145bcd82ead9d1d9c3c"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_0.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_0.png"
 hash = "468ebd7f7b954512c374d019e66b61ff9fe86ea98ed9c98db49bb0c7f5278df7"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_1.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_1.png"
 hash = "9b5a6826b9f9bda05f3c07ce0f3fec9cb54e7e07278a27eb450ffacc4012878d"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_2.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_2.png"
 hash = "32e5b29fa6a0a35342c69b5185e8f274785dd16af1215468f8282323e284e910"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_3.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_3.png"
 hash = "d00a7c6e678f48929ed9845be74259e5b0fabe45033fc4f5f6b5a9201793b313"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_4.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_4.png"
 hash = "48eb8292b6b32579d9a5b2aa5878cc4ae54532a7733149c1f08b1d3b9ab77fab"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_5.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_5.png"
 hash = "e793cc24c142b802c6d19b7ea4519a25ffafb869fa022b250c69484b5563548e"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_6.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_6.png"
 hash = "1e44c2b5783789e38bb4d9ce812218ec5edaeacb7e1c2d22e547ce0110f9130f"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/moon_7.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/moon_7.png"
 hash = "975278a36d6763e88ff57fe9388c07ed9ef80e623c2d3c8889dffa0c4d1f3667"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/rain.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/rain.png"
 hash = "655bbbff2c005e4cd4ae854061babffb5d9bed4584cf1963f156966bb3a0a0c2"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/snow.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/snow.png"
 hash = "a39731787d73be20c8401fa6cfdbef24c73352eb8706ac96a2b2a537516af548"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/storm.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/storm.png"
 hash = "2dd83a3d4b4c8f759a7dfd4d48475f4e3de8fd9e73dc711fbd9157dd07dbae67"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/sun.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/sun.png"
 hash = "25befacf63148f683a2e90ba04ac385835d9101732d45455624c09757e1f7054"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/window_day.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/window_day.png"
 hash = "023e20a943adee4d448769f32af7d0be4d63f8f0f5baa632acfaa474cf2bd9c1"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/window_night.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/window_night.png"
 hash = "f503803dd6aaa49aa0f18bbe2d6c7b1cefb6b00c985c96772699f7a3a3f97719"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/gui/sky/window_sky.png"
+file = "kubejs/assets/starcrumbs/textures/gui/sky/window_sky.png"
 hash = "1c4cfbdb2f47acb1190fc2119df36a43ae9b8921bfb0d0ecc42d7e6860371bba"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_bershy.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_bershy.png"
 hash = "031c0cc222c4d86c51d420216852ab4ab29fcbbf46222f34343968ee0b7a9c0d"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_caramelldansen.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_caramelldansen.png"
 hash = "cea5fbf688a5cf7414c532745b6d328ad0d6cff95b686abb9e56406c93dc82cf"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_let_the_light_in.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_let_the_light_in.png"
 hash = "211513da210349627f1b569399a75ed434fdfb564501576904956f3207a1c24f"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_mood_ring.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_mood_ring.png"
 hash = "38a9a2f63f248ec4859e9aba84f4662a4937b0fb71fbe9c90894cb0982ec5d57"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_nonsense.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_nonsense.png"
 hash = "d705bc344891cc77684b4d483487d090c3a0bbd6b3942b25d51da8377df14552"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_oddloop.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_oddloop.png"
 hash = "8b0d800a0055c81265fe3ef054f78005391a44ec741f99c600138253e998104c"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_otsukare_summer.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_otsukare_summer.png"
 hash = "93429eba8418588d056a43529d3073123d04167a209bb5c80630cc2717408c34"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_space_song.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_space_song.png"
 hash = "78fd6d3575f1967e0500086e5159cd51d7c7b965fd96e40db7fa164266820318"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/disc_wuthering_heights.png"
+file = "kubejs/assets/starcrumbs/textures/item/disc_wuthering_heights.png"
 hash = "20b2360d9be5fafecf3befe587da1dbb5da68ed6a6eafe9d8e192adbb6539f4e"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/fallen_star.png"
+file = "kubejs/assets/starcrumbs/textures/item/fallen_star.png"
 hash = "edddbced6f6a22418634dd5a1da218e6e80fcb512c20c6ac631bf1cf87fde1cd"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/relic_clockwork_heart.png"
+file = "kubejs/assets/starcrumbs/textures/item/relic_clockwork_heart.png"
 hash = "dd2a862b3b174210aa7439229497d0be295e11f30b67e69a9f9c938aebd7b377"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/relic_drift_crown.png"
+file = "kubejs/assets/starcrumbs/textures/item/relic_drift_crown.png"
 hash = "54e8e26e8001b5faffc887de0c74b2773f68545cfe474d5ce188f5a4081ff6d2"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/relic_moon_idol.png"
+file = "kubejs/assets/starcrumbs/textures/item/relic_moon_idol.png"
 hash = "6da4866cff435da37622269685a075f389a01eedd0df2d81629ecfb7528a4e97"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/relic_starglass.png"
+file = "kubejs/assets/starcrumbs/textures/item/relic_starglass.png"
 hash = "745d62f3feaeec973a6fe4a557ac1b94c55c3ff0048f0313de74d43d2823c1e7"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/relic_wind_feather.png"
+file = "kubejs/assets/starcrumbs/textures/item/relic_wind_feather.png"
 hash = "4396d0f5a845edefd5452588afaad3d7e4fe91893f916f8520c4ce5108444107"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/wayfinder_dungeon.png"
+file = "kubejs/assets/starcrumbs/textures/item/wayfinder_dungeon.png"
 hash = "8771a809ee974e074bd3dd5108d53b93459a55f1a4a33030228bcd85e0c88618"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/wayfinder_village.png"
+file = "kubejs/assets/starcrumbs/textures/item/wayfinder_village.png"
 hash = "92fa73503082b304a77d8c146b1bebb04c6f56aa681bdfc00443ff23372b5ba5"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/item/wild_chart.png"
+file = "kubejs/assets/starcrumbs/textures/item/wild_chart.png"
 hash = "21ca459da2f30136fedcfc8a495f687b30e7aca2ec5c82b6ac60ba107e2185f0"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/act1_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/act1_frame.png"
 hash = "719dec13ea6d2eb715126aff44b42fed1b38cdd1a465230b0a2d99ffddd04261"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/act2_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/act2_frame.png"
 hash = "f6dbcad2df6b46e7509d80f7d23cd7a0fd82b434b623243864a4ec1c3069a564"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/act3_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/act3_frame.png"
 hash = "355909ac3ed529d59a21e3bd162bc08297b7bd965559683d89b89ca311d261a1"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/act4_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/act4_frame.png"
 hash = "8d53728428df2c8813134fd6825c1ec8cc8bf9f0b3519d7eda5c95f9b4413fac"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/act5_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/act5_frame.png"
 hash = "51fbd01d9931365afa15b99ea769e9446df78d9d855d9be4d13f5f0a3396b0fb"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/act6_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/act6_frame.png"
 hash = "05165d23b3e5dff5fff779c1d6f58b4f3cc8ba62388e59c820d1b7e3d43a9074"
 
 [[files]]
-file = "kubejs/assets/modpack/textures/tooltip/littlestar_frame.png"
+file = "kubejs/assets/starcrumbs/textures/tooltip/littlestar_frame.png"
 hash = "225d51829eacda7a9ab3ea369c68315365158b777f70628b400a7c236fc3b9db"
 
 [[files]]
-file = "kubejs/assets/modpack/tinkering/materials/awakened_draconium.json"
+file = "kubejs/assets/starcrumbs/tinkering/materials/awakened_draconium.json"
 hash = "8ae4f81b8f2be6807aefbbebe8cb7c87cef47a5b9e6651d2742d56ca2047c97d"
 
 [[files]]
-file = "kubejs/assets/modpack/tinkering/materials/draconium.json"
+file = "kubejs/assets/starcrumbs/tinkering/materials/draconium.json"
 hash = "569455189f9b81b937f785076b06ec6f54895791da80e3d4a31079e9b38dbd5e"
 
 [[files]]
 file = "kubejs/client_scripts/act1_purpose.js"
-hash = "10c12c3406692372c877ef4289b349aee2112e93d9409ecd6c690d73851f875f"
+hash = "2c8df3362a5986fc3cfc1c0e0dcc3fa33662dd4210cc86f204f96626c2c12fb0"
 
 [[files]]
 file = "kubejs/client_scripts/act2_purpose.js"
-hash = "cebce6af4fba79548945a9a622d2b9484427405b319c03516e8c3533fa6b5137"
+hash = "6ea8e2324e84776c7d99f4b73ae2e56c20803cb7b3e735416f32dfe6af067e5c"
 
 [[files]]
 file = "kubejs/client_scripts/act3_purpose.js"
-hash = "389c48e4a3cf8b21cc4341b935bc0e6427a89936613ca661203c3997a21f3aa2"
+hash = "ec44158532d3899aff57e305d7513e42dde52d7558e91ce47e0e1d074bb5bc51"
 
 [[files]]
 file = "kubejs/client_scripts/act4_purpose.js"
-hash = "427b1c76a35ff9b363595b972a93d05db554d20a631bf72582fe3244215d4e7c"
+hash = "e8ec01c722d47db0c1cd43f40cd45b0cb0ffedd2c40906a5533865e220769658"
 
 [[files]]
 file = "kubejs/client_scripts/act5_purpose.js"
-hash = "d8c9622e0d9c1b98d7c0c27bc10ff855ff6f91d213d0e87dc0aa2e2c8ea34462"
+hash = "7ca3b1c1851b234b31a1b0da22307b7460f7c4ab4f69c02833b275a900381b13"
 
 [[files]]
 file = "kubejs/client_scripts/act6_purpose.js"
-hash = "6091712712abe604d6dbcd55c8dc8d8de1053bd7cdcb96bc75cf4cad88a40c86"
+hash = "983d98477a21b482ff5ec68a788f90dd5e480f8ebf56d852dff66e70da892b36"
 
 [[files]]
 file = "kubejs/client_scripts/fireflies_season.js"
@@ -802,7 +802,7 @@ hash = "3760e1c3fd17a81efdb22b2a8cedcc1e6ebd8226f76a83c4b088be66f6b2e60a"
 
 [[files]]
 file = "kubejs/client_scripts/little_star.js"
-hash = "cf0a4cc27f08399fec5c434d13669250bf5dc6fda450b4ebc9a0ddb72f8b350c"
+hash = "9a2b2e96795f3d4847bdb9f0a29285e8d6e9cc358a3c57be5bd01d8b1b4e2f84"
 
 [[files]]
 file = "kubejs/client_scripts/seasons_jei.js"
@@ -850,7 +850,7 @@ hash = "55516745dde5ca4e3646269c19aae6d0e57baf767984fdf02a799a2e03ed2eca"
 
 [[files]]
 file = "kubejs/data/artifacts/loot_tables/artifact.json"
-hash = "763895ce310c2980b8a7ef12397bed4a69e25409d0821e500559e8b5ceaedec8"
+hash = "632e9953b1261251cc78f8229ec548334575a9a060d05900af9e0a714d0fb462"
 
 [[files]]
 file = "kubejs/data/cataclysm/loot_tables/entities/netherite_monstrosity.json"
@@ -894,27 +894,27 @@ hash = "cee09dec79eaf898a5ecbf50767dd2b9b1f258be79f2a44406b694f555022cd2"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_easy.json"
-hash = "02679a6bb773bc6491074ab818f3f56f874c302ce57c595e39d7e1822871e437"
+hash = "d5b33ea33624c9d8a5e3a5e9528ba1ef5256d130f18631bb73621c6cadcd3100"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_advanced_hard.json"
-hash = "ea4b5c554e587c9e7c2922ec72787d9ad266318c48967abbf24749d533407301"
+hash = "904d73bffa46b6efd717c768e97b9daa6b715d9e3b2784444fa7c1d43a5803e9"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_easy.json"
-hash = "8e6cce09453fe28a7656cd9b4b412284159d785a8e46bd55e7cb53bd1861fb7b"
+hash = "b352e93e7535d845c1c541b3533607c10e14376803a1b3350fec4c63bf0add32"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_basic_hard.json"
-hash = "203f86e57df166e62781547087958f0d16ce13c95841f3cd3b749b3c9f9529d3"
+hash = "652bce90ab7dcdde9da33c62332cbeeb43f7102baebc3eee764c923e4263953e"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_crazy.json"
-hash = "841b505d9179aacd269480ae081d3180d1e706db3842a16f611269a94ad2bdbb"
+hash = "8b4d38e455b63884311c2821a64e27f22755aad94ed5bee853ea26e1fd308523"
 
 [[files]]
 file = "kubejs/data/dimdungeons/loot_tables/chests/chestloot_lucky.json"
-hash = "6ba4d8a597022181e2007374a63724efb74c38a8695c6e77450d0c0669da8561"
+hash = "30795633c093853d5b7017f06d2fe65b836b026b0cf0fe85e60854b0992eddc1"
 
 [[files]]
 file = "kubejs/data/expatternprovider/loot_tables/blocks/ex_emc_interface.json"
@@ -922,7 +922,7 @@ hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
 file = "kubejs/data/forge/loot_modifiers/global_loot_modifiers.json"
-hash = "7d10e282fb29f212f30ca550badfb73534b8aa4221c976cf8ad7ecb34f079fe8"
+hash = "5a26e5d815860937122181013a54519817d97680eac839cb03ea85eea82ff8a6"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/tags/worldgen/biome/has_glare.json"
@@ -1338,15 +1338,15 @@ hash = "ae2872cadb510d2184eb168c5677ba3f77f1b2a653097faeba33510070cca15d"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/template_pool/enchantingtower/ars_enchantingtower.json"
-hash = "7ab774313e1a6b9e30c1e1f7aedb4fc5b027537a42574434338045f1e5bdc526"
+hash = "041c80baf7dacde82394c217be970bec49ecb00241bb22682b8e5e9f91983a71"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/template_pool/enchantingtower/enchantingtower.json"
-hash = "001d94d6ce354d77285d7304f106dc348371ee3f0bd601dc8003cb2c0a234bf7"
+hash = "19a7f1ea260ff9fdade7c583b1649eb1b0cace48d347a288bdac3df622a28d22"
 
 [[files]]
 file = "kubejs/data/idas/worldgen/template_pool/redhorn_guild/redhorn_guild.json"
-hash = "a0bc11bdb7e964f4ced51f9b863cd11ca2caaa93256dddab9d5bdab266bc2c1f"
+hash = "2f8bd7a8ebe12278f2356a50d99131cd5b1aa4899b47b4dad1050cb06ff4d55a"
 
 [[files]]
 file = "kubejs/data/integrated_api/integrated_structure_map_trades/idas_maps.json"
@@ -1358,7 +1358,7 @@ hash = "b5f5d8311496d479b628a65d51e0aed59568b821ea2360f49896e0c858e9b9e6"
 
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/airship_village_biomes.json"
-hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+hash = "4503e73b45f5552b4e7e4339c7223ef571c2fb8f7fbeae59c6a0dad056e8ed96"
 
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/cabin_village_biomes.json"
@@ -1378,7 +1378,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/marketstead_village_biomes.json"
-hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+hash = "4503e73b45f5552b4e7e4339c7223ef571c2fb8f7fbeae59c6a0dad056e8ed96"
 
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/mediterranean_village_biomes.json"
@@ -1410,7 +1410,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/integrated_villages/tags/worldgen/biome/has_structure/tavern_village_biomes.json"
-hash = "f153dc3bc750bd7ecb9a98f50e0babffe4a0f98986187f8b66b5129c202cba1c"
+hash = "4503e73b45f5552b4e7e4339c7223ef571c2fb8f7fbeae59c6a0dad056e8ed96"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/processor_list/airship_village_processor.json"
@@ -1674,903 +1674,11 @@ hash = "7a1162d709751b2628358ad224c38badd6e6f615ca0ba24c1b4abc1f623891f1"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/noise_settings/overworld.json"
-hash = "2d357c89cf9ede9d7f369e0f79464dba654bb6b46eb5a0e78cbff8cf4880841d"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/armorer.json"
-hash = "20c0f27bd87409a267bee6efbd02f9f7d94aa67523450f31bca54989530cce47"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/beekeeper.json"
-hash = "d0220df788e5b7b027b5f6125fe701c593ca8a8042e69bcb25ac22bd39d1061d"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/butcher.json"
-hash = "0f3f36fa57edb5416bf4f865c64268942df5732721ec3b0afe43459c7e12ea7e"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/cartographer.json"
-hash = "a7b39f86f3d99138fbac6a49bfbe95468c9173a6e1218e374600f2354c825de4"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/cleric.json"
-hash = "2986e9f285453a4b54292d842544e18c27fe3e46353cdb7223786996631ebb60"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/farmer.json"
-hash = "cfb1e0baf32c86062a33383ba3db18b44d3af62df757ecee623ff9a0d17a13b6"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/fisherman.json"
-hash = "cf2069c0cdb66879f5276792d77f3e6d1a338b6ff83c6084bec4716f5db6a9f2"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/fletcher.json"
-hash = "778d30f6edd81b176c7633d7f08cf9968e9ce168d230c7039c5f2602d8d486eb"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/fluix_researcher.json"
-hash = "3ec16d280de1322d5a4713ca6385f7fef0a043edd1121f8341382004f9a7f49e"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/leatherworker.json"
-hash = "18e32bbc391eda21c1ae57de00fc0480b27a28e971c613ded0a251a596b4ac03"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/librarian.json"
-hash = "2a22688011186374882a7053440e9e428f1118544a139b80774c14909dfd24d4"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/mason.json"
-hash = "553b2c79718eae588ac872d74b2f12fd8ac311698b2fca4ae8d9ff7807cac833"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/shepherd.json"
-hash = "0d6887d16c04ca1cc248884f9893c001c2c00a7000f13dfdf57c6fa1b73620be"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/toolsmith.json"
-hash = "29cccc51e75c1da66761133f454aefc18cb284cdfe5607f8f27e33733de90036"
-
-[[files]]
-file = "kubejs/data/modpack/default_villager_trades/weaponsmith.json"
-hash = "5a6991f89e53915b3cf7b8e68b6fc00045be6f259b28e8e2ea9f36510086093e"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_dry.json"
-hash = "bcfd23f62b209355d3920ee71a08bfe9c050bfecdafbb19ce98dc063633d6d73"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_meadow.json"
-hash = "f51ede7ca5c3566acee7c8257bff3e09ca332a9f7ab681762daf74fe240c5242"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_wet.json"
-hash = "f3ea9d1a5c33877f89a6874fe166297ecfe9f8cfb261b973359b990ed651f2ec"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/flora_shrubbery_woodland.json"
-hash = "4541a6c805be1eec29e797c9218d9c10c8dd8c5aa022e779b5a91ba25dde441c"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_dark_forest_trees.json"
-hash = "fb68656ec2a92ce0d05dd3ff99e46d85116746308455012806844e3623ca8aa2"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_gated_plants.json"
-hash = "2dcafa2b118f40c36331d9998ac212df0501c46246da11ea60f873c52dd5b771"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_lava_and_geodes.json"
-hash = "1a953166fb85e38130c2250cef3e3260f972415885577fdec4b3d7f0437fc550"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_ores.json"
-hash = "dc226696fd860ee014e1e63ce4e6324442e84bdd65d6f1086fbc059ac91bee4a"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_remove_spawns.json"
-hash = "418904929a5b0ce95b141aaa0c419e200304ca971faf3276c06537524e0fbf7a"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l24_wild_ponds.json"
-hash = "8b84e27d67e9ff867af607be5cd9a32e4efd00b34ceb401b53d680aae2a3c6d9"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/l25_waystones_wilds_only.json"
-hash = "8e82616fe117c58750532c0e7af6364da41e0f66f372ea46f8438d723714a35e"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/remove_fluid_springs.json"
-hash = "50191e6b01ece9526e750da02acf8a242f647f1767913bce65efb92c4de68eab"
-
-[[files]]
-file = "kubejs/data/modpack/forge/biome_modifier/remove_irons_necromancer.json"
-hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/abyssal_rift.json"
-hash = "dd0f024e270d0f6a74a0468a0afe1d39778672bdda4bc42bb92311b84e0c55fb"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/ancient_forge.json"
-hash = "296a6d2e8c7d8df5b861495c93d2593be39427d6708b683cfc8f6e90665f89af"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/ascension.json"
-hash = "5fd18d8f6523988ace57529c6433643880650b993655761ad0c5ca153e01bbc0"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/bone_court.json"
-hash = "d50b1b53feedb85bda62fbee22e8eaea3bae08e96f1c0b52cf1c0740f41b3bc0"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/cursed_sands.json"
-hash = "97f1f95c48967ef62da028f371633b1a5fc04782d8bef435df1234a24bd2601f"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/frosted_prison.json"
-hash = "30abc14ccf21d4900e020d53c804063ebbbf2301cfb3112b0317f8656c969a59"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/frozen_throne.json"
-hash = "f4474011537df327ef4983833af2c2b7f88d7a3bab9dcd3a20dd4e73479f2c80"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/last_gate.json"
-hash = "b9252784e44a3034864a47116757f5716d51bced6ddaa14832949c5cd30f5839"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/magma_tide.json"
-hash = "10a7e3265427ee139dbc5bddf3f74d5a4c1fc3c2e804832edb6b6e33869f3c20"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/storm_spire.json"
-hash = "0b0b259dd25900cb8c64ba6cc0ec736816c234289f18ee8c7d2ae1d9da3207f5"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/sun_grove.json"
-hash = "a220415a722cb9e4d322d45b1dd7460c86152f593b856f8166bb335bcef470d9"
-
-[[files]]
-file = "kubejs/data/modpack/gateways/wrought_chamber.json"
-hash = "008c262c7aaf69587d0402c3e9790c3a8bc1955a6f25f7b5fe9030d5c2f487d1"
-
-[[files]]
-file = "kubejs/data/modpack/loot_modifiers/act4_fortress_magic.json"
-hash = "206b81047dfe7189ca4c2a56aee6e7c32a19abf6cb5cee0ea83ce65510097d1a"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/chests/act5_burning_easy.json"
-hash = "f9505d2710597f56094378ccfd6c566438bafb0d55c491f466f7b5bf9c796f49"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/chests/act5_burning_hard.json"
-hash = "522691a4017b331332266548c3561a977d170983b8fa30167017b8b6fdc409ed"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/common_act1.json"
-hash = "a7544e52c470cf27993f153907dff682b39a69019b4096af5723655c065feed8"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/common_act2.json"
-hash = "e6b896a5f055e96ba4c23b928cfe7da249f5f425037a0ee0ed67d2d2aa99bd2e"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/common_act3.json"
-hash = "afb8ac1a37d566a5e60469a2d2e165189d47c4d596e00dc25ed9edef74d15362"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/common_act4.json"
-hash = "26439d2cbc5782a037d4eb7c944902efb39a9cbebc3b8c2f711d37ded4f1f835"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/common_act5.json"
-hash = "ad16275abdad47f59673d62622e7448b193e7f1a50ee95618b911665b40c7ec5"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/common_act6.json"
-hash = "910d497041e1ddc0d494df2ec5a463d63afa0d26323d5b1616f7a63edd9586b7"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/dig.json"
-hash = "93cc89d118bb8f3e94b152a3f8575d85230d8d5141aa13829573d2b75444cadf"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/epic_act1.json"
-hash = "5fbae8561931d5738b2dd4bf03b72fed844ac299076c90896f88fc90f3716cb3"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/epic_act2.json"
-hash = "a485bd95c8f7a5599342e56eefd5f3cd2e20536d71ee9ceb15f1fe9bfceff2d7"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/epic_act3.json"
-hash = "b80b1c1539c480d5a2bbb31b03513522b68126d4e0247e84b841a43c6768e7b1"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/epic_act4.json"
-hash = "54e427ac5885825cf2098da0ada23c2ca3b40950aeceb762a21aa5addc85d14b"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/epic_act5.json"
-hash = "7f7be03767b306825da26a65758ead78d3fb61b5135b293d0552e02f0da13bdf"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/epic_act6.json"
-hash = "e2e5758f170bb83e644ef9b3b48ef9238c7e6de11ffcefd2a4e1991f521eb160"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/curios.json"
-hash = "1cd85efc5cfa3700c5b4a95fffa5d32d9f02ccb02d0a523d15bba49d939f7b02"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/decor.json"
-hash = "d71fa7f76bd15d93d58e9b8f1e1c370721ca2ffc1849513e252c087cbf671d95"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/garden.json"
-hash = "a71dd4e8cc3cc9b615596663a79fb253cdc22f00003dd0a362eab0212d31c1ca"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/guides.json"
-hash = "9a0b8e5ff4be833be5e3deae9fd0ce461cfb3eff91238da79b68f2c8d19b3028"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/guides_act1.json"
-hash = "902b2c55befa5d96028c56db33474d8dce545bc87797a5fd03f370efa4afa316"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/pantry.json"
-hash = "a5941734b2ac6a25309650b8511e73f9ebb4db96bd3fee3e4bea199c4c1c5006"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/relic_common.json"
-hash = "1bc10638da860f8e4f47b039d3258d76fc53a94a256cc52fcdfd2efed82663a1"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/relic_rare.json"
-hash = "f704caee396263b39dc0a3d1f6d9012ed47f893f50bc3615bc4615ef06cc2dfc"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act1.json"
-hash = "51574106f3a2a33417ca44fe0ad0c4053ac12ba75c011d5d5dc24ac1d69443ad"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act2.json"
-hash = "71b17d02a15d9b39b673592359c714affafe1de6cdbf2dd0365f61bbed5c8e56"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act3.json"
-hash = "c7cc8f20f756b8b97facdeb572beca0b521bfa635c9188f0fd5f24c67888b37c"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act4.json"
-hash = "7ffaecdfbeec2cff09dc4ba4b68b601af5184ded781ea56275625b4311302965"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act5.json"
-hash = "bb6d29a82e3fe2009d10c1f286908e5991d1a411e203514f8efcb939f30342a9"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/supplies_act6.json"
-hash = "970900954925d2b0a02f28d5014b041a15c1557fc748d9250b7e155b843032eb"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/parts/trims.json"
-hash = "16690e77707613c2607488a37b13a5d7a48d7d6cbf79938bc59d57392031738d"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/rare_act1.json"
-hash = "5769850672e624206b29a85bc5a7845c754cc06915c4cf0180ce76e7004e42de"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/rare_act2.json"
-hash = "46f125b1aa820cefb53504007debfb8fbc64551b47b73e68c5a2fd8d7dbafebe"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/rare_act3.json"
-hash = "a5fa6693d685048fe0d43a22a006e7044f242e5ef9d91ce7254a6880f7c86f33"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/rare_act4.json"
-hash = "6815facc2acac1189fa24811158db042d3c47a13c4a8d313b875ac26c291fbf9"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/rare_act5.json"
-hash = "0b660711c7b1ae81895058b3b2b0bff38ebb0cd59c1aa3c5b918b11a9015f18a"
-
-[[files]]
-file = "kubejs/data/modpack/loot_tables/wilds/rare_act6.json"
-hash = "ae8ce6b4b9bfee646513a0c4c180522d38aac6ba5c0fa5ed444f3b47c0613ea1"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/cherry_bushes.json"
-hash = "949324ed89fafab826694aeea962229d2cbda5f87e3968ce8effca13d31f891c"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/leaf_bushes.json"
-hash = "52aab2446360d787359e6ad241a271ce057b801e414e1c084af6d4503ce7aa76"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/mangrove_bushes.json"
-hash = "6393e4219d77207563dd1d77cf49f888333749c51d7fd59a62abfd9cd77918af"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/moss_bushes.json"
-hash = "355a050ba402479ac026df70b809d6b8a45905f1b02f0d87201222a0e85c6e78"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/bush_decorator_set/spruce_bushes.json"
-hash = "76e1d05715b1413b6938e825f9c954a265e5d9d37ce706bde8d170b2863a36f4"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/dead_bushes.json"
-hash = "78884eb4c0d2cf0c395d91be4cae69fdefdc380d6ecf99a9380a4062e903e096"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/ferns_and_flowers.json"
-hash = "201342dbafe7dbc3209c6847168bbd03fe50046104d2da2dbc305c59337551b9"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/grass_tufts.json"
-hash = "97ff1ce6f37e3907020720c6ff50ddd0c37de51b0f4d96c8d2367cf6a2e80897"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/petals.json"
-hash = "a9c056a996c59eb09a306d2da88f9753b41520dea35d02b846b437beeee8afcf"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/feature_decorator_set/stone_flowers.json"
-hash = "a7e1bdfbdf3f2710b7a253ca2e8b752cce3b1cda3e129aa0fc1df623953b3c93"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_blossom.json"
-hash = "bf9708794bb89f36f47fa5889b155b26c754d114ca18ebd9ecd3f5e93e64fff9"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_dry.json"
-hash = "73add4162cdd94b4b474da9b1c46e0a2cd2c536ef799862063c7269084e0c156"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_meadow.json"
-hash = "c0289629328ff55527cb4057936e0749e5643dca8962ce62b07abe83b693f700"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_snowy.json"
-hash = "9d9d4c0e2280a608cc4b493516e69ed346387513021904e432953faa5fedbfd1"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_stone.json"
-hash = "daeea49825bd28318782fd1a0f3106e5b5b566b824b57130f565c965313241b9"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_wet.json"
-hash = "7c82ceab92ffdf57cc4b5b1e2528ae75ddf363f3f4b18235b37194c34ae96514"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/trail_woodland.json"
-hash = "a4405de52d8dc6e4f6cf89fe81e3f77d76aa21a9b6b1b05528be93b691420793"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/wilds_road.json"
-hash = "83c4c5b60cf2626615f6381daaecadd661682c48b21ba915c1d137ae423b9001"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/wilds_structure_trails.json"
-hash = "db15e7df4aa28b1fec50da2ce1b2af99df9786419c97a716428643588b0030ef"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/wilds_village_roads.json"
-hash = "e9bc7534ff6ba2aca7279305c32e6aade9821d2f4cae661cecc91b5d6e285d11"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_network/wilds_way_sign_forks.json"
-hash = "3283559ea89ada5ccaa687357ecc3d1b5f27185d03fda86601003e8d67f86993"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_blossom.json"
-hash = "00beb28b7101f5cd0e1d3b7ee48ebcabc1b3af44e7274ca028ecf22ec6f6351c"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_dry.json"
-hash = "52aea1b6306699dc44bb957871def5432a2b8f7efb830ab16127da06c2bbb3df"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_meadow.json"
-hash = "4b13f4339537b7622fcc4ac0a338a9b92386e29848356f8b6ea3be400325a57b"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_snowy.json"
-hash = "306eddba3851b80a1991cdc58384fdc6a99e8d43f0a5b1ccaac526a118a2dbd0"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_stone.json"
-hash = "08e38b5d79e73c13c2484970c31835bafde5badf126b97941ff58f4f9f5afc59"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_wet.json"
-hash = "6d9a5bbb552a15e6332fa48939f6cda99f871f0bdf4d1199768294156586f6e8"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/trail_woodland.json"
-hash = "5c533354b30f2bf435ca7efcb8ee33ef2d5070be8ee81aeb41b52cb277525f1f"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/path_type/wilds_road.json"
-hash = "14ca2632a3ff20b10428d4ee2bc654fb2a4f213386919a0e88db3382b585e2c0"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/blossom_roadside.json"
-hash = "261ae044671c1e34dc0b582fb97b14562b4f559dc50c1222ffc0a0f6c4a3afc2"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/dry_roadside.json"
-hash = "d7f6d735f8688c66725c5f207a69407396888700e19c114d239b5b68707c7d89"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/meadow_roadside.json"
-hash = "a3d02929db96314050f7de32b7f2e0eb475d2cde08d1383b653bde0b5d4b46ab"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/pebbles.json"
-hash = "dcf6d38e409aaa3e4d5bc244026724cf91052f979a32310e8ec690a3b3d6eed8"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/pebbles_sand.json"
-hash = "90f82fed8969de6289380c9fb34232da12eed77d65ad2bb71582dea17f733a93"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/road_roadside.json"
-hash = "4d948af8641ea24331550591528f9c02c286d329050c2bcd721b000b2d7c5c84"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/road_signs.json"
-hash = "210d2c36e850eb57bca4eab1819966b6753ac29b264bb00b028182e5920c3ff2"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/signs_birch.json"
-hash = "ef48b3906c157c46ea52e6c3afa84c916c4e61feb459fdd356e5c3c60b574627"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/signs_cherry.json"
-hash = "4c16cc5f0072d6b294f4728471ade353abbe6f41faf1f35289f8cab78b6b105d"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/signs_oak.json"
-hash = "79dccdf3aa549003ae489405685d1eebc4937625ffc5d3002135c66fa83100c7"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/signs_spruce.json"
-hash = "884c763fe3d511df83a11ffd46c9a1e64da8316c074aa7b2a197322472291a97"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/snowy_roadside.json"
-hash = "83c14f6bd4cbceb75b690dc12375db7141d2ef155d18c34d4bc3c3c55c9f56b9"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/stone_roadside.json"
-hash = "2b414d9c0c45ae4da7c475fa0691c3547e72454ff7a6586ff43d3149d86350a4"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/wet_roadside.json"
-hash = "d7a9238e4eca782944b3df6c7f105f9415c294e8a52553e361317813dc61e2b8"
-
-[[files]]
-file = "kubejs/data/modpack/moogs_paths/structure_set/woodland_roadside.json"
-hash = "c161c013fa9ec8fa42036b164484bbaebac1afca3ca721e9fe861a71d54338a4"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/barrels.nbt"
-hash = "ce4af35777b804f5106609ccafdb976f352675d72de1802e832fdd46475474fe"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/bench_oak.nbt"
-hash = "9b639f0af9533f21cfdff853a4a255eeddba8f4295f9505e9b657845ed7a103c"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/bench_spruce.nbt"
-hash = "704f8f12202b17da6bacfac5d81ffd25a031a91cc2deba4a6bc89f82730f6b82"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/crates.nbt"
-hash = "95c7655e517c4687a0a163f16b73c358272a98179a11cd9aa5b79c1d4c1a7625"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_cherry.nbt"
-hash = "a004338ca4307cccea63e4ab579a4bf87b9a9557266ad2d6f8eaa7b32b50ba15"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_dark_oak.nbt"
-hash = "abc8a3db52c328879e6e51c68c6bbdc73b4e927813d422c0465b744b07e559ac"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_mangrove.nbt"
-hash = "65ce6988f715ab4dce6553eac777f3b006871a555ec46412226a9d05f0283cc5"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_oak.nbt"
-hash = "c7dbcc575dcd8d85222de0ac2f7e4e77eca2e42d7e9ca8bfbeaa07b78ff0fa4a"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_sandstone.nbt"
-hash = "d58a63907e4df6a5c8d3215c9a13b14aaa0aa61e010730dee9a5a49d472e45b6"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_spruce.nbt"
-hash = "5824c6203e07d7b047bb266c7c16add41f9abb0b4f5cac2b28d5d218de6b8be8"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/lantern_post_stone.nbt"
-hash = "8dbdeda2088270ce50046779eca4a81e57c70c3514aed8cfd6ff578be41d5132"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/pebbles.nbt"
-hash = "5949b47d91f4fa7087f3fec677fee36cc27c70d2c4a2bef752e3452ab88c8a25"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/pebbles_mossy.nbt"
-hash = "8ea041bf958548df2810c16f866bd294791e7918d59db0e0faf85462d768850d"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/pebbles_sand.nbt"
-hash = "9d7baee1d2b3ff973b9205d40bb6a26f6caeb0261152b606fc94a66aa9e0e467"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/signpost_birch.nbt"
-hash = "f47788917e0887f621416dfb9eb0d5221102096c18259a303354207c2de488ad"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/signpost_cherry.nbt"
-hash = "aa9fea2a791a8aae82bb620626920121cf3879823855c5aad8c5965f0d1848f2"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/signpost_oak.nbt"
-hash = "f749e2ee6d16535ad3c141e7dc7bd611264a62ee6b941afdc422067863b35b6a"
-
-[[files]]
-file = "kubejs/data/modpack/structures/paths/signpost_spruce.nbt"
-hash = "196fb1172cba93d4979eba06ad75eea612de52751b3ba3001cd96b15beff1b0b"
-
-[[files]]
-file = "kubejs/data/modpack/tags/items/wilds/decor.json"
-hash = "5af20b1f36e7c3a32da421de3396b20ec47b600face0eb0e1b21fb341315af9f"
-
-[[files]]
-file = "kubejs/data/modpack/tags/items/wilds/far_saplings.json"
-hash = "e67d6c147b3f036ec71f87c849796484e43aead230a4f8a741ede21a51a13694"
-
-[[files]]
-file = "kubejs/data/modpack/tags/items/wilds/garden.json"
-hash = "23fc26864401a6d66d889aa33e24f78bf84611e0332aa63fdf28a6c239830da7"
-
-[[files]]
-file = "kubejs/data/modpack/tags/items/wilds/pantry.json"
-hash = "f998ca561a35363e5c87357cbbc46a338447b1d37c97ac7de411b4ca613aecd5"
-
-[[files]]
-file = "kubejs/data/modpack/tags/items/wilds/relics.json"
-hash = "388958575733f6800c1077938dd2dc492fdd171e68f884a15c25f670a3083020"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/open_sky.json"
-hash = "05a0d91e3f2dcd4a39622026b83fda3b82a559a33157c644386ccb5bf18bc126"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/blossom.json"
-hash = "c8c331bb387f9259ac044ebc01983a0709d7f2f7d423137bb1e454d4f9ac844f"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/dry.json"
-hash = "8e873954f4109a17251044c8f653c5e29597de333306a6c345f140767ab7e584"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/meadow.json"
-hash = "42a646685527c70d6d3d0512b19835fcb2ce98ffbc75517d92f3f33a5240c88d"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/snowy.json"
-hash = "50a37a323687aa695d71b5b39aef4dd80a6230a7bc5a60d32b2999e44f4165ed"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/stone.json"
-hash = "1ec0f0b11601e012fc5f6849b8c0a3ecc16237a7a4641b8c98567bf520805b0b"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/wet.json"
-hash = "8287182a25d98d4d7103e1d3cb102ec5ef9bda0e07b3e941b10c179fcc646881"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/paths/woodland.json"
-hash = "a4bb4fa86e1fd25996b8e06a6906e1cd3375f3dd9788067b69f4d5240f67112a"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/dry.json"
-hash = "370937b0f65247a672e7523c7534570019bba1dcff433af29c0f5bb57ad7d2f1"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/meadow.json"
-hash = "a3ff511515e2171075851a7576723d5fef550dedb566087995533c0614002f41"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/wet.json"
-hash = "0247be6f77f563e6eda7a2b7e67e5f7b7622d0429445ac62a52e67845a607ca3"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/shrubbery/woodland.json"
-hash = "b2f68be6b1f1afae4cac365397b56b952258f589c4a04d2c38050fb91bd8efb7"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/biome/wilds.json"
-hash = "71069eecb7f58686b281e50a7e5684781c9b57346250c00d233e4b4a9c01e9f4"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/structure/wilds/dungeons.json"
-hash = "7a9cc489a9b5547a4f1e57340dbd6e4a122ec6008445f854cf1d678499905419"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/structure/wilds/landmarks.json"
-hash = "795c26f323251f8fc994e56c7791a04950908b62aa97e2973df5153ae295a84c"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/structure/wilds/map_villages.json"
-hash = "3bc42cf037757cf875747291c3a31aee7b26fe69912df78db1cfbcbe92a1e3d1"
-
-[[files]]
-file = "kubejs/data/modpack/tags/worldgen/structure/wilds/villages.json"
-hash = "ce5cab60fd02765fe905983fb5d9cc2cee661c435035bd0c18c68ff1189411b8"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/materials/definition/awakened_draconium.json"
-hash = "b1e66624683cf801a65ca72706dbf2089067d85ba403a5b79030a54b200948a5"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/materials/definition/draconium.json"
-hash = "981b2c9cedc155341ff36e1db5e17273dabdd29f64dda16f08b543b7a1b2adbc"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/materials/stats/awakened_draconium.json"
-hash = "a2f9b13e35254f47f2b12ff80738adffcf63d70d0c1b6b611753e4744697cd4b"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/materials/stats/draconium.json"
-hash = "93b11bff8d63670496667c7c606935d4a3deb2e866d87871d6b033164415bf39"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/materials/traits/awakened_draconium.json"
-hash = "968c8c871b36738be882946cb7c1f4006d1dccf96546f8e60f2dbef9f52e087c"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/materials/traits/draconium.json"
-hash = "4f1aa0cb3b340945cf8bcb8a02c4af9d51360f483e857395cd4755b882cf757e"
-
-[[files]]
-file = "kubejs/data/modpack/tinkering/modifiers/chaotic.json"
-hash = "2b4897bc001a637159da46bb968d85696bd165f634b8b3999f146d8a7d994614"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/dark_forest_trees.json"
-hash = "ed93867eebb04484443054a0231639f8ae0f1b6e9e1fd86ec4afdbeb6e0d690f"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/pond.json"
-hash = "4acd1bc2134a57a394afee69b2c0fbbb600abda917c44b7236474cde2c22b82a"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_dry.json"
-hash = "f410bf24830b7136783f2cb9af9f420017bd31d350222893f6914f3144968363"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_meadow.json"
-hash = "7d6fc9f0d02332f30523c48c4f1f04470dc4f1978ab03ae97ed2381ba68382af"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_wet.json"
-hash = "7aa94ffe67bed5ffe7549ff77ba7981e5f95a9561a15b42f6e57b26e1ac01309"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/configured_feature/wilds/shrubbery_woodland.json"
-hash = "5e619a91b031d2d65aef07a1f5ccf1b6880ab7ade736ab2846af412704179e60"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/altitude.json"
-hash = "2c4eaa3960fd7cdf894d8c9abfd931e4061dc7f37fcf2d4887f03211b04c622a"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/bottom.json"
-hash = "c9d9c8eb9571f4041e9f69e167cdc8c3ef62add0bfa8fbac8d54421746159953"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/column_mask.json"
-hash = "641bd028a813a7bb1358e1e2e5c1ffcc6fc6f9fbf71e81d2368b118c3272d590"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/continents.json"
-hash = "57b0ec2355388e33230373da48ecc72f09656ac2067b69a7ca160bc21f9cda1a"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/depth.json"
-hash = "b75484886cd15932fe5ad5d1f66663274ac2d33e9a7c8527a4325461ace79f73"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/final_density.json"
-hash = "01666c89c297ea6a57a22abf2c29c1c7a532918489e74efcc67c7a1a32c0c74e"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/island_mask.json"
-hash = "2bd832e809f66520c7f767c6d2e090403263d3e610c4cbda70a423909bee4dad"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/islands.json"
-hash = "aa6b3c3422ea8fd501aa2db570946f72fb3970204a93937a11148b685beebe3c"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/islands_noise.json"
-hash = "97414368f439f8bf161a9d12d711c94b74bfa0a81a10779959c401563318c4a5"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/land.json"
-hash = "947b5982e1489c21e022129fc020c4b411bd37ab506344fdf24f20596ad3e931"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_banks.json"
-hash = "6a7c1e4a3309a663ea7a7f92271d79990e22a40fc55e9fbddad8f50b5a7d979a"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_channel.json"
-hash = "27e81dc6529a1cec3258fd5612f21c6c46b3be684fcfaae31d5c18446d3a2c82"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_far.json"
-hash = "1a4083522be3c2bf8ddb36518b3d1b0d48f9f2b59c3dbdbd55949d61a2bc0fbf"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_level.json"
-hash = "422efa2e06d73ca0b3a816d26a00ef04f7a1f8ae578ed395053770ade1efebfa"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_near.json"
-hash = "cfd4982254be218e5ff4be8a71336b4199fafb41dbca12f1094f92d87cb29714"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_noise.json"
-hash = "8d1de7f4316c7a233dce12d244dc220383e1cae24391280449af88f886a15d47"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_surface.json"
-hash = "24bb3e9b0ee293ad44bcf8ef8ecb9f2f01f3da49f66e60798d0cbcdc5a6bbb22"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_weak.json"
-hash = "3229ecf4a8fed2b30765c03e2419d2b07c1f4c364a65a024ec13d719722d7320"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/river_weir.json"
-hash = "5a6d79e007f5ed99e90f00fcfa2618dad80e1e8064cdbaab987d8e6faae12810"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/rocks.json"
-hash = "692efb0ed4c159297db8fc72a56ac2c17baeaa385f6c239a3a082dad5dc89c33"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_base.json"
-hash = "84091070b6a3ca4bac2c3c3e324b500a804db7882d831e13d1aecad530adf6a8"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_bottom.json"
-hash = "1b8ed1c3ae2dbdb45d5216d843431183d7608062380da90fe48879a82c13125c"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_cover.json"
-hash = "bee80104446b0b6e0f5cf34095b1941b2d6abebd4233e4c6aff916d551f8b0c8"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_dx.json"
-hash = "c6f3e6af4e653955dc12b26e894d1acda4fd83a772b0db89afb7d91dec6f601c"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_dz.json"
-hash = "ba868de673b6bfde9b1236bdb9ab9ba2d527fa50c351091694865d523ee84deb"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_gate.json"
-hash = "b3aa8311ced5e2f26811fa81315ade244f43a2b8144e0793af06b154c7f73be0"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_r.json"
-hash = "789d8f5a2cbbbe1a05798432f6bdba807cb526d14e3446fa48293adb653f1e01"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_rc.json"
-hash = "cba90a12dbb8ca3a27d8289b15f04a68f38fcd472ae2bc05461bb8d68d7969af"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_t.json"
-hash = "6217848326ac2fcf6b17b584896389fffe9c36a726c92d5764ab066a839bf512"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_top.json"
-hash = "57d78ad99744a5f1daf5265e6e5ae0af5b9a77b912f05c913d7073abb1dae7f4"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stone_u.json"
-hash = "ad8f3bc95f4189baeecce65d2ed6f834c57569ab2bdcd81902430124aee96160"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/stones.json"
-hash = "aeec5e7614ab8446ef770973823fe6dcdb09fe33a19a0ed351d6c38661bb44c1"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/terrain.json"
-hash = "ecd9be52bfb81f879cd990ca11a9a785d775ca4d3a0929e7a484c8b69b770cb7"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/top.json"
-hash = "a58420697f9adf85613d23bfa5a0b2300b125cee5c6eec96a3174ecca8bd2159"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/density_function/archipelago/wilds.json"
-hash = "39a5d8698a2e540b112e4768be978833b837101fa145182de1a51fe389273f4d"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/noise/archipelago/altitude.json"
-hash = "1bef817327c9a6b44aea04083416d4539d5bb262d212390c3b034dc7f6c8a6df"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/noise/archipelago/carve.json"
-hash = "3ed95415ace7d071edc9b8168f7ebf7616daf4f64be552de1b335e9578caf8c6"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/noise/archipelago/islands.json"
-hash = "98f1ceba3325170b9c5c81f0803463c3203219abe06418fe09a2211f8f9b85ea"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/noise/archipelago/relief.json"
-hash = "e14c40f3efded8aa21857e3e364f29a928d9f904f4327bf06a7d39b4b488c95e"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/noise/archipelago/rivers.json"
-hash = "3b95c22d328b4ba74299810cea4fcde43fb9121c166b02c77d8d6f288d13efc4"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/noise/archipelago/rocks.json"
-hash = "1b15d3180755d4305e85ae2511cad3de8894f180cb86a561ba82c791700997c4"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/creek_pool.json"
-hash = "4b1523104258eac3914ec064f9be532008afc643837797d70df0f37221b1100c"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/dark_forest_trees.json"
-hash = "bb22ba29a6731d2a54562c354441cf014dd8bc149f4a69bf3b7ae9f1e54ad5f7"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/pond.json"
-hash = "b8c33b59eee0936a359e7f080a0a8f438e554c09840318220e801014e39c2531"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_dry.json"
-hash = "7e33e16ec417d8bbdaac0fe1a3f538bc44d06f387e75ea1a6045f814f1420154"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_meadow.json"
-hash = "e56070000c45feced2ef2f8d80d281245058326dee332bfece114bcfbd2a7a7f"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_wet.json"
-hash = "8a891dd10be9bf646bae0a6b96e50fdeb8ef4438e7a8f77192048dff3b6293e9"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/placed_feature/wilds/shrubbery_woodland.json"
-hash = "30620bfee6499da9313a287f60c5b5ec4be3ea8a2851d09e4e989b0cf3746282"
-
-[[files]]
-file = "kubejs/data/modpack/worldgen/processor_list/wilds/hoard_swap.json"
-hash = "1f512a8f0319e98eaa2f75c2dfe394fcc8ac18a3ec628b3fc2ffebab8bec9176"
+hash = "1cc928c502a2274e2c22ccf3102bac5613cc3f7f66c6f6a858f3e15727de0a6c"
 
 [[files]]
 file = "kubejs/data/moogs_paths/tags/worldgen/biome/has_no_paths.json"
-hash = "d02d611e42cbc8dcbf1f92de310dfb0357aa9345712c440c9524597c6cd31051"
+hash = "5f39e287097adfe442cbe4128c5fc603d8c662e9e5ec14257c024724a27f41cb"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/loot_tables/entities/ferrous_wroughtnaut.json"
@@ -2589,8 +1697,900 @@ file = "kubejs/data/mowziesmobs/tags/worldgen/biome/has_structure/has_mowzie_str
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/armorer.json"
+hash = "20c0f27bd87409a267bee6efbd02f9f7d94aa67523450f31bca54989530cce47"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/beekeeper.json"
+hash = "d0220df788e5b7b027b5f6125fe701c593ca8a8042e69bcb25ac22bd39d1061d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/butcher.json"
+hash = "0f3f36fa57edb5416bf4f865c64268942df5732721ec3b0afe43459c7e12ea7e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/cartographer.json"
+hash = "7b573c1c5b5dafd483a4f054dadadcadfaf36cb9daaeb10cb8e43a54d3fe3c83"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/cleric.json"
+hash = "2986e9f285453a4b54292d842544e18c27fe3e46353cdb7223786996631ebb60"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/farmer.json"
+hash = "cfb1e0baf32c86062a33383ba3db18b44d3af62df757ecee623ff9a0d17a13b6"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/fisherman.json"
+hash = "cf2069c0cdb66879f5276792d77f3e6d1a338b6ff83c6084bec4716f5db6a9f2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/fletcher.json"
+hash = "778d30f6edd81b176c7633d7f08cf9968e9ce168d230c7039c5f2602d8d486eb"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/fluix_researcher.json"
+hash = "3ec16d280de1322d5a4713ca6385f7fef0a043edd1121f8341382004f9a7f49e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/leatherworker.json"
+hash = "18e32bbc391eda21c1ae57de00fc0480b27a28e971c613ded0a251a596b4ac03"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/librarian.json"
+hash = "2a22688011186374882a7053440e9e428f1118544a139b80774c14909dfd24d4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/mason.json"
+hash = "553b2c79718eae588ac872d74b2f12fd8ac311698b2fca4ae8d9ff7807cac833"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/shepherd.json"
+hash = "0d6887d16c04ca1cc248884f9893c001c2c00a7000f13dfdf57c6fa1b73620be"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/toolsmith.json"
+hash = "29cccc51e75c1da66761133f454aefc18cb284cdfe5607f8f27e33733de90036"
+
+[[files]]
+file = "kubejs/data/starcrumbs/default_villager_trades/weaponsmith.json"
+hash = "5a6991f89e53915b3cf7b8e68b6fc00045be6f259b28e8e2ea9f36510086093e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/flora_shrubbery_dry.json"
+hash = "fa006ef7353869cbd830ac6eb29370fb80f2135c77e3e3abd1afe24b7c1494f9"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/flora_shrubbery_meadow.json"
+hash = "c4f0713572da68cdc3c16f3365a97e9b1c2adea5aa61b7402b0c26820cea3d03"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/flora_shrubbery_wet.json"
+hash = "278162154df00b8057c7093916719fcefe91ac7562f7bba1ddb078648858ae4a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/flora_shrubbery_woodland.json"
+hash = "ba5e12791e2aa85709a42c91f27e84d7c73cb77c83d0420163d7c37a51b55d3d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l24_dark_forest_trees.json"
+hash = "3f6c4c2669b78c627ecfb63cee8a0e8eebc4fa17c88251493db5c0a3d4273af4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l24_remove_gated_plants.json"
+hash = "2dcafa2b118f40c36331d9998ac212df0501c46246da11ea60f873c52dd5b771"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l24_remove_lava_and_geodes.json"
+hash = "1a953166fb85e38130c2250cef3e3260f972415885577fdec4b3d7f0437fc550"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l24_remove_ores.json"
+hash = "dc226696fd860ee014e1e63ce4e6324442e84bdd65d6f1086fbc059ac91bee4a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l24_remove_spawns.json"
+hash = "418904929a5b0ce95b141aaa0c419e200304ca971faf3276c06537524e0fbf7a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l24_wild_ponds.json"
+hash = "9ca95d538ba7226c102034429cafffc80dd8eb9261ae9b4202f9adc9828a787e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/l25_waystones_wilds_only.json"
+hash = "5b7374dc6b9fabbf38b685d59f4752465c232b89f0586a5c9a0533dcd4c17c5f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/remove_fluid_springs.json"
+hash = "50191e6b01ece9526e750da02acf8a242f647f1767913bce65efb92c4de68eab"
+
+[[files]]
+file = "kubejs/data/starcrumbs/forge/biome_modifier/remove_irons_necromancer.json"
+hash = "d825e03698319ed5bbfd4d702d6458ebea86d3dffa36ceba1e9c15ea2121ff12"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/abyssal_rift.json"
+hash = "7721659a851e48ef19991f511751d32b5e374b04a516d7f282daad7520ff9a27"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/ancient_forge.json"
+hash = "1c27f5ff70937eb01a6426cc76738898d646dd5b03cccda1898f7808cc0a6edd"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/ascension.json"
+hash = "7be3a10bd02abaa351ad0caa52154b9f1089cb4f2c4967651305d3e4358d779e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/bone_court.json"
+hash = "b6dbe759d9e8d72288a7834bbb79eea1ba28d7eb89e884eacd67a269d3928177"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/cursed_sands.json"
+hash = "bd4c073bbb8b2c21d04a21ef675c10725dbc2e520dc214b0384f602535049583"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/frosted_prison.json"
+hash = "10cd54dc6a9e4078d6a05c7561b1d9edfedfa3646f96d7bdff7e328dcc6e515a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/frozen_throne.json"
+hash = "476f3a22459e6024210ebf17a579ed3c92399c0d170d6fdc503e6c58e7c26c1b"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/last_gate.json"
+hash = "339c33be64fca86685776fe8e94d18a71329041362d675887ffc387f6aca939e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/magma_tide.json"
+hash = "10a7e3265427ee139dbc5bddf3f74d5a4c1fc3c2e804832edb6b6e33869f3c20"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/storm_spire.json"
+hash = "5c504792a436e8ff73b2c2a811e7c9aef0a5b893d5a886df7cb2af00bd392b6e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/sun_grove.json"
+hash = "caebc9094dda516af0374ccf65303be06f6d2828f8be0e68c959f64869406d60"
+
+[[files]]
+file = "kubejs/data/starcrumbs/gateways/wrought_chamber.json"
+hash = "223dc260c2349ff3ab3c82816fb2f0a0bccff612bf73d386fe89f9a083b1f224"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_modifiers/act4_fortress_magic.json"
+hash = "206b81047dfe7189ca4c2a56aee6e7c32a19abf6cb5cee0ea83ce65510097d1a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/chests/act5_burning_easy.json"
+hash = "e55bd33401b7055285b2791f5664b221a5932aaa4733593a64fcda51c92d5d5f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/chests/act5_burning_hard.json"
+hash = "fcb8f1c5c88051fad29a4b668c813ecec66893f7da88cfeb39925269fc1fa330"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/common_act1.json"
+hash = "a193f8b65d583a96a9d5f00a996b9559f2f995d5e1d9c417a46a3e1c695ac337"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/common_act2.json"
+hash = "10f814937b1720380192c1ce34a54c1d53adc6a9cca181a2d72c7e23e20fb513"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/common_act3.json"
+hash = "e800c200de571f67ab34728c2218e45ae7bf5a18d9c860ca7408c9af6918187a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/common_act4.json"
+hash = "853c7f8ec3f827ba99a8f02700a6833016b5c7d0ba00f6dc6e5f2689a9ff6414"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/common_act5.json"
+hash = "ce71b1f9299b08b72c6eb139992e2e6871898e376f4902337825764893354542"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/common_act6.json"
+hash = "258fe9c96445ee5bea2dcba80bc44ad0b4edc5626975c5b0211c56087449773c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/dig.json"
+hash = "b8e6ecb3f172cded606ffb5b2a490ca872eb6dd00fe832e6f79096654f7b9bb1"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/epic_act1.json"
+hash = "b1ae6afeabc359621eee71ead6db2ea125f55922f18a4cdf5592708fe09a0861"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/epic_act2.json"
+hash = "6b6453c550e52cdca6606f0ebe7eddc6a0546da702a2df7da181e2a86733254f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/epic_act3.json"
+hash = "44b4c4752fd668d283593d9acfa24c64de06a519f372140580aabf6436091ff2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/epic_act4.json"
+hash = "4cbffa34995cea852661a506aa50ad9d6b536922e85f5183c70cac7a41e9764e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/epic_act5.json"
+hash = "82ca71801f3cc84c8ac35ba9458773263e81ecae7c571353454aa881b90e6852"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/epic_act6.json"
+hash = "c44e99377160993a4d121309fd0a1dd129aa37021498d6afba4fd385c72ec5c7"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/curios.json"
+hash = "e2f9c8233f632a62323e039c2ceb49ca80beaef51051003225d6418cd08ef3a5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/decor.json"
+hash = "b46ba93f1dace8e7c9305249fd177e957594f6f860d45f2b9d3b7af73d9b4a76"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/garden.json"
+hash = "8eb07d4920966aaedced366e4edab2710a6a87f4563bfff2679056ff7dda5014"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/guides.json"
+hash = "875cf9f5087917239ea7c332b9e30d27feb4c34d09eaceef392754780fcc546f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/guides_act1.json"
+hash = "2f71df1bf5cb5d96cd8a2cf1ca94df358db9d613ea912d2e0ba38e4a7c4bc7c3"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/pantry.json"
+hash = "db9c3cfd794563a067308e95ab429513803f7a57e7478ea7f7820310c450ffab"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/relic_common.json"
+hash = "168122382b4f75424dd73464c49a56c3d58a26045f9e2f5b43019c27b5fdf8f6"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/relic_rare.json"
+hash = "9711126ab04656935f8d3b431c586c70d5514e1e5f15495768491794152ec09e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/supplies_act1.json"
+hash = "d49859996272ed562e884669ac588c52a1434f72e95bce8768bbc574802003ad"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/supplies_act2.json"
+hash = "5161b957527590b22f29eb62995e04d4155b8e3446e7d1bc49c3a0a61c52c96a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/supplies_act3.json"
+hash = "9a501597ec82b4b637bfc33271586a7574865b373319face9bf598f6367f63e4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/supplies_act4.json"
+hash = "a641f75a413480c135219bd48a4d7200c7857cb451a2b3b3b08661cbabdea6ae"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/supplies_act5.json"
+hash = "886b149f1ca220042a06cd396ed824907dbc541439ac99f6c39f0597440cc04c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/supplies_act6.json"
+hash = "5df2b7fab56604374a71f46ac9c0f653f17f0bdb47365dec309deb51eef66e73"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/parts/trims.json"
+hash = "7130f4c9363c5f1f46fd634d2e3a7211e024352eae1de2201ef429cb33424798"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/rare_act1.json"
+hash = "4f50820b06af16f8513c0c875283a40ac12ff8a822d0882cb5ca8be1316322a9"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/rare_act2.json"
+hash = "8b87236b289c4ad34c923c0666087f019051a6eb456f3da3222edaed6700725e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/rare_act3.json"
+hash = "fd590f866e446642dc726bc5e749e55919d424897c6a898c029a3b9caa097739"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/rare_act4.json"
+hash = "cf17b9e79de684903d14c36084b1368d3be5cabfb94435ca0988a6239b2a6393"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/rare_act5.json"
+hash = "2fed5f501c662a48f39ba98bd9062f2a528caa3b0b552860f09be6b9f932ce1d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/loot_tables/wilds/rare_act6.json"
+hash = "97f7b7536308bf00da6600b68869383124751e12a841bcda6446f39b30561040"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/bush_decorator_set/cherry_bushes.json"
+hash = "949324ed89fafab826694aeea962229d2cbda5f87e3968ce8effca13d31f891c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/bush_decorator_set/leaf_bushes.json"
+hash = "52aab2446360d787359e6ad241a271ce057b801e414e1c084af6d4503ce7aa76"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/bush_decorator_set/mangrove_bushes.json"
+hash = "6393e4219d77207563dd1d77cf49f888333749c51d7fd59a62abfd9cd77918af"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/bush_decorator_set/moss_bushes.json"
+hash = "355a050ba402479ac026df70b809d6b8a45905f1b02f0d87201222a0e85c6e78"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/bush_decorator_set/spruce_bushes.json"
+hash = "76e1d05715b1413b6938e825f9c954a265e5d9d37ce706bde8d170b2863a36f4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/feature_decorator_set/dead_bushes.json"
+hash = "78884eb4c0d2cf0c395d91be4cae69fdefdc380d6ecf99a9380a4062e903e096"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/feature_decorator_set/ferns_and_flowers.json"
+hash = "201342dbafe7dbc3209c6847168bbd03fe50046104d2da2dbc305c59337551b9"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/feature_decorator_set/grass_tufts.json"
+hash = "97ff1ce6f37e3907020720c6ff50ddd0c37de51b0f4d96c8d2367cf6a2e80897"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/feature_decorator_set/petals.json"
+hash = "a9c056a996c59eb09a306d2da88f9753b41520dea35d02b846b437beeee8afcf"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/feature_decorator_set/stone_flowers.json"
+hash = "a7e1bdfbdf3f2710b7a253ca2e8b752cce3b1cda3e129aa0fc1df623953b3c93"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_blossom.json"
+hash = "14b82406654ee294c02086e8183dd3a041f5ae3baec102dbea8d2f128ea57b11"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_dry.json"
+hash = "d0350aeda1696ba10c15a974d522b5451ad1040dfe68fde3a570751ce52c9817"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_meadow.json"
+hash = "0304364e6f9e8ea15149c8c11ed0b4f7ab9c7d1c549a72f922005880a3258923"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_snowy.json"
+hash = "2e3612a1d28e57bd04630c87912777e0f74137bef0bd2f27ab0e80b23d494d0d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_stone.json"
+hash = "3dfae1d0b6ea8e2e6858877ae879145a938ef3e210f7fec0fbe411d9d02c8c75"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_wet.json"
+hash = "2f9a1340fbb7ddaae8cdee3eca329a2c39d95b7104ef6589633a6c404e15d4f9"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/trail_woodland.json"
+hash = "2fad05c9b3d7777fbafcc629bc0a173842a64272586d4beabaf7fb0d97c2c1ea"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/wilds_road.json"
+hash = "6610759b4dc2ee26d71b664c8ee6414208cb6c80bd9b88fe917a9078715b2ff8"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/wilds_structure_trails.json"
+hash = "f3b320f7ac50cd39ecc52f6d4a851983a2447795a778ef89f1234bb9ac16c7fb"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/wilds_village_roads.json"
+hash = "0a025fc59f442a5e3603285ce6a588b485a2a6b54456fe99719303f793694012"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_network/wilds_way_sign_forks.json"
+hash = "f9a28d6f8973edbc20b221af1a3656dbb9de06f9274e3378a7bc11fdda334d0e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_blossom.json"
+hash = "00beb28b7101f5cd0e1d3b7ee48ebcabc1b3af44e7274ca028ecf22ec6f6351c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_dry.json"
+hash = "52aea1b6306699dc44bb957871def5432a2b8f7efb830ab16127da06c2bbb3df"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_meadow.json"
+hash = "4b13f4339537b7622fcc4ac0a338a9b92386e29848356f8b6ea3be400325a57b"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_snowy.json"
+hash = "306eddba3851b80a1991cdc58384fdc6a99e8d43f0a5b1ccaac526a118a2dbd0"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_stone.json"
+hash = "08e38b5d79e73c13c2484970c31835bafde5badf126b97941ff58f4f9f5afc59"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_wet.json"
+hash = "6d9a5bbb552a15e6332fa48939f6cda99f871f0bdf4d1199768294156586f6e8"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/trail_woodland.json"
+hash = "5c533354b30f2bf435ca7efcb8ee33ef2d5070be8ee81aeb41b52cb277525f1f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/path_type/wilds_road.json"
+hash = "14ca2632a3ff20b10428d4ee2bc654fb2a4f213386919a0e88db3382b585e2c0"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/blossom_roadside.json"
+hash = "168027e280ad9e828037b84176a72205deb75ab1bbab350852ca0e3af9be49b2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/dry_roadside.json"
+hash = "28e23897866f17acc8ff730c32201927549209e52c89876f9cbbe06301fd4ca3"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/meadow_roadside.json"
+hash = "f6d418af754aa9aeca01914d4147a77a62904d685c04fcf49025d51d39e234c4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/pebbles.json"
+hash = "898f762fd77ee5357ae73ca6a8062e0d40013e0e4ffd582252600beabae3cd87"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/pebbles_sand.json"
+hash = "ec3cbc2d19fd58c3ece60e9048c6cd482e01078ea38389f54db4f7900ad2d21e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/road_roadside.json"
+hash = "b45c0e7a0d80adc6b950063ef07b176bb31113c4a454e0ddb9874f8251b2c368"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/road_signs.json"
+hash = "18194a3d07f69073d8e17ecdc6d195fc49b88ba99f1874c5b50f6fd8430f8faa"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/signs_birch.json"
+hash = "89a10a1668f389a937c8372a2d6b3077b0da4ef167b6438377ca722a40ee800c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/signs_cherry.json"
+hash = "2a9055e345baee1687dabe8d2b25b5489a56c686751298963ab520baebf0250c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/signs_oak.json"
+hash = "e5d1353ad2fd4b01c1f4fa04980e78cbf6c134a3ec3e0b4811e27b71eef14ca5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/signs_spruce.json"
+hash = "94da6d64d95b1eae79217607106f31c91365fcee8a3bbc100fb3c429816a7d75"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/snowy_roadside.json"
+hash = "d149e43ed820bf004efa7f7c429bc621139acca5c67ae1c7dd347a0f53e7434c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/stone_roadside.json"
+hash = "2a1d0df8b02b5b49701a946c7e02c17c7b2472ca9a0146783e85c753f2c4f80a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/wet_roadside.json"
+hash = "f4aebaa92b52bc76f737aacd85b0a46cffe9cc81f44115b32a181f59cfeee928"
+
+[[files]]
+file = "kubejs/data/starcrumbs/moogs_paths/structure_set/woodland_roadside.json"
+hash = "18f123e08f812f0c61f411068198b4116da67b34789d7f90db067530dade0db2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/barrels.nbt"
+hash = "ce4af35777b804f5106609ccafdb976f352675d72de1802e832fdd46475474fe"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/bench_oak.nbt"
+hash = "9b639f0af9533f21cfdff853a4a255eeddba8f4295f9505e9b657845ed7a103c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/bench_spruce.nbt"
+hash = "704f8f12202b17da6bacfac5d81ffd25a031a91cc2deba4a6bc89f82730f6b82"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/crates.nbt"
+hash = "95c7655e517c4687a0a163f16b73c358272a98179a11cd9aa5b79c1d4c1a7625"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_cherry.nbt"
+hash = "a004338ca4307cccea63e4ab579a4bf87b9a9557266ad2d6f8eaa7b32b50ba15"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_dark_oak.nbt"
+hash = "abc8a3db52c328879e6e51c68c6bbdc73b4e927813d422c0465b744b07e559ac"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_mangrove.nbt"
+hash = "65ce6988f715ab4dce6553eac777f3b006871a555ec46412226a9d05f0283cc5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_oak.nbt"
+hash = "c7dbcc575dcd8d85222de0ac2f7e4e77eca2e42d7e9ca8bfbeaa07b78ff0fa4a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_sandstone.nbt"
+hash = "d58a63907e4df6a5c8d3215c9a13b14aaa0aa61e010730dee9a5a49d472e45b6"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_spruce.nbt"
+hash = "5824c6203e07d7b047bb266c7c16add41f9abb0b4f5cac2b28d5d218de6b8be8"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/lantern_post_stone.nbt"
+hash = "8dbdeda2088270ce50046779eca4a81e57c70c3514aed8cfd6ff578be41d5132"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/pebbles.nbt"
+hash = "5949b47d91f4fa7087f3fec677fee36cc27c70d2c4a2bef752e3452ab88c8a25"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/pebbles_mossy.nbt"
+hash = "8ea041bf958548df2810c16f866bd294791e7918d59db0e0faf85462d768850d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/pebbles_sand.nbt"
+hash = "9d7baee1d2b3ff973b9205d40bb6a26f6caeb0261152b606fc94a66aa9e0e467"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/signpost_birch.nbt"
+hash = "f47788917e0887f621416dfb9eb0d5221102096c18259a303354207c2de488ad"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/signpost_cherry.nbt"
+hash = "aa9fea2a791a8aae82bb620626920121cf3879823855c5aad8c5965f0d1848f2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/signpost_oak.nbt"
+hash = "f749e2ee6d16535ad3c141e7dc7bd611264a62ee6b941afdc422067863b35b6a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/structures/paths/signpost_spruce.nbt"
+hash = "196fb1172cba93d4979eba06ad75eea612de52751b3ba3001cd96b15beff1b0b"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/items/wilds/decor.json"
+hash = "5af20b1f36e7c3a32da421de3396b20ec47b600face0eb0e1b21fb341315af9f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/items/wilds/far_saplings.json"
+hash = "e67d6c147b3f036ec71f87c849796484e43aead230a4f8a741ede21a51a13694"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/items/wilds/garden.json"
+hash = "23fc26864401a6d66d889aa33e24f78bf84611e0332aa63fdf28a6c239830da7"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/items/wilds/pantry.json"
+hash = "f998ca561a35363e5c87357cbbc46a338447b1d37c97ac7de411b4ca613aecd5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/items/wilds/relics.json"
+hash = "a40121499f25ae1e92aae2a0c4c787c29c0119c8947df3f413c762ce557a9e53"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/open_sky.json"
+hash = "05a0d91e3f2dcd4a39622026b83fda3b82a559a33157c644386ccb5bf18bc126"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/blossom.json"
+hash = "c8c331bb387f9259ac044ebc01983a0709d7f2f7d423137bb1e454d4f9ac844f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/dry.json"
+hash = "8e873954f4109a17251044c8f653c5e29597de333306a6c345f140767ab7e584"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/meadow.json"
+hash = "42a646685527c70d6d3d0512b19835fcb2ce98ffbc75517d92f3f33a5240c88d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/snowy.json"
+hash = "50a37a323687aa695d71b5b39aef4dd80a6230a7bc5a60d32b2999e44f4165ed"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/stone.json"
+hash = "1ec0f0b11601e012fc5f6849b8c0a3ecc16237a7a4641b8c98567bf520805b0b"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/wet.json"
+hash = "8287182a25d98d4d7103e1d3cb102ec5ef9bda0e07b3e941b10c179fcc646881"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/paths/woodland.json"
+hash = "a4bb4fa86e1fd25996b8e06a6906e1cd3375f3dd9788067b69f4d5240f67112a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/shrubbery/dry.json"
+hash = "370937b0f65247a672e7523c7534570019bba1dcff433af29c0f5bb57ad7d2f1"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/shrubbery/meadow.json"
+hash = "a3ff511515e2171075851a7576723d5fef550dedb566087995533c0614002f41"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/shrubbery/wet.json"
+hash = "0247be6f77f563e6eda7a2b7e67e5f7b7622d0429445ac62a52e67845a607ca3"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/shrubbery/woodland.json"
+hash = "b2f68be6b1f1afae4cac365397b56b952258f589c4a04d2c38050fb91bd8efb7"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/biome/wilds.json"
+hash = "71069eecb7f58686b281e50a7e5684781c9b57346250c00d233e4b4a9c01e9f4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/structure/wilds/dungeons.json"
+hash = "7a9cc489a9b5547a4f1e57340dbd6e4a122ec6008445f854cf1d678499905419"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/structure/wilds/landmarks.json"
+hash = "795c26f323251f8fc994e56c7791a04950908b62aa97e2973df5153ae295a84c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/structure/wilds/map_villages.json"
+hash = "3bc42cf037757cf875747291c3a31aee7b26fe69912df78db1cfbcbe92a1e3d1"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tags/worldgen/structure/wilds/villages.json"
+hash = "ce5cab60fd02765fe905983fb5d9cc2cee661c435035bd0c18c68ff1189411b8"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/materials/definition/awakened_draconium.json"
+hash = "b1e66624683cf801a65ca72706dbf2089067d85ba403a5b79030a54b200948a5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/materials/definition/draconium.json"
+hash = "981b2c9cedc155341ff36e1db5e17273dabdd29f64dda16f08b543b7a1b2adbc"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/materials/stats/awakened_draconium.json"
+hash = "a2f9b13e35254f47f2b12ff80738adffcf63d70d0c1b6b611753e4744697cd4b"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/materials/stats/draconium.json"
+hash = "93b11bff8d63670496667c7c606935d4a3deb2e866d87871d6b033164415bf39"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/materials/traits/awakened_draconium.json"
+hash = "968c8c871b36738be882946cb7c1f4006d1dccf96546f8e60f2dbef9f52e087c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/materials/traits/draconium.json"
+hash = "4f1aa0cb3b340945cf8bcb8a02c4af9d51360f483e857395cd4755b882cf757e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/tinkering/modifiers/chaotic.json"
+hash = "2b4897bc001a637159da46bb968d85696bd165f634b8b3999f146d8a7d994614"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/configured_feature/wilds/dark_forest_trees.json"
+hash = "ed93867eebb04484443054a0231639f8ae0f1b6e9e1fd86ec4afdbeb6e0d690f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/configured_feature/wilds/pond.json"
+hash = "4acd1bc2134a57a394afee69b2c0fbbb600abda917c44b7236474cde2c22b82a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/configured_feature/wilds/shrubbery_dry.json"
+hash = "f410bf24830b7136783f2cb9af9f420017bd31d350222893f6914f3144968363"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/configured_feature/wilds/shrubbery_meadow.json"
+hash = "7d6fc9f0d02332f30523c48c4f1f04470dc4f1978ab03ae97ed2381ba68382af"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/configured_feature/wilds/shrubbery_wet.json"
+hash = "7aa94ffe67bed5ffe7549ff77ba7981e5f95a9561a15b42f6e57b26e1ac01309"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/configured_feature/wilds/shrubbery_woodland.json"
+hash = "5e619a91b031d2d65aef07a1f5ccf1b6880ab7ade736ab2846af412704179e60"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/altitude.json"
+hash = "992c942fbe5ba365ae84abb2953ce2d53b0f9a4db340bf43aef48b27c7c5eab3"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/bottom.json"
+hash = "51f76a32ac7fb10faebf5b5d7e770e86d7122c34b89d5af1b291327c3e38ccf2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/column_mask.json"
+hash = "85cacf07e58ba1d6da7f77a02794c2af493b4aa1d4365e4f8f3c2c940ebc6b01"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/continents.json"
+hash = "57b0ec2355388e33230373da48ecc72f09656ac2067b69a7ca160bc21f9cda1a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/depth.json"
+hash = "76ff43fb4854606c4de1fdc7d0ca4e34794b0d9911177064bb5ba446c8186c15"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/final_density.json"
+hash = "918e1d7571b7bb0c328cf0b1852fa1bc6a4a58f8d15cec579042953ae48c2f61"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/island_mask.json"
+hash = "c7ace1c76592b746961acda5989ab6b3a92b9d9614baced4c40e81afa79d3375"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/islands.json"
+hash = "a91a28ca819c6cda624484c240fbd7cbdf609357b2b409f5c4beacad545da70a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/islands_noise.json"
+hash = "00cbbc53e7d8201ca35bcdbbe5c736c8b2c26e8bd9627fe9e736f8e9dee4dbda"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/land.json"
+hash = "eca7cef309e48ff080654d7296a7262c8b05f15e38eceba7576f834774f1dfbf"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_banks.json"
+hash = "636571e02d407cfcab3a6fdbb9dd4fb26be5ff7c7d17796a2bff6e085f0e8ff5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_channel.json"
+hash = "06ab98b0e7b88cbdff6628bd16b0ce7ad32c09a350fea1f0721df2deee3adb26"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_far.json"
+hash = "3861ac1343335cbb06c14ea94254b6619bb9bcce9e47ccbe13cd0d066f5b035e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_level.json"
+hash = "438d071ce26b66b19900907804ae268a77b9528e4286045872ea04c911d5038e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_near.json"
+hash = "aaf6096ab00e579169a30abc10adc1ebcea1fce196d80dba4da8520098912007"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_noise.json"
+hash = "d4b5695780606a16c1655b6f78e2688f77b79dc1a8ab19c1f8dc112affbe98d2"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_surface.json"
+hash = "42a1190e832ae89911c9207007ee56d39163aa2a94115d1aa33d5daf00d3665a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_weak.json"
+hash = "04036a93d7288c6ed8a6bbc4b0162e474abd025f24047536b562c63da55e4b58"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/river_weir.json"
+hash = "c85266f4233817ff55f2cf162f47946dfafde9f0717f1741a88bcde0c488268d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/rocks.json"
+hash = "50d3280bd5efec114c0974e3fbb5558f62127535aa2aa8fc451674f9b7ed6c4f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_base.json"
+hash = "8c5da5917e1c3c885ef9728f874ca47c6c6cb96cb8dc066554319a56f148198e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_bottom.json"
+hash = "cba344da597893ff886c7a4fdf0c1ac7588af783deceaccbc62f2e4dabe49e1a"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_cover.json"
+hash = "060134ce19c709a03f2acfbbf9a7016ae43671afea980ed2ae01aa16c0113151"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_dx.json"
+hash = "c6f3e6af4e653955dc12b26e894d1acda4fd83a772b0db89afb7d91dec6f601c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_dz.json"
+hash = "ba868de673b6bfde9b1236bdb9ab9ba2d527fa50c351091694865d523ee84deb"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_gate.json"
+hash = "3ec0d90c94f47a0a8f81e223e18385b3a9364e23f7e17678fcfd7f02efe0973f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_r.json"
+hash = "2fdb13066b85b16aaea963f6d96a145aadc26d7e8d2aad77b2a2b11a3da0551f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_rc.json"
+hash = "9d69e4049043a62033fdc42e780416a410a9bc96c879f4b2293697578554a766"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_t.json"
+hash = "369b7d925f2f6cd42fe69cf6190904446b90058883faebf91865f310c5f7cb03"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_top.json"
+hash = "a5598c0b42a88346aebc255a7417447c497c4018ab20afb42b57cb63ae681da9"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stone_u.json"
+hash = "67264d14b11fe7ff06b7e2220695b30d8dc81cecb5b6f527471def61997bd367"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/stones.json"
+hash = "9425adc805788aa6d937d01842117a781ffe4bfba4b35717d193501f9d0ffc94"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/terrain.json"
+hash = "d8ad917b7bfc9cebf99c012db9b78c9046b68f38225c76286deba4693a22d5d5"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/top.json"
+hash = "b65cf1806fff8231f4bae4bfb3a7ed8f380d5769a43c4cccadb7baf9c21ccc65"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/density_function/archipelago/wilds.json"
+hash = "39a5d8698a2e540b112e4768be978833b837101fa145182de1a51fe389273f4d"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/noise/archipelago/altitude.json"
+hash = "1bef817327c9a6b44aea04083416d4539d5bb262d212390c3b034dc7f6c8a6df"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/noise/archipelago/carve.json"
+hash = "3ed95415ace7d071edc9b8168f7ebf7616daf4f64be552de1b335e9578caf8c6"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/noise/archipelago/islands.json"
+hash = "98f1ceba3325170b9c5c81f0803463c3203219abe06418fe09a2211f8f9b85ea"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/noise/archipelago/relief.json"
+hash = "e14c40f3efded8aa21857e3e364f29a928d9f904f4327bf06a7d39b4b488c95e"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/noise/archipelago/rivers.json"
+hash = "3b95c22d328b4ba74299810cea4fcde43fb9121c166b02c77d8d6f288d13efc4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/noise/archipelago/rocks.json"
+hash = "1b15d3180755d4305e85ae2511cad3de8894f180cb86a561ba82c791700997c4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/creek_pool.json"
+hash = "e7acd3870b9edc7904dab665f12f0f8933f61874cb679040de7703e5bd9aa167"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/dark_forest_trees.json"
+hash = "a58be84c91291220a7a855bcd51b1baa69c4f225f428544d7d6a416c8c08c495"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/pond.json"
+hash = "11bf623adc653f99c0fd477229d71a57990bd3d4352e9844bb6d1cd44d2b39cd"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/shrubbery_dry.json"
+hash = "e62f06e38d5c46467ee2b30f812a94a6ba4481d2d050812a67058c9795d256a4"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/shrubbery_meadow.json"
+hash = "912f39e5a78da7185a19380e2f5c44d3ee9f151f1a398ef5eee6faea405f29da"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/shrubbery_wet.json"
+hash = "b85ce36e3e203ca7e1cbc95c96097ad697cb05e57361186f44c23104d63b5a9f"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/placed_feature/wilds/shrubbery_woodland.json"
+hash = "f6e0eb68686a4fd3f9c379f16ea41354ac77ca8dd3c5497d06c28238ebbda87c"
+
+[[files]]
+file = "kubejs/data/starcrumbs/worldgen/processor_list/wilds/hoard_swap.json"
+hash = "1f512a8f0319e98eaa2f75c2dfe394fcc8ac18a3ec628b3fc2ffebab8bec9176"
+
+[[files]]
 file = "kubejs/data/supplementaries/tags/worldgen/biome/has_way_signs.json"
-hash = "f7c28092f352221a4350947cac34709c24c4395cf1ae07f501ce7d0d48899a57"
+hash = "30a4bb82c9d66ea6049bebc4d015268ed3a8044ebb12b118b8d59287de97c9b9"
 
 [[files]]
 file = "kubejs/data/tcintegrations/tinkering/fluid_effects/molten_manasteel.json"
@@ -2622,99 +2622,99 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/server_scripts/act1_links.js"
-hash = "f1c3590d4ddfd7580343bad3d087fc563213d782323f938a928707b4413ea55c"
+hash = "3a8a1f0f7f4e94a2712a371eb2c39b1011a807f13e31341c5ecf5067b9781e70"
 
 [[files]]
 file = "kubejs/server_scripts/act1_resources.js"
-hash = "78115d352ebbf364f832610ae8bc228f111c3525365a1d326be79870727c0190"
+hash = "30f610fd0101989790ddf7f8b58fda1ed248c1dbf5886a26ffaf379197d3b9f0"
 
 [[files]]
 file = "kubejs/server_scripts/act1_starfall.js"
-hash = "33a557a1ecbf15c633f63336a7f299ec1b5c2ab4ca20fd6539f10e42e713a6ae"
+hash = "3cd7a8f39e0a707f6c8de31a9edb6c733eca0393f6df41045b650fca259dfb2d"
 
 [[files]]
 file = "kubejs/server_scripts/act2_automation.js"
-hash = "386133859248c69aa0029b07aac4470a7fcd503580e6bb59fa71610c4f6716a9"
+hash = "00f52acce99311f1bb3ade95e659824c7987bd9e202f1a737cc803f36fd642cb"
 
 [[files]]
 file = "kubejs/server_scripts/act2_island_life.js"
-hash = "98dafab3e18b3839f9bafcf0925524047c3695d1bee2f7e46cab0b3ef2a97d37"
+hash = "3f0cf5b8a5809b4948021f820deb156a099eb891daa30c19e91aada21fdb6508"
 
 [[files]]
 file = "kubejs/server_scripts/act2_links.js"
-hash = "ddf5e7082f71bf84a34680c1f38c19a943beef84504071ca6a89fa2e303dbadb"
+hash = "28c33869d146a7da6871a11ae9d58463f9431b95ceed3671ab760de3c37a891c"
 
 [[files]]
 file = "kubejs/server_scripts/act2_smeltery.js"
-hash = "e6178c1caf1b303ffc9759cdf613a483272cc9779c890b6daab20b686bbc8b8c"
+hash = "cab7ff20f64830a35ad49d51b6180402fe5ed44febeb45b69ec88a0162215fb2"
 
 [[files]]
 file = "kubejs/server_scripts/act3_logistics.js"
-hash = "f0a871418220c75317928af3f12005655ad99cdaeec6c7e3ba2830934f4f6b3b"
+hash = "5cdf01f6cd586670cc1a1df278c8e07e8bbde8bc529fbb0ca2bfaa3982c16e30"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_brass.js"
-hash = "616ccc3edc6f45f57c85c70feadca662783afebf8df05ddb1afa54a716a01acf"
+hash = "914b65b8f423d1e11926cf4a8ecbe2f4a0b97fa4639ebfa069552d3541f84fdf"
 
 [[files]]
 file = "kubejs/server_scripts/act3_slime_moon.js"
-hash = "60cbae060708b0252d47e5a055f23d3731a243f311e47e002c6dd3cb381fac35"
+hash = "86dc8dd5ec8f035e557b1155726f7d2aa6753b43a2fb623a6ed1d4a1c0502ff3"
 
 [[files]]
 file = "kubejs/server_scripts/act4_convergence.js"
-hash = "4d02f7fe20e5fd807608436bfaab55b93c2696d239fc271c61dbe806559c27a5"
+hash = "3537af77a722799857983eb31fe0aac886deab945fe8f70e75ba735b2f47d97e"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic.js"
-hash = "e966ce6c800c81cccc7d9c72fa9a44d25dcd96174d35bc1e966eb3a74cd132f8"
+hash = "13431887a08a64bdb44b6d21cc4ac6a68c3472583dd2592675e1a3e8981b902e"
 
 [[files]]
 file = "kubejs/server_scripts/act4_magic_tech.js"
-hash = "7da6d1ba31165c29939bd0564912f913e0dc55990cdcba78a50596db7cc899d1"
+hash = "ccc8215e5adae50cd382d379bcc62ba7fb4d378e5f075c5eb82eed61edab463b"
 
 [[files]]
 file = "kubejs/server_scripts/act4_nether.js"
-hash = "d5f10f1aa6ed4152a45851ced3cf743e459aff532b495ae6f521ac201a35421c"
+hash = "47de4b30d066140008f659fbc380691f5cdfe5a986cc612b088a93545a3ad9c0"
 
 [[files]]
 file = "kubejs/server_scripts/act5_blaze.js"
-hash = "2c0a4b5d15b79c2e237299da91391df4f3ff34f8fa3a68722042bd8a02c0ce05"
+hash = "a80664cfb34c69b95fe2efdd64793ce50ce2c06c5f7459afc2d43ffedd5ae8f8"
 
 [[files]]
 file = "kubejs/server_scripts/act5_draconic.js"
-hash = "0e1038b1017afaa8c32e9608d8ce021e16158033c720fce79880d09f40dea146"
+hash = "ca0baf2663f01c9e19c5cbe7746f496e43d960ca33b47446c3c2f17c103931e6"
 
 [[files]]
 file = "kubejs/server_scripts/act5_dungeon_loot.js"
-hash = "7055552adb7639c13e3f27a51c4dfc839c02fbf22fc5bc0e2cc278f5c86c3fdc"
+hash = "4128fbcf3e9f62e05f103242b5ebbc879cb96e958ba9e5f6307ab4dda5472c06"
 
 [[files]]
 file = "kubejs/server_scripts/act5_forge_board.js"
-hash = "4ac95fd1253723c71e4ae816f7d35f90d2a64f4e7ede6402228b43a6c542803c"
+hash = "12d99e4e679ec2c1717e7986573a15c8f904532c4876203b8a545b3edf0db53d"
 
 [[files]]
 file = "kubejs/server_scripts/act5_power.js"
-hash = "8d63e3e74edf31fac52e471aed59fb427de0052b7e4f7fd270b2a6fe7fab7fd2"
+hash = "8c9f3fb6fc1bc7142bffb92ce2b762f78afd053d7dc13085f8531ca01ba71a55"
 
 [[files]]
 file = "kubejs/server_scripts/act6_draconic.js"
-hash = "0f3eed1b47bc28273d7548750ab0fd1fb9d8faf363cd2cafc1b134d27cb157ea"
+hash = "bd0936f55803cae36cd087da155fa6574647840dc607c144619faed2328423bf"
 
 [[files]]
 file = "kubejs/server_scripts/act6_end.js"
-hash = "7f9019539573208958d13ae08360d6022fe4298ed30c9a4e855302ce13901267"
+hash = "1d3bfd18affe6d52d8646fc066519c330b5e10cd163d70c19837b24e731b3a18"
 
 [[files]]
 file = "kubejs/server_scripts/act6_links.js"
-hash = "f48f37d5f44c213c733de3aa214227f2756ad879d1797ea879d80979559a0ac2"
+hash = "1c8b281a073cdfdfc6843ea421a1656e2f5ecbb252cb76482288cfbdc94402ae"
 
 [[files]]
 file = "kubejs/server_scripts/act6_postgame.js"
-hash = "928a20e252f1d1ef11e0783f41f0420041545c6bed3725c7b95c507bd017090d"
+hash = "5ae8a5e6fc563178e5f64562dc66a6029a71eff19c9f19802964030dc9d3c670"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_checks.js"
-hash = "d8a3079806f4ed2d6fa90f61095fd7d3834368203f85822e7a041ecd8bcee627"
+hash = "a163b04b77464cc5df30fff52cbecb86273b26232b2660a999d2364201f209c7"
 
 [[files]]
 file = "kubejs/server_scripts/archipelago_deeds.js"
@@ -2726,35 +2726,35 @@ hash = "9a1fc1f8af1aac1fa2d1e47cb9e82f320b38aaae3d1034193054432d36a33d87"
 
 [[files]]
 file = "kubejs/server_scripts/commons.js"
-hash = "079ae7f7761b03cd0bb783042c6b912c1175857a6cc663fbf4aa40f05e030fae"
+hash = "f015a239e76c2e8e8ad2b8a4d7eeedbb089c2f74b6e305d45f48bb9f1e270f11"
 
 [[files]]
 file = "kubejs/server_scripts/coop_hub.js"
-hash = "d43dc10a0c572706a22c81509794d0f3bb0e120acd295ff69ae8f7e218883cb2"
+hash = "44c2d550e04038bc8fe2eff56972503e190e440a2557d8daed3c5ac3fbfe12bf"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_bosses.js"
-hash = "dc2a8d9f07ca5f1770692767059b72dbd42a350c142bccf693bdaeec1b1345f3"
+hash = "3a0ee042816d26864640a070ff65ec26c4bf3c794ff6c470c26a5a4ca744f49a"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_gates.js"
-hash = "5eba8a859c4ba943eeefb96d5ae26e6f7a6c37ad106ddd1cda38008c7b2ea126"
+hash = "082beb6de314448b2b2c42e5d7ddb92c3a115d6fcb43e774e7522cc0e578850d"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_melting.js"
-hash = "af1cc9ce6da618b384ebe487c91aa1b17b825e003a585c9c7b8a8da6e0cbd1d9"
+hash = "33f6567a86a9006f89e7eaeb5fb095795c257bff81cf844f2d691897dd3e4154"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_selftest.js"
-hash = "43421e260b4e31e447d5f7ca4f1a5d82f2faa545ef9bf2833e75ba3e2ebd16d9"
+hash = "e3225acfe187a1b5d82d45d2dc16753c58769c24faec97bf4444fa950aae6f72"
 
 [[files]]
 file = "kubejs/server_scripts/creatures_spawns.js"
-hash = "c319b7f5d7b95a3832d69d33386fa0cce810e023f841d6382439bbeb406da3d0"
+hash = "10568762769ca80b1a14e2ff9ea8f1043a4b114302aef755a1230ba795a430dc"
 
 [[files]]
 file = "kubejs/server_scripts/dungeons_loot.js"
-hash = "2388d3d16fab7bdb74165ffffd5f18c8f681a80bca682be61a8104fbdbb30183"
+hash = "fb47638f5950eb862236609b5a062fc57aeb8f510ef3a551d7cb361b5ecc1d25"
 
 [[files]]
 file = "kubejs/server_scripts/end_biomes.js"
@@ -2762,7 +2762,7 @@ hash = "341cd55206f3d7893efb17a2ba2b7f725a8327d9be0154ea52c9186997257196"
 
 [[files]]
 file = "kubejs/server_scripts/gates_resilience.js"
-hash = "48965fef620db442bda996d9840c4e86c5c1107e3750f8f2aed78ad73dd86a22"
+hash = "a504186c442c4e1f9f2996cfdc6fe780fad3cff516cb56c2e7c5d19b773fd233"
 
 [[files]]
 file = "kubejs/server_scripts/graves.js"
@@ -2774,11 +2774,11 @@ hash = "29bc17963a70da482bd1142358ab1d2e8526fc3ced839f00f302ae714314a031"
 
 [[files]]
 file = "kubejs/server_scripts/integration_review.js"
-hash = "3b9e6b1634da2e8430788be44fba3d88115811c14bf829463f143bf444ee358b"
+hash = "9d005d7b18bc6512ee3728b286a17c478f1560c6ab431f0e5e3a2d842be84d92"
 
 [[files]]
 file = "kubejs/server_scripts/island_birthday.js"
-hash = "aaa2af844fdd53b9421ef0a067690cad01c74df269ffde199cf2e9b3e352e627"
+hash = "187bb081745958b1109141c1dbd154a9b1f6e6ef7793d93b874024bbf3aaf383"
 
 [[files]]
 file = "kubejs/server_scripts/island_teams.js"
@@ -2786,55 +2786,55 @@ hash = "f4199771cbb539c8eb434f624a4b1734613e795cbc7fe036a8c8e6f3070f9453"
 
 [[files]]
 file = "kubejs/server_scripts/islands/lighthouse.js"
-hash = "f7df97b15ae328454b4d8db05c6d6dd4e12dcf0ef5649d11a1e98c6573a463d1"
+hash = "808efac6fc5426686d30dec3729891e112d784eae4fb00d8c3a5638c9e0c5855"
 
 [[files]]
 file = "kubejs/server_scripts/jukebox.js"
-hash = "7cb76a1835a77c012af72518a25df1e2331ced0b5567956f0810d64b0f3c1e5e"
+hash = "a54144ad3ccc0ead289afc62f2af095707de09b305c216f7b637a04886fbc5b4"
 
 [[files]]
 file = "kubejs/server_scripts/lighthouses.js"
-hash = "212bb19d57b13fda0402f12a6e84486f1edd3c87c3e5a6d26cd7490ce129bb1b"
+hash = "db7e0725fd0e9fd251f59327e64642b8af33d00411c013c82a8dd44b415ffef9"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"
-hash = "1b741ffea8f822395253bfb1bf2baf7738ac2dc52a03ab9f1b848fc74e70d4bc"
+hash = "f827d9bfc17c5035206b8fb892e411453d77fa91488b007e306842ae3b3893a0"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album_data.js"
-hash = "cf5c578280e3170556d95ae9c0c5e3e014d05f7c65c6edb6ca3a3ee5b415ea50"
+hash = "fca970602c6e6f9982d5f3903740b79dcbd07e09dd44d514c1a8befaeb29f6ea"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/core.js"
-hash = "2c3777eaa1a2714030992cf9ebebbf56bfd2a59ce2e7e07324488ecb82d28593"
+hash = "6f11a56e6651fde453b378d72cdd81ce7ea1b733a864392d558d72945fda3626"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/guide.js"
-hash = "f84c6864ad4bd60b57ca4aad3ce7648558d6f963a8295398a5199bbc86d504a1"
+hash = "4eac6c8f116db8c3b3af6fe711347073571a3cd8beee480d26825986e7ac42de"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/journey.js"
-hash = "e85ec0b58a028e4db499966b2bdf98300a50ba08fb5234baa50654017ab065c9"
+hash = "b9d19fddc23be10e6c68ed72a3c784f2b5b0428781ad2408a697131a84b3c110"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/onboarding.js"
-hash = "9c28c38bb5fc7f6d62b5a52751113652606de0605d9765e1e7b9f4af4247b872"
+hash = "6305b8e72b1a9af2405caa6e2d8630409c087e3bcdddb4cc469d4d4af5bb4c74"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/quest_ids.js"
-hash = "9b359d55f0b74fffb2f0ff0fb6190ba3c7b257312b5d97afcfb4a61712486bb2"
+hash = "de73c1455c2dad6eaf9ee84fc436a793d8ab02c8d8f238ba3ed90f5108838850"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/rewards.js"
-hash = "78d2930ed38b32cf6e606fca821a641059b0f73e893033397e1f6fbd82c6bf8d"
+hash = "f88aeb05492e6a58ee6fd0612cc89a111e81c2983f87f767018bff9b31ce411e"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/triggers.js"
-hash = "8b4ec8c4a954682185a7e17dc4e144db5137234594f3f8a7ff7c67fd057ca3c1"
+hash = "d1024d88c15f59304f58c8d4bdbeaea32a1a4247f0bcc7f0f0b455c90206445d"
 
 [[files]]
 file = "kubejs/server_scripts/mod_entry_gates.js"
-hash = "ab5eb8cc818f6da3abeafbb524dcc95975aa36631f2e970d7edf8abc1ffa3a37"
+hash = "a164fc46709f4af801e4ee368dd3070899f92a5ce829af1cfb903c5ad28907f4"
 
 [[files]]
 file = "kubejs/server_scripts/nether_biomes.js"
@@ -2842,15 +2842,15 @@ hash = "3b1a5d97fd8a736617338cf47df1bc62b4e6bc2cac228c7285da96abb02bcd73"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_almanac.js"
-hash = "84e16e65fa14f955510ecf26f740ca10e1d3ba1172b0cbb2cca70c8487a5415b"
+hash = "7923586ef56d88a0b3d398446f2dd618d7d0addbee7fb7d9106d3628dd556c9b"
 
 [[files]]
 file = "kubejs/server_scripts/seasons_kitchen.js"
-hash = "2956efe3821904f7f7b304bb78e185947eeacb2f28a5629a7c465a0990c004f6"
+hash = "f1cd197de188fc935c11691fb63023cef21bc1854c0333d1c384f3483ef667e5"
 
 [[files]]
 file = "kubejs/server_scripts/sky_hud.js"
-hash = "cba79e21902c6fe7bf5e3f5fff0ddfa59a09c92a42c85bf4d21500dccf3f1e48"
+hash = "25268eccb07985ae207771e81db793b5600d6700fb767881ddd74a13b2ddc81f"
 
 [[files]]
 file = "kubejs/server_scripts/void_rescue.js"
@@ -2862,31 +2862,31 @@ hash = "725b679a13a253913f4831b1c55d3db0f9dd6b3bfa4cf0f26a2b7e0421a6e3af"
 
 [[files]]
 file = "kubejs/server_scripts/wilds_flight.js"
-hash = "93eb4d2528b8cfe001aebfaef4ba8fd9161158702ecddb35e9cdee75e46c3d27"
+hash = "6e46136c8890adfcab0f6628436ddb35c7e19e076cccab0154a1c64f42f76c3e"
 
 [[files]]
 file = "kubejs/server_scripts/wilds_guides.js"
-hash = "16ab249af4deff2aaa6a682fbee5617b84d961f83b5ad331e432a6d41d64079d"
+hash = "2d41bd595db004649efd3de4835fa8da916297742c9c881cc11a8d2f6232cc57"
 
 [[files]]
 file = "kubejs/server_scripts/wilds_loot.js"
-hash = "7806c788ce991a0100159838e3553ef9c7a0f460d13084f789578dc01679a45f"
+hash = "9212feab9d04211c0a87280f0db9f182b1d613be56fe8ccf7b7e83aaec0deb0f"
 
 [[files]]
 file = "kubejs/server_scripts/wilds_paths.js"
-hash = "f906e8adac2bf4265e69fa817cefb8b36d97885adb24be0f65b8706c40f9082c"
+hash = "291ae6265203f7730178fab0958e7ff74ab0d82a0e75df8c0a06ea78b9af5949"
 
 [[files]]
 file = "kubejs/server_scripts/wilds_structures.js"
-hash = "09b6603ea5aec0581a52a610c4866e7aa224d9e6dc6bd9d852163caf738d07f0"
+hash = "438fc072436ee6e5a1d3d16f68533f6fc49c300237fb084b3106d34881232b50"
 
 [[files]]
 file = "kubejs/server_scripts/wish_night.js"
-hash = "5c3175d2ba12355ec873d66eced0d55225306e51d3faa2ec041d5a73f4d82f64"
+hash = "f2ec9fcca61fc329813df4a632ea76b5c9c37d7e9b481e3044fa4f2ac01e7eca"
 
 [[files]]
 file = "kubejs/server_scripts/world_map.js"
-hash = "22c8f3307a98bc85ddd5a1f143bf61b7bf9ae75de07076ab67add91b2eeac82b"
+hash = "aa9420a0fd7451e8bafeab603439365041108387baca72b96547387febe0b44f"
 
 [[files]]
 file = "kubejs/server_scripts/world_wilds.js"
@@ -2894,7 +2894,7 @@ hash = "f4073b43df3ad3070ee07d34a87df3205b27e99694e35e84c0a2cc0593f47edd"
 
 [[files]]
 file = "kubejs/startup_scripts/act1_items.js"
-hash = "14307a0f97a2b3088cc156dc1b839ab0429672ebe61fe5caac8c7ab91456e449"
+hash = "d4a89ce91da8aa79220f1c486cc675fa72cedecddc090cbfb0a3fd61bebb2f45"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_botania_gear.js"
@@ -2902,7 +2902,7 @@ hash = "0d66ccfa5576183eecf39d67823caded0db577aa096138c5c392e2cb51909a2e"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_items.js"
-hash = "587a78589b9d9fd5a3dcc19a0dff2c374416ea8449aea79c177775b9cff87e14"
+hash = "5efcf9be211dac8af3d36f38a6c2f84e1cc9bdd9ed2dbf897a63d14159a3b16c"
 
 [[files]]
 file = "kubejs/startup_scripts/act3_trades.js"
@@ -2910,7 +2910,7 @@ hash = "7c147517e7278917bf847bff1612777e832998779e449100ad3af3c477780faf"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_items.js"
-hash = "a36798e44a981b23ff44b7c21a0c9e06d3a11f5d8368c73115c58576cd3a3a50"
+hash = "17206a9d5791222ad7b82d45ba31b70f0168fb133fed6eadb75c32412fbc4e85"
 
 [[files]]
 file = "kubejs/startup_scripts/act4_spellbooks_attributes.js"
@@ -2922,31 +2922,31 @@ hash = "b614517a3b7cea4a69264af6a2be9898c613c6fbdcb9a81e1fbd4906c4b44aab"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_draconic.js"
-hash = "edfa007a340fa3eccdc3b2bce9c3d7613a43676caf8a98f0d1959d415cc38cb0"
+hash = "695c8fe3cec572e9575f30895d97c0cc97a231f0f1bea6cd10141d7e0edc021c"
 
 [[files]]
 file = "kubejs/startup_scripts/act5_end_seal.js"
-hash = "9583195bb7d094a0f56700de1c6374c1f062c9cefc2a014e31acb67528d30874"
+hash = "debbcc68892263c2ec0ea1a3ba37215565b11e2e6d20203595fbdf46a149a37f"
 
 [[files]]
 file = "kubejs/startup_scripts/act6_draconic.js"
-hash = "489bc54e1e73385012ce10a37094ef051c05d19de1a065aaed42b8f7800d4d3a"
+hash = "c7d97b9b6e5380083b20930b0e174e30ebd8592b3f057cee9fc8a65126ea8e4f"
 
 [[files]]
 file = "kubejs/startup_scripts/act6_island_guard.js"
-hash = "8a227f2dd684fff1855bf2be89d7e2eb57051520df741b28977d146178f991b0"
+hash = "edd01a612d192e3cea1c70e465a1cdc892ad7bcf9cf5bd8ff08a82b31580b73c"
 
 [[files]]
 file = "kubejs/startup_scripts/commons_guard.js"
-hash = "a3bfd516565b7c4d5c707d10d9f5e130252122dcf4b71e30bfdc403b6cc51d77"
+hash = "1fab86f141f9bbd19ee0350e0d55345e84d05f3bbff6b05dc5995ab543d50b04"
 
 [[files]]
 file = "kubejs/startup_scripts/coop_events.js"
-hash = "e294848b84a1955c9f7e913e0d9764f5656891793decd6638eb024652cee7e08"
+hash = "52033500fc260b798e5ff9266b5f6466de80a8ab2a18a9cef09924e3f256ad0b"
 
 [[files]]
 file = "kubejs/startup_scripts/creatures_items.js"
-hash = "45c024ef55b0ff928a855c372b029ae6d9bd5c0511c14c5a92d95f59917731a2"
+hash = "d82f362bf0079eba7867fb18a5b88a88ade1c267b4f7530bf23d7a5974b53d5a"
 
 [[files]]
 file = "kubejs/startup_scripts/gates_events.js"
@@ -2954,7 +2954,7 @@ hash = "ace96ff984ba391a5fbebf42b8d9e9fd37f9edf7194275e6c433e8ab0f490753"
 
 [[files]]
 file = "kubejs/startup_scripts/jukebox.js"
-hash = "4637bd5c1b9baf576ec532c8ba4ac91cbcfa74c3477733d62c5d4a36b664c158"
+hash = "ad2c4e8a15a3bde3a4c51be50141ebbc057fdc83392c35ece6559d50cac75221"
 
 [[files]]
 file = "kubejs/startup_scripts/jukebox_data.js"
@@ -2966,19 +2966,19 @@ hash = "135fc719785d855c06841a404152e2e2050aad2eaec3e809001fbd46660b06af"
 
 [[files]]
 file = "kubejs/startup_scripts/little_star_blocks.js"
-hash = "75b84df6ba2c3bcc192d43bfc73bde98e63c60526b724e8e7993474dbaa63288"
+hash = "52f31717938cb0ea431ad143d02769f2a7b00f41f49959d4a0fa9266e3065037"
 
 [[files]]
 file = "kubejs/startup_scripts/nether_seal.js"
-hash = "7899550b05efb6dd7197c3c3231eea9b12ef1fde6b49dc218e9063696f17deee"
+hash = "19f97c38f4c6ab5881a582b811bd3d5c0034883f008af40285f865383351737c"
 
 [[files]]
 file = "kubejs/startup_scripts/wilds_flight.js"
-hash = "37248b617a38df22ad21501382154734135565359ea4e8f1d4629a4f2c8d19c2"
+hash = "3852bd1f0ad7fd2c4997c462e96bbc840e6881b8539391afd708344396175d8c"
 
 [[files]]
 file = "kubejs/startup_scripts/wilds_items.js"
-hash = "3b3f8600cb2a313a0605cc899400e43bad9e52fb0ace84e7c94e88e04b5f0364"
+hash = "f53f8d0cddad5e167286133544178687d956a2e80a3a534aff63387d40769b68"
 
 [[files]]
 file = "mods/ae2.pw.toml"

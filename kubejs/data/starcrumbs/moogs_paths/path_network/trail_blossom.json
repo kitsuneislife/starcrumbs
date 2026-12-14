@@ -1,0 +1,17 @@
+{
+  "path_type": "starcrumbs:trail_blossom",
+  "biomes": "#starcrumbs:paths/blossom",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "starcrumbs:blossom_roadside",
+    "starcrumbs:signs_cherry"
+  ],
+  "feature_decorator_sets": [
+    "starcrumbs:petals"
+  ],
+  "bush_decorator_sets": [
+    "starcrumbs:cherry_bushes"
+  ]
+}
+

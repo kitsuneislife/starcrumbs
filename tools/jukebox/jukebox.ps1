@@ -48,10 +48,10 @@ function Read-Discs {
 function Add-DiscText($data) {
   foreach ($d in $data.discs) {
     $where = "discs.jsonc $($d.id)"
-    [void](Add-Text "item.modpack.disc_$($d.id)" ([pscustomobject]@{ en = 'Starlit Record'; pt = 'Disco Estrelado' }) $where $false)
+    [void](Add-Text "item.starcrumbs.disc_$($d.id)" ([pscustomobject]@{ en = 'Starlit Record'; pt = 'Disco Estrelado' }) $where $false)
     $desc = "$($d.artist) - $($d.title)"
-    [void](Add-Text "item.modpack.disc_$($d.id).desc" ([pscustomobject]@{ en = $desc; pt = $desc }) $where $false)
-    [void](Add-Text "modpack.littlestar.disc.$($d.id)" $d.line $where $false)
+    [void](Add-Text "item.starcrumbs.disc_$($d.id).desc" ([pscustomobject]@{ en = $desc; pt = $desc }) $where $false)
+    [void](Add-Text "starcrumbs.littlestar.disc.$($d.id)" $d.line $where $false)
   }
 }
 
@@ -124,7 +124,7 @@ function Get-DiscGrid([string]$motif) {
 }
 
 function Write-JukeboxArt($data, [string]$root) {
-  $tex = Join-Path $root 'kubejs/assets/modpack/textures'
+  $tex = Join-Path $root 'kubejs/assets/starcrumbs/textures'
   foreach ($d in $data.discs) {
     $pal = @{ O = '#3B2A4A'; D = '#2B2F5E'; G = '#3E4580'; H = '#B8A1E3'; C = '#3B2A4A'; L = $d.colors[0]; M = $d.colors[1]; S = $d.colors[2] }
     Write-JukeboxGrid (Join-Path $tex "item/disc_$($d.id).png") (Get-DiscGrid $d.motif) $pal

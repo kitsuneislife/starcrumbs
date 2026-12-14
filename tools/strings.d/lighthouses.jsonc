@@ -2,16 +2,16 @@
 // tools/islands/lighthouse.txt). Sign lines hold about 15 characters; the
 // Littlestar line is a key moment, so 50 characters at most.
 {
-  "modpack.lighthouse.name.north": { "en": "North Light", "pt": "Farol do Norte" },
-  "modpack.lighthouse.name.east": { "en": "East Light", "pt": "Farol do Leste" },
-  "modpack.lighthouse.name.south": { "en": "South Light", "pt": "Farol do Sul" },
-  "modpack.lighthouse.name.west": { "en": "West Light", "pt": "Farol do Oeste" },
-  "modpack.lighthouse.sign.3": { "en": "Its stone sails", "pt": "Sua pedra leva" },
-  "modpack.lighthouse.sign.4": { "en": "to the Wilds", "pt": "às Selvagens" },
-  "modpack.lighthouse.locked": { "en": "The lighthouse sleeps. Its door to the Wilds wakes with Act II (quest \"The Lighthouse Keeper\").", "pt": "O farol dorme. A porta para as Terras Selvagens acorda com o Ato II (missão \"O Faroleiro\")." },
-  "modpack.lighthouse.searching": { "en": "The lighthouse is still looking for safe ground out there. Try again in a minute.", "pt": "O farol ainda procura chão seguro lá fora. Tente de novo em um minuto." },
-  "modpack.lighthouse.protected": { "en": "The lighthouse keeps itself. Build around it, not on it.", "pt": "O farol se cuida sozinho. Construa em volta, não nele." },
-  "modpack.lighthouse.arrived": { "en": "The %s carried you to the Wilds. Any waystone brings you home.", "pt": "O %s levou você às Terras Selvagens. Qualquer pedra-guia traz você de volta." },
-  "modpack.lighthouse.shower": { "en": "Stars are falling here tonight!", "pt": "Estão caindo estrelas aqui esta noite!" },
-  "modpack.lighthouse.star.unlocked": { "en": "The lighthouse woke! Its stone goes far.", "pt": "O farol acordou! A pedra dele vai longe." }
+  "starcrumbs.lighthouse.name.north": { "en": "North Light", "pt": "Farol do Norte" },
+  "starcrumbs.lighthouse.name.east": { "en": "East Light", "pt": "Farol do Leste" },
+  "starcrumbs.lighthouse.name.south": { "en": "South Light", "pt": "Farol do Sul" },
+  "starcrumbs.lighthouse.name.west": { "en": "West Light", "pt": "Farol do Oeste" },
+  "starcrumbs.lighthouse.sign.3": { "en": "Its stone sails", "pt": "Sua pedra leva" },
+  "starcrumbs.lighthouse.sign.4": { "en": "to the Wilds", "pt": "às Selvagens" },
+  "starcrumbs.lighthouse.locked": { "en": "The lighthouse sleeps. Its door to the Wilds wakes with Act II (quest \"The Lighthouse Keeper\").", "pt": "O farol dorme. A porta para as Terras Selvagens acorda com o Ato II (missão \"O Faroleiro\")." },
+  "starcrumbs.lighthouse.searching": { "en": "The lighthouse is still looking for safe ground out there. Try again in a minute.", "pt": "O farol ainda procura chão seguro lá fora. Tente de novo em um minuto." },
+  "starcrumbs.lighthouse.protected": { "en": "The lighthouse keeps itself. Build around it, not on it.", "pt": "O farol se cuida sozinho. Construa em volta, não nele." },
+  "starcrumbs.lighthouse.arrived": { "en": "The %s carried you to the Wilds. Any waystone brings you home.", "pt": "O %s levou você às Terras Selvagens. Qualquer pedra-guia traz você de volta." },
+  "starcrumbs.lighthouse.shower": { "en": "Stars are falling here tonight!", "pt": "Estão caindo estrelas aqui esta noite!" },
+  "starcrumbs.lighthouse.star.unlocked": { "en": "The lighthouse woke! Its stone goes far.", "pt": "O farol acordou! A pedra dele vai longe." }
 }

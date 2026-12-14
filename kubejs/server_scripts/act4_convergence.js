@@ -12,7 +12,7 @@
 //     blast furnace turns into mithril scrap (its melting needs blazing blood).
 // Nothing spawns and no block changes, so the island guard has nothing to
 // guard. Sleeping through the night ends it early, which is the players' call.
-// The scoreboard modpack_convergence mirrors the state for the console test
+// The scoreboard starcrumbs_convergence mirrors the state for the console test
 // in tools/tests/act4.txt: #active 0 or 1, #serial (convergences so far).
 let L14_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 let L14_CONV_STAGE = 'arcane_convergence'
@@ -67,13 +67,13 @@ function l14ConvTick(server) {
   let was = conv.getBoolean('active')
   if (active && !was) {
     conv.putInt('serial', conv.getInt('serial') + 1)
-    l14Announce(server, 'modpack.act4.convergence', 'light_purple')
+    l14Announce(server, 'starcrumbs.act4.convergence', 'light_purple')
   } else if (!active && was) {
-    server.players.forEach(p => global.littleStar.say(p, 'modpack.act4.convergence.end', [], { mood: 'sleepy' }))
+    server.players.forEach(p => global.littleStar.say(p, 'starcrumbs.act4.convergence.end', [], { mood: 'sleepy' }))
   }
   conv.putBoolean('active', active)
-  server.runCommandSilent(`scoreboard players set #active modpack_convergence ${active ? 1 : 0}`)
-  server.runCommandSilent(`scoreboard players set #serial modpack_convergence ${conv.getInt('serial')}`)
+  server.runCommandSilent(`scoreboard players set #active starcrumbs_convergence ${active ? 1 : 0}`)
+  server.runCommandSilent(`scoreboard players set #serial starcrumbs_convergence ${conv.getInt('serial')}`)
   let claims = conv.getCompound('claims')
   server.players.forEach(p => {
     try {
@@ -93,7 +93,7 @@ function l14SafeTick(server) {
 }
 
 ServerEvents.loaded(event => {
-  event.server.runCommandSilent('scoreboard objectives add modpack_convergence dummy')
+  event.server.runCommandSilent('scoreboard objectives add starcrumbs_convergence dummy')
   l14SafeTick(event.server)
 })
 PlayerEvents.loggedIn(event => l14SafeTick(event.server))

@@ -38,12 +38,12 @@ ForgeEvents.onEvent('de.melanx.skyblockbuilder.events.SkyblockVisitEvent', event
     if (!player.hasPermissions(2) && !team.allowsVisits()) return
     let server = player.getServer()
     if (coopStage(player, 'coop_visitor')) {
-      player.tell(Text.translate('modpack.coop.visit.guest', String(team.getName())).gold())
+      player.tell(Text.translate('starcrumbs.coop.visit.guest', String(team.getName())).gold())
     }
     server.getPlayerList().getPlayers().forEach(member => {
       if (!team.hasPlayer(member)) return
       coopStage(member, 'coop_host')
-      member.tell(Text.translate('modpack.coop.visit.host', player.getName().getString()).gold())
+      member.tell(Text.translate('starcrumbs.coop.visit.host', player.getName().getString()).gold())
     })
   } catch (err) {
     console.error(`coop: visit handler failed: ${err}`)
@@ -74,7 +74,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingConversionEven
     if (pig.level.isClientSide() || String(pig.getEncodeId()) != 'minecraft:pig') return
     if (String(outcome.getEncodeId()) != 'minecraft:zombified_piglin') return
     let server = pig.getServer()
-    server.runCommandSilent('scoreboard players add #storm_gold modpack_l6 1')
+    server.runCommandSilent('scoreboard players add #storm_gold starcrumbs_l6 1')
 
     let pos = pig.blockPosition()
     let dim = String(pig.level.dimension)
@@ -91,7 +91,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingConversionEven
       players.forEach(member => {
         if (!island.hasPlayer(member)) return
         if (coopStage(member, 'coop_storm_night')) {
-          member.tell(Text.translate('modpack.coop.storm_night', keeper.getName().getString(), smelter.getName().getString()).gold())
+          member.tell(Text.translate('starcrumbs.coop.storm_night', keeper.getName().getString(), smelter.getName().getString()).gold())
         }
       })
     })

@@ -1,353 +1,353 @@
 {
-	id: "6F86284E1A7EE9DC"
+	id: "0BF5C452B690DCBB"
 	filename: "act1_spark"
 	group: ""
 	order_index: 1
 	icon: "tconstruct:seared_melter"
-	title: "{modpack.chapter.act1_spark.title}"
-	subtitle: ["{modpack.chapter.act1_spark.subtitle}"]
+	title: "{starcrumbs.chapter.act1_spark.title}"
+	subtitle: ["{starcrumbs.chapter.act1_spark.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "55A9E4E2ABDA0B46"
+			id: "21E5CE9EB563CACE"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:grass_block"
-			title: "{modpack.quest.act1_spark.home.title}"
-			description: ["{modpack.quest.act1_spark.home.desc0}", "{modpack.quest.act1_spark.home.desc1}", "{modpack.quest.act1_spark.home.desc2}", "{modpack.quest.act1_spark.home.desc3}", "{modpack.quest.act1_spark.home.desc4}", "", "{modpack.quest.act1_spark.home.desc6}"]
-			dependencies: ["14687BAD28151243"]
-			tasks: [{ id: "37CE630958BF40C0", type: "checkmark" }]
-			rewards: [{ id: "2A3A117613746CF4", type: "xp", xp: 10 }]
+			title: "{starcrumbs.quest.act1_spark.home.title}"
+			description: ["{starcrumbs.quest.act1_spark.home.desc0}", "{starcrumbs.quest.act1_spark.home.desc1}", "{starcrumbs.quest.act1_spark.home.desc2}", "{starcrumbs.quest.act1_spark.home.desc3}", "{starcrumbs.quest.act1_spark.home.desc4}", "", "{starcrumbs.quest.act1_spark.home.desc6}"]
+			dependencies: ["34F92A4173A5D7BD"]
+			tasks: [{ id: "42036F2F4A6C7BA9", type: "checkmark" }]
+			rewards: [{ id: "6A74033823C05007", type: "xp", xp: 10 }]
 		}
 		{
-			id: "58DE25D4F63EB3F8"
+			id: "0B7C5BB31946760B"
 			x: 2.0d
 			y: 0.0d
 			icon: "minecraft:oak_log"
-			title: "{modpack.quest.act1_spark.timber.title}"
-			description: ["{modpack.quest.act1_spark.timber.desc0}"]
-			dependencies: ["55A9E4E2ABDA0B46"]
-			tasks: [{ id: "2812DD5E627047A9", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" } }, count: 8L }]
-			rewards: [{ id: "68B50D68781F95FB", type: "item", item: "minecraft:bone_meal", count: 6 }]
+			title: "{starcrumbs.quest.act1_spark.timber.title}"
+			description: ["{starcrumbs.quest.act1_spark.timber.desc0}"]
+			dependencies: ["21E5CE9EB563CACE"]
+			tasks: [{ id: "068BE2636F1315CB", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" } }, count: 8L }]
+			rewards: [{ id: "5B8AB0C0911AC233", type: "item", item: "minecraft:bone_meal", count: 6 }]
 		}
 		{
-			id: "0CF1F2726CB06170"
+			id: "0AF556DD35847A2E"
 			x: 4.0d
 			y: 0.0d
 			icon: "tconstruct:crafting_station"
-			title: "{modpack.quest.act1_spark.station.title}"
-			description: ["{modpack.quest.act1_spark.station.desc0}", "{modpack.quest.act1_spark.station.desc1}"]
-			dependencies: ["58DE25D4F63EB3F8"]
-			tasks: [{ id: "48616A569C9E5C96", type: "item", item: "tconstruct:crafting_station", count: 1L }]
-			rewards: [{ id: "09B1850979FAB201", type: "item", item: "minecraft:chest", count: 1 }, { id: "0BB4FE9E501FE612", type: "item", item: "tconstruct:materials_and_you", count: 1 }]
+			title: "{starcrumbs.quest.act1_spark.station.title}"
+			description: ["{starcrumbs.quest.act1_spark.station.desc0}", "{starcrumbs.quest.act1_spark.station.desc1}"]
+			dependencies: ["0B7C5BB31946760B"]
+			tasks: [{ id: "64CF458E77590DD4", type: "item", item: "tconstruct:crafting_station", count: 1L }]
+			rewards: [{ id: "444DCC00CECB5068", type: "item", item: "minecraft:chest", count: 1 }, { id: "5B94733A4E9A617D", type: "item", item: "tconstruct:materials_and_you", count: 1 }]
 		}
 		{
-			id: "40EB9C568E35D405"
+			id: "6DF1C59C524B37D4"
 			x: 6.0d
 			y: 0.0d
 			icon: "tconstruct:part_builder"
-			title: "{modpack.quest.act1_spark.parts.title}"
-			description: ["{modpack.quest.act1_spark.parts.desc0}", "{modpack.quest.act1_spark.parts.desc1}"]
-			dependencies: ["0CF1F2726CB06170"]
-			tasks: [{ id: "7C2DCFC982ECBC4E", type: "item", item: "tconstruct:part_builder", count: 1L }, { id: "2CE311234E647FBB", type: "item", item: "tconstruct:pattern", count: 4L }]
-			rewards: [{ id: "04EFE46BF48A529A", type: "item", item: "tconstruct:pattern", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.parts.title}"
+			description: ["{starcrumbs.quest.act1_spark.parts.desc0}", "{starcrumbs.quest.act1_spark.parts.desc1}"]
+			dependencies: ["0AF556DD35847A2E"]
+			tasks: [{ id: "7E3779F8153CFBA0", type: "item", item: "tconstruct:part_builder", count: 1L }, { id: "432086F1612774FB", type: "item", item: "tconstruct:pattern", count: 4L }]
+			rewards: [{ id: "25AA5800CD29228E", type: "item", item: "tconstruct:pattern", count: 8 }]
 		}
 		{
-			id: "65491E4F009BAF86"
+			id: "3C4C35AAD33CB337"
 			x: 8.0d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:pickaxe"
-			title: "{modpack.quest.act1_spark.first_tool.title}"
-			description: ["{modpack.quest.act1_spark.first_tool.desc0}", "{modpack.quest.act1_spark.first_tool.desc1}", "{modpack.quest.act1_spark.first_tool.desc2}"]
-			dependencies: ["40EB9C568E35D405"]
-			tasks: [{ id: "13667D46445B5E1E", type: "item", item: "tconstruct:tinker_station", count: 1L }, { id: "2AEDB294371E8F3A", type: "item", item: "tconstruct:pickaxe", count: 1L, match_nbt: false }]
-			rewards: [{ id: "5212857806171BE9", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act1_spark.first_tool.title}"
+			description: ["{starcrumbs.quest.act1_spark.first_tool.desc0}", "{starcrumbs.quest.act1_spark.first_tool.desc1}", "{starcrumbs.quest.act1_spark.first_tool.desc2}"]
+			dependencies: ["6DF1C59C524B37D4"]
+			tasks: [{ id: "2565AB5250D59D34", type: "item", item: "tconstruct:tinker_station", count: 1L }, { id: "2978EE61F9120517", type: "item", item: "tconstruct:pickaxe", count: 1L, match_nbt: false }]
+			rewards: [{ id: "4F8DD70E91BEC37F", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "17D08F7165326AA7"
+			id: "57ED41E59B5D0195"
 			x: 8.0d
 			y: 2.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "minecraft:cobblestone"
-			title: "{modpack.quest.act1_spark.cobble.title}"
-			description: ["{modpack.quest.act1_spark.cobble.desc0}", "", "{modpack.quest.act1_spark.cobble.desc2}"]
-			dependencies: ["65491E4F009BAF86"]
-			tasks: [{ id: "2AF628826EED17C4", type: "item", item: "minecraft:cobblestone", count: 64L }]
-			rewards: [{ id: "6E208520C56DE33B", type: "item", item: "minecraft:lava_bucket", count: 1 }]
+			title: "{starcrumbs.quest.act1_spark.cobble.title}"
+			description: ["{starcrumbs.quest.act1_spark.cobble.desc0}", "", "{starcrumbs.quest.act1_spark.cobble.desc2}"]
+			dependencies: ["3C4C35AAD33CB337"]
+			tasks: [{ id: "2A64884D0B09E3C9", type: "item", item: "minecraft:cobblestone", count: 64L }]
+			rewards: [{ id: "173FB8F8D7EF5D78", type: "item", item: "minecraft:lava_bucket", count: 1 }]
 		}
 		{
-			id: "7AFB9C218F5D1125"
+			id: "7F27F25409A4D71F"
 			x: 6.0d
 			y: 2.5d
 			icon: "minecraft:furnace"
-			title: "{modpack.quest.act1_spark.stone.title}"
-			description: ["{modpack.quest.act1_spark.stone.desc0}"]
-			dependencies: ["17D08F7165326AA7"]
-			tasks: [{ id: "472C6D16B114CC08", type: "item", item: "minecraft:stone", count: 16L }]
-			rewards: [{ id: "356EA37DAC41020A", type: "item", item: "minecraft:charcoal", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.stone.title}"
+			description: ["{starcrumbs.quest.act1_spark.stone.desc0}"]
+			dependencies: ["57ED41E59B5D0195"]
+			tasks: [{ id: "5EF629341DFC6C2A", type: "item", item: "minecraft:stone", count: 16L }]
+			rewards: [{ id: "03BA5BE814E533A2", type: "item", item: "minecraft:charcoal", count: 8 }]
 		}
 		{
-			id: "7F22DD8B436D4F8B"
+			id: "337ABE7271032335"
 			x: 4.0d
 			y: 2.5d
 			icon: "minecraft:stonecutter"
-			title: "{modpack.quest.act1_spark.stonecutter.title}"
-			description: ["{modpack.quest.act1_spark.stonecutter.desc0}", "{modpack.quest.act1_spark.stonecutter.desc1}", "", "{modpack.quest.act1_spark.stonecutter.desc3}"]
-			dependencies: ["7AFB9C218F5D1125"]
-			tasks: [{ id: "5D6C29B94D30671B", type: "item", item: "minecraft:stonecutter", count: 1L }]
-			rewards: [{ id: "6D5ACD499AF06D7B", type: "item", item: "minecraft:flint", count: 4 }]
+			title: "{starcrumbs.quest.act1_spark.stonecutter.title}"
+			description: ["{starcrumbs.quest.act1_spark.stonecutter.desc0}", "{starcrumbs.quest.act1_spark.stonecutter.desc1}", "", "{starcrumbs.quest.act1_spark.stonecutter.desc3}"]
+			dependencies: ["7F27F25409A4D71F"]
+			tasks: [{ id: "4C3092862DE98E93", type: "item", item: "minecraft:stonecutter", count: 1L }]
+			rewards: [{ id: "42C985B0A0424932", type: "item", item: "minecraft:flint", count: 4 }]
 		}
 		{
-			id: "511C16EBBC7BF2E1"
+			id: "72B6A837D35F6BDE"
 			x: 2.0d
 			y: 2.5d
 			icon: "minecraft:sand"
-			title: "{modpack.quest.act1_spark.crushed.title}"
-			description: ["{modpack.quest.act1_spark.crushed.desc0}", "{modpack.quest.act1_spark.crushed.desc1}"]
-			dependencies: ["7F22DD8B436D4F8B"]
-			tasks: [{ id: "1333D34045B59A1B", type: "item", item: "minecraft:gravel", count: 32L }, { id: "2C5D07D66171E649", type: "item", item: "minecraft:sand", count: 32L }]
-			rewards: [{ id: "4007507F339C78C4", type: "xp", xp: 20 }]
+			title: "{starcrumbs.quest.act1_spark.crushed.title}"
+			description: ["{starcrumbs.quest.act1_spark.crushed.desc0}", "{starcrumbs.quest.act1_spark.crushed.desc1}"]
+			dependencies: ["337ABE7271032335"]
+			tasks: [{ id: "4B0AFCC0469BD58C", type: "item", item: "minecraft:gravel", count: 32L }, { id: "0F808059FBD5D3B4", type: "item", item: "minecraft:sand", count: 32L }]
+			rewards: [{ id: "141EFB581C51C4DC", type: "xp", xp: 20 }]
 		}
 		{
-			id: "2AD3DE8BA4C0C462"
+			id: "2EA6D0D0B73298CD"
 			x: 0.0d
 			y: 2.5d
 			icon: "minecraft:glass"
-			title: "{modpack.quest.act1_spark.glass.title}"
-			description: ["{modpack.quest.act1_spark.glass.desc0}"]
-			dependencies: ["511C16EBBC7BF2E1"]
-			tasks: [{ id: "35091ACA85BC46C7", type: "item", item: "minecraft:glass", count: 16L }]
-			rewards: [{ id: "3F0FC3E222C213E0", type: "item", item: "minecraft:glass_bottle", count: 3 }]
+			title: "{starcrumbs.quest.act1_spark.glass.title}"
+			description: ["{starcrumbs.quest.act1_spark.glass.desc0}"]
+			dependencies: ["72B6A837D35F6BDE"]
+			tasks: [{ id: "050F430EBC2BE8B6", type: "item", item: "minecraft:glass", count: 16L }]
+			rewards: [{ id: "2C6491E6F167762C", type: "item", item: "minecraft:glass_bottle", count: 3 }]
 		}
 		{
-			id: "088B00829FC3DBBD"
+			id: "3845D63AA7998B80"
 			x: 0.0d
 			y: 5.0d
 			icon: "minecraft:mud"
-			title: "{modpack.quest.act1_spark.mud.title}"
-			description: ["{modpack.quest.act1_spark.mud.desc0}", "{modpack.quest.act1_spark.mud.desc1}"]
-			dependencies: ["2AD3DE8BA4C0C462"]
-			tasks: [{ id: "3904A1B54E366369", type: "item", item: "minecraft:mud", count: 8L }]
-			rewards: [{ id: "3EE80EB3DBF5DA35", type: "item", item: "minecraft:dirt", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.mud.title}"
+			description: ["{starcrumbs.quest.act1_spark.mud.desc0}", "{starcrumbs.quest.act1_spark.mud.desc1}"]
+			dependencies: ["2EA6D0D0B73298CD"]
+			tasks: [{ id: "1F7D204DD5B3A8BA", type: "item", item: "minecraft:mud", count: 8L }]
+			rewards: [{ id: "1908790D2D889F7B", type: "item", item: "minecraft:dirt", count: 8 }]
 		}
 		{
-			id: "7735760EFC13F374"
+			id: "54FE6C8AE83F7C90"
 			x: 2.0d
 			y: 5.0d
 			icon: "minecraft:clay_ball"
-			title: "{modpack.quest.act1_spark.clay.title}"
-			description: ["{modpack.quest.act1_spark.clay.desc0}"]
-			dependencies: ["088B00829FC3DBBD"]
-			tasks: [{ id: "41ABBB12FE16A149", type: "item", item: "minecraft:clay_ball", count: 16L }]
-			rewards: [{ id: "182956835DE471F0", type: "item", item: "minecraft:clay_ball", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.clay.title}"
+			description: ["{starcrumbs.quest.act1_spark.clay.desc0}"]
+			dependencies: ["3845D63AA7998B80"]
+			tasks: [{ id: "5D84342B84356C3D", type: "item", item: "minecraft:clay_ball", count: 16L }]
+			rewards: [{ id: "703AB5EA460AAEA2", type: "item", item: "minecraft:clay_ball", count: 8 }]
 		}
 		{
-			id: "30C1C547B294E333"
+			id: "7595C00BFE8E293C"
 			x: 4.0d
 			y: 5.0d
 			icon: "tconstruct:grout"
-			title: "{modpack.quest.act1_spark.grout.title}"
-			description: ["{modpack.quest.act1_spark.grout.desc0}"]
-			dependencies: ["7735760EFC13F374", "511C16EBBC7BF2E1"]
-			tasks: [{ id: "039C56B97C889E51", type: "item", item: "tconstruct:grout", count: 32L }]
-			rewards: [{ id: "7692FAE3A135796F", type: "item", item: "tconstruct:grout", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.grout.title}"
+			description: ["{starcrumbs.quest.act1_spark.grout.desc0}"]
+			dependencies: ["54FE6C8AE83F7C90", "72B6A837D35F6BDE"]
+			tasks: [{ id: "776339EF2D51A15F", type: "item", item: "tconstruct:grout", count: 32L }]
+			rewards: [{ id: "5F9AF13C7731ACE2", type: "item", item: "tconstruct:grout", count: 8 }]
 		}
 		{
-			id: "74DE9336B508E9FF"
+			id: "4B3E01AC074AC0AB"
 			x: 6.0d
 			y: 5.0d
 			icon: "tconstruct:seared_brick"
-			title: "{modpack.quest.act1_spark.bricks.title}"
-			description: ["{modpack.quest.act1_spark.bricks.desc0}"]
-			dependencies: ["30C1C547B294E333"]
-			tasks: [{ id: "14690056FB16392A", type: "item", item: "tconstruct:seared_brick", count: 32L }]
-			rewards: [{ id: "314670493C8AEB4D", type: "item", item: "minecraft:charcoal", count: 16 }]
+			title: "{starcrumbs.quest.act1_spark.bricks.title}"
+			description: ["{starcrumbs.quest.act1_spark.bricks.desc0}"]
+			dependencies: ["7595C00BFE8E293C"]
+			tasks: [{ id: "2FBA18E0347FAE4A", type: "item", item: "tconstruct:seared_brick", count: 32L }]
+			rewards: [{ id: "2786903E4A8B0CCE", type: "item", item: "minecraft:charcoal", count: 16 }]
 		}
 		{
-			id: "3E0F2CBC0F8DB624"
+			id: "4D67AFBB0F888905"
 			x: 8.0d
 			y: 5.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:seared_melter"
-			title: "{modpack.quest.act1_spark.melter.title}"
-			description: ["{modpack.quest.act1_spark.melter.desc0}", "", "{modpack.quest.act1_spark.melter.desc2}"]
-			dependencies: ["74DE9336B508E9FF", "2AD3DE8BA4C0C462"]
-			tasks: [{ id: "0D57355075CD2D86", type: "item", item: "tconstruct:seared_heater", count: 1L }, { id: "56240A04581EBFD0", type: "item", item: "tconstruct:seared_melter", count: 1L }]
-			rewards: [{ id: "6943CACA5B75DF27", type: "item", item: "minecraft:copper_ingot", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.melter.title}"
+			description: ["{starcrumbs.quest.act1_spark.melter.desc0}", "", "{starcrumbs.quest.act1_spark.melter.desc2}"]
+			dependencies: ["4B3E01AC074AC0AB", "2EA6D0D0B73298CD"]
+			tasks: [{ id: "02A7539D508081C6", type: "item", item: "tconstruct:seared_heater", count: 1L }, { id: "44D4566CD968ACDB", type: "item", item: "tconstruct:seared_melter", count: 1L }]
+			rewards: [{ id: "7F47B023FBDE3202", type: "item", item: "minecraft:copper_ingot", count: 8 }]
 		}
 		{
-			id: "49DE4207356E3D8C"
+			id: "2E1D9B521E426575"
 			x: 10.0d
 			y: 5.0d
 			icon: "tconstruct:seared_basin"
-			title: "{modpack.quest.act1_spark.casting.title}"
-			description: ["{modpack.quest.act1_spark.casting.desc0}"]
-			dependencies: ["3E0F2CBC0F8DB624"]
-			tasks: [{ id: "3790558718D66392", type: "item", item: "tconstruct:seared_faucet", count: 1L }, { id: "13C41E5058971A1B", type: "item", item: "tconstruct:seared_table", count: 1L }, { id: "156639B25655F7B2", type: "item", item: "tconstruct:seared_basin", count: 1L }]
-			rewards: [{ id: "3565517F1E8C5A2F", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act1_spark.casting.title}"
+			description: ["{starcrumbs.quest.act1_spark.casting.desc0}"]
+			dependencies: ["4D67AFBB0F888905"]
+			tasks: [{ id: "280870B5A5460744", type: "item", item: "tconstruct:seared_faucet", count: 1L }, { id: "157048D393EB06C5", type: "item", item: "tconstruct:seared_table", count: 1L }, { id: "3BD6E0B97177A2C9", type: "item", item: "tconstruct:seared_basin", count: 1L }]
+			rewards: [{ id: "3E70FF7EC1D70AFF", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "1244032429BDCE3E"
+			id: "17F9ADEC7C485095"
 			x: 12.0d
 			y: 5.0d
 			icon: "tconstruct:smeltery_controller"
-			title: "{modpack.quest.act1_spark.controller.title}"
-			description: ["{modpack.quest.act1_spark.controller.desc0}"]
-			dependencies: ["49DE4207356E3D8C"]
-			tasks: [{ id: "5AD1314D8B22A8E2", type: "item", item: "tconstruct:smeltery_controller", count: 1L }]
-			rewards: [{ id: "3F68544B27D641F6", type: "item", item: "tconstruct:seared_bricks", count: 8 }]
+			title: "{starcrumbs.quest.act1_spark.controller.title}"
+			description: ["{starcrumbs.quest.act1_spark.controller.desc0}"]
+			dependencies: ["2E1D9B521E426575"]
+			tasks: [{ id: "029179B521FA7FF6", type: "item", item: "tconstruct:smeltery_controller", count: 1L }]
+			rewards: [{ id: "654E3223D8F7463F", type: "item", item: "tconstruct:seared_bricks", count: 8 }]
 		}
 		{
-			id: "2200197409C56117"
+			id: "4385149671784421"
 			x: 14.5d
 			y: 5.0d
 			shape: "gear"
 			size: 2.0d
 			icon: "tconstruct:seared_drain"
-			title: "{modpack.quest.act1_spark.smeltery.title}"
-			subtitle: "{modpack.quest.act1_spark.smeltery.subtitle}"
-			description: ["{modpack.quest.act1_spark.smeltery.desc0}", "{modpack.quest.act1_spark.smeltery.desc1}", "", "{modpack.quest.act1_spark.smeltery.desc3}"]
-			dependencies: ["1244032429BDCE3E"]
-			tasks: [{ id: "5AC85DF8C0A485FA", type: "item", item: "tconstruct:seared_drain", count: 1L }, { id: "5336A3B1B60C1596", type: "item", item: "tconstruct:seared_fuel_tank", count: 1L }, { id: "31504C23366EBC91", type: "advancement", advancement: "tconstruct:smeltery/structure", criterion: "" }]
-			rewards: [{ id: "504AD63635A59CD3", type: "xp_levels", xp_levels: 5 }, { id: "4E4DF757EF7D9DD7", type: "item", item: "minecraft:lava_bucket", count: 1 }]
+			title: "{starcrumbs.quest.act1_spark.smeltery.title}"
+			subtitle: "{starcrumbs.quest.act1_spark.smeltery.subtitle}"
+			description: ["{starcrumbs.quest.act1_spark.smeltery.desc0}", "{starcrumbs.quest.act1_spark.smeltery.desc1}", "", "{starcrumbs.quest.act1_spark.smeltery.desc3}"]
+			dependencies: ["17F9ADEC7C485095"]
+			tasks: [{ id: "3C9705633191A436", type: "item", item: "tconstruct:seared_drain", count: 1L }, { id: "1FBD945E9A54B87C", type: "item", item: "tconstruct:seared_fuel_tank", count: 1L }, { id: "0DC8FE914820E65E", type: "advancement", advancement: "tconstruct:smeltery/structure", criterion: "" }]
+			rewards: [{ id: "379A8236AB61BDE4", type: "xp_levels", xp_levels: 5 }, { id: "5E8130DC798FDFD1", type: "item", item: "minecraft:lava_bucket", count: 1 }]
 		}
 		{
-			id: "126A55AD027B1A10"
+			id: "29C4065755105BCF"
 			x: 10.0d
 			y: 2.5d
 			shape: "circle"
 			icon: "minecraft:pointed_dripstone"
-			title: "{modpack.quest.act1_spark.lava_farm.title}"
-			description: ["{modpack.quest.act1_spark.lava_farm.desc0}", "{modpack.quest.act1_spark.lava_farm.desc1}"]
-			dependencies: ["17D08F7165326AA7"]
+			title: "{starcrumbs.quest.act1_spark.lava_farm.title}"
+			description: ["{starcrumbs.quest.act1_spark.lava_farm.desc0}", "{starcrumbs.quest.act1_spark.lava_farm.desc1}"]
+			dependencies: ["57ED41E59B5D0195"]
 			optional: true
-			tasks: [{ id: "454EEA45371D8450", type: "item", item: "minecraft:cauldron", count: 1L }]
-			rewards: [{ id: "1F0E62445D882A16", type: "item", item: "minecraft:pointed_dripstone", count: 2 }]
+			tasks: [{ id: "479C3F38F37A9EF7", type: "item", item: "minecraft:cauldron", count: 1L }]
+			rewards: [{ id: "201255275A9EA9E6", type: "item", item: "minecraft:pointed_dripstone", count: 2 }]
 		}
 		{
-			id: "54D629D024B84B45"
+			id: "4826F9A56EFBAEA0"
 			x: 0.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "minecraft:wheat"
-			title: "{modpack.quest.act1_spark.farm.title}"
-			description: ["{modpack.quest.act1_spark.farm.desc0}", "{modpack.quest.act1_spark.farm.desc1}"]
-			dependencies: ["55A9E4E2ABDA0B46"]
+			title: "{starcrumbs.quest.act1_spark.farm.title}"
+			description: ["{starcrumbs.quest.act1_spark.farm.desc0}", "{starcrumbs.quest.act1_spark.farm.desc1}"]
+			dependencies: ["21E5CE9EB563CACE"]
 			optional: true
-			tasks: [{ id: "106ECF27A5B30C58", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:crops)" } }, count: 16L }]
-			rewards: [{ id: "5B32C54505006CAB", type: "item", item: "minecraft:carrot", count: 2 }, { id: "02C52D9F485BE87D", type: "item", item: "minecraft:potato", count: 2 }]
+			tasks: [{ id: "6853F806DB43D539", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:crops)" } }, count: 16L }]
+			rewards: [{ id: "0715067FF68507C3", type: "item", item: "minecraft:carrot", count: 2 }, { id: "3BBCAE5320959559", type: "item", item: "minecraft:potato", count: 2 }]
 		}
 		{
-			id: "1DB252834A9DC4D8"
+			id: "36336027CC66BF4D"
 			x: 2.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "minecraft:birch_sapling"
-			title: "{modpack.quest.act1_spark.saplings.title}"
-			description: ["{modpack.quest.act1_spark.saplings.desc0}"]
-			dependencies: ["58DE25D4F63EB3F8"]
+			title: "{starcrumbs.quest.act1_spark.saplings.title}"
+			description: ["{starcrumbs.quest.act1_spark.saplings.desc0}"]
+			dependencies: ["0B7C5BB31946760B"]
 			optional: true
-			tasks: [{ id: "4DCE1D9C0764A4AD", type: "item", item: "minecraft:oak_sapling", count: 8L }]
-			rewards: [{ id: "63A2DE50D510A618", type: "item", item: "minecraft:birch_sapling", count: 2 }, { id: "1B39A50665F25D34", type: "item", item: "minecraft:spruce_sapling", count: 2 }]
+			tasks: [{ id: "2332D6FC7234AEA7", type: "item", item: "minecraft:oak_sapling", count: 8L }]
+			rewards: [{ id: "2FAE3D025C52740D", type: "item", item: "minecraft:birch_sapling", count: 2 }, { id: "1B9538FC89F28B07", type: "item", item: "minecraft:spruce_sapling", count: 2 }]
 		}
 		{
-			id: "05319087B2F2E91E"
+			id: "1A350A92B062A30C"
 			x: 6.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "minecraft:bone"
-			title: "{modpack.quest.act1_spark.night_shift.title}"
-			description: ["{modpack.quest.act1_spark.night_shift.desc0}"]
-			dependencies: ["65491E4F009BAF86"]
+			title: "{starcrumbs.quest.act1_spark.night_shift.title}"
+			description: ["{starcrumbs.quest.act1_spark.night_shift.desc0}"]
+			dependencies: ["3C4C35AAD33CB337"]
 			optional: true
-			tasks: [{ id: "7C469BAAC0F1A15D", type: "kill", entity: "minecraft:zombie", value: 3L }, { id: "1D686FD5C956F3A8", type: "kill", entity: "minecraft:skeleton", value: 3L }, { id: "1558F4B9535167A3", type: "kill", entity: "minecraft:spider", value: 2L }]
-			rewards: [{ id: "76F65FB5125DE141", type: "item", item: "minecraft:torch", count: 16 }]
+			tasks: [{ id: "7FEEE03F84E4C126", type: "kill", entity: "minecraft:zombie", value: 3L }, { id: "4CCE1A5AE2A8DE86", type: "kill", entity: "minecraft:skeleton", value: 3L }, { id: "216F21FD1551613F", type: "kill", entity: "minecraft:spider", value: 2L }]
+			rewards: [{ id: "118779183358B15F", type: "item", item: "minecraft:torch", count: 16 }]
 		}
 		{
-			id: "7C3D15C2937086DB"
+			id: "58320E334C6FB31A"
 			x: 8.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "minecraft:fishing_rod"
-			title: "{modpack.quest.act1_spark.fishing.title}"
-			description: ["{modpack.quest.act1_spark.fishing.desc0}"]
-			dependencies: ["05319087B2F2E91E"]
+			title: "{starcrumbs.quest.act1_spark.fishing.title}"
+			description: ["{starcrumbs.quest.act1_spark.fishing.desc0}"]
+			dependencies: ["1A350A92B062A30C"]
 			optional: true
-			tasks: [{ id: "3A6CC6B46C9B5E57", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fishes)" } }, count: 5L }]
-			rewards: [{ id: "596CF13669BFB41B", type: "item", item: "minecraft:name_tag", count: 1 }]
+			tasks: [{ id: "3F2F42781E3BB244", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fishes)" } }, count: 5L }]
+			rewards: [{ id: "4F6FAC447A667CBD", type: "item", item: "minecraft:name_tag", count: 1 }]
 		}
 		{
-			id: "2BE7AEC574DB6898"
+			id: "4932062DF96C1288"
 			x: 0.0d
 			y: -5.0d
 			shape: "circle"
 			icon: "minecraft:white_wool"
-			title: "{modpack.quest.act1_spark.livestock.title}"
-			description: ["{modpack.quest.act1_spark.livestock.desc0}"]
-			dependencies: ["54D629D024B84B45"]
+			title: "{starcrumbs.quest.act1_spark.livestock.title}"
+			description: ["{starcrumbs.quest.act1_spark.livestock.desc0}"]
+			dependencies: ["4826F9A56EFBAEA0"]
 			optional: true
-			tasks: [{ id: "1A8F5974B7D172F2", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fences)" } }, count: 12L }]
-			rewards: [{ id: "5279C1556ED3D4F0", type: "item", item: "minecraft:sheep_spawn_egg", count: 2 }, { id: "2BF5F607890D00CE", type: "item", item: "minecraft:cow_spawn_egg", count: 2 }, { id: "57CB97164768CB24", type: "item", item: "minecraft:chicken_spawn_egg", count: 2 }]
+			tasks: [{ id: "7F67C8DA1BC051AE", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fences)" } }, count: 12L }]
+			rewards: [{ id: "1C357415194CA8D9", type: "item", item: "minecraft:sheep_spawn_egg", count: 2 }, { id: "08DC1A2B328A6E4D", type: "item", item: "minecraft:cow_spawn_egg", count: 2 }, { id: "02A507E29D4AFFA6", type: "item", item: "minecraft:chicken_spawn_egg", count: 2 }]
 		}
 		{
-			id: "11B29E8E5D16FDC7"
+			id: "7478D2921E4AE211"
 			x: 2.0d
 			y: -5.0d
 			shape: "circle"
 			icon: "minecraft:red_bed"
-			title: "{modpack.quest.act1_spark.bed.title}"
-			description: ["{modpack.quest.act1_spark.bed.desc0}", "{modpack.quest.act1_spark.bed.desc1}"]
-			dependencies: ["2BE7AEC574DB6898"]
+			title: "{starcrumbs.quest.act1_spark.bed.title}"
+			description: ["{starcrumbs.quest.act1_spark.bed.desc0}", "{starcrumbs.quest.act1_spark.bed.desc1}"]
+			dependencies: ["4932062DF96C1288"]
 			optional: true
-			tasks: [{ id: "4128E323C4FF3F26", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)" } }, count: 1L }]
-			rewards: [{ id: "70FF4788495536E1", type: "xp_levels", xp_levels: 1 }]
+			tasks: [{ id: "1997305F3CDDE372", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)" } }, count: 1L }]
+			rewards: [{ id: "277C70CA6530361E", type: "xp_levels", xp_levels: 1 }]
 		}
 		{
-			id: "74A216402D4B7822"
+			id: "09A129746EFBBA45"
 			x: 6.0d
 			y: -5.0d
 			shape: "circle"
-			icon: "modpack:fallen_star"
-			title: "{modpack.quest.act1_spark.starfall.title}"
-			subtitle: "{modpack.quest.act1_spark.starfall.subtitle}"
-			description: ["{modpack.quest.act1_spark.starfall.desc0}", "{modpack.quest.act1_spark.starfall.desc1}", "{modpack.quest.act1_spark.starfall.desc2}"]
-			dependencies: ["05319087B2F2E91E"]
+			icon: "starcrumbs:fallen_star"
+			title: "{starcrumbs.quest.act1_spark.starfall.title}"
+			subtitle: "{starcrumbs.quest.act1_spark.starfall.subtitle}"
+			description: ["{starcrumbs.quest.act1_spark.starfall.desc0}", "{starcrumbs.quest.act1_spark.starfall.desc1}", "{starcrumbs.quest.act1_spark.starfall.desc2}"]
+			dependencies: ["1A350A92B062A30C"]
 			optional: true
-			tasks: [{ id: "68B17E090308D0EA", type: "item", item: "modpack:fallen_star", count: 1L }]
-			rewards: [{ id: "1BF7130590A5BD0E", type: "item", item: "minecraft:glass_bottle", count: 3 }]
+			tasks: [{ id: "10785ED5AD5F033F", type: "item", item: "starcrumbs:fallen_star", count: 1L }]
+			rewards: [{ id: "08C63261A7E21797", type: "item", item: "minecraft:glass_bottle", count: 3 }]
 		}
 		{
-			id: "5F692F447BE45880"
+			id: "147AADF114AC5AEB"
 			x: 8.0d
 			y: -5.0d
 			shape: "circle"
-			icon: "modpack:fallen_star"
-			title: "{modpack.quest.act1_spark.shower.title}"
-			subtitle: "{modpack.quest.act1_spark.shower.subtitle}"
-			description: ["{modpack.quest.act1_spark.shower.desc0}", "{modpack.quest.act1_spark.shower.desc1}"]
-			dependencies: ["74A216402D4B7822"]
+			icon: "starcrumbs:fallen_star"
+			title: "{starcrumbs.quest.act1_spark.shower.title}"
+			subtitle: "{starcrumbs.quest.act1_spark.shower.subtitle}"
+			description: ["{starcrumbs.quest.act1_spark.shower.desc0}", "{starcrumbs.quest.act1_spark.shower.desc1}"]
+			dependencies: ["09A129746EFBBA45"]
 			optional: true
-			tasks: [{ id: "1818CD024AF47756", type: "item", item: "modpack:fallen_star", count: 3L }]
-			rewards: [{ id: "3F1FE607145AAED7", type: "item", item: "minecraft:glass_bottle", count: 6 }, { id: "5DCEA08B54A35B9C", type: "xp_levels", xp_levels: 1 }]
+			tasks: [{ id: "1225D5641A3D3262", type: "item", item: "starcrumbs:fallen_star", count: 3L }]
+			rewards: [{ id: "01427F624623D5EE", type: "item", item: "minecraft:glass_bottle", count: 6 }, { id: "4989963DC426D374", type: "xp_levels", xp_levels: 1 }]
 		}
 		{
-			id: "472B330DF29A5599"
+			id: "4FE94EF4B58BDDCB"
 			x: 10.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "minecraft:experience_bottle"
-			title: "{modpack.quest.act1_spark.experienced.title}"
-			description: ["{modpack.quest.act1_spark.experienced.desc0}", "{modpack.quest.act1_spark.experienced.desc1}"]
-			dependencies: ["7C3D15C2937086DB"]
+			title: "{starcrumbs.quest.act1_spark.experienced.title}"
+			description: ["{starcrumbs.quest.act1_spark.experienced.desc0}", "{starcrumbs.quest.act1_spark.experienced.desc1}"]
+			dependencies: ["58320E334C6FB31A"]
 			optional: true
-			tasks: [{ id: "2FB17BA0AC931E54", type: "item", item: "minecraft:experience_bottle", count: 3L }]
-			rewards: [{ id: "2A7AFEF1FE5E7D69", type: "xp", xp: 30 }]
+			tasks: [{ id: "6ABAAED631799672", type: "item", item: "minecraft:experience_bottle", count: 3L }]
+			rewards: [{ id: "6BFB740279306BE4", type: "xp", xp: 30 }]
 		}
 	]
 	quest_links: [ ]

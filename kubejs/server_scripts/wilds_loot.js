@@ -3,12 +3,12 @@
 //
 // Wild islands lie farther than 1000 blocks from 0,0. The first time a player
 // opens (or breaks) a chest or barrel out there whose LootTable belongs to a
-// wild structure, the table is pointed at modpack:wilds/<tier>_act<N>, where
+// wild structure, the table is pointed at starcrumbs:wilds/<tier>_act<N>, where
 // N is the act of the opener's team. Lootr keeps "LootTable" per chest and
 // rolls once per player, and this event fires before Lootr opens the chest,
 // so a swapped table is re-pointed to each new opener's act: a friend in
 // Act II and one in Act V each get loot for their own act. Brushed blocks
-// (suspicious sand and gravel) roll modpack:wilds/dig, one item.
+// (suspicious sand and gravel) roll starcrumbs:wilds/dig, one item.
 //
 // Tier: the explicit TIER_BY_ID map first (from L26's list, P13-L29),
 // then the name patterns, else common (fail closed: an unknown table never
@@ -72,7 +72,7 @@
     [/(_treasure|_treasure_[a-z]+|_vault|_throne|_hoard|tower_top|tower_top_ars)$/, 'epic'],
     [/(library|cartographer|_tomb|armorer|blacksmith|weaponsmith|toolsmith|_armory|_tools|_create|minescreate)/, 'rare']
   ]
-  let TABLE_RE = /^modpack:wilds\/(common|rare|epic)_act[1-6]$/
+  let TABLE_RE = /^starcrumbs:wilds\/(common|rare|epic)_act[1-6]$/
   // The act gates, in order: each completed one moves a team an act on.
   let GATES = ['act1_spark/smeltery', 'act2_smeltery/foundry', 'act3_slime_brass/seal', 'act4_nether/wakes', 'act5_blaze/gate']
   let ROLLS = 200
@@ -83,15 +83,15 @@
       'create:andesite_alloy', 'create:iron_sheet', 'create:shaft', 'create:cogwheel', 'create:mechanical_press',
       'create:mechanical_mixer', 'minecraft:anvil', 'minecraft:hopper', 'minecraft:piston', 'minecraft:shears',
       'tconstruct:smeltery_controller', 'waystones:waystone', 'waystones:warp_stone', 'farmersdelight:cooking_pot',
-      'farmersdelight:skillet', 'modpack:wayfinder_village', 'modpack:wayfinder_dungeon', 'minecraft:compass'],
+      'farmersdelight:skillet', 'starcrumbs:wayfinder_village', 'starcrumbs:wayfinder_dungeon', 'minecraft:compass'],
     3: ['create:brass_ingot', 'create:zinc_ingot', 'create:precision_mechanism', 'create:electron_tube', 'minecraft:slime_ball',
       'tconstruct:sky_slime_ball', 'tconstruct:slimesteel_ingot', 'tconstruct:earth_slime_sapling', 'tconstruct:sky_slime_sapling',
       'botania:mana_pool', 'botania:runic_altar', 'botania:rune_water', 'botania:rune_earth', 'botania:rune_air',
-      'dimdungeons:block_portal_keyhole', 'modpack:nether_sigil', 'createaddition:straw'],
+      'dimdungeons:block_portal_keyhole', 'starcrumbs:nether_sigil', 'createaddition:straw'],
     4: ['minecraft:quartz', 'minecraft:blaze_rod', 'minecraft:diamond', 'minecraft:lapis_lazuli', 'minecraft:enchanting_table',
       'minecraft:netherite_ingot', 'minecraft:budding_amethyst', 'tconstruct:cobalt_ingot', 'gateways:gate_pearl',
       'irons_spellbooks:arcane_essence', 'irons_spellbooks:cinder_essence', 'mysticalagriculture:prosperity_shard',
-      'create:blaze_burner', 'apotheosis:gem_cutting_table', 'modpack:wakening_ember', 'minecraft:enchanted_book'],
+      'create:blaze_burner', 'apotheosis:gem_cutting_table', 'starcrumbs:wakening_ember', 'minecraft:enchanted_book'],
     5: ['tconstruct:manyullyn_ingot', 'tconstruct:knightslime_ingot', 'tconstruct:cinderslime_ingot', 'tconstruct:blazing_bone',
       'tconstruct:blazewood', 'botania:terrasteel_ingot', 'botania:terra_plate', 'minecraft:end_portal_frame',
       'minecraft:netherite_upgrade_smithing_template', 'draconicevolution:draconium_ingot', 'draconicevolution:draconium_core'],
@@ -115,7 +115,7 @@
     let path = table.substring(i + 1)
     if (TIER_BY_ID[table]) return TIER_BY_ID[table]
     if (ns == 'minecraft' ? !/^(chests|archaeology)\//.test(path) : WILD_NAMESPACES.indexOf(ns) < 0) {
-      if (ns != 'modpack' && ns != 'minecraft' && !warned[ns]) {
+      if (ns != 'starcrumbs' && ns != 'minecraft' && !warned[ns]) {
         warned[ns] = true
         console.info(`wilds_loot: tables of ${ns} are not in WILD_NAMESPACES, left alone (first: ${table})`)
       }
@@ -158,12 +158,12 @@
   // The table a container should roll for this player, or null to keep it.
   function targetFor(table, act, brushable) {
     let m = TABLE_RE.exec(table)
-    if (m) return `modpack:wilds/${m[1]}_act${act}` == table ? null : `modpack:wilds/${m[1]}_act${act}`
-    if (table == 'modpack:wilds/dig') return null
+    if (m) return `starcrumbs:wilds/${m[1]}_act${act}` == table ? null : `starcrumbs:wilds/${m[1]}_act${act}`
+    if (table == 'starcrumbs:wilds/dig') return null
     let tier = classify(table)
     if (tier == null) return null
-    if (brushable || tier == 'dig') return brushable ? 'modpack:wilds/dig' : `modpack:wilds/common_act${act}`
-    return `modpack:wilds/${tier}_act${act}`
+    if (brushable || tier == 'dig') return brushable ? 'starcrumbs:wilds/dig' : `starcrumbs:wilds/common_act${act}`
+    return `starcrumbs:wilds/${tier}_act${act}`
   }
 
 
@@ -186,7 +186,7 @@
     // The stage feeds the wilds quests and the album sticker wilds_first_chest.
     if (!player.stages.has('wilds_chest')) {
       player.stages.add('wilds_chest')
-      player.setStatusMessage(Text.translate('modpack.wilds.chest.first').gold())
+      player.setStatusMessage(Text.translate('starcrumbs.wilds.chest.first').gold())
     }
   }
 
@@ -222,7 +222,7 @@
       let later = []
       for (let k = act + 1; k <= 6; k++) later = later.concat(EXPECT[k])
       TIERS.forEach(tier => {
-        let table = `modpack:wilds/${tier}_act${act}`
+        let table = `starcrumbs:wilds/${tier}_act${act}`
         let rolls = roll(server, table, ROLLS)
         let ids = {}
         let empty = 0
@@ -232,9 +232,9 @@
         check(`${table} holds nothing from a later act${bad.length ? ' (' + bad.join(' ') + ')' : ''}`, () => bad.length == 0)
       })
     }
-    check('relics roll somewhere', () => seen['modpack:relic_wind_feather'] && seen['modpack:relic_moon_idol'] && seen['modpack:relic_drift_crown'])
-    check('guides roll somewhere', () => seen['modpack:wild_chart'] && seen['modpack:wayfinder_village'])
-    check('dig rolls exactly one item', () => roll(server, 'modpack:wilds/dig', ROLLS).every(r => r.length == 1))
+    check('relics roll somewhere', () => seen['starcrumbs:relic_wind_feather'] && seen['starcrumbs:relic_moon_idol'] && seen['starcrumbs:relic_drift_crown'])
+    check('guides roll somewhere', () => seen['starcrumbs:wild_chart'] && seen['starcrumbs:wayfinder_village'])
+    check('dig rolls exactly one item', () => roll(server, 'starcrumbs:wilds/dig', ROLLS).every(r => r.length == 1))
     check('treasure tables are epic', () => classify('integrated_villages:chests/oasis/oasis_treasure') == 'epic' && classify('idas:chests/castle/castle_throne') == 'epic')
     check('libraries are rare', () => classify('integrated_villages:chests/tavern/tavern_library') == 'rare')
     check('unknown wild tables are common', () => classify('idas:chests/some_new_house/some_new_house') == 'common')
@@ -262,8 +262,8 @@
     let wrong = Object.keys(contract).filter(id => classify(id) !== contract[id])
     check(`the L26 template tables get their tier${wrong.length ? ' (' + wrong.join(' ') + ')' : ''}`, () => wrong.length == 0)
     check('vanilla chests swap, other mods do not', () => classify('minecraft:chests/village/village_butcher') == 'common' && classify('dimdungeons:chests/chestloot_basic_easy') == null && classify('minecraft:entities/zombie') == null)
-    check('a swapped chest follows the opener act', () => targetFor('modpack:wilds/rare_act2', 5, false) == 'modpack:wilds/rare_act5' && targetFor('modpack:wilds/rare_act5', 5, false) == null)
-    check('brushed blocks roll the dig table', () => targetFor('idas:archaeology/whatever', 3, true) == 'modpack:wilds/dig')
+    check('a swapped chest follows the opener act', () => targetFor('starcrumbs:wilds/rare_act2', 5, false) == 'starcrumbs:wilds/rare_act5' && targetFor('starcrumbs:wilds/rare_act5', 5, false) == null)
+    check('brushed blocks roll the dig table', () => targetFor('idas:archaeology/whatever', 3, true) == 'starcrumbs:wilds/dig')
     check('only far overworld blocks are wild', () => {
       let level = server.overworld()
       return isWildPos(level, { x: 1200, z: 0 }) && !isWildPos(level, { x: 500, z: 500 })

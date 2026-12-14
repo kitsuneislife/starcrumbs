@@ -162,16 +162,16 @@ def hud(img, icon, sky, night, season, sday, weekday, clock, cash, event, festiv
     gui_blit(img, tinted(load(A / "modpack/textures/gui/sky/window_sky.png"), sky), X, Y, 40, 40)
     gui_blit(img, load(A / f"modpack/textures/gui/sky/{icon}.png"), X + 8, Y + 8, 24, 24)
     gui_blit(img, load(A / f"modpack/textures/gui/sky/window_{'night' if night else 'day'}.png"), X, Y, 40, 40)
-    shadow_text(img, LANG[f"modpack.hud.season.{season}"] % sday, TX, Y + 6, SEASON_INK[season])
+    shadow_text(img, LANG[f"starcrumbs.hud.season.{season}"] % sday, TX, Y + 6, SEASON_INK[season])
     if festival:
         # The pennant glyph (ascent 8, one pixel above the text), after a space,
         # with the text shadow (the glyph at a quarter brightness, one pixel down right).
         glyph = load(A / "modpack/textures/font/bunting.png")
-        gx = TX + text_width(LANG[f"modpack.hud.season.{season}"] % sday) + text_width(" ")
+        gx = TX + text_width(LANG[f"starcrumbs.hud.season.{season}"] % sday) + text_width(" ")
         shade = Image.merge("RGBA", (*[b.point(lambda v: v // 4) for b in glyph.split()[:3]], glyph.split()[3]))
         gui_blit(img, shade, gx + 1, Y + 6, glyph.width, glyph.height)
         gui_blit(img, glyph, gx, Y + 5, glyph.width, glyph.height)
-    shadow_text(img, LANG[f"modpack.hud.weekday.{weekday}"] % clock, TX, Y + 17, "#f4ead8")
+    shadow_text(img, LANG[f"starcrumbs.hud.weekday.{weekday}"] % clock, TX, Y + 17, "#f4ead8")
     if event:
         shadow_text(img, event[0], TX, Y + 28, event[1])
     gui_blit(img, load(A / "modpack/textures/gui/coin.png"), W - 4 - 12, Y, 12, 12)
@@ -182,9 +182,9 @@ def event_line(phase, night, locked=False, clouded=False):
     if phase not in EVENT_INK:
         return None
     if locked:
-        return LANG["modpack.sky.status.mystery"], "#b8a8c8"
+        return LANG["starcrumbs.sky.status.mystery"], "#b8a8c8"
     status = "clouded" if clouded else "now" if night else "tonight"
-    return LANG[f"modpack.sky.status.{status}"] % LANG[f"modpack.sky.moon.{phase}"], EVENT_INK[phase]
+    return LANG[f"starcrumbs.sky.status.{status}"] % LANG[f"starcrumbs.sky.moon.{phase}"], EVENT_INK[phase]
 
 
 def render(name, phase, night=True, icon=None, locked=False, clouded=False, season=2, sday=9, weekday=4,
@@ -213,4 +213,4 @@ if __name__ == "__main__":
     render("preview_rain.png", 1, night=False, icon="rain", season=0, sday=5, weekday=2, clock="09:40", cash=12, sky_color="#8a9ab0")
     render("preview_clouded.png", 1, icon="moon_1", clouded=True, season=0, sday=5, weekday=2, clock="22:10", cash=12, sky_color="#232a40")
     render("preview_festival.png", 3, night=False, season=1, sday=6, weekday=3, clock="11:10", cash=58, festival=True,
-           event=(LANG["modpack.sky.status.soon"] % (LANG["modpack.sky.moon.0"], 5), "#8fe04a"))
+           event=(LANG["starcrumbs.sky.status.soon"] % (LANG["starcrumbs.sky.moon.0"], 5), "#8fe04a"))

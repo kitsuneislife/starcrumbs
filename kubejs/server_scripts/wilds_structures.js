@@ -2,7 +2,7 @@
 // Design and decisions D-263..D-272: docs/knowledge/wilds-structures.md.
 // `/structures selftest` (run by tools/tests/p13-l26.txt) checks what a void
 // server can check: registration, the disabled list, the biome overlap with
-// #modpack:wilds and every villager trade.
+// #starcrumbs:wilds and every villager trade.
 ;(() => {
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   let Registries = Java.loadClass('net.minecraft.core.registries.Registries')
@@ -136,9 +136,9 @@
     // Themed structures keep their theme biomes; each must still share a biome
     // with the Wilds, or it never generates. Empty until L24 ships the tag.
     let biomes = access.registryOrThrow(Registries.BIOME)
-    let wilds = biomes.getTag(TagKey.create(Registries.BIOME, new ResourceLocation('modpack', 'wilds')))
+    let wilds = biomes.getTag(TagKey.create(Registries.BIOME, new ResourceLocation('starcrumbs', 'wilds')))
     if (!wilds.isPresent() || wilds.get().size() == 0) {
-      results.push('TEST PASS structures biome overlap with #modpack:wilds (SKIP: the tag is empty until L24 merges)')
+      results.push('TEST PASS structures biome overlap with #starcrumbs:wilds (SKIP: the tag is empty until L24 merges)')
     } else {
       let wildSet = wilds.get()
       let lonely = KEPT.filter(id => {
@@ -148,7 +148,7 @@
         structure.biomes().forEach(holder => { if (wildSet.contains(holder)) hit = true })
         return !hit
       })
-      check(`every kept structure shares a biome with #modpack:wilds${lonely.length ? ': not ' + lonely.join(', ') : ''}`, () => lonely.length == 0)
+      check(`every kept structure shares a biome with #starcrumbs:wilds${lonely.length ? ': not ' + lonely.join(', ') : ''}`, () => lonely.length == 0)
     }
 
     // Every villager trade the server will hand out (VillagersTradingPlus has

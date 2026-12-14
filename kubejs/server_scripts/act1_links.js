@@ -17,12 +17,12 @@ ServerEvents.recipes(event => {
   // D-107: a fallen star fills three glass bottles with experience: three
   // bottles are one level of the Tinkers Experienced modifier.
   event.shapeless('3x minecraft:experience_bottle', [
-    'modpack:fallen_star', 'minecraft:glass_bottle', 'minecraft:glass_bottle', 'minecraft:glass_bottle'
-  ]).id('modpack:act1/experience_from_fallen_star')
+    'starcrumbs:fallen_star', 'minecraft:glass_bottle', 'minecraft:glass_bottle', 'minecraft:glass_bottle'
+  ]).id('starcrumbs:act1/experience_from_fallen_star')
 
   // D-108: pond algae has no other use; it composts like tree bark.
   event.shapeless('farmersdelight:organic_compost', [
     'minecraft:dirt', 'farmersdelight:straw', 'farmersdelight:straw', 'minecraft:bone_meal', 'minecraft:bone_meal',
     'aquaculture:algae', 'aquaculture:algae', 'aquaculture:algae', 'aquaculture:algae'
-  ]).id('modpack:act1/organic_compost_from_algae')
+  ]).id('starcrumbs:act1/organic_compost_from_algae')
 })

@@ -1,76 +1,76 @@
 {
-	id: "43C5D162174F719F"
+	id: "4325AC57C940EFC2"
 	filename: "finale"
 	group: ""
 	order_index: 30
-	icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:last_gate"} }
-	title: "{modpack.chapter.finale.title}"
-	subtitle: ["{modpack.chapter.finale.subtitle}"]
+	icon: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"starcrumbs:last_gate"} }
+	title: "{starcrumbs.chapter.finale.title}"
+	subtitle: ["{starcrumbs.chapter.finale.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "542D9E92950A56E3"
+			id: "717C118796236C63"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.75d
 			icon: "minecraft:totem_of_undying"
-			title: "{modpack.quest.finale.fellowship.title}"
-			subtitle: "{modpack.quest.finale.fellowship.subtitle}"
-			description: ["{modpack.quest.finale.fellowship.desc0}", "{modpack.quest.finale.fellowship.desc1}"]
-			dependencies: ["3C431F7C913E7083"]
-			tasks: [{ id: "7D87C4B008EEC077", type: "gamestage", stage: "fellowship" }]
-			rewards: [{ id: "273479FA178BA7AA", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.finale.fellowship.title}"
+			subtitle: "{starcrumbs.quest.finale.fellowship.subtitle}"
+			description: ["{starcrumbs.quest.finale.fellowship.desc0}", "{starcrumbs.quest.finale.fellowship.desc1}"]
+			dependencies: ["6ACEB7EB11EC826D"]
+			tasks: [{ id: "7DB7D2B2671AE29C", type: "gamestage", stage: "fellowship" }]
+			rewards: [{ id: "1C08FC6037ABF26C", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "1EB3B689AF713330"
+			id: "7320B7ACD94EA6C4"
 			x: 2.5d
 			y: 0.0d
 			icon: "minecraft:campfire"
-			title: "{modpack.quest.finale.homeward.title}"
-			description: ["{modpack.quest.finale.homeward.desc0}", "", "{modpack.quest.finale.homeward.desc2}", "", "{modpack.quest.finale.homeward.desc4}"]
-			dependencies: ["542D9E92950A56E3", "0835626128FFEF9C"]
-			tasks: [{ id: "7949330BD8C02C80", type: "checkmark" }]
-			rewards: [{ id: "4D8FE65BE7A7C6EA", type: "item", item: "minecraft:golden_apple", count: 4 }, { id: "59E626A25D7C1142", type: "item", item: { Count: 1b, id: "minecraft:potion", tag: {Potion:"minecraft:strong_healing"} }, count: 4 }]
+			title: "{starcrumbs.quest.finale.homeward.title}"
+			description: ["{starcrumbs.quest.finale.homeward.desc0}", "", "{starcrumbs.quest.finale.homeward.desc2}", "", "{starcrumbs.quest.finale.homeward.desc4}"]
+			dependencies: ["717C118796236C63", "2EE35E138A3028A0"]
+			tasks: [{ id: "7A9EFE3BAE2338B9", type: "checkmark" }]
+			rewards: [{ id: "617355C68FA2F9F5", type: "item", item: "minecraft:golden_apple", count: 4 }, { id: "7E82B7D2E600E78D", type: "item", item: { Count: 1b, id: "minecraft:potion", tag: {Potion:"minecraft:strong_healing"} }, count: 4 }]
 		}
 		{
-			id: "17A48DF805A809FD"
+			id: "49871CD903CD5A21"
 			x: 5.0d
 			y: 0.0d
 			shape: "gear"
 			size: 2.5d
 			icon: "cataclysm:the_harbinger_spawn_egg"
-			title: "{modpack.quest.finale.last_gate.title}"
-			subtitle: "{modpack.quest.finale.last_gate.subtitle}"
-			description: ["{modpack.quest.finale.last_gate.desc0}", "{modpack.quest.finale.last_gate.desc1}", "", "{modpack.quest.finale.last_gate.desc3}", "", "{modpack.quest.finale.last_gate.desc5}"]
-			dependencies: ["1EB3B689AF713330"]
-			tasks: [{ id: "7EB81DA1A3E4CE1F", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
-			rewards: [{ id: "0433FE62F984A630", type: "xp_levels", xp_levels: 20 }]
+			title: "{starcrumbs.quest.finale.last_gate.title}"
+			subtitle: "{starcrumbs.quest.finale.last_gate.subtitle}"
+			description: ["{starcrumbs.quest.finale.last_gate.desc0}", "{starcrumbs.quest.finale.last_gate.desc1}", "", "{starcrumbs.quest.finale.last_gate.desc3}", "", "{starcrumbs.quest.finale.last_gate.desc5}"]
+			dependencies: ["7320B7ACD94EA6C4"]
+			tasks: [{ id: "3C5600A36EDB4F57", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
+			rewards: [{ id: "3B93D77E6C0B9A10", type: "xp_levels", xp_levels: 20 }]
 		}
 		{
-			id: "00A39F4799EACBBB"
+			id: "41DD251684EBDF07"
 			x: 7.5d
 			y: 0.0d
 			shape: "hexagon"
 			size: 2.0d
 			icon: "minecraft:written_book"
-			title: "{modpack.quest.finale.epilogue.title}"
-			description: ["{modpack.quest.finale.epilogue.desc0}", "", "{modpack.quest.finale.epilogue.desc2}"]
-			dependencies: ["17A48DF805A809FD"]
-			tasks: [{ id: "73F85AD2A1BC714D", type: "gamestage", stage: "victor" }]
-			rewards: [{ id: "445CEA752BB454DC", type: "command", command: "/act6 credits {p}", elevate_perms: true, team_reward: false, silent: true }]
+			title: "{starcrumbs.quest.finale.epilogue.title}"
+			description: ["{starcrumbs.quest.finale.epilogue.desc0}", "", "{starcrumbs.quest.finale.epilogue.desc2}"]
+			dependencies: ["49871CD903CD5A21"]
+			tasks: [{ id: "02C302D32D6B3990", type: "gamestage", stage: "victor" }]
+			rewards: [{ id: "7FBA3F232AAA18BA", type: "command", command: "/act6 credits {p}", elevate_perms: true, team_reward: false, silent: true }]
 		}
 		{
-			id: "13631D1EFA079A2A"
+			id: "5D9EFDB8E0A609BE"
 			x: 10.0d
 			y: 0.0d
 			icon: "minecraft:oak_sapling"
-			title: "{modpack.quest.finale.after.title}"
-			description: ["{modpack.quest.finale.after.desc0}", "", "{modpack.quest.finale.after.desc2}", "{modpack.quest.finale.after.desc3}", "", "{modpack.quest.finale.after.desc5}"]
-			dependencies: ["00A39F4799EACBBB"]
+			title: "{starcrumbs.quest.finale.after.title}"
+			description: ["{starcrumbs.quest.finale.after.desc0}", "", "{starcrumbs.quest.finale.after.desc2}", "{starcrumbs.quest.finale.after.desc3}", "", "{starcrumbs.quest.finale.after.desc5}"]
+			dependencies: ["41DD251684EBDF07"]
 			optional: true
-			tasks: [{ id: "1B4FD90C042A38B6", type: "checkmark" }]
-			rewards: [{ id: "2A7891BFBAA1CE29", type: "xp", xp: 100 }]
+			tasks: [{ id: "019F2593ECAF4376", type: "checkmark" }]
+			rewards: [{ id: "46F44D34BA399AE8", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]

@@ -31,7 +31,7 @@ let A2A_CAP = 16                // tide zombies alive near one player
 let A2A_RIDER = 32              // melts in one tide for act2_tide_rider
 let A2A_WATCH_RANGE_SQ = 64 * 64
 let A2A_TIDE_STAGE = 'act2_iron_tide'
-let A2A_TAG = 'modpack_tide'
+let A2A_TAG = 'starcrumbs_tide'
 let A2A_MOON_PHASE = 2         // third quarter (see a2aNatural)
 let a2aTicks = 0
 let a2aLoops = 0
@@ -56,14 +56,14 @@ ServerEvents.recipes(event => {
       type: 'create:filling',
       ingredients: [r[1], r[2]],
       results: [{ item: `tconstruct:${metal}_reinforcement` }]
-    }).id(`modpack:act2/filling/${metal}_reinforcement`)
+    }).id(`starcrumbs:act2/filling/${metal}_reinforcement`)
   })
   // The seared reinforcement also took scorched stone (act 4 and later).
   event.custom({
     type: 'create:filling',
     ingredients: [pattern, { fluidTag: 'tconstruct:scorched_stone', amount: 250 }],
     results: [{ item: 'tconstruct:seared_reinforcement' }]
-  }).id('modpack:act2/filling/seared_reinforcement_from_scorched')
+  }).id('starcrumbs:act2/filling/seared_reinforcement_from_scorched')
 
   // 2. Magnetic: an electromagnet instead of a compass, one per level.
   let magnet = [{ item: 'createaddition:copper_spool' }, { tag: 'forge:rods/iron' }]
@@ -76,7 +76,7 @@ ServerEvents.recipes(event => {
     level: { max: 5 },
     allow_crystal: true,
     result: 'tconstruct:magnetic'
-  }).id('modpack:act2/magnetic_electromagnet')
+  }).id('starcrumbs:act2/magnetic_electromagnet')
   event.remove({ id: 'tconstruct:tools/modifiers/upgrade/magnetic_armor' })
   event.custom({
     type: 'tconstruct:modifier',
@@ -86,7 +86,7 @@ ServerEvents.recipes(event => {
     level: 1,
     allow_crystal: true,
     result: 'tconstruct:magnetic'
-  }).id('modpack:act2/magnetic_electromagnet_armor')
+  }).id('starcrumbs:act2/magnetic_electromagnet_armor')
 
   // 3. Drill and saw bits are cast in the smeltery.
   let ironPart = part => Item.of(part, '{Material:"tconstruct:iron"}').weakNBT()
@@ -95,25 +95,25 @@ ServerEvents.recipes(event => {
     A: 'create:andesite_alloy',
     I: ironPart('tconstruct:pick_head'),
     C: 'create:andesite_casing'
-  }).id('modpack:act2/mechanical_drill')
+  }).id('starcrumbs:act2/mechanical_drill')
   event.remove({ id: 'create:crafting/kinetics/mechanical_saw' })
   event.shaped('create:mechanical_saw', [' A ', 'AIA', ' C '], {
     A: '#forge:plates/iron',
     I: ironPart('tconstruct:small_blade'),
     C: 'create:andesite_casing'
-  }).id('modpack:act2/mechanical_saw')
+  }).id('starcrumbs:act2/mechanical_saw')
 
   // 4. Andesite alloy on a belt: a spout over andesite, fed from the smeltery.
   event.custom({
     type: 'create:filling',
     ingredients: [{ item: 'minecraft:andesite' }, { fluidTag: 'forge:molten_iron', amount: 10 }],
     results: [{ item: 'create:andesite_alloy' }]
-  }).id('modpack:act2/filling/andesite_alloy')
+  }).id('starcrumbs:act2/filling/andesite_alloy')
 })
 
 // --------------------------------------------------------------- Iron Tide
 ServerEvents.loaded(event => {
-  event.server.runCommandSilent('scoreboard objectives add modpack_l12 dummy')
+  event.server.runCommandSilent('scoreboard objectives add starcrumbs_l12 dummy')
 })
 
 function a2aIsland(server, player) {
@@ -192,7 +192,7 @@ function a2aPulse(level, x, y, z, rMin, rMax) {
       for (let i = 0; i < A2A_PACK; i++) {
         level.getServer().runCommandSilent(`execute in minecraft:overworld run summon minecraft:zombie ${spot.getX() + 0.5} ${spot.getY()} ${spot.getZ() + 0.5} {Tags:["${A2A_TAG}"]}`)
       }
-      level.getServer().runCommandSilent(`scoreboard players add #tide_spawned modpack_l12 ${A2A_PACK}`)
+      level.getServer().runCommandSilent(`scoreboard players add #tide_spawned starcrumbs_l12 ${A2A_PACK}`)
       return A2A_PACK
     }
   }
@@ -203,7 +203,7 @@ function a2aRise(server, tide) {
   tide.putInt('serial', tide.getInt('serial') + 1)
   tide.put('melts', {})
   tide.putBoolean('active', true)
-  a2aEligible(server).forEach(p => global.littleStar.say(p, 'modpack.act2.tide.rise'))
+  a2aEligible(server).forEach(p => global.littleStar.say(p, 'starcrumbs.act2.tide.rise'))
 }
 
 function a2aEbb(server, tide) {
@@ -212,7 +212,7 @@ function a2aEbb(server, tide) {
   a2aEligible(server).forEach(p => {
     let island = a2aIsland(server, p)
     let count = island != null ? melts.getInt(island) : 0
-    global.littleStar.say(p, 'modpack.act2.tide.ebb', [String(count)], { mood: 'sleepy' })
+    global.littleStar.say(p, 'starcrumbs.act2.tide.ebb', [String(count)], { mood: 'sleepy' })
   })
 }
 
@@ -224,14 +224,14 @@ function a2aTideTick(server) {
   let wasActive = tide.getBoolean('active')
   if (active && !wasActive) a2aRise(server, tide)
   else if (!active && wasActive) a2aEbb(server, tide)
-  server.runCommandSilent(`scoreboard players set #tide modpack_l12 ${active ? 1 : 0}`)
+  server.runCommandSilent(`scoreboard players set #tide starcrumbs_l12 ${active ? 1 : 0}`)
 
   // Morning warning on a third-quarter-moon day.
   let day = Math.floor(Number(level.getDayTime()) / 24000)
   let tod = Number(level.getDayTime()) % 24000
   if (level.getMoonPhase() == A2A_MOON_PHASE && tod < 12000 && tide.getInt('warnedDay') != day + 1) {
     tide.putInt('warnedDay', day + 1)
-    a2aEligible(server).forEach(p => global.littleStar.say(p, 'modpack.act2.tide.warn'))
+    a2aEligible(server).forEach(p => global.littleStar.say(p, 'starcrumbs.act2.tide.warn'))
   }
 
   if (!active || ++a2aLoops % A2A_PULSE_EVERY != 0) return
@@ -273,7 +273,7 @@ EntityEvents.death(event => {
     let server = entity.getServer()
     let tide = a2aState(server)
     if (!tide.getBoolean('active') && tide.getInt('forced') != 1) return
-    server.runCommandSilent('scoreboard players add #tide_melts modpack_l12 1')
+    server.runCommandSilent('scoreboard players add #tide_melts starcrumbs_l12 1')
 
     let pos = entity.blockPosition()
     let nearest = null
@@ -298,11 +298,11 @@ EntityEvents.death(event => {
     let watchers = near.filter(p => a2aIsland(server, p) == island)
     server.players.forEach(p => {
       if (a2aIsland(server, p) != island) return
-      if (a2aStage(p, 'act2_tide_rider')) global.littleStar.say(p, 'modpack.act2.tide.rider', [String(A2A_RIDER)])
+      if (a2aStage(p, 'act2_tide_rider')) global.littleStar.say(p, 'starcrumbs.act2.tide.rider', [String(A2A_RIDER)])
     })
     if (watchers.length >= 2) {
       watchers.forEach(p => {
-        if (a2aStage(p, 'coop_tide_watch')) global.littleStar.say(p, 'modpack.act2.tide.watch')
+        if (a2aStage(p, 'coop_tide_watch')) global.littleStar.say(p, 'starcrumbs.act2.tide.watch')
       })
     }
   } catch (err) {

@@ -1,23 +1,23 @@
 // P10 lote L12: Act 2 automation and the Iron Tide. Text for
 // kubejs/server_scripts/act2_automation.js (its tooltip text moved to l18.jsonc in P11).
 {
-  "modpack.act2.tide.warn": {
+  "starcrumbs.act2.tide.warn": {
     "en": "Iron Tide at dusk! Light the base, darken the farm, feed the smeltery.",
     "pt": "Maré de Ferro à noite! Luz na base, fazenda no escuro, fundição cheia."
   },
-  "modpack.act2.tide.rise": {
+  "starcrumbs.act2.tide.rise": {
     "en": "The Iron Tide rises! Let the smeltery melt them all!",
     "pt": "A Maré de Ferro subiu! Que a fundição derreta todos!"
   },
-  "modpack.act2.tide.ebb": {
+  "starcrumbs.act2.tide.ebb": {
     "en": "The tide ebbs. Your smeltery melted %s monsters.",
     "pt": "A maré baixou. Sua fundição derreteu %s monstros."
   },
-  "modpack.act2.tide.rider": {
+  "starcrumbs.act2.tide.rider": {
     "en": "%s monsters in one tide! You ride the Iron Tide!",
     "pt": "%s monstros numa maré só! Você surfa a Maré de Ferro!"
   },
-  "modpack.act2.tide.watch": {
+  "starcrumbs.act2.tide.watch": {
     "en": "You held the line together. I'll remember it!",
     "pt": "Vocês seguraram a linha juntos. Eu vou lembrar!"
   }

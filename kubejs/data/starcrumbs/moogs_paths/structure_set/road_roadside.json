@@ -1,0 +1,51 @@
+{
+  "structures": [
+    {
+      "nbt": "starcrumbs:paths/lantern_post_oak",
+      "rotation": "random",
+      "weight": 12,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nbt": "starcrumbs:paths/barrels",
+      "rotation": "random",
+      "weight": 2,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nbt": "starcrumbs:paths/crates",
+      "rotation": "random",
+      "weight": 2,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nbt": "starcrumbs:paths/bench_oak",
+      "rotation": "random",
+      "weight": 2,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "placement": "interval",
+  "spacing": 22,
+  "spacing_variance": 14,
+  "flatness_tolerance": 3,
+  "terrain_adjustment": "beard_thin",
+  "side_offset": 3
+}
+

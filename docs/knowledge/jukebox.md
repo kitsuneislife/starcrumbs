@@ -27,7 +27,7 @@ Put each song in `music/` at the repo root, named by disc id (`caramelldansen.mp
 A song that matches no disc becomes a new disc in `tools/jukebox/discs.jsonc` (rewrite its line there, then `pwsh tools/build-quests.ps1`), and the script rebuilds the quests, textures and `index.toml`. Friends get `music/build/Starcrumbs Music.zip` from kitsuneislife (into their `resourcepacks/`); on a dedicated server, copy `music/build/lyrics/*.json` to `<server>/local/starcrumbs/lyrics/` so the server can float the lyrics.
 
 ## The discs (D-471)
-`tools/jukebox/discs.jsonc` is the one source: id, title, artist, seconds (rewritten by `music.ps1` from the real file), three label colours, a motif and her line. `pwsh tools/build-quests.ps1` writes `kubejs/startup_scripts/jukebox_data.js`, the lang keys (`item.modpack.disc_<id>`, `.desc` "Artist - Title", `modpack.littlestar.disc.<id>`) and the 16x16 textures (a Night Navy record, Plum Ink rim, lilac shine, the label colours and a motif: star, heart, note, moon, wave or sparkle).
+`tools/jukebox/discs.jsonc` is the one source: id, title, artist, seconds (rewritten by `music.ps1` from the real file), three label colours, a motif and her line. `pwsh tools/build-quests.ps1` writes `kubejs/startup_scripts/jukebox_data.js`, the lang keys (`item.starcrumbs.disc_<id>`, `.desc` "Artist - Title", `starcrumbs.littlestar.disc.<id>`) and the 16x16 textures (a Night Navy record, Plum Ink rim, lilac shine, the label colours and a motif: star, heart, note, moon, wave or sparkle).
 
 | id | Song | Label |
 |---|---|---|
@@ -44,7 +44,7 @@ A song that matches no disc becomes a new disc in `tools/jukebox/discs.jsonc` (r
 The ninth, **Space Song** (Beach House, 2015), is our pick: slow dream pop that sounds like the night sky over the islands, the pack's quiet side next to eight brighter songs, and its title is Littlestar's story (a star far from home). Considered and left: "Ride on Shooting Star" (the pillows), too loud for a lullaby slot.
 
 ## Code map
-- `kubejs/startup_scripts/jukebox.js`: the sound events `modpack:music.<id>`, the disc items `modpack:disc_<id>`, the block `modpack:magic_jukebox` (model `models/block/magic_jukebox.json`, textures from `tools/jukebox/jukebox.ps1`).
+- `kubejs/startup_scripts/jukebox.js`: the sound events `starcrumbs:music.<id>`, the disc items `starcrumbs:disc_<id>`, the block `starcrumbs:magic_jukebox` (model `models/block/magic_jukebox.json`, textures from `tools/jukebox/jukebox.ps1`).
 - `kubejs/server_scripts/jukebox.js` (pitfall: the text display is built as a tag with `text` put as a string, as `act5_forge_board.js` does; summon or `data merge` SNBT logged "Display entity Not a string"): tags (`minecraft:music_discs`, `minecraft:mineable/axe`), play, eject, break, the lyrics display (updated every 4 ticks, re-sent every 2 s, orphans from an older load swept every 10 s), the dance, the stickers, `global.jukebox.gift(player, reason)` and the festival hook; `/jukebox selftest | gift <player>`.
 - `kubejs/server_scripts/wish_night.js`: the night window, the dropped-star watch (10 s), the dawn gift, the stickers; `/wishnight selftest | grant <player>`.
 - `sky_hud.js` and `little_star/guide.js` gained phase 3; `little_star/triggers.js` keeps the Stargazer secret on the quiet phases 5 and 6.

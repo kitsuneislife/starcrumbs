@@ -18,14 +18,14 @@
 // Text: tools/strings.d/littlestar_guide.jsonc.
 ;(() => {
   let ServerQuestFile = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
-  let FALLEN_STAR = 'modpack:fallen_star'
+  let FALLEN_STAR = 'starcrumbs:fallen_star'
   let STALL_DAYS = 3          // in-game days without a completed quest of the act
   let CHECK_TICKS = 400       // stall check period
   let ASK_COOLDOWN_MS = 30000  // one answer per half minute; she is not a button
   let TALK_GAP_MS = 600000    // a hint waits for 10 minutes without any line of hers (core.js quietFor)
   let DAY_FROM = 1000, DAY_TO = 10000   // a calm hint falls in this part of the day
   let DEATH_LINES = 3
-  let KEY = 'modpack.littlestar.guide'
+  let KEY = 'starcrumbs.littlestar.guide'
   // Quest chapters in play order; index 0 has no hints, 1 to 7 are the acts and the finale.
   let CHAIN = ['welcome', 'act1_spark', 'act2_smeltery', 'act3_slime_brass', 'act4_nether', 'act5_blaze', 'act6_end', 'finale']
   let ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI']

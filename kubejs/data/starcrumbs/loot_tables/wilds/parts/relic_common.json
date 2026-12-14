@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/relic_common",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "starcrumbs:relic_wind_feather", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "starcrumbs:relic_starglass", "weight": 2 }
+      ]
+    }
+  ]
+}

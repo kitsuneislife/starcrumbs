@@ -9,7 +9,7 @@
 // still plays: the jukebox floats its title and Littlestar still dances.
 //
 // Fields:
-//   id       stable key: item modpack:disc_<id>, sound event modpack:music.<id>,
+//   id       stable key: item starcrumbs:disc_<id>, sound event starcrumbs:music.<id>,
 //            audio file music/<id>.<ext>. Never rename it once players own the disc.
 //   title, artist   shown as "Artist - Title" on the disc and the now-playing line
 //   seconds  song length; music.ps1 rewrites it from the real audio file

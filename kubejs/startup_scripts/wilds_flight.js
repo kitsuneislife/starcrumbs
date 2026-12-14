@@ -4,9 +4,9 @@
 // is crafted from feathers, leather and a brass sheet
 // (kubejs/server_scripts/wilds_flight.js). Names: tools/strings.d/q2-flight.jsonc.
 StartupEvents.registry('item', event => {
-  event.create('modpack:wing_frame')
+  event.create('starcrumbs:wing_frame')
     .texture('minecraft:item/broken_elytra')
     .maxStackSize(1)
     .rarity('uncommon')
-    .tooltip(Text.translate('item.modpack.wing_frame.tooltip').gray())
+    .tooltip(Text.translate('item.starcrumbs.wing_frame.tooltip').gray())
 })

@@ -2,7 +2,7 @@
   "replace": true,
   "values": [
     {
-      "id": "#modpack:wilds",
+      "id": "#starcrumbs:wilds",
       "required": false
     }
   ]

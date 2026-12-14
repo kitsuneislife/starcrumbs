@@ -1,233 +1,233 @@
 {
-	id: "673D5D12567EFBF2"
+	id: "588D725B38011E1B"
 	filename: "wilds"
 	group: ""
 	order_index: 20
-	icon: "modpack:wayfinder_village"
-	title: "{modpack.chapter.wilds.title}"
-	subtitle: ["{modpack.chapter.wilds.subtitle}"]
+	icon: "starcrumbs:wayfinder_village"
+	title: "{starcrumbs.chapter.wilds.title}"
+	subtitle: ["{starcrumbs.chapter.wilds.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "56C691D67349A49C"
+			id: "239ADEB047DACB1C"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
-			icon: "modpack:wayfinder_village"
-			title: "{modpack.quest.wilds.call.title}"
-			description: ["{modpack.quest.wilds.call.desc0}", "{modpack.quest.wilds.call.desc1}", "{modpack.quest.wilds.call.desc2}"]
+			icon: "starcrumbs:wayfinder_village"
+			title: "{starcrumbs.quest.wilds.call.title}"
+			description: ["{starcrumbs.quest.wilds.call.desc0}", "{starcrumbs.quest.wilds.call.desc1}", "{starcrumbs.quest.wilds.call.desc2}"]
 			optional: true
-			tasks: [{ id: "17F8940C2A7FB424", type: "checkmark" }]
-			rewards: [{ id: "6FDEA339FAF663F1", type: "item", item: "modpack:wild_chart", count: 1 }, { id: "40E5946A00AE032E", type: "xp", xp: 20 }]
+			tasks: [{ id: "727858FD3B37F659", type: "checkmark" }]
+			rewards: [{ id: "2BE9796EB34E418A", type: "item", item: "starcrumbs:wild_chart", count: 1 }, { id: "1D2D01980191EC29", type: "xp", xp: 20 }]
 		}
 		{
-			id: "6C7404ACC001CD2A"
+			id: "04792D6060D49581"
 			x: 2.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:feather"
-			title: "{modpack.quest.wilds.far.title}"
-			description: ["{modpack.quest.wilds.far.desc0}"]
-			dependencies: ["56C691D67349A49C"]
+			title: "{starcrumbs.quest.wilds.far.title}"
+			description: ["{starcrumbs.quest.wilds.far.desc0}"]
+			dependencies: ["239ADEB047DACB1C"]
 			optional: true
-			tasks: [{ id: "36FAD0410ADCF2D5", type: "gamestage", stage: "wilds_far" }]
-			rewards: [{ id: "5C34F03C81D61612", type: "item", item: "minecraft:firework_rocket", count: 8 }, { id: "00F1C5B24B45F727", type: "xp", xp: 50 }]
+			tasks: [{ id: "3DA1379481B1AE1C", type: "gamestage", stage: "wilds_far" }]
+			rewards: [{ id: "22C6F21C260A16F4", type: "item", item: "minecraft:firework_rocket", count: 8 }, { id: "583AE6C69730D132", type: "xp", xp: 50 }]
 		}
 		{
-			id: "6EFC858633B36C1D"
+			id: "27A9EAD8401492FB"
 			x: 4.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:chest"
-			title: "{modpack.quest.wilds.chest.title}"
-			description: ["{modpack.quest.wilds.chest.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
+			title: "{starcrumbs.quest.wilds.chest.title}"
+			description: ["{starcrumbs.quest.wilds.chest.desc0}"]
+			dependencies: ["04792D6060D49581"]
 			optional: true
-			tasks: [{ id: "66B48CF4B9B702F8", type: "gamestage", stage: "wilds_chest" }]
-			rewards: [{ id: "7274D780E983F156", type: "xp", xp: 50 }]
+			tasks: [{ id: "6F84BCFA645CF948", type: "gamestage", stage: "wilds_chest" }]
+			rewards: [{ id: "7812D87CB797C211", type: "xp", xp: 50 }]
 		}
 		{
-			id: "3ADDD12DD12AFEAB"
+			id: "2712771F45B15A13"
 			x: 6.0d
 			y: -1.5d
 			shape: "square"
 			icon: "minecraft:bell"
-			title: "{modpack.quest.wilds.village.title}"
-			description: ["{modpack.quest.wilds.village.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			title: "{starcrumbs.quest.wilds.village.title}"
+			description: ["{starcrumbs.quest.wilds.village.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "0C70B15EC54A043E", type: "structure", structure: "#modpack:wilds/villages" }]
-			rewards: [{ id: "132D44A2A20BF5B3", type: "item", item: "minecraft:bell", count: 1 }, { id: "73217CD4A0D3778C", type: "xp", xp: 100 }]
+			tasks: [{ id: "22B1B9B0A22D07A3", type: "structure", structure: "#starcrumbs:wilds/villages" }]
+			rewards: [{ id: "2725472B33A984DD", type: "item", item: "minecraft:bell", count: 1 }, { id: "33EF49E544E2B31C", type: "xp", xp: 100 }]
 		}
 		{
-			id: "5B845E0C74F0EF99"
+			id: "73983C17E130D122"
 			x: 6.0d
 			y: 0.0d
 			shape: "square"
 			icon: "minecraft:filled_map"
-			title: "{modpack.quest.wilds.landmark.title}"
-			description: ["{modpack.quest.wilds.landmark.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			title: "{starcrumbs.quest.wilds.landmark.title}"
+			description: ["{starcrumbs.quest.wilds.landmark.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "294AEAE3DBA0FA56", type: "structure", structure: "#modpack:wilds/landmarks" }]
-			rewards: [{ id: "5266D03A501500D9", type: "item", item: "minecraft:globe_banner_pattern", count: 1 }, { id: "6E2745417DFFD963", type: "xp", xp: 100 }]
+			tasks: [{ id: "43087160E056A238", type: "structure", structure: "#starcrumbs:wilds/landmarks" }]
+			rewards: [{ id: "15F3791D83F6AB22", type: "item", item: "minecraft:globe_banner_pattern", count: 1 }, { id: "6AC30CCB2672938D", type: "xp", xp: 100 }]
 		}
 		{
-			id: "51FB85D379D18EF9"
+			id: "4D79A6696E1BB469"
 			x: 6.0d
 			y: 1.5d
 			shape: "square"
 			icon: "minecraft:mossy_stone_bricks"
-			title: "{modpack.quest.wilds.dungeon.title}"
-			description: ["{modpack.quest.wilds.dungeon.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			title: "{starcrumbs.quest.wilds.dungeon.title}"
+			description: ["{starcrumbs.quest.wilds.dungeon.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "76011761A830171E", type: "structure", structure: "#modpack:wilds/dungeons" }]
-			rewards: [{ id: "36E855460659E181", type: "item", item: "minecraft:name_tag", count: 1 }, { id: "342A70D32AABEB34", type: "xp", xp: 150 }]
+			tasks: [{ id: "6E62ACD7DF42285C", type: "structure", structure: "#starcrumbs:wilds/dungeons" }]
+			rewards: [{ id: "266F0A37ADAFDE83", type: "item", item: "minecraft:name_tag", count: 1 }, { id: "57B79814F38F5095", type: "xp", xp: 150 }]
 		}
 		{
-			id: "266B8BC16181AF5D"
+			id: "5E1E6287582C33B0"
 			x: 4.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "minecraft:item_frame"
-			title: "{modpack.quest.wilds.shelf.title}"
-			description: ["{modpack.quest.wilds.shelf.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			title: "{starcrumbs.quest.wilds.shelf.title}"
+			description: ["{starcrumbs.quest.wilds.shelf.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "0751359673EE3669", type: "checkmark" }]
-			rewards: [{ id: "396AD6BCB4094803", type: "item", item: "minecraft:item_frame", count: 4 }, { id: "2A3140AD6C571F59", type: "xp", xp: 30 }]
+			tasks: [{ id: "3D4B655A6CEFDCA6", type: "checkmark" }]
+			rewards: [{ id: "7CDFB42247A37CCF", type: "item", item: "minecraft:item_frame", count: 4 }, { id: "423D20D259516BD8", type: "xp", xp: 30 }]
 		}
 		{
-			id: "3523985E868DEBB2"
+			id: "08B455487269BBE0"
 			x: 2.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "minecraft:cherry_sapling"
-			title: "{modpack.quest.wilds.seeds.title}"
-			description: ["{modpack.quest.wilds.seeds.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			title: "{starcrumbs.quest.wilds.seeds.title}"
+			description: ["{starcrumbs.quest.wilds.seeds.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "775F01725FBFCD72", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(modpack:wilds/far_saplings)" } }, count: 1L }]
-			rewards: [{ id: "6CDDA0BBB5BC7803", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "00426D86C0F93CC0", type: "item", item: "minecraft:flower_pot", count: 2 }]
+			tasks: [{ id: "01283615473FEC71", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(starcrumbs:wilds/far_saplings)" } }, count: 1L }]
+			rewards: [{ id: "707DAF27653227D2", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "183C856085720221", type: "item", item: "minecraft:flower_pot", count: 2 }]
 		}
 		{
-			id: "3E6F09AB084443E5"
+			id: "773CBC0633F393B7"
 			x: 4.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "minecraft:music_disc_wait"
-			title: "{modpack.quest.wilds.song.title}"
-			description: ["{modpack.quest.wilds.song.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			title: "{starcrumbs.quest.wilds.song.title}"
+			description: ["{starcrumbs.quest.wilds.song.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "662DB2947A354720", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:music_discs)" } }, count: 1L }]
-			rewards: [{ id: "0B5C3F03D255958F", type: "item", item: "minecraft:note_block", count: 2 }, { id: "52E25E155B326939", type: "xp", xp: 50 }]
+			tasks: [{ id: "3A7BF0B61F374754", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:music_discs)" } }, count: 1L }]
+			rewards: [{ id: "3D1819F88A385D81", type: "item", item: "minecraft:note_block", count: 2 }, { id: "29200938BEC01936", type: "xp", xp: 50 }]
 		}
 		{
-			id: "124A58A73B222F39"
+			id: "6664D352BB076988"
 			x: 8.0d
 			y: 0.0d
 			shape: "circle"
-			icon: "modpack:relic_starglass"
-			title: "{modpack.quest.wilds.relic.title}"
-			description: ["{modpack.quest.wilds.relic.desc0}"]
-			dependencies: ["6EFC858633B36C1D"]
+			icon: "starcrumbs:relic_starglass"
+			title: "{starcrumbs.quest.wilds.relic.title}"
+			description: ["{starcrumbs.quest.wilds.relic.desc0}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "6862C11656EEB4D8", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(modpack:wilds/relics)" } }, count: 1L }]
-			rewards: [{ id: "0E2F4FE9F0F343A5", type: "xp", xp: 50 }]
+			tasks: [{ id: "1774A459E207A368", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(starcrumbs:wilds/relics)" } }, count: 1L }]
+			rewards: [{ id: "057BFB60486D787E", type: "xp", xp: 50 }]
 		}
 		{
-			id: "1F6774022B524F58"
+			id: "29CF882D667ABDE2"
 			x: 10.0d
 			y: 0.0d
 			shape: "gear"
-			icon: "modpack:relic_drift_crown"
-			title: "{modpack.quest.wilds.crown.title}"
-			description: ["{modpack.quest.wilds.crown.desc0}"]
-			dependencies: ["124A58A73B222F39"]
+			icon: "starcrumbs:relic_drift_crown"
+			title: "{starcrumbs.quest.wilds.crown.title}"
+			description: ["{starcrumbs.quest.wilds.crown.desc0}"]
+			dependencies: ["6664D352BB076988"]
 			optional: true
-			tasks: [{ id: "7E993E85B43924E9", type: "item", item: "modpack:relic_drift_crown", count: 1L }]
-			rewards: [{ id: "0CCCD080F14FFA08", type: "item", item: "minecraft:host_armor_trim_smithing_template", count: 1 }, { id: "6F4C470493F9DD48", type: "xp", xp: 300 }]
+			tasks: [{ id: "60E4EB01599475EE", type: "item", item: "starcrumbs:relic_drift_crown", count: 1L }]
+			rewards: [{ id: "63775976EEBF76FA", type: "item", item: "minecraft:host_armor_trim_smithing_template", count: 1 }, { id: "2FF6F97728C4A76F", type: "xp", xp: 300 }]
 		}
 		{
-			id: "04D2B35DF10F894B"
+			id: "0D856D994AA2EE5E"
 			x: 8.0d
 			y: -2.0d
 			shape: "circle"
-			icon: "modpack:wayfinder_dungeon"
-			title: "{modpack.quest.wilds.wayfinder.title}"
-			description: ["{modpack.quest.wilds.wayfinder.desc0}", "{modpack.quest.wilds.wayfinder.desc1}"]
-			dependencies: ["6EFC858633B36C1D"]
+			icon: "starcrumbs:wayfinder_dungeon"
+			title: "{starcrumbs.quest.wilds.wayfinder.title}"
+			description: ["{starcrumbs.quest.wilds.wayfinder.desc0}", "{starcrumbs.quest.wilds.wayfinder.desc1}"]
+			dependencies: ["27A9EAD8401492FB"]
 			optional: true
-			tasks: [{ id: "24EB093FD4809448", type: "gamestage", stage: "wilds_arrived" }]
-			rewards: [{ id: "1AFAC283BF478230", type: "item", item: "modpack:wild_chart", count: 1 }, { id: "468B7DFB03803440", type: "xp", xp: 100 }]
+			tasks: [{ id: "3026504DD07727FB", type: "gamestage", stage: "wilds_arrived" }]
+			rewards: [{ id: "4C4723572B5E582A", type: "item", item: "starcrumbs:wild_chart", count: 1 }, { id: "02E5377C37A4662C", type: "xp", xp: 100 }]
 		}
 		{
-			id: "6A5E5E61A8B42F0D"
+			id: "79839BB15F9FCBA9"
 			x: 10.0d
 			y: -2.0d
 			shape: "gear"
-			icon: "modpack:wild_chart"
-			title: "{modpack.quest.wilds.full_map.title}"
-			description: ["{modpack.quest.wilds.full_map.desc0}"]
-			dependencies: ["04D2B35DF10F894B"]
+			icon: "starcrumbs:wild_chart"
+			title: "{starcrumbs.quest.wilds.full_map.title}"
+			description: ["{starcrumbs.quest.wilds.full_map.desc0}"]
+			dependencies: ["0D856D994AA2EE5E"]
 			optional: true
-			tasks: [{ id: "34213576A4E57262", type: "gamestage", stage: "wilds_cartographer" }]
-			rewards: [{ id: "241C6E72D08FBCC2", type: "item", item: "minecraft:wayfinder_armor_trim_smithing_template", count: 1 }, { id: "673723ED9C3C5889", type: "xp", xp: 300 }]
+			tasks: [{ id: "63A5107A4BD0A78D", type: "gamestage", stage: "wilds_cartographer" }]
+			rewards: [{ id: "33A34D2D557C02B4", type: "item", item: "minecraft:wayfinder_armor_trim_smithing_template", count: 1 }, { id: "466E08AF8313B196", type: "xp", xp: 300 }]
 		}
 		{
-			id: "4E7AC613A0E29CDA"
+			id: "2F27E5003CA03E6F"
 			x: 8.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "waystones:waystone"
-			title: "{modpack.quest.wilds.waystone.title}"
-			description: ["{modpack.quest.wilds.waystone.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
+			title: "{starcrumbs.quest.wilds.waystone.title}"
+			description: ["{starcrumbs.quest.wilds.waystone.desc0}"]
+			dependencies: ["04792D6060D49581"]
 			optional: true
-			tasks: [{ id: "5868C924155E35E2", type: "gamestage", stage: "wilds_waystone" }]
-			rewards: [{ id: "09990496758515E8", type: "xp", xp: 50 }]
+			tasks: [{ id: "3F0BDB173E96A225", type: "gamestage", stage: "wilds_waystone" }]
+			rewards: [{ id: "161CA44C495D7212", type: "xp", xp: 50 }]
 		}
 		{
-			id: "0FB252E97DDE2A9A"
+			id: "72062FD2CE45C3DC"
 			x: 0.0d
 			y: -2.0d
 			shape: "hexagon"
 			icon: "minecraft:redstone_lamp"
-			title: "{modpack.quest.wilds.lighthouse.title}"
-			description: ["{modpack.quest.wilds.lighthouse.desc0}", "{modpack.quest.wilds.lighthouse.desc1}", "{modpack.quest.wilds.lighthouse.desc2}", "{modpack.quest.wilds.lighthouse.desc3}"]
-			dependencies: ["56C691D67349A49C", "2200197409C56117"]
+			title: "{starcrumbs.quest.wilds.lighthouse.title}"
+			description: ["{starcrumbs.quest.wilds.lighthouse.desc0}", "{starcrumbs.quest.wilds.lighthouse.desc1}", "{starcrumbs.quest.wilds.lighthouse.desc2}", "{starcrumbs.quest.wilds.lighthouse.desc3}"]
+			dependencies: ["239ADEB047DACB1C", "4385149671784421"]
 			optional: true
-			tasks: [{ id: "77DD8AF9AE524A78", type: "gamestage", stage: "lighthouse_visited" }]
-			rewards: [{ id: "315AB8BDDD0A921E", type: "command", command: "/kubejs stages add {p} lighthouse_keeper", elevate_perms: true, team_reward: false, silent: true }, { id: "2A6A1763AC8BE252", type: "item", item: "modpack:wild_chart", count: 1 }, { id: "130C81D97EDBF9E9", type: "item", item: "minecraft:bread", count: 8 }, { id: "1D8308D0600F3207", type: "xp", xp: 30 }]
+			tasks: [{ id: "06F5CDA83164501A", type: "gamestage", stage: "lighthouse_visited" }]
+			rewards: [{ id: "55252E8A9942E673", type: "command", command: "/kubejs stages add {p} lighthouse_keeper", elevate_perms: true, team_reward: false, silent: true }, { id: "45BDD0A05309081C", type: "item", item: "starcrumbs:wild_chart", count: 1 }, { id: "1405B576714342FA", type: "item", item: "minecraft:bread", count: 8 }, { id: "49BF51AE63B3EB05", type: "xp", xp: 30 }]
 		}
 		{
-			id: "041A58EC77BF0344"
+			id: "24F56591A4CDC322"
 			x: 2.0d
 			y: -2.0d
 			shape: "circle"
 			icon: "minecraft:lightning_rod"
-			title: "{modpack.quest.wilds.four_lights.title}"
-			description: ["{modpack.quest.wilds.four_lights.desc0}"]
-			dependencies: ["0FB252E97DDE2A9A"]
+			title: "{starcrumbs.quest.wilds.four_lights.title}"
+			description: ["{starcrumbs.quest.wilds.four_lights.desc0}"]
+			dependencies: ["72062FD2CE45C3DC"]
 			optional: true
-			tasks: [{ id: "3FB6E6FB6CD36892", type: "gamestage", stage: "lighthouse_all" }]
-			rewards: [{ id: "177BBA34400D5C00", type: "item", item: "minecraft:music_disc_far", count: 1 }, { id: "4A46610DCD4C66E0", type: "xp", xp: 100 }]
+			tasks: [{ id: "18CDE2E1B55C86B6", type: "gamestage", stage: "lighthouse_all" }]
+			rewards: [{ id: "0460D212F0D6B512", type: "item", item: "minecraft:music_disc_far", count: 1 }, { id: "4146163E06800BFB", type: "xp", xp: 100 }]
 		}
 		{
-			id: "2AE71C6E81612CFD"
+			id: "4B0B807D6DF6C589"
 			x: 1.0d
 			y: -3.5d
 			shape: "diamond"
 			icon: "minecraft:spyglass"
-			title: "{modpack.quest.wilds.far_shore.title}"
-			description: ["{modpack.quest.wilds.far_shore.desc0}"]
-			dependencies: ["0FB252E97DDE2A9A"]
+			title: "{starcrumbs.quest.wilds.far_shore.title}"
+			description: ["{starcrumbs.quest.wilds.far_shore.desc0}"]
+			dependencies: ["72062FD2CE45C3DC"]
 			optional: true
-			tasks: [{ id: "612C178DAA50D455", type: "gamestage", stage: "wilds_far_shore" }]
-			rewards: [{ id: "10E0842F84166BB0", type: "item", item: "modpack:wild_chart", count: 2 }, { id: "6C74EAB9E06B382B", type: "xp", xp: 150 }]
+			tasks: [{ id: "29E1A6FEC2AE869B", type: "gamestage", stage: "wilds_far_shore" }]
+			rewards: [{ id: "0E12B372AA111F02", type: "item", item: "starcrumbs:wild_chart", count: 2 }, { id: "429C06458EE31959", type: "xp", xp: 150 }]
 		}
 	]
 	quest_links: [ ]

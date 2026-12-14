@@ -1,0 +1,9 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "starcrumbs:font/bunting.png", "ascent": 8, "height": 9, "chars": ["\ue000"] },
+    { "type": "bitmap", "file": "starcrumbs:font/star.png", "ascent": 9, "height": 11, "chars": ["\ue001"] },
+    { "type": "bitmap", "file": "starcrumbs:font/star_face.png", "ascent": 9, "height": 11, "chars": ["\ue002"] },
+    { "type": "bitmap", "file": "starcrumbs:font/bunting_star.png", "ascent": 8, "height": 9, "chars": ["\ue003"] },
+    { "type": "bitmap", "file": "starcrumbs:font/star_sleepy.png", "ascent": 9, "height": 11, "chars": ["\ue004"] }
+  ]
+}

@@ -1,26 +1,26 @@
 // Script text of lote L15 (P10, Act V Draconic Evolution), merged by tools/build-quests.ps1.
 {
   // Molten draconium and the Tinkers material (kubejs/startup_scripts/act5_draconic.js,
-  // kubejs/data/modpack/tinkering/materials).
-  "fluid_type.modpack.molten_draconium": { "en": "Molten Draconium", "pt": "Draconium Derretido" },
-  "fluid.modpack.molten_draconium": { "en": "Molten Draconium", "pt": "Draconium Derretido" },
-  "item.modpack.molten_draconium_bucket": { "en": "Molten Draconium Bucket", "pt": "Balde de Draconium Derretido" },
-  "material.modpack.draconium": { "en": "Draconium", "pt": "Draconium" },
-  "material.modpack.draconium.flavor": { "en": "Nothing it holds can slip away", "pt": "Nada que ele segura escapa" },
-  "material.modpack.draconium.encyclopedia": {
+  // kubejs/data/starcrumbs/tinkering/materials).
+  "fluid_type.starcrumbs.molten_draconium": { "en": "Molten Draconium", "pt": "Draconium Derretido" },
+  "fluid.starcrumbs.molten_draconium": { "en": "Molten Draconium", "pt": "Draconium Derretido" },
+  "item.starcrumbs.molten_draconium_bucket": { "en": "Molten Draconium Bucket", "pt": "Balde de Draconium Derretido" },
+  "material.starcrumbs.draconium": { "en": "Draconium", "pt": "Draconium" },
+  "material.starcrumbs.draconium.flavor": { "en": "Nothing it holds can slip away", "pt": "Nada que ele segura escapa" },
+  "material.starcrumbs.draconium.encyclopedia": {
     "en": "Dust from deep Nether veins and fallen comets, melted only at blood heat. Fast and tough; what it strikes cannot teleport.",
     "pt": "Pó de veios fundos do Nether e de cometas caídos, derretido só no calor do sangue. Rápido e resistente; o que ele acerta não se teletransporta."
   },
 
   // Draconic Comets (kubejs/server_scripts/act5_draconic.js).
-  "modpack.act5.comet.name": { "en": "Comet Core", "pt": "Núcleo de Cometa" },
-  "modpack.act5.comet.title": { "en": "A Draconic Comet", "pt": "Um Cometa Dracônico" },
-  "modpack.act5.comet.subtitle": { "en": "falls over your island", "pt": "cai sobre a sua ilha" },
-  "modpack.act5.comet.incoming": {
+  "starcrumbs.act5.comet.name": { "en": "Comet Core", "pt": "Núcleo de Cometa" },
+  "starcrumbs.act5.comet.title": { "en": "A Draconic Comet", "pt": "Um Cometa Dracônico" },
+  "starcrumbs.act5.comet.subtitle": { "en": "falls over your island", "pt": "cai sobre a sua ilha" },
+  "starcrumbs.act5.comet.incoming": {
     "en": "A comet core drifts down! Break it for draconium dust.",
     "pt": "Um núcleo de cometa desce! Quebre-o por pó de draconium."
   },
-  "modpack.act5.comet.slain": {
+  "starcrumbs.act5.comet.slain": {
     "en": "%s broke the comet core! Dust lies where it fell.",
     "pt": "%s quebrou o núcleo do cometa! O pó ficou onde caiu."
   }

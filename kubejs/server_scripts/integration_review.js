@@ -54,9 +54,9 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('act4')
     .then(Commands.literal('integration_selftest').requires(admin).executes(c => run(c.source.getServer(), 'act4', ctx => [
       ['the salvaging table takes a tinkers pick head and small axe head', () =>
-        ctx.holds('modpack:gates/apotheosis/salvaging_table', 'tconstruct:pick_head') &&
-        ctx.holds('modpack:gates/apotheosis/salvaging_table', 'tconstruct:small_axe_head') &&
-        !ctx.holds('modpack:gates/apotheosis/salvaging_table', 'minecraft:iron_pickaxe')]
+        ctx.holds('starcrumbs:gates/apotheosis/salvaging_table', 'tconstruct:pick_head') &&
+        ctx.holds('starcrumbs:gates/apotheosis/salvaging_table', 'tconstruct:small_axe_head') &&
+        !ctx.holds('starcrumbs:gates/apotheosis/salvaging_table', 'minecraft:iron_pickaxe')]
     ]))))
 
   // Act 5 (D-228): ichor steeps earth slime into bloodshroom, and blazewood
@@ -64,7 +64,7 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('act5')
     .then(Commands.literal('integration_selftest').requires(admin).executes(c => run(c.source.getServer(), 'act5', ctx => [
       ['ichor fills earth slime seeds and saplings into their blood kind', () =>
-        ctx.has('modpack:act5/blood_seeds_from_ichor') && ctx.has('modpack:act5/bloodshroom_from_ichor')],
+        ctx.has('starcrumbs:act5/blood_seeds_from_ichor') && ctx.has('starcrumbs:act5/bloodshroom_from_ichor')],
       ['blazewood casts from bloodshroom planks', () => ctx.has('tconstruct:smeltery/casting/blazewood')]
     ]))))
 })

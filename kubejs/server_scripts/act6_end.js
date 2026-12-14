@@ -7,7 +7,7 @@
 //     team is crowned and standing by the summoner, in the overworld.
 //   The Chronicle: the first day each team reached each milestone is kept with
 //     the world; the finale rolls it as credits and hands out a written book.
-//   The Last Gate (kubejs/data/modpack/gateways/last_gate.json): one wave per
+//   The Last Gate (kubejs/data/starcrumbs/gateways/last_gate.json): one wave per
 //     act, then the Harbinger. Its completion runs `/act6 victory <summoner>`.
 // Everything sits in one function scope so names never clash with other
 // scripts (KubeJS shares one scope between server scripts).
@@ -21,9 +21,9 @@
   let ListTag = Java.loadClass('net.minecraft.nbt.ListTag')
   let StringTag = Java.loadClass('net.minecraft.nbt.StringTag')
 
-  let LAST_GATE = 'modpack:last_gate'
+  let LAST_GATE = 'starcrumbs:last_gate'
   // The post-game trial (act6_postgame.js); both pearls need the Fellowship.
-  let ASCENSION_GATE = 'modpack:ascension'
+  let ASCENSION_GATE = 'starcrumbs:ascension'
   let CHECK_INTERVAL_TICKS = 100
   let FELLOWSHIP_RADIUS = 24
   let ARMOR_TAG = 'tconstruct:modifiable/armor'
@@ -189,7 +189,7 @@
   }
 
   function milestoneText(line) {
-    return { translate: `modpack.chronicle.${line.key}`, with: [String(line.day), line.who] }
+    return { translate: `starcrumbs.chronicle.${line.key}`, with: [String(line.day), line.who] }
   }
 
   function tellraw(server, player, component) {
@@ -225,7 +225,7 @@
   function engrave(stack, who, day) {
     let display = stack.getOrCreateTagElement('display')
     let lore = display.contains('Lore') ? display.getList('Lore', 8) : new ListTag()
-    lore.add(StringTag.valueOf(json({ translate: 'modpack.legend.lore', with: [who, String(day)], color: 'gold', italic: true })))
+    lore.add(StringTag.valueOf(json({ translate: 'starcrumbs.legend.lore', with: [who, String(day)], color: 'gold', italic: true })))
     display.put('Lore', lore)
   }
 
@@ -262,11 +262,11 @@
     engrave(stack, player.getName().getString(), day)
     strikeVisual(player)
     title(server, player,
-      { translate: `modpack.legend.${part}.title`, color: 'gold', bold: true },
-      { translate: `modpack.legend.${part}.subtitle`, color: 'yellow' })
+      { translate: `starcrumbs.legend.${part}.title`, color: 'gold', bold: true },
+      { translate: `starcrumbs.legend.${part}.subtitle`, color: 'yellow' })
     server.runCommandSilent(`execute at ${player.getName().getString()} run playsound minecraft:ui.toast.challenge_complete player @a[distance=..32] ~ ~ ~ 1 1`)
     server.runCommandSilent(`execute at ${player.getName().getString()} run particle minecraft:totem_of_undying ~ ~1 ~ 0.6 1 0.6 0.4 120`)
-    server.players.forEach(p => global.littleStar.say(p, `modpack.legend.${part}.broadcast`, [player.getName().getString()]))
+    server.players.forEach(p => global.littleStar.say(p, `starcrumbs.legend.${part}.broadcast`, [player.getName().getString()]))
   }
 
   function checkPlayer(server, player) {
@@ -284,8 +284,8 @@
     if (player.stages.has('legend_tool') && player.stages.has('legend_armor') && giveStage(player, 'legend')) {
       child(act6Data(server), 'legends').putInt(String(player.getUuid()), dayOf(server))
       recordFor(player, 'legend')
-      title(server, player, { translate: 'modpack.legend.crowned.title', color: 'light_purple', bold: true },
-        { translate: 'modpack.legend.crowned.subtitle', color: 'yellow' })
+      title(server, player, { translate: 'starcrumbs.legend.crowned.title', color: 'light_purple', bold: true },
+        { translate: 'starcrumbs.legend.crowned.subtitle', color: 'yellow' })
       changed = true
     }
     if (stacks.some(s => isMythic(s))) changed = giveStage(player, 'legend_mythic') || changed
@@ -330,15 +330,15 @@
     let name = teamName(team)
     let first = lines.length > 0 ? lines[0].day : dayOf(server)
     let last = lines.length > 0 ? lines[lines.length - 1].day : dayOf(server)
-    pages.add(StringTag.valueOf(json(['', { translate: 'modpack.chronicle.book.cover', with: [name], bold: true }, '\n\n',
-      { translate: 'modpack.chronicle.book.span', with: [String(first), String(last)] }, '\n\n',
-      { translate: 'modpack.credits.made_for', italic: true }])))
+    pages.add(StringTag.valueOf(json(['', { translate: 'starcrumbs.chronicle.book.cover', with: [name], bold: true }, '\n\n',
+      { translate: 'starcrumbs.chronicle.book.span', with: [String(first), String(last)] }, '\n\n',
+      { translate: 'starcrumbs.credits.made_for', italic: true }])))
     for (let i = 0; i < lines.length; i += 3) {
       let page = ['']
       lines.slice(i, i + 3).forEach(line => { page.push(milestoneText(line)); page.push('\n\n') })
       pages.add(StringTag.valueOf(json(page)))
     }
-    pages.add(StringTag.valueOf(json(['', { translate: 'modpack.credits.thanks', bold: true }])))
+    pages.add(StringTag.valueOf(json(['', { translate: 'starcrumbs.credits.thanks', bold: true }])))
     let tag = new CompoundTag()
     tag.putString('title', 'Chronicle')
     tag.putString('author', name == '' ? 'the team' : name)
@@ -354,8 +354,8 @@
     let lines = team == null ? [] : chronicleOf(server, team.getId())
     let name = player.getName().getString()
     let step = 60
-    title(server, player, { translate: 'modpack.credits.title', color: 'gold', bold: true },
-      { translate: 'modpack.credits.subtitle', with: [teamName(team)], color: 'yellow' })
+    title(server, player, { translate: 'starcrumbs.credits.title', color: 'gold', bold: true },
+      { translate: 'starcrumbs.credits.subtitle', with: [teamName(team)], color: 'yellow' })
     lines.forEach((line, i) => {
       server.scheduleInTicks(step * (i + 1), () => {
         let target = server.getPlayerList().getPlayerByName(name)
@@ -367,9 +367,9 @@
     server.scheduleInTicks(step * (lines.length + 2), () => {
       let target = server.getPlayerList().getPlayerByName(name)
       if (target == null) return
-      title(server, target, { translate: 'modpack.credits.made_for', color: 'light_purple' },
-        { translate: 'modpack.credits.thanks', color: 'yellow' })
-      tellraw(server, target, { translate: 'modpack.credits.thanks', color: 'gold', bold: true })
+      title(server, target, { translate: 'starcrumbs.credits.made_for', color: 'light_purple' },
+        { translate: 'starcrumbs.credits.thanks', color: 'yellow' })
+      tellraw(server, target, { translate: 'starcrumbs.credits.thanks', color: 'gold', bold: true })
       fireworks(server, target, 9)
       if (team != null) target.give(chronicleBook(server, team, lines))
       // Littlestar's goodbye and the sticker counts (little_star/journey.js).
@@ -398,7 +398,7 @@
   // Why the gate stays shut for this player, or null when it may open.
   function fellowshipBlock(server, player) {
     let dim = level => String(level.dimension)
-    if (dim(player.level) != 'minecraft:overworld') return Text.translate('modpack.last_gate.home')
+    if (dim(player.level) != 'minecraft:overworld') return Text.translate('starcrumbs.last_gate.home')
     let team = teamOf(player)
     let missing = []
     let far = []
@@ -407,8 +407,8 @@
       if (!isCrowned(server, member.getUuid())) missing.push(member.getName().getString())
       else if (dim(member.level) != dim(player.level) || member.distanceTo(player) > FELLOWSHIP_RADIUS) far.push(member.getName().getString())
     })
-    if (missing.length > 0) return Text.translate('modpack.last_gate.uncrowned', missing.join(', '))
-    if (far.length > 0) return Text.translate('modpack.last_gate.apart', far.join(', '), String(FELLOWSHIP_RADIUS))
+    if (missing.length > 0) return Text.translate('starcrumbs.last_gate.uncrowned', missing.join(', '))
+    if (far.length > 0) return Text.translate('starcrumbs.last_gate.apart', far.join(', '), String(FELLOWSHIP_RADIUS))
     return null
   }
 
@@ -438,11 +438,11 @@
     if (team != null) recordMilestone(server, team.getId(), 'victory', summoner.getName().getString())
     members.forEach(member => {
       giveStage(member, 'victor')
-      title(server, member, { translate: 'modpack.victory.title', color: 'gold', bold: true },
-        { translate: 'modpack.victory.subtitle', color: 'yellow' })
+      title(server, member, { translate: 'starcrumbs.victory.title', color: 'gold', bold: true },
+        { translate: 'starcrumbs.victory.subtitle', color: 'yellow' })
       fireworks(server, member, 6)
     })
-    server.players.forEach(p => global.littleStar.say(p, 'modpack.victory.broadcast', [teamName(team) == '' ? summoner.getName().getString() : teamName(team)]))
+    server.players.forEach(p => global.littleStar.say(p, 'starcrumbs.victory.broadcast', [teamName(team) == '' ? summoner.getName().getString() : teamName(team)]))
     try {
       global.act6Postgame.raiseMonument(server, summoner, team)
     } catch (err) {
@@ -486,7 +486,7 @@
       },
       result: { item: 'gateways:gate_pearl' },
       gateway: LAST_GATE
-    }).id('modpack:last_gate')
+    }).id('starcrumbs:last_gate')
   })
 
   // ---- Commands ----
@@ -558,7 +558,7 @@
     check('infused breath comes from a mana pool', () => global.act6InfusedBreath != null &&
       recipes.byKey(new ResourceLocation(global.act6InfusedBreath)).isPresent())
 
-    let gateId = new ResourceLocation('modpack', 'last_gate')
+    let gateId = new ResourceLocation('starcrumbs', 'last_gate')
     check('last gate recipe is loaded', () => server.getRecipeManager().byKey(gateId).isPresent())
     try {
       let GatewayRegistry = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')

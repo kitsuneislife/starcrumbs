@@ -18,7 +18,7 @@
   let Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
   let DATA = global.littleStarAlbumData
   let SWEEP_TICKS = 100
-  let FALLEN_STAR = 'modpack:fallen_star'
+  let FALLEN_STAR = 'starcrumbs:fallen_star'
   let HER_NAMES = ['littlestar', 'little star', 'estrelinha']
   // Serene Shrubbery's #serene_shrubbery:hybrid_flowers (2.4.0): colours that
   // only come from cross-pollination, never from worldgen.
@@ -103,9 +103,9 @@
       let n = b.size()
       membersOnline(server, island).forEach(p => {
         giveStage(p, key)
-        global.littleStar.say(p, `modpack.album.${key}.line`, [], { jingle: true, sticker: key })
-        if (n == TOTAL) global.littleStar.say(p, 'modpack.album.line.complete', [], { hold: 100 })
-        else if (DATA.milestones.indexOf(n) >= 0) global.littleStar.say(p, 'modpack.album.line.milestone', [String(n)])
+        global.littleStar.say(p, `starcrumbs.album.${key}.line`, [], { jingle: true, sticker: key })
+        if (n == TOTAL) global.littleStar.say(p, 'starcrumbs.album.line.complete', [], { hold: 100 })
+        else if (DATA.milestones.indexOf(n) >= 0) global.littleStar.say(p, 'starcrumbs.album.line.milestone', [String(n)])
       })
       console.info(`little_star: island ${island} earned ${key} (${n}/${TOTAL}) via ${player.getName().getString()}`)
       listeners.forEach(fn => {

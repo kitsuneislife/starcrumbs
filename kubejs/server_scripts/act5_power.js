@@ -37,7 +37,7 @@ ServerEvents.recipes(event => {
       key: recipe.key,
       result: { item: `createaddition:${machine}` },
       acceptMirrored: true
-    }).id(`modpack:act5/${machine}`)
+    }).id(`starcrumbs:act5/${machine}`)
   })
 
   // Its Tinkers compat mixes every Tinkers alloy in a Create basin (manyullyn
@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
     type: 'createaddition:rolling',
     input: { item: 'minecraft:sugar_cane' },
     result: { item: 'createaddition:straw', count: 1 }
-  }).id('modpack:act5/straw_from_sugar_cane')
+  }).id('starcrumbs:act5/straw_from_sugar_cane')
 
   // Blood-fed blaze burners: a straw burner drinking blazing blood runs
   // superheated, so Blood Calls Blood can feed its own burner. 1000 mb burns
@@ -61,7 +61,7 @@ ServerEvents.recipes(event => {
     input: { fluidTag: 'tconstruct:blazing_blood', amount: 1000 },
     burnTime: 12000,
     superheated: true
-  }).id('modpack:act5/blazing_blood_burning')
+  }).id('starcrumbs:act5/blazing_blood_burning')
 
   // ---------------------------------------------- Enchantment Industry gates
   event.remove({ id: 'create_enchantment_industry:pressing/super_enchanting_template' })

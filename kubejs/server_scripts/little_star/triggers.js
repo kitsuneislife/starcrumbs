@@ -32,12 +32,12 @@
 
   let FESTIVAL_SEASONS = ['spring', 'summer', 'autumn', 'winter']
   // Quest ids of the four festival quests; the same table as seasons_almanac.js
-  // (SHA-256 of "modpack:quest/seasons_kitchen/<key>", stable while the keys are).
+  // (SHA-256 of "starcrumbs:quest/seasons_kitchen/<key>", stable while the keys are).
   let FESTIVAL_QUESTS = {
-    '4DAA30C3B0A63EC9': 'spring',
-    '3C3C42F8C1D52801': 'summer',
-    '27ED857FF5D071F9': 'autumn',
-    '2C50FCFB9DC7CB38': 'winter'
+    '7204C6D0D9187A95': 'spring',
+    '195F2CD04FC9F2A9': 'summer',
+    '3B7F38EA8AE13D6C': 'autumn',
+    '49838CFF736D15FB': 'winter'
   }
 
   // Pantry crops: one season each, a mature block broken in any season counts.

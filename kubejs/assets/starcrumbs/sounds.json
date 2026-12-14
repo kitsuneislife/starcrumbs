@@ -1,0 +1,14 @@
+{
+  "star.ti": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/ti"] },
+  "star.na": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/na"] },
+  "star.lu": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/lu"] },
+  "star.pi": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/pi"] },
+  "star.end": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/end"] },
+  "star.sleepy_ti": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/sleepy_ti"] },
+  "star.sleepy_na": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/sleepy_na"] },
+  "star.sleepy_lu": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/sleepy_lu"] },
+  "star.sleepy_pi": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/sleepy_pi"] },
+  "star.sleepy_end": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/sleepy_end"] },
+  "star.bang": { "subtitle": "starcrumbs.subtitle.littlestar", "sounds": ["starcrumbs:star/bang"] },
+  "star.sticker": { "subtitle": "starcrumbs.subtitle.littlestar_sticker", "sounds": ["starcrumbs:star/sticker"] }
+}

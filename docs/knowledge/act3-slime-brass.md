@@ -12,7 +12,7 @@ Each one rests on a mechanic the game already has; KubeJS only connects them. Co
 |---|---|---|
 | **The Freezing Pit** | Vanilla: a skeleton in powder snow for about 440 ticks becomes a stray. Tinkers entity melting. Vanilla cauldrons fill with powder snow in snowfall. | Strays melt into molten zinc (10 mb per hit) and a stray head into one zinc ingot. Skeletons and wither skeletons keep their own melting (milk); strays leave the skeleton melt tag. Powder snow is free in a plains winter, or a water bucket in a mana pool. |
 | **Slime flux** | Tinkers alloying. | Brass (copper 90 + zinc 90 → 180 mb) and pig iron now each also take 25 mb of liquid slime. Zinc alone opens only chains and copycats; brass needs the slime meadow. |
-| **Breaking the Seal** | Vanilla portal ignition; the D-010 seal in `kubejs/startup_scripts/nether_seal.js`. | A Nether Sigil (`modpack:nether_sigil`, `kubejs/startup_scripts/act3_items.js`) is a Create sequenced assembly since P11 L19 (D-184): a rune of summer, a deployed slimesteel ingot, 360 mb of molten brass from a spout, a press. Used on an obsidian frame, it lights the portal and grants the stage `nether` to every member of the island, online now or at the next login (island id stored in server persistent data, synced every 10 s). An incomplete frame keeps the sigil. |
+| **Breaking the Seal** | Vanilla portal ignition; the D-010 seal in `kubejs/startup_scripts/nether_seal.js`. | A Nether Sigil (`starcrumbs:nether_sigil`, `kubejs/startup_scripts/act3_items.js`) is a Create sequenced assembly since P11 L19 (D-184): a rune of summer, a deployed slimesteel ingot, 360 mb of molten brass from a spout, a press. Used on an obsidian frame, it lights the portal and grants the stage `nether` to every member of the island, online now or at the next login (island id stored in server persistent data, synced every 10 s). An incomplete frame keeps the sigil. |
 | **Mana bridges** | Botania mana infusion. | Earth slimy grass seeds → sky seeds (2000 mana), earth slime sapling → sky sapling (5000), redstone block → rose quartz (5000; the electron tube without Nether quartz), charcoal → coal (500; the earth rune needs a coal block), water bucket → powder snow bucket (2500). |
 
 Smaller changes:
@@ -49,7 +49,7 @@ P4 Act 3 gate: the island opens the Nether with the sigil and every member gets 
 
 ## How it was checked
 - `pwsh tools/smoke-server.ps1 -AcceptEula -Dump -Tests` on a freshly wiped `run/server`: Done, 0 crashes, 0 ERROR lines in `latest.log` and the KubeJS log, all 7 console tests pass (`tools/tests/act2.txt` and `act3.txt`: seal, storm gold, trader without slime, dungeon loot rolls with no Act 4+ items over 12 rolls, the sigil item, a skeleton in powder snow becoming a stray) [measured].
-- `pwsh tools/audit/audit.ps1`: 0 skips up to act 3; the 8 left are act 4 against 5 and all follow from blazing blood (manyullyn, hepatizon, queen's slime, then the terra plate, terrasteel and orechid that need manyullyn) [measured]. Before this act the audit could not see any `modpack:` recipe; the dump fix (p4-t2) made it read 8441 recipes [measured].
+- `pwsh tools/audit/audit.ps1`: 0 skips up to act 3; the 8 left are act 4 against 5 and all follow from blazing blood (manyullyn, hepatizon, queen's slime, then the terra plate, terrasteel and orechid that need manyullyn) [measured]. Before this act the audit could not see any `starcrumbs:` recipe; the dump fix (p4-t2) made it read 8441 recipes [measured].
 - `diff -rq config/ftbquests run/server/config/ftbquests`: no difference, so FTB Quests accepted the generated files [measured].
 - Not run from the console: the sigil on a real frame (it needs a player), Lootr per-player chests.
 
@@ -59,7 +59,7 @@ Only a playtest can confirm: slime spawns on slimy grass on a sky island, snowfa
 New creatures, two boss gateways and brass-era logistics (2026-12-12). Decisions D-065 to D-072 in [decisions.md](decisions.md); every creature in [hub-bestiary.md](hub-bestiary.md); research in [the L7 notes](research/notes/2026-12-12-p9-l7-act3-creatures.md).
 
 - **Winter iceologers.** Friends & Foes iceologers come to plains islands at night in winter only (`kubejs/server_scripts/creatures_spawns.js`). They melt into powder snow, a second winter source for the Freezing Pit, and drop a totem of freezing.
-- **The Wrought Chamber** (optional, after slimesteel). A gate pearl (iron blocks, brass, slimesteel) summons Mowzie's Ferrous Wroughtnaut, which takes damage only from behind after its axe slam. It drops the wrought helm (breakable, a trophy) and iron blocks; the gate adds 16 brass. Gate: `kubejs/data/modpack/gateways/wrought_chamber.json`.
+- **The Wrought Chamber** (optional, after slimesteel). A gate pearl (iron blocks, brass, slimesteel) summons Mowzie's Ferrous Wroughtnaut, which takes damage only from behind after its axe slam. It drops the wrought helm (breakable, a trophy) and iron blocks; the gate adds 16 brass. Gate: `kubejs/data/starcrumbs/gateways/wrought_chamber.json`.
 - **The Frozen Throne** (optional, after the Freezing Pit). A gate pearl (blue ice, snow, totem of freezing) sends six strays, then the Frostmaw. It drops blue ice; the gate adds two powder snow buckets. Gate: `frozen_throne.json`. Both pearls are ignored by the audit with their reasons (`tools/audit/progression.d/l7.jsonc`).
 - **Package logistics.** Five quests on the y 12.5 row teach Create 6's packages: packager (after the brass casing), frogport (needs a slime ball), stock link, stock ticker, and an optional factory gauge after the deployer.
 - **Fine mesh.** *The Slime Meadow* now says where slimes spawn (open slimy grass with two blocks of air) and how to stop them. *The Freezing Pit* names iceologers as a winter powder snow source.
@@ -88,8 +88,8 @@ Act 3 now has 57 quests (13 optional) [counted from the JSONC]. Open: a full moo
 
 Playthrough review of the act and its bestiary pages (2026-12-13). Findings table, recipe lines and the mod depth check in [the L19 notes](research/notes/2026-12-13-p11-l19-act3-review.md); decisions D-184 to D-188 in [decisions.md](decisions.md).
 
-- **The gate is built on a belt** (D-184): the Nether Sigil is `modpack:sequenced_assembly/nether_sigil`, a rune of summer through a deployer (slimesteel ingot), a spout (360 mb `forge:molten_brass`) and a press, transitional item `modpack:incomplete_nether_sigil`. The casting recipe is gone. The quest now depends on the deployer and shows the steps; the sigil carries a D-106 purpose line.
-- **Slime flux in the mixer** (D-185): `modpack:mixing/brass_with_slime_flux` replaces Create's heated mixer brass and adds 25 mb `forge:slime`, so every brass route keeps the act's rule.
+- **The gate is built on a belt** (D-184): the Nether Sigil is `starcrumbs:sequenced_assembly/nether_sigil`, a rune of summer through a deployer (slimesteel ingot), a spout (360 mb `forge:molten_brass`) and a press, transitional item `starcrumbs:incomplete_nether_sigil`. The casting recipe is gone. The quest now depends on the deployer and shows the steps; the sigil carries a D-106 purpose line.
+- **Slime flux in the mixer** (D-185): `starcrumbs:mixing/brass_with_slime_flux` replaces Create's heated mixer brass and adds 25 mb `forge:slime`, so every brass route keeps the act's rule.
 - **The gate is testable** (D-186): `a3LightFrame` places the sigil's fire with a server flag (`netherSigilLighting`) that `nether_seal.js` lets through, instead of lending the player the `nether` stage. `/act3 sigil` lights a frame at a position from the console.
 - **Kings only at home** (D-187): the Slime Moon raises a King Slime only near a player within the home radius of their own island center (1024 blocks until P13; 128 since L25, D-256) (`a3OnOwnIsland`).
 - **Quests**: rewards pay into the next step (wand of the forest after the pure daisy, mana powder after manasteel, golden sheets after the deployer); the deployer quest teaches sequenced assembly; the apothecary names the wandering trader as the fallback for its seeds; the overslime line is corrected; PT text uses the mods' own names.
@@ -102,7 +102,7 @@ Playthrough review of the act and its bestiary pages (2026-12-13). Findings tabl
 Cross-act fixes from [the integration review](integration-review.md) that touch this act:
 
 - **Tinkers is the only gear line** (D-225, the act 3 half of D-204): Botania's manasteel tools and armor, the livingwood bow and the crystal bow lose their recipes and leave JEI (`startup_scripts/act3_botania_gear.js`). No recipe consumed them, and the Tinkers manasteel material (*Mana-Mended Steel*) already carries mana repair. The manaweave robes (mage armor) and the glass pickaxe stay.
-- **Purpose keys** (D-224): the tooltips use `modpack.purpose.act3.*` (were `modpack.tip.act3.*`), text unchanged.
+- **Purpose keys** (D-224): the tooltips use `starcrumbs.purpose.act3.*` (were `starcrumbs.tip.act3.*`), text unchanged.
 
 ## Boss trials (P14)
 - The Sculptor's Call (D-342): brass, andesite alloy, calcite and an earth slime crystal summon the Sculptor in the overworld; his test pays zinc, pig iron and manasteel. Bestiary page at y 27.

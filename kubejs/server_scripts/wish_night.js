@@ -15,7 +15,7 @@
 // Commands (op): /wishnight selftest | grant <player> (the dawn gift, now).
 ;(() => {
   let SeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
-  let STAR = 'modpack:fallen_star'
+  let STAR = 'starcrumbs:fallen_star'
   let PHASE = 3
   let DAY = 24000
   let NIGHT_FROM = 13000, NIGHT_TO = 23000
@@ -76,7 +76,7 @@
     let uuid = String(player.getUuid())
     let night = Math.floor(Number(entity.level.getDayTime()) / DAY)
     if (w.getCompound('wished').getInt(uuid) == night + 1) {
-      say(player, 'modpack.wish.one_a_night')
+      say(player, 'starcrumbs.wish.one_a_night')
       return
     }
     let x = entity.x, y = entity.y, z = entity.z
@@ -84,7 +84,7 @@
     w.getCompound('wished').putInt(uuid, night + 1)
     w.getCompound('pending').putInt(uuid, night + 1)
     light(server, x, y, z)
-    say(player, 'modpack.littlestar.wish.sent')
+    say(player, 'starcrumbs.littlestar.wish.sent')
     award(player, 'wish_made')
     let a = album()
     let island = a ? a.islandOf(player) : null
@@ -108,7 +108,7 @@
     player.give(Item.of(g[0], g[1]))
     server.runCommandSilent(`execute as ${player.getUuid()} at @s run playsound minecraft:block.note_block.chime ambient @s ~ ~ ~ 0.8 1.5`)
     // An island's first gift brings the jukebox, whose own line speaks then.
-    if (!r.jukebox) say(player, r.disc != null ? 'modpack.littlestar.wish.granted_disc' : 'modpack.littlestar.wish.granted')
+    if (!r.jukebox) say(player, r.disc != null ? 'starcrumbs.littlestar.wish.granted_disc' : 'starcrumbs.littlestar.wish.granted')
   }
 
   function sweep(server) {
@@ -123,7 +123,7 @@
         if (pending.contains(uuid) && day >= pending.getInt(uuid)) grant(p)
         if (wishTime && String(p.level.dimension) == 'minecraft:overworld' && !p.persistentData.getBoolean('wishNightTold')) {
           p.persistentData.putBoolean('wishNightTold', true)
-          say(p, 'modpack.littlestar.wish.dusk')
+          say(p, 'starcrumbs.littlestar.wish.dusk')
         }
       } catch (err) {
         console.error(`wish_night: sweep failed for ${p.getName().getString()}: ${err}`)

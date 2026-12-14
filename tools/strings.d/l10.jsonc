@@ -1,46 +1,46 @@
 // Lote L10 (P9, Act 6 post-game): text shown by kubejs/server_scripts/act6_postgame.js
-// and the Ascension gateway (kubejs/data/modpack/gateways/ascension.json).
+// and the Ascension gateway (kubejs/data/starcrumbs/gateways/ascension.json).
 // Design: docs/knowledge/hub-endgame.md.
 {
   // The Ascension gateway (Gateways names a gate by its id with ':' as '.').
-  "modpack.ascension": { "en": "The Ascension", "pt": "A Ascensão" },
-  "modpack.ascension.reward": { "en": "One tier of Ascension for your team", "pt": "Um nível de Ascensão para o seu time" },
-  "modpack.ascension.ignis": { "en": "Ignis, called back", "pt": "Ignis, chamado de volta" },
-  "modpack.ascension.monstrosity": { "en": "The Netherite Monstrosity, called back", "pt": "A Monstruosidade de Netherite, chamada de volta" },
-  "modpack.ascension.title": { "en": "Ascension %s", "pt": "Ascensão %s" },
-  "modpack.ascension.subtitle": { "en": "%s waves held, and still standing.", "pt": "%s ondas aguentadas, e ainda de pé." },
-  "modpack.ascension.broadcast": {
+  "starcrumbs.ascension": { "en": "The Ascension", "pt": "A Ascensão" },
+  "starcrumbs.ascension.reward": { "en": "One tier of Ascension for your team", "pt": "Um nível de Ascensão para o seu time" },
+  "starcrumbs.ascension.ignis": { "en": "Ignis, called back", "pt": "Ignis, chamado de volta" },
+  "starcrumbs.ascension.monstrosity": { "en": "The Netherite Monstrosity, called back", "pt": "A Monstruosidade de Netherite, chamada de volta" },
+  "starcrumbs.ascension.title": { "en": "Ascension %s", "pt": "Ascensão %s" },
+  "starcrumbs.ascension.subtitle": { "en": "%s waves held, and still standing.", "pt": "%s ondas aguentadas, e ainda de pé." },
+  "starcrumbs.ascension.broadcast": {
     "en": "%s reached Ascension %s, their best yet!",
     "pt": "%s chegou à Ascensão %s, a melhor até agora!"
   },
-  "modpack.ascension.line": {
+  "starcrumbs.ascension.line": {
     "en": "Ascension: best run tier %s, %s tiers in all.",
     "pt": "Ascensão: melhor corrida no nível %s, %s níveis no total."
   },
-  "modpack.ascension.board.header": { "en": "Ascension, best runs", "pt": "Ascensão, melhores corridas" },
-  "modpack.ascension.board.row": { "en": "%s. %s · tier %s (%s in all)", "pt": "%s. %s · nível %s (%s no total)" },
-  "modpack.ascension.board.empty": {
+  "starcrumbs.ascension.board.header": { "en": "Ascension, best runs", "pt": "Ascensão, melhores corridas" },
+  "starcrumbs.ascension.board.row": { "en": "%s. %s · tier %s (%s in all)", "pt": "%s. %s · nível %s (%s no total)" },
+  "starcrumbs.ascension.board.empty": {
     "en": "No island has ascended yet.",
     "pt": "Nenhuma ilha ascendeu ainda."
   },
   // The monument raised on a Last Gate victory.
-  "modpack.monument.sign.won": { "en": "closed the Last Gate", "pt": "fechou o Último Portal" },
-  "modpack.monument.sign.day": { "en": "on day %s", "pt": "no dia %s" },
-  "modpack.monument.raised": {
+  "starcrumbs.monument.sign.won": { "en": "closed the Last Gate", "pt": "fechou o Último Portal" },
+  "starcrumbs.monument.sign.day": { "en": "on day %s", "pt": "no dia %s" },
+  "starcrumbs.monument.raised": {
     "en": "Where the gate stood, the island raised a monument!",
     "pt": "Onde o portal estava, a ilha ergueu um monumento!"
   },
-  "modpack.monument.blocked": {
+  "starcrumbs.monument.blocked": {
     "en": "The island wanted to raise a monument here, but there was no room. Clear a spot and ask a server operator for /act6 monument.",
     "pt": "A ilha quis erguer um monumento aqui, mas não havia espaço. Liberem um lugar e peçam a um operador do servidor o /act6 monument."
   },
   // Chronicle sharing (/act6 chronicle).
-  "modpack.chronicle.ascension": {
+  "starcrumbs.chronicle.ascension": {
     "en": "Day %1$s · %2$s led the island's first Ascension.",
     "pt": "Dia %1$s · %2$s liderou a primeira Ascensão da ilha."
   },
-  "modpack.chronicle.header": { "en": "Chronicle of %s", "pt": "Crônica de %s" },
-  "modpack.chronicle.no_team": {
+  "starcrumbs.chronicle.header": { "en": "Chronicle of %s", "pt": "Crônica de %s" },
+  "starcrumbs.chronicle.no_team": {
     "en": "This player has no island yet, so no chronicle.",
     "pt": "Esta pessoa ainda não tem ilha, então não tem crônica."
   }

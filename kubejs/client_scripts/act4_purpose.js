@@ -29,18 +29,18 @@
   // Mechanics no JEI recipe shows: a stage-gated drop, a block ritual, a
   // night event.
   let INFO = {
-    blazing_heart: 'modpack:blazing_heart',
-    wakening_ember: 'modpack:wakening_ember',
+    blazing_heart: 'starcrumbs:blazing_heart',
+    wakening_ember: 'starcrumbs:wakening_ember',
     convergence: ['irons_spellbooks:arcane_essence', 'irons_spellbooks:arcane_salvage']
   }
 
   ItemEvents.tooltip(event => {
-    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`modpack.purpose.act4.${LOCKED[item]}`).gold()))
-    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`modpack.purpose.act4.${USED_FOR[item]}`).darkAqua()))
+    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act4.${LOCKED[item]}`).gold()))
+    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act4.${USED_FOR[item]}`).darkAqua()))
   })
 
   JEIEvents.information(event => {
-    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`modpack.jei.act4.${key}`)]))
+    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`starcrumbs.jei.act4.${key}`)]))
   })
 
   // Items whose recipes kubejs/server_scripts/act4_magic_tech.js removes.

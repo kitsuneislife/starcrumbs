@@ -1,10 +1,10 @@
-"""Pixel art for the fallen star item (modpack:fallen_star, Act 1).
+"""Pixel art for the fallen star item (starcrumbs:fallen_star, Act 1).
 
 It used to borrow minecraft:item/firework_star, whose base layer is a grey
 ring with a transparent middle (vanilla fills it with a tinted overlay), so the
 held item showed holes. This draws a solid golden star with a small sparkle.
   uv run --with pillow tools/art/star_art.py [repo_root]
-Output: kubejs/assets/modpack/textures/item/fallen_star.png
+Output: kubejs/assets/starcrumbs/textures/item/fallen_star.png
 """
 import sys
 from pathlib import Path
@@ -13,7 +13,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parents[1]
-TEX = ROOT / "kubejs" / "assets" / "modpack" / "textures" / "item"
+TEX = ROOT / "kubejs" / "assets" / "starcrumbs" / "textures" / "item"
 N = 16
 
 PALETTE = {

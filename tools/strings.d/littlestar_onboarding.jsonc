@@ -3,22 +3,22 @@
 // friend moving in.
 // Short, direct and playful: 50 characters or fewer a line.
 {
-  "modpack.onboarding.hub.hello": { "en": "Hi! I'm Littlestar. I fell from the sky too!", "pt": "Oi! Sou a Estrelinha. Também caí do céu!" },
+  "starcrumbs.onboarding.hub.hello": { "en": "Hi! I'm Littlestar. I fell from the sky too!", "pt": "Oi! Sou a Estrelinha. Também caí do céu!" },
   // D-322: the player stays at the hub until they touch its waystone (or 2
   // minutes pass); then commons.js says hub.off and takes them to their island.
-  "modpack.onboarding.hub.waystone": { "en": "Touch the waystone, so you can come back!", "pt": "Toca na pedra-guia pra poder voltar aqui!" },
-  "modpack.onboarding.hub.off": { "en": "It remembers you now. Off to your island!", "pt": "Ela lembra de você. Bora pra sua ilha!" },
+  "starcrumbs.onboarding.hub.waystone": { "en": "Touch the waystone, so you can come back!", "pt": "Toca na pedra-guia pra poder voltar aqui!" },
+  "starcrumbs.onboarding.hub.off": { "en": "It remembers you now. Off to your island!", "pt": "Ela lembra de você. Bora pra sua ilha!" },
 
   // D-350: once per player, on their first island, with the book in hotbar
   // slot 1. FTB Quests binds no key to the quest book by default, so she
   // names the item.
-  "modpack.onboarding.island.quest_book": { "en": "Open your quest book! It's on your hotbar.", "pt": "Abre seu livro de quests! Tá na sua barra." },
+  "starcrumbs.onboarding.island.quest_book": { "en": "Open your quest book! It's on your hotbar.", "pt": "Abre seu livro de quests! Tá na sua barra." },
 
-  "modpack.onboarding.quest.claim": { "en": "Our very own island! Cozy, right?", "pt": "Nossa própria ilha! Aconchegante, né?" },
+  "starcrumbs.onboarding.quest.claim": { "en": "Our very own island! Cozy, right?", "pt": "Nossa própria ilha! Aconchegante, né?" },
 
-  "modpack.onboarding.tour.cobble": { "en": "Lava by the pond water makes cobble. Magic!", "pt": "Lava junto da água do lago vira pedregulho. Mágica!" },
-  "modpack.onboarding.tour.dusk": { "en": "Getting dark... light some torches?", "pt": "Tá escurecendo... acende umas tochas?" },
+  "starcrumbs.onboarding.tour.cobble": { "en": "Lava by the pond water makes cobble. Magic!", "pt": "Lava junto da água do lago vira pedregulho. Mágica!" },
+  "starcrumbs.onboarding.tour.dusk": { "en": "Getting dark... light some torches?", "pt": "Tá escurecendo... acende umas tochas?" },
 
-  "modpack.onboarding.join.hello": { "en": "Welcome! I'm Littlestar, I keep the album.", "pt": "Boas-vindas! Sou a Estrelinha, guardo o álbum." },
-  "modpack.onboarding.join.moved_in": { "en": "%s moved in!", "pt": "%s se mudou pra cá!" }
+  "starcrumbs.onboarding.join.hello": { "en": "Welcome! I'm Littlestar, I keep the album.", "pt": "Boas-vindas! Sou a Estrelinha, guardo o álbum." },
+  "starcrumbs.onboarding.join.moved_in": { "en": "%s moved in!", "pt": "%s se mudou pra cá!" }
 }

@@ -477,7 +477,7 @@
     {
       "key": "starfall",
       "x": 6, "y": -5, "shape": "circle", "optional": true,
-      "icon": "modpack:fallen_star",
+      "icon": "starcrumbs:fallen_star",
       "deps": ["night_shift"],
       "title": { "en": "Catch a Falling Star", "pt": "Pegue uma Estrela Cadente" },
       "subtitle": { "en": "Clear nights only", "pt": "Só em noites limpas" },
@@ -493,14 +493,14 @@
           "&7A cada oito noites a lua traz uma &bChuva de Meteoros&r&7: três estrelas para cada time.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:fallen_star" } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:fallen_star" } ],
       "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 3 } ]
     },
     // P11-L17 (D-168): the Star Shower, moon phase 1.
     {
       "key": "shower",
       "x": 8, "y": -5, "shape": "circle", "optional": true,
-      "icon": "modpack:fallen_star",
+      "icon": "starcrumbs:fallen_star",
       "deps": ["starfall"],
       "title": { "en": "Star Shower", "pt": "Chuva de Meteoros" },
       "subtitle": { "en": "The moon just past full", "pt": "A lua logo depois da cheia" },
@@ -514,7 +514,7 @@
           "Fique acordado e no mundo normal, de olho no céu, e junte três estrelas. Cada estrela vira três frascos de experiência, a matéria do modificador &eExperiente&r do Tinkers."
         ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:fallen_star", "count": 3 } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:fallen_star", "count": 3 } ],
       "rewards": [ { "type": "item", "item": "minecraft:glass_bottle", "count": 6 }, { "type": "xp_levels", "value": 1 } ]
     },
     {

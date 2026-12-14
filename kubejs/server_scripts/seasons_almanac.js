@@ -16,7 +16,7 @@
 //     next login).
 // The season serial (one number per season that has passed, never reused)
 // and the festival records live in the server's persistent data. The
-// scoreboard modpack_almanac mirrors the state for console tests
+// scoreboard starcrumbs_almanac mirrors the state for console tests
 // (tools/tests/act1.txt): #season 0-3, #sub 0-11, #serial.
 
 let AlmanacSeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
@@ -24,13 +24,13 @@ let AlmanacTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
 let ALMANAC_TICKS = 100
 let ALMANAC_SEASONS = ['spring', 'summer', 'autumn', 'winter']
 // Quest ids that tools/build-quests.ps1 derives from "seasons_kitchen/<key>"
-// (SHA-256 of "modpack:quest/<chapter>/<key>"); they never change while the
+// (SHA-256 of "starcrumbs:quest/<chapter>/<key>"); they never change while the
 // keys stay the same.
 let ALMANAC_FESTIVALS = {
-  '4DAA30C3B0A63EC9': 'spring',
-  '3C3C42F8C1D52801': 'summer',
-  '27ED857FF5D071F9': 'autumn',
-  '2C50FCFB9DC7CB38': 'winter'
+  '7204C6D0D9187A95': 'spring',
+  '195F2CD04FC9F2A9': 'summer',
+  '3B7F38EA8AE13D6C': 'autumn',
+  '49838CFF736D15FB': 'winter'
 }
 let almanacTicks = 0
 
@@ -83,17 +83,17 @@ function almanacTick(server) {
     almanac.putInt('serial', known ? almanac.getInt('serial') + 1 : 0)
     almanac.putInt('season', season)
     // The first reading of a new world is the start of the game, not a change.
-    if (known) almanacAnnounce(server, `modpack.almanac.${ALMANAC_SEASONS[season]}`, ['green', 'yellow', 'gold', 'aqua'][season])
+    if (known) almanacAnnounce(server, `starcrumbs.almanac.${ALMANAC_SEASONS[season]}`, ['green', 'yellow', 'gold', 'aqua'][season])
   }
   if (!almanac.contains('sub') || almanac.getInt('sub') != sub) {
     // Late autumn (sub-season 8): eight days before winter (sub_season_duration).
-    if (almanac.contains('sub') && sub == 8) almanacAnnounce(server, 'modpack.almanac.frost', 'white')
+    if (almanac.contains('sub') && sub == 8) almanacAnnounce(server, 'starcrumbs.almanac.frost', 'white')
     almanac.putInt('sub', sub)
   }
-  server.runCommandSilent('scoreboard objectives add modpack_almanac dummy')
-  server.runCommandSilent(`scoreboard players set #season modpack_almanac ${season}`)
-  server.runCommandSilent(`scoreboard players set #sub modpack_almanac ${sub}`)
-  server.runCommandSilent(`scoreboard players set #serial modpack_almanac ${almanac.getInt('serial')}`)
+  server.runCommandSilent('scoreboard objectives add starcrumbs_almanac dummy')
+  server.runCommandSilent(`scoreboard players set #season starcrumbs_almanac ${season}`)
+  server.runCommandSilent(`scoreboard players set #sub starcrumbs_almanac ${sub}`)
+  server.runCommandSilent(`scoreboard players set #serial starcrumbs_almanac ${almanac.getInt('serial')}`)
   server.getPlayerList().getPlayers().forEach(player => {
     try {
       almanacSyncPlayer(server, player, almanac)

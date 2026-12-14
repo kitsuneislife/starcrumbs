@@ -4,7 +4,7 @@
 //     dragon's heart and End materials; the wyvern and awakened cores take End
 //     parts instead of nether stars (no wither in the sky); the chaotic
 //     injector takes a dragon heart instead of the one dragon egg. Tinkers
-//     gets the awakened material (data in kubejs/data/modpack/tinkering) and
+//     gets the awakened material (data in kubejs/data/starcrumbs/tinkering) and
 //     the Chaotic modifier.
 //   The Long Burn (co-op event): a team that keeps its draconic reactor
 //     running hot, shield up, with two islanders beside it, for ten minutes
@@ -23,8 +23,8 @@
 
   let REACTOR = 'draconicevolution:reactor_core'
   let GUARDIAN = 'draconicevolution:draconic_guardian'
-  let AWAKENED_MATERIAL = 'modpack:awakened_draconium'
-  let CHAOTIC_MODIFIER = 'modpack:chaotic'
+  let AWAKENED_MATERIAL = 'starcrumbs:awakened_draconium'
+  let CHAOTIC_MODIFIER = 'starcrumbs:chaotic'
   let POLL_TICKS = 20
   // The Long Burn: ten minutes running at or above HOT degrees with the shield
   // at or above SHIELD_MIN of its maximum, two islanders within NEAR blocks.
@@ -56,7 +56,7 @@
   ServerEvents.recipes(event => {
     // Draconium blocks + the dragon's heart + End parts, on wyvern injectors.
     event.remove({ id: 'draconicevolution:awakened_draconium_block' })
-    fusion(event, 'modpack:draconic/awakened_draconium_block',
+    fusion(event, 'starcrumbs:draconic/awakened_draconium_block',
       { type: 'draconicevolution:ingredient_stack', count: 4, items: [{ tag: 'forge:storage_blocks/draconium' }] },
       [
         { item: 'draconicevolution:dragon_heart' },
@@ -72,11 +72,11 @@
       A: '#forge:ingots/draconium',
       B: 'draconicevolution:draconium_core',
       C: 'minecraft:shulker_shell'
-    }).id('modpack:draconic/wyvern_core')
+    }).id('starcrumbs:draconic/wyvern_core')
 
     // The awakened ("draconic") core: an end crystal as catalyst.
     event.remove({ id: 'draconicevolution:components/awakened_core' })
-    fusion(event, 'modpack:draconic/awakened_core',
+    fusion(event, 'starcrumbs:draconic/awakened_core',
       { item: 'minecraft:end_crystal' },
       [
         { item: 'draconicevolution:wyvern_core' }, { item: 'draconicevolution:wyvern_core' },
@@ -88,7 +88,7 @@
 
     // The chaotic injector: a dragon heart, because the egg is one per world.
     event.remove({ id: 'draconicevolution:machines/chaotic_crafting_injector' })
-    fusion(event, 'modpack:draconic/chaotic_crafting_injector',
+    fusion(event, 'starcrumbs:draconic/chaotic_crafting_injector',
       { item: 'draconicevolution:awakened_crafting_injector' },
       [
         { tag: 'forge:gems/diamond' }, { item: 'draconicevolution:large_chaos_frag' },
@@ -104,7 +104,7 @@
     let melt = (id, tag, amount, time) => event.custom({
       type: 'tconstruct:melting', ingredient: { tag: tag },
       result: { amount: amount, tag: molten }, temperature: 1500, time: time
-    }).id(`modpack:draconic/melting/${id}`)
+    }).id(`starcrumbs:draconic/melting/${id}`)
     melt('ingot', 'forge:ingots/draconium_awakened', 90, 80)
     melt('nugget', 'forge:nuggets/draconium_awakened', 10, 27)
     melt('block', 'forge:storage_blocks/draconium_awakened', 810, 240)
@@ -114,7 +114,7 @@
         cooling_time: cooling, fluid: { amount: amount, tag: molten }, result: { tag: result }
       }
       if (consumed) recipe.cast_consumed = true
-      event.custom(recipe).id(`modpack:draconic/casting/${id}`)
+      event.custom(recipe).id(`starcrumbs:draconic/casting/${id}`)
     }
     cast('ingot_gold_cast', 'tconstruct:casts/multi_use/ingot', false, 90, 80, 'forge:ingots/draconium_awakened')
     cast('ingot_sand_cast', 'tconstruct:casts/single_use/ingot', true, 90, 80, 'forge:ingots/draconium_awakened')
@@ -123,23 +123,23 @@
     event.custom({
       type: 'tconstruct:casting_basin', cooling_time: 240,
       fluid: { amount: 810, tag: molten }, result: { tag: 'forge:storage_blocks/draconium_awakened' }
-    }).id('modpack:draconic/casting/block')
+    }).id('starcrumbs:draconic/casting/block')
     event.custom({
       type: 'tconstruct:material', ingredient: { tag: 'forge:ingots/draconium_awakened' },
       material: AWAKENED_MATERIAL, needed: 1, value: 1
-    }).id('modpack:draconic/material/ingot')
+    }).id('starcrumbs:draconic/material/ingot')
     event.custom({
       type: 'tconstruct:material', ingredient: { tag: 'forge:nuggets/draconium_awakened' },
       material: AWAKENED_MATERIAL, needed: 9, value: 1
-    }).id('modpack:draconic/material/nugget')
+    }).id('starcrumbs:draconic/material/nugget')
     event.custom({
       type: 'tconstruct:material_fluid', fluid: { amount: 90, tag: molten },
       output: AWAKENED_MATERIAL, temperature: 1500
-    }).id('modpack:draconic/material/casting')
+    }).id('starcrumbs:draconic/material/casting')
     event.custom({
       type: 'tconstruct:material_melting', input: AWAKENED_MATERIAL,
       result: { amount: 90, tag: molten }, temperature: 1500
-    }).id('modpack:draconic/material/melting')
+    }).id('starcrumbs:draconic/material/melting')
 
     // The Chaotic modifier: one ability slot, a chaos shard at its heart.
     event.custom({
@@ -157,18 +157,18 @@
       result: CHAOTIC_MODIFIER,
       slots: { abilities: 1 },
       tools: [{ tag: 'tconstruct:modifiable/melee' }, { tag: 'tconstruct:modifiable/harvest' }]
-    }).id('modpack:draconic/modifier/chaotic')
+    }).id('starcrumbs:draconic/modifier/chaotic')
     event.custom({
       type: 'tconstruct:modifier_salvage',
       modifier: CHAOTIC_MODIFIER,
       slots: { abilities: 1 },
       tools: [{ tag: 'tconstruct:modifiable/melee' }, { tag: 'tconstruct:modifiable/harvest' }]
-    }).id('modpack:draconic/modifier/chaotic_salvage')
+    }).id('starcrumbs:draconic/modifier/chaotic_salvage')
   })
 
   ServerEvents.tags('fluid', event => {
-    event.add('forge:molten_awakened_draconium', ['modpack:molten_awakened_draconium', 'modpack:flowing_molten_awakened_draconium'])
-    event.add('tconstruct:tooltips/metal', 'modpack:molten_awakened_draconium')
+    event.add('forge:molten_awakened_draconium', ['starcrumbs:molten_awakened_draconium', 'starcrumbs:flowing_molten_awakened_draconium'])
+    event.add('tconstruct:tooltips/metal', 'starcrumbs:molten_awakened_draconium')
   })
 
   // ---- Reactor registry ----
@@ -298,7 +298,7 @@
       core().fireworks(server, p, 3)
     })
     if (near.length > 0) core().recordFor(near[0], 'reactor')
-    broadcast(server, 'modpack.reactor.burn.done', [teamLabel(server, teamId, near.length > 0 ? near[0].getName().getString() : '?'), String(count)])
+    broadcast(server, 'starcrumbs.reactor.burn.done', [teamLabel(server, teamId, near.length > 0 ? near[0].getName().getString() : '?'), String(count)])
   }
 
   function contain(server, level, key, r) {
@@ -314,7 +314,7 @@
     server.runCommandSilent(`${at} effect give @a[distance=..${BLAST_RADIUS}] minecraft:wither 10 1`)
     near.forEach(p => core().giveStage(p, 'reactor_meltdown'))
     let teamId = String(r.getString('team'))
-    broadcast(server, 'modpack.reactor.contained', [teamLabel(server, teamId, `${x} ${y} ${z}`)])
+    broadcast(server, 'starcrumbs.reactor.contained', [teamLabel(server, teamId, `${x} ${y} ${z}`)])
     untrack(server, key)
   }
 
@@ -339,16 +339,16 @@
       delete burnTicks[key]
       if (lost == POLL_TICKS) {
         tell(server, near.length > 0 ? near : onlineTeam(server, String(r.getString('team'))),
-          { translate: 'modpack.reactor.meltdown', with: [String(CONTAIN_TICKS / 20)], color: 'red', bold: true })
+          { translate: 'starcrumbs.reactor.meltdown', with: [String(CONTAIN_TICKS / 20)], color: 'red', bold: true })
       }
-      actionbar(server, near, { translate: 'modpack.reactor.meltdown.bar', with: [String(Math.max(0, Math.ceil((CONTAIN_TICKS - lost) / 20)))], color: 'red' })
+      actionbar(server, near, { translate: 'starcrumbs.reactor.meltdown.bar', with: [String(Math.max(0, Math.ceil((CONTAIN_TICKS - lost) / 20)))], color: 'red' })
       if (lost >= CONTAIN_TICKS) contain(server, level, key, r)
       return
     }
     delete lostTicks[key]
 
     if (state != 'RUNNING') {
-      if (burnTicks[key] > 0) tell(server, near, { translate: 'modpack.reactor.burn.broken', color: 'yellow' })
+      if (burnTicks[key] > 0) tell(server, near, { translate: 'starcrumbs.reactor.burn.broken', color: 'yellow' })
       delete burnTicks[key]
       return
     }
@@ -356,7 +356,7 @@
     if (r.getInt('lit') == 0 && near.length > 0) {
       r.putInt('lit', 1)
       near.forEach(p => core().giveStage(p, 'reactor_lit'))
-      broadcast(server, 'modpack.reactor.lit', [teamLabel(server, String(r.getString('team')), near[0].getName().getString())])
+      broadcast(server, 'starcrumbs.reactor.lit', [teamLabel(server, String(r.getString('team')), near[0].getName().getString())])
     }
 
     let temp = be.temperature.get()
@@ -365,7 +365,7 @@
     let warnDue = !(lastWarn[key] > now - WARN_EVERY)
     if (shield < SHIELD_WARN && warnDue) {
       lastWarn[key] = now
-      actionbar(server, near, { translate: 'modpack.reactor.warn.shield', with: [String(Math.floor(shield * 100))], color: 'red' })
+      actionbar(server, near, { translate: 'starcrumbs.reactor.warn.shield', with: [String(Math.floor(shield * 100))], color: 'red' })
     }
 
     let teamId = String(r.getString('team'))
@@ -373,26 +373,26 @@
     let needed = Math.min(2, Math.max(1, online.length))
     let present = near.filter(p => teamIdOf(p) == teamId).length
     if (temp < HOT || shield < SHIELD_MIN) {
-      if (burnTicks[key] > 0) tell(server, near, { translate: 'modpack.reactor.burn.broken', color: 'yellow' })
+      if (burnTicks[key] > 0) tell(server, near, { translate: 'starcrumbs.reactor.burn.broken', color: 'yellow' })
       delete burnTicks[key]
       return
     }
     if (present < needed) {
       if (warnDue) {
         lastWarn[key] = now
-        actionbar(server, near, { translate: 'modpack.reactor.burn.alone', color: 'yellow' })
+        actionbar(server, near, { translate: 'starcrumbs.reactor.burn.alone', color: 'yellow' })
       }
       return
     }
     let burn = (burnTicks[key] || 0) + POLL_TICKS
-    if (burn == POLL_TICKS) tell(server, near, { translate: 'modpack.reactor.burn.start', with: [String(BURN_TICKS / 1200)], color: 'light_purple' })
+    if (burn == POLL_TICKS) tell(server, near, { translate: 'starcrumbs.reactor.burn.start', with: [String(BURN_TICKS / 1200)], color: 'light_purple' })
     if (burn >= BURN_TICKS) {
       delete burnTicks[key]
       finishBurn(server, level, key, r, near.filter(p => teamIdOf(p) == teamId))
       return
     }
     burnTicks[key] = burn
-    if (burn % 1200 == 0) actionbar(server, near, { translate: 'modpack.reactor.burn.progress', with: [String(burn / 1200), String(BURN_TICKS / 1200)], color: 'light_purple' })
+    if (burn % 1200 == 0) actionbar(server, near, { translate: 'starcrumbs.reactor.burn.progress', with: [String(burn / 1200), String(BURN_TICKS / 1200)], color: 'light_purple' })
   }
 
   ServerEvents.tick(event => {
@@ -435,7 +435,7 @@
       core().giveStage(p, 'chaos_slayer')
       core().recordFor(p, 'chaos')
     })
-    broadcast(event.server, 'modpack.chaos.slain', [near.length > 0 ? near.map(p => p.getName().getString()).join(', ') : '?'])
+    broadcast(event.server, 'starcrumbs.chaos.slain', [near.length > 0 ? near.map(p => p.getName().getString()).join(', ') : '?'])
   })
 
   function toolMaterials(stack) {
@@ -485,29 +485,29 @@
     let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
     let recipes = server.getRecipeManager()
     let has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
-    check('awakening fusion is loaded', () => has('modpack:draconic/awakened_draconium_block'))
+    check('awakening fusion is loaded', () => has('starcrumbs:draconic/awakened_draconium_block'))
     check('default awakening is gone', () => !has('draconicevolution:awakened_draconium_block'))
-    check('awakened core fusion is loaded', () => has('modpack:draconic/awakened_core'))
-    check('wyvern core takes no nether star', () => has('modpack:draconic/wyvern_core') && !has('draconicevolution:components/wyvern_core'))
-    check('chaotic injector takes a heart', () => has('modpack:draconic/chaotic_crafting_injector') && !has('draconicevolution:machines/chaotic_crafting_injector'))
-    check('chaotic modifier recipe is loaded', () => has('modpack:draconic/modifier/chaotic'))
-    check('awakened melting is loaded', () => has('modpack:draconic/melting/ingot'))
+    check('awakened core fusion is loaded', () => has('starcrumbs:draconic/awakened_core'))
+    check('wyvern core takes no nether star', () => has('starcrumbs:draconic/wyvern_core') && !has('draconicevolution:components/wyvern_core'))
+    check('chaotic injector takes a heart', () => has('starcrumbs:draconic/chaotic_crafting_injector') && !has('draconicevolution:machines/chaotic_crafting_injector'))
+    check('chaotic modifier recipe is loaded', () => has('starcrumbs:draconic/modifier/chaotic'))
+    check('awakened melting is loaded', () => has('starcrumbs:draconic/melting/ingot'))
     check('molten awakened draconium is tagged', () => {
       let TagKey = Java.loadClass('net.minecraft.tags.TagKey')
       let Registries = Java.loadClass('net.minecraft.core.registries.Registries')
-      return Fluid.of('modpack:molten_awakened_draconium').getFluid().is(TagKey.create(Registries.FLUID, new ResourceLocation('forge', 'molten_awakened_draconium')))
+      return Fluid.of('starcrumbs:molten_awakened_draconium').getFluid().is(TagKey.create(Registries.FLUID, new ResourceLocation('forge', 'molten_awakened_draconium')))
     })
     try {
       let MaterialRegistry = Java.loadClass('slimeknights.tconstruct.library.materials.MaterialRegistry')
       let MaterialId = Java.loadClass('slimeknights.tconstruct.library.materials.definition.MaterialId')
-      check('awakened material is registered', () => String(MaterialRegistry.getInstance().getMaterial(new MaterialId('modpack', 'awakened_draconium')).getIdentifier()) == AWAKENED_MATERIAL)
+      check('awakened material is registered', () => String(MaterialRegistry.getInstance().getMaterial(new MaterialId('starcrumbs', 'awakened_draconium')).getIdentifier()) == AWAKENED_MATERIAL)
     } catch (err) {
       check(`awakened material lookup (${err})`, () => false)
     }
     try {
       let ModifierManager = Java.loadClass('slimeknights.tconstruct.library.modifiers.ModifierManager')
       let ModifierId = Java.loadClass('slimeknights.tconstruct.library.modifiers.ModifierId')
-      check('chaotic modifier is registered', () => String(ModifierManager.getValue(new ModifierId('modpack', 'chaotic')).getId()) == CHAOTIC_MODIFIER)
+      check('chaotic modifier is registered', () => String(ModifierManager.getValue(new ModifierId('starcrumbs', 'chaotic')).getId()) == CHAOTIC_MODIFIER)
     } catch (err) {
       check(`chaotic modifier lookup (${err})`, () => false)
     }

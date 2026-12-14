@@ -22,7 +22,7 @@ Every island is a team (Skyblock Builder team mirrored into an FTB Teams party b
 Rewards are time savers (warp scrolls, ender pearls, homeward pearls, fire resistance), never raw power.
 
 ## Scripts
-- `kubejs/startup_scripts/coop_events.js`: `SkyblockVisitEvent` (Skyblock Builder fires it before its own checks, so the handler skips own-team visits and closed islands unless the visitor is op, like the command does) and `LivingConversionEvent$Post` (pig to zombified piglin). The conversion handler also adds 1 to `#storm_gold` on the `modpack_l6` scoreboard, which the console test reads.
+- `kubejs/startup_scripts/coop_events.js`: `SkyblockVisitEvent` (Skyblock Builder fires it before its own checks, so the handler skips own-team visits and closed islands unless the visitor is op, like the command does) and `LivingConversionEvent$Post` (pig to zombified piglin). The conversion handler also adds 1 to `#storm_gold` on the `starcrumbs_l6` scoreboard, which the console test reads.
 - `kubejs/server_scripts/coop_hub.js`: every 100 ticks, pairs players of the same island in the three dimensions above.
 - Each stage add calls FTB Quests' `StageTask.checkStages` so the quest completes at once.
 

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/rare_act6/supplies",
+      "rolls": { "min": 3, "max": 4 },
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/supplies_act6", "weight": 1 }
+      ]
+    },
+    {
+      "name": "starcrumbs:wilds/rare_act6/goods",
+      "rolls": { "min": 2, "max": 3 },
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/garden", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/pantry", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/decor", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/curios", "weight": 2 }
+      ]
+    },
+    {
+      "name": "starcrumbs:wilds/rare_act6/relic",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/relic_common", "weight": 15 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/relic_rare", "weight": 6 },
+        { "type": "minecraft:empty", "weight": 79 }
+      ]
+    },
+    {
+      "name": "starcrumbs:wilds/rare_act6/guide",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/guides", "weight": 10 },
+        { "type": "minecraft:empty", "weight": 90 }
+      ]
+    }
+  ]
+}

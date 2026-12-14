@@ -22,11 +22,11 @@
   let COBBLE_FALLBACK = 4800
   let DUSK_FROM = 11000, NIGHT_TO = 23000
   let STEPS = ['hub', 'act1', 'cobble', 'album', 'dusk', 'sky', 'stirs']
-  // Welcome quest ids: SHA-256 of "modpack:quest/welcome/<key>", see
+  // Welcome quest ids: SHA-256 of "starcrumbs:quest/welcome/<key>", see
   // Get-QuestId in tools/build-quests.ps1. Keys never change, so these stay.
   let QUEST_KEYS = {
     // Only the claim is a key moment; the other welcome quests speak for themselves.
-    '14687BAD28151243': 'claim'
+    '34F92A4173A5D7BD': 'claim'
   }
   let BOOK = 'ftbquests:book'
   let BOOK_KEY = 'questBookGiven'   // player.persistentData, survives respawn
@@ -35,7 +35,7 @@
   let loginAt = {}   // player uuid -> game time of the login
 
   function say(player, key, args, opts) {
-    global.littleStar.say(player, `modpack.onboarding.${key}`, args || [], opts || {})
+    global.littleStar.say(player, `starcrumbs.onboarding.${key}`, args || [], opts || {})
   }
 
   // Level.getGameTime() is not reachable from Rhino at runtime; LevelData is.

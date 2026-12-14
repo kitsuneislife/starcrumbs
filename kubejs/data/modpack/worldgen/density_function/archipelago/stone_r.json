@@ -1,4 +1,0 @@
-{
-  "type": "minecraft:flat_cache",
-  "argument": { "type": "minecraft:add", "argument1": 8.0, "argument2": { "type": "minecraft:mul", "argument1": 16.0, "argument2": "modpack:archipelago/stone_t" } }
-}

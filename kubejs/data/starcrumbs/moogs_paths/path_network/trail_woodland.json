@@ -1,0 +1,18 @@
+{
+  "path_type": "starcrumbs:trail_woodland",
+  "biomes": "#starcrumbs:paths/woodland",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "starcrumbs:woodland_roadside",
+    "starcrumbs:signs_spruce",
+    "starcrumbs:pebbles"
+  ],
+  "feature_decorator_sets": [
+    "starcrumbs:ferns_and_flowers"
+  ],
+  "bush_decorator_sets": [
+    "starcrumbs:moss_bushes"
+  ]
+}
+

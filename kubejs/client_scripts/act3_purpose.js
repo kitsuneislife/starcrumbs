@@ -2,16 +2,16 @@
 // "Expansion (P10, L13)"): how an Act 3 item is unlocked, and what the new
 // intermediates are used for, in the purpose pattern of D-106 (gold "Act 3:",
 // dark aqua "Used for:", gray for a mechanic). Text: tools/strings.d/l13.jsonc (keys
-// modpack.purpose.act3.*, renamed from modpack.tip.act3.* in P11 L23, D-224).
+// starcrumbs.purpose.act3.*, renamed from starcrumbs.tip.act3.* in P11 L23, D-224).
 ItemEvents.tooltip(event => {
-  let line = key => Text.translate(`modpack.purpose.act3.${key}`)
+  let line = key => Text.translate(`starcrumbs.purpose.act3.${key}`)
   let unlock = (items, key) => event.add(items, line(key).gold())
   let use = (items, key) => event.add(items, line(key).darkAqua())
   let how = (items, key) => event.add(items, line(key).gray())
   unlock('create:track', 'track')
   unlock('create:precision_mechanism', 'precision_mechanism')
   unlock('botania:runic_altar', 'runic_altar')
-  unlock('modpack:nether_sigil', 'nether_sigil') // P11 L19 (tools/strings.d/l19.jsonc)
+  unlock('starcrumbs:nether_sigil', 'nether_sigil') // P11 L19 (tools/strings.d/l19.jsonc)
   use('tconstruct:pig_iron_nugget', 'pig_iron_nugget')
   use('botania:manasteel_nugget', 'manasteel_nugget')
   use(['botania:livingrock_slab', 'botania:livingrock_bricks_slab'], 'livingrock_slab')

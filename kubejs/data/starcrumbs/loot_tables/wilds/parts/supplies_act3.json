@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/supplies_act3",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/supplies_act2", "weight": 12 },
+        { "type": "minecraft:item", "name": "create:zinc_nugget", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 10 } }] },
+        { "type": "minecraft:item", "name": "create:brass_nugget", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:slime_ball", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 5 } }] },
+        { "type": "minecraft:item", "name": "tconstruct:sky_slime_ball", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 3 } }] },
+        { "type": "minecraft:item", "name": "minecraft:honeycomb", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:honey_bottle", "weight": 1, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "botania:manasteel_nugget", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "botania:mana_powder", "weight": 1, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "botania:livingwood_twig", "weight": 1, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "botania:white_petal", "weight": 1, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "botania:pink_petal", "weight": 1, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "minecraft:candle", "weight": 1, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 3 } }] }
+      ]
+    }
+  ]
+}

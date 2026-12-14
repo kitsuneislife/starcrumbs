@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:cache_2d",
+  "argument": { "type": "minecraft:noise", "noise": "starcrumbs:archipelago/islands", "xz_scale": 1.0, "y_scale": 0.0 }
+}

@@ -1,967 +1,967 @@
 {
-	id: "7BA1636A31CEE572"
+	id: "3BA6FA0D0A14060C"
 	filename: "bestiary"
 	group: ""
 	order_index: 22
 	icon: "minecraft:zombie_head"
-	title: "{modpack.chapter.bestiary.title}"
-	subtitle: ["{modpack.chapter.bestiary.subtitle}"]
+	title: "{starcrumbs.chapter.bestiary.title}"
+	subtitle: ["{starcrumbs.chapter.bestiary.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "22E7F76697E5B5A2"
+			id: "3DB5BB03EB81D2AC"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:writable_book"
-			title: "{modpack.quest.bestiary.intro.title}"
-			description: ["{modpack.quest.bestiary.intro.desc0}"]
-			dependencies: ["5E0B73F71D6A01B1"]
-			tasks: [{ id: "784BEAC84809F1EB", type: "checkmark" }]
-			rewards: [{ id: "61AE08B7CD41AE8C", type: "xp", xp: 10 }]
+			title: "{starcrumbs.quest.bestiary.intro.title}"
+			description: ["{starcrumbs.quest.bestiary.intro.desc0}"]
+			dependencies: ["04E2CEA4294EB90C"]
+			tasks: [{ id: "1CC15C7DEE0DBF87", type: "checkmark" }]
+			rewards: [{ id: "2C42B24F4F1E223D", type: "xp", xp: 10 }]
 		}
 		{
-			id: "10265D73718BA929"
+			id: "7CC06468BF2CCEBC"
 			x: 2.0d
 			y: -1.5d
 			shape: "circle"
 			icon: "minecraft:rotten_flesh"
-			title: "{modpack.quest.bestiary.zombie.title}"
-			description: ["{modpack.quest.bestiary.zombie.desc0}"]
-			dependencies: ["22E7F76697E5B5A2"]
-			tasks: [{ id: "14C76AE131FD9650", type: "kill", entity: "minecraft:zombie", value: 20L }]
-			rewards: [{ id: "03D2B499A72F3096", type: "item", item: "minecraft:iron_nugget", count: 9 }]
+			title: "{starcrumbs.quest.bestiary.zombie.title}"
+			description: ["{starcrumbs.quest.bestiary.zombie.desc0}"]
+			dependencies: ["3DB5BB03EB81D2AC"]
+			tasks: [{ id: "29ACF6830AA5C4CE", type: "kill", entity: "minecraft:zombie", value: 20L }]
+			rewards: [{ id: "21AFA41B4E8E08C0", type: "item", item: "minecraft:iron_nugget", count: 9 }]
 		}
 		{
-			id: "2A1AB45D7A0CC585"
+			id: "513BAC1F93784444"
 			x: 4.0d
 			y: -1.5d
 			shape: "circle"
 			icon: "minecraft:trident"
-			title: "{modpack.quest.bestiary.drowned.title}"
-			description: ["{modpack.quest.bestiary.drowned.desc0}"]
-			dependencies: ["10265D73718BA929"]
-			tasks: [{ id: "0A10FDD104611F20", type: "kill", entity: "minecraft:drowned", value: 10L }]
-			rewards: [{ id: "461D5169AC2DDCA7", type: "item", item: "minecraft:copper_ingot", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.drowned.title}"
+			description: ["{starcrumbs.quest.bestiary.drowned.desc0}"]
+			dependencies: ["7CC06468BF2CCEBC"]
+			tasks: [{ id: "51402580BD509C6C", type: "kill", entity: "minecraft:drowned", value: 10L }]
+			rewards: [{ id: "656EED9060CC98E5", type: "item", item: "minecraft:copper_ingot", count: 4 }]
 		}
 		{
-			id: "39F08503E26C2DC2"
+			id: "024A46E2D6F67083"
 			x: 6.0d
 			y: -1.5d
 			shape: "circle"
 			icon: "minecraft:gold_nugget"
-			title: "{modpack.quest.bestiary.zombified_piglin.title}"
-			description: ["{modpack.quest.bestiary.zombified_piglin.desc0}"]
-			dependencies: ["2A1AB45D7A0CC585"]
-			tasks: [{ id: "1E4D0685E8FDAED0", type: "kill", entity: "minecraft:zombified_piglin", value: 5L }]
-			rewards: [{ id: "08EFF8C056C074BC", type: "item", item: "minecraft:golden_carrot", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.zombified_piglin.title}"
+			description: ["{starcrumbs.quest.bestiary.zombified_piglin.desc0}"]
+			dependencies: ["513BAC1F93784444"]
+			tasks: [{ id: "13360351C3969570", type: "kill", entity: "minecraft:zombified_piglin", value: 5L }]
+			rewards: [{ id: "63C64270B39D96D3", type: "item", item: "minecraft:golden_carrot", count: 4 }]
 		}
 		{
-			id: "0CFB1EF356699E14"
+			id: "33FFE717070C00E4"
 			x: 2.0d
 			y: 1.5d
 			shape: "circle"
 			icon: "minecraft:bone"
-			title: "{modpack.quest.bestiary.skeleton.title}"
-			description: ["{modpack.quest.bestiary.skeleton.desc0}"]
-			dependencies: ["22E7F76697E5B5A2"]
-			tasks: [{ id: "76105498C21E8C1C", type: "kill", entity: "minecraft:skeleton", value: 15L }]
-			rewards: [{ id: "42BE20B7162C7039", type: "item", item: "minecraft:arrow", count: 32 }]
+			title: "{starcrumbs.quest.bestiary.skeleton.title}"
+			description: ["{starcrumbs.quest.bestiary.skeleton.desc0}"]
+			dependencies: ["3DB5BB03EB81D2AC"]
+			tasks: [{ id: "581DBF95D8BA0C4F", type: "kill", entity: "minecraft:skeleton", value: 15L }]
+			rewards: [{ id: "22A409E17E161212", type: "item", item: "minecraft:arrow", count: 32 }]
 		}
 		{
-			id: "089CF4C788C35CD9"
+			id: "62EFE972972AA11D"
 			x: 4.0d
 			y: 1.5d
 			shape: "circle"
 			icon: "minecraft:spider_eye"
-			title: "{modpack.quest.bestiary.spider.title}"
-			description: ["{modpack.quest.bestiary.spider.desc0}"]
-			dependencies: ["0CFB1EF356699E14"]
-			tasks: [{ id: "1559125C626E0A7E", type: "kill", entity: "minecraft:spider", value: 10L }]
-			rewards: [{ id: "313ECCC3097723F2", type: "item", item: "minecraft:string", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.spider.title}"
+			description: ["{starcrumbs.quest.bestiary.spider.desc0}"]
+			dependencies: ["33FFE717070C00E4"]
+			tasks: [{ id: "45F8850D4A222F57", type: "kill", entity: "minecraft:spider", value: 10L }]
+			rewards: [{ id: "4670C941F44FF5A0", type: "item", item: "minecraft:string", count: 16 }]
 		}
 		{
-			id: "6BB1F5D1D1335996"
+			id: "3926B77873186592"
 			x: 6.0d
 			y: 1.5d
 			shape: "circle"
 			icon: "minecraft:gunpowder"
-			title: "{modpack.quest.bestiary.creeper.title}"
-			description: ["{modpack.quest.bestiary.creeper.desc0}"]
-			dependencies: ["089CF4C788C35CD9"]
-			tasks: [{ id: "29AD77F69CC55BAB", type: "kill", entity: "minecraft:creeper", value: 8L }]
-			rewards: [{ id: "61693926339AFD14", type: "item", item: "minecraft:gunpowder", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.creeper.title}"
+			description: ["{starcrumbs.quest.bestiary.creeper.desc0}"]
+			dependencies: ["62EFE972972AA11D"]
+			tasks: [{ id: "1DD1D24E7FA05E80", type: "kill", entity: "minecraft:creeper", value: 8L }]
+			rewards: [{ id: "10184F49301FB98D", type: "item", item: "minecraft:gunpowder", count: 8 }]
 		}
 		{
-			id: "09C52ECD958B80E7"
+			id: "19FA31529EAE4865"
 			x: 8.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:emerald"
-			title: "{modpack.quest.bestiary.witch.title}"
-			description: ["{modpack.quest.bestiary.witch.desc0}"]
-			dependencies: ["6BB1F5D1D1335996", "39F08503E26C2DC2"]
-			tasks: [{ id: "23EAE1069C8007BA", type: "kill", entity: "minecraft:witch", value: 3L }]
-			rewards: [{ id: "3CB157121F2B3972", type: "item", item: "minecraft:glowstone_dust", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.witch.title}"
+			description: ["{starcrumbs.quest.bestiary.witch.desc0}"]
+			dependencies: ["3926B77873186592", "024A46E2D6F67083"]
+			tasks: [{ id: "2DB4D1F35C1A6603", type: "kill", entity: "minecraft:witch", value: 3L }]
+			rewards: [{ id: "7DE3A4239D778067", type: "item", item: "minecraft:glowstone_dust", count: 8 }]
 		}
 		{
-			id: "10C409B64EC4D1CF"
+			id: "16F6854B7E1710BF"
 			x: 10.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:ender_pearl"
-			title: "{modpack.quest.bestiary.enderman.title}"
-			description: ["{modpack.quest.bestiary.enderman.desc0}"]
-			dependencies: ["09C52ECD958B80E7"]
-			tasks: [{ id: "44427D5F83DB3986", type: "kill", entity: "minecraft:enderman", value: 3L }]
-			rewards: [{ id: "76DEFA384F889090", type: "item", item: "minecraft:ender_pearl", count: 2 }]
+			title: "{starcrumbs.quest.bestiary.enderman.title}"
+			description: ["{starcrumbs.quest.bestiary.enderman.desc0}"]
+			dependencies: ["19FA31529EAE4865"]
+			tasks: [{ id: "41C86297FB69C398", type: "kill", entity: "minecraft:enderman", value: 3L }]
+			rewards: [{ id: "6D7386C217DBCFE0", type: "item", item: "minecraft:ender_pearl", count: 2 }]
 		}
 		{
-			id: "5EACF5E54CA08084"
+			id: "438334E856A7F711"
 			x: 2.0d
 			y: 4.0d
 			shape: "circle"
 			icon: "minecraft:slime_ball"
-			title: "{modpack.quest.bestiary.a3_slime.title}"
-			description: ["{modpack.quest.bestiary.a3_slime.desc0}"]
-			dependencies: ["22E7F76697E5B5A2", "72D53321A6CFAE26"]
-			tasks: [{ id: "0822642610BB74A9", type: "kill", entity: "minecraft:slime", value: 20L }]
-			rewards: [{ id: "19D3A127327D7ADC", type: "item", item: "minecraft:slime_ball", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.a3_slime.title}"
+			description: ["{starcrumbs.quest.bestiary.a3_slime.desc0}"]
+			dependencies: ["3DB5BB03EB81D2AC", "0C25CB0FB52F8A1F"]
+			tasks: [{ id: "05605E499387DC52", type: "kill", entity: "minecraft:slime", value: 20L }]
+			rewards: [{ id: "3001D65FE0233A74", type: "item", item: "minecraft:slime_ball", count: 4 }]
 		}
 		{
-			id: "1884B2770D609DF9"
+			id: "2439342E1317D105"
 			x: 4.0d
 			y: 4.0d
 			shape: "circle"
 			icon: "tconstruct:sky_slime_ball"
-			title: "{modpack.quest.bestiary.a3_sky_slime.title}"
-			description: ["{modpack.quest.bestiary.a3_sky_slime.desc0}"]
-			dependencies: ["5EACF5E54CA08084"]
-			tasks: [{ id: "0FA730F9F5800F19", type: "kill", entity: "tconstruct:sky_slime", value: 20L }]
-			rewards: [{ id: "0CC1C1F751C1EB87", type: "item", item: "tconstruct:sky_slime_ball", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.a3_sky_slime.title}"
+			description: ["{starcrumbs.quest.bestiary.a3_sky_slime.desc0}"]
+			dependencies: ["438334E856A7F711"]
+			tasks: [{ id: "5F09358160279DFC", type: "kill", entity: "tconstruct:sky_slime", value: 20L }]
+			rewards: [{ id: "6216FA834A13C0D7", type: "item", item: "tconstruct:sky_slime_ball", count: 4 }]
 		}
 		{
-			id: "7E3422DAF4A18D49"
+			id: "2DADD854B2D25C70"
 			x: 6.0d
 			y: 4.0d
 			shape: "circle"
 			icon: "minecraft:powder_snow_bucket"
-			title: "{modpack.quest.bestiary.a3_stray.title}"
-			description: ["{modpack.quest.bestiary.a3_stray.desc0}"]
-			dependencies: ["5EACF5E54CA08084"]
-			tasks: [{ id: "56F999B71DA68601", type: "kill", entity: "minecraft:stray", value: 10L }]
-			rewards: [{ id: "247A06532B50F74D", type: "item", item: "create:zinc_nugget", count: 9 }]
+			title: "{starcrumbs.quest.bestiary.a3_stray.title}"
+			description: ["{starcrumbs.quest.bestiary.a3_stray.desc0}"]
+			dependencies: ["438334E856A7F711"]
+			tasks: [{ id: "069037EA2E7E9E8A", type: "kill", entity: "minecraft:stray", value: 10L }]
+			rewards: [{ id: "0CE70E76A158EA8D", type: "item", item: "create:zinc_nugget", count: 9 }]
 		}
 		{
-			id: "3A506CE735C16241"
+			id: "687039C0EB316B65"
 			x: 2.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:blaze_rod"
-			title: "{modpack.quest.bestiary.a4_blaze.title}"
-			description: ["{modpack.quest.bestiary.a4_blaze.desc0}"]
-			dependencies: ["22E7F76697E5B5A2", "57264B0D227B58CA"]
-			tasks: [{ id: "32B1A1665AB9BB97", type: "kill", entity: "minecraft:blaze", value: 5L }]
-			rewards: [{ id: "53ABB875438C1187", type: "item", item: "minecraft:blaze_powder", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.a4_blaze.title}"
+			description: ["{starcrumbs.quest.bestiary.a4_blaze.desc0}"]
+			dependencies: ["3DB5BB03EB81D2AC", "0E9C55C1F6406B79"]
+			tasks: [{ id: "004C1698FDD8B8B3", type: "kill", entity: "minecraft:blaze", value: 5L }]
+			rewards: [{ id: "716738E14A1CD521", type: "item", item: "minecraft:blaze_powder", count: 8 }]
 		}
 		{
-			id: "29F606D62F5714CE"
+			id: "475D918FCE2569FA"
 			x: 4.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:wither_skeleton_skull"
-			title: "{modpack.quest.bestiary.a4_wither_skeleton.title}"
-			description: ["{modpack.quest.bestiary.a4_wither_skeleton.desc0}"]
-			dependencies: ["3A506CE735C16241"]
-			tasks: [{ id: "317C49E590B605B6", type: "kill", entity: "minecraft:wither_skeleton", value: 5L }]
-			rewards: [{ id: "69ECD7142E763494", type: "item", item: "minecraft:bone", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.a4_wither_skeleton.title}"
+			description: ["{starcrumbs.quest.bestiary.a4_wither_skeleton.desc0}"]
+			dependencies: ["687039C0EB316B65"]
+			tasks: [{ id: "2E7D0083D56F722F", type: "kill", entity: "minecraft:wither_skeleton", value: 5L }]
+			rewards: [{ id: "617D9BBF20B1F8D9", type: "item", item: "minecraft:bone", count: 16 }]
 		}
 		{
-			id: "2240E2AAC7AD027B"
+			id: "6F42DAF39A4B4BBA"
 			x: 6.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:gold_ingot"
-			title: "{modpack.quest.bestiary.a4_piglin.title}"
-			description: ["{modpack.quest.bestiary.a4_piglin.desc0}"]
-			dependencies: ["29F606D62F5714CE"]
-			tasks: [{ id: "695668B777E7D8DD", type: "kill", entity: "minecraft:piglin", value: 3L }]
-			rewards: [{ id: "158CFFA36347B46B", type: "item", item: "minecraft:gold_nugget", count: 18 }]
+			title: "{starcrumbs.quest.bestiary.a4_piglin.title}"
+			description: ["{starcrumbs.quest.bestiary.a4_piglin.desc0}"]
+			dependencies: ["475D918FCE2569FA"]
+			tasks: [{ id: "39BF714FF3187DF8", type: "kill", entity: "minecraft:piglin", value: 3L }]
+			rewards: [{ id: "0D39BDA9C5124389", type: "item", item: "minecraft:gold_nugget", count: 18 }]
 		}
 		{
-			id: "10446E20B1509943"
+			id: "1E46F1D5C51A73F4"
 			x: 8.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:magma_cream"
-			title: "{modpack.quest.bestiary.a4_magma_cube.title}"
-			description: ["{modpack.quest.bestiary.a4_magma_cube.desc0}"]
-			dependencies: ["2240E2AAC7AD027B"]
-			tasks: [{ id: "349A56ADAB1297AD", type: "kill", entity: "minecraft:magma_cube", value: 5L }]
-			rewards: [{ id: "0204086A24F3D157", type: "item", item: "minecraft:magma_cream", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.a4_magma_cube.title}"
+			description: ["{starcrumbs.quest.bestiary.a4_magma_cube.desc0}"]
+			dependencies: ["6F42DAF39A4B4BBA"]
+			tasks: [{ id: "7F6411492C587DD2", type: "kill", entity: "minecraft:magma_cube", value: 5L }]
+			rewards: [{ id: "552D11ECCFDBA333", type: "item", item: "minecraft:magma_cream", count: 4 }]
 		}
 		{
-			id: "51CCD539F2D41FE5"
+			id: "1C0AF04F1BFAB6C9"
 			x: 10.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:ghast_tear"
-			title: "{modpack.quest.bestiary.a4_ghast.title}"
-			description: ["{modpack.quest.bestiary.a4_ghast.desc0}"]
-			dependencies: ["10446E20B1509943"]
-			tasks: [{ id: "65A3A057EA18C042", type: "kill", entity: "minecraft:ghast", value: 2L }]
-			rewards: [{ id: "3874C8A85E2E9B49", type: "item", item: "minecraft:ghast_tear", count: 2 }]
+			title: "{starcrumbs.quest.bestiary.a4_ghast.title}"
+			description: ["{starcrumbs.quest.bestiary.a4_ghast.desc0}"]
+			dependencies: ["1E46F1D5C51A73F4"]
+			tasks: [{ id: "6BA24D3B728A830D", type: "kill", entity: "minecraft:ghast", value: 2L }]
+			rewards: [{ id: "7F2678CAF06D569E", type: "item", item: "minecraft:ghast_tear", count: 2 }]
 		}
 		{
-			id: "26FCFCE91EC50751"
+			id: "47C403EE8F94421A"
 			x: 2.0d
 			y: 11.0d
 			shape: "circle"
 			icon: "minecraft:zombie_head"
-			title: "{modpack.quest.bestiary.t2_zombie.title}"
-			description: ["{modpack.quest.bestiary.t2_zombie.desc0}"]
-			dependencies: ["72D53321A6CFAE26"]
-			tasks: [{ id: "7A28227D14C25C89", type: "kill", entity: "minecraft:zombie", value: 50L }]
-			rewards: [{ id: "062B494C1556A1B3", type: "item", item: "minecraft:iron_ingot", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.t2_zombie.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_zombie.desc0}"]
+			dependencies: ["0C25CB0FB52F8A1F"]
+			tasks: [{ id: "3951C6B8ED8FDFCF", type: "kill", entity: "minecraft:zombie", value: 50L }]
+			rewards: [{ id: "4E60052FBB9BB100", type: "item", item: "minecraft:iron_ingot", count: 8 }]
 		}
 		{
-			id: "7AFB8FF2CAA7475F"
+			id: "212A4A4FE7B5B9EA"
 			x: 2.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "minecraft:iron_block"
-			title: "{modpack.quest.bestiary.t3_zombie.title}"
-			description: ["{modpack.quest.bestiary.t3_zombie.desc0}"]
-			dependencies: ["26FCFCE91EC50751"]
-			tasks: [{ id: "5C71C331995B135B", type: "kill", entity: "minecraft:zombie", value: 250L }]
-			rewards: [{ id: "102BF78B62A5C80E", type: "item", item: "minecraft:iron_block", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.t3_zombie.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_zombie.desc0}"]
+			dependencies: ["47C403EE8F94421A"]
+			tasks: [{ id: "714C1948DA1B4528", type: "kill", entity: "minecraft:zombie", value: 250L }]
+			rewards: [{ id: "3942304BCA1AA9AE", type: "item", item: "minecraft:iron_block", count: 4 }]
 		}
 		{
-			id: "0CC714EADC3AA47E"
+			id: "763E9E3EA37B5147"
 			x: 4.0d
 			y: 11.0d
 			shape: "circle"
 			icon: "minecraft:trident"
-			title: "{modpack.quest.bestiary.t2_drowned.title}"
-			description: ["{modpack.quest.bestiary.t2_drowned.desc0}"]
-			dependencies: ["72D53321A6CFAE26"]
-			tasks: [{ id: "6715EC445D3C0E2D", type: "kill", entity: "minecraft:drowned", value: 50L }]
-			rewards: [{ id: "69EF21294FA9E3C4", type: "item", item: "minecraft:copper_ingot", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.t2_drowned.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_drowned.desc0}"]
+			dependencies: ["0C25CB0FB52F8A1F"]
+			tasks: [{ id: "2E7923EDD2D1133C", type: "kill", entity: "minecraft:drowned", value: 50L }]
+			rewards: [{ id: "3B52298CA118C65C", type: "item", item: "minecraft:copper_ingot", count: 16 }]
 		}
 		{
-			id: "7CD6C3CB213E8030"
+			id: "4565848B2681C81B"
 			x: 4.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "minecraft:copper_block"
-			title: "{modpack.quest.bestiary.t3_drowned.title}"
-			description: ["{modpack.quest.bestiary.t3_drowned.desc0}"]
-			dependencies: ["0CC714EADC3AA47E"]
-			tasks: [{ id: "30BBAA6D73AD6389", type: "kill", entity: "minecraft:drowned", value: 250L }]
-			rewards: [{ id: "298713341A71C4A7", type: "item", item: "minecraft:copper_block", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.t3_drowned.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_drowned.desc0}"]
+			dependencies: ["763E9E3EA37B5147"]
+			tasks: [{ id: "13214F5C334375FC", type: "kill", entity: "minecraft:drowned", value: 250L }]
+			rewards: [{ id: "3D6132FE4AD2A373", type: "item", item: "minecraft:copper_block", count: 8 }]
 		}
 		{
-			id: "347FB2FDE09763B7"
+			id: "4551EDA230BEE278"
 			x: 6.0d
 			y: 11.0d
 			shape: "circle"
 			icon: "minecraft:skeleton_skull"
-			title: "{modpack.quest.bestiary.t2_skeleton.title}"
-			description: ["{modpack.quest.bestiary.t2_skeleton.desc0}"]
-			dependencies: ["72D53321A6CFAE26"]
-			tasks: [{ id: "0D30BD11FEEFB0A8", type: "kill", entity: "minecraft:skeleton", value: 50L }]
-			rewards: [{ id: "1E7F1291DA11BBA1", type: "item", item: "minecraft:bone_meal", count: 32 }]
+			title: "{starcrumbs.quest.bestiary.t2_skeleton.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_skeleton.desc0}"]
+			dependencies: ["0C25CB0FB52F8A1F"]
+			tasks: [{ id: "3220A04BE97F6567", type: "kill", entity: "minecraft:skeleton", value: 50L }]
+			rewards: [{ id: "7F0FF832615B4C12", type: "item", item: "minecraft:bone_meal", count: 32 }]
 		}
 		{
-			id: "22A4519FA9020427"
+			id: "38936D56F918F581"
 			x: 6.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "minecraft:bone_block"
-			title: "{modpack.quest.bestiary.t3_skeleton.title}"
-			description: ["{modpack.quest.bestiary.t3_skeleton.desc0}"]
-			dependencies: ["347FB2FDE09763B7"]
-			tasks: [{ id: "71FBB4B93A4D098E", type: "kill", entity: "minecraft:skeleton", value: 250L }]
-			rewards: [{ id: "4607D3F55BE85A44", type: "item", item: "minecraft:bone_block", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.t3_skeleton.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_skeleton.desc0}"]
+			dependencies: ["4551EDA230BEE278"]
+			tasks: [{ id: "7409682B78847AC3", type: "kill", entity: "minecraft:skeleton", value: 250L }]
+			rewards: [{ id: "410170787C734D92", type: "item", item: "minecraft:bone_block", count: 16 }]
 		}
 		{
-			id: "6586A69410748743"
+			id: "3B3E1A1FC8E4202F"
 			x: 8.0d
 			y: 11.0d
 			shape: "circle"
 			icon: "minecraft:spider_eye"
-			title: "{modpack.quest.bestiary.t2_spider.title}"
-			description: ["{modpack.quest.bestiary.t2_spider.desc0}"]
-			dependencies: ["72D53321A6CFAE26"]
-			tasks: [{ id: "20D7DE47D3269EE7", type: "kill", entity: "minecraft:spider", value: 50L }]
-			rewards: [{ id: "198F256F6105B134", type: "item", item: "minecraft:string", count: 32 }]
+			title: "{starcrumbs.quest.bestiary.t2_spider.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_spider.desc0}"]
+			dependencies: ["0C25CB0FB52F8A1F"]
+			tasks: [{ id: "2A9F1895D8D85F88", type: "kill", entity: "minecraft:spider", value: 50L }]
+			rewards: [{ id: "1FB3BF0CD64E0ABF", type: "item", item: "minecraft:string", count: 32 }]
 		}
 		{
-			id: "54C240F877332B03"
+			id: "2E9E2BDF0DB89E1D"
 			x: 8.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "minecraft:cobweb"
-			title: "{modpack.quest.bestiary.t3_spider.title}"
-			description: ["{modpack.quest.bestiary.t3_spider.desc0}"]
-			dependencies: ["6586A69410748743"]
-			tasks: [{ id: "165EC9E1AB2C7814", type: "kill", entity: "minecraft:spider", value: 250L }]
-			rewards: [{ id: "4E765B6AED73FCF5", type: "item", item: "minecraft:white_wool", count: 32 }]
+			title: "{starcrumbs.quest.bestiary.t3_spider.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_spider.desc0}"]
+			dependencies: ["3B3E1A1FC8E4202F"]
+			tasks: [{ id: "2C38FFF7359F5281", type: "kill", entity: "minecraft:spider", value: 250L }]
+			rewards: [{ id: "7176A3BAC075F546", type: "item", item: "minecraft:white_wool", count: 32 }]
 		}
 		{
-			id: "78F992A54C7858C8"
+			id: "22D5F21B985631E9"
 			x: 10.0d
 			y: 11.0d
 			shape: "circle"
 			icon: "minecraft:gunpowder"
-			title: "{modpack.quest.bestiary.t2_creeper.title}"
-			description: ["{modpack.quest.bestiary.t2_creeper.desc0}"]
-			dependencies: ["72D53321A6CFAE26"]
-			tasks: [{ id: "702D1182485247BD", type: "kill", entity: "minecraft:creeper", value: 50L }]
-			rewards: [{ id: "730CDE1C5BBDF407", type: "item", item: "minecraft:gunpowder", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.t2_creeper.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_creeper.desc0}"]
+			dependencies: ["0C25CB0FB52F8A1F"]
+			tasks: [{ id: "209A5E70A37DC6E0", type: "kill", entity: "minecraft:creeper", value: 50L }]
+			rewards: [{ id: "11A54B97E59E9B3F", type: "item", item: "minecraft:gunpowder", count: 16 }]
 		}
 		{
-			id: "1475253E36330521"
+			id: "2A65B57C931D6EF1"
 			x: 10.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "minecraft:creeper_head"
-			title: "{modpack.quest.bestiary.t3_creeper.title}"
-			description: ["{modpack.quest.bestiary.t3_creeper.desc0}"]
-			dependencies: ["78F992A54C7858C8"]
-			tasks: [{ id: "4B069E74399EF75F", type: "kill", entity: "minecraft:creeper", value: 250L }]
-			rewards: [{ id: "3CFA945C8DAAD046", type: "item", item: "minecraft:creeper_head", count: 1 }]
+			title: "{starcrumbs.quest.bestiary.t3_creeper.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_creeper.desc0}"]
+			dependencies: ["22D5F21B985631E9"]
+			tasks: [{ id: "424F27B4BD00D089", type: "kill", entity: "minecraft:creeper", value: 250L }]
+			rewards: [{ id: "11DF0D0D7620B2F3", type: "item", item: "minecraft:creeper_head", count: 1 }]
 		}
 		{
-			id: "7E56515618CB0465"
+			id: "6878FEAC4A716BD4"
 			x: 12.0d
 			y: 11.0d
 			shape: "circle"
 			icon: "minecraft:slime_ball"
-			title: "{modpack.quest.bestiary.t2_slime.title}"
-			description: ["{modpack.quest.bestiary.t2_slime.desc0}"]
-			dependencies: ["72D53321A6CFAE26"]
-			tasks: [{ id: "73F8565757A631CF", type: "kill", entity: "minecraft:slime", value: 50L }]
-			rewards: [{ id: "0D5F0AA37F4C90E2", type: "item", item: "minecraft:slime_ball", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.t2_slime.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_slime.desc0}"]
+			dependencies: ["0C25CB0FB52F8A1F"]
+			tasks: [{ id: "2C0880836CA91751", type: "kill", entity: "minecraft:slime", value: 50L }]
+			rewards: [{ id: "3DBC1C6887E86B53", type: "item", item: "minecraft:slime_ball", count: 16 }]
 		}
 		{
-			id: "5FC82298276665DD"
+			id: "7098F0E5B7180BFF"
 			x: 12.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "minecraft:slime_block"
-			title: "{modpack.quest.bestiary.t3_slime.title}"
-			description: ["{modpack.quest.bestiary.t3_slime.desc0}"]
-			dependencies: ["7E56515618CB0465"]
-			tasks: [{ id: "5E603A6A10C69EF1", type: "kill", entity: "minecraft:slime", value: 250L }]
-			rewards: [{ id: "0E1CB5AA936ECC17", type: "item", item: "minecraft:slime_block", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.t3_slime.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_slime.desc0}"]
+			dependencies: ["6878FEAC4A716BD4"]
+			tasks: [{ id: "2A401575F63148AF", type: "kill", entity: "minecraft:slime", value: 250L }]
+			rewards: [{ id: "30AD254D08F3B363", type: "item", item: "minecraft:slime_block", count: 4 }]
 		}
 		{
-			id: "4EDD6A06D004AFFD"
+			id: "17B713FD1CB51AC4"
 			x: 14.0d
 			y: 11.0d
 			shape: "circle"
 			icon: { Count: 1b, id: "minecraft:tipped_arrow", tag: {Potion:"minecraft:slowness"} }
-			title: "{modpack.quest.bestiary.t2_stray.title}"
-			description: ["{modpack.quest.bestiary.t2_stray.desc0}"]
-			dependencies: ["162F13BFE4197D48"]
-			tasks: [{ id: "34C285EF6B627DCE", type: "kill", entity: "minecraft:stray", value: 50L }]
-			rewards: [{ id: "586B65A7E8E49629", type: "item", item: "create:zinc_ingot", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.t2_stray.title}"
+			description: ["{starcrumbs.quest.bestiary.t2_stray.desc0}"]
+			dependencies: ["6A7240C637AA11E7"]
+			tasks: [{ id: "6038C4CB4C6A5C0A", type: "kill", entity: "minecraft:stray", value: 50L }]
+			rewards: [{ id: "0C0C31A741047E7C", type: "item", item: "create:zinc_ingot", count: 8 }]
 		}
 		{
-			id: "546470868CBAD37B"
+			id: "0829288BC96567FD"
 			x: 14.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "create:zinc_block"
-			title: "{modpack.quest.bestiary.t3_stray.title}"
-			description: ["{modpack.quest.bestiary.t3_stray.desc0}"]
-			dependencies: ["4EDD6A06D004AFFD"]
-			tasks: [{ id: "5165C3F6745C3ED4", type: "kill", entity: "minecraft:stray", value: 250L }]
-			rewards: [{ id: "228243CCCF8E7BC1", type: "item", item: "create:zinc_block", count: 2 }]
+			title: "{starcrumbs.quest.bestiary.t3_stray.title}"
+			description: ["{starcrumbs.quest.bestiary.t3_stray.desc0}"]
+			dependencies: ["17B713FD1CB51AC4"]
+			tasks: [{ id: "36A0C6B7F97A9E5F", type: "kill", entity: "minecraft:stray", value: 250L }]
+			rewards: [{ id: "6BEE402FC483759C", type: "item", item: "create:zinc_block", count: 2 }]
 		}
 		{
-			id: "77385CB094A016D1"
+			id: "4D0E9FE78FB5706A"
 			x: 2.0d
 			y: 13.75d
 			shape: "circle"
 			icon: "mowziesmobs:glowing_jelly"
-			title: "{modpack.quest.bestiary.c_lantern.title}"
-			description: ["{modpack.quest.bestiary.c_lantern.desc0}"]
-			dependencies: ["5E0B73F71D6A01B1"]
-			tasks: [{ id: "684F44FDC687F147", type: "kill", entity: "mowziesmobs:lantern", value: 3L }]
-			rewards: [{ id: "358C4F0D0D7577B1", type: "item", item: "minecraft:glow_berries", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.c_lantern.title}"
+			description: ["{starcrumbs.quest.bestiary.c_lantern.desc0}"]
+			dependencies: ["04E2CEA4294EB90C"]
+			tasks: [{ id: "3F97581E1FD31295", type: "kill", entity: "mowziesmobs:lantern", value: 3L }]
+			rewards: [{ id: "3F0A9F065E2A6BC6", type: "item", item: "minecraft:glow_berries", count: 4 }]
 		}
 		{
-			id: "5ECDECB46F1054CD"
+			id: "73433BD875223FD6"
 			x: 4.0d
 			y: 13.75d
 			shape: "circle"
 			icon: "friendsandfoes:copper_golem_spawn_egg"
-			title: "{modpack.quest.bestiary.c_copper_golem.title}"
-			description: ["{modpack.quest.bestiary.c_copper_golem.desc0}", "{modpack.quest.bestiary.c_copper_golem.desc1}"]
-			dependencies: ["5E0B73F71D6A01B1"]
-			tasks: [{ id: "10979CDA63ABDD05", type: "advancement", advancement: "friendsandfoes:adventure/summon_copper_golem", criterion: "" }]
-			rewards: [{ id: "290FA679A58681A3", type: "item", item: "minecraft:honeycomb", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.c_copper_golem.title}"
+			description: ["{starcrumbs.quest.bestiary.c_copper_golem.desc0}", "{starcrumbs.quest.bestiary.c_copper_golem.desc1}"]
+			dependencies: ["04E2CEA4294EB90C"]
+			tasks: [{ id: "13F8462F624FF41F", type: "advancement", advancement: "friendsandfoes:adventure/summon_copper_golem", criterion: "" }]
+			rewards: [{ id: "0B0D30664B2C90AA", type: "item", item: "minecraft:honeycomb", count: 4 }]
 		}
 		{
-			id: "2E8DF63FBDCB53C9"
+			id: "3A6E4CB1660203F2"
 			x: 6.0d
 			y: 13.75d
 			shape: "circle"
 			icon: "friendsandfoes:totem_of_freezing"
-			title: "{modpack.quest.bestiary.c_iceologer.title}"
-			description: ["{modpack.quest.bestiary.c_iceologer.desc0}", "{modpack.quest.bestiary.c_iceologer.desc1}"]
-			dependencies: ["495F91094B6F7EC3"]
-			tasks: [{ id: "3740FB3CCDB2CEBB", type: "kill", entity: "friendsandfoes:iceologer", value: 3L }]
-			rewards: [{ id: "5E7C4B7DFAF69086", type: "item", item: "minecraft:snow_block", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.c_iceologer.title}"
+			description: ["{starcrumbs.quest.bestiary.c_iceologer.desc0}", "{starcrumbs.quest.bestiary.c_iceologer.desc1}"]
+			dependencies: ["67639AAEC0DEAB28"]
+			tasks: [{ id: "671507298ACBFF64", type: "kill", entity: "friendsandfoes:iceologer", value: 3L }]
+			rewards: [{ id: "597817D79F5CB1F3", type: "item", item: "minecraft:snow_block", count: 8 }]
 		}
 		{
-			id: "7503D5124A011DFF"
+			id: "5A667D53D03B0FE5"
 			x: 8.0d
 			y: 13.75d
 			shape: "circle"
 			icon: "mowziesmobs:wrought_helmet"
-			title: "{modpack.quest.bestiary.c_wroughtnaut.title}"
-			description: ["{modpack.quest.bestiary.c_wroughtnaut.desc0}"]
-			dependencies: ["5E7CFBFA9F55A9B6"]
-			tasks: [{ id: "44898CFD2A79C6A9", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }]
-			rewards: [{ id: "3C8142761A7CB952", type: "item", item: "create:precision_mechanism", count: 1 }, { id: "0863225F50EA6925", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.bestiary.c_wroughtnaut.title}"
+			description: ["{starcrumbs.quest.bestiary.c_wroughtnaut.desc0}"]
+			dependencies: ["7976E49225ECA87D"]
+			tasks: [{ id: "3D0784ED68D40327", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }]
+			rewards: [{ id: "002D84144C8F9335", type: "item", item: "create:precision_mechanism", count: 1 }, { id: "006004CB73985618", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "10959447251C0ED9"
+			id: "0B5EC645D0AD47DF"
 			x: 10.0d
 			y: 13.75d
 			shape: "circle"
 			icon: "minecraft:blue_ice"
-			title: "{modpack.quest.bestiary.c_frostmaw.title}"
-			description: ["{modpack.quest.bestiary.c_frostmaw.desc0}"]
-			dependencies: ["0D526E4CA5BBCEA0"]
-			tasks: [{ id: "6F73107345A2FC94", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
-			rewards: [{ id: "0D72B13315EB3609", type: "item", item: "create:zinc_ingot", count: 16 }, { id: "21B316F26157E020", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.bestiary.c_frostmaw.title}"
+			description: ["{starcrumbs.quest.bestiary.c_frostmaw.desc0}"]
+			dependencies: ["5D3928CAA9CBCCB5"]
+			tasks: [{ id: "022CB0254E5999E5", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
+			rewards: [{ id: "1F33207C5A4A45CF", type: "item", item: "create:zinc_ingot", count: 16 }, { id: "570A47958FFD348D", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "2C7809D927728A29"
+			id: "19B942D761701C33"
 			x: 12.0d
 			y: 13.75d
 			shape: "circle"
 			icon: "tconstruct:earth_slime_crystal"
-			title: "{modpack.quest.bestiary.c_king_slime.title}"
-			description: ["{modpack.quest.bestiary.c_king_slime.desc0}"]
-			dependencies: ["0B6554F04B0ECAE6"]
-			tasks: [{ id: "151DB09E285D75A7", type: "gamestage", stage: "act3_slime_king" }]
-			rewards: [{ id: "041160281E7E577D", type: "item", item: "tconstruct:sky_slime_crystal", count: 2 }, { id: "53319B22B16E8BAA", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.bestiary.c_king_slime.title}"
+			description: ["{starcrumbs.quest.bestiary.c_king_slime.desc0}"]
+			dependencies: ["0533D60B0B6CFB1E"]
+			tasks: [{ id: "5D10A1208E07FAFF", type: "gamestage", stage: "act3_slime_king" }]
+			rewards: [{ id: "6AAF5831601736E1", type: "item", item: "tconstruct:sky_slime_crystal", count: 2 }, { id: "12D3C663AFF6EFEC", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "0EDF5377B924ED13"
+			id: "3527B041629605DE"
 			x: 2.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "friendsandfoes:wildfire_crown_fragment"
-			title: "{modpack.quest.bestiary.c_wildfire.title}"
-			description: ["{modpack.quest.bestiary.c_wildfire.desc0}"]
-			dependencies: ["57264B0D227B58CA"]
-			tasks: [{ id: "449FE8FB32D2CC48", type: "kill", entity: "friendsandfoes:wildfire", value: 1L }]
-			rewards: [{ id: "69312301F5BD5A4A", type: "item", item: "minecraft:blaze_rod", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.c_wildfire.title}"
+			description: ["{starcrumbs.quest.bestiary.c_wildfire.desc0}"]
+			dependencies: ["0E9C55C1F6406B79"]
+			tasks: [{ id: "5200676B5C527A8E", type: "kill", entity: "friendsandfoes:wildfire", value: 1L }]
+			rewards: [{ id: "32B6272C353769A4", type: "item", item: "minecraft:blaze_rod", count: 4 }]
 		}
 		{
-			id: "654D6E95D87D85A6"
+			id: "04F217A9F0F211C4"
 			x: 4.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "mowziesmobs:grottol_spawn_egg"
-			title: "{modpack.quest.bestiary.c_grottol.title}"
-			description: ["{modpack.quest.bestiary.c_grottol.desc0}"]
-			dependencies: ["57264B0D227B58CA"]
-			tasks: [{ id: "544213825906E90F", type: "kill", entity: "mowziesmobs:grottol", value: 1L }]
-			rewards: [{ id: "6BAF7E9177E6C744", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.bestiary.c_grottol.title}"
+			description: ["{starcrumbs.quest.bestiary.c_grottol.desc0}"]
+			dependencies: ["0E9C55C1F6406B79"]
+			tasks: [{ id: "3BF49DEF72E820E9", type: "kill", entity: "mowziesmobs:grottol", value: 1L }]
+			rewards: [{ id: "608815771B8B0606", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "1F2C9C39C1A5B2D6"
+			id: "415CAED2ADEEF922"
 			x: 6.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "mutantmonsters:mutant_skeleton_skull"
-			title: "{modpack.quest.bestiary.c_mutant_skeleton.title}"
-			description: ["{modpack.quest.bestiary.c_mutant_skeleton.desc0}"]
-			dependencies: ["57264B0D227B58CA"]
-			tasks: [{ id: "1EFB7A85813A2264", type: "kill", entity: "mutantmonsters:mutant_skeleton", value: 1L }]
-			rewards: [{ id: "2C29FF7A2706BAEB", type: "item", item: "create:zinc_ingot", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.c_mutant_skeleton.title}"
+			description: ["{starcrumbs.quest.bestiary.c_mutant_skeleton.desc0}"]
+			dependencies: ["0E9C55C1F6406B79"]
+			tasks: [{ id: "793901737FFF9911", type: "kill", entity: "mutantmonsters:mutant_skeleton", value: 1L }]
+			rewards: [{ id: "318B36C369209C8B", type: "item", item: "create:zinc_ingot", count: 8 }]
 		}
 		{
-			id: "002EC19E76A1A0FF"
+			id: "41618B105BDB8835"
 			x: 8.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "mutantmonsters:mutant_enderman_spawn_egg"
-			title: "{modpack.quest.bestiary.c_mutant_enderman.title}"
-			description: ["{modpack.quest.bestiary.c_mutant_enderman.desc0}"]
-			dependencies: ["57264B0D227B58CA"]
-			tasks: [{ id: "3526C19AE7EDE131", type: "kill", entity: "mutantmonsters:mutant_enderman", value: 1L }]
-			rewards: [{ id: "00BE02B1BA072D07", type: "item", item: "minecraft:ender_pearl", count: 4 }]
+			title: "{starcrumbs.quest.bestiary.c_mutant_enderman.title}"
+			description: ["{starcrumbs.quest.bestiary.c_mutant_enderman.desc0}"]
+			dependencies: ["0E9C55C1F6406B79"]
+			tasks: [{ id: "63A8193158C1C69D", type: "kill", entity: "mutantmonsters:mutant_enderman", value: 1L }]
+			rewards: [{ id: "6D3CDDFC3AE4DDD9", type: "item", item: "minecraft:ender_pearl", count: 4 }]
 		}
 		{
-			id: "08EE3A1B14FB475D"
+			id: "5318794D8352C205"
 			x: 10.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "mutantmonsters:chemical_x"
-			title: "{modpack.quest.bestiary.c_chemical_x.title}"
-			description: ["{modpack.quest.bestiary.c_chemical_x.desc0}", "{modpack.quest.bestiary.c_chemical_x.desc1}"]
-			dependencies: ["1F2C9C39C1A5B2D6"]
-			tasks: [{ id: "66A88538E9EE854E", type: "item", item: "mutantmonsters:chemical_x", count: 1L }]
-			rewards: [{ id: "2A540B65CFA3311F", type: "item", item: "minecraft:glowstone_dust", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.c_chemical_x.title}"
+			description: ["{starcrumbs.quest.bestiary.c_chemical_x.desc0}", "{starcrumbs.quest.bestiary.c_chemical_x.desc1}"]
+			dependencies: ["415CAED2ADEEF922"]
+			tasks: [{ id: "73CF7473CD933928", type: "item", item: "mutantmonsters:chemical_x", count: 1L }]
+			rewards: [{ id: "7DBB945B2A4D3DC5", type: "item", item: "minecraft:glowstone_dust", count: 8 }]
 		}
 		{
-			id: "11A9F19B07313720"
+			id: "76EEC36DAB1BDA56"
 			x: 12.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "mutantmonsters:hulk_hammer"
-			title: "{modpack.quest.bestiary.c_mutant_zombie.title}"
-			description: ["{modpack.quest.bestiary.c_mutant_zombie.desc0}"]
-			dependencies: ["08EE3A1B14FB475D"]
-			tasks: [{ id: "616D95EF010D5436", type: "kill", entity: "mutantmonsters:mutant_zombie", value: 1L }]
-			rewards: [{ id: "07853C305A3C1B1D", type: "item", item: "minecraft:iron_block", count: 2 }]
+			title: "{starcrumbs.quest.bestiary.c_mutant_zombie.title}"
+			description: ["{starcrumbs.quest.bestiary.c_mutant_zombie.desc0}"]
+			dependencies: ["5318794D8352C205"]
+			tasks: [{ id: "7C333354F3F0F069", type: "kill", entity: "mutantmonsters:mutant_zombie", value: 1L }]
+			rewards: [{ id: "4C3F1A8527C5D09B", type: "item", item: "minecraft:iron_block", count: 2 }]
 		}
 		{
-			id: "47620DA4829EFE55"
+			id: "2C5192A9D0643958"
 			x: 14.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "mutantmonsters:creeper_shard"
-			title: "{modpack.quest.bestiary.c_mutant_creeper.title}"
-			description: ["{modpack.quest.bestiary.c_mutant_creeper.desc0}"]
-			dependencies: ["11A9F19B07313720"]
-			tasks: [{ id: "4BC05C377B94A1B9", type: "kill", entity: "mutantmonsters:mutant_creeper", value: 1L }]
-			rewards: [{ id: "4F5714792C7E06DE", type: "item", item: "minecraft:gunpowder", count: 16 }]
+			title: "{starcrumbs.quest.bestiary.c_mutant_creeper.title}"
+			description: ["{starcrumbs.quest.bestiary.c_mutant_creeper.desc0}"]
+			dependencies: ["76EEC36DAB1BDA56"]
+			tasks: [{ id: "5BF76D4DB2B59699", type: "kill", entity: "mutantmonsters:mutant_creeper", value: 1L }]
+			rewards: [{ id: "409886ECA74858FE", type: "item", item: "minecraft:gunpowder", count: 16 }]
 		}
 		{
-			id: "1485A3E6736EB0C2"
+			id: "222AF877584508FB"
 			x: 0.0d
 			y: 24.0d
 			shape: "circle"
 			icon: "minecraft:ender_pearl"
-			title: "{modpack.quest.bestiary.endermite.title}"
-			description: ["{modpack.quest.bestiary.endermite.desc0}"]
-			dependencies: ["68E0D7A08138BF23"]
-			tasks: [{ id: "59009948201BB63F", type: "kill", entity: "minecraft:endermite", value: 3L }]
-			rewards: [{ id: "720299BBABB74813", type: "item", item: "minecraft:ender_pearl", count: 2 }]
+			title: "{starcrumbs.quest.bestiary.endermite.title}"
+			description: ["{starcrumbs.quest.bestiary.endermite.desc0}"]
+			dependencies: ["6BC8A9C754735F79"]
+			tasks: [{ id: "5326B8459F9CC7A3", type: "kill", entity: "minecraft:endermite", value: 3L }]
+			rewards: [{ id: "24227AA10DA4AA4F", type: "item", item: "minecraft:ender_pearl", count: 2 }]
 		}
 		{
-			id: "4F56AFB6E22342E2"
+			id: "4DAEEAC4B0218330"
 			x: 2.0d
 			y: 24.0d
 			shape: "circle"
 			icon: "minecraft:shulker_shell"
-			title: "{modpack.quest.bestiary.shulker.title}"
-			description: ["{modpack.quest.bestiary.shulker.desc0}"]
-			dependencies: ["1485A3E6736EB0C2", "47BDAD83BC602B13"]
-			tasks: [{ id: "582980EF83418856", type: "kill", entity: "minecraft:shulker", value: 5L }]
-			rewards: [{ id: "1A66BECF791671AD", type: "item", item: "minecraft:popped_chorus_fruit", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.shulker.title}"
+			description: ["{starcrumbs.quest.bestiary.shulker.desc0}"]
+			dependencies: ["222AF877584508FB", "2182D557ACCE232F"]
+			tasks: [{ id: "3532D446C0E11F26", type: "kill", entity: "minecraft:shulker", value: 5L }]
+			rewards: [{ id: "5D2236CBA0801989", type: "item", item: "minecraft:popped_chorus_fruit", count: 8 }]
 		}
 		{
-			id: "2B60F5F9C92C7796"
+			id: "6254F481365C5998"
 			x: 4.0d
 			y: 24.0d
 			shape: "circle"
 			icon: "minecraft:chorus_fruit"
-			title: "{modpack.quest.bestiary.endermaptera.title}"
-			description: ["{modpack.quest.bestiary.endermaptera.desc0}"]
-			dependencies: ["4F56AFB6E22342E2"]
-			tasks: [{ id: "62A587DF5C108B5F", type: "kill", entity: "cataclysm:endermaptera", value: 5L }]
-			rewards: [{ id: "5C363DF03F81D161", type: "xp", xp: 100 }]
+			title: "{starcrumbs.quest.bestiary.endermaptera.title}"
+			description: ["{starcrumbs.quest.bestiary.endermaptera.desc0}"]
+			dependencies: ["4DAEEAC4B0218330"]
+			tasks: [{ id: "02FDE3620F1057F5", type: "kill", entity: "cataclysm:endermaptera", value: 5L }]
+			rewards: [{ id: "48B68B61863FD88A", type: "xp", xp: 100 }]
 		}
 		{
-			id: "12F209DAA290594D"
+			id: "6D898F080D1D3924"
 			x: 6.0d
 			y: 24.0d
 			shape: "circle"
 			icon: "cataclysm:void_core"
-			title: "{modpack.quest.bestiary.ender_golem.title}"
-			description: ["{modpack.quest.bestiary.ender_golem.desc0}"]
-			dependencies: ["2B60F5F9C92C7796", "428AA53168701AFC"]
-			tasks: [{ id: "264E1999C3E72ED4", type: "kill", entity: "cataclysm:ender_golem", value: 1L }]
-			rewards: [{ id: "35B8DF998023EEF5", type: "item", item: "minecraft:emerald", count: 8 }, { id: "1260D403B2189BDD", type: "xp", xp: 200 }]
+			title: "{starcrumbs.quest.bestiary.ender_golem.title}"
+			description: ["{starcrumbs.quest.bestiary.ender_golem.desc0}"]
+			dependencies: ["6254F481365C5998", "5EBFF7440E06619E"]
+			tasks: [{ id: "254D2CB037771D2F", type: "kill", entity: "cataclysm:ender_golem", value: 1L }]
+			rewards: [{ id: "71DC8EA68B765AD9", type: "item", item: "minecraft:emerald", count: 8 }, { id: "256C7188C1DED542", type: "xp", xp: 200 }]
 		}
 		{
-			id: "46D3CB784091CE7D"
+			id: "331B8CB505DFC463"
 			x: 8.0d
 			y: 24.0d
 			shape: "circle"
 			icon: "cataclysm:the_harbinger_spawn_egg"
-			title: "{modpack.quest.bestiary.harbinger.title}"
-			description: ["{modpack.quest.bestiary.harbinger.desc0}"]
-			dependencies: ["12F209DAA290594D", "17A48DF805A809FD"]
-			tasks: [{ id: "2E7FADE65D96EBBF", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
-			rewards: [{ id: "6E0D9C2D0F951A9F", type: "item", item: "minecraft:emerald", count: 16 }, { id: "22D65F583CAFCFD5", type: "xp", xp: 300 }]
+			title: "{starcrumbs.quest.bestiary.harbinger.title}"
+			description: ["{starcrumbs.quest.bestiary.harbinger.desc0}"]
+			dependencies: ["6D898F080D1D3924", "49871CD903CD5A21"]
+			tasks: [{ id: "214E67F420A3A420", type: "kill", entity: "cataclysm:the_harbinger", value: 1L }]
+			rewards: [{ id: "6BEF53141026522C", type: "item", item: "minecraft:emerald", count: 16 }, { id: "2B6B654B3CE67CF4", type: "xp", xp: 300 }]
 		}
 		{
-			id: "637E67C2AC40DA73"
+			id: "6A5AD0349A388EDC"
 			x: 6.0d
 			y: 25.5d
 			shape: "circle"
 			icon: "cataclysm:gauntlet_of_guard"
-			title: "{modpack.quest.bestiary.l22_ender_guardian.title}"
-			description: ["{modpack.quest.bestiary.l22_ender_guardian.desc0}"]
-			dependencies: ["12F209DAA290594D"]
-			tasks: [{ id: "04412F4239F7790D", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
-			rewards: [{ id: "37A7B6E9009D6B20", type: "item", item: "minecraft:emerald", count: 16 }, { id: "3B7476A7F6660866", type: "xp", xp: 200 }]
+			title: "{starcrumbs.quest.bestiary.l22_ender_guardian.title}"
+			description: ["{starcrumbs.quest.bestiary.l22_ender_guardian.desc0}"]
+			dependencies: ["6D898F080D1D3924"]
+			tasks: [{ id: "71A2FD838834AA0E", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
+			rewards: [{ id: "777C9D3B05FC1FBD", type: "item", item: "minecraft:emerald", count: 16 }, { id: "41D728DFE66159DF", type: "xp", xp: 200 }]
 		}
 		{
-			id: "1CECED8DEEFA046A"
+			id: "5E96CE6F78A8A1C6"
 			x: 8.0d
 			y: 25.5d
 			shape: "circle"
 			icon: "draconicevolution:chaos_shard"
-			title: "{modpack.quest.bestiary.l22_chaos_guardian.title}"
-			description: ["{modpack.quest.bestiary.l22_chaos_guardian.desc0}"]
-			dependencies: ["637E67C2AC40DA73"]
-			tasks: [{ id: "18172FA183CAEEFD", type: "kill", entity: "draconicevolution:draconic_guardian", value: 1L }]
-			rewards: [{ id: "76B933631B242984", type: "item", item: "minecraft:emerald", count: 16 }, { id: "481D343429C4D523", type: "xp", xp: 400 }]
+			title: "{starcrumbs.quest.bestiary.l22_chaos_guardian.title}"
+			description: ["{starcrumbs.quest.bestiary.l22_chaos_guardian.desc0}"]
+			dependencies: ["6A5AD0349A388EDC"]
+			tasks: [{ id: "183752D8EE20875A", type: "kill", entity: "draconicevolution:draconic_guardian", value: 1L }]
+			rewards: [{ id: "01E2A870F3611F79", type: "item", item: "minecraft:emerald", count: 16 }, { id: "6AC85B82F22C3B69", type: "xp", xp: 400 }]
 		}
 		{
-			id: "4FFA531A20474AD5"
+			id: "5DA5CA2031C15BA5"
 			x: 12.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "cataclysm:ignitium_ingot"
-			title: "{modpack.quest.bestiary.l23_ignis.title}"
-			description: ["{modpack.quest.bestiary.l23_ignis.desc0}"]
-			dependencies: ["51CCD539F2D41FE5", "5F19AE3F441A8708"]
-			tasks: [{ id: "43F0F07C085A51A6", type: "kill", entity: "cataclysm:ignis", value: 2L }]
-			rewards: [{ id: "43E6B834328BCFA1", type: "item", item: "minecraft:emerald", count: 8 }, { id: "1424550E6264653A", type: "xp", xp: 300 }]
+			title: "{starcrumbs.quest.bestiary.l23_ignis.title}"
+			description: ["{starcrumbs.quest.bestiary.l23_ignis.desc0}"]
+			dependencies: ["1C0AF04F1BFAB6C9", "18E6779527AFFB81"]
+			tasks: [{ id: "06B55E0F06AC1A1B", type: "kill", entity: "cataclysm:ignis", value: 2L }]
+			rewards: [{ id: "056DDE9D2450EC81", type: "item", item: "minecraft:emerald", count: 8 }, { id: "39DAB2D0C074A212", type: "xp", xp: 300 }]
 		}
 		{
-			id: "5685C9075A8E3AB2"
+			id: "544FA4C0E1A72EB1"
 			x: 14.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "cataclysm:monstrous_horn"
-			title: "{modpack.quest.bestiary.l23_monstrosity.title}"
-			description: ["{modpack.quest.bestiary.l23_monstrosity.desc0}"]
-			dependencies: ["4FFA531A20474AD5", "55D0E2A8A0E73530"]
-			tasks: [{ id: "7B5DA51FB1300C21", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 2L }]
-			rewards: [{ id: "7EE933CA11A27619", type: "item", item: "minecraft:emerald", count: 8 }, { id: "7FDA63047DDA5B04", type: "xp", xp: 400 }]
+			title: "{starcrumbs.quest.bestiary.l23_monstrosity.title}"
+			description: ["{starcrumbs.quest.bestiary.l23_monstrosity.desc0}"]
+			dependencies: ["5DA5CA2031C15BA5", "64EBE2DA62777CC0"]
+			tasks: [{ id: "7C4C2DEAEDED3402", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 2L }]
+			rewards: [{ id: "62AB8BAFAD700983", type: "item", item: "minecraft:emerald", count: 8 }, { id: "576C71EFE25980DE", type: "xp", xp: 400 }]
 		}
 		{
-			id: "5529EBAD1AB64B2E"
+			id: "50AB77C4C0FD4B2A"
 			x: 16.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "minecraft:nether_star"
-			title: "{modpack.quest.bestiary.l23_wither.title}"
-			description: ["{modpack.quest.bestiary.l23_wither.desc0}"]
-			dependencies: ["29F606D62F5714CE"]
-			tasks: [{ id: "72BF2432835B9A64", type: "kill", entity: "minecraft:wither", value: 1L }]
-			rewards: [{ id: "008D9E799E586ECF", type: "item", item: "minecraft:emerald", count: 8 }, { id: "36870512AC6D3511", type: "xp", xp: 300 }]
+			title: "{starcrumbs.quest.bestiary.l23_wither.title}"
+			description: ["{starcrumbs.quest.bestiary.l23_wither.desc0}"]
+			dependencies: ["475D918FCE2569FA"]
+			tasks: [{ id: "45C2A25FC7C1B22B", type: "kill", entity: "minecraft:wither", value: 1L }]
+			rewards: [{ id: "7035A26BD24B9CE0", type: "item", item: "minecraft:emerald", count: 8 }, { id: "1EFBB370B9A71BF3", type: "xp", xp: 300 }]
 		}
 		{
-			id: "66F1D4758CC65B8C"
+			id: "6C52EEAEC50A82FE"
 			x: 2.0d
 			y: 8.0d
 			shape: "circle"
 			icon: "minecraft:skeleton_skull"
-			title: "{modpack.quest.bestiary.trophy_skeleton.title}"
-			description: ["{modpack.quest.bestiary.trophy_skeleton.desc0}", "{modpack.quest.bestiary.trophy_skeleton.desc1}"]
-			dependencies: ["22E7F76697E5B5A2"]
+			title: "{starcrumbs.quest.bestiary.trophy_skeleton.title}"
+			description: ["{starcrumbs.quest.bestiary.trophy_skeleton.desc0}", "{starcrumbs.quest.bestiary.trophy_skeleton.desc1}"]
+			dependencies: ["3DB5BB03EB81D2AC"]
 			optional: true
-			tasks: [{ id: "6DE6D44F57ED19A4", type: "item", item: "minecraft:skeleton_skull", count: 1L }]
-			rewards: [{ id: "54B87895B81EBE14", type: "item", item: "minecraft:arrow", count: 32 }]
+			tasks: [{ id: "6787214892B8AB21", type: "item", item: "minecraft:skeleton_skull", count: 1L }]
+			rewards: [{ id: "155B45EB4CB7A30A", type: "item", item: "minecraft:arrow", count: 32 }]
 		}
 		{
-			id: "14C5B88A7E24B2B9"
+			id: "5DC28D87BD88A2B1"
 			x: 4.0d
 			y: 8.0d
 			shape: "circle"
 			icon: "minecraft:creeper_head"
-			title: "{modpack.quest.bestiary.trophy_creeper.title}"
-			description: ["{modpack.quest.bestiary.trophy_creeper.desc0}", "{modpack.quest.bestiary.trophy_creeper.desc1}"]
-			dependencies: ["22E7F76697E5B5A2"]
+			title: "{starcrumbs.quest.bestiary.trophy_creeper.title}"
+			description: ["{starcrumbs.quest.bestiary.trophy_creeper.desc0}", "{starcrumbs.quest.bestiary.trophy_creeper.desc1}"]
+			dependencies: ["3DB5BB03EB81D2AC"]
 			optional: true
-			tasks: [{ id: "32A5D4B4DE058918", type: "item", item: "minecraft:creeper_head", count: 1L }]
-			rewards: [{ id: "0FA8DD7D339CF235", type: "item", item: "minecraft:gunpowder", count: 16 }]
+			tasks: [{ id: "3732C54CF7D1BD2A", type: "item", item: "minecraft:creeper_head", count: 1L }]
+			rewards: [{ id: "5765CE8A469A75E8", type: "item", item: "minecraft:gunpowder", count: 16 }]
 		}
 		{
-			id: "40243C755836C720"
+			id: "5DC3AA9B5FDC6BAF"
 			x: 6.0d
 			y: 9.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "minecraft:zombie_head"
-			title: "{modpack.quest.bestiary.trophy_wall.title}"
-			description: ["{modpack.quest.bestiary.trophy_wall.desc0}", "{modpack.quest.bestiary.trophy_wall.desc1}"]
-			dependencies: ["66F1D4758CC65B8C", "14C5B88A7E24B2B9", "098DCF83357BA74D"]
+			title: "{starcrumbs.quest.bestiary.trophy_wall.title}"
+			description: ["{starcrumbs.quest.bestiary.trophy_wall.desc0}", "{starcrumbs.quest.bestiary.trophy_wall.desc1}"]
+			dependencies: ["6C52EEAEC50A82FE", "5DC28D87BD88A2B1", "44E05F2C7348DBE7"]
 			optional: true
-			tasks: [{ id: "3F7251B025A34A65", type: "item", item: "minecraft:zombie_head", count: 1L }, { id: "0DBD9960724506AB", type: "item", item: "minecraft:skeleton_skull", count: 1L }, { id: "5BFC700336CA2C05", type: "item", item: "minecraft:creeper_head", count: 1L }]
-			rewards: [{ id: "5CAAB651FEBB07E6", type: "xp_levels", xp_levels: 5 }, { id: "08DEC235F212FC8C", type: "item", item: "minecraft:lightning_rod", count: 1 }]
+			tasks: [{ id: "23F6B08615B90F36", type: "item", item: "minecraft:zombie_head", count: 1L }, { id: "6C71C3F3413FF1DD", type: "item", item: "minecraft:skeleton_skull", count: 1L }, { id: "5920483670FE14E9", type: "item", item: "minecraft:creeper_head", count: 1L }]
+			rewards: [{ id: "1C10FCA703F1DB34", type: "xp_levels", xp_levels: 5 }, { id: "1C2C2B2DCFE45505", type: "item", item: "minecraft:lightning_rod", count: 1 }]
 		}
 		{
-			id: "459F33CA251C7169"
+			id: "1DCC3CB0BE2A13FF"
 			x: 2.0d
 			y: 16.5d
 			shape: "circle"
 			icon: "minecraft:chest"
-			title: "{modpack.quest.bestiary.l8_mimic.title}"
-			description: ["{modpack.quest.bestiary.l8_mimic.desc0}"]
-			dependencies: ["22E7F76697E5B5A2"]
-			tasks: [{ id: "4BE7242C55AD8A7B", type: "kill", entity: "artifacts:mimic", value: 1L }]
-			rewards: [{ id: "16740E0AFD45DC05", type: "item", item: "dimdungeons:item_homeward_pearl", count: 1 }]
+			title: "{starcrumbs.quest.bestiary.l8_mimic.title}"
+			description: ["{starcrumbs.quest.bestiary.l8_mimic.desc0}"]
+			dependencies: ["3DB5BB03EB81D2AC"]
+			tasks: [{ id: "6FDDB6B8908CE335", type: "kill", entity: "artifacts:mimic", value: 1L }]
+			rewards: [{ id: "042090A0B6F5410F", type: "item", item: "dimdungeons:item_homeward_pearl", count: 1 }]
 		}
 		{
-			id: "686C21A7EC22CBE2"
+			id: "3CA439B372A6BC64"
 			x: 0.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "mowziesmobs:sol_visage"
-			title: "{modpack.quest.bestiary.p14_umvuthi.title}"
-			description: ["{modpack.quest.bestiary.p14_umvuthi.desc0}", "{modpack.quest.bestiary.p14_umvuthi.desc1}", "", "{modpack.quest.bestiary.p14_umvuthi.desc3}"]
-			dependencies: ["71CC5C02DBFC2E36"]
-			tasks: [{ id: "6D380B60001EA06E", type: "kill", entity: "mowziesmobs:umvuthi", value: 1L }]
-			rewards: [{ id: "51112A3A10CFD4EA", type: "item", item: "tconstruct:rose_gold_ingot", count: 8 }, { id: "7085385674B899F1", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.bestiary.p14_umvuthi.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_umvuthi.desc0}", "{starcrumbs.quest.bestiary.p14_umvuthi.desc1}", "", "{starcrumbs.quest.bestiary.p14_umvuthi.desc3}"]
+			dependencies: ["0318813FDBE5F45C"]
+			tasks: [{ id: "2A84CD0D0480FFE1", type: "kill", entity: "mowziesmobs:umvuthi", value: 1L }]
+			rewards: [{ id: "7F603161D27C16C9", type: "item", item: "tconstruct:rose_gold_ingot", count: 8 }, { id: "3DB1039A52484647", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "20608577E028C987"
+			id: "3F6C3CFCA72099E3"
 			x: 2.0d
 			y: 27.0d
 			shape: "circle"
-			icon: "modpack:sculptor_call"
-			title: "{modpack.quest.bestiary.p14_sculptor.title}"
-			description: ["{modpack.quest.bestiary.p14_sculptor.desc0}", "{modpack.quest.bestiary.p14_sculptor.desc1}", "", "{modpack.quest.bestiary.p14_sculptor.desc3}"]
-			dependencies: ["2D1F5F2D79176014"]
-			tasks: [{ id: "057807F673BC3751", type: "item", item: "modpack:sculptor_call", count: 1L }]
-			rewards: [{ id: "542634BD01760070", type: "item", item: "create:zinc_ingot", count: 8 }, { id: "39DA1633A2B2E268", type: "xp_levels", xp_levels: 3 }]
+			icon: "starcrumbs:sculptor_call"
+			title: "{starcrumbs.quest.bestiary.p14_sculptor.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_sculptor.desc0}", "{starcrumbs.quest.bestiary.p14_sculptor.desc1}", "", "{starcrumbs.quest.bestiary.p14_sculptor.desc3}"]
+			dependencies: ["3A847FF9FFCDE45F"]
+			tasks: [{ id: "0ACA240D70F1E05F", type: "item", item: "starcrumbs:sculptor_call", count: 1L }]
+			rewards: [{ id: "10B89D704B39969C", type: "item", item: "create:zinc_ingot", count: 8 }, { id: "07F524EF54719E59", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "079016438E59DB31"
+			id: "6799F6EFD680EAE0"
 			x: 4.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "irons_spellbooks:necronomicon_spell_book"
-			title: "{modpack.quest.bestiary.p14_dead_king.title}"
-			description: ["{modpack.quest.bestiary.p14_dead_king.desc0}", "{modpack.quest.bestiary.p14_dead_king.desc1}", "", "{modpack.quest.bestiary.p14_dead_king.desc3}"]
-			dependencies: ["1F3AB45910BF370B"]
-			tasks: [{ id: "0C293E39E1BCBF2B", type: "kill", entity: "irons_spellbooks:dead_king", value: 1L }]
-			rewards: [{ id: "64B53658E5271818", type: "item", item: "irons_spellbooks:arcane_essence", count: 16 }, { id: "543BB09E0064D0E8", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.bestiary.p14_dead_king.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_dead_king.desc0}", "{starcrumbs.quest.bestiary.p14_dead_king.desc1}", "", "{starcrumbs.quest.bestiary.p14_dead_king.desc3}"]
+			dependencies: ["01091BFBBC870A6C"]
+			tasks: [{ id: "38C691F123DAF4B3", type: "kill", entity: "irons_spellbooks:dead_king", value: 1L }]
+			rewards: [{ id: "62201110E7FCE0C2", type: "item", item: "irons_spellbooks:arcane_essence", count: 16 }, { id: "028BCB686A2928C7", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "258AE01ABB2CFD2E"
+			id: "5B0ACABDB4F0D1D6"
 			x: 6.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "irons_spellbooks:divine_soulshard"
-			title: "{modpack.quest.bestiary.p14_tyros.title}"
-			description: ["{modpack.quest.bestiary.p14_tyros.desc0}", "{modpack.quest.bestiary.p14_tyros.desc1}"]
-			dependencies: ["578F2DC6FF385246"]
-			tasks: [{ id: "01D2052893F78D7C", type: "kill", entity: "irons_spellbooks:fire_boss", value: 1L }]
-			rewards: [{ id: "44DF1CE62F0D47E7", type: "item", item: "irons_spellbooks:cinder_essence", count: 8 }, { id: "4226A290BAFD9F17", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.bestiary.p14_tyros.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_tyros.desc0}", "{starcrumbs.quest.bestiary.p14_tyros.desc1}"]
+			dependencies: ["0822320567A6D649"]
+			tasks: [{ id: "24474C64EA2984DA", type: "kill", entity: "irons_spellbooks:fire_boss", value: 1L }]
+			rewards: [{ id: "26AD8A9D8963D9CF", type: "item", item: "irons_spellbooks:cinder_essence", count: 8 }, { id: "39426F4217DD573D", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "1A4B4BAACD10A8BB"
+			id: "4AE41CA92CA3544A"
 			x: 8.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "cataclysm:remnant_skull"
-			title: "{modpack.quest.bestiary.p14_remnant.title}"
-			description: ["{modpack.quest.bestiary.p14_remnant.desc0}", "{modpack.quest.bestiary.p14_remnant.desc1}", "", "{modpack.quest.bestiary.p14_remnant.desc3}"]
-			dependencies: ["3AEAC2261004FC11"]
-			tasks: [{ id: "568617FD975B45DB", type: "kill", entity: "cataclysm:ancient_remnant", value: 1L }]
-			rewards: [{ id: "75922B35DA57D833", type: "item", item: "botania:mana_diamond", count: 2 }, { id: "77C668AC3B669E78", type: "xp_levels", xp_levels: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_remnant.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_remnant.desc0}", "{starcrumbs.quest.bestiary.p14_remnant.desc1}", "", "{starcrumbs.quest.bestiary.p14_remnant.desc3}"]
+			dependencies: ["67AFA601AF447C20"]
+			tasks: [{ id: "0A65D684AE557D09", type: "kill", entity: "cataclysm:ancient_remnant", value: 1L }]
+			rewards: [{ id: "2BCE158E8F53B778", type: "item", item: "botania:mana_diamond", count: 2 }, { id: "082F4580A72371EB", type: "xp_levels", xp_levels: 8 }]
 		}
 		{
-			id: "59034A6BD3709531"
+			id: "558427E15AF77906"
 			x: 10.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "cataclysm:essence_of_the_storm"
-			title: "{modpack.quest.bestiary.p14_scylla.title}"
-			description: ["{modpack.quest.bestiary.p14_scylla.desc0}", "{modpack.quest.bestiary.p14_scylla.desc1}", "", "{modpack.quest.bestiary.p14_scylla.desc3}"]
-			dependencies: ["5E08286403C30530"]
-			tasks: [{ id: "1D17A315BB3F24AF", type: "kill", entity: "cataclysm:scylla", value: 1L }]
-			rewards: [{ id: "332CF8C010FCA7C1", type: "item", item: "draconicevolution:draconium_ingot", count: 2 }, { id: "22E59CBDD17A8BFE", type: "xp_levels", xp_levels: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_scylla.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_scylla.desc0}", "{starcrumbs.quest.bestiary.p14_scylla.desc1}", "", "{starcrumbs.quest.bestiary.p14_scylla.desc3}"]
+			dependencies: ["79FD2851FF6581E2"]
+			tasks: [{ id: "7C3C62B70D92E338", type: "kill", entity: "cataclysm:scylla", value: 1L }]
+			rewards: [{ id: "7C81250C89C7DA52", type: "item", item: "draconicevolution:draconium_ingot", count: 2 }, { id: "4DDBE049B85705ED", type: "xp_levels", xp_levels: 8 }]
 		}
 		{
-			id: "20DE7A7C1572FB5B"
+			id: "57A3DC260C472269"
 			x: 12.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "botania:life_essence"
-			title: "{modpack.quest.bestiary.p14_gaia.title}"
-			description: ["{modpack.quest.bestiary.p14_gaia.desc0}", "", "{modpack.quest.bestiary.p14_gaia.desc2}"]
-			dependencies: ["398240537E2B341A"]
-			tasks: [{ id: "6BE5E0983142967C", type: "kill", entity: "botania:doppleganger", value: 1L }]
-			rewards: [{ id: "7BBC5E7CAD69A37E", type: "item", item: "botania:mana_diamond", count: 2 }, { id: "512FFCC7E97A2E90", type: "xp_levels", xp_levels: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_gaia.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_gaia.desc0}", "", "{starcrumbs.quest.bestiary.p14_gaia.desc2}"]
+			dependencies: ["71E3F75F611EA715"]
+			tasks: [{ id: "4F4758D877365B57", type: "kill", entity: "botania:doppleganger", value: 1L }]
+			rewards: [{ id: "0C2FB7208451911F", type: "item", item: "botania:mana_diamond", count: 2 }, { id: "7D71D7D85B96DA01", type: "xp_levels", xp_levels: 8 }]
 		}
 		{
-			id: "5696FA17D3ACEE39"
+			id: "419E814D94BAD53D"
 			x: 14.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "cataclysm:cursium_ingot"
-			title: "{modpack.quest.bestiary.p14_maledictus.title}"
-			description: ["{modpack.quest.bestiary.p14_maledictus.desc0}", "{modpack.quest.bestiary.p14_maledictus.desc1}", "", "{modpack.quest.bestiary.p14_maledictus.desc3}"]
-			dependencies: ["234140F154E731B9"]
-			tasks: [{ id: "3F622761DA0F8314", type: "kill", entity: "cataclysm:maledictus", value: 1L }]
-			rewards: [{ id: "427DFAC8B68ADBCD", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "384B4BBB089B760C", type: "xp_levels", xp_levels: 10 }]
+			title: "{starcrumbs.quest.bestiary.p14_maledictus.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_maledictus.desc0}", "{starcrumbs.quest.bestiary.p14_maledictus.desc1}", "", "{starcrumbs.quest.bestiary.p14_maledictus.desc3}"]
+			dependencies: ["1425A91C7318E2BE"]
+			tasks: [{ id: "503D999DB4869907", type: "kill", entity: "cataclysm:maledictus", value: 1L }]
+			rewards: [{ id: "24FD8E1434F01601", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "04CCC1CCE311503A", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
-			id: "00389AF8FCA50D78"
+			id: "7D0F5F210F58F259"
 			x: 16.0d
 			y: 27.0d
 			shape: "circle"
 			icon: "cataclysm:abyssal_egg"
-			title: "{modpack.quest.bestiary.p14_leviathan.title}"
-			description: ["{modpack.quest.bestiary.p14_leviathan.desc0}", "{modpack.quest.bestiary.p14_leviathan.desc1}", "", "{modpack.quest.bestiary.p14_leviathan.desc3}"]
-			dependencies: ["0297F537A3D4DD70"]
-			tasks: [{ id: "64A0CEEA77EC233C", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
-			rewards: [{ id: "31CE2DFBF9360527", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "116D78D19EE779B2", type: "xp_levels", xp_levels: 10 }]
+			title: "{starcrumbs.quest.bestiary.p14_leviathan.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_leviathan.desc0}", "{starcrumbs.quest.bestiary.p14_leviathan.desc1}", "", "{starcrumbs.quest.bestiary.p14_leviathan.desc3}"]
+			dependencies: ["31AEE6FABF5975B0"]
+			tasks: [{ id: "27731F86CD2782EC", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
+			rewards: [{ id: "751120B09F21159B", type: "item", item: "tconstruct:ender_slime_crystal", count: 8 }, { id: "1439193E49E51487", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
-			id: "2098370C7CACA0FD"
+			id: "34DF56B1CCEF1B37"
 			x: 0.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "cataclysm:koboleton_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_koboleton.title}"
-			description: ["{modpack.quest.bestiary.p14_koboleton.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "4841D352FC170993", type: "kill", entity: "cataclysm:koboleton", value: 3L }]
-			rewards: [{ id: "0C005DAEB15ED0E1", type: "item", item: "minecraft:bone", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_koboleton.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_koboleton.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "3DC274BF7BBBF09E", type: "kill", entity: "cataclysm:koboleton", value: 3L }]
+			rewards: [{ id: "3C49073F9D9AFA36", type: "item", item: "minecraft:bone", count: 8 }]
 		}
 		{
-			id: "5A456CA88A870DAF"
+			id: "39C6D0D681FA6186"
 			x: 2.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "friendsandfoes:mauler_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_mauler.title}"
-			description: ["{modpack.quest.bestiary.p14_mauler.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "079A6A859FAB0FE9", type: "kill", entity: "friendsandfoes:mauler", value: 3L }]
-			rewards: [{ id: "09586E5EEBFC899D", type: "item", item: "minecraft:emerald", count: 2 }]
+			title: "{starcrumbs.quest.bestiary.p14_mauler.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_mauler.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "6FF0C1362EE826E9", type: "kill", entity: "friendsandfoes:mauler", value: 3L }]
+			rewards: [{ id: "6C5E0D027094C84F", type: "item", item: "minecraft:emerald", count: 2 }]
 		}
 		{
-			id: "5783D5C4B88A581A"
+			id: "3400976B0A8F4C81"
 			x: 4.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "friendsandfoes:glare_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_glare.title}"
-			description: ["{modpack.quest.bestiary.p14_glare.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "5F3B25F5F7253FEA", type: "item", item: "minecraft:glow_berries", count: 4L }]
-			rewards: [{ id: "08664BD401128388", type: "item", item: "minecraft:moss_block", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_glare.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_glare.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "590CD33D58C668F0", type: "item", item: "minecraft:glow_berries", count: 4L }]
+			rewards: [{ id: "78839FA4570811AC", type: "item", item: "minecraft:moss_block", count: 8 }]
 		}
 		{
-			id: "46D1E2C9B63E3F48"
+			id: "5789AF5FA2DD334E"
 			x: 6.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "mowziesmobs:naga_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_naga.title}"
-			description: ["{modpack.quest.bestiary.p14_naga.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "152A258BF7573130", type: "kill", entity: "mowziesmobs:naga", value: 3L }]
-			rewards: [{ id: "6BF4040E4B226C5B", type: "item", item: "minecraft:prismarine_shard", count: 6 }]
+			title: "{starcrumbs.quest.bestiary.p14_naga.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_naga.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "2643EBDE29C89302", type: "kill", entity: "mowziesmobs:naga", value: 3L }]
+			rewards: [{ id: "4A314C12A02CACC3", type: "item", item: "minecraft:prismarine_shard", count: 6 }]
 		}
 		{
-			id: "2A795145E0BA3ECC"
+			id: "12A8F8F3BB93CD06"
 			x: 8.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "mowziesmobs:foliaath_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_foliaath.title}"
-			description: ["{modpack.quest.bestiary.p14_foliaath.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "101DE5012E73B695", type: "kill", entity: "mowziesmobs:foliaath", value: 3L }]
-			rewards: [{ id: "6C048E4470E85B3E", type: "item", item: "minecraft:slime_ball", count: 6 }]
+			title: "{starcrumbs.quest.bestiary.p14_foliaath.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_foliaath.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "1A2B271EFAADCF99", type: "kill", entity: "mowziesmobs:foliaath", value: 3L }]
+			rewards: [{ id: "6B8617A3731DC556", type: "item", item: "minecraft:slime_ball", count: 6 }]
 		}
 		{
-			id: "01BC9F3FD59E0FFD"
+			id: "03DFFA6EE6C70E0E"
 			x: 10.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "mowziesmobs:umvuthana_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_umvuthana.title}"
-			description: ["{modpack.quest.bestiary.p14_umvuthana.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "4507DE8E4007ACC2", type: "kill", entity: "mowziesmobs:umvuthana", value: 3L }]
-			rewards: [{ id: "17E158D39D8F3479", type: "item", item: "minecraft:gold_nugget", count: 18 }]
+			title: "{starcrumbs.quest.bestiary.p14_umvuthana.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_umvuthana.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "24D05597B44CE92F", type: "kill", entity: "mowziesmobs:umvuthana", value: 3L }]
+			rewards: [{ id: "14FD3712B2A2B422", type: "item", item: "minecraft:gold_nugget", count: 18 }]
 		}
 		{
-			id: "1DB877254F4BF1E1"
+			id: "240804781F828ED1"
 			x: 12.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "mowziesmobs:elokosa_howler_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_elokosa.title}"
-			description: ["{modpack.quest.bestiary.p14_elokosa.desc0}"]
-			dependencies: ["6C7404ACC001CD2A"]
-			tasks: [{ id: "69752F85DC63C7E3", type: "kill", entity: "mowziesmobs:elokosa_howler", value: 3L }]
-			rewards: [{ id: "7A0E7807BE5790A3", type: "item", item: "minecraft:soul_sand", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_elokosa.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_elokosa.desc0}"]
+			dependencies: ["04792D6060D49581"]
+			tasks: [{ id: "1D15E0F9263707FB", type: "kill", entity: "mowziesmobs:elokosa_howler", value: 3L }]
+			rewards: [{ id: "6DC2174DAB721710", type: "item", item: "minecraft:soul_sand", count: 8 }]
 		}
 		{
-			id: "337800AE87D173A9"
+			id: "10FA776805962BAC"
 			x: 14.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "quark:foxhound_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_foxhound.title}"
-			description: ["{modpack.quest.bestiary.p14_foxhound.desc0}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "1025EE84990F216B", type: "kill", entity: "quark:foxhound", value: 3L }]
-			rewards: [{ id: "7ECEC110D8AE3402", type: "item", item: "minecraft:quartz", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_foxhound.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_foxhound.desc0}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "35D46531BB670B56", type: "kill", entity: "quark:foxhound", value: 3L }]
+			rewards: [{ id: "4A23F81E0ECA07C8", type: "item", item: "minecraft:quartz", count: 8 }]
 		}
 		{
-			id: "7102162E709A21E9"
+			id: "2CBE7980D6852109"
 			x: 16.0d
 			y: 28.5d
 			shape: "circle"
 			icon: "quark:wraith_spawn_egg"
-			title: "{modpack.quest.bestiary.p14_wraith.title}"
-			description: ["{modpack.quest.bestiary.p14_wraith.desc0}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "7B35D8FB10D52790", type: "kill", entity: "quark:wraith", value: 3L }]
-			rewards: [{ id: "05B1D735D473C8BC", type: "item", item: "minecraft:soul_soil", count: 8 }]
+			title: "{starcrumbs.quest.bestiary.p14_wraith.title}"
+			description: ["{starcrumbs.quest.bestiary.p14_wraith.desc0}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "229C99F0EA8FD346", type: "kill", entity: "quark:wraith", value: 3L }]
+			rewards: [{ id: "3B39BD63C01E91BF", type: "item", item: "minecraft:soul_soil", count: 8 }]
 		}
 		{
-			id: "2960CFFA665DFDA6"
+			id: "779D0C8863774273"
 			x: 18.0d
 			y: 6.0d
 			shape: "circle"
 			icon: "cataclysm:ignited_revenant_spawn_egg"
-			title: "{modpack.quest.bestiary.q4_ignited.title}"
-			description: ["{modpack.quest.bestiary.q4_ignited.desc0}", "", "{modpack.quest.bestiary.q4_ignited.desc2}"]
-			dependencies: ["51CCD539F2D41FE5", "249B6A500F1BFA8E"]
-			tasks: [{ id: "419420C358DB124A", type: "kill", entity: "cataclysm:ignited_revenant", value: 2L }]
-			rewards: [{ id: "4F9466FD943A29C7", type: "item", item: "minecraft:blaze_rod", count: 4 }, { id: "1A0792F797718C25", type: "xp", xp: 100 }]
+			title: "{starcrumbs.quest.bestiary.q4_ignited.title}"
+			description: ["{starcrumbs.quest.bestiary.q4_ignited.desc0}", "", "{starcrumbs.quest.bestiary.q4_ignited.desc2}"]
+			dependencies: ["1C0AF04F1BFAB6C9", "5E61EBF458D19A31"]
+			tasks: [{ id: "04D9E0D6786B5CA3", type: "kill", entity: "cataclysm:ignited_revenant", value: 2L }]
+			rewards: [{ id: "6F7D62DC1D27B509", type: "item", item: "minecraft:blaze_rod", count: 4 }, { id: "6AFD652FD0950D5E", type: "xp", xp: 100 }]
 		}
 		{
-			id: "45EC6B3F74EB348A"
+			id: "5A06AA6B0B27CAF6"
 			x: 10.0d
 			y: 25.5d
 			shape: "circle"
 			icon: "cataclysm:mech_eye"
-			title: "{modpack.quest.bestiary.q4_machines.title}"
-			description: ["{modpack.quest.bestiary.q4_machines.desc0}", "{modpack.quest.bestiary.q4_machines.desc1}", "", "{modpack.quest.bestiary.q4_machines.desc3}"]
-			dependencies: ["1CECED8DEEFA046A", "0681F726E23C7409"]
-			tasks: [{ id: "66CEC42CD6D44FBA", type: "kill", entity: "cataclysm:the_watcher", value: 1L }, { id: "698B36923618B35A", type: "kill", entity: "cataclysm:the_prowler", value: 1L }]
-			rewards: [{ id: "6FAE628B7D96F198", type: "item", item: "minecraft:emerald", count: 16 }, { id: "21806C5664787250", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.bestiary.q4_machines.title}"
+			description: ["{starcrumbs.quest.bestiary.q4_machines.desc0}", "{starcrumbs.quest.bestiary.q4_machines.desc1}", "", "{starcrumbs.quest.bestiary.q4_machines.desc3}"]
+			dependencies: ["5E96CE6F78A8A1C6", "7CB56995DFF37855"]
+			tasks: [{ id: "317B168D9C443420", type: "kill", entity: "cataclysm:the_watcher", value: 1L }, { id: "160DBEA54BEC4617", type: "kill", entity: "cataclysm:the_prowler", value: 1L }]
+			rewards: [{ id: "745F08691B61B276", type: "item", item: "minecraft:emerald", count: 16 }, { id: "087C2A15CF55C1F8", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "689FA0F73D660B34"
+			id: "330DCCC99CB48329"
 			x: 8.0d
 			y: 30.0d
 			shape: "gear"
 			size: 1.5d
 			icon: "minecraft:golden_helmet"
-			title: "{modpack.quest.bestiary.q4_boss_hunter.title}"
-			subtitle: "{modpack.quest.bestiary.q4_boss_hunter.subtitle}"
-			description: ["{modpack.quest.bestiary.q4_boss_hunter.desc0}", "{modpack.quest.bestiary.q4_boss_hunter.desc1}", "", "{modpack.quest.bestiary.q4_boss_hunter.desc3}"]
-			dependencies: ["22E7F76697E5B5A2"]
-			tasks: [{ id: "7A5CB8AAF1AA1F65", type: "gamestage", title: "{modpack.album.boss_umvuthi.title}", icon: "mowziesmobs:sol_visage", stage: "album_boss_umvuthi" }, { id: "43BCC7CE062F06FE", type: "gamestage", title: "{modpack.album.boss_wroughtnaut.title}", icon: "mowziesmobs:wrought_helmet", stage: "album_boss_wroughtnaut" }, { id: "4E5F7E165B2100F0", type: "gamestage", title: "{modpack.album.boss_frostmaw.title}", icon: "minecraft:blue_ice", stage: "album_boss_frostmaw" }, { id: "6341642F81CC3113", type: "gamestage", title: "{modpack.album.slime_moon.title}", icon: "minecraft:slime_block", stage: "album_slime_moon" }, { id: "6830F467C0C041B6", type: "gamestage", title: "{modpack.album.boss_sculptor.title}", icon: "modpack:sculptor_call", stage: "album_boss_sculptor" }, { id: "7733A7D02933F4BA", type: "gamestage", title: "{modpack.album.boss_wildfire.title}", icon: "friendsandfoes:wildfire_crown_fragment", stage: "album_boss_wildfire" }, { id: "72E172F8C98D524B", type: "gamestage", title: "{modpack.album.boss_ignis.title}", icon: "cataclysm:ignitium_ingot", stage: "album_boss_ignis" }, { id: "739618CD93650243", type: "gamestage", title: "{modpack.album.boss_monstrosity.title}", icon: "cataclysm:monstrous_horn", stage: "album_boss_monstrosity" }, { id: "45974BC527F40129", type: "gamestage", title: "{modpack.album.boss_tyros.title}", icon: "irons_spellbooks:divine_soulshard", stage: "album_boss_tyros" }, { id: "0C1AAAB5178D3E90", type: "gamestage", title: "{modpack.album.boss_dead_king.title}", icon: "irons_spellbooks:necronomicon_spell_book", stage: "album_boss_dead_king" }, { id: "6C210A46BF56C9B8", type: "gamestage", title: "{modpack.album.boss_wither.title}", icon: "minecraft:wither_skeleton_skull", stage: "album_boss_wither" }, { id: "194B131ACAF5F360", type: "gamestage", title: "{modpack.album.boss_remnant.title}", icon: "cataclysm:remnant_skull", stage: "album_boss_remnant" }, { id: "1DE1552DF955A50C", type: "gamestage", title: "{modpack.album.boss_scylla.title}", icon: "cataclysm:essence_of_the_storm", stage: "album_boss_scylla" }, { id: "202D65B828DD3C61", type: "gamestage", title: "{modpack.album.boss_gaia.title}", icon: "botania:life_essence", stage: "album_boss_gaia" }, { id: "6EBC4B3E4980966B", type: "gamestage", title: "{modpack.album.boss_dragon.title}", icon: "minecraft:dragon_breath", stage: "album_boss_dragon" }, { id: "3317F064BD8954D3", type: "gamestage", title: "{modpack.album.boss_ender_guardian.title}", icon: "cataclysm:gauntlet_of_guard", stage: "album_boss_ender_guardian" }, { id: "297A9B12E86CC655", type: "gamestage", title: "{modpack.album.boss_chaos_guardian.title}", icon: "draconicevolution:chaos_shard", stage: "album_boss_chaos_guardian" }, { id: "2831003E72E90FAF", type: "gamestage", title: "{modpack.album.boss_maledictus.title}", icon: "cataclysm:cursium_ingot", stage: "album_boss_maledictus" }, { id: "15E50FB983266C26", type: "gamestage", title: "{modpack.album.boss_leviathan.title}", icon: "cataclysm:abyssal_egg", stage: "album_boss_leviathan" }, { id: "6B057DA00FD78DFF", type: "gamestage", title: "{modpack.album.boss_harbinger.title}", icon: "cataclysm:witherite_ingot", stage: "album_boss_harbinger" }, { id: "58F8B1CF9498EC19", type: "gamestage", title: "{modpack.album.boss_machines.title}", icon: "cataclysm:mech_eye", stage: "album_boss_machines" }]
-			rewards: [{ id: "0CE7723766C8C12F", type: "item", item: "minecraft:emerald", count: 32 }, { id: "5EF38A0608430020", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }, { id: "2717AA7FC85A071A", type: "xp_levels", xp_levels: 10 }]
+			title: "{starcrumbs.quest.bestiary.q4_boss_hunter.title}"
+			subtitle: "{starcrumbs.quest.bestiary.q4_boss_hunter.subtitle}"
+			description: ["{starcrumbs.quest.bestiary.q4_boss_hunter.desc0}", "{starcrumbs.quest.bestiary.q4_boss_hunter.desc1}", "", "{starcrumbs.quest.bestiary.q4_boss_hunter.desc3}"]
+			dependencies: ["3DB5BB03EB81D2AC"]
+			tasks: [{ id: "6A60E495D009111B", type: "gamestage", title: "{starcrumbs.album.boss_umvuthi.title}", icon: "mowziesmobs:sol_visage", stage: "album_boss_umvuthi" }, { id: "42A5B7BCBF9D48E7", type: "gamestage", title: "{starcrumbs.album.boss_wroughtnaut.title}", icon: "mowziesmobs:wrought_helmet", stage: "album_boss_wroughtnaut" }, { id: "071CE211FAB3933F", type: "gamestage", title: "{starcrumbs.album.boss_frostmaw.title}", icon: "minecraft:blue_ice", stage: "album_boss_frostmaw" }, { id: "79457E99E8379A40", type: "gamestage", title: "{starcrumbs.album.slime_moon.title}", icon: "minecraft:slime_block", stage: "album_slime_moon" }, { id: "50228DC41E1B3464", type: "gamestage", title: "{starcrumbs.album.boss_sculptor.title}", icon: "starcrumbs:sculptor_call", stage: "album_boss_sculptor" }, { id: "12D07B4807A2ACB8", type: "gamestage", title: "{starcrumbs.album.boss_wildfire.title}", icon: "friendsandfoes:wildfire_crown_fragment", stage: "album_boss_wildfire" }, { id: "0349527837D13CEB", type: "gamestage", title: "{starcrumbs.album.boss_ignis.title}", icon: "cataclysm:ignitium_ingot", stage: "album_boss_ignis" }, { id: "16B9452286BFD1F2", type: "gamestage", title: "{starcrumbs.album.boss_monstrosity.title}", icon: "cataclysm:monstrous_horn", stage: "album_boss_monstrosity" }, { id: "6065F214340BBEAE", type: "gamestage", title: "{starcrumbs.album.boss_tyros.title}", icon: "irons_spellbooks:divine_soulshard", stage: "album_boss_tyros" }, { id: "714DB3DE6F287F13", type: "gamestage", title: "{starcrumbs.album.boss_dead_king.title}", icon: "irons_spellbooks:necronomicon_spell_book", stage: "album_boss_dead_king" }, { id: "0CAAB7B43CCB8F5A", type: "gamestage", title: "{starcrumbs.album.boss_wither.title}", icon: "minecraft:wither_skeleton_skull", stage: "album_boss_wither" }, { id: "52F7D53431291638", type: "gamestage", title: "{starcrumbs.album.boss_remnant.title}", icon: "cataclysm:remnant_skull", stage: "album_boss_remnant" }, { id: "292DDFB153B86294", type: "gamestage", title: "{starcrumbs.album.boss_scylla.title}", icon: "cataclysm:essence_of_the_storm", stage: "album_boss_scylla" }, { id: "047F985CA03B16EB", type: "gamestage", title: "{starcrumbs.album.boss_gaia.title}", icon: "botania:life_essence", stage: "album_boss_gaia" }, { id: "2F8611A00D50B23E", type: "gamestage", title: "{starcrumbs.album.boss_dragon.title}", icon: "minecraft:dragon_breath", stage: "album_boss_dragon" }, { id: "25FA449A75644A6E", type: "gamestage", title: "{starcrumbs.album.boss_ender_guardian.title}", icon: "cataclysm:gauntlet_of_guard", stage: "album_boss_ender_guardian" }, { id: "3224707421EE613F", type: "gamestage", title: "{starcrumbs.album.boss_chaos_guardian.title}", icon: "draconicevolution:chaos_shard", stage: "album_boss_chaos_guardian" }, { id: "0F3130CBAB9D0ED7", type: "gamestage", title: "{starcrumbs.album.boss_maledictus.title}", icon: "cataclysm:cursium_ingot", stage: "album_boss_maledictus" }, { id: "7403F435069F57B5", type: "gamestage", title: "{starcrumbs.album.boss_leviathan.title}", icon: "cataclysm:abyssal_egg", stage: "album_boss_leviathan" }, { id: "7083E000F7E9EE4E", type: "gamestage", title: "{starcrumbs.album.boss_harbinger.title}", icon: "cataclysm:witherite_ingot", stage: "album_boss_harbinger" }, { id: "10AB56FD14FAEC3C", type: "gamestage", title: "{starcrumbs.album.boss_machines.title}", icon: "cataclysm:mech_eye", stage: "album_boss_machines" }]
+			rewards: [{ id: "441860045A40D209", type: "item", item: "minecraft:emerald", count: 32 }, { id: "019F9646ACA39377", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }, { id: "5A148983641905B3", type: "xp_levels", xp_levels: 10 }]
 		}
 	]
 	quest_links: [ ]

@@ -10,8 +10,8 @@
 //     explorer map with a red X.
 //   - Reaching the spot (within ARRIVE blocks) says so once and feeds the
 //     album; flying past 1000 blocks from 0,0 does too.
-// The kinds search the structure tags #modpack:wilds/villages|dungeons|
-// landmarks (kubejs/data/modpack/tags/worldgen/structure/wilds). Their mod
+// The kinds search the structure tags #starcrumbs:wilds/villages|dungeons|
+// landmarks (kubejs/data/starcrumbs/tags/worldgen/structure/wilds). Their mod
 // entries are optional: until the structure mods are in the pack a guide
 // finds nothing, says so and stays in the hand.
 //   `/wilds guides_selftest` checks the tags, the compass and the chart.
@@ -27,9 +27,9 @@
   let MapItemSavedData = Java.loadClass('net.minecraft.world.level.saveddata.maps.MapItemSavedData')
   let MapDecorationType = Java.loadClass('net.minecraft.world.level.saveddata.maps.MapDecoration$Type')
 
-  let KIND_OF = { 'modpack:wayfinder_village': 'village', 'modpack:wayfinder_dungeon': 'dungeon', 'modpack:wild_chart': 'landmark' }
+  let KIND_OF = { 'starcrumbs:wayfinder_village': 'village', 'starcrumbs:wayfinder_dungeon': 'dungeon', 'starcrumbs:wild_chart': 'landmark' }
   let KINDS = ['village', 'dungeon', 'landmark']
-  let TAG_OF = { village: 'modpack:wilds/villages', dungeon: 'modpack:wilds/dungeons', landmark: 'modpack:wilds/landmarks' }
+  let TAG_OF = { village: 'starcrumbs:wilds/villages', dungeon: 'starcrumbs:wilds/dungeons', landmark: 'starcrumbs:wilds/landmarks' }
   // Placement cells around the holder (D-295): 16 cells reach 5 to 7 km. A
   // search that finds nothing holds the server thread (4.8 s at 16 cells
   // measured; the vanilla 50 would take most of a minute).
@@ -48,7 +48,7 @@
   }
 
   function kindName(kind) {
-    return Text.translate(`modpack.wilds.kind.${kind}`)
+    return Text.translate(`starcrumbs.wilds.kind.${kind}`)
   }
 
   function compassFor(kind, target) {
@@ -58,7 +58,7 @@
     tag.putString('LodestoneDimension', 'minecraft:overworld')
     tag.putBoolean('LodestoneTracked', false)
     tag.putString('WildsKind', kind)
-    stack.setHoverName(Text.translate('modpack.wilds.guide.bound', kindName(kind)).yellow().italic(false))
+    stack.setHoverName(Text.translate('starcrumbs.wilds.guide.bound', kindName(kind)).yellow().italic(false))
     return stack
   }
 
@@ -69,7 +69,7 @@
     let tag = stack.getOrCreateTag()
     tag.put('WildsPos', NbtUtils.writeBlockPos(target))
     tag.putString('WildsKind', kind)
-    stack.setHoverName(Text.translate('modpack.wilds.guide.chart', kindName(kind)).yellow().italic(false))
+    stack.setHoverName(Text.translate('starcrumbs.wilds.guide.chart', kindName(kind)).yellow().italic(false))
     return stack
   }
 
@@ -89,7 +89,7 @@
     let level = event.level
     event.cancel()
     if (String(level.dimension) != 'minecraft:overworld') {
-      player.setStatusMessage(Text.translate('modpack.wilds.guide.overworld').gray())
+      player.setStatusMessage(Text.translate('starcrumbs.wilds.guide.overworld').gray())
       return
     }
     let target = null
@@ -99,14 +99,14 @@
       console.warn(`wilds_guides: locating ${kind} failed: ${err}`)
     }
     if (target == null) {
-      player.setStatusMessage(Text.translate('modpack.wilds.guide.none').gray())
+      player.setStatusMessage(Text.translate('starcrumbs.wilds.guide.none').gray())
       sound(player, 'minecraft:block.note_block.bass', 0.6)
       return
     }
     let made = kind == 'landmark' ? chartFor(level, kind, target) : compassFor(kind, target)
     event.item.shrink(1)
     player.give(made)
-    player.setStatusMessage(Text.translate(kind == 'landmark' ? 'modpack.wilds.guide.drawn' : 'modpack.wilds.guide.found').gold())
+    player.setStatusMessage(Text.translate(kind == 'landmark' ? 'starcrumbs.wilds.guide.drawn' : 'starcrumbs.wilds.guide.found').gold())
     sound(player, kind == 'landmark' ? 'minecraft:ui.cartography_table.take_result' : 'minecraft:item.lodestone_compass.lock', 1.2)
   })
 
@@ -127,7 +127,7 @@
 
   function arrive(player, guide) {
     guide.tag.putBoolean('WildsArrived', true)
-    player.setStatusMessage(Text.translate('modpack.wilds.guide.arrived', kindName(guide.kind)).gold())
+    player.setStatusMessage(Text.translate('starcrumbs.wilds.guide.arrived', kindName(guide.kind)).gold())
     sound(player, 'minecraft:entity.player.levelup', 1.4)
     stage(player, 'wilds_arrived')
     stage(player, `wilds_arrived_${guide.kind}`)
@@ -145,7 +145,7 @@
       if (guide == null || guide.tag.getBoolean('WildsArrived')) return
       let left = Math.round(Math.hypot(guide.pos.x + 0.5 - player.x, guide.pos.z + 0.5 - player.z))
       if (left <= ARRIVE) arrive(player, guide)
-      else player.setStatusMessage(Text.translate('modpack.wilds.guide.distance', kindName(guide.kind), String(left)).yellow())
+      else player.setStatusMessage(Text.translate('starcrumbs.wilds.guide.distance', kindName(guide.kind), String(left)).yellow())
     } catch (err) {
       console.warn(`wilds_guides: tick failed for ${player.username}: ${err}`)
     }

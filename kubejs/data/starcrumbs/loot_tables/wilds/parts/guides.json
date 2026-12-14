@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/guides",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "starcrumbs:wild_chart", "weight": 2 },
+        { "type": "minecraft:item", "name": "starcrumbs:wayfinder_village", "weight": 2 },
+        { "type": "minecraft:item", "name": "starcrumbs:wayfinder_dungeon", "weight": 1 }
+      ]
+    }
+  ]
+}

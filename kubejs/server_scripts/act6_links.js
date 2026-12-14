@@ -13,19 +13,19 @@
 ;(function () {
   // [removed recipe id, new id, result, pattern, key, the linked part]
   let LINKS = [
-    ['ae2:network/blocks/controller', 'modpack:act6/links/controller', 'ae2:controller',
+    ['ae2:network/blocks/controller', 'starcrumbs:act6/links/controller', 'ae2:controller',
       ['aba', 'bcb', 'ada'],
       { a: 'ae2:smooth_sky_stone_block', b: 'ae2:fluix_crystal', c: 'ae2:engineering_processor', d: 'draconicevolution:draconium_core' }, 'draconicevolution:draconium_core'],
-    ['ae2:network/blocks/energy_energy_acceptor', 'modpack:act6/links/energy_acceptor', 'ae2:energy_acceptor',
+    ['ae2:network/blocks/energy_energy_acceptor', 'starcrumbs:act6/links/energy_acceptor', 'ae2:energy_acceptor',
       ['aba', 'bcb', 'aba'],
       { a: '#forge:ingots/iron', b: 'ae2:quartz_glass', c: 'createaddition:capacitor' }, 'createaddition:capacitor'],
-    ['ae2:network/crafting/molecular_assembler', 'modpack:act6/links/molecular_assembler', 'ae2:molecular_assembler',
+    ['ae2:network/crafting/molecular_assembler', 'starcrumbs:act6/links/molecular_assembler', 'ae2:molecular_assembler',
       ['aba', 'cde', 'aba'],
       { a: '#forge:ingots/iron', b: 'ae2:quartz_glass', c: 'ae2:annihilation_core', d: 'create:precision_mechanism', e: 'ae2:formation_core' }, 'create:precision_mechanism'],
-    ['megacells:cells/cell_component_256m', 'modpack:act6/links/cell_component_256m', 'megacells:cell_component_256m',
+    ['megacells:cells/cell_component_256m', 'starcrumbs:act6/links/cell_component_256m', 'megacells:cell_component_256m',
       ['aba', 'cdc', 'aca'],
       { a: 'draconicevolution:awakened_draconium_ingot', b: 'megacells:accumulation_processor', c: 'megacells:cell_component_64m', d: 'ae2:quartz_vibrant_glass' }, 'draconicevolution:awakened_draconium_ingot'],
-    ['draconicevolution:machines/reactor_prt_focus_ring', 'modpack:act6/links/reactor_focus_ring', 'draconicevolution:reactor_prt_focus_ring',
+    ['draconicevolution:machines/reactor_prt_focus_ring', 'starcrumbs:act6/links/reactor_focus_ring', 'draconicevolution:reactor_prt_focus_ring',
       ['ABA', 'CBC', 'ABA'],
       { A: '#forge:ingots/gold', B: 'botania:dragonstone', C: 'draconicevolution:wyvern_core' }, 'botania:dragonstone']
   ]
@@ -35,7 +35,7 @@
   // warden lives here), so the End shelves were out of reach. Botania's
   // alchemy catalyst infuses one bottle per 20,000 mana; the table recipe
   // stays for islands that do reach 40.
-  let INFUSED_BREATH = 'modpack:act6/links/infused_breath'
+  let INFUSED_BREATH = 'starcrumbs:act6/links/infused_breath'
 
   ServerEvents.recipes(event => {
     LINKS.forEach(link => {

@@ -2,14 +2,14 @@
 
 Draws, deterministically, the textures the rewards use:
   - the star lamp's block atlas (textures/block/star_lamp.png, 16x16; the model
-    kubejs/assets/modpack/models/block/star_lamp.json maps its regions),
+    kubejs/assets/starcrumbs/models/block/star_lamp.json maps its regions),
   - the pennant with a star (HUD font glyph U+E003, 18 stickers),
   - her sleepy face (HUD font glyph U+E004 and the counter texture, all three
     secrets),
   - the album cover and its gold twin (quest book, 36 stickers).
   uv run --with pillow tools/art/littlestar_rewards.py [repo_root]
 It reuses the glyph drawing of sky_art.py and the star shape of album_art.py
-(keep the three scripts in one folder). Outputs go under kubejs/assets/modpack/
+(keep the three scripts in one folder). Outputs go under kubejs/assets/starcrumbs/
 textures/ plus a preview sheet in tools/art/out/ (git-ignored).
 """
 import math
@@ -24,7 +24,7 @@ import album_art  # noqa: E402
 import sky_art  # noqa: E402
 
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parents[1]
-TEX = ROOT / "kubejs" / "assets" / "modpack" / "textures"
+TEX = ROOT / "kubejs" / "assets" / "starcrumbs" / "textures"
 hexc = sky_art.hexc
 
 # Palette shared with the album art (album_art.py) and the HUD star.

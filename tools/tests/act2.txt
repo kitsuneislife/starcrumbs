@@ -21,8 +21,8 @@ summon minecraft:lightning_bolt 20 200 20
 execute if entity @e[type=minecraft:zombified_piglin] run say TEST PASS lightning turns a pig into a zombified piglin
 execute unless entity @e[type=minecraft:zombified_piglin] run say TEST FAIL no zombified piglin after lightning
 # Storm night hook (kubejs/startup_scripts/coop_events.js): the conversion handler counts it.
-execute if score #storm_gold modpack_l6 matches 1.. run say TEST PASS storm night handler saw the conversion
-execute unless score #storm_gold modpack_l6 matches 1.. run say TEST FAIL storm night handler missed the conversion
+execute if score #storm_gold starcrumbs_l6 matches 1.. run say TEST PASS storm night handler saw the conversion
+execute unless score #storm_gold starcrumbs_l6 matches 1.. run say TEST FAIL storm night handler missed the conversion
 kill @e[type=minecraft:zombified_piglin]
 setblock 20 199 20 minecraft:air
 forceload remove 0 0 32 32
@@ -34,25 +34,25 @@ forceload remove 0 0 32 32
 # smoke world has already seen summers in earlier runs.
 season set early_spring
 @wait 120
-scoreboard players operation #summers0 modpack_l6 = #summers modpack_l6
+scoreboard players operation #summers0 starcrumbs_l6 = #summers starcrumbs_l6
 season set early_summer
 @wait 120
-scoreboard players operation #dsummers modpack_l6 = #summers modpack_l6
-scoreboard players operation #dsummers modpack_l6 -= #summers0 modpack_l6
-execute if score #subseason modpack_l6 matches 3 run say TEST PASS season loop reads early summer
-execute unless score #subseason modpack_l6 matches 3 run say TEST FAIL season loop did not read early summer
-execute if score #dsummers modpack_l6 matches 1 run say TEST PASS first summer counted
-execute unless score #dsummers modpack_l6 matches 1 run say TEST FAIL first summer not counted
+scoreboard players operation #dsummers starcrumbs_l6 = #summers starcrumbs_l6
+scoreboard players operation #dsummers starcrumbs_l6 -= #summers0 starcrumbs_l6
+execute if score #subseason starcrumbs_l6 matches 3 run say TEST PASS season loop reads early summer
+execute unless score #subseason starcrumbs_l6 matches 3 run say TEST FAIL season loop did not read early summer
+execute if score #dsummers starcrumbs_l6 matches 1 run say TEST PASS first summer counted
+execute unless score #dsummers starcrumbs_l6 matches 1 run say TEST FAIL first summer not counted
 season set late_autumn
 @wait 120
-execute if score #subseason modpack_l6 matches 8 run say TEST PASS season loop reads late autumn
-execute unless score #subseason modpack_l6 matches 8 run say TEST FAIL season loop did not read late autumn
+execute if score #subseason starcrumbs_l6 matches 8 run say TEST PASS season loop reads late autumn
+execute unless score #subseason starcrumbs_l6 matches 8 run say TEST FAIL season loop did not read late autumn
 season set mid_summer
 @wait 120
-scoreboard players operation #dsummers modpack_l6 = #summers modpack_l6
-scoreboard players operation #dsummers modpack_l6 -= #summers0 modpack_l6
-execute if score #dsummers modpack_l6 matches 2 run say TEST PASS a new summer opens a new rush
-execute unless score #dsummers modpack_l6 matches 2 run say TEST FAIL second summer not counted
+scoreboard players operation #dsummers starcrumbs_l6 = #summers starcrumbs_l6
+scoreboard players operation #dsummers starcrumbs_l6 -= #summers0 starcrumbs_l6
+execute if score #dsummers starcrumbs_l6 matches 2 run say TEST PASS a new summer opens a new rush
+execute unless score #dsummers starcrumbs_l6 matches 2 run say TEST FAIL second summer not counted
 season set early_spring
 
 # Iron Tide (P10-L12, kubejs/server_scripts/act2_automation.js): a forced tide
@@ -62,35 +62,35 @@ time set 1000
 forceload add 32 32 63 63
 act2 tide start
 @wait 120
-execute if score #tide modpack_l12 matches 1 run say TEST PASS iron tide starts
-execute unless score #tide modpack_l12 matches 1 run say TEST FAIL iron tide did not start
+execute if score #tide starcrumbs_l12 matches 1 run say TEST PASS iron tide starts
+execute unless score #tide starcrumbs_l12 matches 1 run say TEST FAIL iron tide did not start
 fill 35 148 35 47 152 47 minecraft:stone hollow
 @wait 40
 act2 tide pulse 41 149 41
 @wait 5
-execute if entity @e[type=minecraft:zombie,tag=modpack_tide] run say TEST PASS tide pulse raises a zombie pack in the dark
-execute unless entity @e[type=minecraft:zombie,tag=modpack_tide] run say TEST FAIL tide pulse raised no zombie
-kill @e[type=minecraft:zombie,tag=modpack_tide]
+execute if entity @e[type=minecraft:zombie,tag=starcrumbs_tide] run say TEST PASS tide pulse raises a zombie pack in the dark
+execute unless entity @e[type=minecraft:zombie,tag=starcrumbs_tide] run say TEST FAIL tide pulse raised no zombie
+kill @e[type=minecraft:zombie,tag=starcrumbs_tide]
 fill 35 148 35 47 152 47 minecraft:air
 summon minecraft:zombie 56 200 56 {NoAI:1b,Tags:["l12_melt"]}
 damage @e[tag=l12_melt,limit=1] 1000 tconstruct:smeltery_heat
 @wait 5
-execute if score #tide_melts modpack_l12 matches 1.. run say TEST PASS smeltery melt counted during the tide
-execute unless score #tide_melts modpack_l12 matches 1.. run say TEST FAIL smeltery melt not counted
+execute if score #tide_melts starcrumbs_l12 matches 1.. run say TEST PASS smeltery melt counted during the tide
+execute unless score #tide_melts starcrumbs_l12 matches 1.. run say TEST FAIL smeltery melt not counted
 act2 tide stop
 @wait 120
-execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide ends by day
-execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide still active by day
+execute if score #tide starcrumbs_l12 matches 0 run say TEST PASS iron tide ends by day
+execute unless score #tide starcrumbs_l12 matches 0 run say TEST FAIL iron tide still active by day
 # The natural tide follows the third-quarter moon (phase 2, day % 8 == 2):
 # night of day 2 rises, the full-moon night of day 0 (the Slime Moon) does not.
 time set 61000
 @wait 120
-execute if score #tide modpack_l12 matches 1 run say TEST PASS iron tide rises on the third-quarter night
-execute unless score #tide modpack_l12 matches 1 run say TEST FAIL iron tide did not rise on the third-quarter night
+execute if score #tide starcrumbs_l12 matches 1 run say TEST PASS iron tide rises on the third-quarter night
+execute unless score #tide starcrumbs_l12 matches 1 run say TEST FAIL iron tide did not rise on the third-quarter night
 time set 13000
 @wait 120
-execute if score #tide modpack_l12 matches 0 run say TEST PASS iron tide leaves the full moon to the slime moon
-execute unless score #tide modpack_l12 matches 0 run say TEST FAIL iron tide rose on the full moon
+execute if score #tide starcrumbs_l12 matches 0 run say TEST PASS iron tide leaves the full moon to the slime moon
+execute unless score #tide starcrumbs_l12 matches 0 run say TEST FAIL iron tide rose on the full moon
 time set 1000
 forceload remove 32 32 63 63
 

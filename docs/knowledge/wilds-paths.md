@@ -17,8 +17,8 @@ kitsuneislife explored for a long time and found one short brick path with a sig
 
 | Network | Origin | Path | Roadside |
 |---|---|---|---|
-| `wilds_road` | one per 22-chunk region, any `#modpack:wilds` biome | coarse dirt, dirt path, rooted dirt, packed mud; 2 to 3 wide; 320 to 720 blocks; spruce plank crossings over water | oak lantern posts every 22 to 36 blocks, barrels, crates, oak benches; a signpost at each end |
-| `trail_meadow` | 16-chunk regions, `#modpack:paths/meadow` | dirt path, coarse and rooted dirt | oak lanterns, barrels, crates, benches, oak signposts; grass tufts, leaf bushes |
+| `wilds_road` | one per 22-chunk region, any `#starcrumbs:wilds` biome | coarse dirt, dirt path, rooted dirt, packed mud; 2 to 3 wide; 320 to 720 blocks; spruce plank crossings over water | oak lantern posts every 22 to 36 blocks, barrels, crates, oak benches; a signpost at each end |
+| `trail_meadow` | 16-chunk regions, `#starcrumbs:paths/meadow` | dirt path, coarse and rooted dirt | oak lanterns, barrels, crates, benches, oak signposts; grass tufts, leaf bushes |
 | `trail_woodland` | `paths/woodland` | coarse dirt, podzol, moss, mossy cobble edges | spruce and dark oak lanterns, spruce benches, pebbles; ferns and flowers, moss and azalea bushes |
 | `trail_stone` | `paths/stone` | cobble, gravel, mossy cobble, andesite | mossy stone lantern posts, pebbles; meadow flowers and ferns |
 | `trail_dry` | `paths/dry` | sandstone, smooth and cut sandstone | sandstone lanterns, smooth sandstone slabs and dead bushes |
@@ -29,14 +29,14 @@ kitsuneislife explored for a long time and found one short brick path with a sig
 | `wilds_structure_trails` | every IDAS building, 2 paths | the meadow trail | meadow roadside, oak signposts, pebbles |
 | `wilds_way_sign_forks` | every Supplementaries way sign, 3 paths | the meadow trail | meadow roadside, pebbles: the way sign stands at a fork |
 
-- **Files.** `kubejs/data/modpack/moogs_paths/{path_network,path_type,structure_set,feature_decorator_set,bush_decorator_set}/`, the family tags `kubejs/data/modpack/tags/worldgen/biome/paths/*.json`, the templates `kubejs/data/modpack/structures/paths/*.nbt`.
+- **Files.** `kubejs/data/starcrumbs/moogs_paths/{path_network,path_type,structure_set,feature_decorator_set,bush_decorator_set}/`, the family tags `kubejs/data/starcrumbs/tags/worldgen/biome/paths/*.json`, the templates `kubejs/data/starcrumbs/structures/paths/*.nbt`.
 - **Templates.** `tools/wilds/path-decor.jsonc` is the one source: `pwsh tools/wilds/build-path-decor.ps1` writes the `.nbt` files, then `packwiz refresh`. Layer y 0 is the ground; Moog's places a template one block into the surface. Signposts carry waxed hanging signs with arrows only (← →), so they read the same in English and Portuguese and do not open an editor on click.
-- **Families.** Each family tag lists its biomes explicitly (vanilla plus Regions Unexplored, `required: false`); together they cover every `#modpack:wilds` biome except the rivers, which every path may cross (`#minecraft:is_river`). Sugar cane and bamboo are not used (D-250).
+- **Families.** Each family tag lists its biomes explicitly (vanilla plus Regions Unexplored, `required: false`); together they cover every `#starcrumbs:wilds` biome except the rivers, which every path may cross (`#minecraft:is_river`). Sugar cane and bamboo are not used (D-250).
 - **Built-ins off.** `config/moogs_paths.json` sets every `moogs_paths:*` network to 0 and ours to 100. Their region sizes (12 to 56, plus 20 and 30) differ from ours (16, 22): a network at 0 still takes the origins of its own group (the chance is rolled after the pick), so sharing a size would cost us origins. The mod rewrites the `_info` line on load and keeps the values.
 
 ## Limits
 
-- **No path over the void.** Every route cell must be a `#modpack:wilds` biome at y 64; void is Open Sky. A path whose goal lies past the rim ends at the rim, with its end signpost there: that marks an island entry. Islets and stepping stones are Open Sky at y 64 and stand apart by 12 or more blocks of air, so no path reaches them; islands connect by path only where their land touches. kitsuneislife's "route over the islets" is not possible in Moog's Paths without a bridge builder of our own, and a bridge over the void cannot be proved to land (D-412).
+- **No path over the void.** Every route cell must be a `#starcrumbs:wilds` biome at y 64; void is Open Sky. A path whose goal lies past the rim ends at the rim, with its end signpost there: that marks an island entry. Islets and stepping stones are Open Sky at y 64 and stand apart by 12 or more blocks of air, so no path reaches them; islands connect by path only where their land touches. kitsuneislife's "route over the islets" is not possible in Moog's Paths without a bridge builder of our own, and a bridge over the void cannot be proved to land (D-412).
 - **No slab or stair steps.** Moog's lays one block per column at a smoothed height and fills at most 8 blocks under it; steps on slopes would need our own feature.
 - **Family trails stay in their family.** The route search refuses biomes outside the network's list, so a woodland trail ends where the meadow begins; the road crosses every biome.
 - **Edge decorations need flat ground** (flatness tolerance 3) and skip water and other paths' decorations within 5 blocks.
@@ -48,7 +48,7 @@ kitsuneislife explored for a long time and found one short brick path with a sig
 - `/wildpaths water <x0> <z0> <size>`: generates the chunks and checks the top blocks of every column: flowing water and whether it falls into the void, sources with air beside or under them, and river width across (same-level sources, shortest run along x or z).
 - `/wildpaths biomes <x0> <z0> <size> <step>`: land biome patches on a noise grid, for biome size.
 - `/wildpaths selftest` (run by `tools/tests/q1-worldgen.txt`): our 11 networks and 18 templates load, the chances, a road near 1800 1800 in the Wilds, and river water with nothing falling into the void or touching air in the first of four 192-block squares that holds water.
-- In game: `/paths locate modpack:wilds_road`, `/paths debug networks`.
+- In game: `/paths locate starcrumbs:wilds_road`, `/paths debug networks`.
 
 ## Measured (seed 20261214, before = 2a8663e, after = lote Q1)
 

@@ -23,5 +23,5 @@ ServerEvents.recipes(event => {
     F: 'cataclysm_spellbooks:burning_knowledge_fragment',
     I: 'cataclysm:ignitium_ingot',
     N: 'minecraft:netherrack'
-  }).id('modpack:act4/ignitium_template')
+  }).id('starcrumbs:act4/ignitium_template')
 })

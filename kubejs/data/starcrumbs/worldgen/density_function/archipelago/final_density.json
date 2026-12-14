@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:range_choice",
+  "input": { "type": "minecraft:flat_cache", "argument": { "type": "minecraft:abs", "argument": { "type": "minecraft:noise", "noise": "starcrumbs:archipelago/rivers", "xz_scale": 1.0, "y_scale": 0.0 } } },
+  "min_inclusive": 0.0,
+  "max_exclusive": 0.14,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": { "type": "minecraft:flat_cache", "argument": { "type": "minecraft:noise", "noise": "starcrumbs:archipelago/islands", "xz_scale": 1.0, "y_scale": 0.0 } },
+    "min_inclusive": 0.12,
+    "max_exclusive": 1000.0,
+    "when_in_range": {
+      "type": "minecraft:range_choice",
+      "input": { "type": "minecraft:add", "argument1": { "type": "minecraft:mul", "argument1": -1.0, "argument2": "starcrumbs:archipelago/top" }, "argument2": { "type": "minecraft:y_clamped_gradient", "from_y": -64, "to_y": 320, "from_value": -64.0, "to_value": 320.0 } },
+      "min_inclusive": -40.0,
+      "max_exclusive": 20.0,
+      "when_in_range": "starcrumbs:archipelago/river_near",
+      "when_out_of_range": "starcrumbs:archipelago/river_far"
+    },
+    "when_out_of_range": "starcrumbs:archipelago/terrain"
+  },
+  "when_out_of_range": "starcrumbs:archipelago/terrain"
+}

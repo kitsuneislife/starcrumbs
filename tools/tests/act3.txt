@@ -84,9 +84,9 @@ kill @e[type=minecraft:item]
 setblock 30 200 40 minecraft:air
 # Breaking the Seal (kubejs/startup_scripts/act3_items.js): the Nether sigil is
 # a registered item (an unknown id would leave the chest empty).
-setblock 34 201 40 minecraft:chest{Items:[{Slot:0b,id:"modpack:nether_sigil",Count:1b}]}
-execute if block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST PASS the Nether sigil item exists
-execute unless block 34 201 40 minecraft:chest{Items:[{id:"modpack:nether_sigil"}]} run say TEST FAIL the Nether sigil item is missing
+setblock 34 201 40 minecraft:chest{Items:[{Slot:0b,id:"starcrumbs:nether_sigil",Count:1b}]}
+execute if block 34 201 40 minecraft:chest{Items:[{id:"starcrumbs:nether_sigil"}]} run say TEST PASS the Nether sigil item exists
+execute unless block 34 201 40 minecraft:chest{Items:[{id:"starcrumbs:nether_sigil"}]} run say TEST FAIL the Nether sigil item is missing
 setblock 34 201 40 minecraft:air
 # Creatures (P9 L7, docs/knowledge/hub-bestiary.md). Natural spawns need a
 # player nearby, so the spawn rules run through a KubeJS self-test.
@@ -112,7 +112,7 @@ summon minecraft:item 44 201 7 {Item:{id:"mutantmonsters:endersoul_hand",Count:1
 execute if entity @e[type=minecraft:item,tag=a3hand,nbt={Item:{id:"minecraft:ender_pearl",Count:4b}}] run say TEST PASS a dropped endersoul hand becomes ender pearls
 execute unless entity @e[type=minecraft:item,tag=a3hand,nbt={Item:{id:"minecraft:ender_pearl",Count:4b}}] run say TEST FAIL the endersoul hand stays in the world
 kill @e[type=minecraft:item,tag=a3hand]
-# Gate bosses spawn awake: the gateway files set these tags (kubejs/data/modpack/gateways).
+# Gate bosses spawn awake: the gateway files set these tags (kubejs/data/starcrumbs/gateways).
 summon mowziesmobs:ferrous_wroughtnaut 41 201 16 {active:1b,alwaysActive:1b,NoAI:1b,Tags:["a3boss"]}
 summon mowziesmobs:frostmaw 45 201 16 {active:1b,alwaysActive:1b,NoAI:1b,Tags:["a3boss"]}
 execute if entity @e[type=mowziesmobs:ferrous_wroughtnaut,tag=a3boss,nbt={active:1b}] run say TEST PASS the wroughtnaut takes the active tag
@@ -141,16 +141,16 @@ act3 selftest
 # and its death drops the slime crystals (the split children drop none).
 fill 30 200 6 37 200 14 minecraft:stone
 execute positioned 33.5 201 10.5 run act3 slime_moon spawn
-execute if entity @e[type=minecraft:slime,tag=modpack_king_slime,nbt={Size:4}] run say TEST PASS the console raises a King Slime
-execute unless entity @e[type=minecraft:slime,tag=modpack_king_slime,nbt={Size:4}] run say TEST FAIL no King Slime was raised
+execute if entity @e[type=minecraft:slime,tag=starcrumbs_king_slime,nbt={Size:4}] run say TEST PASS the console raises a King Slime
+execute unless entity @e[type=minecraft:slime,tag=starcrumbs_king_slime,nbt={Size:4}] run say TEST FAIL no King Slime was raised
 execute if entity @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..4] run say TEST PASS sky slimes come with the King Slime
 execute unless entity @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..4] run say TEST FAIL the King Slime came alone
-kill @e[type=minecraft:slime,tag=modpack_king_slime]
+kill @e[type=minecraft:slime,tag=starcrumbs_king_slime]
 @wait 30
 execute if entity @e[type=minecraft:item,x=33,y=201,z=10,distance=..6,nbt={Item:{id:"tconstruct:earth_slime_crystal"}}] run say TEST PASS a King Slime drops earth slime crystals
 execute unless entity @e[type=minecraft:item,x=33,y=201,z=10,distance=..6,nbt={Item:{id:"tconstruct:earth_slime_crystal"}}] run say TEST FAIL a King Slime dropped no earth slime crystals
-execute if entity @e[type=minecraft:slime,tag=modpack_king_slime] run say TEST FAIL a King Slime survived or passed on its tag
-execute unless entity @e[type=minecraft:slime,tag=modpack_king_slime] run say TEST PASS the split slimes are not kings
+execute if entity @e[type=minecraft:slime,tag=starcrumbs_king_slime] run say TEST FAIL a King Slime survived or passed on its tag
+execute unless entity @e[type=minecraft:slime,tag=starcrumbs_king_slime] run say TEST PASS the split slimes are not kings
 kill @e[type=minecraft:slime,x=33,y=201,z=10,distance=..12]
 kill @e[type=tconstruct:sky_slime,x=33,y=201,z=10,distance=..12]
 kill @e[type=minecraft:item,x=33,y=201,z=10,distance=..12]

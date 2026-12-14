@@ -4,9 +4,9 @@
 // it gives three bottles o' enchanting, which feed the Tinkers Experienced
 // modifier (D-107). Name and tooltip text: tools/strings.d/l11.jsonc.
 StartupEvents.registry('item', event => {
-  event.create('modpack:fallen_star')
-    .texture('modpack:item/fallen_star')
+  event.create('starcrumbs:fallen_star')
+    .texture('starcrumbs:item/fallen_star')
     .maxStackSize(16)
     .rarity('uncommon')
-    .tooltip(Text.translate('item.modpack.fallen_star.tooltip').gray())
+    .tooltip(Text.translate('item.starcrumbs.fallen_star.tooltip').gray())
 })

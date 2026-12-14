@@ -12,5 +12,5 @@ nix shell ... -c python3 stones.py
 ```
 
 - Seeds are the model's own random permutations, not world seeds: the shape statistics match, the exact maps do not.
-- Keep the formulas in step with the JSON in `kubejs/data/modpack/worldgen/density_function/archipelago/` after every change, then re-run and record the numbers in [world-terrain.md](../../../docs/knowledge/world-terrain.md).
+- Keep the formulas in step with the JSON in `kubejs/data/starcrumbs/worldgen/density_function/archipelago/` after every change, then re-run and record the numbers in [world-terrain.md](../../../docs/knowledge/world-terrain.md).
 - One seed of `islets.py` takes about 80 s; `stones.py` about 60 s for three seeds.

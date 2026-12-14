@@ -5,7 +5,7 @@
 .DESCRIPTION
   Each chapter source (format: see tools/quests/welcome.jsonc) becomes
   config/ftbquests/quests/chapters/<key>.snbt. Text is written as lang keys
-  ({modpack.quest...}) resolved by kubejs/assets/modpack/lang/en_us.json and
+  ({starcrumbs.quest...}) resolved by kubejs/assets/starcrumbs/lang/en_us.json and
   pt_br.json. Ids are derived from stable keys, so editing a chapter never
   resets progress unless a key is renamed. Format reference:
   docs/knowledge/ftbquests-format.md.
@@ -16,12 +16,12 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $srcDir = Join-Path $PSScriptRoot 'quests'
 $questDir = Join-Path $root 'config/ftbquests/quests'
-$langDir = Join-Path $root 'kubejs/assets/modpack/lang'
+$langDir = Join-Path $root 'kubejs/assets/starcrumbs/lang'
 $sha = [System.Security.Cryptography.SHA256]::Create()
 
 # 16-digit hex id in 2..7FFFFFFFFFFFFFFF, stable for a given key.
 function Get-QuestId([string]$key) {
-  $bytes = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes("modpack:$key"))
+  $bytes = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes("starcrumbs:$key"))
   $bytes[0] = $bytes[0] -band 0x7F
   $hex = -join ($bytes[0..7] | ForEach-Object { $_.ToString('X2') })
   if ([Convert]::ToInt64($hex, 16) -lt 2) { throw "Degenerate id for $key" }
@@ -108,7 +108,7 @@ Get-ChildItem (Join-Path $questDir 'chapters') -Filter *.snbt | Remove-Item
 foreach ($ch in $chapters) {
   $ck = $ch.key
   $quests = foreach ($q in $ch.quests) {
-    $qk = "$ck/$($q.key)"; $lk = "modpack.quest.$ck.$($q.key)"
+    $qk = "$ck/$($q.key)"; $lk = "starcrumbs.quest.$ck.$($q.key)"
     $lines = @("id: `"$($questIds[$qk])`"", "x: $(ConvertTo-SnbtDouble $q.x)", "y: $(ConvertTo-SnbtDouble $q.y)")
     if ($q.shape) { $lines += "shape: `"$($q.shape)`"" }
     if ($q.size) { $lines += "size: $(ConvertTo-SnbtDouble $q.size)" }
@@ -205,8 +205,8 @@ foreach ($ch in $chapters) {
     'group: ""',
     "order_index: $($ch.order)",
     "icon: $(ConvertTo-ItemSnbt $ch.icon)",
-    "title: $(Add-Text "modpack.chapter.$ck.title" $ch.title $ck)",
-    "subtitle: [$(Add-Text "modpack.chapter.$ck.subtitle" $ch.subtitle $ck)]",
+    "title: $(Add-Text "starcrumbs.chapter.$ck.title" $ch.title $ck)",
+    "subtitle: [$(Add-Text "starcrumbs.chapter.$ck.subtitle" $ch.subtitle $ck)]",
     'default_quest_shape: "square"'
   )
   if ($ch.hideLines) { $chLines += 'default_hide_dependency_lines: true' }
@@ -238,7 +238,7 @@ foreach ($ch in $chapters) {
 $data = @'
 {
 	version: 13
-	title: "{modpack.quests.title}"
+	title: "{starcrumbs.quests.title}"
 	default_reward_team: true
 	default_consume_items: false
 	default_autoclaim_rewards: "disabled"
@@ -249,7 +249,7 @@ $data = @'
 }
 '@
 [IO.File]::WriteAllText((Join-Path $questDir 'data.snbt'), $data.Replace("`r`n", "`n") + "`n")
-$lang.en['modpack.quests.title'] = 'Quests'; $lang.pt['modpack.quests.title'] = 'Missões'
+$lang.en['starcrumbs.quests.title'] = 'Quests'; $lang.pt['starcrumbs.quests.title'] = 'Missões'
 # Game text outside the quest book (chat and action-bar messages from scripts).
 # tools/strings.d/*.jsonc hold the same shape, one file per lote or topic.
 $stringFiles = @(Get-Item (Join-Path $PSScriptRoot 'strings.jsonc')) +
@@ -291,7 +291,7 @@ if (Test-Path $modsDir) {
     foreach ($e in $z.Entries) { if ($e.FullName -match '^assets/([a-z0-9_.-]+)/models/item/([a-z0-9_/.-]+)\.json$') { [void]$known.Add("$($Matches[1]):$($Matches[2])") } }
     $z.Dispose()
   }
-  $missing = $usedItems | Where-Object { -not $_.StartsWith('#') -and -not $_.StartsWith('minecraft:') -and -not $_.StartsWith('modpack:') -and -not $known.Contains($_) }
+  $missing = $usedItems | Where-Object { -not $_.StartsWith('#') -and -not $_.StartsWith('minecraft:') -and -not $_.StartsWith('starcrumbs:') -and -not $known.Contains($_) }
   foreach ($m in $missing) { Write-Warning "Unknown item id: $m" }
 }
 Write-Output "Generated $($chapters.Count) chapters, $($questIds.Count) quests, $($lang.en.Count) lang keys"

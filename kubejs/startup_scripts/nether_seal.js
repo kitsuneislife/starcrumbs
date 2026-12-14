@@ -19,5 +19,5 @@ ForgeEvents.onEvent('net.minecraftforge.event.level.BlockEvent$PortalSpawnEvent'
   })
   if (near.some(player => player.stages.has(NETHER_STAGE))) return
   event.setCanceled(true)
-  near.forEach(player => player.displayClientMessage(Text.translate('modpack.nether.sealed').gold(), true))
+  near.forEach(player => player.displayClientMessage(Text.translate('starcrumbs.nether.sealed').gold(), true))
 })

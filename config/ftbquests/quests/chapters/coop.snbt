@@ -1,260 +1,260 @@
 {
-	id: "277AF4495FD2456C"
+	id: "0A04169CD57559AD"
 	filename: "coop"
 	group: ""
 	order_index: 25
 	icon: "waystones:warp_stone"
-	title: "{modpack.chapter.coop.title}"
-	subtitle: ["{modpack.chapter.coop.subtitle}"]
+	title: "{starcrumbs.chapter.coop.title}"
+	subtitle: ["{starcrumbs.chapter.coop.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "226CFD803F92ABAB"
+			id: "08B53A5E6239B52A"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:cake"
-			title: "{modpack.quest.coop.together.title}"
-			description: ["{modpack.quest.coop.together.desc0}", "{modpack.quest.coop.together.desc1}"]
-			dependencies: ["5E0B73F71D6A01B1"]
-			tasks: [{ id: "5791DB7AF30BA77E", type: "checkmark" }]
-			rewards: [{ id: "7C049BEE030407E5", type: "xp", xp: 20 }]
+			title: "{starcrumbs.quest.coop.together.title}"
+			description: ["{starcrumbs.quest.coop.together.desc0}", "{starcrumbs.quest.coop.together.desc1}"]
+			dependencies: ["04E2CEA4294EB90C"]
+			tasks: [{ id: "021A6E95EEC43CAB", type: "checkmark" }]
+			rewards: [{ id: "4D4233851F2DA964", type: "xp", xp: 20 }]
 		}
 		{
-			id: "2C8C5CB589BE1855"
+			id: "47D63AF4057C6182"
 			x: 2.0d
 			y: -2.0d
 			icon: "minecraft:oak_door"
-			title: "{modpack.quest.coop.open_house.title}"
-			description: ["{modpack.quest.coop.open_house.desc0}", "{modpack.quest.coop.open_house.desc1}"]
-			dependencies: ["226CFD803F92ABAB"]
-			tasks: [{ id: "20F590C93F643966", type: "checkmark" }]
-			rewards: [{ id: "3D4151A2C10C2AF7", type: "command", command: "/skyblock team allowVisit true", elevate_perms: false, team_reward: true }]
+			title: "{starcrumbs.quest.coop.open_house.title}"
+			description: ["{starcrumbs.quest.coop.open_house.desc0}", "{starcrumbs.quest.coop.open_house.desc1}"]
+			dependencies: ["08B53A5E6239B52A"]
+			tasks: [{ id: "5CE99C4C51586E3F", type: "checkmark" }]
+			rewards: [{ id: "14AF02ECECFE69F8", type: "command", command: "/skyblock team allowVisit true", elevate_perms: false, team_reward: true }]
 		}
 		{
-			id: "1038AA303E3A3365"
+			id: "5A5A87743493172A"
 			x: 4.0d
 			y: -2.0d
 			icon: "minecraft:leather_boots"
-			title: "{modpack.quest.coop.guest.title}"
-			description: ["{modpack.quest.coop.guest.desc0}"]
-			dependencies: ["2C8C5CB589BE1855"]
-			tasks: [{ id: "1CD86480625D1DA2", type: "gamestage", stage: "coop_visitor" }]
-			rewards: [{ id: "7D77FCF672FD5DDF", type: "item", item: "waystones:warp_scroll", count: 2 }]
+			title: "{starcrumbs.quest.coop.guest.title}"
+			description: ["{starcrumbs.quest.coop.guest.desc0}"]
+			dependencies: ["47D63AF4057C6182"]
+			tasks: [{ id: "28F78344C5E1EEFE", type: "gamestage", stage: "coop_visitor" }]
+			rewards: [{ id: "50409751FADDEC06", type: "item", item: "waystones:warp_scroll", count: 2 }]
 		}
 		{
-			id: "51CA3DD87F9ABCA6"
+			id: "1104C9784D4C2D4C"
 			x: 4.0d
 			y: 0.0d
 			icon: "minecraft:campfire"
-			title: "{modpack.quest.coop.host.title}"
-			description: ["{modpack.quest.coop.host.desc0}"]
-			dependencies: ["2C8C5CB589BE1855"]
-			tasks: [{ id: "28115757B6160EB2", type: "gamestage", stage: "coop_host" }]
-			rewards: [{ id: "5C98ACDCEBD8CDCF", type: "item", item: "minecraft:cake", count: 1 }]
+			title: "{starcrumbs.quest.coop.host.title}"
+			description: ["{starcrumbs.quest.coop.host.desc0}"]
+			dependencies: ["47D63AF4057C6182"]
+			tasks: [{ id: "0CC246FDE113C5BC", type: "gamestage", stage: "coop_host" }]
+			rewards: [{ id: "17837DD3ED044E36", type: "item", item: "minecraft:cake", count: 1 }]
 		}
 		{
-			id: "190A844292D6EC50"
+			id: "1A51CC1BD85ADDCD"
 			x: 2.0d
 			y: 2.0d
 			icon: "waystones:warp_stone"
-			title: "{modpack.quest.coop.warp_stone.title}"
-			description: ["{modpack.quest.coop.warp_stone.desc0}", "{modpack.quest.coop.warp_stone.desc1}"]
-			dependencies: ["226CFD803F92ABAB"]
-			tasks: [{ id: "4CFC29223B2A9F68", type: "item", item: "waystones:warp_stone", count: 1L }]
-			rewards: [{ id: "5B2A07C32041AF89", type: "item", item: "minecraft:ender_pearl", count: 4 }]
+			title: "{starcrumbs.quest.coop.warp_stone.title}"
+			description: ["{starcrumbs.quest.coop.warp_stone.desc0}", "{starcrumbs.quest.coop.warp_stone.desc1}"]
+			dependencies: ["08B53A5E6239B52A"]
+			tasks: [{ id: "2AC3A7EE458959D6", type: "item", item: "waystones:warp_stone", count: 1L }]
+			rewards: [{ id: "5D1371541C5F6629", type: "item", item: "minecraft:ender_pearl", count: 4 }]
 		}
 		{
-			id: "268F39A69A261360"
+			id: "184E2B24B47F4E47"
 			x: 4.0d
 			y: 2.0d
 			icon: "waystones:waystone"
-			title: "{modpack.quest.coop.waystone.title}"
-			description: ["{modpack.quest.coop.waystone.desc0}", "{modpack.quest.coop.waystone.desc1}"]
-			dependencies: ["190A844292D6EC50"]
-			tasks: [{ id: "667E4B4765E46C0E", type: "item", item: "waystones:waystone", count: 1L }]
-			rewards: [{ id: "587D879D6142AF10", type: "item", item: "waystones:warp_scroll", count: 3 }]
+			title: "{starcrumbs.quest.coop.waystone.title}"
+			description: ["{starcrumbs.quest.coop.waystone.desc0}", "{starcrumbs.quest.coop.waystone.desc1}"]
+			dependencies: ["1A51CC1BD85ADDCD"]
+			tasks: [{ id: "5FB91965C7EF0B76", type: "item", item: "waystones:waystone", count: 1L }]
+			rewards: [{ id: "4E2BEB361A34882C", type: "item", item: "waystones:warp_scroll", count: 3 }]
 		}
 		{
-			id: "4184BF7B1BA4ED5B"
+			id: "7A490EB5D6DDB441"
 			x: 6.0d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "waystones:sharestone"
-			title: "{modpack.quest.coop.twin_stones.title}"
-			description: ["{modpack.quest.coop.twin_stones.desc0}", "{modpack.quest.coop.twin_stones.desc1}"]
-			dependencies: ["1038AA303E3A3365", "268F39A69A261360"]
-			tasks: [{ id: "27937FF1046010EB", type: "item", item: "waystones:sharestone", count: 2L }]
-			rewards: [{ id: "5A72EE306CD61C4E", type: "xp_levels", xp_levels: 5 }, { id: "467CE241764A7922", type: "item", item: "minecraft:emerald", count: 4 }]
+			title: "{starcrumbs.quest.coop.twin_stones.title}"
+			description: ["{starcrumbs.quest.coop.twin_stones.desc0}", "{starcrumbs.quest.coop.twin_stones.desc1}"]
+			dependencies: ["5A5A87743493172A", "184E2B24B47F4E47"]
+			tasks: [{ id: "6540C75242E5A669", type: "item", item: "waystones:sharestone", count: 2L }]
+			rewards: [{ id: "321B0A77B3791A58", type: "xp_levels", xp_levels: 5 }, { id: "57D84A7F4A69B824", type: "item", item: "minecraft:emerald", count: 4 }]
 		}
 		{
-			id: "043272DF1C069AEB"
+			id: "59E49D42BB68F5D9"
 			x: 2.0d
 			y: 4.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "minecraft:lightning_rod"
-			title: "{modpack.quest.coop.storm_night.title}"
-			description: ["{modpack.quest.coop.storm_night.desc0}", "{modpack.quest.coop.storm_night.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "2F10EA4024E5B184"]
-			tasks: [{ id: "3E9C89453EA3E78D", type: "gamestage", stage: "coop_storm_night" }]
-			rewards: [{ id: "4AA6BBDDEC20F2C0", type: "xp_levels", xp_levels: 5 }, { id: "7BE913B43C747F5E", type: "item", item: "minecraft:golden_carrot", count: 8 }]
+			title: "{starcrumbs.quest.coop.storm_night.title}"
+			description: ["{starcrumbs.quest.coop.storm_night.desc0}", "{starcrumbs.quest.coop.storm_night.desc1}"]
+			dependencies: ["08B53A5E6239B52A", "553F7ECB175D4159"]
+			tasks: [{ id: "140E1551FDB077F0", type: "gamestage", stage: "coop_storm_night" }]
+			rewards: [{ id: "168D2AEEE2EDFCD0", type: "xp_levels", xp_levels: 5 }, { id: "400D14870EC84791", type: "item", item: "minecraft:golden_carrot", count: 8 }]
 		}
 		{
-			id: "64E8D0E0F570C475"
+			id: "509F8E360417493B"
 			x: 4.0d
 			y: 4.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "minecraft:zombie_head"
-			title: "{modpack.quest.coop.tide_watch.title}"
-			description: ["{modpack.quest.coop.tide_watch.desc0}", "{modpack.quest.coop.tide_watch.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "79DF3CE8E9F9241B"]
-			tasks: [{ id: "6B4F349E17F86247", type: "gamestage", stage: "coop_tide_watch" }]
-			rewards: [{ id: "564DCBA4B2483BF7", type: "xp_levels", xp_levels: 5 }, { id: "366B2EACB9FC5A4C", type: "item", item: "minecraft:cooked_beef", count: 16 }]
+			title: "{starcrumbs.quest.coop.tide_watch.title}"
+			description: ["{starcrumbs.quest.coop.tide_watch.desc0}", "{starcrumbs.quest.coop.tide_watch.desc1}"]
+			dependencies: ["08B53A5E6239B52A", "04609F47BD3A84B4"]
+			tasks: [{ id: "6CED89445E37F1E1", type: "gamestage", stage: "coop_tide_watch" }]
+			rewards: [{ id: "11C4A7B85501A090", type: "xp_levels", xp_levels: 5 }, { id: "739BDD9BB7BB5E77", type: "item", item: "minecraft:cooked_beef", count: 16 }]
 		}
 		{
-			id: "1D24DB22844691E4"
+			id: "5963F1E543838B6A"
 			x: 8.0d
 			y: -2.0d
 			icon: "minecraft:netherrack"
-			title: "{modpack.quest.coop.nether_pair.title}"
-			description: ["{modpack.quest.coop.nether_pair.desc0}"]
-			dependencies: ["226CFD803F92ABAB", "05253650B4898A85"]
-			tasks: [{ id: "62CE3B18AD40D495", type: "gamestage", stage: "coop_together_nether" }]
-			rewards: [{ id: "79439B378D110164", type: "item", item: { Count: 1b, id: "minecraft:potion", tag: {Potion:"minecraft:long_fire_resistance"} }, count: 2 }]
+			title: "{starcrumbs.quest.coop.nether_pair.title}"
+			description: ["{starcrumbs.quest.coop.nether_pair.desc0}"]
+			dependencies: ["08B53A5E6239B52A", "721D4A930B3DCA87"]
+			tasks: [{ id: "44052B365799E97A", type: "gamestage", stage: "coop_together_nether" }]
+			rewards: [{ id: "5D8CB408792280F8", type: "item", item: { Count: 1b, id: "minecraft:potion", tag: {Potion:"minecraft:long_fire_resistance"} }, count: 2 }]
 		}
 		{
-			id: "4C74C592507C3198"
+			id: "1C31BB6B7D7FE766"
 			x: 8.0d
 			y: 0.0d
 			icon: "dimdungeons:item_portal_key"
-			title: "{modpack.quest.coop.dungeon_pair.title}"
-			description: ["{modpack.quest.coop.dungeon_pair.desc0}"]
-			dependencies: ["226CFD803F92ABAB", "25FD4C3FB47BAFDB"]
-			tasks: [{ id: "24C6A9294FEE72C0", type: "gamestage", stage: "coop_together_dungeon" }]
-			rewards: [{ id: "4B4B67A8A72A81D9", type: "item", item: "dimdungeons:item_homeward_pearl", count: 2 }]
+			title: "{starcrumbs.quest.coop.dungeon_pair.title}"
+			description: ["{starcrumbs.quest.coop.dungeon_pair.desc0}"]
+			dependencies: ["08B53A5E6239B52A", "113A98C2E72E5A66"]
+			tasks: [{ id: "08722D6EAB1B9C0F", type: "gamestage", stage: "coop_together_dungeon" }]
+			rewards: [{ id: "0BDA508ECAB30ED6", type: "item", item: "dimdungeons:item_homeward_pearl", count: 2 }]
 		}
 		{
-			id: "60B24AB7B1A1FCBD"
+			id: "0E95A3C8445BDD86"
 			x: 8.0d
 			y: 2.0d
 			icon: "minecraft:end_stone"
-			title: "{modpack.quest.coop.end_pair.title}"
-			description: ["{modpack.quest.coop.end_pair.desc0}"]
-			dependencies: ["226CFD803F92ABAB", "12BC5466D557ED70"]
-			tasks: [{ id: "506B64618DBAAF0D", type: "gamestage", stage: "coop_together_end" }]
-			rewards: [{ id: "0C9FE6C1F3D62371", type: "item", item: "minecraft:golden_apple", count: 2 }]
+			title: "{starcrumbs.quest.coop.end_pair.title}"
+			description: ["{starcrumbs.quest.coop.end_pair.desc0}"]
+			dependencies: ["08B53A5E6239B52A", "067E273F99AD79C3"]
+			tasks: [{ id: "406B1347B964AC5B", type: "gamestage", stage: "coop_together_end" }]
+			rewards: [{ id: "073D269971701C97", type: "item", item: "minecraft:golden_apple", count: 2 }]
 		}
 		{
-			id: "65C99F13281A222E"
+			id: "27889A8D42027461"
 			x: 6.0d
 			y: 4.5d
 			shape: "circle"
 			icon: "create:schematicannon"
-			title: "{modpack.quest.coop.copy_that.title}"
-			description: ["{modpack.quest.coop.copy_that.desc0}", "{modpack.quest.coop.copy_that.desc1}"]
-			dependencies: ["51CA3DD87F9ABCA6", "4F8E515B479D0EC4"]
+			title: "{starcrumbs.quest.coop.copy_that.title}"
+			description: ["{starcrumbs.quest.coop.copy_that.desc0}", "{starcrumbs.quest.coop.copy_that.desc1}"]
+			dependencies: ["1104C9784D4C2D4C", "145272C0985239D6"]
 			optional: true
-			tasks: [{ id: "7805C94726DBF55C", type: "item", item: "create:schematic_table", count: 1L }, { id: "30CCDC218C1CC973", type: "item", item: "create:schematicannon", count: 1L }]
-			rewards: [{ id: "0FD9EAFB1E3AE676", type: "item", item: "minecraft:gunpowder", count: 16 }]
+			tasks: [{ id: "7EEE844DA9EAA453", type: "item", item: "create:schematic_table", count: 1L }, { id: "0E8B43F6DDAEA823", type: "item", item: "create:schematicannon", count: 1L }]
+			rewards: [{ id: "3D30DF1A95201EEF", type: "item", item: "minecraft:gunpowder", count: 16 }]
 		}
 		{
-			id: "769461E2933961BD"
+			id: "3AC2745446AAA15A"
 			x: 6.0d
 			y: 7.0d
 			shape: "circle"
 			icon: "create:track_station"
-			title: "{modpack.quest.coop.l13_neighbour_line.title}"
-			description: ["{modpack.quest.coop.l13_neighbour_line.desc0}", "{modpack.quest.coop.l13_neighbour_line.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "75B06805FDF1EAA8"]
-			tasks: [{ id: "5FE1F8C1D9AAB1D1", type: "checkmark" }]
-			rewards: [{ id: "2D630F0B043E0291", type: "item", item: "create:track", count: 64 }]
+			title: "{starcrumbs.quest.coop.l13_neighbour_line.title}"
+			description: ["{starcrumbs.quest.coop.l13_neighbour_line.desc0}", "{starcrumbs.quest.coop.l13_neighbour_line.desc1}"]
+			dependencies: ["08B53A5E6239B52A", "44E69E74E859EB98"]
+			tasks: [{ id: "5368374EE92A1A0F", type: "checkmark" }]
+			rewards: [{ id: "0FC315655B9BC7A2", type: "item", item: "create:track", count: 64 }]
 		}
 		{
-			id: "4C4E7652FB84FF04"
+			id: "475AFBD5F790EC5F"
 			x: 8.0d
 			y: 7.0d
 			shape: "circle"
 			icon: "create:stock_ticker"
-			title: "{modpack.quest.coop.l13_open_for_business.title}"
-			description: ["{modpack.quest.coop.l13_open_for_business.desc0}", "{modpack.quest.coop.l13_open_for_business.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "099E1FD67C8831BF"]
-			tasks: [{ id: "62C7F3B60E23C3A9", type: "advancement", advancement: "create:table_cloth_shop", criterion: "" }]
-			rewards: [{ id: "3A7B56F1E4B6B6C7", type: "item", item: "minecraft:emerald", count: 8 }]
+			title: "{starcrumbs.quest.coop.l13_open_for_business.title}"
+			description: ["{starcrumbs.quest.coop.l13_open_for_business.desc0}", "{starcrumbs.quest.coop.l13_open_for_business.desc1}"]
+			dependencies: ["08B53A5E6239B52A", "23277DF11CB86CF8"]
+			tasks: [{ id: "42D8ABE1E9BA248B", type: "advancement", advancement: "create:table_cloth_shop", criterion: "" }]
+			rewards: [{ id: "66D0E4590C648EE3", type: "item", item: "minecraft:emerald", count: 8 }]
 		}
 		{
-			id: "1362FD59CA643728"
+			id: "0D277C639110B573"
 			x: 2.0d
 			y: 72.0d
 			shape: "circle"
 			icon: "minecraft:cake"
-			title: "{modpack.quest.coop.l25_neighbours.title}"
-			description: ["{modpack.quest.coop.l25_neighbours.desc0}"]
-			dependencies: ["226CFD803F92ABAB"]
-			tasks: [{ id: "279545C95EC4224D", type: "gamestage", stage: "coop_neighbours" }]
-			rewards: [{ id: "7913FD3070A710CE", type: "item", item: "minecraft:cake", count: 1 }, { id: "72F74D71311DF63B", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.coop.l25_neighbours.title}"
+			description: ["{starcrumbs.quest.coop.l25_neighbours.desc0}"]
+			dependencies: ["08B53A5E6239B52A"]
+			tasks: [{ id: "0B0CA997746FAFB0", type: "gamestage", stage: "coop_neighbours" }]
+			rewards: [{ id: "61CD31BDD738467B", type: "item", item: "minecraft:cake", count: 1 }, { id: "77B1FB272B89ADC0", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "61A0EB82394FDBE3"
+			id: "00553FBB7BC05F34"
 			x: 4.0d
 			y: 72.0d
 			shape: "circle"
 			icon: "minecraft:scaffolding"
-			title: "{modpack.quest.coop.l25_bridge_builders.title}"
-			description: ["{modpack.quest.coop.l25_bridge_builders.desc0}"]
-			dependencies: ["1362FD59CA643728"]
-			tasks: [{ id: "3F1F324700722B48", type: "gamestage", stage: "coop_bridge" }]
-			rewards: [{ id: "50190841117DCC7D", type: "item", item: "minecraft:scaffolding", count: 32 }, { id: "37E877C4FE5DDCF7", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.coop.l25_bridge_builders.title}"
+			description: ["{starcrumbs.quest.coop.l25_bridge_builders.desc0}"]
+			dependencies: ["0D277C639110B573"]
+			tasks: [{ id: "012E74B80C7E530C", type: "gamestage", stage: "coop_bridge" }]
+			rewards: [{ id: "681047F89BCCC090", type: "item", item: "minecraft:scaffolding", count: 32 }, { id: "5514FC1740899DF4", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "271A57EBE638B470"
+			id: "5B0C17C822F1D21A"
 			x: 6.0d
 			y: 72.0d
 			shape: "circle"
 			icon: "minecraft:lantern"
-			title: "{modpack.quest.coop.l25_lights.title}"
-			description: ["{modpack.quest.coop.l25_lights.desc0}"]
-			dependencies: ["61A0EB82394FDBE3"]
-			tasks: [{ id: "3FD585D2A7DCD9E9", type: "gamestage", stage: "coop_lights" }]
-			rewards: [{ id: "79BA8C27C13A4F19", type: "item", item: "minecraft:lantern", count: 8 }, { id: "50FAB41ACBB3CA51", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.coop.l25_lights.title}"
+			description: ["{starcrumbs.quest.coop.l25_lights.desc0}"]
+			dependencies: ["00553FBB7BC05F34"]
+			tasks: [{ id: "369E25D4F1F13A86", type: "gamestage", stage: "coop_lights" }]
+			rewards: [{ id: "570815AFBC63970C", type: "item", item: "minecraft:lantern", count: 8 }, { id: "03E74FDC2E68044C", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "4E9105FE12F8DFC2"
+			id: "4E764E14E98B1219"
 			x: 2.0d
 			y: 7.0d
 			shape: "circle"
 			icon: "mowziesmobs:wrought_helmet"
-			title: "{modpack.quest.coop.l7_back_to_back.title}"
-			description: ["{modpack.quest.coop.l7_back_to_back.desc0}", "{modpack.quest.coop.l7_back_to_back.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "5E7CFBFA9F55A9B6"]
-			tasks: [{ id: "1EF6FE66E3090DA6", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }]
-			rewards: [{ id: "5386315DD18882F1", type: "item", item: "create:brass_ingot", count: 8 }]
+			title: "{starcrumbs.quest.coop.l7_back_to_back.title}"
+			description: ["{starcrumbs.quest.coop.l7_back_to_back.desc0}", "{starcrumbs.quest.coop.l7_back_to_back.desc1}"]
+			dependencies: ["08B53A5E6239B52A", "7976E49225ECA87D"]
+			tasks: [{ id: "64C0C2960501DA6A", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }]
+			rewards: [{ id: "571EB5645B58F348", type: "item", item: "create:brass_ingot", count: 8 }]
 		}
 		{
-			id: "18E132F25608EB92"
+			id: "2C23F8C9BA59195C"
 			x: 4.0d
 			y: 7.0d
 			shape: "circle"
 			icon: "minecraft:blue_ice"
-			title: "{modpack.quest.coop.l7_cold_shoulder.title}"
-			description: ["{modpack.quest.coop.l7_cold_shoulder.desc0}", "{modpack.quest.coop.l7_cold_shoulder.desc1}"]
-			dependencies: ["226CFD803F92ABAB", "0D526E4CA5BBCEA0"]
-			tasks: [{ id: "28D73FF60AA67147", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
-			rewards: [{ id: "4CB2E0F9440F3BD5", type: "item", item: "minecraft:powder_snow_bucket", count: 1 }]
+			title: "{starcrumbs.quest.coop.l7_cold_shoulder.title}"
+			description: ["{starcrumbs.quest.coop.l7_cold_shoulder.desc0}", "{starcrumbs.quest.coop.l7_cold_shoulder.desc1}"]
+			dependencies: ["08B53A5E6239B52A", "5D3928CAA9CBCCB5"]
+			tasks: [{ id: "131BB691C3A64F76", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
+			rewards: [{ id: "0FEEBA2AC2F19E7F", type: "item", item: "minecraft:powder_snow_bucket", count: 1 }]
 		}
 		{
-			id: "10447DFB4B3D1BB9"
+			id: "763D7A388B622C30"
 			x: 2.0d
 			y: 9.5d
 			icon: "minecraft:ancient_debris"
-			title: "{modpack.quest.coop.l9_forge_party.title}"
-			description: ["{modpack.quest.coop.l9_forge_party.desc0}"]
-			dependencies: ["226CFD803F92ABAB", "15B7C3DD4A773B21"]
-			tasks: [{ id: "3EB9D82BB79F10D6", type: "gamestage", stage: "coop_forge_party" }]
-			rewards: [{ id: "3A1E9D5ABD560FC5", type: "item", item: "minecraft:ancient_debris", count: 2 }, { id: "32A17C609A0344E9", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.coop.l9_forge_party.title}"
+			description: ["{starcrumbs.quest.coop.l9_forge_party.desc0}"]
+			dependencies: ["08B53A5E6239B52A", "22F761E18E6A4138"]
+			tasks: [{ id: "085D5637CACED40A", type: "gamestage", stage: "coop_forge_party" }]
+			rewards: [{ id: "37A87FAC4F083C4F", type: "item", item: "minecraft:ancient_debris", count: 2 }, { id: "0B12EC5AB7920A88", type: "xp_levels", xp_levels: 5 }]
 		}
 	]
 	quest_links: [ ]

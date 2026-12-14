@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "#modpack:shrubbery/dry",
-  "features": "modpack:wilds/shrubbery_dry",
-  "step": "vegetal_decoration"
-}

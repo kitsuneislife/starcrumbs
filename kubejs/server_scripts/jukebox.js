@@ -34,10 +34,10 @@
   let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
   let TagParser = Java.loadClass('net.minecraft.nbt.TagParser')
 
-  let JUKEBOX = 'modpack:magic_jukebox'
+  let JUKEBOX = 'starcrumbs:magic_jukebox'
   let DISC_TAG = 'minecraft:music_discs'
   let LYRICS_DIR = 'local/starcrumbs/lyrics'
-  let TAG = 'modpack_lyrics'
+  let TAG = 'starcrumbs_lyrics'
   let DISPLAY_STYLE = '{billboard:"center",shadow:1b,line_width:200,background:1073741824}'
   // Displays from an older script load (a /reload or a restart) carry another
   // epoch tag and are swept; a live box summons a fresh one on its next line.
@@ -59,7 +59,7 @@
   function discs() { return global.jukeboxDiscs || [] }
   function discById(short) { return discs().filter(d => d.id == short)[0] || null }
   function shortId(itemId) {
-    let m = /^modpack:disc_(.+)$/.exec(String(itemId))
+    let m = /^starcrumbs:disc_(.+)$/.exec(String(itemId))
     return m ? m[1] : null
   }
   function album() { return global.littleStar && global.littleStar.album }
@@ -227,7 +227,7 @@
     let heard = d.getCompound('heard')
     if (heard.contains(short)) return
     heard.putBoolean(short, true)
-    say(player, `modpack.littlestar.disc.${short}`)
+    say(player, `starcrumbs.littlestar.disc.${short}`)
     if (discs().every(x => heard.contains(x.id))) award(player, 'record_box')
   }
 
@@ -329,10 +329,10 @@
     let disc = pickGift(keysOf(givenTag), discs(), withBox, reason == 'market')
     if (disc != null) {
       givenTag.putBoolean(disc, true)
-      player.give(Item.of(`modpack:disc_${disc}`))
+      player.give(Item.of(`starcrumbs:disc_${disc}`))
     }
-    if (withBox) say(player, 'modpack.littlestar.jukebox.arrived', [], { hold: 60, jingle: true })
-    else if (disc != null && reason != 'wish') say(player, `modpack.jukebox.gift.${reason}`)
+    if (withBox) say(player, 'starcrumbs.littlestar.jukebox.arrived', [], { hold: 60, jingle: true })
+    else if (disc != null && reason != 'wish') say(player, `starcrumbs.jukebox.gift.${reason}`)
     console.info(`jukebox: ${reason} gift to ${player.getName().getString()}: ${withBox ? 'jukebox, ' : ''}${disc || 'no disc'}`)
     return { jukebox: withBox, disc: disc }
   }
@@ -340,7 +340,7 @@
   // ---- events --------------------------------------------------------------
 
   ServerEvents.tags('item', event => {
-    discs().forEach(d => event.add(DISC_TAG, `modpack:disc_${d.id}`))
+    discs().forEach(d => event.add(DISC_TAG, `starcrumbs:disc_${d.id}`))
   })
   ServerEvents.tags('block', event => {
     event.add('minecraft:mineable/axe', JUKEBOX)
@@ -415,12 +415,12 @@
     let all = discs()
     check('nine or more discs are loaded, one comes first', () => all.length >= 9 && all.filter(d => d.first).length == 1)
     all.forEach(d => {
-      let id = `modpack:disc_${d.id}`
+      let id = `starcrumbs:disc_${d.id}`
       check(`${d.id} is a record of the right length`, () => !Item.of(id).isEmpty() && Item.of(id).item.getLengthInTicks() == d.seconds * 20)
-      check(`${d.id} has its sound event`, () => Registries.SOUND_EVENT.containsKey(new ResourceLocation('modpack', `music.${d.id}`)))
+      check(`${d.id} has its sound event`, () => Registries.SOUND_EVENT.containsKey(new ResourceLocation('starcrumbs', `music.${d.id}`)))
       check(`${d.id} is tagged a music disc`, () => Item.of(id).hasTag(DISC_TAG))
     })
-    check('the Magic Jukebox block is registered', () => Registries.BLOCK.containsKey(new ResourceLocation('modpack', 'magic_jukebox')) && !Item.of(JUKEBOX).isEmpty())
+    check('the Magic Jukebox block is registered', () => Registries.BLOCK.containsKey(new ResourceLocation('starcrumbs', 'magic_jukebox')) && !Item.of(JUKEBOX).isEmpty())
 
     // Lyrics: write a synthetic file, read it back, pick lines by time.
     check('lyrics are read from the game folder', () => {
@@ -445,7 +445,7 @@
     let level = server.overworld()
     let x = 8, y = 200, z = 8
     let key = boxKey('minecraft:overworld', x, y, z)
-    let disc = `modpack:disc_${all[0].id}`
+    let disc = `starcrumbs:disc_${all[0].id}`
     let hasDisplay = b => server.runCommandSilent(`execute if entity @e[type=minecraft:text_display,tag=${sessionTag(b)}]`) > 0
     let hasDrop = () => server.runCommandSilent(`execute if entity @e[type=minecraft:item,x=${x},y=${y},z=${z},distance=..3,nbt={Item:{id:"${disc}"}}]`) > 0
     server.runCommandSilent(`setblock ${x} ${y} ${z} ${JUKEBOX}`)

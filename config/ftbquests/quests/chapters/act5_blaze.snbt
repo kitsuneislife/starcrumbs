@@ -1,580 +1,580 @@
 {
-	id: "34F3A6A82CFD1246"
+	id: "454D458D7FCFAE4F"
 	filename: "act5_blaze"
 	group: ""
 	order_index: 5
 	icon: "tconstruct:blazing_blood_bucket"
-	title: "{modpack.chapter.act5_blaze.title}"
-	subtitle: ["{modpack.chapter.act5_blaze.subtitle}"]
+	title: "{starcrumbs.chapter.act5_blaze.title}"
+	subtitle: ["{starcrumbs.chapter.act5_blaze.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "724E2D550882B051"
+			id: "0ED054AC3A085939"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "tconstruct:blazing_blood_bucket"
-			title: "{modpack.quest.act5_blaze.white_hot.title}"
-			description: ["{modpack.quest.act5_blaze.white_hot.desc0}", "{modpack.quest.act5_blaze.white_hot.desc1}", "", "{modpack.quest.act5_blaze.white_hot.desc3}"]
-			dependencies: ["64FE711F9EBB008F"]
-			tasks: [{ id: "5293715E7A0FD48C", type: "item", item: "tconstruct:blazing_blood_bucket", count: 1L }]
-			rewards: [{ id: "1DCC7BD47C191DC2", type: "command", command: "/title {p} title {\"translate\":\"modpack.act5.white_hot\",\"color\":\"gold\"}", elevate_perms: true, team_reward: false }, { id: "5E02994EA0E28B07", type: "command", command: "/execute at {p} run playsound minecraft:entity.blaze.death master {p} ~ ~ ~ 1 0.5", elevate_perms: true, team_reward: false }, { id: "258C782ED8CF22EE", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act5_blaze.white_hot.title}"
+			description: ["{starcrumbs.quest.act5_blaze.white_hot.desc0}", "{starcrumbs.quest.act5_blaze.white_hot.desc1}", "", "{starcrumbs.quest.act5_blaze.white_hot.desc3}"]
+			dependencies: ["53E4516E7D07696F"]
+			tasks: [{ id: "492FF8DEA29D239D", type: "item", item: "tconstruct:blazing_blood_bucket", count: 1L }]
+			rewards: [{ id: "0AB56740CC6367B8", type: "command", command: "/title {p} title {\"translate\":\"starcrumbs.act5.white_hot\",\"color\":\"gold\"}", elevate_perms: true, team_reward: false }, { id: "1F31DEA91DC5F83F", type: "command", command: "/execute at {p} run playsound minecraft:entity.blaze.death master {p} ~ ~ ~ 1 0.5", elevate_perms: true, team_reward: false }, { id: "2E1360C3C8BCA89A", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "6D1D1B43A04A1822"
+			id: "12DAC0C50EF2D4EF"
 			x: 0.0d
 			y: 2.5d
 			shape: "circle"
 			icon: "tconstruct:blazing_bone"
-			title: "{modpack.quest.act5_blaze.blazing_bone.title}"
-			description: ["{modpack.quest.act5_blaze.blazing_bone.desc0}", "{modpack.quest.act5_blaze.blazing_bone.desc1}", "{modpack.quest.act5_blaze.blazing_bone.desc2}"]
-			dependencies: ["724E2D550882B051"]
+			title: "{starcrumbs.quest.act5_blaze.blazing_bone.title}"
+			description: ["{starcrumbs.quest.act5_blaze.blazing_bone.desc0}", "{starcrumbs.quest.act5_blaze.blazing_bone.desc1}", "{starcrumbs.quest.act5_blaze.blazing_bone.desc2}"]
+			dependencies: ["0ED054AC3A085939"]
 			optional: true
-			tasks: [{ id: "05A96C719590AD75", type: "item", item: "tconstruct:blazing_bone", count: 2L }]
-			rewards: [{ id: "6B7DEF068EAFA30F", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "20C823160B1C544B", type: "item", item: "tconstruct:blazing_bone", count: 2L }]
+			rewards: [{ id: "2B101366161BD9A1", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "78324A4A1E088168"
+			id: "2BA8D659B40E5C49"
 			x: 2.0d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "create:blaze_cake"
-			title: "{modpack.quest.act5_blaze.blood_calls_blood.title}"
-			description: ["{modpack.quest.act5_blaze.blood_calls_blood.desc0}", "{modpack.quest.act5_blaze.blood_calls_blood.desc1}", "", "{modpack.quest.act5_blaze.blood_calls_blood.desc3}"]
-			dependencies: ["724E2D550882B051"]
-			tasks: [{ id: "49ACDD62CF803DBA", type: "item", item: "create:blaze_cake", count: 1L }]
-			rewards: [{ id: "0AA4472A039B123D", type: "item", item: "create:blaze_cake", count: 3 }, { id: "0F28758ABBCFAF32", type: "item", item: "tconstruct:rod_cast", count: 1 }]
+			title: "{starcrumbs.quest.act5_blaze.blood_calls_blood.title}"
+			description: ["{starcrumbs.quest.act5_blaze.blood_calls_blood.desc0}", "{starcrumbs.quest.act5_blaze.blood_calls_blood.desc1}", "", "{starcrumbs.quest.act5_blaze.blood_calls_blood.desc3}"]
+			dependencies: ["0ED054AC3A085939"]
+			tasks: [{ id: "51BCC5798BFA37F0", type: "item", item: "create:blaze_cake", count: 1L }]
+			rewards: [{ id: "74FEA750C58A8FB2", type: "item", item: "create:blaze_cake", count: 3 }, { id: "25CFB02163A9B12F", type: "item", item: "tconstruct:rod_cast", count: 1 }]
 		}
 		{
-			id: "36B0078A137287FE"
+			id: "09F4D8598E1D55C6"
 			x: 4.0d
 			y: 0.0d
 			icon: "minecraft:magma_cream"
-			title: "{modpack.quest.act5_blaze.magma_tide.title}"
-			description: ["{modpack.quest.act5_blaze.magma_tide.desc0}", "{modpack.quest.act5_blaze.magma_tide.desc1}", "{modpack.quest.act5_blaze.magma_tide.desc2}"]
-			dependencies: ["78324A4A1E088168"]
-			tasks: [{ id: "6991D02E986F60DD", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:magma_tide"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "7A9563E88B9A0240", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.magma_tide.title}"
+			description: ["{starcrumbs.quest.act5_blaze.magma_tide.desc0}", "{starcrumbs.quest.act5_blaze.magma_tide.desc1}", "{starcrumbs.quest.act5_blaze.magma_tide.desc2}"]
+			dependencies: ["2BA8D659B40E5C49"]
+			tasks: [{ id: "4B7A375E73502971", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"starcrumbs:magma_tide"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "6C2B8D9BD87FB6CD", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "6F80E66CAEE2EB87"
+			id: "001B4B4135501826"
 			x: 2.0d
 			y: 2.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:manyullyn_ingot"
-			title: "{modpack.quest.act5_blaze.manyullyn.title}"
-			description: ["{modpack.quest.act5_blaze.manyullyn.desc0}", "{modpack.quest.act5_blaze.manyullyn.desc1}", "{modpack.quest.act5_blaze.manyullyn.desc2}"]
-			dependencies: ["724E2D550882B051"]
-			tasks: [{ id: "2B454C6A6803F870", type: "item", item: "tconstruct:manyullyn_ingot", count: 4L }]
-			rewards: [{ id: "3C3FC6C627B6084E", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.manyullyn.title}"
+			description: ["{starcrumbs.quest.act5_blaze.manyullyn.desc0}", "{starcrumbs.quest.act5_blaze.manyullyn.desc1}", "{starcrumbs.quest.act5_blaze.manyullyn.desc2}"]
+			dependencies: ["0ED054AC3A085939"]
+			tasks: [{ id: "72F80EE69366088C", type: "item", item: "tconstruct:manyullyn_ingot", count: 4L }]
+			rewards: [{ id: "6A003B53E3A51CFA", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "3AEAC2261004FC11"
+			id: "67AFA601AF447C20"
 			x: 4.0d
 			y: 2.5d
 			icon: "tconstruct:hepatizon_ingot"
-			title: "{modpack.quest.act5_blaze.hepatizon.title}"
-			description: ["{modpack.quest.act5_blaze.hepatizon.desc0}", "{modpack.quest.act5_blaze.hepatizon.desc1}"]
-			dependencies: ["724E2D550882B051"]
-			tasks: [{ id: "32D8CA1FE112E5DA", type: "item", item: "tconstruct:hepatizon_ingot", count: 4L }]
-			rewards: [{ id: "4D6C4677230D51E7", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.hepatizon.title}"
+			description: ["{starcrumbs.quest.act5_blaze.hepatizon.desc0}", "{starcrumbs.quest.act5_blaze.hepatizon.desc1}"]
+			dependencies: ["0ED054AC3A085939"]
+			tasks: [{ id: "3C78C873F78EB4B5", type: "item", item: "tconstruct:hepatizon_ingot", count: 4L }]
+			rewards: [{ id: "26E291F3CFD155BB", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "51F4500A0268A55E"
+			id: "67E7B82A67EF5AFD"
 			x: 6.0d
 			y: 2.5d
 			icon: "tconstruct:queens_slime_ingot"
-			title: "{modpack.quest.act5_blaze.queens_slime.title}"
-			description: ["{modpack.quest.act5_blaze.queens_slime.desc0}", "{modpack.quest.act5_blaze.queens_slime.desc1}"]
-			dependencies: ["3AEAC2261004FC11", "36B0078A137287FE"]
-			tasks: [{ id: "3A9097D7A25B3422", type: "item", item: "tconstruct:queens_slime_ingot", count: 2L }]
-			rewards: [{ id: "0E97F39D945F18D7", type: "item", item: "minecraft:magma_block", count: 16 }]
+			title: "{starcrumbs.quest.act5_blaze.queens_slime.title}"
+			description: ["{starcrumbs.quest.act5_blaze.queens_slime.desc0}", "{starcrumbs.quest.act5_blaze.queens_slime.desc1}"]
+			dependencies: ["67AFA601AF447C20", "09F4D8598E1D55C6"]
+			tasks: [{ id: "5A81F0BC6061E4EF", type: "item", item: "tconstruct:queens_slime_ingot", count: 2L }]
+			rewards: [{ id: "160A1FADFB8C103E", type: "item", item: "minecraft:magma_block", count: 16 }]
 		}
 		{
-			id: "2CBAEA5F7D678355"
+			id: "751EAEB4FC6D8101"
 			x: 8.0d
 			y: 2.5d
 			icon: "tconstruct:knightslime_ingot"
-			title: "{modpack.quest.act5_blaze.knightslime.title}"
-			description: ["{modpack.quest.act5_blaze.knightslime.desc0}", "{modpack.quest.act5_blaze.knightslime.desc1}", "{modpack.quest.act5_blaze.knightslime.desc2}"]
-			dependencies: ["51F4500A0268A55E"]
-			tasks: [{ id: "30F5F3AC1E6C0414", type: "item", item: "tconstruct:knightslime_ingot", count: 2L }]
-			rewards: [{ id: "61A30A917614AD1F", type: "xp_levels", xp_levels: 4 }]
+			title: "{starcrumbs.quest.act5_blaze.knightslime.title}"
+			description: ["{starcrumbs.quest.act5_blaze.knightslime.desc0}", "{starcrumbs.quest.act5_blaze.knightslime.desc1}", "{starcrumbs.quest.act5_blaze.knightslime.desc2}"]
+			dependencies: ["67E7B82A67EF5AFD"]
+			tasks: [{ id: "3B34FC932A814978", type: "item", item: "tconstruct:knightslime_ingot", count: 2L }]
+			rewards: [{ id: "24DCCCC358D2B970", type: "xp_levels", xp_levels: 4 }]
 		}
 		{
-			id: "500F147051AB52D7"
+			id: "4861EA528FE98FFA"
 			x: 4.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "tconstruct:ichor_bucket"
-			title: "{modpack.quest.act5_blaze.ichor.title}"
-			description: ["{modpack.quest.act5_blaze.ichor.desc0}"]
-			dependencies: ["78324A4A1E088168"]
+			title: "{starcrumbs.quest.act5_blaze.ichor.title}"
+			description: ["{starcrumbs.quest.act5_blaze.ichor.desc0}"]
+			dependencies: ["2BA8D659B40E5C49"]
 			optional: true
-			tasks: [{ id: "38630859C883D0F2", type: "item", item: "tconstruct:ichor_bucket", count: 1L }]
-			rewards: [{ id: "1C61F169E3262827", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ id: "65D3DF4FB8A062A5", type: "item", item: "tconstruct:ichor_bucket", count: 1L }]
+			rewards: [{ id: "42A661FA61C59C09", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "0DAB266B52FB32AE"
+			id: "12EB2A551466FB46"
 			x: 6.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "tconstruct:cinderslime_ingot"
-			title: "{modpack.quest.act5_blaze.cinderslime.title}"
-			description: ["{modpack.quest.act5_blaze.cinderslime.desc0}"]
-			dependencies: ["500F147051AB52D7"]
+			title: "{starcrumbs.quest.act5_blaze.cinderslime.title}"
+			description: ["{starcrumbs.quest.act5_blaze.cinderslime.desc0}"]
+			dependencies: ["4861EA528FE98FFA"]
 			optional: true
-			tasks: [{ id: "71F5718C907F9AA5", type: "item", item: "tconstruct:cinderslime_ingot", count: 2L }]
-			rewards: [{ id: "2828170E4DA7EB82", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "6BD79344E360A573", type: "item", item: "tconstruct:cinderslime_ingot", count: 2L }]
+			rewards: [{ id: "67058F9931CB9750", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "43186F35B71F4280"
+			id: "1252C197BFD26F0A"
 			x: 2.0d
 			y: 5.0d
 			icon: "tconstruct:large_plate"
-			title: "{modpack.quest.act5_blaze.large_plate.title}"
-			description: ["{modpack.quest.act5_blaze.large_plate.desc0}"]
-			dependencies: ["6F80E66CAEE2EB87"]
-			tasks: [{ id: "12113C3C6CF9731E", type: "item", item: { Count: 1b, id: "tconstruct:large_plate", tag: {Material:"tconstruct:manyullyn"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "234F4379F705BA4A", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act5_blaze.large_plate.title}"
+			description: ["{starcrumbs.quest.act5_blaze.large_plate.desc0}"]
+			dependencies: ["001B4B4135501826"]
+			tasks: [{ id: "37EFF1643F47E32A", type: "item", item: { Count: 1b, id: "tconstruct:large_plate", tag: {Material:"tconstruct:manyullyn"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "3B18F3F48FD3067F", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "0203ECC65CA39E28"
+			id: "4915B35643EEC2C2"
 			x: 4.0d
 			y: 5.0d
 			icon: "tconstruct:broad_blade"
-			title: "{modpack.quest.act5_blaze.broad_blade.title}"
-			description: ["{modpack.quest.act5_blaze.broad_blade.desc0}", "{modpack.quest.act5_blaze.broad_blade.desc1}"]
-			dependencies: ["3AEAC2261004FC11", "43186F35B71F4280"]
-			tasks: [{ id: "18E280EBE72A8CD6", type: "item", item: { Count: 1b, id: "tconstruct:broad_blade", tag: {Material:"tconstruct:hepatizon"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "73D52C01C4B97B58", type: "item", item: "tconstruct:tough_handle_cast", count: 1 }, { id: "574D9745E0462396", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act5_blaze.broad_blade.title}"
+			description: ["{starcrumbs.quest.act5_blaze.broad_blade.desc0}", "{starcrumbs.quest.act5_blaze.broad_blade.desc1}"]
+			dependencies: ["67AFA601AF447C20", "1252C197BFD26F0A"]
+			tasks: [{ id: "26EEE783EBFA2122", type: "item", item: { Count: 1b, id: "tconstruct:broad_blade", tag: {Material:"tconstruct:hepatizon"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "13B774530BCBC385", type: "item", item: "tconstruct:tough_handle_cast", count: 1 }, { id: "5FB723F95CC8043B", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "46EAEED92C84D9A4"
+			id: "3A63F1EFF4FC17FE"
 			x: 6.0d
 			y: 5.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:cleaver"
-			title: "{modpack.quest.act5_blaze.cleaver.title}"
-			description: ["{modpack.quest.act5_blaze.cleaver.desc0}", "{modpack.quest.act5_blaze.cleaver.desc1}"]
-			dependencies: ["0203ECC65CA39E28", "51F4500A0268A55E"]
-			tasks: [{ id: "11165AA51898C2C2", type: "item", item: "tconstruct:cleaver", count: 1L }]
-			rewards: [{ id: "1BCCF7D33E7E1B9F", type: "item", item: "tconstruct:broad_axe_head_cast", count: 1 }, { id: "7C4B34BB563E022F", type: "xp_levels", xp_levels: 4 }]
+			title: "{starcrumbs.quest.act5_blaze.cleaver.title}"
+			description: ["{starcrumbs.quest.act5_blaze.cleaver.desc0}", "{starcrumbs.quest.act5_blaze.cleaver.desc1}"]
+			dependencies: ["4915B35643EEC2C2", "67E7B82A67EF5AFD"]
+			tasks: [{ id: "13278B09914C754A", type: "item", item: "tconstruct:cleaver", count: 1L }]
+			rewards: [{ id: "5A267CF43699A5AC", type: "item", item: "tconstruct:broad_axe_head_cast", count: 1 }, { id: "5BD7140AA26D1AE3", type: "xp_levels", xp_levels: 4 }]
 		}
 		{
-			id: "27358999014786F0"
+			id: "100153C3249210FA"
 			x: 6.0d
 			y: 7.5d
 			shape: "circle"
 			icon: "tconstruct:plate_chestplate"
-			title: "{modpack.quest.act5_blaze.plate_armor.title}"
-			description: ["{modpack.quest.act5_blaze.plate_armor.desc0}"]
-			dependencies: ["46EAEED92C84D9A4"]
+			title: "{starcrumbs.quest.act5_blaze.plate_armor.title}"
+			description: ["{starcrumbs.quest.act5_blaze.plate_armor.desc0}"]
+			dependencies: ["3A63F1EFF4FC17FE"]
 			optional: true
-			tasks: [{ id: "2337F604A04AF054", type: "item", item: "tconstruct:plate_chestplate", count: 1L }]
-			rewards: [{ id: "097E36DC05D2F34A", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "0CC070B3ED7C8B7F", type: "item", item: "tconstruct:plate_chestplate", count: 1L }]
+			rewards: [{ id: "64C2686D39524552", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "15B7C3DD4A773B21"
+			id: "22F761E18E6A4138"
 			x: 8.0d
 			y: 5.0d
 			icon: "minecraft:ancient_debris"
-			title: "{modpack.quest.act5_blaze.ancient_forge.title}"
-			description: ["{modpack.quest.act5_blaze.ancient_forge.desc0}", "{modpack.quest.act5_blaze.ancient_forge.desc1}", "{modpack.quest.act5_blaze.ancient_forge.desc2}"]
-			dependencies: ["3AEAC2261004FC11"]
-			tasks: [{ id: "118F175711D42CB1", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1L }]
-			rewards: [{ id: "43C3718A96DE93E0", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act5_blaze.ancient_forge.title}"
+			description: ["{starcrumbs.quest.act5_blaze.ancient_forge.desc0}", "{starcrumbs.quest.act5_blaze.ancient_forge.desc1}", "{starcrumbs.quest.act5_blaze.ancient_forge.desc2}"]
+			dependencies: ["67AFA601AF447C20"]
+			tasks: [{ id: "5FE9ECF0F84D3E43", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1L }]
+			rewards: [{ id: "306F3C233178A0D1", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "7866490FF9944F72"
+			id: "60D045B34AB14E18"
 			x: 10.0d
 			y: 5.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "minecraft:netherite_ingot"
-			title: "{modpack.quest.act5_blaze.netherite.title}"
-			description: ["{modpack.quest.act5_blaze.netherite.desc0}"]
-			dependencies: ["15B7C3DD4A773B21", "46EAEED92C84D9A4"]
-			tasks: [{ id: "3748C4A23AB1ED70", type: "item", item: "minecraft:netherite_ingot", count: 1L }]
-			rewards: [{ id: "592BF9323FE5376B", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act5_blaze.netherite.title}"
+			description: ["{starcrumbs.quest.act5_blaze.netherite.desc0}"]
+			dependencies: ["22F761E18E6A4138", "3A63F1EFF4FC17FE"]
+			tasks: [{ id: "5E3415D39C267F28", type: "item", item: "minecraft:netherite_ingot", count: 1L }]
+			rewards: [{ id: "7C3EC876D485EDB2", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "3270B3FDB0B452ED"
+			id: "5ED45E1901A7206F"
 			x: 2.0d
 			y: 7.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "create:precision_mechanism"
-			title: "{modpack.quest.act5_blaze.precision.title}"
-			description: ["{modpack.quest.act5_blaze.precision.desc0}", "{modpack.quest.act5_blaze.precision.desc1}"]
-			dependencies: ["724E2D550882B051", "401F7C271074066E"]
-			tasks: [{ id: "0BCDBA521D55B6F0", type: "item", item: "create:precision_mechanism", count: 16L }]
-			rewards: [{ id: "003FE9BBF5946B2E", type: "item", item: "botania:manasteel_nugget", count: 32 }, { id: "6D9FBC72A3690DAB", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.precision.title}"
+			description: ["{starcrumbs.quest.act5_blaze.precision.desc0}", "{starcrumbs.quest.act5_blaze.precision.desc1}"]
+			dependencies: ["0ED054AC3A085939", "00EA8E2DED249895"]
+			tasks: [{ id: "0B5D36F0BEB953B2", type: "item", item: "create:precision_mechanism", count: 16L }]
+			rewards: [{ id: "1FDB227C2491D460", type: "item", item: "botania:manasteel_nugget", count: 32 }, { id: "3AE4C41437F10B56", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "1FE47A19C2928529"
+			id: "09A96FB5E0332BFC"
 			x: 4.0d
 			y: 7.5d
 			shape: "circle"
 			icon: "createaddition:electric_motor"
-			title: "{modpack.quest.act5_blaze.electric_motor.title}"
-			description: ["{modpack.quest.act5_blaze.electric_motor.desc0}", "{modpack.quest.act5_blaze.electric_motor.desc1}"]
-			dependencies: ["3270B3FDB0B452ED", "0E1D809590CF5A08"]
+			title: "{starcrumbs.quest.act5_blaze.electric_motor.title}"
+			description: ["{starcrumbs.quest.act5_blaze.electric_motor.desc0}", "{starcrumbs.quest.act5_blaze.electric_motor.desc1}"]
+			dependencies: ["5ED45E1901A7206F", "5B013F76883EA02C"]
 			optional: true
-			tasks: [{ id: "5CC9E32C3BF66B7C", type: "item", item: "createaddition:electric_motor", count: 1L }]
-			rewards: [{ id: "7D8734F999A7D2D2", type: "item", item: "createaddition:copper_spool", count: 4 }, { id: "68E802C0C2AEE608", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ id: "465C4A15207A7097", type: "item", item: "createaddition:electric_motor", count: 1L }]
+			rewards: [{ id: "0A4857B8D1093F55", type: "item", item: "createaddition:copper_spool", count: 4 }, { id: "3C581103940A6278", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "4C8DD2B912C789FD"
+			id: "2BDAB0C1FCC0AED2"
 			x: 2.0d
 			y: 10.0d
 			shape: "circle"
 			icon: "create:netherite_diving_helmet"
-			title: "{modpack.quest.act5_blaze.lava_diver.title}"
-			description: ["{modpack.quest.act5_blaze.lava_diver.desc0}"]
-			dependencies: ["3270B3FDB0B452ED", "7866490FF9944F72"]
+			title: "{starcrumbs.quest.act5_blaze.lava_diver.title}"
+			description: ["{starcrumbs.quest.act5_blaze.lava_diver.desc0}"]
+			dependencies: ["5ED45E1901A7206F", "60D045B34AB14E18"]
 			optional: true
-			tasks: [{ id: "5A8A1CA8A19D5024", type: "item", item: "create:netherite_diving_helmet", count: 1L }]
-			rewards: [{ id: "470E7C0186EA0CFB", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "0597B8ECF66EBDE9", type: "item", item: "create:netherite_diving_helmet", count: 1L }]
+			rewards: [{ id: "412531AFFBEA4358", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "03823446FFA9A5D0"
+			id: "567A4D3657A8DC5A"
 			x: 6.0d
 			y: 10.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "botania:terra_plate"
-			title: "{modpack.quest.act5_blaze.terra_plate.title}"
-			description: ["{modpack.quest.act5_blaze.terra_plate.desc0}"]
-			dependencies: ["6F80E66CAEE2EB87"]
-			tasks: [{ id: "246BD9E59DC2EE7F", type: "item", item: "botania:terra_plate", count: 1L }]
-			rewards: [{ id: "1FCE40F8E5A13D45", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.terra_plate.title}"
+			description: ["{starcrumbs.quest.act5_blaze.terra_plate.desc0}"]
+			dependencies: ["001B4B4135501826"]
+			tasks: [{ id: "0B5B1268A21BB9FE", type: "item", item: "botania:terra_plate", count: 1L }]
+			rewards: [{ id: "28B8964C2FB6EC05", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "398240537E2B341A"
+			id: "71E3F75F611EA715"
 			x: 8.0d
 			y: 10.0d
 			icon: "botania:terrasteel_ingot"
-			title: "{modpack.quest.act5_blaze.terrasteel.title}"
-			description: ["{modpack.quest.act5_blaze.terrasteel.desc0}", "{modpack.quest.act5_blaze.terrasteel.desc1}"]
-			dependencies: ["03823446FFA9A5D0"]
-			tasks: [{ id: "2B8D728E7B526E2F", type: "item", item: "botania:terrasteel_ingot", count: 2L }]
-			rewards: [{ id: "7ADF3075817B10E3", type: "item", item: "botania:mana_diamond", count: 2 }]
+			title: "{starcrumbs.quest.act5_blaze.terrasteel.title}"
+			description: ["{starcrumbs.quest.act5_blaze.terrasteel.desc0}", "{starcrumbs.quest.act5_blaze.terrasteel.desc1}"]
+			dependencies: ["567A4D3657A8DC5A"]
+			tasks: [{ id: "229143DE54C63691", type: "item", item: "botania:terrasteel_ingot", count: 2L }]
+			rewards: [{ id: "1A8911C1CF76AF5B", type: "item", item: "botania:mana_diamond", count: 2 }]
 		}
 		{
-			id: "66505987B3866D90"
+			id: "4DC506CE461432A9"
 			x: 8.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "botania:terrasteel_ingot"
-			title: "{modpack.quest.act5_blaze.terra_modifier.title}"
-			description: ["{modpack.quest.act5_blaze.terra_modifier.desc0}", "{modpack.quest.act5_blaze.terra_modifier.desc1}", "{modpack.quest.act5_blaze.terra_modifier.desc2}"]
-			dependencies: ["398240537E2B341A", "46EAEED92C84D9A4"]
+			title: "{starcrumbs.quest.act5_blaze.terra_modifier.title}"
+			description: ["{starcrumbs.quest.act5_blaze.terra_modifier.desc0}", "{starcrumbs.quest.act5_blaze.terra_modifier.desc1}", "{starcrumbs.quest.act5_blaze.terra_modifier.desc2}"]
+			dependencies: ["71E3F75F611EA715", "3A63F1EFF4FC17FE"]
 			optional: true
-			tasks: [{ id: "2CC2B1FA805C55CE", type: "checkmark" }]
-			rewards: [{ id: "72799DA0F77C8B4C", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "55551E5828A45C5D", type: "checkmark" }]
+			rewards: [{ id: "31FCFA5315BE8FC9", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "476BF74B3DE7B8F4"
+			id: "0A3643C67E2A0D3F"
 			x: 10.0d
 			y: 10.0d
 			icon: "botania:alfheim_portal"
-			title: "{modpack.quest.act5_blaze.alfheim.title}"
-			description: ["{modpack.quest.act5_blaze.alfheim.desc0}"]
-			dependencies: ["398240537E2B341A"]
-			tasks: [{ id: "73AA67C239F3C1EF", type: "item", item: "botania:alfheim_portal", count: 1L }]
-			rewards: [{ id: "543411F07C09BE1C", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.alfheim.title}"
+			description: ["{starcrumbs.quest.act5_blaze.alfheim.desc0}"]
+			dependencies: ["71E3F75F611EA715"]
+			tasks: [{ id: "03BB2F1F932E5BB4", type: "item", item: "botania:alfheim_portal", count: 1L }]
+			rewards: [{ id: "0798D123B71FE248", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "43CCE5F63C2AAA46"
+			id: "449878F41D0221C6"
 			x: 12.0d
 			y: 10.0d
 			icon: "botania:elementium_ingot"
-			title: "{modpack.quest.act5_blaze.elementium.title}"
-			description: ["{modpack.quest.act5_blaze.elementium.desc0}"]
-			dependencies: ["476BF74B3DE7B8F4"]
-			tasks: [{ id: "74444DC112665FE4", type: "item", item: "botania:elementium_ingot", count: 4L }]
-			rewards: [{ id: "2703625687B43FA6", type: "item", item: "botania:pixie_dust", count: 4 }]
+			title: "{starcrumbs.quest.act5_blaze.elementium.title}"
+			description: ["{starcrumbs.quest.act5_blaze.elementium.desc0}"]
+			dependencies: ["0A3643C67E2A0D3F"]
+			tasks: [{ id: "43330B7C7419E3E0", type: "item", item: "botania:elementium_ingot", count: 4L }]
+			rewards: [{ id: "575072EC54FCF001", type: "item", item: "botania:pixie_dust", count: 4 }]
 		}
 		{
-			id: "4198CDC0D5245558"
+			id: "2E8ED23C3D52F672"
 			x: 10.0d
 			y: 12.5d
 			shape: "circle"
 			icon: "botania:orechid"
-			title: "{modpack.quest.act5_blaze.orechid.title}"
-			description: ["{modpack.quest.act5_blaze.orechid.desc0}"]
-			dependencies: ["476BF74B3DE7B8F4"]
+			title: "{starcrumbs.quest.act5_blaze.orechid.title}"
+			description: ["{starcrumbs.quest.act5_blaze.orechid.desc0}"]
+			dependencies: ["0A3643C67E2A0D3F"]
 			optional: true
-			tasks: [{ id: "0B19CE57F8590F1F", type: "item", item: "botania:orechid", count: 1L }]
-			rewards: [{ id: "6F34CF0F18F01719", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "312DBF02D4F9E54A", type: "item", item: "botania:orechid", count: 1L }]
+			rewards: [{ id: "362957A3E1F1E286", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "73FEFA8DEB06573D"
+			id: "0BA9464A24A7FC6F"
 			x: 8.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "gateways:gate_pearl"
-			title: "{modpack.quest.act5_blaze.endless_blaze.title}"
-			description: ["{modpack.quest.act5_blaze.endless_blaze.desc0}"]
-			dependencies: ["6F80E66CAEE2EB87", "78324A4A1E088168"]
+			title: "{starcrumbs.quest.act5_blaze.endless_blaze.title}"
+			description: ["{starcrumbs.quest.act5_blaze.endless_blaze.desc0}"]
+			dependencies: ["001B4B4135501826", "2BA8D659B40E5C49"]
 			optional: true
-			tasks: [{ id: "4E6EF9903673CC63", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:endless/blaze"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "6CFB1F72E76A6D89", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "0AB309516E1160E6", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:endless/blaze"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "16C5DEE00ADA3B28", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "3DC6B81C0BDA1402"
+			id: "074D2B491EA3BFC4"
 			x: 10.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "minecraft:wither_skeleton_skull"
-			title: "{modpack.quest.act5_blaze.hellish_fortress.title}"
-			description: ["{modpack.quest.act5_blaze.hellish_fortress.desc0}"]
-			dependencies: ["73FEFA8DEB06573D"]
+			title: "{starcrumbs.quest.act5_blaze.hellish_fortress.title}"
+			description: ["{starcrumbs.quest.act5_blaze.hellish_fortress.desc0}"]
+			dependencies: ["0BA9464A24A7FC6F"]
 			optional: true
-			tasks: [{ id: "5166F4E94513D318", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:hellish_fortress"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "04C23133544A7802", type: "xp_levels", xp_levels: 4 }]
+			tasks: [{ id: "0BDE9F85AAD0DF44", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:hellish_fortress"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "2CC224DEDA7D5A04", type: "xp_levels", xp_levels: 4 }]
 		}
 		{
-			id: "3984B1C18246478F"
+			id: "2D227E98337DAD5B"
 			x: 12.0d
 			y: -2.5d
 			shape: "circle"
 			icon: "dimdungeons:item_portal_key"
-			title: "{modpack.quest.act5_blaze.deep_key.title}"
-			description: ["{modpack.quest.act5_blaze.deep_key.desc0}", "{modpack.quest.act5_blaze.deep_key.desc1}"]
-			dependencies: ["3AEAC2261004FC11"]
+			title: "{starcrumbs.quest.act5_blaze.deep_key.title}"
+			description: ["{starcrumbs.quest.act5_blaze.deep_key.desc0}", "{starcrumbs.quest.act5_blaze.deep_key.desc1}"]
+			dependencies: ["67AFA601AF447C20"]
 			optional: true
-			tasks: [{ id: "10DBD499BFF37EF0", type: "item", item: "tconstruct:hepatizon_ingot", count: 8L, consume_items: true }]
-			rewards: [{ id: "1F5BC704CD3DE47E", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }, { id: "58BF99F02933BCC1", type: "command", command: "/dimdungeons givekey basic {p} 1", elevate_perms: true, team_reward: true }]
+			tasks: [{ id: "711F996463B72A1D", type: "item", item: "tconstruct:hepatizon_ingot", count: 8L, consume_items: true }]
+			rewards: [{ id: "56767F57E61887EF", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }, { id: "39E4C43F26FD492B", type: "command", command: "/dimdungeons givekey basic {p} 1", elevate_perms: true, team_reward: true }]
 		}
 		{
-			id: "326D588EA83EA4C4"
+			id: "12849F2118B99A6F"
 			x: 14.0d
 			y: -2.5d
 			shape: "hexagon"
 			icon: "cataclysm:burning_ashes"
-			title: "{modpack.quest.act5_blaze.ignis.title}"
-			description: ["{modpack.quest.act5_blaze.ignis.desc0}", "{modpack.quest.act5_blaze.ignis.desc1}", "{modpack.quest.act5_blaze.ignis.desc2}"]
-			dependencies: ["46EAEED92C84D9A4", "5F19AE3F441A8708"]
+			title: "{starcrumbs.quest.act5_blaze.ignis.title}"
+			description: ["{starcrumbs.quest.act5_blaze.ignis.desc0}", "{starcrumbs.quest.act5_blaze.ignis.desc1}", "{starcrumbs.quest.act5_blaze.ignis.desc2}"]
+			dependencies: ["3A63F1EFF4FC17FE", "18E6779527AFFB81"]
 			optional: true
-			tasks: [{ id: "641CDB931DB727CE", type: "kill", entity: "cataclysm:ignis", value: 1L }]
-			rewards: [{ id: "521FC2EB88C3318B", type: "item", item: "minecraft:ancient_debris", count: 2 }, { id: "4784BCC9C72B23FE", type: "xp_levels", xp_levels: 10 }]
+			tasks: [{ id: "722CD0A0BD902A70", type: "kill", entity: "cataclysm:ignis", value: 1L }]
+			rewards: [{ id: "1C6D099895343513", type: "item", item: "minecraft:ancient_debris", count: 2 }, { id: "507037764DB96319", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
-			id: "03C8597B35552FA5"
+			id: "74F4A409F7EDC9DA"
 			x: 12.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "minecraft:ender_eye"
-			title: "{modpack.quest.act5_blaze.eyes.title}"
-			description: ["{modpack.quest.act5_blaze.eyes.desc0}", "{modpack.quest.act5_blaze.eyes.desc1}"]
-			dependencies: ["7866490FF9944F72"]
-			tasks: [{ id: "1BC326AF3CAE5E27", type: "item", item: "minecraft:ender_eye", count: 12L }]
-			rewards: [{ id: "0BD92E74603BCCE8", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act5_blaze.eyes.title}"
+			description: ["{starcrumbs.quest.act5_blaze.eyes.desc0}", "{starcrumbs.quest.act5_blaze.eyes.desc1}"]
+			dependencies: ["60D045B34AB14E18"]
+			tasks: [{ id: "2D25201718084353", type: "item", item: "minecraft:ender_eye", count: 12L }]
+			rewards: [{ id: "3A9F849F6645CE13", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "183BFF266011052B"
+			id: "4D12236B61DA921F"
 			x: 12.0d
 			y: 7.5d
 			shape: "circle"
 			icon: "minecraft:end_portal_frame"
-			title: "{modpack.quest.act5_blaze.frames.title}"
-			description: ["{modpack.quest.act5_blaze.frames.desc0}", "{modpack.quest.act5_blaze.frames.desc1}"]
-			dependencies: ["3AEAC2261004FC11", "7866490FF9944F72", "7F998FE925AA09C8"]
-			tasks: [{ id: "4ED695B7D0F4382A", type: "item", item: "minecraft:end_portal_frame", count: 12L }]
-			rewards: [{ id: "5DD1D3B8728E8868", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.frames.title}"
+			description: ["{starcrumbs.quest.act5_blaze.frames.desc0}", "{starcrumbs.quest.act5_blaze.frames.desc1}"]
+			dependencies: ["67AFA601AF447C20", "60D045B34AB14E18", "4220503694AF140D"]
+			tasks: [{ id: "651B859955D6BB7B", type: "item", item: "minecraft:end_portal_frame", count: 12L }]
+			rewards: [{ id: "6E8A7D19DEECD413", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "12BC5466D557ED70"
+			id: "067E273F99AD79C3"
 			x: 14.5d
 			y: 6.25d
 			shape: "gear"
 			size: 2.0d
 			icon: "minecraft:end_portal_frame"
-			title: "{modpack.quest.act5_blaze.gate.title}"
-			subtitle: "{modpack.quest.act5_blaze.gate.subtitle}"
-			description: ["{modpack.quest.act5_blaze.gate.desc0}", "{modpack.quest.act5_blaze.gate.desc1}", "", "{modpack.quest.act5_blaze.gate.desc3}"]
-			dependencies: ["03C8597B35552FA5", "183BFF266011052B", "51F4500A0268A55E", "3270B3FDB0B452ED", "398240537E2B341A"]
-			tasks: [{ id: "1D7B022AF9286068", type: "checkmark" }]
-			rewards: [{ id: "6A16489C6D6C6EF5", type: "command", command: "/kubejs stages add {p} end", elevate_perms: true, team_reward: false }, { id: "6B0AEB576923A18C", type: "command", command: "/title {p} title {\"translate\":\"modpack.act5.gate\",\"color\":\"light_purple\"}", elevate_perms: true, team_reward: false }, { id: "2ED4EEACB9D334A4", type: "command", command: "/execute at {p} run playsound minecraft:block.end_portal.spawn master {p} ~ ~ ~ 1 1", elevate_perms: true, team_reward: false }, { id: "60ED129E12D135E4", type: "xp_levels", xp_levels: 10 }]
+			title: "{starcrumbs.quest.act5_blaze.gate.title}"
+			subtitle: "{starcrumbs.quest.act5_blaze.gate.subtitle}"
+			description: ["{starcrumbs.quest.act5_blaze.gate.desc0}", "{starcrumbs.quest.act5_blaze.gate.desc1}", "", "{starcrumbs.quest.act5_blaze.gate.desc3}"]
+			dependencies: ["74F4A409F7EDC9DA", "4D12236B61DA921F", "67E7B82A67EF5AFD", "5ED45E1901A7206F", "71E3F75F611EA715"]
+			tasks: [{ id: "0ECA10B821EDC4C0", type: "checkmark" }]
+			rewards: [{ id: "5F23A86A3EFFFB94", type: "command", command: "/kubejs stages add {p} end", elevate_perms: true, team_reward: false }, { id: "446C056116CC508D", type: "command", command: "/title {p} title {\"translate\":\"starcrumbs.act5.gate\",\"color\":\"light_purple\"}", elevate_perms: true, team_reward: false }, { id: "4E739237FEF75686", type: "command", command: "/execute at {p} run playsound minecraft:block.end_portal.spawn master {p} ~ ~ ~ 1 1", elevate_perms: true, team_reward: false }, { id: "26BAA4219E7B16E4", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
-			id: "0E1D809590CF5A08"
+			id: "5B013F76883EA02C"
 			x: 2.0d
 			y: 15.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "createaddition:alternator"
-			title: "{modpack.quest.act5_blaze.alternator.title}"
-			description: ["{modpack.quest.act5_blaze.alternator.desc0}", "{modpack.quest.act5_blaze.alternator.desc1}", "{modpack.quest.act5_blaze.alternator.desc2}"]
-			dependencies: ["6F80E66CAEE2EB87"]
-			tasks: [{ id: "658FAE9CB642CD33", type: "item", item: "createaddition:alternator", count: 1L }]
-			rewards: [{ id: "2675C0F6E58F1CC3", type: "item", item: "createaddition:copper_spool", count: 4 }, { id: "6A7AB28C643683F7", type: "item", item: "createaddition:connector", count: 6 }, { id: "06E099E993EF5F5E", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.alternator.title}"
+			description: ["{starcrumbs.quest.act5_blaze.alternator.desc0}", "{starcrumbs.quest.act5_blaze.alternator.desc1}", "{starcrumbs.quest.act5_blaze.alternator.desc2}"]
+			dependencies: ["001B4B4135501826"]
+			tasks: [{ id: "6CC02F39C70EE074", type: "item", item: "createaddition:alternator", count: 1L }]
+			rewards: [{ id: "0A55FC8DFD89A78A", type: "item", item: "createaddition:copper_spool", count: 4 }, { id: "79CB840D6DF17415", type: "item", item: "createaddition:connector", count: 6 }, { id: "2BCD77E9E07E8F41", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "0842CE0963EF2392"
+			id: "1A1A8142E4F7E4D2"
 			x: 4.0d
 			y: 15.0d
 			icon: "createaddition:straw"
-			title: "{modpack.quest.act5_blaze.blood_burner.title}"
-			description: ["{modpack.quest.act5_blaze.blood_burner.desc0}", "{modpack.quest.act5_blaze.blood_burner.desc1}", "{modpack.quest.act5_blaze.blood_burner.desc2}"]
-			dependencies: ["78324A4A1E088168"]
-			tasks: [{ id: "7A7E4AEC99979B10", type: "item", item: "createaddition:straw", count: 1L }]
-			rewards: [{ id: "7B0E8BF1F4F33BE5", type: "item", item: "create:blaze_cake", count: 2 }, { id: "6802D1E2095AAF0E", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.blood_burner.title}"
+			description: ["{starcrumbs.quest.act5_blaze.blood_burner.desc0}", "{starcrumbs.quest.act5_blaze.blood_burner.desc1}", "{starcrumbs.quest.act5_blaze.blood_burner.desc2}"]
+			dependencies: ["2BA8D659B40E5C49"]
+			tasks: [{ id: "3956705BA8548B7A", type: "item", item: "createaddition:straw", count: 1L }]
+			rewards: [{ id: "57FFE9AED8744249", type: "item", item: "create:blaze_cake", count: 2 }, { id: "380814C9614ECC56", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "6182C4BAA65E0219"
+			id: "33CB7CE6E59B702E"
 			x: 6.0d
 			y: 15.0d
 			shape: "circle"
 			icon: "createaddition:tesla_coil"
-			title: "{modpack.quest.act5_blaze.tesla_coil.title}"
-			description: ["{modpack.quest.act5_blaze.tesla_coil.desc0}", "{modpack.quest.act5_blaze.tesla_coil.desc1}"]
-			dependencies: ["0E1D809590CF5A08"]
+			title: "{starcrumbs.quest.act5_blaze.tesla_coil.title}"
+			description: ["{starcrumbs.quest.act5_blaze.tesla_coil.desc0}", "{starcrumbs.quest.act5_blaze.tesla_coil.desc1}"]
+			dependencies: ["5B013F76883EA02C"]
 			optional: true
-			tasks: [{ id: "0F00EB0B35771D74", type: "item", item: "createaddition:tesla_coil", count: 1L }]
-			rewards: [{ id: "08EA561432317525", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "44B964A355759DCF", type: "item", item: "createaddition:tesla_coil", count: 1L }]
+			rewards: [{ id: "73718D926A043CDF", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "769F200CFCCFAC42"
+			id: "4B3A450985A0B806"
 			x: 8.0d
 			y: 15.0d
 			icon: "create_enchantment_industry:mechanical_grindstone"
-			title: "{modpack.quest.act5_blaze.liquid_xp.title}"
-			description: ["{modpack.quest.act5_blaze.liquid_xp.desc0}", "{modpack.quest.act5_blaze.liquid_xp.desc1}", "{modpack.quest.act5_blaze.liquid_xp.desc2}"]
-			dependencies: ["6F80E66CAEE2EB87"]
-			tasks: [{ id: "2AFF83AC2F70D7C4", type: "item", item: "create_enchantment_industry:mechanical_grindstone", count: 1L }]
-			rewards: [{ id: "62DE8E2B45B92CE9", type: "item", item: "create_dragons_plus:blaze_upgrade_smithing_template", count: 1 }, { id: "25972A6B09F70413", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.liquid_xp.title}"
+			description: ["{starcrumbs.quest.act5_blaze.liquid_xp.desc0}", "{starcrumbs.quest.act5_blaze.liquid_xp.desc1}", "{starcrumbs.quest.act5_blaze.liquid_xp.desc2}"]
+			dependencies: ["001B4B4135501826"]
+			tasks: [{ id: "05F8ED321C2A48B7", type: "item", item: "create_enchantment_industry:mechanical_grindstone", count: 1L }]
+			rewards: [{ id: "57639A8DED768E0A", type: "item", item: "create_dragons_plus:blaze_upgrade_smithing_template", count: 1 }, { id: "31E965378B9A0DCE", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "6451EDB496B3E107"
+			id: "18DC57A359506BF8"
 			x: 10.0d
 			y: 15.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "create_enchantment_industry:blaze_enchanter"
-			title: "{modpack.quest.act5_blaze.blaze_enchanter.title}"
-			description: ["{modpack.quest.act5_blaze.blaze_enchanter.desc0}", "{modpack.quest.act5_blaze.blaze_enchanter.desc1}", "{modpack.quest.act5_blaze.blaze_enchanter.desc2}"]
-			dependencies: ["769F200CFCCFAC42"]
-			tasks: [{ id: "174EBC6C7D108C23", type: "item", item: "create_enchantment_industry:blaze_enchanter", count: 1L }]
-			rewards: [{ id: "2D9C2E9524CE54F9", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act5_blaze.blaze_enchanter.title}"
+			description: ["{starcrumbs.quest.act5_blaze.blaze_enchanter.desc0}", "{starcrumbs.quest.act5_blaze.blaze_enchanter.desc1}", "{starcrumbs.quest.act5_blaze.blaze_enchanter.desc2}"]
+			dependencies: ["4B3A450985A0B806"]
+			tasks: [{ id: "654AE182787A87BE", type: "item", item: "create_enchantment_industry:blaze_enchanter", count: 1L }]
+			rewards: [{ id: "09B719E98DE2B142", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "59E170E971DEDAFA"
+			id: "6E333375FE096E14"
 			x: 2.0d
 			y: 17.5d
 			shape: "circle"
 			icon: "draconicevolution:draconium_dust"
-			title: "{modpack.quest.act5_blaze.draconium_dust.title}"
-			description: ["{modpack.quest.act5_blaze.draconium_dust.desc0}", "{modpack.quest.act5_blaze.draconium_dust.desc1}", "{modpack.quest.act5_blaze.draconium_dust.desc2}"]
-			dependencies: ["724E2D550882B051"]
-			tasks: [{ id: "04E1E7FE4FA5AFC5", type: "item", item: "draconicevolution:draconium_dust", count: 8L }]
-			rewards: [{ id: "0208754B2040DD2F", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act5_blaze.draconium_dust.title}"
+			description: ["{starcrumbs.quest.act5_blaze.draconium_dust.desc0}", "{starcrumbs.quest.act5_blaze.draconium_dust.desc1}", "{starcrumbs.quest.act5_blaze.draconium_dust.desc2}"]
+			dependencies: ["0ED054AC3A085939"]
+			tasks: [{ id: "0271255A7688DD54", type: "item", item: "draconicevolution:draconium_dust", count: 8L }]
+			rewards: [{ id: "0846E2B45FC11B1E", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "5E08286403C30530"
+			id: "79FD2851FF6581E2"
 			x: 4.0d
 			y: 17.5d
 			icon: "draconicevolution:draconium_ingot"
-			title: "{modpack.quest.act5_blaze.draconium_ingot.title}"
-			description: ["{modpack.quest.act5_blaze.draconium_ingot.desc0}", "{modpack.quest.act5_blaze.draconium_ingot.desc1}"]
-			dependencies: ["59E170E971DEDAFA", "78324A4A1E088168"]
-			tasks: [{ id: "3AEFC427649899FB", type: "item", item: "draconicevolution:draconium_ingot", count: 4L }]
-			rewards: [{ id: "6D3E3A14A652AA0B", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.draconium_ingot.title}"
+			description: ["{starcrumbs.quest.act5_blaze.draconium_ingot.desc0}", "{starcrumbs.quest.act5_blaze.draconium_ingot.desc1}"]
+			dependencies: ["6E333375FE096E14", "2BA8D659B40E5C49"]
+			tasks: [{ id: "110E742845A908CE", type: "item", item: "draconicevolution:draconium_ingot", count: 4L }]
+			rewards: [{ id: "05BA2BE31083A69A", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "075D46F8723FE160"
+			id: "1E97F45D39F3A237"
 			x: 6.0d
 			y: 17.5d
 			icon: "tconstruct:pick_head"
-			title: "{modpack.quest.act5_blaze.draconium_part.title}"
-			description: ["{modpack.quest.act5_blaze.draconium_part.desc0}", "{modpack.quest.act5_blaze.draconium_part.desc1}", "{modpack.quest.act5_blaze.draconium_part.desc2}"]
-			dependencies: ["5E08286403C30530"]
-			tasks: [{ id: "3CFDA90D2E5C421F", type: "item", item: { Count: 1b, id: "tconstruct:pick_head", tag: {Material:"modpack:draconium"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "6B5F0E16C55D667E", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act5_blaze.draconium_part.title}"
+			description: ["{starcrumbs.quest.act5_blaze.draconium_part.desc0}", "{starcrumbs.quest.act5_blaze.draconium_part.desc1}", "{starcrumbs.quest.act5_blaze.draconium_part.desc2}"]
+			dependencies: ["79FD2851FF6581E2"]
+			tasks: [{ id: "27C8F5C5AD93900C", type: "item", item: { Count: 1b, id: "tconstruct:pick_head", tag: {Material:"starcrumbs:draconium"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "6FA188C3987A2B7B", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "1A9E71086269E496"
+			id: "7B78354190D9D969"
 			x: 4.0d
 			y: 20.0d
 			shape: "circle"
 			icon: "tconstruct:manyullyn_ingot"
-			title: "{modpack.quest.act5_blaze.draconium_manyullyn.title}"
-			description: ["{modpack.quest.act5_blaze.draconium_manyullyn.desc0}", "{modpack.quest.act5_blaze.draconium_manyullyn.desc1}"]
-			dependencies: ["5E08286403C30530", "6F80E66CAEE2EB87"]
+			title: "{starcrumbs.quest.act5_blaze.draconium_manyullyn.title}"
+			description: ["{starcrumbs.quest.act5_blaze.draconium_manyullyn.desc0}", "{starcrumbs.quest.act5_blaze.draconium_manyullyn.desc1}"]
+			dependencies: ["79FD2851FF6581E2", "001B4B4135501826"]
 			optional: true
-			tasks: [{ id: "6DE73458AF112D6A", type: "checkmark" }]
-			rewards: [{ id: "5CBC08E35B07601B", type: "xp_levels", xp_levels: 1 }]
+			tasks: [{ id: "1C989E38BE045C0E", type: "checkmark" }]
+			rewards: [{ id: "11C12433E0577F26", type: "xp_levels", xp_levels: 1 }]
 		}
 		{
-			id: "55E920CB3C3EA5BE"
+			id: "691923E7DC4167E0"
 			x: 2.0d
 			y: 20.0d
 			shape: "hexagon"
 			icon: "minecraft:magma_cream"
-			title: "{modpack.quest.act5_blaze.draconic_comet.title}"
-			subtitle: "{modpack.quest.act5_blaze.draconic_comet.subtitle}"
-			description: ["{modpack.quest.act5_blaze.draconic_comet.desc0}", "{modpack.quest.act5_blaze.draconic_comet.desc1}", "{modpack.quest.act5_blaze.draconic_comet.desc2}"]
-			dependencies: ["59E170E971DEDAFA"]
-			tasks: [{ id: "64D175426818206A", type: "gamestage", stage: "act5_comet_slain" }]
-			rewards: [{ id: "0064C25C957A3502", type: "item", item: "draconicevolution:draconium_dust", count: 4 }, { id: "7934E13CFB4C47C5", type: "xp_levels", xp_levels: 4 }]
+			title: "{starcrumbs.quest.act5_blaze.draconic_comet.title}"
+			subtitle: "{starcrumbs.quest.act5_blaze.draconic_comet.subtitle}"
+			description: ["{starcrumbs.quest.act5_blaze.draconic_comet.desc0}", "{starcrumbs.quest.act5_blaze.draconic_comet.desc1}", "{starcrumbs.quest.act5_blaze.draconic_comet.desc2}"]
+			dependencies: ["6E333375FE096E14"]
+			tasks: [{ id: "04D26C83F36FF4F0", type: "gamestage", stage: "act5_comet_slain" }]
+			rewards: [{ id: "3AC478F6AF735F3B", type: "item", item: "draconicevolution:draconium_dust", count: 4 }, { id: "5CA9B68BFA93FE96", type: "xp_levels", xp_levels: 4 }]
 		}
 		{
-			id: "7F998FE925AA09C8"
+			id: "4220503694AF140D"
 			x: 8.0d
 			y: 17.5d
 			shape: "rsquare"
 			size: 1.5d
 			icon: "draconicevolution:crafting_core"
-			title: "{modpack.quest.act5_blaze.fusion_altar.title}"
-			description: ["{modpack.quest.act5_blaze.fusion_altar.desc0}", "{modpack.quest.act5_blaze.fusion_altar.desc1}", "{modpack.quest.act5_blaze.fusion_altar.desc2}"]
-			dependencies: ["5E08286403C30530", "0E1D809590CF5A08", "3270B3FDB0B452ED"]
-			tasks: [{ id: "324889D3C676AFC0", type: "item", item: "draconicevolution:crafting_core", count: 1L }, { id: "086C5D4093C61467", type: "item", item: "draconicevolution:basic_crafting_injector", count: 8L }]
-			rewards: [{ id: "0DB827FE4AE65171", type: "item", item: "createaddition:connector", count: 8 }, { id: "47AE8251A8548633", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act5_blaze.fusion_altar.title}"
+			description: ["{starcrumbs.quest.act5_blaze.fusion_altar.desc0}", "{starcrumbs.quest.act5_blaze.fusion_altar.desc1}", "{starcrumbs.quest.act5_blaze.fusion_altar.desc2}"]
+			dependencies: ["79FD2851FF6581E2", "5B013F76883EA02C", "5ED45E1901A7206F"]
+			tasks: [{ id: "157083FA69A0D926", type: "item", item: "draconicevolution:crafting_core", count: 1L }, { id: "5DDB7EC78DC7196A", type: "item", item: "draconicevolution:basic_crafting_injector", count: 8L }]
+			rewards: [{ id: "2C7440CD4B18A7B2", type: "item", item: "createaddition:connector", count: 8 }, { id: "6A741F1E9DBDD55B", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "41505536947E4204"
+			id: "0A52FAABAE05B618"
 			x: 10.0d
 			y: 17.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "draconicevolution:energy_core"
-			title: "{modpack.quest.act5_blaze.energy_core.title}"
-			description: ["{modpack.quest.act5_blaze.energy_core.desc0}", "{modpack.quest.act5_blaze.energy_core.desc1}", "{modpack.quest.act5_blaze.energy_core.desc2}"]
-			dependencies: ["7F998FE925AA09C8"]
-			tasks: [{ id: "5100C2F17ADDE3A6", type: "item", item: "draconicevolution:energy_core", count: 1L }, { id: "3CD4BCE53489A816", type: "item", item: "draconicevolution:energy_core_stabilizer", count: 4L }, { id: "59BD990135EA196B", type: "item", item: "draconicevolution:energy_pylon", count: 1L }]
-			rewards: [{ id: "14B1290AE4845508", type: "item", item: "createaddition:capacitor", count: 4 }, { id: "01A29574555AAF7B", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act5_blaze.energy_core.title}"
+			description: ["{starcrumbs.quest.act5_blaze.energy_core.desc0}", "{starcrumbs.quest.act5_blaze.energy_core.desc1}", "{starcrumbs.quest.act5_blaze.energy_core.desc2}"]
+			dependencies: ["4220503694AF140D"]
+			tasks: [{ id: "61FAABA7101E4687", type: "item", item: "draconicevolution:energy_core", count: 1L }, { id: "1CA526E2B938B2EE", type: "item", item: "draconicevolution:energy_core_stabilizer", count: 4L }, { id: "4D49E4704B9148CB", type: "item", item: "draconicevolution:energy_pylon", count: 1L }]
+			rewards: [{ id: "5E80FF09712622D7", type: "item", item: "createaddition:capacitor", count: 4 }, { id: "37D8A88DB1FCADD9", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "4F0BBE789DB61FD3"
+			id: "1EBF0EC4CCA71D1E"
 			x: 12.0d
 			y: 17.5d
 			shape: "circle"
 			icon: "draconicevolution:wyvern_core"
-			title: "{modpack.quest.act5_blaze.wyvern_teaser.title}"
-			description: ["{modpack.quest.act5_blaze.wyvern_teaser.desc0}", "{modpack.quest.act5_blaze.wyvern_teaser.desc1}"]
-			dependencies: ["41505536947E4204"]
+			title: "{starcrumbs.quest.act5_blaze.wyvern_teaser.title}"
+			description: ["{starcrumbs.quest.act5_blaze.wyvern_teaser.desc0}", "{starcrumbs.quest.act5_blaze.wyvern_teaser.desc1}"]
+			dependencies: ["0A52FAABAE05B618"]
 			optional: true
-			tasks: [{ id: "689AEFAD5072CE53", type: "checkmark" }]
-			rewards: [{ id: "08CA8971412BC88C", type: "xp_levels", xp_levels: 1 }]
+			tasks: [{ id: "545EEB3B26720F12", type: "checkmark" }]
+			rewards: [{ id: "39B0C8BECD3A6996", type: "xp_levels", xp_levels: 1 }]
 		}
 		{
-			id: "5FD78AA6A18B9A8F"
+			id: "545B351A2BAC3C1C"
 			x: 10.0d
 			y: 20.0d
 			shape: "circle"
 			icon: "draconicevolution:basic_wireless_crystal"
-			title: "{modpack.quest.act5_blaze.wireless_power.title}"
-			description: ["{modpack.quest.act5_blaze.wireless_power.desc0}", "{modpack.quest.act5_blaze.wireless_power.desc1}"]
-			dependencies: ["41505536947E4204"]
+			title: "{starcrumbs.quest.act5_blaze.wireless_power.title}"
+			description: ["{starcrumbs.quest.act5_blaze.wireless_power.desc0}", "{starcrumbs.quest.act5_blaze.wireless_power.desc1}"]
+			dependencies: ["0A52FAABAE05B618"]
 			optional: true
-			tasks: [{ id: "1FF10452EEB21E00", type: "item", item: "draconicevolution:crystal_binder", count: 1L }, { id: "1FFFD0F33D55251D", type: "item", item: "draconicevolution:basic_wireless_crystal", count: 1L }]
-			rewards: [{ id: "44CBA54D3602B26C", type: "item", item: "draconicevolution:basic_relay_crystal", count: 2 }, { id: "1CEF765AFB2944C9", type: "xp_levels", xp_levels: 3 }]
+			tasks: [{ id: "62FC6D640D5485AD", type: "item", item: "draconicevolution:crystal_binder", count: 1L }, { id: "1BC59500BBFCD800", type: "item", item: "draconicevolution:basic_wireless_crystal", count: 1L }]
+			rewards: [{ id: "21190780D5D654A6", type: "item", item: "draconicevolution:basic_relay_crystal", count: 2 }, { id: "5139EB227619AA30", type: "xp_levels", xp_levels: 3 }]
 		}
 	]
 	quest_links: [ ]

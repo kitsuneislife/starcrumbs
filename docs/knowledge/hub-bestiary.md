@@ -48,7 +48,7 @@ Tier rewards are raw materials of the same mob (iron, copper, bone meal, string,
 | Maledictus, Leviathan | L_Ender's Cataclysm | 6 | The Frosted Prison and The Abyssal Rift gateways (D-345) | Do not melt | Each gate pays a void core |
 | Watcher, prowler | L_Ender's Cataclysm | 6 | Ascension extras (D-352) | Do not melt | |
 
-Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `modpack:entity_melting/creatures/<id>`). The Friends & Foes illusioner joins `forge:illagers` and the moobloom `tconstruct:meltable/farm_animals`, so both melt like their vanilla kin. Gate-only creatures (trial minions and bosses) do not melt: their gate pays (D-066).
+Melting recipes live in `kubejs/server_scripts/creatures_melting.js` (ids `starcrumbs:entity_melting/creatures/<id>`). The Friends & Foes illusioner joins `forge:illagers` and the moobloom `tconstruct:meltable/farm_animals`, so both melt like their vanilla kin. Gate-only creatures (trial minions and bosses) do not melt: their gate pays (D-066).
 
 ## Boss roster (Q4)
 
@@ -130,7 +130,7 @@ Q3 (2026-12-14, D-430 to D-433; [notes](research/notes/2026-12-14-q3-gateways.md
 | Gate removed without failing (completed, `/kill`, its data deleted) | Its remaining or untracked wave mobs stay, persistent, with their boss bars | Orphan sweep within the leash plus 16 blocks, next tick (D-432) |
 | Endless gate (Ascension) | Ends only by failing | No refund; Littlestar names the waves cleared |
 
-**Second chance (D-431).** `gates_resilience.js` notes which pearl opened a gate (the summoner still holds it when `GateEvent$Opened` fires). On `GateEvent$Failed`: a gate that cleared no wave paid nothing, so the same pearl comes back; a fresh pearl that fails later comes back as a second-chance pearl (`modpack_second_chance:1b`, an aqua lore line); a second-chance pearl that fails is spent. A gate opened by command or in creative refunds nothing. The pearl goes into the summoner's inventory (or the closest player's within 50 blocks), or, if no player is there, drops at the gate 100 ticks later with no despawn, after the failure's lightning and explosion. Littlestar says one quiet line. A pearl that keeps its `gateway` tag still opens its gate, passes the Fellowship check and matches partial-NBT recipes.
+**Second chance (D-431).** `gates_resilience.js` notes which pearl opened a gate (the summoner still holds it when `GateEvent$Opened` fires). On `GateEvent$Failed`: a gate that cleared no wave paid nothing, so the same pearl comes back; a fresh pearl that fails later comes back as a second-chance pearl (`starcrumbs_second_chance:1b`, an aqua lore line); a second-chance pearl that fails is spent. A gate opened by command or in creative refunds nothing. The pearl goes into the summoner's inventory (or the closest player's within 50 blocks), or, if no player is there, drops at the gate 100 ticks later with no despawn, after the failure's lightning and explosion. Littlestar says one quiet line. A pearl that keeps its `gateway` tag still opens its gate, passes the Fellowship check and matches partial-NBT recipes.
 
 **Not softlocks, but costly** [inferred]: the Last Gate key spends the Gauntlet of Guard; more come from other Ruined Citadels in the outer End. Witherite comes only from the Harbinger (Last Gate, Ascension wave 15), and each Ascension pearl takes one of the nine a Harbinger block gives; a long string of short Ascension runs needs another Last Gate.
 

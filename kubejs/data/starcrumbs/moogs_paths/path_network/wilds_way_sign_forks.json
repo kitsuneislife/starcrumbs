@@ -1,0 +1,11 @@
+{
+  "path_type": "starcrumbs:trail_meadow",
+  "biomes": "#starcrumbs:wilds",
+  "structure_sets": ["starcrumbs:meadow_roadside", "starcrumbs:pebbles"],
+  "feature_decorator_sets": ["starcrumbs:grass_tufts"],
+  "bush_decorator_sets": [],
+  "origin": {
+    "structure_set": "supplementaries:way_signs",
+    "path_count": 3
+  }
+}

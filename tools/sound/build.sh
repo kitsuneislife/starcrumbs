@@ -6,8 +6,8 @@
 set -euo pipefail
 root="${1:-.}"
 python3 "$root/tools/sound/star_voice.py" "$root"
-for wav in "$root"/kubejs/assets/modpack/sounds/star/*.wav; do
+for wav in "$root"/kubejs/assets/starcrumbs/sounds/star/*.wav; do
   sox "$wav" -C 5 "${wav%.wav}.ogg"
   rm "$wav"
 done
-ls -l "$root"/kubejs/assets/modpack/sounds/star/
+ls -l "$root"/kubejs/assets/starcrumbs/sounds/star/

@@ -1,58 +1,58 @@
 // Script text of lote L13 (P10, Act 3 logistics), merged by tools/build-quests.ps1.
 {
   // The Slime Moon (kubejs/server_scripts/act3_slime_moon.js).
-  "modpack.act3.slime_moon.king": { "en": "King Slime", "pt": "Rei Slime" },
-  "modpack.act3.slime_moon.rise": {
+  "starcrumbs.act3.slime_moon.king": { "en": "King Slime", "pt": "Rei Slime" },
+  "starcrumbs.act3.slime_moon.rise": {
     "en": "The Slime Moon rises! A King Slime wakes on every farm.",
     "pt": "A Lua de Slime nasceu! Um Rei Slime acorda em cada fazenda."
   },
-  "modpack.act3.slime_moon.near": {
+  "starcrumbs.act3.slime_moon.near": {
     "en": "The slimy grass trembles. Something big is coming!",
     "pt": "A grama de slime treme. Algo grande vem aí!"
   },
-  "modpack.act3.slime_moon.fallen": {
+  "starcrumbs.act3.slime_moon.fallen": {
     "en": "%s brought down a King Slime!",
     "pt": "%s derrubou um Rei Slime!"
   },
 
   // Purpose tooltips (kubejs/client_scripts/act3_purpose.js).
-  "modpack.purpose.act3.track": {
+  "starcrumbs.purpose.act3.track": {
     "en": "Act 3: livingrock slab (pure daisy), then a pig iron nugget and an iron or zinc nugget in a deployer, then a press.",
     "pt": "Ato 3: laje de rocha viva (margarida pura), depois uma pepita de ferro-porco e uma de ferro ou zinco no implantador, depois a prensa."
   },
-  "modpack.purpose.act3.precision_mechanism": {
+  "starcrumbs.purpose.act3.precision_mechanism": {
     "en": "Act 3: its last deployer step takes a manasteel nugget (Botania mana pool).",
     "pt": "Ato 3: o último passo no implantador pede uma pepita de aço-mana (poço de mana do Botania)."
   },
-  "modpack.purpose.act3.runic_altar": {
+  "starcrumbs.purpose.act3.runic_altar": {
     "en": "Act 3: wired with a Create electron tube (rose quartz from the mana pool).",
     "pt": "Ato 3: ligado com um tubo de elétron do Create (quartzo rosa do poço de mana)."
   },
-  "modpack.purpose.act3.pig_iron_nugget": {
+  "starcrumbs.purpose.act3.pig_iron_nugget": {
     "en": "Used for: train track (one nugget per track).",
     "pt": "Serve para: trilho de trem (uma pepita por trilho)."
   },
-  "modpack.purpose.act3.manasteel_nugget": {
+  "starcrumbs.purpose.act3.manasteel_nugget": {
     "en": "Used for: precision mechanisms (train controls, factory gauge, mechanical arm).",
     "pt": "Serve para: mecanismos de precisão (controles de trem, controlador de estoque, braço mecânico)."
   },
-  "modpack.purpose.act3.livingrock_slab": {
+  "starcrumbs.purpose.act3.livingrock_slab": {
     "en": "Used for: train track sleepers.",
     "pt": "Serve para: dormentes de trilho de trem."
   },
-  "modpack.purpose.act3.electron_tube": {
+  "starcrumbs.purpose.act3.electron_tube": {
     "en": "Used for: the runic altar, track signals, brass machines.",
     "pt": "Serve para: o altar rúnico, sinais de trem, máquinas de latão."
   },
-  "modpack.purpose.act3.slime_crystal": {
+  "starcrumbs.purpose.act3.slime_crystal": {
     "en": "Used for: earthslime and skyslime Tinkers materials, the sky staff",
     "pt": "Serve para: materiais slime-da-terra e slime-do-céu do Tinkers, o cajado do céu"
   },
-  "modpack.purpose.act3.slime_crystal.how": {
+  "starcrumbs.purpose.act3.slime_crystal.how": {
     "en": "A King Slime drops them under the Slime Moon.",
     "pt": "O Rei Slime deixa cair sob a Lua de Slime."
   },
-  "modpack.purpose.act3.postbox": {
+  "starcrumbs.purpose.act3.postbox": {
     "en": "Place it near a train station: trains carry packages addressed to other stations.",
     "pt": "Coloque perto de uma estação de trem: os trens levam pacotes endereçados a outras estações."
   }

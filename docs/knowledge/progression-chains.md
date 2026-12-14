@@ -43,7 +43,7 @@ Read each line as "product of mod A → what it unlocks in mod B". The act is th
 - P11 (L23): act 4 blaze rods and advanced key → Market act 4 row (D-232).
 
 ## Act 5: Blaze ([act5-blaze.md](act5-blaze.md#progression-chains), L15)
-- Tinkers blazing blood (1500 °C) → the only fuel that melts draconium → Tinkers material `modpack:draconium`.
+- Tinkers blazing blood (1500 °C) → the only fuel that melts draconium → Tinkers material `starcrumbs:draconium`.
 - Crafts & Additions alternators → Draconic fusion injectors → the 12 End portal frames (also a Botania terrasteel ingot and a Create precision mechanism).
 - C&A accumulator → Draconic energy core → Market 100 M FE contract and Workshop Power Bank.
 - Molten draconium → manyullyn without ancient debris.
@@ -56,7 +56,7 @@ Read each line as "product of mod A → what it unlocks in mod B". The act is th
 ## Act 6: End ([act6-end.md](act6-end.md), L16)
 - Dragon kill (heart + draconium dust) → awakened draconium by fusion.
 - End city shulker shells → wyvern core → wyvern injectors → the awakening tier.
-- Awakened draconium + blazing blood → Tinkers material `modpack:awakened_draconium`.
+- Awakened draconium + blazing blood → Tinkers material `starcrumbs:awakened_draconium`.
 - Awakened draconium → the Last Gate key (D-161).
 - Chaos Guardian → chaos shards → chaotic injector and core → Draconic reactor stabilizers and the Tinkers Chaotic modifier.
 - AE2 autocrafting → draconic cores in bulk → Workshop "The Fusion Line" (D-162).

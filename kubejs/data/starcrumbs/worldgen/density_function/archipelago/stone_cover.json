@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": "starcrumbs:archipelago/stone_gate",
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": "starcrumbs:archipelago/stone_r",
+      "argument2": { "type": "minecraft:add", "argument1": 1.0, "argument2": { "type": "minecraft:mul", "argument1": -1.0, "argument2": { "type": "moredfs:sqrt", "argument": "starcrumbs:archipelago/stone_u" } } }
+    }
+  }
+}

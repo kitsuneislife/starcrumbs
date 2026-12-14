@@ -4,7 +4,7 @@ Draws the album pieces the quest book chapter "album" places (see
 tools/album/album.ps1): the paper page card, the page ribbon, the empty slot,
 the secret slot and the gold sticker the item icon sits on.
   uv run --with pillow tools/art/album_art.py [repo_root]
-Outputs: kubejs/assets/modpack/textures/gui/album/*.png and a preview sheet in
+Outputs: kubejs/assets/starcrumbs/textures/gui/album/*.png and a preview sheet in
 tools/art/out/album_preview.png (git-ignored).
 """
 import math
@@ -14,7 +14,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2]
-OUT = ROOT / "kubejs" / "assets" / "modpack" / "textures" / "gui" / "album"
+OUT = ROOT / "kubejs" / "assets" / "starcrumbs" / "textures" / "gui" / "album"
 
 # The star's palette (sky_art.py star_glyph) plus paper and ribbon tones.
 GOLD_HI, GOLD, GOLD_LO, BROWN = "fff4a0", "ffd23a", "e09a1c", "6b3a0c"

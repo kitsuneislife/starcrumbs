@@ -1,0 +1,31 @@
+{
+  "structures": [
+    {
+      "nbt": "starcrumbs:paths/lantern_post_cherry",
+      "rotation": "random",
+      "weight": 8,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nbt": "starcrumbs:paths/bench_oak",
+      "rotation": "random",
+      "weight": 1,
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "placement": "interval",
+  "spacing": 16,
+  "spacing_variance": 8,
+  "flatness_tolerance": 3,
+  "terrain_adjustment": "beard_thin",
+  "side_offset": 2
+}
+

@@ -8,7 +8,7 @@
 //      stays closed for the whole island until the next summer.
 //    - chat notes when summer, late autumn and winter begin.
 // The loop also writes the sub-season and the summer count to the scoreboard
-// objective modpack_l6, which tools/tests/act2.txt reads.
+// objective starcrumbs_l6, which tools/tests/act2.txt reads.
 let A2L_SeasonHelper = Java.loadClass('sereneseasons.api.season.SeasonHelper')
 let A2L_Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 let A2L_INTERVAL = 100
@@ -24,10 +24,10 @@ ServerEvents.recipes(event => {
     G: 'minecraft:gold_ingot',
     E: 'minecraft:ender_pearl',
     M: 'minecraft:emerald'
-  }).id('modpack:gates/waystones/warp_stone')
+  }).id('starcrumbs:gates/waystones/warp_stone')
   event.remove({ id: 'waystones:warp_dust' })
   event.shapeless('4x waystones:warp_dust', ['minecraft:ender_pearl', 'minecraft:gold_nugget'])
-    .id('modpack:gates/waystones/warp_dust')
+    .id('starcrumbs:gates/waystones/warp_dust')
 
   // ------------------------------------------------ Tinkers' Levelling Addon
   // Improvable lets a tool or armor piece earn XP and level up. The stock
@@ -50,7 +50,7 @@ ServerEvents.recipes(event => {
     level: 1,
     allow_crystal: true,
     result: 'tinkerslevellingaddon:improvable'
-  }).id('modpack:gates/tinkerslevellingaddon/improvable')
+  }).id('starcrumbs:gates/tinkerslevellingaddon/improvable')
 
   // ------------------------------------------------------- Create Connected
   // The control chip assembly drops nether quartz (act 4) as a salvage
@@ -77,11 +77,11 @@ ServerEvents.recipes(event => {
       { type: 'create:deploying', ingredients: [{ item: chip }, { item: 'minecraft:redstone' }], results: [{ item: chip }] },
       { type: 'create:pressing', ingredients: [{ item: chip }], results: [{ item: chip }] }
     ]
-  }).id('modpack:create_connected/control_chip')
+  }).id('starcrumbs:create_connected/control_chip')
 })
 
 ServerEvents.loaded(event => {
-  event.server.runCommandSilent('scoreboard objectives add modpack_l6 dummy')
+  event.server.runCommandSilent('scoreboard objectives add starcrumbs_l6 dummy')
 })
 
 function a2lIsland(server, player) {
@@ -124,14 +124,14 @@ function a2lSeasonTick(server) {
     data.putString('act2SubSeason', subName)
     let note = null
     if (last != '') {
-      if (subName == 'EARLY_SUMMER') note = 'modpack.act2.summer_rush.open'
-      else if (subName == 'LATE_AUTUMN') note = 'modpack.act2.frost_warning'
-      else if (subName == 'EARLY_WINTER') note = 'modpack.act2.winter'
+      if (subName == 'EARLY_SUMMER') note = 'starcrumbs.act2.summer_rush.open'
+      else if (subName == 'LATE_AUTUMN') note = 'starcrumbs.act2.frost_warning'
+      else if (subName == 'EARLY_WINTER') note = 'starcrumbs.act2.winter'
     }
     if (note != null) server.players.forEach(p => global.littleStar.say(p, note))
   }
-  server.runCommandSilent(`scoreboard players set #subseason modpack_l6 ${sub.ordinal()}`)
-  server.runCommandSilent(`scoreboard players set #summers modpack_l6 ${serial}`)
+  server.runCommandSilent(`scoreboard players set #subseason starcrumbs_l6 ${sub.ordinal()}`)
+  server.runCommandSilent(`scoreboard players set #summers starcrumbs_l6 ${serial}`)
 
   let claims = a2lRushClaims(server)
   server.players.forEach(p => {

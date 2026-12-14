@@ -46,7 +46,7 @@ As in P10, with new numbers:
 - Orchestrator only: `docs/status.md`, `docs/index.md`, `docs/roadmap.md`, `CHANGELOG.md`, `docs/log/`, this charter, `progression-chains.md` (lotes report chain lines; the orchestrator compiles them).
 
 ## Purpose tooltip pattern (D-106, paste into every brief)
-Locked items: one gold line "Act N: how to unlock it". Intermediates: one dark aqua line "Used for: ...". Hidden mechanics: a JEI information page, or a gray tooltip line when short. Portuguese: "Ato N:" and "Serve para:"; the End is "Fim", ender items "do Ender", Draconic items "draconium". Keys `modpack.purpose.act<N>.*` and `modpack.jei.act<N>.*`, one client script per act.
+Locked items: one gold line "Act N: how to unlock it". Intermediates: one dark aqua line "Used for: ...". Hidden mechanics: a JEI information page, or a gray tooltip line when short. Portuguese: "Ato N:" and "Serve para:"; the End is "Fim", ender items "do Ender", Draconic items "draconium". Keys `starcrumbs.purpose.act<N>.*` and `starcrumbs.jei.act<N>.*`, one client script per act.
 
 ## Gates
 As in P10: `pwsh tools/build-quests.ps1`, `packwiz refresh`, `pwsh tools/smoke-server.ps1 -AcceptEula -Fresh -Dump -Tests` (one server at a time; the script queues on a mutex), then `pwsh tools/audit/audit.ps1`: 0 crashes, 0 ERROR/FATAL lines, all tests pass, 0 skips, 0 late or unreachable items, 0 unmapped recipe types. In a worktree, copy `run/cache` from the main checkout before the first `-Fresh` run.

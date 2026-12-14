@@ -3,7 +3,7 @@
 // ------------------------------------------------------------ Act 3 gates
 // Mowzie's bosses do not generate in a void world (config/mowziesmobs-
 // common.toml lists no biomes); they come through gateways instead
-// (kubejs/data/modpack/gateways), summoned with Act 3 materials (D-067).
+// (kubejs/data/starcrumbs/gateways), summoned with Act 3 materials (D-067).
 ServerEvents.recipes(event => {
   // The Wrought Chamber: the Ferrous Wroughtnaut, an iron knight hurt only
   // from behind, after its axe swing. Brass and iron call it.
@@ -16,8 +16,8 @@ ServerEvents.recipes(event => {
       S: { item: 'tconstruct:slimesteel_ingot' }
     },
     result: { item: 'gateways:gate_pearl' },
-    gateway: 'modpack:wrought_chamber'
-  }).id('modpack:act3/gate_wrought_chamber')
+    gateway: 'starcrumbs:wrought_chamber'
+  }).id('starcrumbs:act3/gate_wrought_chamber')
 
   // The Frozen Throne: strays, then the Frostmaw. Winter calls it: blue ice,
   // snow and the totem an iceologer leaves behind.
@@ -30,8 +30,8 @@ ServerEvents.recipes(event => {
       T: { item: 'friendsandfoes:totem_of_freezing' }
     },
     result: { item: 'gateways:gate_pearl' },
-    gateway: 'modpack:frozen_throne'
-  }).id('modpack:act3/gate_frozen_throne')
+    gateway: 'starcrumbs:frozen_throne'
+  }).id('starcrumbs:act3/gate_frozen_throne')
 
   // ---------------------------------------------------------- Creature gear
   // Mutant skeleton armor is boss-grade gear from an act 4 mob; like the

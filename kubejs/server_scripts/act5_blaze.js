@@ -22,7 +22,7 @@ function act5SyncEndStage(server, player) {
     if (!opened.contains(id)) opened.putBoolean(id, true)
   } else if (opened.contains(id)) {
     player.stages.add(ACT5_END_STAGE)
-    global.littleStar.say(player, 'modpack.end.opened')
+    global.littleStar.say(player, 'starcrumbs.end.opened')
   }
 }
 
@@ -62,7 +62,7 @@ ServerEvents.recipes(event => {
       { fluid: 'minecraft:lava', amount: 100 }
     ],
     results: [{ fluid: 'tconstruct:blazing_blood', amount: 250 }]
-  }).id('modpack:act5/blood_calls_blood')
+  }).id('starcrumbs:act5/blood_calls_blood')
 
   // Ichor without Nether islands: earth slime steeped in blazing blood.
   // Opens cinderslime (gold + ichor + scorched stone).
@@ -74,7 +74,7 @@ ServerEvents.recipes(event => {
       { fluidTag: 'tconstruct:blazing_blood', amount: 50 }
     ],
     results: [{ fluid: 'tconstruct:ichor', amount: 250 }]
-  }).id('modpack:act5/ichor_from_blood')
+  }).id('starcrumbs:act5/ichor_from_blood')
 
   // P11-L23 (D-228): bloodshroom without Nether islands, so blazewood (a
   // Tinkers wood cast from bloodshroom planks and blazing blood) can be made.
@@ -84,12 +84,12 @@ ServerEvents.recipes(event => {
     type: 'create:filling',
     ingredients: [{ item: 'tconstruct:earth_slime_grass_seeds' }, { fluidTag: 'tconstruct:ichor', amount: 250 }],
     results: [{ item: 'tconstruct:blood_slime_grass_seeds' }]
-  }).id('modpack:act5/blood_seeds_from_ichor')
+  }).id('starcrumbs:act5/blood_seeds_from_ichor')
   event.custom({
     type: 'create:filling',
     ingredients: [{ item: 'tconstruct:earth_slime_sapling' }, { fluidTag: 'tconstruct:ichor', amount: 250 }],
     results: [{ item: 'tconstruct:blood_slime_sapling' }]
-  }).id('modpack:act5/bloodshroom_from_ichor')
+  }).id('starcrumbs:act5/bloodshroom_from_ichor')
 
   // Knightslime before the End: sky slime and molten ender stand in for ender
   // slime (an Act VI resource), at a hotter forge than the stock alloy.
@@ -103,9 +103,9 @@ ServerEvents.recipes(event => {
     ],
     result: { fluid: 'tconstruct:molten_knightslime', amount: 180 },
     temperature: 1150
-  }).id('modpack:act5/knightslime_from_sky')
+  }).id('starcrumbs:act5/knightslime_from_sky')
 
-  // Gate pearls for the two Act V gateways (kubejs/data/modpack/gateways).
+  // Gate pearls for the two Act V gateways (kubejs/data/starcrumbs/gateways).
   event.custom({
     type: 'gateways:gate_recipe',
     pattern: ['MCM', 'CBC', 'MCM'],
@@ -115,8 +115,8 @@ ServerEvents.recipes(event => {
       B: { item: 'tconstruct:blazing_blood_bucket' }
     },
     result: { item: 'gateways:gate_pearl' },
-    gateway: 'modpack:magma_tide'
-  }).id('modpack:act5/gate_magma_tide')
+    gateway: 'starcrumbs:magma_tide'
+  }).id('starcrumbs:act5/gate_magma_tide')
 
   event.custom({
     type: 'gateways:gate_recipe',
@@ -128,8 +128,8 @@ ServerEvents.recipes(event => {
       B: { item: 'tconstruct:blazing_blood_bucket' }
     },
     result: { item: 'gateways:gate_pearl' },
-    gateway: 'modpack:ancient_forge'
-  }).id('modpack:act5/gate_ancient_forge')
+    gateway: 'starcrumbs:ancient_forge'
+  }).id('starcrumbs:act5/gate_ancient_forge')
 
   // P11-L21 (D-204): Botania's terrasteel and elementium gear leaves the pack;
   // Tinkers carries their effects as modifiers (list and reasons in
@@ -179,10 +179,10 @@ ServerEvents.commandRegistry(event => {
         byId(id).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
         return found
       }
-      check('the draconium core has a mana diamond at its heart', () => holds('modpack:act5/draconium_core', 'botania:mana_diamond') &&
-        !holds('modpack:act5/draconium_core', 'minecraft:diamond'))
+      check('the draconium core has a mana diamond at its heart', () => holds('starcrumbs:act5/draconium_core', 'botania:mana_diamond') &&
+        !holds('starcrumbs:act5/draconium_core', 'minecraft:diamond'))
       check('the energy pylon taps a crafts and additions large connector', () => !has('draconicevolution:machines/energy_pylon') &&
-        holds('modpack:act5/energy_pylon', 'createaddition:large_connector'))
+        holds('starcrumbs:act5/energy_pylon', 'createaddition:large_connector'))
       results.forEach(line => server.runCommandSilent(`say ${line}`))
       return 1
     })))

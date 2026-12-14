@@ -1,0 +1,16 @@
+{
+  "path_type": "starcrumbs:trail_snowy",
+  "biomes": "#starcrumbs:paths/snowy",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "starcrumbs:snowy_roadside",
+    "starcrumbs:signs_spruce",
+    "starcrumbs:pebbles"
+  ],
+  "feature_decorator_sets": [],
+  "bush_decorator_sets": [
+    "starcrumbs:spruce_bushes"
+  ]
+}
+

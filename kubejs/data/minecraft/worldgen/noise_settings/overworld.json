@@ -39,7 +39,7 @@
       "xz_scale": 0.33,
       "y_scale": 0.0
     },
-    "continents": "modpack:archipelago/continents",
+    "continents": "starcrumbs:archipelago/continents",
     "erosion": {
       "type": "minecraft:flat_cache",
       "argument": {
@@ -52,7 +52,7 @@
         "y_scale": 0.0
       }
     },
-    "depth": "modpack:archipelago/depth",
+    "depth": "starcrumbs:archipelago/depth",
     "ridges": {
       "type": "minecraft:flat_cache",
       "argument": {
@@ -72,7 +72,7 @@
       "from_value": 1.0,
       "to_value": -1.0
     },
-    "final_density": "modpack:archipelago/final_density",
+    "final_density": "starcrumbs:archipelago/final_density",
     "vein_toggle": 0.0,
     "vein_ridged": 0.0,
     "vein_gap": 0.0
@@ -191,7 +191,7 @@
         "type": "minecraft:condition",
         "if_true": {
           "type": "minecraft:noise_threshold",
-          "noise": "modpack:archipelago/islands",
+          "noise": "starcrumbs:archipelago/islands",
           "min_threshold": 0.3,
           "max_threshold": 1000.0
         },
@@ -214,7 +214,7 @@
                 "type": "minecraft:condition",
                 "if_true": {
                   "type": "minecraft:noise_threshold",
-                  "noise": "modpack:archipelago/rivers",
+                  "noise": "starcrumbs:archipelago/rivers",
                   "min_threshold": -0.025,
                   "max_threshold": 0.025
                 },
@@ -300,7 +300,7 @@
                 "type": "minecraft:condition",
                 "if_true": {
                   "type": "minecraft:noise_threshold",
-                  "noise": "modpack:archipelago/rivers",
+                  "noise": "starcrumbs:archipelago/rivers",
                   "min_threshold": -0.04,
                   "max_threshold": 0.04
                 },

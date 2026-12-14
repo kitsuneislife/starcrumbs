@@ -25,11 +25,11 @@ The act starts when the act 3 gate unseals the portal (D-010). The Nether is rea
 ## Blazing blood split (D-021)
 Blazing blood (1500 degrees) opens manyullyn, hepatizon and queen's slime, which belong to act 5, but blazes are everywhere in act 4. So:
 - Tinkers' blaze entity melting and blaze head melting are removed.
-- `modpack:blazing_heart` (KubeJS item) melts into 250 mB of blazing blood at 900 degrees, so lava melts the first one.
+- `starcrumbs:blazing_heart` (KubeJS item) melts into 250 mB of blazing blood at 900 degrees, so lava melts the first one.
 - A blaze drops a heart only when a player with the stage `blaze` kills it (`EntityEvents.death`).
 - The audit lists the heart as an act 5 source (`tools/audit/progression.jsonc`). No Gateway, dungeon or boss loot table holds blazing blood or the heart [measured in the jars].
 
-Act 5 (L3) builds on exactly two names: the item `modpack:blazing_heart` and the stage `blaze`.
+Act 5 (L3) builds on exactly two names: the item `starcrumbs:blazing_heart` and the stage `blaze`.
 
 ## Gate: the Nether wakes (D-022)
 The team forges a **Wakening Ember** (shaped: ignitium ingot from Ignis, four amethyst bronze ingots, two cobalt ingots, a ghast tear, crying obsidian) and uses it on a blaze spawner in a fortress. The script checks the dimension and the spawner's entity, stores the island in the server's persistent data (`blazeIslands`), grants `blaze` to every online member of the island and to the others at their next login, and answers with lightning, a title and four blazes. A second ember on an awake island is refused and not used up. Players with no island (or on the spawn island) wake only themselves.
@@ -69,13 +69,13 @@ Quests: the act 4 fortress and boss texts now name the new fortress, the burning
 Checked (2026-12-12): `/dungeons selftest` in `tools/tests/act4.txt` rolls each advanced table 200 times (items, no act 5+ item, an artifact), puts rare affixes on a random Tinkers pickaxe and rebuilds its stats, checks the spell recipes and the Artifacts game rules. Gate: `build-quests` 11 chapters, 236 quests; smoke `-Fresh -Dump -Tests` Done, 0 crashes, 0 ERROR/FATAL, 55 TEST PASS, 0 fail; audit 0 skips, 0 late or unreachable, 0 unmapped [measured]. The audit cannot read Create sequenced assembly steps, so three Create: Wizardry recipes are in `tools/audit/progression.d/l8.jsonc` ignore_recipes with their real inputs noted. Not testable from the console: Artifacts curios rendering, fortress visuals, AzureLib models, Create: Wizardry blocks in use, boss drops in a real fight [unverified in game].
 
 ## Expansion (P10, L14)
-Lote L14 of P10 ([expansion-p10.md](expansion-p10.md)) made magic a tech input: Botania, Create: Wizardry, Construct's Casting, Iron's Spells, Apotheosis and Mystical Agriculture now feed each other and Tinkers, and gear that outclassed Tinkers is gone. No mod added (D-142). Research and depth audit: [research/notes/2026-12-12-p10-l14-act4-magic-tech.md](research/notes/2026-12-12-p10-l14-act4-magic-tech.md). Code: `kubejs/server_scripts/act4_magic_tech.js`, `act4_convergence.js`, `kubejs/client_scripts/act4_purpose.js`, `kubejs/data/modpack/loot_modifiers/act4_fortress_magic.json`.
+Lote L14 of P10 ([expansion-p10.md](expansion-p10.md)) made magic a tech input: Botania, Create: Wizardry, Construct's Casting, Iron's Spells, Apotheosis and Mystical Agriculture now feed each other and Tinkers, and gear that outclassed Tinkers is gone. No mod added (D-142). Research and depth audit: [research/notes/2026-12-12-p10-l14-act4-magic-tech.md](research/notes/2026-12-12-p10-l14-act4-magic-tech.md). Code: `kubejs/server_scripts/act4_magic_tech.js`, `act4_convergence.js`, `kubejs/client_scripts/act4_purpose.js`, `kubejs/data/starcrumbs/loot_modifiers/act4_fortress_magic.json`.
 
 | Chain | Enforced by | Quest |
 |---|---|---|
-| Mana powder (Botania) → liquid mana (heated Create mixer, D-135) | `modpack:act4/mana_from_powder` replaces `create_wizardry:mixing/mana` | `mana_powder`, `liquid_mana` |
-| Liquid mana + molten cobalt + molten arcanium → molten mithril → upgrade orbs, Wizardry ring nuggets, mithril Tinkers parts (D-136) | `modpack:act4/mithril_alloy`, `/mithril_material` (950 degrees), `/wizardry_mithril_nuggets` (saw) | `mithril`, `upgrade_orb`, `mithril_tools` |
-| Rare / epic material (salvaged affixed gear) → imperium / supremium essence → gold seeds, top farmland (D-137) | `modpack:act4/imperium_essence`, `/supremium_essence` replace MA's | `rare_salvage`, `imperium`, `supremium`, `dungeons/epic_salvage` |
+| Mana powder (Botania) → liquid mana (heated Create mixer, D-135) | `starcrumbs:act4/mana_from_powder` replaces `create_wizardry:mixing/mana` | `mana_powder`, `liquid_mana` |
+| Liquid mana + molten cobalt + molten arcanium → molten mithril → upgrade orbs, Wizardry ring nuggets, mithril Tinkers parts (D-136) | `starcrumbs:act4/mithril_alloy`, `/mithril_material` (950 degrees), `/wizardry_mithril_nuggets` (saw) | `mithril`, `upgrade_orb`, `mithril_tools` |
+| Rare / epic material (salvaged affixed gear) → imperium / supremium essence → gold seeds, top farmland (D-137) | `starcrumbs:act4/imperium_essence`, `/supremium_essence` replace MA's | `rare_salvage`, `imperium`, `supremium`, `dungeons/epic_salvage` |
 
 - **Trims (D-138).** Every Mystical Agriculture gear and augment recipe and Iron's crafted melee weapons are removed and hidden in JEI.
 - **Event: the Arcane Convergence (D-139).** New-moon nights (moon phase 4; the full moon belongs to the L13 Slime Moon), announced; monster kills drop arcane essence (1 in 3); the repeatable `convergence` quest pays 4 arcane salvage once per island per moon through `/act4 convergence_claim`. No mob or block is touched.
@@ -93,7 +93,7 @@ Lote L20 of P11 ([expansion-p11.md](expansion-p11.md)) reviewed the act as a pla
 - **Trims.** Iron's magehunter and keeper flamberge, Mystical Agriculture's diamond sickle, diamond scythe and unattuned augment (D-194).
 - **Links (D-196).** Botania livingrock → infusion pedestal; Tinkers cobalt ingot → simple reforging table; Botania mana diamond → arcane anvil (crafting and the Wizardry assembly).
 - **Quests (D-198).** New: `inscription` (writing spells), `arcane_anvil` (where upgrade orbs go), optional `spellbook` (a Construct's Casting grimoire; Iron's runes and orbs as Tinkers modifiers). `netherite` is required now, since the flame eye takes its scrap. Text fixes: arcane salvage blasts into mithril scrap (its melting is 1175 degrees, act 5), soul jars are idle, pedestals take livingrock. The chapter has 43 quests.
-- **Purpose text (D-197).** Keys `modpack.purpose.act4.*` and `modpack.jei.act4.*` in `tools/strings.d/l20.jsonc`; new lines on cobalt, budding amethyst, mithril scrap, cinder essence, prosperity shard and soulstone; JEI pages for the blazing heart, the Wakening Ember and the convergence.
+- **Purpose text (D-197).** Keys `starcrumbs.purpose.act4.*` and `starcrumbs.jei.act4.*` in `tools/strings.d/l20.jsonc`; new lines on cobalt, budding amethyst, mithril scrap, cinder essence, prosperity shard and soulstone; JEI pages for the blazing heart, the Wakening Ember and the convergence.
 - **Tests.** `/act4 selftest` grows from 8 to 13 checks (trims, netherite armor, the three links).
 - **Not testable from the console** [unverified in game]: the convergence drop (needs a player kill), tooltips, JEI pages and hiding, the Construct's Casting spell book in a curio slot.
 - **Checked (2026-12-13)** [measured]: `build-quests` 15 chapters, 425 quests; smoke `-AcceptEula -Fresh -Dump -Tests` Done, 0 crashes, 0 ERROR/FATAL, 209 TEST PASS, 0 fail (13 from `/act4 selftest`); audit 0 skips, 0 late or unreachable, 0 unmapped, 9308 of 9919 recipes. A first smoke run caught a selftest line whose template literal a shell heredoc had stripped (a Rhino parse error); fixed before the commit.

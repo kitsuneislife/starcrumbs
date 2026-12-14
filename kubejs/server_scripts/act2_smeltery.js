@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
     type: 'create:splashing',
     ingredients: [{ item: 'minecraft:gravel' }],
     results: [{ item: 'minecraft:flint', chance: 0.25 }]
-  }).id('modpack:splashing/gravel_to_flint')
+  }).id('starcrumbs:splashing/gravel_to_flint')
 
   // Slime is the Act 3 theme (slime islands). Create's dough + lime dye would
   // make it endless in Act 2.
@@ -23,18 +23,18 @@ ServerEvents.recipes(event => {
   // Andesite is Create's base stone, and the island has only a few blocks.
   // Cobblestone and gravel make more by hand; the mixer doubles it.
   event.shapeless('minecraft:andesite', ['minecraft:cobblestone', 'minecraft:gravel'])
-    .id('modpack:andesite_from_cobblestone')
+    .id('starcrumbs:andesite_from_cobblestone')
   event.custom({
     type: 'create:mixing',
     ingredients: [{ item: 'minecraft:cobblestone' }, { item: 'minecraft:gravel' }],
     results: [{ item: 'minecraft:andesite', count: 2 }]
-  }).id('modpack:mixing/andesite_from_cobblestone')
+  }).id('starcrumbs:mixing/andesite_from_cobblestone')
 
   // There is no kelp in the sky: belts are made of leather from the cows.
   event.shaped('create:belt_connector', ['LLL', 'SSS'], {
     L: 'minecraft:leather',
     S: 'minecraft:string'
-  }).id('modpack:belt_connector_from_leather')
+  }).id('starcrumbs:belt_connector_from_leather')
 
   // Create takes over the Act 1 hand steps.
   // Water bottle on dirt -> mud becomes a washing fan.
@@ -42,16 +42,16 @@ ServerEvents.recipes(event => {
     type: 'create:splashing',
     ingredients: [{ item: 'minecraft:dirt' }],
     results: [{ item: 'minecraft:mud' }]
-  }).id('modpack:splashing/dirt_to_mud')
+  }).id('starcrumbs:splashing/dirt_to_mud')
   // Mud + sand -> clay, and the grout mix, in the basin.
   event.custom({
     type: 'create:mixing',
     ingredients: [{ item: 'minecraft:mud' }, { tag: 'minecraft:sand' }],
     results: [{ item: 'minecraft:clay_ball', count: 2 }]
-  }).id('modpack:mixing/clay_ball_from_mud')
+  }).id('starcrumbs:mixing/clay_ball_from_mud')
   event.custom({
     type: 'create:mixing',
     ingredients: [{ item: 'minecraft:clay_ball' }, { tag: 'minecraft:sand' }, { item: 'minecraft:gravel' }],
     results: [{ item: 'tconstruct:grout', count: 2 }]
-  }).id('modpack:mixing/grout')
+  }).id('starcrumbs:mixing/grout')
 })

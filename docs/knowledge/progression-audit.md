@@ -27,7 +27,7 @@ pwsh tools/audit/audit.ps1
 ## Findings, 2026-12-12
 Act 1 (fixed, now 0 skips up to act 1) [measured]:
 - **Free iron from the stone cauldron.** Tinkers melts a cauldron into 7 iron ingots, and our cauldron is smooth stone. Fixed by removing `tconstruct:smeltery/melting/metal/iron/cauldron`.
-- **Free iron from the flint stonecutter.** Tinkers melts a stonecutter into 1 iron ingot. Fixed by recreating that melting recipe without the stonecutter (`modpack:melting/iron_from_rails_and_pistons`).
+- **Free iron from the flint stonecutter.** Tinkers melts a stonecutter into 1 iron ingot. Fixed by recreating that melting recipe without the stonecutter (`starcrumbs:melting/iron_from_rails_and_pistons`).
 - **Random island biome.** Skyblock Builder put each island in a random non-ocean biome. Mushroom fields would have no hostile mobs (no bones or string), desert no rain, snowy biomes permanent snow. Fixed: every island and the hub sit in plains (`config/skyblockbuilder/dimensions.json5`); the spawn biome reads `minecraft:plains` in a fresh world [measured].
 - Accepted trickles: the kit bucket melts into 3 iron once; tripwire hooks from fishing junk melt into iron at roughly 250 catches per ingot [inferred from vanilla fishing odds]; zombies drop an iron ingot 2.5% of the time [vanilla loot table]. All three are slow, and they fit the Act 2 theme of metal from monsters.
 - The wandering trader needs emeralds, and emeralds are not reachable in Act 1, so its trades open nothing early [inferred].

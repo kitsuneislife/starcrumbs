@@ -6,147 +6,147 @@
 // tools/strings.jsonc.
 {
   // Locked items.
-  "modpack.purpose.act5.locked_manyullyn_machine": {
+  "starcrumbs.purpose.act5.locked_manyullyn_machine": {
     "en": "Act 5: its mechanical crafting takes a manyullyn ingot.",
     "pt": "Ato 5: a criação mecânica dele leva um lingote de manyullyn."
   },
-  "modpack.purpose.act5.locked_terra_plate": {
+  "starcrumbs.purpose.act5.locked_terra_plate": {
     "en": "Act 5: its recipe takes three manyullyn ingots.",
     "pt": "Ato 5: a receita dela leva três lingotes de manyullyn."
   },
-  "modpack.purpose.act5.locked_draconium_ore": {
+  "starcrumbs.purpose.act5.locked_draconium_ore": {
     "en": "Act 5: deep Nether, y 4 to 16. Breaks into draconium dust.",
     "pt": "Ato 5: fundo do Nether, y 4 a 16. Quebra em pó de draconium."
   },
-  "modpack.purpose.act5.locked_draconium_dust": {
+  "starcrumbs.purpose.act5.locked_draconium_dust": {
     "en": "Act 5: melts only at blood heat (1300 C) into molten draconium.",
     "pt": "Ato 5: derrete só no calor do sangue (1300 C) em draconium derretido."
   },
-  "modpack.purpose.act5.locked_end_portal_frame": {
+  "starcrumbs.purpose.act5.locked_end_portal_frame": {
     "en": "Act 5: twelve at once from one fusion craft.",
     "pt": "Ato 5: doze de uma vez numa só fusão."
   },
-  "modpack.purpose.act5.locked_ender_eye": {
+  "starcrumbs.purpose.act5.locked_ender_eye": {
     "en": "Act 5: a frame takes it only after your team opens the Twelve-Eyed Gate.",
     "pt": "Ato 5: uma moldura só aceita depois que o seu time abre o Portão dos Doze Olhos."
   },
 
   // Intermediates.
-  "modpack.purpose.act5.hepatizon": {
+  "starcrumbs.purpose.act5.hepatizon": {
     "en": "Used for: the Ancient Forge pearl, burning keys, draconium cores, the End portal frames.",
     "pt": "Serve para: a pérola da Forja Ancestral, chaves ardentes, núcleos de draconium, as molduras do portal do Fim."
   },
-  "modpack.purpose.act5.manyullyn": {
+  "starcrumbs.purpose.act5.manyullyn": {
     "en": "Used for: Crafts & Additions machines, the printer, the terra plate, endless gates.",
     "pt": "Serve para: máquinas do Crafts & Additions, a impressora, a placa terrestre, portais infinitos."
   },
-  "modpack.purpose.act5.queens_slime": {
+  "starcrumbs.purpose.act5.queens_slime": {
     "en": "Used for: the toughest Tinkers handles (+35% durability).",
     "pt": "Serve para: os cabos mais resistentes do Tinkers (+35% de durabilidade)."
   },
-  "modpack.purpose.act5.knightslime": {
+  "starcrumbs.purpose.act5.knightslime": {
     "en": "Used for: a netherite-tier Tinkers head and the best plating before the End.",
     "pt": "Serve para: uma cabeça de nível netherita do Tinkers e a melhor placa antes do Fim."
   },
-  "modpack.purpose.act5.cinderslime": {
+  "starcrumbs.purpose.act5.cinderslime": {
     "en": "Used for: a light, fiery Tinkers metal (Overburn).",
     "pt": "Serve para: um metal leve e ardente do Tinkers (Sobrequeima)."
   },
-  "modpack.purpose.act5.necrotic_bone": {
+  "starcrumbs.purpose.act5.necrotic_bone": {
     "en": "Used for: blazing bones (200 mb of blazing blood on a casting table).",
     "pt": "Serve para: ossos flamejantes (200 mb de sangue flamejante numa mesa de fundição)."
   },
-  "modpack.purpose.act5.blazing_bone": {
+  "starcrumbs.purpose.act5.blazing_bone": {
     "en": "Used for: a Tinkers material that hits harder while you burn, bow limbs, Drill Attack.",
     "pt": "Serve para: um material do Tinkers que bate mais forte enquanto você queima, braços de arco, Ataque de Broca."
   },
-  "modpack.purpose.act5.straw": {
+  "starcrumbs.purpose.act5.straw": {
     "en": "Used for: a blaze burner that drinks blazing blood and runs superheated.",
     "pt": "Serve para: um queimador de blaze que bebe sangue flamejante e fica superaquecido."
   },
-  "modpack.purpose.act5.large_connector": {
+  "starcrumbs.purpose.act5.large_connector": {
     "en": "Used for: long FE cables and the Draconic energy pylon.",
     "pt": "Serve para: cabos longos de FE e o pilão de energia do Draconic."
   },
-  "modpack.purpose.act5.accumulator": {
+  "starcrumbs.purpose.act5.accumulator": {
     "en": "Used for: the catalyst of the Draconic energy core.",
     "pt": "Serve para: o catalisador do núcleo de energia do Draconic."
   },
-  "modpack.purpose.act5.magma_cream": {
+  "starcrumbs.purpose.act5.magma_cream": {
     "en": "Used for: the Magma Tide pearl, molten magma for queen's slime, endless gates.",
     "pt": "Serve para: a pérola da Maré de Magma, magma derretido para a slime rainha, portais infinitos."
   },
-  "modpack.purpose.act5.mana_diamond": {
+  "starcrumbs.purpose.act5.mana_diamond": {
     "en": "Used for: terrasteel and the heart of every draconium core.",
     "pt": "Serve para: terraço e o centro de cada núcleo de draconium."
   },
-  "modpack.purpose.act5.terrasteel": {
+  "starcrumbs.purpose.act5.terrasteel": {
     "en": "Used for: the End portal frames and the Tinkers Terra and Terrestrial modifiers.",
     "pt": "Serve para: as molduras do portal do Fim e os modificadores Terra e Terrestre do Tinkers."
   },
-  "modpack.purpose.act5.elementium": {
+  "starcrumbs.purpose.act5.elementium": {
     "en": "Used for: the Tinkers Elemental and Great Fairy modifiers.",
     "pt": "Serve para: os modificadores Elemental e Grande Fada do Tinkers."
   },
-  "modpack.purpose.act5.draconium_metal": {
+  "starcrumbs.purpose.act5.draconium_metal": {
     "en": "Used for: the Draconium Tinkers material, manyullyn without debris, fusion parts.",
     "pt": "Serve para: o material Draconium do Tinkers, manyullyn sem detritos, peças de fusão."
   },
-  "modpack.purpose.act5.draconium_block": {
+  "starcrumbs.purpose.act5.draconium_block": {
     "en": "Used for: the End portal frames fusion craft.",
     "pt": "Serve para: a fusão das molduras do portal do Fim."
   },
-  "modpack.purpose.act5.draconium_core": {
+  "starcrumbs.purpose.act5.draconium_core": {
     "en": "Used for: the crafting core, injectors, the energy pylon and core parts.",
     "pt": "Serve para: o núcleo de fusão, injetores, o pilão de energia e peças do núcleo."
   },
-  "modpack.purpose.act5.wyvern_energy_core": {
+  "starcrumbs.purpose.act5.wyvern_energy_core": {
     "en": "Used for: the energy core fusion craft and energy relay crystals.",
     "pt": "Serve para: a fusão do núcleo de energia e cristais de retransmissão."
   },
-  "modpack.purpose.act5.energy_core_part": {
+  "starcrumbs.purpose.act5.energy_core_part": {
     "en": "Used for: the energy core multiblock (four around the core).",
     "pt": "Serve para: a multiestrutura do núcleo de energia (quatro em volta do núcleo)."
   },
 
   // How a machine works (gray).
-  "modpack.purpose.act5.crafting_core": {
+  "starcrumbs.purpose.act5.crafting_core": {
     "en": "Fusion altar: holds the catalyst; injectors around it hold the ingredients.",
     "pt": "Altar de fusão: guarda o catalisador; os injetores em volta guardam os ingredientes."
   },
-  "modpack.purpose.act5.injector": {
+  "starcrumbs.purpose.act5.injector": {
     "en": "Fusion altar: face it to the crafting core and feed it FE with a connector.",
     "pt": "Altar de fusão: vire-o para o núcleo de fusão e alimente com FE por um conector."
   },
-  "modpack.purpose.act5.energy_core": {
+  "starcrumbs.purpose.act5.energy_core": {
     "en": "The island's power bank: an accumulator reforged by fusion.",
     "pt": "O banco de energia da ilha: um acumulador refeito por fusão."
   },
-  "modpack.purpose.act5.energy_pylon": {
+  "starcrumbs.purpose.act5.energy_pylon": {
     "en": "Moves FE in and out of an energy core.",
     "pt": "Põe e tira FE de um núcleo de energia."
   },
 
   // JEI information pages.
-  "modpack.jei.act5.comet": {
+  "starcrumbs.jei.act5.comet": {
     "en": "Draconic Comets: on some nights a glowing comet core drifts down over an island that has reached Act 5, above a member standing on solid ground. Kill it for draconium dust; its children are plain magma cubes. Each island gets at most one every two days. On Comet Night (moon phase 7, the night before the full moon) the wait halves and nearly every island sees one.",
     "pt": "Cometas Dracônicos: em algumas noites um núcleo de cometa brilhante desce sobre uma ilha que chegou ao Ato 5, acima de um membro em chão firme. Mate-o para ganhar pó de draconium; os filhotes são cubos de magma comuns. Cada ilha recebe no máximo um a cada dois dias. Na Noite dos Cometas (fase 7 da lua, a noite antes da lua cheia) a espera cai pela metade e quase toda ilha vê um."
   },
-  "modpack.jei.act5.end_seal": {
+  "starcrumbs.jei.act5.end_seal": {
     "en": "The End is sealed. A void world has no strongholds, so your team forges twelve End portal frames on the fusion altar and builds the portal itself. Eyes of ender seat in the frames only after the Twelve-Eyed Gate quest opens the End for every member of the island.",
     "pt": "O Fim está selado. Um mundo vazio não tem fortalezas, então o seu time forja doze molduras do portal do Fim no altar de fusão e monta o portal. Os olhos do Ender só se encaixam nas molduras depois que a missão do Portão dos Doze Olhos abre o Fim para todos os membros da ilha."
   },
-  "modpack.jei.act5.debris": {
+  "starcrumbs.jei.act5.debris": {
     "en": "Ancient debris: a few blocks deep in the Nether, a little from Ignis, and above all from The Ancient Forge gateway (its pearl takes hepatizon), which also counts your wins on the Debris Board above the hub. Draconium stands in for debris in manyullyn at half the yield.",
     "pt": "Detritos ancestrais: poucos blocos no fundo do Nether, um pouco de Ignis e sobretudo do portal da Forja Ancestral (a pérola leva hepatizon), que também conta suas vitórias no Placar de Detritos acima do hub. O draconium substitui os detritos no manyullyn com metade do rendimento."
   },
-  "modpack.jei.act5.blood_burner": {
+  "starcrumbs.jei.act5.blood_burner": {
     "en": "Blood-fed blaze burner: put a straw in a blaze burner and pipe blazing blood into it. One bucket keeps it superheated for ten minutes; lava only keeps it heated. Feed it from the Blood Calls Blood mixer it heats and the loop pays for itself.",
     "pt": "Queimador de blaze a sangue: coloque um canudo num queimador de blaze e bombeie sangue flamejante nele. Um balde o mantém superaquecido por dez minutos; lava só o deixa aquecido. Alimente-o pelo misturador do Sangue Chama Sangue que ele aquece e o ciclo se paga."
   },
 
   // Comet Night (kubejs/server_scripts/act5_draconic.js).
-  "modpack.act5.comet.night": {
+  "starcrumbs.act5.comet.night": {
     "en": "Comet Night! The sky is on fire. Stay outside!",
     "pt": "Noite dos Cometas! O céu pega fogo. Fiquem lá fora!"
   }

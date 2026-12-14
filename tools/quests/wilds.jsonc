@@ -7,14 +7,14 @@
 {
   "key": "wilds",
   "order": 20,
-  "icon": "modpack:wayfinder_village",
+  "icon": "starcrumbs:wayfinder_village",
   "title": { "en": "The Wilds", "pt": "As Terras Selvagens" },
   "subtitle": { "en": "Far islands, far stories", "pt": "Ilhas distantes, histórias distantes" },
   "quests": [
     {
       "key": "call",
       "x": 0, "y": 0, "shape": "hexagon", "size": 1.5, "optional": true,
-      "icon": "modpack:wayfinder_village",
+      "icon": "starcrumbs:wayfinder_village",
       "title": { "en": "The Wilds", "pt": "As Terras Selvagens" },
       "description": {
         "en": [
@@ -29,7 +29,7 @@
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
-      "rewards": [ { "type": "item", "item": "modpack:wild_chart" }, { "type": "xp", "value": 20 } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wild_chart" }, { "type": "xp", "value": 20 } ]
     },
     {
       "key": "far",
@@ -67,7 +67,7 @@
         "en": [ "Walk into a wild village. A Wayfinder (Village) from the Market's curio dealer points the way." ],
         "pt": [ "Entre numa vila selvagem. Uma Bússola Andarilha (Vila) do antiquário do Mercado aponta o caminho." ]
       },
-      "tasks": [ { "type": "structure", "structure": "#modpack:wilds/villages" } ],
+      "tasks": [ { "type": "structure", "structure": "#starcrumbs:wilds/villages" } ],
       "rewards": [ { "type": "item", "item": "minecraft:bell" }, { "type": "xp", "value": 100 } ]
     },
     {
@@ -80,7 +80,7 @@
         "en": [ "Stand inside a wild landmark: a ruin, a camp, a tower. A Weathered Chart draws the way to one." ],
         "pt": [ "Pise dentro de um marco selvagem: uma ruína, um acampamento, uma torre. Uma Carta Desbotada desenha o caminho até um." ]
       },
-      "tasks": [ { "type": "structure", "structure": "#modpack:wilds/landmarks" } ],
+      "tasks": [ { "type": "structure", "structure": "#starcrumbs:wilds/landmarks" } ],
       "rewards": [ { "type": "item", "item": "minecraft:globe_banner_pattern" }, { "type": "xp", "value": 100 } ]
     },
     {
@@ -93,7 +93,7 @@
         "en": [ "Step into a wild dungeon. Bring friends, food and a way home; the best chests sit at the bottom." ],
         "pt": [ "Entre numa masmorra selvagem. Leve amigos, comida e um jeito de voltar; os melhores baús ficam no fundo." ]
       },
-      "tasks": [ { "type": "structure", "structure": "#modpack:wilds/dungeons" } ],
+      "tasks": [ { "type": "structure", "structure": "#starcrumbs:wilds/dungeons" } ],
       "rewards": [ { "type": "item", "item": "minecraft:name_tag" }, { "type": "xp", "value": 150 } ]
     },
     {
@@ -119,7 +119,7 @@
         "en": [ "Bring home a sapling your island never grew: cherry, jungle, acacia, dark oak, mangrove or azalea." ],
         "pt": [ "Traga para casa uma muda que sua ilha nunca teve: cerejeira, selva, acácia, carvalho escuro, mangue ou azaleia." ]
       },
-      "tasks": [ { "type": "item", "item": "#modpack:wilds/far_saplings", "count": 1, "consume": false } ],
+      "tasks": [ { "type": "item", "item": "#starcrumbs:wilds/far_saplings", "count": 1, "consume": false } ],
       "rewards": [ { "type": "item", "item": "minecraft:bone_meal", "count": 16 }, { "type": "item", "item": "minecraft:flower_pot", "count": 2 } ]
     },
     {
@@ -138,33 +138,33 @@
     {
       "key": "relic",
       "x": 8, "y": 0, "shape": "circle", "optional": true,
-      "icon": "modpack:relic_starglass",
+      "icon": "starcrumbs:relic_starglass",
       "deps": ["chest"],
       "title": { "en": "Something for the Dealer", "pt": "Algo para o Antiquário" },
       "description": {
         "en": [ "Find a relic: a wind feather, a starglass shard, a clockwork heart, a moon idol or, if you are very lucky, a crown. The Market's curio dealer buys them, once an hour each." ],
         "pt": [ "Ache uma relíquia: uma pena do vento, um caco de vidro-estrela, um coração de corda, um ídolo da lua ou, com muita sorte, uma coroa. O antiquário do Mercado compra, uma vez por hora cada." ]
       },
-      "tasks": [ { "type": "item", "item": "#modpack:wilds/relics", "count": 1, "consume": false } ],
+      "tasks": [ { "type": "item", "item": "#starcrumbs:wilds/relics", "count": 1, "consume": false } ],
       "rewards": [ { "type": "xp", "value": 50 } ]
     },
     {
       "key": "crown",
       "x": 10, "y": 0, "shape": "gear", "optional": true,
-      "icon": "modpack:relic_drift_crown",
+      "icon": "starcrumbs:relic_drift_crown",
       "deps": ["relic"],
       "title": { "en": "Heavy Is the Head", "pt": "Pesada É a Cabeça" },
       "description": {
         "en": [ "Hold the Crown of the Drifting King. Keep it, or sell it and watch the dealer take off his hat." ],
         "pt": [ "Segure a Coroa do Rei à Deriva. Guarde, ou venda e veja o antiquário tirar o chapéu." ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:relic_drift_crown", "count": 1, "consume": false } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:relic_drift_crown", "count": 1, "consume": false } ],
       "rewards": [ { "type": "item", "item": "minecraft:host_armor_trim_smithing_template" }, { "type": "xp", "value": 300 } ]
     },
     {
       "key": "wayfinder",
       "x": 8, "y": -2, "shape": "circle", "optional": true,
-      "icon": "modpack:wayfinder_dungeon",
+      "icon": "starcrumbs:wayfinder_dungeon",
       "deps": ["chest"],
       "title": { "en": "Follow the Needle", "pt": "Siga a Agulha" },
       "description": {
@@ -178,12 +178,12 @@
         ]
       },
       "tasks": [ { "type": "gamestage", "stage": "wilds_arrived" } ],
-      "rewards": [ { "type": "item", "item": "modpack:wild_chart" }, { "type": "xp", "value": 100 } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wild_chart" }, { "type": "xp", "value": 100 } ]
     },
     {
       "key": "full_map",
       "x": 10, "y": -2, "shape": "gear", "optional": true,
-      "icon": "modpack:wild_chart",
+      "icon": "starcrumbs:wild_chart",
       "deps": ["wayfinder"],
       "title": { "en": "A Full Map", "pt": "Um Mapa Completo" },
       "description": {

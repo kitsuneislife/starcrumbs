@@ -1,526 +1,526 @@
 {
-	id: "0C5C5F478A80834B"
+	id: "309C9600F4FC4C9F"
 	filename: "act4_nether"
 	group: ""
 	order_index: 4
 	icon: "minecraft:netherrack"
-	title: "{modpack.chapter.act4_nether.title}"
-	subtitle: ["{modpack.chapter.act4_nether.subtitle}"]
+	title: "{starcrumbs.chapter.act4_nether.title}"
+	subtitle: ["{starcrumbs.chapter.act4_nether.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "05253650B4898A85"
+			id: "721D4A930B3DCA87"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:obsidian"
-			title: "{modpack.quest.act4_nether.crossing.title}"
-			description: ["{modpack.quest.act4_nether.crossing.desc0}", "{modpack.quest.act4_nether.crossing.desc1}", "", "{modpack.quest.act4_nether.crossing.desc3}"]
-			dependencies: ["57264B0D227B58CA"]
-			tasks: [{ id: "66CFD93501774CAF", type: "dimension", dimension: "minecraft:the_nether" }]
-			rewards: [{ id: "7076E5C009D08099", type: "item", item: "minecraft:golden_carrot", count: 16 }, { id: "3BDEE38E04C39EF9", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.crossing.title}"
+			description: ["{starcrumbs.quest.act4_nether.crossing.desc0}", "{starcrumbs.quest.act4_nether.crossing.desc1}", "", "{starcrumbs.quest.act4_nether.crossing.desc3}"]
+			dependencies: ["0E9C55C1F6406B79"]
+			tasks: [{ id: "6BF47FC926587EBB", type: "dimension", dimension: "minecraft:the_nether" }]
+			rewards: [{ id: "55481100F8599681", type: "item", item: "minecraft:golden_carrot", count: 16 }, { id: "0D6BFC2DC095F1A8", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "128FEB716D34C597"
+			id: "7DE04DB3652FBA60"
 			x: 2.0d
 			y: -1.5d
 			icon: "minecraft:crying_obsidian"
-			title: "{modpack.quest.act4_nether.piglin_trade.title}"
-			description: ["{modpack.quest.act4_nether.piglin_trade.desc0}", "{modpack.quest.act4_nether.piglin_trade.desc1}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "6C50A8BACB86B12F", type: "item", item: "minecraft:crying_obsidian", count: 4L }]
-			rewards: [{ id: "4232BA456CEA6C08", type: "item", item: "minecraft:gold_ingot", count: 8 }]
+			title: "{starcrumbs.quest.act4_nether.piglin_trade.title}"
+			description: ["{starcrumbs.quest.act4_nether.piglin_trade.desc0}", "{starcrumbs.quest.act4_nether.piglin_trade.desc1}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "119FB8AABC5E92C8", type: "item", item: "minecraft:crying_obsidian", count: 4L }]
+			rewards: [{ id: "6EA91B04E461F875", type: "item", item: "minecraft:gold_ingot", count: 8 }]
 		}
 		{
-			id: "55DB55AA1FE4765C"
+			id: "1E03AEA2F9F21FB5"
 			x: 2.0d
 			y: 0.0d
 			icon: "minecraft:nether_bricks"
-			title: "{modpack.quest.act4_nether.fortress.title}"
-			description: ["{modpack.quest.act4_nether.fortress.desc0}", "{modpack.quest.act4_nether.fortress.desc1}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "7BFE7B0D06C042C1", type: "structure", structure: "betterfortresses:fortress" }]
-			rewards: [{ id: "53B20AAF3CBC726F", type: "xp_levels", xp_levels: 2 }]
+			title: "{starcrumbs.quest.act4_nether.fortress.title}"
+			description: ["{starcrumbs.quest.act4_nether.fortress.desc0}", "{starcrumbs.quest.act4_nether.fortress.desc1}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "4D9D356111B2D97A", type: "structure", structure: "betterfortresses:fortress" }]
+			rewards: [{ id: "0E7AE184BE3D414C", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "52B3740A854544DD"
+			id: "6176820F7D570204"
 			x: 4.0d
 			y: 0.0d
 			icon: "minecraft:blaze_rod"
-			title: "{modpack.quest.act4_nether.blaze_rods.title}"
-			description: ["{modpack.quest.act4_nether.blaze_rods.desc0}", "{modpack.quest.act4_nether.blaze_rods.desc1}"]
-			dependencies: ["55DB55AA1FE4765C"]
-			tasks: [{ id: "4156161CBA853699", type: "item", item: "minecraft:blaze_rod", count: 8L }]
-			rewards: [{ id: "116C0D369BCAC658", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.blaze_rods.title}"
+			description: ["{starcrumbs.quest.act4_nether.blaze_rods.desc0}", "{starcrumbs.quest.act4_nether.blaze_rods.desc1}"]
+			dependencies: ["1E03AEA2F9F21FB5"]
+			tasks: [{ id: "69FB79C3F50B2F3B", type: "item", item: "minecraft:blaze_rod", count: 8L }]
+			rewards: [{ id: "3CD5D94CF10A3A8A", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "6044CB1C7011A30A"
+			id: "15F8CD94AE4EEDD8"
 			x: 6.0d
 			y: -1.5d
 			icon: "minecraft:wither_skeleton_skull"
-			title: "{modpack.quest.act4_nether.wither_skulls.title}"
-			description: ["{modpack.quest.act4_nether.wither_skulls.desc0}", "{modpack.quest.act4_nether.wither_skulls.desc1}"]
-			dependencies: ["52B3740A854544DD"]
+			title: "{starcrumbs.quest.act4_nether.wither_skulls.title}"
+			description: ["{starcrumbs.quest.act4_nether.wither_skulls.desc0}", "{starcrumbs.quest.act4_nether.wither_skulls.desc1}"]
+			dependencies: ["6176820F7D570204"]
 			optional: true
-			tasks: [{ id: "50D32D06D913B87B", type: "item", item: "minecraft:wither_skeleton_skull", count: 1L }]
-			rewards: [{ id: "20AD835057222FAF", type: "xp_levels", xp_levels: 5 }]
+			tasks: [{ id: "07FD0FF1E3E716CD", type: "item", item: "minecraft:wither_skeleton_skull", count: 1L }]
+			rewards: [{ id: "574DE036C46857EC", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "6FCDD7CCD758072D"
+			id: "541737CA5F916436"
 			x: 6.0d
 			y: 0.0d
 			shape: "rsquare"
 			icon: "dimdungeons:item_portal_key"
-			title: "{modpack.quest.act4_nether.advanced_key.title}"
-			description: ["{modpack.quest.act4_nether.advanced_key.desc0}", "{modpack.quest.act4_nether.advanced_key.desc1}"]
-			dependencies: ["52B3740A854544DD"]
-			tasks: [{ id: "56F3D152F9FD6727", type: "item", item: "minecraft:nether_wart", count: 8L }]
-			rewards: [{ id: "52FFB898FADED7D9", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: false }]
+			title: "{starcrumbs.quest.act4_nether.advanced_key.title}"
+			description: ["{starcrumbs.quest.act4_nether.advanced_key.desc0}", "{starcrumbs.quest.act4_nether.advanced_key.desc1}"]
+			dependencies: ["6176820F7D570204"]
+			tasks: [{ id: "2A1D8FFD5BD37CE1", type: "item", item: "minecraft:nether_wart", count: 8L }]
+			rewards: [{ id: "44A6E31F38019F0A", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: false }]
 		}
 		{
-			id: "579708FED8E9E562"
+			id: "71CDBEEFDFDA6048"
 			x: 2.0d
 			y: 2.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:raw_cobalt"
-			title: "{modpack.quest.act4_nether.cobalt.title}"
-			description: ["{modpack.quest.act4_nether.cobalt.desc0}", "{modpack.quest.act4_nether.cobalt.desc1}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "1351172A268E8E72", type: "item", item: "tconstruct:raw_cobalt", count: 16L }]
-			rewards: [{ id: "3A7608DC512698D9", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.cobalt.title}"
+			description: ["{starcrumbs.quest.act4_nether.cobalt.desc0}", "{starcrumbs.quest.act4_nether.cobalt.desc1}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "629F14C296757A15", type: "item", item: "tconstruct:raw_cobalt", count: 16L }]
+			rewards: [{ id: "31B2E954A0AAF39A", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "29D3B68FEF9263A1"
+			id: "79E8487FB06EB012"
 			x: 4.0d
 			y: 2.5d
 			icon: "tconstruct:cobalt_ingot"
-			title: "{modpack.quest.act4_nether.cobalt_ingot.title}"
-			description: ["{modpack.quest.act4_nether.cobalt_ingot.desc0}", "{modpack.quest.act4_nether.cobalt_ingot.desc1}"]
-			dependencies: ["579708FED8E9E562"]
-			tasks: [{ id: "698449A916F6A1B0", type: "item", item: "tconstruct:cobalt_ingot", count: 9L }, { id: "2F6EBEE6F0F4ED81", type: "item", item: "minecraft:diamond", count: 2L }]
-			rewards: [{ id: "06D25D60CD94C699", type: "item", item: "tconstruct:gem_cast", count: 1 }]
+			title: "{starcrumbs.quest.act4_nether.cobalt_ingot.title}"
+			description: ["{starcrumbs.quest.act4_nether.cobalt_ingot.desc0}", "{starcrumbs.quest.act4_nether.cobalt_ingot.desc1}"]
+			dependencies: ["71CDBEEFDFDA6048"]
+			tasks: [{ id: "4B685E9B1E62DCA1", type: "item", item: "tconstruct:cobalt_ingot", count: 9L }, { id: "122AFE39A975E357", type: "item", item: "minecraft:diamond", count: 2L }]
+			rewards: [{ id: "0576CBCD23C7BC3D", type: "item", item: "tconstruct:gem_cast", count: 1 }]
 		}
 		{
-			id: "0BDB533D1C6DE161"
+			id: "06E9ECB7180C54AC"
 			x: 6.0d
 			y: 2.5d
 			icon: "tconstruct:plate_helmet"
-			title: "{modpack.quest.act4_nether.cobalt_plate.title}"
-			description: ["{modpack.quest.act4_nether.cobalt_plate.desc0}", "{modpack.quest.act4_nether.cobalt_plate.desc1}"]
-			dependencies: ["29D3B68FEF9263A1"]
-			tasks: [{ id: "6A707DF352F364D6", type: "item", item: "tconstruct:plate_helmet", count: 1L, match_nbt: false }]
-			rewards: [{ id: "4FC81043FF6F82FE", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.cobalt_plate.title}"
+			description: ["{starcrumbs.quest.act4_nether.cobalt_plate.desc0}", "{starcrumbs.quest.act4_nether.cobalt_plate.desc1}"]
+			dependencies: ["79E8487FB06EB012"]
+			tasks: [{ id: "67AFA54793666FAF", type: "item", item: "tconstruct:plate_helmet", count: 1L, match_nbt: false }]
+			rewards: [{ id: "35C551E82F87814C", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "2DE63BD0CB1EDD01"
+			id: "0571E7D84DCC6B8B"
 			x: 2.0d
 			y: 4.0d
 			icon: "minecraft:smooth_basalt"
-			title: "{modpack.quest.act4_nether.smooth_basalt.title}"
-			description: ["{modpack.quest.act4_nether.smooth_basalt.desc0}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "55E20854F7C8B6C7", type: "item", item: "minecraft:smooth_basalt", count: 4L }]
-			rewards: [{ id: "48745CC7B0E0A93C", type: "item", item: "minecraft:quartz", count: 16 }]
+			title: "{starcrumbs.quest.act4_nether.smooth_basalt.title}"
+			description: ["{starcrumbs.quest.act4_nether.smooth_basalt.desc0}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "4BBF4CD3862C316A", type: "item", item: "minecraft:smooth_basalt", count: 4L }]
+			rewards: [{ id: "5C7CEFEE7054128B", type: "item", item: "minecraft:quartz", count: 16 }]
 		}
 		{
-			id: "13CEE12DDCFF5C59"
+			id: "52E69A42A22BC23C"
 			x: 4.0d
 			y: 4.0d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "minecraft:budding_amethyst"
-			title: "{modpack.quest.act4_nether.living_geode.title}"
-			description: ["{modpack.quest.act4_nether.living_geode.desc0}", "{modpack.quest.act4_nether.living_geode.desc1}", "", "{modpack.quest.act4_nether.living_geode.desc3}"]
-			dependencies: ["2DE63BD0CB1EDD01"]
-			tasks: [{ id: "121908A5F699DFDB", type: "item", item: "minecraft:budding_amethyst", count: 1L }]
-			rewards: [{ id: "1BACAC0F65E2979E", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.living_geode.title}"
+			description: ["{starcrumbs.quest.act4_nether.living_geode.desc0}", "{starcrumbs.quest.act4_nether.living_geode.desc1}", "", "{starcrumbs.quest.act4_nether.living_geode.desc3}"]
+			dependencies: ["0571E7D84DCC6B8B"]
+			tasks: [{ id: "2CDEE72B207F1AA4", type: "item", item: "minecraft:budding_amethyst", count: 1L }]
+			rewards: [{ id: "11E3321F4E5D1E41", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "79CF5081A1870E5C"
+			id: "2B796DB901DDAFE7"
 			x: 6.0d
 			y: 4.0d
 			icon: "tconstruct:amethyst_bronze_ingot"
-			title: "{modpack.quest.act4_nether.amethyst_bronze.title}"
-			description: ["{modpack.quest.act4_nether.amethyst_bronze.desc0}", "{modpack.quest.act4_nether.amethyst_bronze.desc1}"]
-			dependencies: ["13CEE12DDCFF5C59", "579708FED8E9E562"]
-			tasks: [{ id: "090F331A57D1FB4F", type: "item", item: "tconstruct:amethyst_bronze_ingot", count: 4L }]
-			rewards: [{ id: "16C2A96A879EFA24", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.amethyst_bronze.title}"
+			description: ["{starcrumbs.quest.act4_nether.amethyst_bronze.desc0}", "{starcrumbs.quest.act4_nether.amethyst_bronze.desc1}"]
+			dependencies: ["52E69A42A22BC23C", "71CDBEEFDFDA6048"]
+			tasks: [{ id: "05F13E0CCCD429C9", type: "item", item: "tconstruct:amethyst_bronze_ingot", count: 4L }]
+			rewards: [{ id: "7DB45FC671A1240A", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "7BBE84CAD0E70BC8"
+			id: "2F662D7BCC4796C2"
 			x: 8.0d
 			y: 3.25d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "tconstruct:pickaxe"
-			title: "{modpack.quest.act4_nether.tier_three.title}"
-			description: ["{modpack.quest.act4_nether.tier_three.desc0}", "{modpack.quest.act4_nether.tier_three.desc1}"]
-			dependencies: ["29D3B68FEF9263A1", "79CF5081A1870E5C"]
-			tasks: [{ id: "351FD6E4EF8F97BB", type: "item", item: "tconstruct:pickaxe", count: 1L, match_nbt: false }]
-			rewards: [{ id: "2FE651BBCAB4F7FE", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.tier_three.title}"
+			description: ["{starcrumbs.quest.act4_nether.tier_three.desc0}", "{starcrumbs.quest.act4_nether.tier_three.desc1}"]
+			dependencies: ["79E8487FB06EB012", "2B796DB901DDAFE7"]
+			tasks: [{ id: "2AB5F771DFF02297", type: "item", item: "tconstruct:pickaxe", count: 1L, match_nbt: false }]
+			rewards: [{ id: "0D024E4B3767F9CB", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "37A40C6E7DE86C44"
+			id: "196D9CDB5E654FB7"
 			x: 10.0d
 			y: 3.25d
 			icon: "minecraft:netherite_scrap"
-			title: "{modpack.quest.act4_nether.netherite.title}"
-			description: ["{modpack.quest.act4_nether.netherite.desc0}", "{modpack.quest.act4_nether.netherite.desc1}"]
-			dependencies: ["7BBE84CAD0E70BC8"]
-			tasks: [{ id: "2CCF135D426B1A3B", type: "item", item: "minecraft:netherite_scrap", count: 2L }]
-			rewards: [{ id: "289E14C5F5E014BB", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.netherite.title}"
+			description: ["{starcrumbs.quest.act4_nether.netherite.desc0}", "{starcrumbs.quest.act4_nether.netherite.desc1}"]
+			dependencies: ["2F662D7BCC4796C2"]
+			tasks: [{ id: "2E33C3293934BD15", type: "item", item: "minecraft:netherite_scrap", count: 2L }]
+			rewards: [{ id: "28078F881D92B92B", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "7A43A4FF5A1A6EE5"
+			id: "224A0CC990264580"
 			x: 2.0d
 			y: 5.5d
 			icon: "create:blaze_burner"
-			title: "{modpack.quest.act4_nether.blaze_burner.title}"
-			description: ["{modpack.quest.act4_nether.blaze_burner.desc0}", "{modpack.quest.act4_nether.blaze_burner.desc1}"]
-			dependencies: ["52B3740A854544DD"]
-			tasks: [{ id: "2D933F55D65DAED5", type: "item", item: "create:blaze_burner", count: 1L }]
-			rewards: [{ id: "5E5174ADA704CBBA", type: "item", item: "minecraft:coal", count: 16 }]
+			title: "{starcrumbs.quest.act4_nether.blaze_burner.title}"
+			description: ["{starcrumbs.quest.act4_nether.blaze_burner.desc0}", "{starcrumbs.quest.act4_nether.blaze_burner.desc1}"]
+			dependencies: ["6176820F7D570204"]
+			tasks: [{ id: "0E73DD685AC2B784", type: "item", item: "create:blaze_burner", count: 1L }]
+			rewards: [{ id: "64CE6057656CB749", type: "item", item: "minecraft:coal", count: 16 }]
 		}
 		{
-			id: "3E9A909F9AE0A8BE"
+			id: "5B8BB46F9C08D867"
 			x: 4.0d
 			y: 5.5d
 			icon: "minecraft:cobbled_deepslate"
-			title: "{modpack.quest.act4_nether.deep_stone.title}"
-			description: ["{modpack.quest.act4_nether.deep_stone.desc0}", "{modpack.quest.act4_nether.deep_stone.desc1}"]
-			dependencies: ["7A43A4FF5A1A6EE5"]
-			tasks: [{ id: "179FAC127A2C6D02", type: "item", item: "minecraft:cobbled_deepslate", count: 32L }]
-			rewards: [{ id: "2D0454E65E282F87", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.deep_stone.title}"
+			description: ["{starcrumbs.quest.act4_nether.deep_stone.desc0}", "{starcrumbs.quest.act4_nether.deep_stone.desc1}"]
+			dependencies: ["224A0CC990264580"]
+			tasks: [{ id: "0D083B68354E6E60", type: "item", item: "minecraft:cobbled_deepslate", count: 32L }]
+			rewards: [{ id: "04D64298C74F323E", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "2CE35FFE21CE8BEF"
+			id: "2B4608FDBFD4C8DD"
 			x: 6.0d
 			y: 5.5d
 			icon: "minecraft:lapis_lazuli"
-			title: "{modpack.quest.act4_nether.soul_stain.title}"
-			description: ["{modpack.quest.act4_nether.soul_stain.desc0}", "{modpack.quest.act4_nether.soul_stain.desc1}"]
-			dependencies: ["13CEE12DDCFF5C59", "52B3740A854544DD"]
-			tasks: [{ id: "6D2DCB506B1085F9", type: "item", item: "minecraft:lapis_lazuli", count: 16L }]
-			rewards: [{ id: "7E2D4406C5024BA7", type: "item", item: "create:encased_fan", count: 1 }]
+			title: "{starcrumbs.quest.act4_nether.soul_stain.title}"
+			description: ["{starcrumbs.quest.act4_nether.soul_stain.desc0}", "{starcrumbs.quest.act4_nether.soul_stain.desc1}"]
+			dependencies: ["52E69A42A22BC23C", "6176820F7D570204"]
+			tasks: [{ id: "6EE9437D53415A9E", type: "item", item: "minecraft:lapis_lazuli", count: 16L }]
+			rewards: [{ id: "76013D8A361D4239", type: "item", item: "create:encased_fan", count: 1 }]
 		}
 		{
-			id: "1F3AB45910BF370B"
+			id: "01091BFBBC870A6C"
 			x: 2.0d
 			y: 7.0d
 			icon: "irons_spellbooks:arcane_essence"
-			title: "{modpack.quest.act4_nether.arcane.title}"
-			description: ["{modpack.quest.act4_nether.arcane.desc0}", "{modpack.quest.act4_nether.arcane.desc1}"]
-			dependencies: ["52B3740A854544DD"]
-			tasks: [{ id: "04A4033AA5B4AFF9", type: "item", item: "irons_spellbooks:arcane_essence", count: 8L }]
-			rewards: [{ id: "14C740113095FB7E", type: "item", item: "minecraft:glowstone_dust", count: 16 }]
+			title: "{starcrumbs.quest.act4_nether.arcane.title}"
+			description: ["{starcrumbs.quest.act4_nether.arcane.desc0}", "{starcrumbs.quest.act4_nether.arcane.desc1}"]
+			dependencies: ["6176820F7D570204"]
+			tasks: [{ id: "761CD750D7740468", type: "item", item: "irons_spellbooks:arcane_essence", count: 8L }]
+			rewards: [{ id: "1BC4171B65BE5B69", type: "item", item: "minecraft:glowstone_dust", count: 16 }]
 		}
 		{
-			id: "7A6DEE345EDDB68B"
+			id: "4A3DC3436CD18AC5"
 			x: 4.0d
 			y: 7.0d
 			icon: "irons_spellbooks:scroll_forge"
-			title: "{modpack.quest.act4_nether.scroll_forge.title}"
-			description: ["{modpack.quest.act4_nether.scroll_forge.desc0}", "{modpack.quest.act4_nether.scroll_forge.desc1}"]
-			dependencies: ["1F3AB45910BF370B", "3E9A909F9AE0A8BE", "128FEB716D34C597"]
-			tasks: [{ id: "14029FF8E359A5FC", type: "item", item: "irons_spellbooks:scroll_forge", count: 1L }]
-			rewards: [{ id: "63576FA17A6CBF7B", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.scroll_forge.title}"
+			description: ["{starcrumbs.quest.act4_nether.scroll_forge.desc0}", "{starcrumbs.quest.act4_nether.scroll_forge.desc1}"]
+			dependencies: ["01091BFBBC870A6C", "5B8BB46F9C08D867", "7DE04DB3652FBA60"]
+			tasks: [{ id: "49595CD13A4991C5", type: "item", item: "irons_spellbooks:scroll_forge", count: 1L }]
+			rewards: [{ id: "79F02AFC7DC6537E", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "578F2DC6FF385246"
+			id: "0822320567A6D649"
 			x: 6.0d
 			y: 7.0d
 			icon: "irons_spellbooks:cinder_essence"
-			title: "{modpack.quest.act4_nether.cinder.title}"
-			description: ["{modpack.quest.act4_nether.cinder.desc0}", "{modpack.quest.act4_nether.cinder.desc1}"]
-			dependencies: ["7A6DEE345EDDB68B"]
-			tasks: [{ id: "0002E6AABFDDEDA6", type: "item", item: "irons_spellbooks:alchemist_cauldron", count: 1L }]
-			rewards: [{ id: "38AE474D6FB84124", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.cinder.title}"
+			description: ["{starcrumbs.quest.act4_nether.cinder.desc0}", "{starcrumbs.quest.act4_nether.cinder.desc1}"]
+			dependencies: ["4A3DC3436CD18AC5"]
+			tasks: [{ id: "449DE2A0B6E3B124", type: "item", item: "irons_spellbooks:alchemist_cauldron", count: 1L }]
+			rewards: [{ id: "764996EB6D5F8B75", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "1461F1496FE7FB8F"
+			id: "13FD2C7BE2A3961B"
 			x: 8.0d
 			y: 7.0d
 			icon: "irons_spellbooks:inscription_table"
-			title: "{modpack.quest.act4_nether.inscription.title}"
-			description: ["{modpack.quest.act4_nether.inscription.desc0}", "{modpack.quest.act4_nether.inscription.desc1}"]
-			dependencies: ["7A6DEE345EDDB68B"]
-			tasks: [{ id: "301AA5BF91A84C7B", type: "item", item: "irons_spellbooks:inscription_table", count: 1L }]
-			rewards: [{ id: "53C2E2C1AA93D3DF", type: "item", item: "irons_spellbooks:common_ink", count: 4 }]
+			title: "{starcrumbs.quest.act4_nether.inscription.title}"
+			description: ["{starcrumbs.quest.act4_nether.inscription.desc0}", "{starcrumbs.quest.act4_nether.inscription.desc1}"]
+			dependencies: ["4A3DC3436CD18AC5"]
+			tasks: [{ id: "2CBE5202349F59FA", type: "item", item: "irons_spellbooks:inscription_table", count: 1L }]
+			rewards: [{ id: "6D5417AD6C412820", type: "item", item: "irons_spellbooks:common_ink", count: 4 }]
 		}
 		{
-			id: "519E16F77FC87A1F"
+			id: "297230BFFB7EB8C3"
 			x: 10.0d
 			y: 7.0d
 			icon: "constructs_casting:travellers_spellbook"
-			title: "{modpack.quest.act4_nether.spellbook.title}"
-			description: ["{modpack.quest.act4_nether.spellbook.desc0}", "{modpack.quest.act4_nether.spellbook.desc1}"]
-			dependencies: ["1461F1496FE7FB8F", "7BBE84CAD0E70BC8"]
+			title: "{starcrumbs.quest.act4_nether.spellbook.title}"
+			description: ["{starcrumbs.quest.act4_nether.spellbook.desc0}", "{starcrumbs.quest.act4_nether.spellbook.desc1}"]
+			dependencies: ["13FD2C7BE2A3961B", "2F662D7BCC4796C2"]
 			optional: true
-			tasks: [{ id: "377E87B2BC269FA6", type: "item", item: "constructs_casting:travellers_spellbook", count: 1L, match_nbt: false }]
-			rewards: [{ id: "141DF3F22FF43CBE", type: "item", item: "irons_spellbooks:blank_rune", count: 4 }]
+			tasks: [{ id: "7B610E42279C65FC", type: "item", item: "constructs_casting:travellers_spellbook", count: 1L, match_nbt: false }]
+			rewards: [{ id: "340A361AC5694616", type: "item", item: "irons_spellbooks:blank_rune", count: 4 }]
 		}
 		{
-			id: "654691C4D5600F08"
+			id: "4C8B1D4EECF115DA"
 			x: 2.0d
 			y: 8.5d
 			icon: "apotheosis:gem_dust"
-			title: "{modpack.quest.act4_nether.gems.title}"
-			description: ["{modpack.quest.act4_nether.gems.desc0}", "{modpack.quest.act4_nether.gems.desc1}"]
-			dependencies: ["55DB55AA1FE4765C"]
-			tasks: [{ id: "4814BC362F1FB1DC", type: "item", item: "apotheosis:gem_dust", count: 8L }]
-			rewards: [{ id: "450646DDBD4F9C27", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.gems.title}"
+			description: ["{starcrumbs.quest.act4_nether.gems.desc0}", "{starcrumbs.quest.act4_nether.gems.desc1}"]
+			dependencies: ["1E03AEA2F9F21FB5"]
+			tasks: [{ id: "65F30AF95FA48F47", type: "item", item: "apotheosis:gem_dust", count: 8L }]
+			rewards: [{ id: "0999C919370D3DA6", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "796B51CD1BEB0100"
+			id: "23F45B6A2D88A06E"
 			x: 4.0d
 			y: 8.5d
 			icon: "apotheosis:sigil_of_socketing"
-			title: "{modpack.quest.act4_nether.sockets.title}"
-			description: ["{modpack.quest.act4_nether.sockets.desc0}", "{modpack.quest.act4_nether.sockets.desc1}"]
-			dependencies: ["654691C4D5600F08", "3E9A909F9AE0A8BE", "13CEE12DDCFF5C59"]
-			tasks: [{ id: "29C8F76D911FF10E", type: "item", item: "apotheosis:sigil_of_socketing", count: 1L }]
-			rewards: [{ id: "744760E22DB1B906", type: "item", item: "apotheosis:gem_dust", count: 8 }]
+			title: "{starcrumbs.quest.act4_nether.sockets.title}"
+			description: ["{starcrumbs.quest.act4_nether.sockets.desc0}", "{starcrumbs.quest.act4_nether.sockets.desc1}"]
+			dependencies: ["4C8B1D4EECF115DA", "5B8BB46F9C08D867", "52E69A42A22BC23C"]
+			tasks: [{ id: "3C132A68DDE4F528", type: "item", item: "apotheosis:sigil_of_socketing", count: 1L }]
+			rewards: [{ id: "18C0280504B6E1B3", type: "item", item: "apotheosis:gem_dust", count: 8 }]
 		}
 		{
-			id: "6421C724069CAE82"
+			id: "02D4F9D768EE5434"
 			x: 6.0d
 			y: 8.5d
 			icon: "minecraft:enchanting_table"
-			title: "{modpack.quest.act4_nether.enchanting.title}"
-			description: ["{modpack.quest.act4_nether.enchanting.desc0}", "{modpack.quest.act4_nether.enchanting.desc1}"]
-			dependencies: ["29D3B68FEF9263A1", "2CE35FFE21CE8BEF"]
-			tasks: [{ id: "5259FCAACD505B5C", type: "item", item: "minecraft:enchanting_table", count: 1L }]
-			rewards: [{ id: "1EF70880EFE24F26", type: "item", item: "minecraft:lapis_lazuli", count: 32 }, { id: "25A76DB4788CA9AF", type: "item", item: { Count: 1b, id: "patchouli:guide_book", tag: {"patchouli:book":"apotheosis:apoth_chronicle"} }, count: 1 }]
+			title: "{starcrumbs.quest.act4_nether.enchanting.title}"
+			description: ["{starcrumbs.quest.act4_nether.enchanting.desc0}", "{starcrumbs.quest.act4_nether.enchanting.desc1}"]
+			dependencies: ["79E8487FB06EB012", "2B4608FDBFD4C8DD"]
+			tasks: [{ id: "2EAA78FEF8C7BAAE", type: "item", item: "minecraft:enchanting_table", count: 1L }]
+			rewards: [{ id: "57108E0FFC7A8D8F", type: "item", item: "minecraft:lapis_lazuli", count: 32 }, { id: "43926B6B34B0A441", type: "item", item: { Count: 1b, id: "patchouli:guide_book", tag: {"patchouli:book":"apotheosis:apoth_chronicle"} }, count: 1 }]
 		}
 		{
-			id: "44E3B4C0B9F61C9A"
+			id: "282DEC0FB2C53817"
 			x: 2.0d
 			y: 10.0d
 			icon: "mysticalagriculture:prosperity_shard"
-			title: "{modpack.quest.act4_nether.prosperity.title}"
-			description: ["{modpack.quest.act4_nether.prosperity.desc0}", "{modpack.quest.act4_nether.prosperity.desc1}"]
-			dependencies: ["05253650B4898A85"]
-			tasks: [{ id: "042DD3D06B4ADC3F", type: "item", item: "mysticalagriculture:infusion_altar", count: 1L }, { id: "70CA43F70D507FD5", type: "item", item: "mysticalagriculture:inferium_seeds", count: 1L }]
-			rewards: [{ id: "545EE07EFD99A12B", type: "item", item: "mysticalagriculture:prosperity_shard", count: 4 }]
+			title: "{starcrumbs.quest.act4_nether.prosperity.title}"
+			description: ["{starcrumbs.quest.act4_nether.prosperity.desc0}", "{starcrumbs.quest.act4_nether.prosperity.desc1}"]
+			dependencies: ["721D4A930B3DCA87"]
+			tasks: [{ id: "714653DFA3E598EC", type: "item", item: "mysticalagriculture:infusion_altar", count: 1L }, { id: "588EBC340B3FF35E", type: "item", item: "mysticalagriculture:inferium_seeds", count: 1L }]
+			rewards: [{ id: "49E8EE419CACD13A", type: "item", item: "mysticalagriculture:prosperity_shard", count: 4 }]
 		}
 		{
-			id: "7A23F3478EF50A8E"
+			id: "62EE35898EB1449F"
 			x: 4.0d
 			y: 10.0d
 			shape: "rsquare"
 			icon: "mysticalagriculture:iron_seeds"
-			title: "{modpack.quest.act4_nether.metal_crops.title}"
-			description: ["{modpack.quest.act4_nether.metal_crops.desc0}", "{modpack.quest.act4_nether.metal_crops.desc1}"]
-			dependencies: ["44E3B4C0B9F61C9A"]
-			tasks: [{ id: "157E04372F9E6D05", type: "item", item: "mysticalagriculture:iron_seeds", count: 1L }]
-			rewards: [{ id: "311A4FB1ECF12B6C", type: "item", item: "mysticalagriculture:inferium_essence", count: 32 }]
+			title: "{starcrumbs.quest.act4_nether.metal_crops.title}"
+			description: ["{starcrumbs.quest.act4_nether.metal_crops.desc0}", "{starcrumbs.quest.act4_nether.metal_crops.desc1}"]
+			dependencies: ["282DEC0FB2C53817"]
+			tasks: [{ id: "2BA29410A7900A33", type: "item", item: "mysticalagriculture:iron_seeds", count: 1L }]
+			rewards: [{ id: "1F82B840339589BC", type: "item", item: "mysticalagriculture:inferium_essence", count: 32 }]
 		}
 		{
-			id: "4AF6B004DD73300D"
+			id: "482B3AA0C2508E4B"
 			x: 6.0d
 			y: 10.0d
 			icon: "mysticalagriculture:soulstone"
-			title: "{modpack.quest.act4_nether.soulstone.title}"
-			description: ["{modpack.quest.act4_nether.soulstone.desc0}", "{modpack.quest.act4_nether.soulstone.desc1}"]
-			dependencies: ["44E3B4C0B9F61C9A"]
+			title: "{starcrumbs.quest.act4_nether.soulstone.title}"
+			description: ["{starcrumbs.quest.act4_nether.soulstone.desc0}", "{starcrumbs.quest.act4_nether.soulstone.desc1}"]
+			dependencies: ["282DEC0FB2C53817"]
 			optional: true
-			tasks: [{ id: "465AFF8D8BA3E703", type: "item", item: "mysticalagriculture:soulstone", count: 32L }]
-			rewards: [{ id: "00D59B74F2DBDD55", type: "xp_levels", xp_levels: 2 }]
+			tasks: [{ id: "7C1B0691B371B2EE", type: "item", item: "mysticalagriculture:soulstone", count: 32L }]
+			rewards: [{ id: "48622AA093C3BDDE", type: "xp_levels", xp_levels: 2 }]
 		}
 		{
-			id: "7352D7458E07F881"
+			id: "7487B441BDECFE3C"
 			x: 2.0d
 			y: 11.5d
 			icon: "gateways:gate_pearl"
-			title: "{modpack.quest.act4_nether.blaze_gate.title}"
-			description: ["{modpack.quest.act4_nether.blaze_gate.desc0}", "{modpack.quest.act4_nether.blaze_gate.desc1}"]
-			dependencies: ["52B3740A854544DD"]
+			title: "{starcrumbs.quest.act4_nether.blaze_gate.title}"
+			description: ["{starcrumbs.quest.act4_nether.blaze_gate.desc0}", "{starcrumbs.quest.act4_nether.blaze_gate.desc1}"]
+			dependencies: ["6176820F7D570204"]
 			optional: true
-			tasks: [{ id: "6890EEB8598DA24E", type: "item", item: "gateways:gate_pearl", count: 1L, match_nbt: false }]
-			rewards: [{ id: "7B10F343205EE3F9", type: "item", item: "minecraft:ender_pearl", count: 4 }]
+			tasks: [{ id: "5F4891A4B310D327", type: "item", item: "gateways:gate_pearl", count: 1L, match_nbt: false }]
+			rewards: [{ id: "4F3F24E2B4428246", type: "item", item: "minecraft:ender_pearl", count: 4 }]
 		}
 		{
-			id: "249B6A500F1BFA8E"
+			id: "5E61EBF458D19A31"
 			x: 4.0d
 			y: 11.5d
 			icon: "cataclysm:flame_eye"
-			title: "{modpack.quest.act4_nether.flame_eye.title}"
-			description: ["{modpack.quest.act4_nether.flame_eye.desc0}"]
-			dependencies: ["37A40C6E7DE86C44", "52B3740A854544DD"]
-			tasks: [{ id: "18C573BD255D8552", type: "item", item: "cataclysm:flame_eye", count: 1L }]
-			rewards: [{ id: "4E13924CABB8D612", type: "item", item: "minecraft:golden_apple", count: 2 }]
+			title: "{starcrumbs.quest.act4_nether.flame_eye.title}"
+			description: ["{starcrumbs.quest.act4_nether.flame_eye.desc0}"]
+			dependencies: ["196D9CDB5E654FB7", "6176820F7D570204"]
+			tasks: [{ id: "1E1A13D3A1B65775", type: "item", item: "cataclysm:flame_eye", count: 1L }]
+			rewards: [{ id: "56E34E4F3A0BD814", type: "item", item: "minecraft:golden_apple", count: 2 }]
 		}
 		{
-			id: "5F19AE3F441A8708"
+			id: "18E6779527AFFB81"
 			x: 6.0d
 			y: 11.5d
 			shape: "hexagon"
 			size: 1.25d
 			icon: "cataclysm:ignitium_ingot"
-			title: "{modpack.quest.act4_nether.ignis.title}"
-			description: ["{modpack.quest.act4_nether.ignis.desc0}", "{modpack.quest.act4_nether.ignis.desc1}", "{modpack.quest.act4_nether.ignis.desc2}", "", "{modpack.quest.act4_nether.ignis.desc4}"]
-			dependencies: ["249B6A500F1BFA8E"]
-			tasks: [{ id: "5CBBFC0C710063BE", type: "kill", entity: "cataclysm:ignis", value: 1L }]
-			rewards: [{ id: "3B3A5314DD2A67CF", type: "xp_levels", xp_levels: 10 }]
+			title: "{starcrumbs.quest.act4_nether.ignis.title}"
+			description: ["{starcrumbs.quest.act4_nether.ignis.desc0}", "{starcrumbs.quest.act4_nether.ignis.desc1}", "{starcrumbs.quest.act4_nether.ignis.desc2}", "", "{starcrumbs.quest.act4_nether.ignis.desc4}"]
+			dependencies: ["5E61EBF458D19A31"]
+			tasks: [{ id: "25FA2EA173368BCD", type: "kill", entity: "cataclysm:ignis", value: 1L }]
+			rewards: [{ id: "6EA6E6D9A3B81BC0", type: "xp_levels", xp_levels: 10 }]
 		}
 		{
-			id: "55D0E2A8A0E73530"
+			id: "64EBE2DA62777CC0"
 			x: 6.0d
 			y: 13.0d
 			shape: "hexagon"
 			icon: "cataclysm:monstrous_horn"
-			title: "{modpack.quest.act4_nether.monstrosity.title}"
-			description: ["{modpack.quest.act4_nether.monstrosity.desc0}", "{modpack.quest.act4_nether.monstrosity.desc1}"]
-			dependencies: ["249B6A500F1BFA8E"]
+			title: "{starcrumbs.quest.act4_nether.monstrosity.title}"
+			description: ["{starcrumbs.quest.act4_nether.monstrosity.desc0}", "{starcrumbs.quest.act4_nether.monstrosity.desc1}"]
+			dependencies: ["5E61EBF458D19A31"]
 			optional: true
-			tasks: [{ id: "4C3F89B788CCB306", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
-			rewards: [{ id: "5C45E266FED0EEBE", type: "xp_levels", xp_levels: 15 }]
+			tasks: [{ id: "553EC3147B58D7D6", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
+			rewards: [{ id: "0B6467543C37F810", type: "xp_levels", xp_levels: 15 }]
 		}
 		{
-			id: "21C65067ACD98DA3"
+			id: "0AB4A775E14CC248"
 			x: 9.0d
 			y: 9.0d
 			shape: "rsquare"
 			size: 1.5d
-			icon: "modpack:wakening_ember"
-			title: "{modpack.quest.act4_nether.ember.title}"
-			description: ["{modpack.quest.act4_nether.ember.desc0}", "{modpack.quest.act4_nether.ember.desc1}"]
-			dependencies: ["5F19AE3F441A8708", "79CF5081A1870E5C", "29D3B68FEF9263A1", "128FEB716D34C597"]
-			tasks: [{ id: "75E3CD419EA9ABC4", type: "item", item: "modpack:wakening_ember", count: 1L }]
-			rewards: [{ id: "1C0E48242A8CD24B", type: "xp_levels", xp_levels: 5 }]
+			icon: "starcrumbs:wakening_ember"
+			title: "{starcrumbs.quest.act4_nether.ember.title}"
+			description: ["{starcrumbs.quest.act4_nether.ember.desc0}", "{starcrumbs.quest.act4_nether.ember.desc1}"]
+			dependencies: ["18E6779527AFFB81", "2B796DB901DDAFE7", "79E8487FB06EB012", "7DE04DB3652FBA60"]
+			tasks: [{ id: "3519B2C64B141A49", type: "item", item: "starcrumbs:wakening_ember", count: 1L }]
+			rewards: [{ id: "2C3A8041E5CFA312", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "64FE711F9EBB008F"
+			id: "53E4516E7D07696F"
 			x: 11.5d
 			y: 9.0d
 			shape: "hexagon"
 			size: 2.0d
-			icon: "modpack:blazing_heart"
-			title: "{modpack.quest.act4_nether.wakes.title}"
-			description: ["{modpack.quest.act4_nether.wakes.desc0}", "{modpack.quest.act4_nether.wakes.desc1}", "", "{modpack.quest.act4_nether.wakes.desc3}"]
-			dependencies: ["21C65067ACD98DA3"]
-			tasks: [{ id: "2A4061D8403AF144", type: "gamestage", stage: "blaze" }]
-			rewards: [{ id: "34B101A4B7113489", type: "xp_levels", xp_levels: 15 }]
+			icon: "starcrumbs:blazing_heart"
+			title: "{starcrumbs.quest.act4_nether.wakes.title}"
+			description: ["{starcrumbs.quest.act4_nether.wakes.desc0}", "{starcrumbs.quest.act4_nether.wakes.desc1}", "", "{starcrumbs.quest.act4_nether.wakes.desc3}"]
+			dependencies: ["0AB4A775E14CC248"]
+			tasks: [{ id: "6A5D592726132F87", type: "gamestage", stage: "blaze" }]
+			rewards: [{ id: "10A4B91CE0A82488", type: "xp_levels", xp_levels: 15 }]
 		}
 		{
-			id: "35548100AC8C48D5"
+			id: "7AF2BD510521FBCA"
 			x: 2.0d
 			y: 14.5d
 			icon: "botania:mana_powder"
-			title: "{modpack.quest.act4_nether.mana_powder.title}"
-			description: ["{modpack.quest.act4_nether.mana_powder.desc0}", "{modpack.quest.act4_nether.mana_powder.desc1}"]
-			dependencies: ["1F3AB45910BF370B"]
-			tasks: [{ id: "6570FE7AC014F16F", type: "item", item: "botania:mana_powder", count: 8L }]
-			rewards: [{ id: "11C915020B59380F", type: "item", item: "irons_spellbooks:arcane_essence", count: 8 }]
+			title: "{starcrumbs.quest.act4_nether.mana_powder.title}"
+			description: ["{starcrumbs.quest.act4_nether.mana_powder.desc0}", "{starcrumbs.quest.act4_nether.mana_powder.desc1}"]
+			dependencies: ["01091BFBBC870A6C"]
+			tasks: [{ id: "565CE722D78AD326", type: "item", item: "botania:mana_powder", count: 8L }]
+			rewards: [{ id: "6A7B0AFB9FE969BF", type: "item", item: "irons_spellbooks:arcane_essence", count: 8 }]
 		}
 		{
-			id: "129E54BC16FB1F8C"
+			id: "4FF28AA229B73968"
 			x: 4.0d
 			y: 14.5d
 			icon: "create:mechanical_mixer"
-			title: "{modpack.quest.act4_nether.liquid_mana.title}"
-			description: ["{modpack.quest.act4_nether.liquid_mana.desc0}", "{modpack.quest.act4_nether.liquid_mana.desc1}"]
-			dependencies: ["35548100AC8C48D5", "7A43A4FF5A1A6EE5"]
-			tasks: [{ id: "3DD0A4200183DE45", type: "fluid", fluid: "create_wizardry:mana", amount: 1000L }]
-			rewards: [{ id: "0D4D58F837BD33EB", type: "item", item: "botania:mana_powder", count: 16 }, { id: "7C8FBB713F986C6A", type: "xp_levels", xp_levels: 3 }]
+			title: "{starcrumbs.quest.act4_nether.liquid_mana.title}"
+			description: ["{starcrumbs.quest.act4_nether.liquid_mana.desc0}", "{starcrumbs.quest.act4_nether.liquid_mana.desc1}"]
+			dependencies: ["7AF2BD510521FBCA", "224A0CC990264580"]
+			tasks: [{ id: "794363AA8FD18257", type: "fluid", fluid: "create_wizardry:mana", amount: 1000L }]
+			rewards: [{ id: "08C0CBFE3D02587F", type: "item", item: "botania:mana_powder", count: 16 }, { id: "5890767913633CA7", type: "xp_levels", xp_levels: 3 }]
 		}
 		{
-			id: "189E4A7947AE0532"
+			id: "703A1E8546CA0C62"
 			x: 6.0d
 			y: 14.5d
 			shape: "rsquare"
 			size: 1.25d
 			icon: "irons_spellbooks:mithril_ingot"
-			title: "{modpack.quest.act4_nether.mithril.title}"
-			description: ["{modpack.quest.act4_nether.mithril.desc0}", "{modpack.quest.act4_nether.mithril.desc1}"]
-			dependencies: ["129E54BC16FB1F8C", "29D3B68FEF9263A1"]
-			tasks: [{ id: "1D2C6817B41EC795", type: "item", item: "irons_spellbooks:mithril_ingot", count: 2L }]
-			rewards: [{ id: "110CC1A6FFC5A0D9", type: "item", item: "tconstruct:cobalt_ingot", count: 4 }, { id: "29748147DB2E598C", type: "xp_levels", xp_levels: 5 }]
+			title: "{starcrumbs.quest.act4_nether.mithril.title}"
+			description: ["{starcrumbs.quest.act4_nether.mithril.desc0}", "{starcrumbs.quest.act4_nether.mithril.desc1}"]
+			dependencies: ["4FF28AA229B73968", "79E8487FB06EB012"]
+			tasks: [{ id: "3FEDEFB48E171B7D", type: "item", item: "irons_spellbooks:mithril_ingot", count: 2L }]
+			rewards: [{ id: "208CAB931469F4C9", type: "item", item: "tconstruct:cobalt_ingot", count: 4 }, { id: "6C7922260CF0C1B6", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "437DAB25965AA076"
+			id: "7CBD0E71D3AE9F37"
 			x: 8.0d
 			y: 14.5d
 			icon: "irons_spellbooks:upgrade_orb"
-			title: "{modpack.quest.act4_nether.upgrade_orb.title}"
-			description: ["{modpack.quest.act4_nether.upgrade_orb.desc0}", "{modpack.quest.act4_nether.upgrade_orb.desc1}"]
-			dependencies: ["189E4A7947AE0532", "578F2DC6FF385246"]
-			tasks: [{ id: "2AE6D9B0B207A60E", type: "item", item: "irons_spellbooks:upgrade_orb", count: 1L }]
-			rewards: [{ id: "1E937F2CE52AFBAD", type: "item", item: "irons_spellbooks:cinder_essence", count: 4 }]
+			title: "{starcrumbs.quest.act4_nether.upgrade_orb.title}"
+			description: ["{starcrumbs.quest.act4_nether.upgrade_orb.desc0}", "{starcrumbs.quest.act4_nether.upgrade_orb.desc1}"]
+			dependencies: ["703A1E8546CA0C62", "0822320567A6D649"]
+			tasks: [{ id: "02525363DED8C65B", type: "item", item: "irons_spellbooks:upgrade_orb", count: 1L }]
+			rewards: [{ id: "4C9FF994D8CFC673", type: "item", item: "irons_spellbooks:cinder_essence", count: 4 }]
 		}
 		{
-			id: "2AFF1E48CFBC8A9F"
+			id: "0D911934107BBB30"
 			x: 8.0d
 			y: 13.0d
 			icon: "irons_spellbooks:arcane_anvil"
-			title: "{modpack.quest.act4_nether.arcane_anvil.title}"
-			description: ["{modpack.quest.act4_nether.arcane_anvil.desc0}", "{modpack.quest.act4_nether.arcane_anvil.desc1}"]
-			dependencies: ["437DAB25965AA076"]
-			tasks: [{ id: "64AA154C29147962", type: "item", item: "irons_spellbooks:arcane_anvil", count: 1L }]
-			rewards: [{ id: "41AA3F88387124A1", type: "item", item: "irons_spellbooks:arcane_essence", count: 16 }]
+			title: "{starcrumbs.quest.act4_nether.arcane_anvil.title}"
+			description: ["{starcrumbs.quest.act4_nether.arcane_anvil.desc0}", "{starcrumbs.quest.act4_nether.arcane_anvil.desc1}"]
+			dependencies: ["7CBD0E71D3AE9F37"]
+			tasks: [{ id: "22BA60336EC0ABF1", type: "item", item: "irons_spellbooks:arcane_anvil", count: 1L }]
+			rewards: [{ id: "2F976ED7BDA115B3", type: "item", item: "irons_spellbooks:arcane_essence", count: 16 }]
 		}
 		{
-			id: "541282E8AC0BCD7D"
+			id: "1A2E598B02D7F3F0"
 			x: 10.0d
 			y: 14.5d
 			icon: "tconstruct:pick_head"
-			title: "{modpack.quest.act4_nether.mithril_tools.title}"
-			description: ["{modpack.quest.act4_nether.mithril_tools.desc0}"]
-			dependencies: ["189E4A7947AE0532", "7BBE84CAD0E70BC8"]
+			title: "{starcrumbs.quest.act4_nether.mithril_tools.title}"
+			description: ["{starcrumbs.quest.act4_nether.mithril_tools.desc0}"]
+			dependencies: ["703A1E8546CA0C62", "2F662D7BCC4796C2"]
 			optional: true
-			tasks: [{ id: "4DC492CA0BBC007D", type: "item", item: { Count: 1b, id: "tconstruct:pick_head", tag: {Material:"constructs_casting:mithril"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
-			rewards: [{ id: "63DEAA4C157EF3F4", type: "xp_levels", xp_levels: 5 }]
+			tasks: [{ id: "5F6B3B4EAD36740F", type: "item", item: { Count: 1b, id: "tconstruct:pick_head", tag: {Material:"constructs_casting:mithril"} }, count: 1L, match_nbt: true, weak_nbt_match: true }]
+			rewards: [{ id: "1940BD636F06B258", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "0428B7CAA8833AED"
+			id: "48833CC6CD41C0DE"
 			x: 2.0d
 			y: 16.0d
 			icon: "apotheosis:rare_material"
-			title: "{modpack.quest.act4_nether.rare_salvage.title}"
-			description: ["{modpack.quest.act4_nether.rare_salvage.desc0}", "{modpack.quest.act4_nether.rare_salvage.desc1}"]
-			dependencies: ["7A23F3478EF50A8E", "5CF596A6A8194996"]
-			tasks: [{ id: "05C05B27CB12004D", type: "item", item: "apotheosis:rare_material", count: 1L }]
-			rewards: [{ id: "194A1232C2708807", type: "item", item: "mysticalagriculture:tertium_essence", count: 8 }]
+			title: "{starcrumbs.quest.act4_nether.rare_salvage.title}"
+			description: ["{starcrumbs.quest.act4_nether.rare_salvage.desc0}", "{starcrumbs.quest.act4_nether.rare_salvage.desc1}"]
+			dependencies: ["62EE35898EB1449F", "49838298A40CE1BF"]
+			tasks: [{ id: "2B51E52F607F51CE", type: "item", item: "apotheosis:rare_material", count: 1L }]
+			rewards: [{ id: "42B30E93EDE49B16", type: "item", item: "mysticalagriculture:tertium_essence", count: 8 }]
 		}
 		{
-			id: "14B320B2FF7DE1A0"
+			id: "441406D3D588D7C1"
 			x: 4.0d
 			y: 16.0d
 			icon: "mysticalagriculture:imperium_essence"
-			title: "{modpack.quest.act4_nether.imperium.title}"
-			description: ["{modpack.quest.act4_nether.imperium.desc0}"]
-			dependencies: ["0428B7CAA8833AED"]
-			tasks: [{ id: "63E9F53F79D4CAA0", type: "item", item: "mysticalagriculture:imperium_essence", count: 4L }]
-			rewards: [{ id: "48EA87BB4BB4FE09", type: "item", item: "minecraft:gold_ingot", count: 8 }]
+			title: "{starcrumbs.quest.act4_nether.imperium.title}"
+			description: ["{starcrumbs.quest.act4_nether.imperium.desc0}"]
+			dependencies: ["48833CC6CD41C0DE"]
+			tasks: [{ id: "660823F21FA3B009", type: "item", item: "mysticalagriculture:imperium_essence", count: 4L }]
+			rewards: [{ id: "3472853D25254ED9", type: "item", item: "minecraft:gold_ingot", count: 8 }]
 		}
 		{
-			id: "126021A32D9AB5CB"
+			id: "76F36F9D90D7A82B"
 			x: 6.0d
 			y: 16.0d
 			icon: "mysticalagriculture:supremium_essence"
-			title: "{modpack.quest.act4_nether.supremium.title}"
-			description: ["{modpack.quest.act4_nether.supremium.desc0}", "{modpack.quest.act4_nether.supremium.desc1}"]
-			dependencies: ["14B320B2FF7DE1A0", "2F2AB43CEF3512ED"]
+			title: "{starcrumbs.quest.act4_nether.supremium.title}"
+			description: ["{starcrumbs.quest.act4_nether.supremium.desc0}", "{starcrumbs.quest.act4_nether.supremium.desc1}"]
+			dependencies: ["441406D3D588D7C1", "37F27DF4E884DB78"]
 			optional: true
-			tasks: [{ id: "7B31FD2CC060B7B1", type: "item", item: "mysticalagriculture:supremium_essence", count: 1L }]
-			rewards: [{ id: "03D0765378F0658A", type: "xp_levels", xp_levels: 5 }]
+			tasks: [{ id: "402A22B4BEA35C70", type: "item", item: "mysticalagriculture:supremium_essence", count: 1L }]
+			rewards: [{ id: "555DE4FAA4BAF61D", type: "xp_levels", xp_levels: 5 }]
 		}
 		{
-			id: "66BA08852CDF5507"
+			id: "050CDF3CB256C49C"
 			x: 9.0d
 			y: 16.0d
 			shape: "hexagon"
 			size: 1.25d
 			icon: "irons_spellbooks:arcane_salvage"
-			title: "{modpack.quest.act4_nether.convergence.title}"
-			description: ["{modpack.quest.act4_nether.convergence.desc0}", "{modpack.quest.act4_nether.convergence.desc1}"]
-			dependencies: ["1F3AB45910BF370B"]
+			title: "{starcrumbs.quest.act4_nether.convergence.title}"
+			description: ["{starcrumbs.quest.act4_nether.convergence.desc0}", "{starcrumbs.quest.act4_nether.convergence.desc1}"]
+			dependencies: ["01091BFBBC870A6C"]
 			optional: true
 			can_repeat: true
-			tasks: [{ id: "21519F48667740FB", type: "gamestage", stage: "arcane_convergence" }]
-			rewards: [{ id: "046C916B66496F43", type: "item", item: "irons_spellbooks:arcane_salvage", count: 4 }, { id: "22BA1958235E38E6", type: "item", item: "irons_spellbooks:arcane_essence", count: 8 }, { id: "0227394E155848BB", type: "command", command: "/act4 convergence_claim {p}", elevate_perms: true, team_reward: true, silent: true }]
+			tasks: [{ id: "309C8E0BBCE121E6", type: "gamestage", stage: "arcane_convergence" }]
+			rewards: [{ id: "14ABEC92C517278D", type: "item", item: "irons_spellbooks:arcane_salvage", count: 4 }, { id: "2357DB26A5645AFE", type: "item", item: "irons_spellbooks:arcane_essence", count: 8 }, { id: "3E6BC686FA9769B0", type: "command", command: "/act4 convergence_claim {p}", elevate_perms: true, team_reward: true, silent: true }]
 		}
 	]
 	quest_links: [ ]

@@ -2,7 +2,7 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "name": "modpack:act3_lucky",
+      "name": "starcrumbs:act3_lucky",
       "rolls": 2,
       "entries": [
         { "type": "minecraft:loot_table", "name": "dimdungeons:chests/chestloot_basic_hard" }

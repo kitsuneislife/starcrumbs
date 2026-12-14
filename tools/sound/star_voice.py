@@ -11,7 +11,7 @@ one base note (G5).
   tools/sound/build.sh, which does both.
 Moods: happy (the default bank) and sleepy (sleepy_*, a yawn to close); "bang"
 is the emphasis syllable played on "!". The client picks the bank from the mood.
-Outputs: kubejs/assets/modpack/sounds/star/*.wav (converted to .ogg and the
+Outputs: kubejs/assets/starcrumbs/sounds/star/*.wav (converted to .ogg and the
 .wav removed by build.sh).
 """
 import math
@@ -22,7 +22,7 @@ import wave
 from pathlib import Path
 
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2]
-OUT = ROOT / "kubejs" / "assets" / "modpack" / "sounds" / "star"
+OUT = ROOT / "kubejs" / "assets" / "starcrumbs" / "sounds" / "star"
 RATE = 44100
 BASE = 783.99  # G5
 

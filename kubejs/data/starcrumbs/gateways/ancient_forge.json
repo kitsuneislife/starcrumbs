@@ -1,0 +1,80 @@
+{
+  "size": "medium",
+  "color": "#5A3B32",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "minecraft:magma_cube", "count": 3, "nbt": { "Size": 3 } },
+        { "entity": "minecraft:wither_skeleton", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "minecraft:wither_skeleton", "rolls": 6 },
+        { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 1 } }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 180
+    },
+    {
+      "entities": [
+        { "entity": "minecraft:blaze", "count": 4 },
+        { "entity": "minecraft:wither_skeleton", "count": 3 }
+      ],
+      "modifiers": [
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.2 },
+        { "attribute": "generic.armor", "operation": "ADDITION", "value": 4 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "minecraft:blaze", "rolls": 8 },
+        { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 1 } }
+      ],
+      "max_wave_time": 2100,
+      "setup_time": 300
+    },
+    {
+      "entities": [
+        {
+          "entity": "minecraft:piglin_brute",
+          "desc": "starcrumbs.gateway.forgemaster",
+          "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"starcrumbs.gateway.forgemaster\",\"color\":\"gold\"}",
+            "IsImmuneToZombification": true
+          },
+          "modifiers": [
+            { "type": "gateways:gear_set", "gear_set": "gateways:gold_with_axe" },
+            { "attribute": "generic.max_health", "operation": "ADDITION", "value": 80 },
+            { "attribute": "generic.armor", "operation": "ADDITION", "value": 8 },
+            { "attribute": "generic.knockback_resistance", "operation": "ADDITION", "value": 0.5 }
+          ],
+          "count": 1,
+          "finalize_spawn": false
+        },
+        { "entity": "minecraft:blaze", "count": 3 },
+        { "entity": "minecraft:magma_cube", "count": 2, "nbt": { "Size": 4 } }
+      ],
+      "modifiers": [
+        { "attribute": "generic.max_health", "operation": "MULTIPLY_TOTAL", "value": 0.25 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "minecraft:piglin_brute", "rolls": 3 },
+        { "type": "gateways:experience", "experience": 300, "orb_size": 20 }
+      ],
+      "max_wave_time": 3600,
+      "setup_time": 460
+    }
+  ],
+  "rewards": [
+    { "type": "gateways:stack", "stack": { "item": "minecraft:ancient_debris", "count": 4 } },
+    { "type": "gateways:stack", "stack": { "item": "minecraft:netherite_upgrade_smithing_template", "count": 1 } },
+    { "type": "gateways:stack", "stack": { "item": "draconicevolution:draconium_dust", "count": 6 } },
+    { "type": "gateways:command", "command": "act5 forge_win <summoner>", "desc": "starcrumbs.gateway.forge_board" }
+  ],
+  "failures": [
+    { "type": "gateways:explosion", "strength": 4.0, "fire": false, "block_damage": false },
+    { "type": "gateways:mob_effect", "effect": "minecraft:weakness", "duration": 1200, "amplifier": 0 }
+  ],
+  "rules": {
+    "spawn_range": 8,
+    "leash_range": 32
+  }
+}

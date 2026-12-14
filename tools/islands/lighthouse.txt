@@ -68,7 +68,7 @@ legend t serene_shrubbery:twinflower
 legend Y serene_shrubbery:pink_hydrangea
 # The name sign: lang keys (tools/strings.d/lighthouses.jsonc), glowing white
 # text, waxed so nobody can edit it.
-legend S minecraft:spruce_sign[rotation=0,waterlogged=false] {id:"minecraft:sign",is_waxed:1b,front_text:{color:"white",has_glowing_text:1b,messages:['""','{"translate":"modpack.lighthouse.name.SITE","bold":true}','{"translate":"modpack.lighthouse.sign.3"}','{"translate":"modpack.lighthouse.sign.4"}']},back_text:{color:"black",has_glowing_text:0b,messages:['""','""','""','""']}}
+legend S minecraft:spruce_sign[rotation=0,waterlogged=false] {id:"minecraft:sign",is_waxed:1b,front_text:{color:"white",has_glowing_text:1b,messages:['""','{"translate":"starcrumbs.lighthouse.name.SITE","bold":true}','{"translate":"starcrumbs.lighthouse.sign.3"}','{"translate":"starcrumbs.lighthouse.sign.4"}']},back_text:{color:"black",has_glowing_text:0b,messages:['""','""','""','""']}}
 
 layer 0
 .................

@@ -2,18 +2,18 @@
 // the review (kubejs/client_scripts/act1_purpose.js, act1_starfall.js).
 // Same shape as tools/strings.jsonc. Design: docs/knowledge/act1-spark.md#review-p11-l17.
 {
-  "modpack.act1.shower.warn": {
+  "starcrumbs.act1.shower.warn": {
     "en": "The moon's just past full. Stars may fall tonight!",
     "pt": "A lua acabou de passar da cheia. Hoje podem cair estrelas!"
   },
-  "modpack.act1.shower.start": {
+  "starcrumbs.act1.shower.start": {
     "en": "Star Shower! Three stars fall near you tonight!",
     "pt": "Chuva Estelar! Três estrelas caem perto de vocês hoje!"
   },
-  "modpack.purpose.act1.locked_sugar_cane": { "en": "Act 3: a gift of the Botania apothecary quest. Until then, cut beetroot for sugar", "pt": "Ato 3: presente da missão do boticário do Botania. Até lá, corte beterraba para ter açúcar" },
-  "modpack.purpose.act1.gravel": { "en": "Used for: flint (break it, place it back, break again), sand in the stonecutter", "pt": "Serve para: pederneira (quebre, coloque de volta, quebre de novo), areia no cortador de pedras" },
-  "modpack.purpose.act1.flint": { "en": "Used for: the stonecutter, flint tool heads at the tinker station", "pt": "Serve para: o cortador de pedras, cabeças de ferramenta de pederneira na estação do ferreiro" },
-  "modpack.purpose.act1.smooth_stone": { "en": "Used for: the cauldron that catches dripstone lava", "pt": "Serve para: o caldeirão que recolhe a lava da estalactite" },
-  "modpack.purpose.act1.beetroot": { "en": "Used for: sugar on the cutting board (knife), beetroot soup", "pt": "Serve para: açúcar na tábua de corte (faca), sopa de beterraba" },
-  "modpack.purpose.act1.kama": { "en": "Used for: area harvest; on grass it gathers straw by the armful", "pt": "Serve para: colheita em área; na grama junta palha aos montes" }
+  "starcrumbs.purpose.act1.locked_sugar_cane": { "en": "Act 3: a gift of the Botania apothecary quest. Until then, cut beetroot for sugar", "pt": "Ato 3: presente da missão do boticário do Botania. Até lá, corte beterraba para ter açúcar" },
+  "starcrumbs.purpose.act1.gravel": { "en": "Used for: flint (break it, place it back, break again), sand in the stonecutter", "pt": "Serve para: pederneira (quebre, coloque de volta, quebre de novo), areia no cortador de pedras" },
+  "starcrumbs.purpose.act1.flint": { "en": "Used for: the stonecutter, flint tool heads at the tinker station", "pt": "Serve para: o cortador de pedras, cabeças de ferramenta de pederneira na estação do ferreiro" },
+  "starcrumbs.purpose.act1.smooth_stone": { "en": "Used for: the cauldron that catches dripstone lava", "pt": "Serve para: o caldeirão que recolhe a lava da estalactite" },
+  "starcrumbs.purpose.act1.beetroot": { "en": "Used for: sugar on the cutting board (knife), beetroot soup", "pt": "Serve para: açúcar na tábua de corte (faca), sopa de beterraba" },
+  "starcrumbs.purpose.act1.kama": { "en": "Used for: area harvest; on grass it gathers straw by the armful", "pt": "Serve para: colheita em área; na grama junta palha aos montes" }
 }

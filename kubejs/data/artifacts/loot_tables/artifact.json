@@ -2,7 +2,7 @@
   "type": "minecraft:generic",
   "pools": [
     {
-      "name": "modpack:dungeon_artifact",
+      "name": "starcrumbs:dungeon_artifact",
       "rolls": 1,
       "entries": [
         { "type": "minecraft:item", "name": "artifacts:anglers_hat", "weight": 8 },

@@ -20,7 +20,7 @@ function act6IsGateMonster(entity) {
   let id = entity.getEncodeId()
   if (id != null && String(id).startsWith('cataclysm:')) return true
   // The Sculptor's call tags him like a gate boss (creatures_bosses.js, D-342).
-  if (entity.getTags().contains('modpack_gate_boss')) return true
+  if (entity.getTags().contains('starcrumbs_gate_boss')) return true
   let data = entity.getPersistentData()
   return data != null && data.contains(ACT6_GATE_OWNER)
 }

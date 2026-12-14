@@ -1,10 +1,10 @@
 // Lote L26 (P13, Wilds structures): docs/knowledge/wilds-structures.md.
 {
   // Flax grows wild on the islands (Supplementaries) and farmers sell its seeds.
-  "modpack.purpose.act1.flax": { "en": "Used for: string, awnings, and the Create mill makes more", "pt": "Serve para: linha, toldos, e o moinho do Create rende mais" },
-  "modpack.purpose.act1.flax_seeds": { "en": "Plant on farmland; found wild in the Wilds and sold by farmers", "pt": "Plante em terra arada; cresce solto nas Terras Selvagens e fazendeiros vendem" },
+  "starcrumbs.purpose.act1.flax": { "en": "Used for: string, awnings, and the Create mill makes more", "pt": "Serve para: linha, toldos, e o moinho do Create rende mais" },
+  "starcrumbs.purpose.act1.flax_seeds": { "en": "Plant on farmland; found wild in the Wilds and sold by farmers", "pt": "Plante em terra arada; cresce solto nas Terras Selvagens e fazendeiros vendem" },
   // Village maps from cartographers (VillagersTradingPlus sell_map, D-270).
-  "filled_map.modpack.wilds_village": { "en": "Wilds Village Map", "pt": "Mapa de Vila Selvagem" },
+  "filled_map.starcrumbs.wilds_village": { "en": "Wilds Village Map", "pt": "Mapa de Vila Selvagem" },
   // JEI page on the villager items the trades give (D-270).
-  "modpack.jei.act2.villages": { "en": "Wilds villages trade cozy goods: food, seeds, decor, dyes and maps. Novice villagers barter for what you grow; higher levels take emeralds. They never sell metal, gear or enchanted books, and never pay out emeralds.", "pt": "Vilas selvagens trocam coisas aconchegantes: comida, sementes, decoração, corantes e mapas. Aldeões novatos trocam pelo que você planta; níveis mais altos pedem esmeraldas. Nunca vendem metal, equipamento ou livros encantados, e nunca pagam esmeraldas." }
+  "starcrumbs.jei.act2.villages": { "en": "Wilds villages trade cozy goods: food, seeds, decor, dyes and maps. Novice villagers barter for what you grow; higher levels take emeralds. They never sell metal, gear or enchanted books, and never pay out emeralds.", "pt": "Vilas selvagens trocam coisas aconchegantes: comida, sementes, decoração, corantes e mapas. Aldeões novatos trocam pelo que você planta; níveis mais altos pedem esmeraldas. Nunca vendem metal, equipamento ou livros encantados, e nunca pagam esmeraldas." }
 }

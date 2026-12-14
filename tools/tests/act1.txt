@@ -4,21 +4,21 @@ forceload add 0 0 32 32
 
 # Island Almanac (kubejs/server_scripts/seasons_almanac.js): it polls the
 # Serene Seasons state every 100 ticks and mirrors it in the scoreboard
-# modpack_almanac (#season 0-3, #sub 0-11, #serial counts season changes).
+# starcrumbs_almanac (#season 0-3, #sub 0-11, #serial counts season changes).
 season set mid_winter
 @wait 120
-execute if score #season modpack_almanac matches 3 run say TEST PASS almanac reads winter
-execute unless score #season modpack_almanac matches 3 run say TEST FAIL almanac did not read winter
-execute if score #serial modpack_almanac matches 1.. run say TEST PASS almanac counted a season change
-execute unless score #serial modpack_almanac matches 1.. run say TEST FAIL almanac season serial did not move
+execute if score #season starcrumbs_almanac matches 3 run say TEST PASS almanac reads winter
+execute unless score #season starcrumbs_almanac matches 3 run say TEST FAIL almanac did not read winter
+execute if score #serial starcrumbs_almanac matches 1.. run say TEST PASS almanac counted a season change
+execute unless score #serial starcrumbs_almanac matches 1.. run say TEST FAIL almanac season serial did not move
 season set late_autumn
 @wait 120
-execute if score #sub modpack_almanac matches 8 run say TEST PASS almanac reads late autumn
-execute unless score #sub modpack_almanac matches 8 run say TEST FAIL almanac did not read late autumn
+execute if score #sub starcrumbs_almanac matches 8 run say TEST PASS almanac reads late autumn
+execute unless score #sub starcrumbs_almanac matches 8 run say TEST FAIL almanac did not read late autumn
 season set early_spring
 @wait 120
-execute if score #season modpack_almanac matches 0 run say TEST PASS almanac back to spring
-execute unless score #season modpack_almanac matches 0 run say TEST FAIL almanac did not return to spring
+execute if score #season starcrumbs_almanac matches 0 run say TEST PASS almanac back to spring
+execute unless score #season starcrumbs_almanac matches 0 run say TEST FAIL almanac did not return to spring
 
 # Aquaculture boxes (kubejs/data/aquaculture/loot_tables/box): fishing is not
 # a metal sieve (D-048). The stock treasure chest gives iron, gold, diamond
@@ -93,30 +93,30 @@ kill @e[type=minecraft:item]
 
 # Starfall (kubejs/server_scripts/act1_starfall.js, D-107): /act1 starfall
 # drops a glowing fallen star after its 22-tick trail; the night flag in
-# modpack_l11 follows a clear night.
+# starcrumbs_l11 follows a clear night.
 act1 starfall 16 200 16
 @wait 60
-execute if entity @e[type=minecraft:item,tag=modpack_fallen_star,nbt={Item:{id:"modpack:fallen_star"}}] run say TEST PASS starfall drops a fallen star
-execute unless entity @e[type=minecraft:item,tag=modpack_fallen_star,nbt={Item:{id:"modpack:fallen_star"}}] run say TEST FAIL starfall dropped no fallen star
-execute if score #stars modpack_l11 matches 1.. run say TEST PASS starfall counts stars
-execute unless score #stars modpack_l11 matches 1.. run say TEST FAIL starfall did not count the star
+execute if entity @e[type=minecraft:item,tag=starcrumbs_fallen_star,nbt={Item:{id:"starcrumbs:fallen_star"}}] run say TEST PASS starfall drops a fallen star
+execute unless entity @e[type=minecraft:item,tag=starcrumbs_fallen_star,nbt={Item:{id:"starcrumbs:fallen_star"}}] run say TEST FAIL starfall dropped no fallen star
+execute if score #stars starcrumbs_l11 matches 1.. run say TEST PASS starfall counts stars
+execute unless score #stars starcrumbs_l11 matches 1.. run say TEST FAIL starfall did not count the star
 kill @e[type=minecraft:item]
 weather clear
 time set 18000
 @wait 120
-execute if score #night modpack_l11 matches 1 run say TEST PASS starfall sees a clear night
-execute unless score #night modpack_l11 matches 1 run say TEST FAIL starfall missed a clear night
-execute if score #shower modpack_l11 matches 0 run say TEST PASS star shower waits for its moon
-execute unless score #shower modpack_l11 matches 0 run say TEST FAIL star shower fell on the wrong moon
+execute if score #night starcrumbs_l11 matches 1 run say TEST PASS starfall sees a clear night
+execute unless score #night starcrumbs_l11 matches 1 run say TEST FAIL starfall missed a clear night
+execute if score #shower starcrumbs_l11 matches 0 run say TEST PASS star shower waits for its moon
+execute unless score #shower starcrumbs_l11 matches 0 run say TEST FAIL star shower fell on the wrong moon
 # Star Shower (P11-L17, D-168): day 1 is moon phase 1, so its clear night is a shower.
 time set 37000
 @wait 120
-execute if score #shower modpack_l11 matches 1 run say TEST PASS star shower falls on moon phase 1
-execute unless score #shower modpack_l11 matches 1 run say TEST FAIL star shower missed moon phase 1
+execute if score #shower starcrumbs_l11 matches 1 run say TEST PASS star shower falls on moon phase 1
+execute unless score #shower starcrumbs_l11 matches 1 run say TEST FAIL star shower missed moon phase 1
 time set 1000
 @wait 120
-execute if score #night modpack_l11 matches 0 run say TEST PASS starfall rests by day
-execute unless score #night modpack_l11 matches 0 run say TEST FAIL starfall thinks day is night
+execute if score #night starcrumbs_l11 matches 0 run say TEST PASS starfall rests by day
+execute unless score #night starcrumbs_l11 matches 0 run say TEST FAIL starfall thinks day is night
 
 # The L11 recipes as loaded (sails, pulleys, star bottling, algae compost,
 # the Experienced modifier): TEST PASS/FAIL lines from the script itself.

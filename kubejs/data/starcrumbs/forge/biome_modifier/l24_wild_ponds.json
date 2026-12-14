@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#starcrumbs:wilds",
+  "features": ["starcrumbs:wilds/pond", "starcrumbs:wilds/creek_pool"],
+  "step": "lakes"
+}

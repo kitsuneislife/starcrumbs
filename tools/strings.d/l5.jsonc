@@ -1,33 +1,33 @@
 // Lote L5 (Act 1 cozy, Seasons & Kitchen): the Island Almanac messages
 // (kubejs/server_scripts/seasons_almanac.js). Same shape as tools/strings.jsonc.
 {
-  "modpack.almanac.spring.title": { "en": "Spring", "pt": "Primavera" },
-  "modpack.almanac.spring.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
-  "modpack.almanac.spring.chat": {
+  "starcrumbs.almanac.spring.title": { "en": "Spring", "pt": "Primavera" },
+  "starcrumbs.almanac.spring.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
+  "starcrumbs.almanac.spring.chat": {
     "en": "Spring is here! Carrots wake up. Picnic time!",
     "pt": "Chegou a primavera! As cenouras acordam. Hora do piquenique!"
   },
-  "modpack.almanac.summer.title": { "en": "Summer", "pt": "Verão" },
-  "modpack.almanac.summer.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
-  "modpack.almanac.summer.chat": {
+  "starcrumbs.almanac.summer.title": { "en": "Summer", "pt": "Verão" },
+  "starcrumbs.almanac.summer.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
+  "starcrumbs.almanac.summer.chat": {
     "en": "Summer! Storms and fast crops. Barbecue time!",
     "pt": "Verão! Tempestades e plantas crescendo. Hora do churrasco!"
   },
-  "modpack.almanac.autumn.title": { "en": "Autumn", "pt": "Outono" },
-  "modpack.almanac.autumn.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
-  "modpack.almanac.autumn.chat": {
+  "starcrumbs.almanac.autumn.title": { "en": "Autumn", "pt": "Outono" },
+  "starcrumbs.almanac.autumn.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
+  "starcrumbs.almanac.autumn.chat": {
     "en": "Autumn! Pumpkins ripen. Time to fill the larder!",
     "pt": "Outono! As abóboras amadurecem. Hora de encher a despensa!"
   },
-  "modpack.almanac.winter.title": { "en": "Winter", "pt": "Inverno" },
-  "modpack.almanac.winter.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
-  "modpack.almanac.winter.chat": {
+  "starcrumbs.almanac.winter.title": { "en": "Winter", "pt": "Inverno" },
+  "starcrumbs.almanac.winter.subtitle": { "en": "The Island Almanac turns a page", "pt": "O Almanaque da Ilha vira a página" },
+  "starcrumbs.almanac.winter.chat": {
     "en": "Winter! Crops sleep without glass above. Feast time!",
     "pt": "Inverno! Sem vidro por cima, as plantas dormem. Banquete!"
   },
-  "modpack.almanac.frost.title": { "en": "Before the frost", "pt": "Antes da geada" },
-  "modpack.almanac.frost.subtitle": { "en": "Late autumn: winter is eight days away", "pt": "Fim do outono: o inverno chega em oito dias" },
-  "modpack.almanac.frost.chat": {
+  "starcrumbs.almanac.frost.title": { "en": "Before the frost", "pt": "Antes da geada" },
+  "starcrumbs.almanac.frost.subtitle": { "en": "Late autumn: winter is eight days away", "pt": "Fim do outono: o inverno chega em oito dias" },
+  "starcrumbs.almanac.frost.chat": {
     "en": "Winter in eight days! Store food, cover your crops.",
     "pt": "Inverno em oito dias! Guarde comida, cubra as plantas."
   }

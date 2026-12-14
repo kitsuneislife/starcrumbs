@@ -6,7 +6,7 @@
 
 A star fell during the first Star Shower over the island and decided to stay. She cannot do much, but she notices everything: she is the island's memory. That gives her two jobs, and both read systems the pack already has:
 
-1. **Voice.** Every line the pack itself says (Almanac, event calls, birthday, act calls, tips) is her talking, with her face glyph (`U+E002`, font `modpack:hud`) and her voice.
+1. **Voice.** Every line the pack itself says (Almanac, event calls, birthday, act calls, tips) is her talking, with her face glyph (`U+E002`, font `starcrumbs:hud`) and her voice.
 2. **Memory.** She keeps a sticker album of the moments the island lived. A sticker is a moment she saw, never a chore she set.
 
 Tone: small, warm, a bit sleepy by day and bright at night; she speaks in short lines (one breath, at most ~60 characters per line), never gives orders, and gets excited about the sky.
@@ -37,7 +37,7 @@ Story beats she owns (no new system, only her lines): she arrives in the first S
 **Page 1: Sky & Stars** (the moon calendar)
 | Sticker | Deed | Trigger |
 |---|---|---|
-| A wish caught | Pick up your first fallen star | **new**: first `modpack:fallen_star` in inventory (`act1_starfall.js`) |
+| A wish caught | Pick up your first fallen star | **new**: first `starcrumbs:fallen_star` in inventory (`act1_starfall.js`) |
 | The Star Shower | Stay outside under a whole Star Shower | **new**: online and under open sky from start to end of `#shower` |
 | Slime Moon | See the King Slime crowned | stage `act3_slime_king` |
 | Iron Tide | Ride an Iron Tide (32 melts) | stage `act2_tide_rider` |
@@ -120,9 +120,9 @@ A speech bubble under the sky window (top left), her face, the text typing out w
 ### How it is built
 | Part | Where | Notes |
 |---|---|---|
-| `star.say(player, key, args, mood)` | new `kubejs/server_scripts/little_star.js` | The one helper; sends `player.sendData('modpack_star', {key, args, mood})`; lines stay translation keys in `tools/strings.d` |
+| `star.say(player, key, args, mood)` | new `kubejs/server_scripts/little_star.js` | The one helper; sends `player.sendData('starcrumbs_star', {key, args, mood})`; lines stay translation keys in `tools/strings.d` |
 | Typing and voice | new `kubejs/client_scripts/little_star.js` | Queue per line; `ClientEvents.tick` reveals text, plays blips locally (no packet per character), writes the chat record at the end |
-| Sounds | `kubejs/assets/modpack/sounds.json` + `sounds/star/*.ogg` | One event per syllable, category `voice` |
+| Sounds | `kubejs/assets/starcrumbs/sounds.json` + `sounds/star/*.ogg` | One event per syllable, category `voice` |
 | Migration | `almanacAnnounce`, `l14Announce`, `celebrate`, `broadcast`, inline `tell` lines | Move to `star.say` in batches; system lines (errors, admin) stay plain |
 
 ## 4. How the album is built (base, 2026-12-13)
@@ -138,7 +138,7 @@ Built as the base of S0–S2; nothing below is seen in a client yet [unverified 
 - **Triggers:** `stage` (swept every 5 s and on login), `quest`/`quests` (`FTBQuestsEvents.completed`), or `script` (a one-line `global.littleStar.album.award(player, key)` where the deed happens: birthday, Forge Board win, monument, fallen star in the inventory, a fallen star renamed Littlestar/Estrelinha, all eight moon phases at midnight).
 - **State:** `server.persistentData.littleStar.album[island][key] = {day, who}`, one album per Skyblock Builder island. `award` is idempotent: it records, gives stage `album_<key>` to the island members online (the sweep gives it to those who were away), and has her say the sticker line with the sticker chime. The quest book shows the sticker by a `gamestage` task on that stage, not a custom task.
 - **The page:** chapter `images[]` per page: paper card, ribbon with the page icon, a dashed slot (purple "?" for secrets) with her hint on hover, and the gold star sticker with `dependency` on its quest. Art: `tools/art/album_art.py`, run on rotom.
-- **Her voice:** `global.littleStar.say(player, langKey, args, opts)` (`little_star/core.js`) sends `modpack_star` data; `kubejs/client_scripts/little_star.js` types it in a cream bubble under the sky window with her face and name tab, plays `ti/na/lu/pi` blips on a pentatonic walk (Voice slider), pauses on punctuation, skips on sneak, then keeps the line in chat. Sounds: `tools/sound/build.sh` on rotom (stdlib synthesis + sox).
+- **Her voice:** `global.littleStar.say(player, langKey, args, opts)` (`little_star/core.js`) sends `starcrumbs_star` data; `kubejs/client_scripts/little_star.js` types it in a cream bubble under the sky window with her face and name tab, plays `ti/na/lu/pi` blips on a pentatonic walk (Voice slider), pauses on punctuation, skips on sneak, then keeps the line in chat. Sounds: `tools/sound/build.sh` on rotom (stdlib synthesis + sox).
 - **HUD:** `sky_hud.js` shows the album count under the coin, with her face once it reaches 9.
 - **Admin:** `/littlestar list`, and at op level `award <key>`, `say <langKey>`, `hello`, `reset` (test only).
 
@@ -220,7 +220,7 @@ Every API the scripts call was checked against the real jars (vanilla mojmap, Ku
 2. Claim an island: the claim line, then the cobble and dusk tips.
 3. `/littlestar award star_shower`: the sticker toast at top right, the HUD counter, and the sticker on the album chapter page.
 4. Open the quest book on the Album chapter: the pages, the ribbon, the empty dashed slots and the pink booster cover.
-5. Right-click a fallen star in the air and at a block: the next quest's title is translated, not shown as `{modpack.quest...}`.
+5. Right-click a fallen star in the air and at a block: the next quest's title is translated, not shown as `{starcrumbs.quest...}`.
 6. `/littlestar voice simple` and `off`: the bubble keeps working.
 7. Award 18, 27 and 36 stickers (`award` in a loop or `/littlestar list`): the pennant star, the star lamp in each member's inventory (place it: light, look, the night chime), the gold cover, and `/littlestar rewards night` for the constellation.
 8. Die once by falling: comfort line plus the edge tip after the respawn. On a fresh player, walk off the island edge: the void drops you back on the island (blind for a moment, 2 hearts of damage) and she says the edge tip after landing.
@@ -233,5 +233,5 @@ Every API the scripts call was checked against the real jars (vanilla mojmap, Ku
 Hours of play must never feel chatty: she speaks in her bubble, with her voice, only at key moments, and every line is short, direct and playful (50 characters or fewer; one line per moment, never a paragraph).
 - **Bubble and voice:** her first hello and the island claim; two first-day tips; each sticker; each reward; each act gate and the finale beats; her goodbye in the credits; a stall hint (after 3 in-game days stuck); one line on deaths 1–3; and anything the player asks (`/littlestar ask`, the fallen star, `/littlestar voice`).
 - **Quiet chat line** (her face, no bubble, no voice): every other line the pack sends through `say()`. That covers event follow-ups, broadcasts, season notes and the album milestone and complete lines, which a reward line already covers.
-- **How:** `core.js` `isMoment()` decides it. A line is a moment if its key starts with one of `MOMENT_PREFIXES` (`modpack.onboarding.`, `modpack.littlestar.`, `modpack.rewards.`), if it carries a sticker, or if the caller passes `opts.moment`. Quiet lines do not count for the quiet gate.
+- **How:** `core.js` `isMoment()` decides it. A line is a moment if its key starts with one of `MOMENT_PREFIXES` (`starcrumbs.onboarding.`, `starcrumbs.littlestar.`, `starcrumbs.rewards.`), if it carries a sticker, or if the caller passes `opts.moment`. Quiet lines do not count for the quiet gate.
 - To promote a line to a key moment, pass `{ moment: true }`; think twice first.

@@ -4,8 +4,8 @@
 //   - an intermediate gets one dark aqua line "Used for: ...";
 //   - a machine that works in a way no recipe shows gets one gray line, and a
 //     mechanic with more to say gets a JEI information page.
-// Text keys live in tools/strings.d/l21.jsonc: modpack.purpose.act5.<key> for
-// tooltip lines, modpack.jei.act5.<key> for JEI pages.
+// Text keys live in tools/strings.d/l21.jsonc: starcrumbs.purpose.act5.<key> for
+// tooltip lines, starcrumbs.jei.act5.<key> for JEI pages.
 // JEI also hides what left the pack in Act V: the Draconic items of D-145
 // (startup_scripts/act5_draconic.js) and Botania's terrasteel and elementium
 // gear of D-204 (startup_scripts/act5_botania_gear.js).
@@ -73,12 +73,12 @@
   }
 
   ItemEvents.tooltip(event => {
-    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`modpack.purpose.act5.${LOCKED[item]}`).gold()))
-    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`modpack.purpose.act5.${USED_FOR[item]}`).darkAqua()))
-    Object.keys(WORKS).forEach(item => event.add(item, Text.translate(`modpack.purpose.act5.${WORKS[item]}`).gray()))
+    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act5.${LOCKED[item]}`).gold()))
+    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act5.${USED_FOR[item]}`).darkAqua()))
+    Object.keys(WORKS).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act5.${WORKS[item]}`).gray()))
   })
 
   JEIEvents.information(event => {
-    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`modpack.jei.act5.${key}`)]))
+    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`starcrumbs.jei.act5.${key}`)]))
   })
 })()

@@ -53,7 +53,7 @@ legend t serene_shrubbery:twinflower
 legend Y serene_shrubbery:pink_hydrangea
 # The welcome sign: lang keys (tools/strings.d/hub.jsonc), so it reads in the
 # player's language. Waxed, and spawn protection blocks every edit anyway.
-legend G minecraft:spruce_wall_sign[facing=south,waterlogged=false] {id:"minecraft:sign",is_waxed:1b,front_text:{color:"black",has_glowing_text:0b,messages:['{"translate":"modpack.hub.sign.1"}','{"translate":"modpack.hub.sign.2","bold":true}','{"translate":"modpack.hub.sign.3"}','{"translate":"modpack.hub.sign.4"}']},back_text:{color:"black",has_glowing_text:0b,messages:['""','""','""','""']}}
+legend G minecraft:spruce_wall_sign[facing=south,waterlogged=false] {id:"minecraft:sign",is_waxed:1b,front_text:{color:"black",has_glowing_text:0b,messages:['{"translate":"starcrumbs.hub.sign.1"}','{"translate":"starcrumbs.hub.sign.2","bold":true}','{"translate":"starcrumbs.hub.sign.3"}','{"translate":"starcrumbs.hub.sign.4"}']},back_text:{color:"black",has_glowing_text:0b,messages:['""','""','""','""']}}
 
 layer 0
 ...........

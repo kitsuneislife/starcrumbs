@@ -95,7 +95,7 @@
     // blades and elytra chestplates are gone.
     let recipes = server.getRecipeManager()
     let has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
-    check('ignitium template is made from ignis fragments', () => has('modpack:act4/ignitium_template'))
+    check('ignitium template is made from ignis fragments', () => has('starcrumbs:act4/ignitium_template'))
     check('spellbook blades and elytra have no recipe', () => !has('cataclysm_spellbooks:murasama') &&
       !has('cataclysm_spellbooks:smithing/ignis_wizard_elyta') && !has('cataclysm_spellbooks:smithing/cursium_mage_elyta'))
     check('artifacts power glove is capped', () => server.runCommandSilent('gamerule artifacts.powerGlove.attackDamageBonus') == 2)

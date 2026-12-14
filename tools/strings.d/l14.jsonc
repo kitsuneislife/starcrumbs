@@ -1,13 +1,13 @@
 // Script text of lote L14 (Act IV magic as a tech input), merged by tools/build-quests.ps1.
 {
   // The Arcane Convergence (kubejs/server_scripts/act4_convergence.js).
-  "modpack.act4.convergence.title": { "en": "Arcane Convergence", "pt": "Convergência Arcana" },
-  "modpack.act4.convergence.subtitle": { "en": "The new moon feeds magic", "pt": "A lua nova alimenta a magia" },
-  "modpack.act4.convergence.chat": {
+  "starcrumbs.act4.convergence.title": { "en": "Arcane Convergence", "pt": "Convergência Arcana" },
+  "starcrumbs.act4.convergence.subtitle": { "en": "The new moon feeds magic", "pt": "A lua nova alimenta a magia" },
+  "starcrumbs.act4.convergence.chat": {
     "en": "Arcane Convergence! Monsters drop essence till dawn.",
     "pt": "Convergência! Monstros soltam essência até o amanhecer."
   },
-  "modpack.act4.convergence.end": {
+  "starcrumbs.act4.convergence.end": {
     "en": "Dawn! The Convergence fades. It will be back.",
     "pt": "Amanheceu! A Convergência se desfaz. Ela volta."
   }

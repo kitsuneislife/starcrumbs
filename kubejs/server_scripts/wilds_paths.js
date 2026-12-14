@@ -37,21 +37,21 @@
   const rl = (s) => new ResourceLocation(s)
   const overworld = (server) => server.getLevel('minecraft:overworld')
   const NO_PATHS = TagKey.create(Registries.BIOME, rl('moogs_paths:has_no_paths'))
-  const WILDS = TagKey.create(Registries.BIOME, rl('modpack:wilds'))
+  const WILDS = TagKey.create(Registries.BIOME, rl('starcrumbs:wilds'))
 
-  // Our networks (kubejs/data/modpack/moogs_paths/path_network) and the
-  // decoration templates they place (kubejs/data/modpack/structures/paths).
+  // Our networks (kubejs/data/starcrumbs/moogs_paths/path_network) and the
+  // decoration templates they place (kubejs/data/starcrumbs/structures/paths).
   const NETWORKS = [
-    'modpack:wilds_road', 'modpack:trail_meadow', 'modpack:trail_woodland', 'modpack:trail_stone',
-    'modpack:trail_dry', 'modpack:trail_snowy', 'modpack:trail_wet', 'modpack:trail_blossom',
-    'modpack:wilds_structure_trails', 'modpack:wilds_village_roads', 'modpack:wilds_way_sign_forks'
+    'starcrumbs:wilds_road', 'starcrumbs:trail_meadow', 'starcrumbs:trail_woodland', 'starcrumbs:trail_stone',
+    'starcrumbs:trail_dry', 'starcrumbs:trail_snowy', 'starcrumbs:trail_wet', 'starcrumbs:trail_blossom',
+    'starcrumbs:wilds_structure_trails', 'starcrumbs:wilds_village_roads', 'starcrumbs:wilds_way_sign_forks'
   ]
   const TEMPLATES = [
     'lantern_post_oak', 'lantern_post_spruce', 'lantern_post_dark_oak', 'lantern_post_cherry',
     'lantern_post_stone', 'lantern_post_sandstone', 'lantern_post_mangrove',
     'signpost_oak', 'signpost_spruce', 'signpost_cherry', 'signpost_birch',
     'barrels', 'crates', 'bench_oak', 'bench_spruce', 'pebbles', 'pebbles_mossy', 'pebbles_sand'
-  ].map(n => 'modpack:paths/' + n)
+  ].map(n => 'starcrumbs:paths/' + n)
 
   function isSafeSeed(level) {
     let seed = Number(level.getSeed())
@@ -329,7 +329,7 @@
     Object.keys(all).forEach(id => {
       let chance = Number(PathsConfig.chance(rl(id)))
       if (id.startsWith('moogs_paths:') && chance != 0) off.push(id)
-      if (id.startsWith('modpack:') && chance != 100) off.push(id)
+      if (id.startsWith('starcrumbs:') && chance != 100) off.push(id)
     })
     check(off.length == 0, `chances: ours at 100, the built-in networks at 0${off.length ? ' (wrong: ' + off.join(', ') + ')' : ''}`)
 
@@ -339,7 +339,7 @@
 
     // A Wilds point: the nearest road from there exists and lies in the Wilds.
     let started = Date.now()
-    let found = Locator.locate(level, rl('modpack:wilds_road'), new BlockPos(1800, 0, 1800), null)
+    let found = Locator.locate(level, rl('starcrumbs:wilds_road'), new BlockPos(1800, 0, 1800), null)
     let ms = Date.now() - started
     if (found.isPresent()) {
       let p = found.get()

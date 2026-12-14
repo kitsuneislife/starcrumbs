@@ -41,13 +41,13 @@ function Get-AlbumSlot($pageIndex, $slotIndex) {
 }
 
 function Get-AlbumChapter($album) {
-  $tex = 'modpack:textures/gui/album'
+  $tex = 'starcrumbs:textures/gui/album'
   $quests = @(); $images = @()
   for ($p = 0; $p -lt $album.pages.Count; $p++) {
     $page = $album.pages[$p]
     $x0 = ($p % 2) * $AlbumPageW; $y0 = [math]::Floor($p / 2) * $AlbumPageH
     $cx = $x0 + 1.5 * $AlbumSlot
-    $titleKey = "modpack.album.page.$($page.key)"
+    $titleKey = "starcrumbs.album.page.$($page.key)"
     [void](Add-Text $titleKey $page.title "album page $($page.key)")
     $images += [pscustomobject]@{ image = "$tex/page.png"; x = $cx; y = $y0 + 2.1; width = 7.6; height = 5.6; order = -5 }
     $images += [pscustomobject]@{ image = "$tex/ribbon.png"; x = $cx; y = $y0; width = 4.8; height = 1.2; order = -4; hover = $titleKey }
@@ -55,10 +55,10 @@ function Get-AlbumChapter($album) {
     $onPage = @($album.stickers | Where-Object { $_.page -eq $page.key })
     for ($i = 0; $i -lt $onPage.Count; $i++) {
       $s = $onPage[$i]; $pos = Get-AlbumSlot $p $i
-      $hintKey = "modpack.album.$($s.key).hint"
+      $hintKey = "starcrumbs.album.$($s.key).hint"
       [void](Add-Text $hintKey $s.hint "album $($s.key) hint")
-      [void](Add-Text "modpack.album.$($s.key).line" $s.line "album $($s.key) line" $false)
-      [void](Add-Text "modpack.album.$($s.key).title" $s.title "album $($s.key) title")
+      [void](Add-Text "starcrumbs.album.$($s.key).line" $s.line "album $($s.key) line" $false)
+      [void](Add-Text "starcrumbs.album.$($s.key).title" $s.title "album $($s.key) title")
       $slot = if ($s.secret) { 'slot_secret' } else { 'slot' }
       $images += [pscustomobject]@{ image = "$tex/$slot.png"; x = $pos.x; y = $pos.y; width = 1.5; height = 1.5; order = -4; hover = $hintKey }
       $images += [pscustomobject]@{ image = "$tex/sticker.png"; x = $pos.x; y = $pos.y; width = 1.5; height = 1.5; order = -3; dependency = $s.key }
@@ -73,17 +73,17 @@ function Get-AlbumChapter($album) {
   # The cover above the pages: red until the album is complete, then gold. The
   # stage album_complete is given by little_star/rewards.js at the last sticker.
   $coverX = $AlbumPageW / 2 + 1.5 * $AlbumSlot; $coverY = -1.9
-  $images += [pscustomobject]@{ image = "$tex/cover.png"; x = $coverX; y = $coverY; width = 1.6; height = 2.0; order = -3; hover = 'modpack.album.cover' }
-  $images += [pscustomobject]@{ image = "$tex/cover_gold.png"; x = $coverX; y = $coverY; width = 1.6; height = 2.0; order = -2; hover = 'modpack.album.cover.gold'; dependency = 'album_complete' }
+  $images += [pscustomobject]@{ image = "$tex/cover.png"; x = $coverX; y = $coverY; width = 1.6; height = 2.0; order = -3; hover = 'starcrumbs.album.cover' }
+  $images += [pscustomobject]@{ image = "$tex/cover_gold.png"; x = $coverX; y = $coverY; width = 1.6; height = 2.0; order = -2; hover = 'starcrumbs.album.cover.gold'; dependency = 'album_complete' }
   $quests += [pscustomobject]@{
-    key = 'album_complete'; x = $coverX; y = $coverY; shape = 'none'; size = 1; icon = 'modpack:fallen_star'; invisible = $true
+    key = 'album_complete'; x = $coverX; y = $coverY; shape = 'none'; size = 1; icon = 'starcrumbs:fallen_star'; invisible = $true
     title = [pscustomobject]@{ en = 'The album, complete'; pt = 'O álbum completo' }
     description = [pscustomobject]@{ en = @('&6Every sticker. The cover turned gold.'); pt = @('&6Todas as figurinhas. A capa ficou dourada.') }
     tasks = @([pscustomobject]@{ type = 'gamestage'; stage = 'album_complete' })
   }
-  foreach ($k in $album.lines.PSObject.Properties) { [void](Add-Text "modpack.album.line.$($k.Name)" $k.Value "album line $($k.Name)" $false) }
+  foreach ($k in $album.lines.PSObject.Properties) { [void](Add-Text "starcrumbs.album.line.$($k.Name)" $k.Value "album line $($k.Name)" $false) }
   return [pscustomobject]@{
-    key = 'album'; order = 0; icon = 'modpack:fallen_star'; _file = 'album/album.jsonc'
+    key = 'album'; order = 0; icon = 'starcrumbs:fallen_star'; _file = 'album/album.jsonc'
     title = [pscustomobject]@{ en = 'Littlestar''s Album'; pt = 'Álbum da Estrelinha' }
     subtitle = [pscustomobject]@{ en = 'The moments our island lived'; pt = 'Os momentos que nossa ilha viveu' }
     hideLines = $true

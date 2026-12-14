@@ -8,7 +8,7 @@
 
     "littlestar": {
       "extends": "base",
-      "texture": "modpack:textures/tooltip/littlestar_frame.png",
+      "texture": "starcrumbs:textures/tooltip/littlestar_frame.png",
       "gradientColors": ["#FFF1A8", "#FFD966", "#D9952B"],
       "borderType": "glint",
       "innerFrameCornerType": "gem",
@@ -43,7 +43,7 @@
     },
     "act1": {
       "extends": "act",
-      "texture": "modpack:textures/tooltip/act1_frame.png",
+      "texture": "starcrumbs:textures/tooltip/act1_frame.png",
       "gradientColors": ["#A9DCFF", "#5AA6EC", "#17458F"],
       "dividerLineColor": "#5AA6EC",
       "iconBackgroundColor": "#605AA6EC",
@@ -54,7 +54,7 @@
     },
     "act2": {
       "extends": "act",
-      "texture": "modpack:textures/tooltip/act2_frame.png",
+      "texture": "starcrumbs:textures/tooltip/act2_frame.png",
       "gradientColors": ["#FFB43C", "#8F8F9E", "#4A4A57"],
       "dividerLineColor": "#FF7A14",
       "iconBackgroundColor": "#60FF7A14",
@@ -65,7 +65,7 @@
     },
     "act3": {
       "extends": "act",
-      "texture": "modpack:textures/tooltip/act3_frame.png",
+      "texture": "starcrumbs:textures/tooltip/act3_frame.png",
       "gradientColors": ["#D8FFA3", "#97D94F", "#2F6A1C"],
       "dividerLineColor": "#8FE04A",
       "iconBackgroundColor": "#6097D94F",
@@ -77,7 +77,7 @@
     },
     "act4": {
       "extends": "act",
-      "texture": "modpack:textures/tooltip/act4_frame.png",
+      "texture": "starcrumbs:textures/tooltip/act4_frame.png",
       "gradientColors": ["#8AF4FF", "#E07050", "#8A1C1C"],
       "dividerLineColor": "#E07050",
       "iconBackgroundColor": "#60E07050",
@@ -88,7 +88,7 @@
     },
     "act5": {
       "extends": "act",
-      "texture": "modpack:textures/tooltip/act5_frame.png",
+      "texture": "starcrumbs:textures/tooltip/act5_frame.png",
       "gradientColors": ["#FFFBE8", "#FFC23C", "#B84A08"],
       "dividerLineColor": "#FFB050",
       "iconBackgroundColor": "#60FFC23C",
@@ -99,7 +99,7 @@
     },
     "act6": {
       "extends": "act",
-      "texture": "modpack:textures/tooltip/act6_frame.png",
+      "texture": "starcrumbs:textures/tooltip/act6_frame.png",
       "gradientColors": ["#E6D0F8", "#B88AD8", "#5A2A78"],
       "dividerLineColor": "#B88AD8",
       "iconBackgroundColor": "#60B88AD8",
@@ -599,10 +599,10 @@
 
   "frames": [
     { "id": "littlestar", "extends": "littlestar", "priority": 30,
-      "items": ["modpack:fallen_star", "modpack:star_lamp"] },
+      "items": ["starcrumbs:fallen_star", "starcrumbs:star_lamp"] },
 
     { "id": "last_gate_pearl", "extends": "act6", "priority": 26,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:last_gate"],
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:last_gate"],
       "specialEffect": "galaxy",
       "effectSettings": { "galaxy": { "colors": ["#4A2080", "#B88AD8", "#FFFFDD"], "density": 0.8, "speed": 0.5,
         "armCount": 3, "twist": 1.4, "twinkleSpeed": 1.0, "twinkleDepth": 0.8, "glow": 1.2 } } },
@@ -633,7 +633,7 @@
         "cataclysm:netherite_effigy", "cataclysm:remnant_skull", "cataclysm:kobolediator_skull", "cataclysm:aptrgangr_head",
         "cataclysm:draugr_head", "cataclysm:abyssal_sacrifice", "cataclysm:dying_ember", "cataclysm:burning_ashes",
         "cataclysm:ignitium_upgrade_smithing_template", "cataclysm:cursium_upgrade_smithing_template", "cataclysm:boss_respawner",
-        "modpack:sculptor_call", "apotheosis:boss_summoner",
+        "starcrumbs:sculptor_call", "apotheosis:boss_summoner",
         "irons_spellbooks:dead_king_phylactery", "irons_spellbooks:dead_king_phylactery_shard"
       ] },
 
@@ -665,14 +665,14 @@
       "items": ["create:andesite_alloy", "create:andesite_casing", "tconstruct:rose_gold_ingot"] },
     { "id": "act3_slime_brass", "extends": "act3", "priority": 20,
       "items": [
-        "modpack:nether_sigil", "modpack:incomplete_nether_sigil",
+        "starcrumbs:nether_sigil", "starcrumbs:incomplete_nether_sigil",
         "tconstruct:slimesteel_ingot", "create:brass_ingot", "create:brass_casing",
         "botania:rune_water", "botania:rune_fire", "botania:rune_earth", "botania:rune_air",
         "botania:rune_spring", "botania:rune_summer", "botania:rune_autumn", "botania:rune_winter",
         "botania:rune_mana"
       ] },
     { "id": "act4_nether", "extends": "act4", "priority": 20,
-      "items": ["tconstruct:cobalt_ingot", "tconstruct:amethyst_bronze_ingot", "modpack:blazing_heart", "modpack:wakening_ember"] },
+      "items": ["tconstruct:cobalt_ingot", "tconstruct:amethyst_bronze_ingot", "starcrumbs:blazing_heart", "starcrumbs:wakening_ember"] },
     { "id": "act5_blaze", "extends": "act5", "priority": 20,
       "items": [
         "tconstruct:manyullyn_ingot", "tconstruct:hepatizon_ingot", "tconstruct:queens_slime_ingot",
@@ -684,7 +684,7 @@
       "items": [
         "minecraft:elytra", "minecraft:shulker_shell", "tconstruct:ender_slime_ball",
         "draconicevolution:draconium_ingot", "draconicevolution:awakened_draconium_ingot",
-        "modpack:molten_draconium_bucket", "modpack:molten_awakened_draconium_bucket"
+        "starcrumbs:molten_draconium_bucket", "starcrumbs:molten_awakened_draconium_bucket"
       ] },
 
     { "id": "frost", "extends": "frost", "priority": 19,
@@ -730,9 +730,9 @@
       "items": ["minecraft:emerald"] },
     { "id": "wilds", "extends": "wilds", "priority": 18,
       "items": [
-        "modpack:relic_wind_feather", "modpack:relic_starglass", "modpack:relic_clockwork_heart",
-        "modpack:relic_moon_idol", "modpack:relic_drift_crown",
-        "modpack:wayfinder_village", "modpack:wayfinder_dungeon", "modpack:wild_chart"
+        "starcrumbs:relic_wind_feather", "starcrumbs:relic_starglass", "starcrumbs:relic_clockwork_heart",
+        "starcrumbs:relic_moon_idol", "starcrumbs:relic_drift_crown",
+        "starcrumbs:wayfinder_village", "starcrumbs:wayfinder_dungeon", "starcrumbs:wild_chart"
       ] },
     { "id": "waystones", "extends": "waystone", "priority": 18,
       "items": [
@@ -904,27 +904,27 @@
     { "id": "caveman_copper", "extends": "caveman", "priority": 10, "tags": ["tconstruct:modifiable"], "nbt": ["tic_materials[0]=tconstruct:copper"] },
 
     { "id": "gate_pearl_abyssal_rift", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:abyssal_rift"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:abyssal_rift"] },
     { "id": "gate_pearl_ascension", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:ascension"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:ascension"] },
     { "id": "gate_pearl_bone_court", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:bone_court"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:bone_court"] },
     { "id": "gate_pearl_cursed_sands", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:cursed_sands"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:cursed_sands"] },
     { "id": "gate_pearl_storm_spire", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:storm_spire"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:storm_spire"] },
     { "id": "gate_pearl_sun_grove", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:sun_grove"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:sun_grove"] },
     { "id": "gate_pearl_wrought_chamber", "extends": "boss", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:wrought_chamber"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:wrought_chamber"] },
     { "id": "gate_pearl_frosted_prison", "extends": "frost", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:frosted_prison"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:frosted_prison"] },
     { "id": "gate_pearl_frozen_throne", "extends": "frost", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:frozen_throne"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:frozen_throne"] },
     { "id": "gate_pearl_magma_tide", "extends": "fire", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:magma_tide"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:magma_tide"] },
     { "id": "gate_pearl_ancient_forge", "extends": "fire", "priority": 25,
-      "items": ["gateways:gate_pearl"], "nbt": ["gateway=modpack:ancient_forge"] },
+      "items": ["gateways:gate_pearl"], "nbt": ["gateway=starcrumbs:ancient_forge"] },
 
     { "id": "draconic_modules_chaotic", "extends": "chaotic", "priority": 16, "items": ["draconicevolution:item_chaotic_aoe", "draconicevolution:item_chaotic_damage", "draconicevolution:item_chaotic_energy", "draconicevolution:item_chaotic_energy_link", "draconicevolution:item_chaotic_flight", "draconicevolution:item_chaotic_jump", "draconicevolution:item_chaotic_large_shield_capacity", "draconicevolution:item_chaotic_proj_accuracy", "draconicevolution:item_chaotic_proj_damage", "draconicevolution:item_chaotic_proj_grav_comp", "draconicevolution:item_chaotic_proj_penetration", "draconicevolution:item_chaotic_proj_velocity", "draconicevolution:item_chaotic_shield_capacity", "draconicevolution:item_chaotic_shield_control", "draconicevolution:item_chaotic_shield_recovery", "draconicevolution:item_chaotic_speed", "draconicevolution:item_chaotic_tree_harvest", "draconicevolution:item_chaotic_undying"] },
     { "id": "draconic_modules_draconic", "extends": "draconic", "priority": 16, "items": ["draconicevolution:item_draconic_aoe", "draconicevolution:item_draconic_auto_feed", "draconicevolution:item_draconic_damage", "draconicevolution:item_draconic_ender_collection", "draconicevolution:item_draconic_energy", "draconicevolution:item_draconic_energy_link", "draconicevolution:item_draconic_flight", "draconicevolution:item_draconic_jump", "draconicevolution:item_draconic_large_shield_capacity", "draconicevolution:item_draconic_proj_accuracy", "draconicevolution:item_draconic_proj_anti_immune", "draconicevolution:item_draconic_proj_damage", "draconicevolution:item_draconic_proj_grav_comp", "draconicevolution:item_draconic_proj_penetration", "draconicevolution:item_draconic_proj_velocity", "draconicevolution:item_draconic_shield_capacity", "draconicevolution:item_draconic_shield_control", "draconicevolution:item_draconic_shield_recovery", "draconicevolution:item_draconic_speed", "draconicevolution:item_draconic_tree_harvest", "draconicevolution:item_draconic_undying"] },
@@ -1195,7 +1195,7 @@
     { "id": "ns_lootr", "extends": "dungeon", "priority": 8, "namespace": "lootr" },
     { "id": "ns_ftbquests", "extends": "dungeon", "priority": 8, "namespace": "ftbquests" },
     { "id": "ns_waystones", "extends": "waystone", "priority": 8, "namespace": "waystones" },
-    { "id": "ns_modpack", "extends": "wilds", "priority": 8, "namespace": "modpack" },
+    { "id": "ns_starcrumbs", "extends": "wilds", "priority": 8, "namespace": "starcrumbs" },
     { "id": "ns_farmersdelight", "extends": "kitchen", "priority": 8, "namespace": "farmersdelight" },
     { "id": "ns_tombstone", "extends": "soul", "priority": 8, "namespace": "tombstone" },
 

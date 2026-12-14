@@ -27,8 +27,8 @@
   let GatewayEntity = Java.loadClass('dev.shadowsoffire.gateways.entity.GatewayEntity')
 
   let PEARL = 'gateways:gate_pearl'
-  let SECOND = 'modpack_second_chance'   // on a refunded pearl
-  let MARK = 'modpack_pearl'             // on the gate entity: 'fresh', 'second' or absent
+  let SECOND = 'starcrumbs_second_chance'   // on a refunded pearl
+  let MARK = 'starcrumbs_pearl'             // on the gate entity: 'fresh', 'second' or absent
   let OWNER = 'gateways.owner'           // Gateways' own key on its wave mobs
   // A refund nobody can take is dropped at the gate once the failure's
   // lightning and explosion are over (both destroy items).
@@ -51,7 +51,7 @@
 
   function pearlFor(gateId, second) {
     let nbt = `{gateway:"${gateId}"`
-    if (second) nbt += `,${SECOND}:1b,display:{Lore:['{"translate":"modpack.gates.second_chance.lore","color":"aqua","italic":false}']}`
+    if (second) nbt += `,${SECOND}:1b,display:{Lore:['{"translate":"starcrumbs.gates.second_chance.lore","color":"aqua","italic":false}']}`
     return Item.of(PEARL, nbt + '}')
   }
 
@@ -116,18 +116,18 @@
     let player = gate.summonerOrClosest()
     let real = isRealPlayer(player)
     if (plan == 'endless') {
-      if (real) say(player, 'modpack.gates.endless_over', [String(waves)])
+      if (real) say(player, 'starcrumbs.gates.endless_over', [String(waves)])
       return
     }
     if (plan == 'none') return
     if (plan == 'spent') {
-      if (real) say(player, 'modpack.gates.spent')
+      if (real) say(player, 'starcrumbs.gates.spent')
       return
     }
     let stack = pearlFor(gateIdOf(gate), plan == 'second' || mark == 'second')
     if (real) {
       player.give(stack)
-      say(player, plan == 'same' ? 'modpack.gates.refund_free' : 'modpack.gates.refund')
+      say(player, plan == 'same' ? 'starcrumbs.gates.refund_free' : 'starcrumbs.gates.refund')
     } else {
       dropLater(level, gate.getX(), gate.getY(), gate.getZ(), stack)
     }
@@ -181,7 +181,7 @@
   let TEST_Z = 8
   let TEST_Y = 201
   let TEST_X = { fresh0: 224, fresh1: 232, second1: 240, nopearl1: 248, killed: 256 }
-  let TEST_GATE = 'modpack:magma_tide'
+  let TEST_GATE = 'starcrumbs:magma_tide'
   let TEST_SUMMONER = UUID.fromString('5a7c3e10-0000-4000-8000-00000000ca7e')
 
   function timerChecks(check) {
@@ -199,12 +199,12 @@
       check(`${key} every wave has at least ${WAVE_FLOOR} ticks and ${SETUP_FLOOR} setup`, () => ok)
     })
     BOSS_TRIALS.forEach(id => check(`${id} boss wave has at least ${BOSS_FLOOR} ticks`, () => {
-      let waves = GatewayRegistry.INSTANCE.getValue(new ResourceLocation('modpack', id)).waves()
+      let waves = GatewayRegistry.INSTANCE.getValue(new ResourceLocation('starcrumbs', id)).waves()
       return waves.get(waves.size() - 1).maxWaveTime() >= BOSS_FLOOR
     }))
     check(`ascension boss waves add at least ${ENDLESS_BOSS_FLOOR} ticks`, () => {
       let boosts = []
-      GatewayRegistry.INSTANCE.getValue(new ResourceLocation('modpack', 'ascension')).modifiers().forEach(m => {
+      GatewayRegistry.INSTANCE.getValue(new ResourceLocation('starcrumbs', 'ascension')).modifiers().forEach(m => {
         if (m.waveTime() > 0) boosts.push(m.waveTime())
       })
       return boosts.length == 3 && boosts.every(t => t >= ENDLESS_BOSS_FLOOR)
@@ -244,14 +244,14 @@
     check('a gate opened without a pearl refunds nothing', () => refundPlan(false, '', 3) == 'none')
     check('an endless gate never refunds', () => refundPlan(true, 'fresh', 0) == 'endless')
     check('a second-chance pearl is marked and keeps its gate', () => {
-      let p = pearlState(pearlFor('modpack:last_gate', true))
-      return p.gate == 'modpack:last_gate' && p.state == 'second'
+      let p = pearlState(pearlFor('starcrumbs:last_gate', true))
+      return p.gate == 'starcrumbs:last_gate' && p.state == 'second'
     })
     check('a crafted pearl reads as fresh', () =>
-      pearlState(Item.of(PEARL, '{gateway:"modpack:bone_court"}')).state == 'fresh')
+      pearlState(Item.of(PEARL, '{gateway:"starcrumbs:bone_court"}')).state == 'fresh')
     check('a second-chance pearl still opens its gateway', () => {
       let Pearl = Java.loadClass('dev.shadowsoffire.gateways.item.GatePearlItem')
-      return Pearl.getGate(pearlFor('modpack:abyssal_rift', true)).isBound()
+      return Pearl.getGate(pearlFor('starcrumbs:abyssal_rift', true)).isBound()
     })
 
     try {

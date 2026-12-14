@@ -13,17 +13,17 @@ ServerEvents.recipes(event => {
   // Lava (1000 degrees) melts a heart, so the first one bootstraps the fuel.
   event.custom({
     type: 'tconstruct:melting',
-    ingredient: { item: 'modpack:blazing_heart' },
+    ingredient: { item: 'starcrumbs:blazing_heart' },
     result: { fluid: 'tconstruct:blazing_blood', amount: 250 },
     temperature: 900,
     time: 90
-  }).id('modpack:smeltery/melting/blazing_heart')
+  }).id('starcrumbs:smeltery/melting/blazing_heart')
 })
 
 EntityEvents.death('minecraft:blaze', event => {
   let player = event.source.player
   if (!player || !player.stages.has(BLAZE_STAGE)) return
-  event.entity.block.popItem('modpack:blazing_heart')
+  event.entity.block.popItem('starcrumbs:blazing_heart')
 })
 
 // ------------------------------------------------------------ Act 4 sources
@@ -39,7 +39,7 @@ ServerEvents.recipes(event => {
     fluid: { fluid: 'tconstruct:molten_quartz', amount: 1000 },
     result: 'minecraft:budding_amethyst',
     cooling_time: 300
-  }).id('modpack:casting/living_geode')
+  }).id('starcrumbs:casting/living_geode')
 
   // Soul-stained amethyst: a soul-fire fan (Create haunting) turns amethyst
   // shards into lapis. A void world has no lapis, and the enchanting table
@@ -48,7 +48,7 @@ ServerEvents.recipes(event => {
     type: 'create:haunting',
     ingredients: [{ item: 'minecraft:amethyst_shard' }],
     results: [{ item: 'minecraft:lapis_lazuli' }]
-  }).id('modpack:haunting/lapis_from_amethyst')
+  }).id('starcrumbs:haunting/lapis_from_amethyst')
 
   // Deep stone under heat and pressure: a heated basin (blaze burner) presses
   // cobblestone into cobbled deepslate, for polished deepslate (scroll forge)
@@ -58,7 +58,7 @@ ServerEvents.recipes(event => {
     heatRequirement: 'heated',
     ingredients: [{ item: 'minecraft:cobblestone' }, { item: 'minecraft:cobblestone' }],
     results: [{ item: 'minecraft:cobbled_deepslate' }]
-  }).id('modpack:compacting/cobbled_deepslate')
+  }).id('starcrumbs:compacting/cobbled_deepslate')
 
   // Cinder essence (Iron's alchemist cauldron and fire spells): blazes melt
   // into molten cinder essence instead of blazing blood; Construct's Casting
@@ -68,7 +68,7 @@ ServerEvents.recipes(event => {
     entity: { tag: 'forge:blazes' },
     result: { fluid: 'constructs_casting:cinder_essence', amount: 10 },
     damage: 2
-  }).id('modpack:smeltery/entity_melting/blaze_cinder')
+  }).id('starcrumbs:smeltery/entity_melting/blaze_cinder')
 })
 
 // ------------------------------------------------- Gate: the Nether wakes
@@ -79,13 +79,13 @@ ServerEvents.recipes(event => {
 let A4Skyblock = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 
 ServerEvents.recipes(event => {
-  event.shaped('modpack:wakening_ember', ['BIB', 'CTC', 'BOB'], {
+  event.shaped('starcrumbs:wakening_ember', ['BIB', 'CTC', 'BOB'], {
     I: 'cataclysm:ignitium_ingot',
     B: 'tconstruct:amethyst_bronze_ingot',
     C: '#forge:ingots/cobalt',
     T: 'minecraft:ghast_tear',
     O: 'minecraft:crying_obsidian'
-  }).id('modpack:wakening_ember')
+  }).id('starcrumbs:wakening_ember')
 })
 
 // Island id of a player ("player:<uuid>" when they have no island).
@@ -104,26 +104,26 @@ function wokenIslands(server) {
 function grantBlaze(player) {
   if (player.stages.has(BLAZE_STAGE)) return
   player.stages.add(BLAZE_STAGE)
-  global.littleStar.say(player, 'modpack.act4.wakes.member')
+  global.littleStar.say(player, 'starcrumbs.act4.wakes.member')
 }
 
 BlockEvents.rightClicked('minecraft:spawner', event => {
   let player = event.player, block = event.block, item = event.item, server = event.server, level = event.level
-  if (item.id != 'modpack:wakening_ember') return
+  if (item.id != 'starcrumbs:wakening_ember') return
   event.cancel()
   if (String(level.dimension) != 'minecraft:the_nether') {
-    player.setStatusMessage(Text.translate('modpack.act4.wakes.not_nether').red())
+    player.setStatusMessage(Text.translate('starcrumbs.act4.wakes.not_nether').red())
     return
   }
   let spawned = block.entityData.getCompound('SpawnData').getCompound('entity').getString('id')
   if (spawned != 'minecraft:blaze') {
-    player.setStatusMessage(Text.translate('modpack.act4.wakes.not_blaze').red())
+    player.setStatusMessage(Text.translate('starcrumbs.act4.wakes.not_blaze').red())
     return
   }
   let key = wakeKey(server, player)
   let woken = wokenIslands(server)
   if (woken.contains(key)) {
-    player.setStatusMessage(Text.translate('modpack.act4.wakes.already').gold())
+    player.setStatusMessage(Text.translate('starcrumbs.act4.wakes.already').gold())
     return
   }
   woken.putBoolean(key, true)
@@ -140,8 +140,8 @@ BlockEvents.rightClicked('minecraft:spawner', event => {
   server.players.forEach(p => {
     if (wakeKey(server, p) != key) return
     grantBlaze(p)
-    p.server.runCommandSilent(`title ${p.username} title {"translate":"modpack.act4.wakes.title","color":"gold"}`)
-    p.server.runCommandSilent(`title ${p.username} subtitle {"translate":"modpack.act4.wakes.subtitle","color":"yellow"}`)
+    p.server.runCommandSilent(`title ${p.username} title {"translate":"starcrumbs.act4.wakes.title","color":"gold"}`)
+    p.server.runCommandSilent(`title ${p.username} subtitle {"translate":"starcrumbs.act4.wakes.subtitle","color":"yellow"}`)
   })
 })
 

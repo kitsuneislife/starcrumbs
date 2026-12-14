@@ -1,7 +1,7 @@
 // Roadside decorations of the wild paths (lote Q1, D-411,
 // docs/knowledge/wilds-paths.md). tools/wilds/build-path-decor.ps1 writes each
-// entry as a structure template, kubejs/data/modpack/structures/paths/<name>.nbt,
-// that Moog's Paths places beside a path (kubejs/data/modpack/moogs_paths/structure_set).
+// entry as a structure template, kubejs/data/starcrumbs/structures/paths/<name>.nbt,
+// that Moog's Paths places beside a path (kubejs/data/starcrumbs/moogs_paths/structure_set).
 //
 // Layer y 0 is the ground the path runs on and stays empty: Moog's sets the
 // template one block into the surface, so blocks at y 1 stand on the grass.

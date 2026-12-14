@@ -14,7 +14,7 @@
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
 
-  let KING_TAG = 'modpack_king_slime'
+  let KING_TAG = 'starcrumbs_king_slime'
   let STAGE = 'act3_slime_king'
   let SEEN = 'act3SlimeMoonSeen'      // player data: night served (day + 1)
   let TOLD = 'act3SlimeMoonTold'      // server data: night announced (day + 1)
@@ -62,7 +62,7 @@
     nbt.putInt('Size', size)
     slime.mergeNbt(nbt)
     if (king) {
-      slime.setCustomName(Text.translate('modpack.act3.slime_moon.king').green())
+      slime.setCustomName(Text.translate('starcrumbs.act3.slime_moon.king').green())
       slime.addTag(KING_TAG)
       slime.setPersistenceRequired()
     }
@@ -89,7 +89,7 @@
     let data = server.persistentData
     if (force || data.getLong(TOLD) != night) {
       data.putLong(TOLD, night)
-      server.players.forEach(p => global.littleStar.say(p, 'modpack.act3.slime_moon.rise'))
+      server.players.forEach(p => global.littleStar.say(p, 'starcrumbs.act3.slime_moon.rise'))
     }
     server.players.forEach(p => {
       if (String(p.level.dimension) != 'minecraft:overworld') return
@@ -100,7 +100,7 @@
       p.persistentData.putLong(SEEN, night)
       if (kingNearby(overworld, p)) return
       spawnKing(overworld, pos)
-      global.littleStar.say(p, 'modpack.act3.slime_moon.near')
+      global.littleStar.say(p, 'starcrumbs.act3.slime_moon.near')
     })
   }
 
@@ -121,7 +121,7 @@
       })
       // The stage is taken back when the quest is claimed; award the sticker now.
       global.littleStar.album.award(player, 'slime_moon')
-      server.players.forEach(p => global.littleStar.say(p, 'modpack.act3.slime_moon.fallen', [player.getName().getString()]))
+      server.players.forEach(p => global.littleStar.say(p, 'starcrumbs.act3.slime_moon.fallen', [player.getName().getString()]))
     } catch (err) {
       console.error(`act3_slime_moon: king death failed: ${err}`)
     }
@@ -147,17 +147,17 @@
     check('the Slime Moon is the full moon (day 0 and day 8)', () => isSlimeMoon(13000) && isSlimeMoon(8 * 24000 + 14000))
     check('no Slime Moon on the other seven nights', () => [1, 2, 3, 4, 5, 6, 7].every(d => !isSlimeMoon(d * 24000 + 14000)))
     check('the Slime Moon waits for the night', () => !isNight(6000) && isNight(13000) && !isNight(23500))
-    check('track uses the living-rock recipe', () => recipe('modpack:sequenced_assembly/track') && !recipe('create:sequenced_assembly/track'))
+    check('track uses the living-rock recipe', () => recipe('starcrumbs:sequenced_assembly/track') && !recipe('create:sequenced_assembly/track'))
     check('precision mechanism uses the manasteel recipe', () =>
-      recipe('modpack:sequenced_assembly/precision_mechanism') && !recipe('create:sequenced_assembly/precision_mechanism'))
+      recipe('starcrumbs:sequenced_assembly/precision_mechanism') && !recipe('create:sequenced_assembly/precision_mechanism'))
     check('runic altar needs an electron tube', () =>
-      recipe('modpack:crafting/runic_altar') && recipe('modpack:crafting/runic_altar_alt') &&
+      recipe('starcrumbs:crafting/runic_altar') && recipe('starcrumbs:crafting/runic_altar_alt') &&
       !recipe('botania:runic_altar') && !recipe('botania:runic_altar_alt'))
     // P11 L19: the act gate and the slime flux in Create's mixer.
     check('the Nether sigil is a sequenced assembly, not a cast', () =>
-      recipe('modpack:sequenced_assembly/nether_sigil') && !recipe('modpack:casting/nether_sigil'))
+      recipe('starcrumbs:sequenced_assembly/nether_sigil') && !recipe('starcrumbs:casting/nether_sigil'))
     check('mixer brass takes slime flux', () =>
-      recipe('modpack:mixing/brass_with_slime_flux') && !recipe('create:mixing/brass_ingot'))
+      recipe('starcrumbs:mixing/brass_with_slime_flux') && !recipe('create:mixing/brass_ingot'))
     check('the Slime Moon checks the own-island helper', () => typeof a3OnOwnIsland == 'function')
     check('the sigil lighting flag is clear', () => !server.persistentData.getBoolean(A3_SIGIL_LIGHTING))
     check('sleepers are living-rock slabs', () =>

@@ -653,7 +653,7 @@
     {
       "key": "sigil",
       "x": 18.5, "y": 5, "shape": "rsquare", "size": 1.25,
-      "icon": "modpack:nether_sigil",
+      "icon": "starcrumbs:nether_sigil",
       "deps": ["rune_summer", "brass", "slimesteel", "deployer"],
       "title": { "en": "The Nether Sigil", "pt": "O Sigilo do Nether" },
       "description": {
@@ -672,7 +672,7 @@
           "&7Veja os passos do sigilo no JEI. Um cano de fluido saindo de um dreno da fundição (com bomba) alimenta a bica.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:nether_sigil" } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:nether_sigil" } ],
       "rewards": [ { "type": "xp_levels", "value": 5 } ]
     },
     {
@@ -698,7 +698,7 @@
       "tasks": [ { "type": "gamestage", "stage": "nether" } ],
       "rewards": [ { "type": "xp_levels", "value": 10 } ]
     },
-    // P9 L7: the frozen and the wrought gate (kubejs/data/modpack/gateways,
+    // P9 L7: the frozen and the wrought gate (kubejs/data/starcrumbs/gateways,
     // pearls in kubejs/server_scripts/creatures_gates.js).
     {
       "key": "wrought_gate",
@@ -720,7 +720,7 @@
           "&7Ele deixa o elmo e uma pilha de ferro; o portal soma dezesseis lingotes de latão.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:wrought_chamber\"}" } ],
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"starcrumbs:wrought_chamber\"}" } ],
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
     },
     {
@@ -743,7 +743,7 @@
           "&7A recompensa é um Poço Congelante pronto: dois baldes de neve fofa.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:frozen_throne\"}" } ],
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"starcrumbs:frozen_throne\"}" } ],
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
     },
     // P9 L7: Create's package logistics, the brass-era answer to "bring me

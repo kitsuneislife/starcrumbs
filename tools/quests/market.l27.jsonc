@@ -8,7 +8,7 @@
     {
       "key": "l27_curios",
       "x": 0, "y": 76.25, "shape": "hexagon", "size": 1.25,
-      "icon": "modpack:relic_starglass",
+      "icon": "starcrumbs:relic_starglass",
       "deps": ["stall"],
       "title": { "en": "The Curio Dealer", "pt": "O Antiquário" },
       "description": {
@@ -22,77 +22,77 @@
         ]
       },
       "tasks": [ { "type": "checkmark" } ],
-      "rewards": [ { "type": "item", "item": "modpack:wild_chart" } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wild_chart" } ]
     },
     {
       "key": "l27_sell_feather",
       "x": 2, "y": 75.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
-      "icon": "modpack:relic_wind_feather",
+      "icon": "starcrumbs:relic_wind_feather",
       "deps": ["l27_curios"],
       "title": { "en": "Sell · 4 Wind Feathers · 4 emeralds", "pt": "Vender · 4 Penas do Vento · 4 esmeraldas" },
       "description": {
         "en": [ "Light as a promise. He hangs them over his stall door.", "&7Once an hour.&r" ],
         "pt": [ "Leves como promessa. Ele pendura na porta da banca.", "&7Uma vez por hora.&r" ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:relic_wind_feather", "count": 4, "consume": true } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:relic_wind_feather", "count": 4, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 4 }, { "type": "xp", "value": 20 } ]
     },
     {
       "key": "l27_sell_starglass",
       "x": 3, "y": 75.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
-      "icon": "modpack:relic_starglass",
+      "icon": "starcrumbs:relic_starglass",
       "deps": ["l27_curios"],
       "title": { "en": "Sell · 4 Starglass Shards · 6 emeralds", "pt": "Vender · 4 Cacos de Vidro-Estrela · 6 esmeraldas" },
       "description": {
         "en": [ "He holds one to the light and goes quiet for a while.", "&7Once an hour.&r" ],
         "pt": [ "Ele segura um contra a luz e fica quieto um tempo.", "&7Uma vez por hora.&r" ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:relic_starglass", "count": 4, "consume": true } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:relic_starglass", "count": 4, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 6 }, { "type": "xp", "value": 30 } ]
     },
     {
       "key": "l27_sell_heart",
       "x": 4, "y": 75.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
-      "icon": "modpack:relic_clockwork_heart",
+      "icon": "starcrumbs:relic_clockwork_heart",
       "deps": ["l27_curios"],
       "title": { "en": "Sell · Clockwork Heart · 8 emeralds", "pt": "Vender · Coração de Corda · 8 esmeraldas" },
       "description": {
         "en": [ "He winds it once and listens. \"Still a good heart.\"", "&7Once an hour.&r" ],
         "pt": [ "Ele dá corda uma vez e escuta. \"Ainda é um bom coração.\"", "&7Uma vez por hora.&r" ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:relic_clockwork_heart", "count": 1, "consume": true } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:relic_clockwork_heart", "count": 1, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "xp", "value": 40 } ]
     },
     {
       "key": "l27_sell_idol",
       "x": 5, "y": 75.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
-      "icon": "modpack:relic_moon_idol",
+      "icon": "starcrumbs:relic_moon_idol",
       "deps": ["l27_curios"],
       "title": { "en": "Sell · Moon Idol · 10 emeralds", "pt": "Vender · Ídolo da Lua · 10 esmeraldas" },
       "description": {
         "en": [ "He sets it facing the moon, the way it was carved to stand.", "&7Once an hour.&r" ],
         "pt": [ "Ele põe virado para a lua, do jeito que foi esculpido.", "&7Uma vez por hora.&r" ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:relic_moon_idol", "count": 1, "consume": true } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:relic_moon_idol", "count": 1, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 10 }, { "type": "xp", "value": 50 } ]
     },
     {
       "key": "l27_sell_crown",
       "x": 6, "y": 75.5, "shape": "rsquare", "repeatable": true, "cooldown": 3600,
-      "icon": "modpack:relic_drift_crown",
+      "icon": "starcrumbs:relic_drift_crown",
       "deps": ["l27_curios"],
       "title": { "en": "Sell · Crown of the Drifting King · 20 emeralds", "pt": "Vender · Coroa do Rei à Deriva · 20 esmeraldas" },
       "description": {
         "en": [ "He takes off his hat before he touches it.", "&7Once an hour.&r" ],
         "pt": [ "Ele tira o chapéu antes de tocar nela.", "&7Uma vez por hora.&r" ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:relic_drift_crown", "count": 1, "consume": true } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:relic_drift_crown", "count": 1, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 20 }, { "type": "xp", "value": 100 } ]
     },
     {
       "key": "l27_buy_wayfinder_village",
       "x": 2, "y": 77, "shape": "circle", "repeatable": true,
-      "icon": "modpack:wayfinder_village",
+      "icon": "starcrumbs:wayfinder_village",
       "deps": ["l27_curios"],
       "title": { "en": "Wayfinder (Village) · 6 emeralds", "pt": "Bússola Andarilha (Vila) · 6 esmeraldas" },
       "description": {
@@ -100,12 +100,12 @@
         "pt": [ "Uma agulha que sabe onde mora gente." ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 6, "consume": true } ],
-      "rewards": [ { "type": "item", "item": "modpack:wayfinder_village" } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wayfinder_village" } ]
     },
     {
       "key": "l27_buy_wayfinder_dungeon",
       "x": 3, "y": 77, "shape": "circle", "repeatable": true,
-      "icon": "modpack:wayfinder_dungeon",
+      "icon": "starcrumbs:wayfinder_dungeon",
       "deps": ["l27_curios"],
       "title": { "en": "Wayfinder (Dungeon) · 8 emeralds", "pt": "Bússola Andarilha (Masmorra) · 8 esmeraldas" },
       "description": {
@@ -113,12 +113,12 @@
         "pt": [ "Uma agulha que sabe onde o perigo dorme." ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 8, "consume": true } ],
-      "rewards": [ { "type": "item", "item": "modpack:wayfinder_dungeon" } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wayfinder_dungeon" } ]
     },
     {
       "key": "l27_buy_wild_chart",
       "x": 4, "y": 77, "shape": "circle", "repeatable": true,
-      "icon": "modpack:wild_chart",
+      "icon": "starcrumbs:wild_chart",
       "deps": ["l27_curios"],
       "title": { "en": "Weathered Chart · 4 emeralds", "pt": "Carta Desbotada · 4 esmeraldas" },
       "description": {
@@ -126,7 +126,7 @@
         "pt": [ "Desenrole lá fora e ela desenha o caminho." ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 4, "consume": true } ],
-      "rewards": [ { "type": "item", "item": "modpack:wild_chart" } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wild_chart" } ]
     }
   ]
 }

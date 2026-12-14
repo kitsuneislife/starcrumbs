@@ -623,7 +623,7 @@ def coin_icon():
 
 
 
-# Festival pennant, a glyph of the HUD font (kubejs/assets/modpack/font/hud.json):
+# Festival pennant, a glyph of the HUD font (kubejs/assets/starcrumbs/font/hud.json):
 # one red swallowtail flag, as tall as a text line: a dark outline, lit on
 # its left edge, shaded on its right, plain red.
 BUNTING_MAP = (
@@ -684,15 +684,15 @@ def bunting_glyph():
 
 
 def build_icons():
-    out = [save(moon_icon(p), f"modpack/textures/gui/sky/moon_{p}.png") for p in range(8)]
-    out += [save(sun_icon(), "modpack/textures/gui/sky/sun.png"),
-            save(rain_icon(), "modpack/textures/gui/sky/rain.png"),
-            save(storm_icon(), "modpack/textures/gui/sky/storm.png"),
-            save(snow_icon(), "modpack/textures/gui/sky/snow.png"),
-            save(coin_icon(), "modpack/textures/gui/coin.png"),
-            save(bunting_glyph(), "modpack/textures/font/bunting.png"),
-            save(star_glyph(), "modpack/textures/font/star.png"),
-            save(star_glyph(True), "modpack/textures/font/star_face.png")]
+    out = [save(moon_icon(p), f"starcrumbs/textures/gui/sky/moon_{p}.png") for p in range(8)]
+    out += [save(sun_icon(), "starcrumbs/textures/gui/sky/sun.png"),
+            save(rain_icon(), "starcrumbs/textures/gui/sky/rain.png"),
+            save(storm_icon(), "starcrumbs/textures/gui/sky/storm.png"),
+            save(snow_icon(), "starcrumbs/textures/gui/sky/snow.png"),
+            save(coin_icon(), "starcrumbs/textures/gui/coin.png"),
+            save(bunting_glyph(), "starcrumbs/textures/font/bunting.png"),
+            save(star_glyph(), "starcrumbs/textures/font/star.png"),
+            save(star_glyph(True), "starcrumbs/textures/font/star_face.png")]
     return out
 
 
@@ -713,7 +713,7 @@ def build_sky_disc():
             if win_d(x, y) <= 8.7:
                 g = 205 if y < 7 else 228 if y < 12 else 250
                 img.putpixel((x, y), (g, g, g, 255))
-    return save(img, "modpack/textures/gui/sky/window_sky.png")
+    return save(img, "starcrumbs/textures/gui/sky/window_sky.png")
 
 
 OUTLINE_DARK = hexc("2a2438")
@@ -741,7 +741,7 @@ def build_frame(night):
     if night:
         for p in ((3, 7), (16, 11), (5, 14), (15, 4)):
             img.putpixel(p, hexc("e8eeff"))
-    return save(img, f"modpack/textures/gui/sky/window_{'night' if night else 'day'}.png")
+    return save(img, f"starcrumbs/textures/gui/sky/window_{'night' if night else 'day'}.png")
 
 
 def build_window():
@@ -773,7 +773,7 @@ def tint(img, color):
 def window_sheet(path):
     """Windows as the HUD composes them: tinted sky, icon, frame; then the icons alone."""
     tex = lambda rel: Image.open(ROOT / "kubejs/assets" / rel).convert("RGBA")
-    sky = tex("modpack/textures/gui/sky/window_sky.png")
+    sky = tex("starcrumbs/textures/gui/sky/window_sky.png")
     cases = [(False, "sun", "#7ab8f0"), (False, "sun", "#d88aa8"), (False, "rain", "#8a9ab0"),
              (False, "snow", "#8a9ab0"), (True, "moon_0", "#2a3566"), (True, "moon_2", "#2a3566"),
              (True, "moon_4", "#2a3566"), (True, "moon_7", "#2a3566")]
@@ -781,10 +781,10 @@ def window_sheet(path):
     for i, (night, icon, color) in enumerate(cases):
         w = Image.new("RGBA", (20, 20))
         w.alpha_composite(tint(sky, color))
-        w.alpha_composite(tex(f"modpack/textures/gui/sky/{icon}.png"), (4, 4))
-        w.alpha_composite(tex(f"modpack/textures/gui/sky/window_{'night' if night else 'day'}.png"))
+        w.alpha_composite(tex(f"starcrumbs/textures/gui/sky/{icon}.png"), (4, 4))
+        w.alpha_composite(tex(f"starcrumbs/textures/gui/sky/window_{'night' if night else 'day'}.png"))
         sheet.alpha_composite(w, (i * 22 + 1, 1))
-    icons = [f"modpack/textures/gui/sky/{n}.png" for n in [f"moon_{p}" for p in range(8)] + ["sun", "rain", "snow", "storm"]] + ["modpack/textures/gui/coin.png"]
+    icons = [f"starcrumbs/textures/gui/sky/{n}.png" for n in [f"moon_{p}" for p in range(8)] + ["sun", "rain", "snow", "storm"]] + ["starcrumbs/textures/gui/coin.png"]
     for i, rel in enumerate(icons):
         sheet.alpha_composite(tex(rel), (i * 14 + 1, 23))
     sheet.resize((sheet.width * 8, sheet.height * 8), Image.NEAREST).save(path)
@@ -795,7 +795,7 @@ def window_sheet(path):
     for j, g in enumerate(grounds):
         for i, n in enumerate(names):
             zoom.paste(Image.new("RGBA", (14, 14), hexc(g[1:])), (i * 14, j * 14))
-            rel = {"coin": "modpack/textures/gui/coin.png", "bunting": "modpack/textures/font/bunting.png", "star": "modpack/textures/font/star.png", "star_face": "modpack/textures/font/star_face.png"}.get(n, f"modpack/textures/gui/sky/{n}.png")
+            rel = {"coin": "starcrumbs/textures/gui/coin.png", "bunting": "starcrumbs/textures/font/bunting.png", "star": "starcrumbs/textures/font/star.png", "star_face": "starcrumbs/textures/font/star_face.png"}.get(n, f"starcrumbs/textures/gui/sky/{n}.png")
             zoom.alpha_composite(tex(rel), (i * 14 + 1, j * 14 + 1))
     zoom.resize((zoom.width * 16, zoom.height * 16), Image.NEAREST).save(path.with_name("icons_zoom.png"))
 

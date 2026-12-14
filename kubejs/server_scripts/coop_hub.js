@@ -21,7 +21,7 @@ function coophIsland(server, player) {
 function coophStage(player, stage) {
   if (player.stages.has(stage)) return
   player.stages.add(stage)
-  global.littleStar.say(player, 'modpack.coop.together')
+  global.littleStar.say(player, 'starcrumbs.coop.together')
   try {
     Java.loadClass('dev.ftb.mods.ftbquests.quest.task.StageTask').checkStages(player)
   } catch (err) {

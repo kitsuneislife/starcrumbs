@@ -2,15 +2,15 @@
 // voice setting (/littlestar voice full|simple|off) and the sticker toast.
 // Her album lines and sticker text live in tools/album/album.jsonc.
 {
-  "modpack.littlestar.name": { "en": "Littlestar", "pt": "Estrelinha" },
-  "modpack.subtitle.littlestar": { "en": "Littlestar hums", "pt": "Estrelinha cantarola" },
-  "modpack.subtitle.littlestar_sticker": { "en": "A gold star sticks", "pt": "Uma estrela dourada cola" },
-  "modpack.littlestar.voice.tip": {
+  "starcrumbs.littlestar.name": { "en": "Littlestar", "pt": "Estrelinha" },
+  "starcrumbs.subtitle.littlestar": { "en": "Littlestar hums", "pt": "Estrelinha cantarola" },
+  "starcrumbs.subtitle.littlestar_sticker": { "en": "A gold star sticks", "pt": "Uma estrela dourada cola" },
+  "starcrumbs.littlestar.voice.tip": {
     "en": "Too much humming? Type /littlestar voice simple or off.",
     "pt": "Cantarolo demais? Use /littlestar voice simple ou off."
   },
-  "modpack.littlestar.voice.full": { "en": "Humming every word, then!", "pt": "Cantarolando cada palavra!" },
-  "modpack.littlestar.voice.simple": { "en": "One little note per word.", "pt": "Uma notinha por palavra." },
-  "modpack.littlestar.voice.off": { "en": "I'll be quiet. I'll still write.", "pt": "Fico quietinha. Mas escrevo." },
-  "modpack.littlestar.toast": { "en": "New sticker!", "pt": "Figurinha nova!" }
+  "starcrumbs.littlestar.voice.full": { "en": "Humming every word, then!", "pt": "Cantarolando cada palavra!" },
+  "starcrumbs.littlestar.voice.simple": { "en": "One little note per word.", "pt": "Uma notinha por palavra." },
+  "starcrumbs.littlestar.voice.off": { "en": "I'll be quiet. I'll still write.", "pt": "Fico quietinha. Mas escrevo." },
+  "starcrumbs.littlestar.toast": { "en": "New sticker!", "pt": "Figurinha nova!" }
 }

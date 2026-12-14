@@ -27,11 +27,11 @@
     let id = String(player.getUuid())
     let run = cmd => server.runCommandSilent(cmd)
     let ageLine = age == 1
-      ? { translate: 'modpack.birthday.age.one', with: [name], color: 'gray' }
-      : { translate: 'modpack.birthday.age.many', with: [name, String(age)], color: 'gray' }
+      ? { translate: 'starcrumbs.birthday.age.one', with: [name], color: 'gray' }
+      : { translate: 'starcrumbs.birthday.age.many', with: [name, String(age)], color: 'gray' }
     run(`title ${id} times 10 70 20`)
     run(`title ${id} subtitle ${JSON.stringify(ageLine)}`)
-    run(`title ${id} title ${JSON.stringify({ translate: 'modpack.birthday.title', color: '#ffb0d0' })}`)
+    run(`title ${id} title ${JSON.stringify({ translate: 'starcrumbs.birthday.title', color: '#ffb0d0' })}`)
     for (let i = 0; i < 3; i++) {
       let dx = [-2, 0, 2][i]
       run(`execute at ${id} run summon minecraft:firework_rocket ~${dx} ~1 ~${i == 1 ? 2 : -1} ` +
@@ -39,7 +39,7 @@
     }
     player.give(Item.of('minecraft:cake'))
     global.littleStar.album.award(player, 'birthday')
-    global.littleStar.say(player, 'modpack.birthday.gift')
+    global.littleStar.say(player, 'starcrumbs.birthday.gift')
   }
 
   function check(server) {

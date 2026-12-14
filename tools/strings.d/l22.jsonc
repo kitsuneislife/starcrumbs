@@ -3,40 +3,40 @@
 // (Review, P11 L22).
 {
   // Purpose lines (pattern D-106): gold "Act 6:", dark aqua "Used for:", gray mechanic.
-  "modpack.purpose.act6.void_core": { "en": "Act 6: ender golems of the Ruined Citadel carry one", "pt": "Ato 6: os golens do Ender da Cidadela Arruinada carregam um" },
-  "modpack.purpose.act6.void_core.use": { "en": "Used for: the Last Gate key, the Ascension pearl", "pt": "Serve para: a chave do Último Portal, a pérola da Ascensão" },
-  "modpack.purpose.act6.gauntlet": { "en": "Act 6: the Ender Guardian's trophy; a void eye wakes it", "pt": "Ato 6: o troféu do Guardião do Ender; um olho do vazio o acorda" },
-  "modpack.purpose.act6.gauntlet.use": { "en": "Used for: the Last Gate key, which consumes it", "pt": "Serve para: a chave do Último Portal, que a consome" },
-  "modpack.purpose.act6.dragon_scale": { "en": "Act 6: explosions tear it off the dragon", "pt": "Ato 6: explosões a arrancam do dragão" },
-  "modpack.purpose.act6.dragon_scale.use": { "en": "Used for: Dragonborn on Tinkers armor, five per level", "pt": "Serve para: Dracônico na armadura do Tinkers, cinco por nível" },
-  "modpack.purpose.act6.dragon_head": { "en": "Act 6: on the bow of every End ship", "pt": "Ato 6: na proa de todo navio do Fim" },
-  "modpack.purpose.act6.dragon_head.use": { "en": "Used for: the Last Gate key, the draconic end shelf, a Tinkers bonus slot", "pt": "Serve para: a chave do Último Portal, a estante dracônica do Fim, um espaço extra no Tinkers" },
-  "modpack.purpose.act6.shulker_shell": { "en": "Act 6: shulkers guard the End cities", "pt": "Ato 6: shulkers guardam as cidades do Fim" },
-  "modpack.purpose.act6.shulker_shell.use": { "en": "Used for: AE2 presses, Unbreakable, Shulking, wyvern fusion", "pt": "Serve para: prensas do AE2, Inquebrável, Shulking, fusão wyvern" },
-  "modpack.purpose.act6.witherite": { "en": "Act 6: nine from the Harbinger's witherite block", "pt": "Ato 6: nove do bloco de witherita do Arauto" },
-  "modpack.purpose.act6.witherite.use": { "en": "Used for: the Ascension pearl", "pt": "Serve para: a pérola da Ascensão" },
-  "modpack.purpose.act6.certus": { "en": "Act 6: quartz and end stone; no meteorites fall here", "pt": "Ato 6: quartzo e pedra do Fim; aqui não caem meteoritos" },
-  "modpack.purpose.act6.dragon_breath.use": { "en": "Used for: Unbreakable, infused breath, the Ascension pearl", "pt": "Serve para: Inquebrável, bafo infundido, a pérola da Ascensão" },
-  "modpack.purpose.act6.infused_breath": { "en": "Act 6: dragon's breath in a mana pool over an alchemy catalyst", "pt": "Ato 6: bafo de dragão num poço de mana sobre um catalisador alquímico" },
-  "modpack.purpose.act6.infused_breath.use": { "en": "Used for: end shelves, the strongest Apotheosis enchanting", "pt": "Serve para: estantes do Fim, o encantamento mais forte do Apotheosis" },
-  "modpack.purpose.act6.ender_slime_crystal.use": { "en": "Used for: awakening draconium", "pt": "Serve para: despertar o draconium" },
-  "modpack.purpose.act6.fellowship": { "en": "Opens only at home, with every online teammate crowned and within 24 blocks", "pt": "Só abre em casa, com todo o time online coroado e a até 24 blocos" },
+  "starcrumbs.purpose.act6.void_core": { "en": "Act 6: ender golems of the Ruined Citadel carry one", "pt": "Ato 6: os golens do Ender da Cidadela Arruinada carregam um" },
+  "starcrumbs.purpose.act6.void_core.use": { "en": "Used for: the Last Gate key, the Ascension pearl", "pt": "Serve para: a chave do Último Portal, a pérola da Ascensão" },
+  "starcrumbs.purpose.act6.gauntlet": { "en": "Act 6: the Ender Guardian's trophy; a void eye wakes it", "pt": "Ato 6: o troféu do Guardião do Ender; um olho do vazio o acorda" },
+  "starcrumbs.purpose.act6.gauntlet.use": { "en": "Used for: the Last Gate key, which consumes it", "pt": "Serve para: a chave do Último Portal, que a consome" },
+  "starcrumbs.purpose.act6.dragon_scale": { "en": "Act 6: explosions tear it off the dragon", "pt": "Ato 6: explosões a arrancam do dragão" },
+  "starcrumbs.purpose.act6.dragon_scale.use": { "en": "Used for: Dragonborn on Tinkers armor, five per level", "pt": "Serve para: Dracônico na armadura do Tinkers, cinco por nível" },
+  "starcrumbs.purpose.act6.dragon_head": { "en": "Act 6: on the bow of every End ship", "pt": "Ato 6: na proa de todo navio do Fim" },
+  "starcrumbs.purpose.act6.dragon_head.use": { "en": "Used for: the Last Gate key, the draconic end shelf, a Tinkers bonus slot", "pt": "Serve para: a chave do Último Portal, a estante dracônica do Fim, um espaço extra no Tinkers" },
+  "starcrumbs.purpose.act6.shulker_shell": { "en": "Act 6: shulkers guard the End cities", "pt": "Ato 6: shulkers guardam as cidades do Fim" },
+  "starcrumbs.purpose.act6.shulker_shell.use": { "en": "Used for: AE2 presses, Unbreakable, Shulking, wyvern fusion", "pt": "Serve para: prensas do AE2, Inquebrável, Shulking, fusão wyvern" },
+  "starcrumbs.purpose.act6.witherite": { "en": "Act 6: nine from the Harbinger's witherite block", "pt": "Ato 6: nove do bloco de witherita do Arauto" },
+  "starcrumbs.purpose.act6.witherite.use": { "en": "Used for: the Ascension pearl", "pt": "Serve para: a pérola da Ascensão" },
+  "starcrumbs.purpose.act6.certus": { "en": "Act 6: quartz and end stone; no meteorites fall here", "pt": "Ato 6: quartzo e pedra do Fim; aqui não caem meteoritos" },
+  "starcrumbs.purpose.act6.dragon_breath.use": { "en": "Used for: Unbreakable, infused breath, the Ascension pearl", "pt": "Serve para: Inquebrável, bafo infundido, a pérola da Ascensão" },
+  "starcrumbs.purpose.act6.infused_breath": { "en": "Act 6: dragon's breath in a mana pool over an alchemy catalyst", "pt": "Ato 6: bafo de dragão num poço de mana sobre um catalisador alquímico" },
+  "starcrumbs.purpose.act6.infused_breath.use": { "en": "Used for: end shelves, the strongest Apotheosis enchanting", "pt": "Serve para: estantes do Fim, o encantamento mais forte do Apotheosis" },
+  "starcrumbs.purpose.act6.ender_slime_crystal.use": { "en": "Used for: awakening draconium", "pt": "Serve para: despertar o draconium" },
+  "starcrumbs.purpose.act6.fellowship": { "en": "Opens only at home, with every online teammate crowned and within 24 blocks", "pt": "Só abre em casa, com todo o time online coroado e a até 24 blocos" },
 
   // JEI pages for the hidden mechanics.
-  "modpack.jei.act6.bed_bombing": {
+  "starcrumbs.jei.act6.bed_bombing": {
     "en": "Dragon scales fall when an explosion hurts the Ender Dragon. In the End a bed explodes when used: wait for the dragon to perch on the portal, place a bed by its head and use it from behind cover. Five scales give one level of Dragonborn on Tinkers armor.",
     "pt": "Escamas de dragão caem quando uma explosão fere o Dragão do Ender. No Fim, uma cama explode quando usada: esperem o dragão pousar no portal, ponham uma cama perto da cabeça e usem-na protegidos. Cinco escamas dão um nível de Dracônico na armadura do Tinkers."
   },
-  "modpack.jei.act6.shulker_split": {
+  "starcrumbs.jei.act6.shulker_split": {
     "en": "A shulker hit by another shulker's bullet may split into two. Trap two shulkers facing each other and the shell supply grows by itself; the Ascension also pays four shells every fifth wave.",
     "pt": "Um shulker atingido pelo projétil de outro shulker pode se dividir em dois. Prendam dois shulkers um de frente para o outro e os cascos se multiplicam sozinhos; a Ascensão também paga quatro cascos a cada quinta onda."
   },
-  "modpack.jei.act6.void_core": {
+  "starcrumbs.jei.act6.void_core": {
     "en": "Ender golems live only in the Ruined Citadel, out in the End, and each drops one void core. The Last Gate key takes one; every Ascension pearl takes two, and the Ascension pays two back every fifth wave.",
     "pt": "Golens do Ender só vivem na Cidadela Arruinada, no Fim, e cada um derruba um núcleo do vazio. A chave do Último Portal leva um; cada pérola da Ascensão leva dois, e a Ascensão devolve dois a cada quinta onda."
   },
 
   // The chronicle: the Act IV and Act V gates (act6_end.js).
-  "modpack.chronicle.ember": { "en": "Day %1$s · %2$s woke the Ember, and the island burned with it.", "pt": "Dia %1$s · %2$s despertou a Brasa, e a ilha ardeu com ela." },
-  "modpack.chronicle.portal": { "en": "Day %1$s · %2$s set the last eye in the frame of twelve.", "pt": "Dia %1$s · %2$s pôs o último olho na moldura de doze." }
+  "starcrumbs.chronicle.ember": { "en": "Day %1$s · %2$s woke the Ember, and the island burned with it.", "pt": "Dia %1$s · %2$s despertou a Brasa, e a ilha ardeu com ela." },
+  "starcrumbs.chronicle.portal": { "en": "Day %1$s · %2$s set the last eye in the frame of twelve.", "pt": "Dia %1$s · %2$s pôs o último olho na moldura de doze." }
 }

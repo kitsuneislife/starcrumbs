@@ -39,7 +39,7 @@ ServerEvents.recipes(event => {
       }
     ],
     transitionalItem: { item: 'create:incomplete_track' }
-  }).id('modpack:sequenced_assembly/track')
+  }).id('starcrumbs:sequenced_assembly/track')
 
   // ---------------------------------------------- 2. Precision mechanism
   // Create's own recipe with the iron nugget step turned to manasteel.
@@ -66,7 +66,7 @@ ServerEvents.recipes(event => {
       { type: 'create:deploying', ingredients: [{ item: pm }, { tag: 'forge:nuggets/manasteel' }], results: [{ item: pm }] }
     ],
     transitionalItem: { item: pm }
-  }).id('modpack:sequenced_assembly/precision_mechanism')
+  }).id('starcrumbs:sequenced_assembly/precision_mechanism')
 
   // ------------------------------------------------------ 3. Runic altar
   // Both Botania recipes (mana pearl, mana diamond) gain the electron tube.
@@ -76,10 +76,10 @@ ServerEvents.recipes(event => {
     S: 'botania:livingrock',
     P: 'botania:mana_pearl',
     T: 'create:electron_tube'
-  }).id('modpack:crafting/runic_altar')
+  }).id('starcrumbs:crafting/runic_altar')
   event.shaped('botania:runic_altar', ['SSS', 'SPS', ' T '], {
     S: 'botania:livingrock',
     P: '#botania:mana_diamond_gems',
     T: 'create:electron_tube'
-  }).id('modpack:crafting/runic_altar_alt')
+  }).id('starcrumbs:crafting/runic_altar_alt')
 })

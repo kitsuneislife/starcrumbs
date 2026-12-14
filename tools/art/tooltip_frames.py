@@ -18,7 +18,7 @@ Frames:
                          moon at the bottom and sparkles throughout
 
 Run with Pillow, e.g.  uv run --with pillow tools/art/tooltip_frames.py
-Writes kubejs/assets/modpack/textures/tooltip/*.png.
+Writes kubejs/assets/starcrumbs/textures/tooltip/*.png.
 """
 
 import math
@@ -328,7 +328,7 @@ def littlestar_frame():
     side = side_cell(pal, charm=star)
     sparkle(side, 9, 14, hexc("bfefff"))
     sparkle(side, 10, 31, hexc("fff1a8"))
-    fallen = Image.open(sky_art.ASSETS / "modpack" / "textures" / "item" / "fallen_star.png").convert("RGBA")
+    fallen = Image.open(sky_art.ASSETS / "starcrumbs" / "textures" / "item" / "fallen_star.png").convert("RGBA")
     top = top_cell(pal, fallen)
     halo(top, CELL // 2 - 1, RAIL - 9, 11, hexc("fff1a8"))
     for x, y, big in ((5, 6, True), (38, 6, True), (12, 2, False), (32, 2, False)):

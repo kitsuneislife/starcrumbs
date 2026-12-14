@@ -5,8 +5,8 @@
 //   - a gray line for how a reworked item is made now;
 //   - a JEI information page for the hidden mechanics (mob metal, storm gold,
 //     the Iron Tide).
-// Text keys live in tools/strings.d/l18.jsonc: modpack.purpose.act2.<key> for
-// tooltip lines, modpack.jei.act2.<key> for JEI pages. Several items may share
+// Text keys live in tools/strings.d/l18.jsonc: starcrumbs.purpose.act2.<key> for
+// tooltip lines, starcrumbs.jei.act2.<key> for JEI pages. Several items may share
 // one key. Recipes: kubejs/server_scripts/act2_automation.js and act2_links.js.
 ;(function () {
   let REINFORCEMENTS = ['tconstruct:iron_reinforcement', 'tconstruct:gold_reinforcement',
@@ -53,11 +53,11 @@
   }
 
   ItemEvents.tooltip(event => {
-    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`modpack.purpose.act2.${USED_FOR[item]}`).darkAqua()))
-    Object.keys(HOW).forEach(item => event.add(item, Text.translate(`modpack.purpose.act2.${HOW[item]}`).gray()))
+    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act2.${USED_FOR[item]}`).darkAqua()))
+    Object.keys(HOW).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act2.${HOW[item]}`).gray()))
   })
 
   JEIEvents.information(event => {
-    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`modpack.jei.act2.${key}`)]))
+    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`starcrumbs.jei.act2.${key}`)]))
   })
 })()

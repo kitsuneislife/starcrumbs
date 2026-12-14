@@ -2,14 +2,14 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "name": "modpack:act4_crazy",
+      "name": "starcrumbs:act4_crazy",
       "rolls": 2,
       "entries": [
         { "type": "minecraft:loot_table", "name": "dimdungeons:chests/chestloot_advanced_hard" }
       ]
     },
     {
-      "name": "modpack:act4_crazy_artifact",
+      "name": "starcrumbs:act4_crazy_artifact",
       "rolls": 1,
       "entries": [
         { "type": "minecraft:loot_table", "name": "artifacts:artifact" }

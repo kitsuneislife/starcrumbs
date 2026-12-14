@@ -39,7 +39,7 @@ EntityEvents.checkSpawn(event => {
 // outside winter is turned away, whatever spawned it (Friends & Foes has its
 // own spawner, which may not fire Forge's spawn check). One that arrived in
 // winter keeps a mark and stays after the thaw.
-let CREATURES_SEASON_MARK = 'modpackWinterBorn'
+let CREATURES_SEASON_MARK = 'starcrumbsWinterBorn'
 
 function creaturesIceologerMayJoin(entity, winter) {
   if (entity.persistentData.getBoolean(CREATURES_SEASON_MARK)) return true

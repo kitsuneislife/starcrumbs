@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "starcrumbs:archipelago/river_noise",
+  "min_inclusive": 0.0,
+  "max_exclusive": 0.03,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": "starcrumbs:archipelago/islands_noise",
+    "min_inclusive": 0.28,
+    "max_exclusive": 1000.0,
+    "when_in_range": "starcrumbs:archipelago/river_channel",
+    "when_out_of_range": "starcrumbs:archipelago/river_banks"
+  },
+  "when_out_of_range": "starcrumbs:archipelago/river_banks"
+}

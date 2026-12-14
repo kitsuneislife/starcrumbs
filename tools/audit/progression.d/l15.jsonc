@@ -18,7 +18,7 @@
   },
   "expect": {
     // Draconium melts at 1300 C, so blazing blood (Act V) makes the metal.
-    "draconicevolution:draconium_ingot": 5, "fluid:molten_draconium": 5, "material:modpack:draconium": 5,
+    "draconicevolution:draconium_ingot": 5, "fluid:molten_draconium": 5, "material:starcrumbs:draconium": 5,
     // The altar and the power bank.
     "draconicevolution:draconium_core": 5, "draconicevolution:crafting_core": 5,
     "draconicevolution:basic_crafting_injector": 5, "draconicevolution:energy_core": 5,

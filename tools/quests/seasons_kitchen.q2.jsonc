@@ -8,7 +8,7 @@
     {
       "key": "wish_night",
       "x": 12, "y": -4, "shape": "circle",
-      "icon": "modpack:fallen_star",
+      "icon": "starcrumbs:fallen_star",
       "deps": ["almanac"],
       "title": { "en": "Wish Night", "pt": "Noite dos Desejos" },
       "subtitle": { "en": "The thinnest moon", "pt": "A lua mais fininha" },
@@ -26,12 +26,12 @@
           "&7Um pedido por jogador a cada Noite dos Desejos. O HUD do céu avisa quando ela chega.&r"
         ]
       },
-      "tasks": [ { "type": "gamestage", "stage": "album_wish_made", "lang": "modpack.album.wish_made.title", "icon": "minecraft:heart_of_the_sea" } ]
+      "tasks": [ { "type": "gamestage", "stage": "album_wish_made", "lang": "starcrumbs.album.wish_made.title", "icon": "minecraft:heart_of_the_sea" } ]
     },
     {
       "key": "magic_jukebox",
       "x": 12, "y": -2, "shape": "circle",
-      "icon": "modpack:magic_jukebox",
+      "icon": "starcrumbs:magic_jukebox",
       "deps": ["almanac"],
       "title": { "en": "The Magic Jukebox", "pt": "O Toca-Discos Mágico" },
       "subtitle": { "en": "Littlestar dances", "pt": "A Estrelinha dança" },
@@ -49,7 +49,7 @@
           "&7Ouça todos os Discos Estrelados para a última figurinha de música do álbum.&r"
         ]
       },
-      "tasks": [ { "type": "gamestage", "stage": "album_first_song", "lang": "modpack.album.first_song.title", "icon": "minecraft:music_disc_cat" } ]
+      "tasks": [ { "type": "gamestage", "stage": "album_first_song", "lang": "starcrumbs.album.first_song.title", "icon": "minecraft:music_disc_cat" } ]
     }
   ]
 }

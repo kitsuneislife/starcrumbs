@@ -10,7 +10,7 @@
     ],
     "5": [
       // The bloodshroom tree grows from the sapling that ichor steeps out of an
-      // earth slime sapling (modpack:act5/bloodshroom_from_ichor, D-228).
+      // earth slime sapling (starcrumbs:act5/bloodshroom_from_ichor, D-228).
       "tconstruct:bloodshroom_log"
     ],
     "6": [

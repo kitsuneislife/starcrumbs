@@ -32,7 +32,7 @@
       },
       "tasks": [ { "type": "item", "item": "tconstruct:blazing_blood_bucket" } ],
       "rewards": [
-        { "type": "command", "command": "/title {p} title {\"translate\":\"modpack.act5.white_hot\",\"color\":\"gold\"}", "elevate": true },
+        { "type": "command", "command": "/title {p} title {\"translate\":\"starcrumbs.act5.white_hot\",\"color\":\"gold\"}", "elevate": true },
         { "type": "command", "command": "/execute at {p} run playsound minecraft:entity.blaze.death master {p} ~ ~ ~ 1 0.5", "elevate": true },
         { "type": "xp_levels", "value": 5 }
       ]
@@ -102,7 +102,7 @@
           "&7A maré deixa um monte de creme de magma quando recua.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:magma_tide\"}" } ],
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"starcrumbs:magma_tide\"}" } ],
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
     },
     {
@@ -636,7 +636,7 @@
       "tasks": [ { "type": "checkmark" } ],
       "rewards": [
         { "type": "command", "command": "/kubejs stages add {p} end", "elevate": true },
-        { "type": "command", "command": "/title {p} title {\"translate\":\"modpack.act5.gate\",\"color\":\"light_purple\"}", "elevate": true },
+        { "type": "command", "command": "/title {p} title {\"translate\":\"starcrumbs.act5.gate\",\"color\":\"light_purple\"}", "elevate": true },
         { "type": "command", "command": "/execute at {p} run playsound minecraft:block.end_portal.spawn master {p} ~ ~ ~ 1 1", "elevate": true },
         { "type": "xp_levels", "value": 10 }
       ]
@@ -813,7 +813,7 @@
           "&7Despeje qualquer peça com draconium derretido, ou conserte com lingotes.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "tconstruct:pick_head", "nbt": "{Material:\"modpack:draconium\"}" } ],
+      "tasks": [ { "type": "item", "item": "tconstruct:pick_head", "nbt": "{Material:\"starcrumbs:draconium\"}" } ],
       "rewards": [ { "type": "xp_levels", "value": 3 } ]
     },
     {

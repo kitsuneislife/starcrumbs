@@ -317,7 +317,7 @@
     {pos:[5,7,1],state:"minecraft:spruce_planks"},
     {pos:[6,7,1],state:"minecraft:spruce_planks"},
     {pos:[7,7,1],state:"minecraft:stripped_spruce_log{axis:y}"},
-    {pos:[5,7,2],state:"minecraft:spruce_wall_sign{facing:south,waterlogged:false}",nbt:{id:"minecraft:sign",is_waxed:1b,front_text:{color:"black",has_glowing_text:0b,messages:['{"translate":"modpack.hub.sign.1"}','{"translate":"modpack.hub.sign.2","bold":true}','{"translate":"modpack.hub.sign.3"}','{"translate":"modpack.hub.sign.4"}']},back_text:{color:"black",has_glowing_text:0b,messages:['""','""','""','""']}}},
+    {pos:[5,7,2],state:"minecraft:spruce_wall_sign{facing:south,waterlogged:false}",nbt:{id:"minecraft:sign",is_waxed:1b,front_text:{color:"black",has_glowing_text:0b,messages:['{"translate":"starcrumbs.hub.sign.1"}','{"translate":"starcrumbs.hub.sign.2","bold":true}','{"translate":"starcrumbs.hub.sign.3"}','{"translate":"starcrumbs.hub.sign.4"}']},back_text:{color:"black",has_glowing_text:0b,messages:['""','""','""','""']}}},
     {pos:[1,7,3],state:"minecraft:spruce_slab{type:bottom,waterlogged:false}"},
     {pos:[1,7,4],state:"minecraft:spruce_slab{type:bottom,waterlogged:false}"},
     {pos:[9,7,4],state:"minecraft:flowering_azalea_leaves{distance:1,persistent:true,waterlogged:false}"},

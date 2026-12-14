@@ -35,7 +35,7 @@ Using a Last Gate pearl on a block is cancelled, with an action bar message nami
 Offline members do not block the gate, so a team is never locked out by someone who stopped playing; the Fellowship quest still asks for everyone.
 
 ## Mechanic 3: The Last Gate (final boss)
-`kubejs/data/modpack/gateways/last_gate.json`, a large Gateways trial, one wave per act, then the boss (seven waves since P11 L22, D-214):
+`kubejs/data/starcrumbs/gateways/last_gate.json`, a large Gateways trial, one wave per act, then the boss (seven waves since P11 L22, D-214):
 
 | Wave | Act | Mobs | Reward |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Rules: player damage only, leash 40, mobs removed on failure; failure gives Weak
 
 Why the Harbinger: it is a Cataclysm boss bound to a structure (the Ancient Factory) that a void world never generates, so no player meets it before [inferred]; it is a machine-like End/wither boss with heavy ranged attacks, built for a group (config caps per-hit damage at 22 and DPS at 14). The Ender Guardian is already the Act 6 world boss, and Ignis and the Netherite Monstrosity belong to the Nether acts.
 
-The key of six acts (`gateways:gate_recipe`, id `modpack:last_gate`): campfire (Act I), gold block (Act II storms), slimesteel block (Act III), cobalt block (Act IV), manyullyn block (Act V), the Gauntlet of Guard, one void core, an awakened draconium block (D-161) and a dragon head. The gauntlet is consumed on purpose: Cataclysm weapons compete with Tinkers.
+The key of six acts (`gateways:gate_recipe`, id `starcrumbs:last_gate`): campfire (Act I), gold block (Act II storms), slimesteel block (Act III), cobalt block (Act IV), manyullyn block (Act V), the Gauntlet of Guard, one void core, an awakened draconium block (D-161) and a dragon head. The gauntlet is consumed on purpose: Cataclysm weapons compete with Tinkers.
 
 Island guard: `kubejs/startup_scripts/act6_island_guard.js` empties the block list of any explosion caused by a Cataclysm entity or a gate mob (persistent key `gateways.owner`, D-218) in the overworld and denies their mob griefing, so gate blazes set no fires; the Harbinger's `ignore_mobgriefing` is set to false in `config/cataclysm-common.toml` so it asks. Cataclysm mobs never spawn naturally in the overworld (their overworld spawns are off, D-011), so only gate mobs are affected. Damage to players is unchanged.
 
@@ -97,14 +97,14 @@ The Draconic tier: awakened and chaotic Draconic Evolution, the draconic reactor
 
 **Progression chains** (each enforced by a recipe or gate, expected at act 6 by `tools/audit/progression.d/l16.jsonc`, taught by a quest):
 
-- Dragon kill (heart + draconium dust) → awakened draconium (fusion `modpack:draconic/awakened_draconium_block`) → quest "The Awakening".
+- Dragon kill (heart + draconium dust) → awakened draconium (fusion `starcrumbs:draconic/awakened_draconium_block`) → quest "The Awakening".
 - End city shulker shells → wyvern core → wyvern injectors → the awakening tier → quest "Wyvern Fusion".
-- Awakened draconium + blazing blood (Act 5, 1,500 °C) → Tinkers material `modpack:awakened_draconium` → quest "Awakened Steel".
+- Awakened draconium + blazing blood (Act 5, 1,500 °C) → Tinkers material `starcrumbs:awakened_draconium` → quest "Awakened Steel".
 - Awakened draconium → the Last Gate key (one void core replaced, D-161) → quest "The Key of Six Acts".
 - Chaos Guardian (islands every 10,000 blocks) → chaos shards → chaotic injector, chaotic core → reactor stabilizers and the Chaotic modifier → quests "The Chaos Guardian" to "The Draconic Reactor".
 - ME autocrafting → draconic cores in bulk (16 per reactor) → Workshop "The Fusion Line" (D-162).
 
-**Scripts and data.** `kubejs/server_scripts/act6_draconic.js` (fusion and Tinkers recipes, fluid tags, reactor tracking, the Long Burn, containment, chaos and awakening stages, `/act6 draconic selftest|watch|drill|status` at permission 2); `kubejs/startup_scripts/act6_draconic.js` (the molten fluid); `kubejs/startup_scripts/act6_island_guard.js` (reactor explosions keep damage, lose blocks); `kubejs/client_scripts/act6_purpose.js` (tooltips: how each item unlocks, what it is for); `kubejs/data/modpack/tinkering/` (material and modifier), `kubejs/assets/modpack/tinkering/materials/awakened_draconium.json` (render info); text in `tools/strings.d/l16.jsonc`. `act6_end.js` gains the chronicle milestones `awakened`, `chaos`, `reactor` and exports `recordFor` and `fireworks`.
+**Scripts and data.** `kubejs/server_scripts/act6_draconic.js` (fusion and Tinkers recipes, fluid tags, reactor tracking, the Long Burn, containment, chaos and awakening stages, `/act6 draconic selftest|watch|drill|status` at permission 2); `kubejs/startup_scripts/act6_draconic.js` (the molten fluid); `kubejs/startup_scripts/act6_island_guard.js` (reactor explosions keep damage, lose blocks); `kubejs/client_scripts/act6_purpose.js` (tooltips: how each item unlocks, what it is for); `kubejs/data/starcrumbs/tinkering/` (material and modifier), `kubejs/assets/starcrumbs/tinkering/materials/awakened_draconium.json` (render info); text in `tools/strings.d/l16.jsonc`. `act6_end.js` gains the chronicle milestones `awakened`, `chaos`, `reactor` and exports `recordFor` and `fireworks`.
 
 **The event: the Long Burn** (D-159). Hold a reactor at 5,000 °C or more, shield at 10 % or more, two islanders within 48 blocks, for ten minutes straight; the server hears about it, the team counts burns, each member there gets two medium chaos fragments. Repeatable. A meltdown is contained 30 s in (D-160): the core and fuel are lost, the island is not.
 
@@ -135,7 +135,7 @@ A playthrough review of Act 6, the finale and the Ascension, with fixes. Finding
 - Botania dragonstone (Act 5) → reactor focus ring → quest "The Draconic Reactor".
 - Dragon's breath + Botania mana → infused breath → end shelf → draconic end shelf → quests "The Dragon's Library" and "A Shelf with Teeth" (optional, y 1 to 2.5).
 
-**Purpose text** (D-106): `kubejs/client_scripts/act6_purpose.js` with keys `modpack.purpose.act6.*` and `modpack.jei.act6.*` in `tools/strings.d/l22.jsonc`. It covers the void core, the gauntlet, dragon scales, the dragon head, shulker shells, witherite, ignitium, certus, dragon's breath, infused breath and ender slime crystals. JEI pages explain bed bombing, shulker splitting and where void cores come from. A gray line on the Last Gate and Ascension pearls states the Fellowship rule.
+**Purpose text** (D-106): `kubejs/client_scripts/act6_purpose.js` with keys `starcrumbs.purpose.act6.*` and `starcrumbs.jei.act6.*` in `tools/strings.d/l22.jsonc`. It covers the void core, the gauntlet, dragon scales, the dragon head, shulker shells, witherite, ignitium, certus, dragon's breath, infused breath and ender slime crystals. JEI pages explain bed bombing, shulker splitting and where void cores come from. A gray line on the Last Gate and Ascension pearls states the Fellowship rule.
 
 **Bestiary.** `tools/quests/bestiary.l22.jsonc` (y 69): the Ender Guardian and the Chaos Guardian.
 

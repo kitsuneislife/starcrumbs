@@ -35,7 +35,7 @@
   // else the overworld can place is a leak: Iron's Spells, Mowzie's, Friends
   // and Foes, Apotheosis and Corail Tombstone (D-331) are turned off in the
   // overworld by empty biome tags; Supplementaries keeps its way signs, held
-  // to #modpack:wilds.
+  // to #starcrumbs:wilds.
   const WILD_NAMESPACES = ['minecraft', 'integrated_villages', 'idas', 'quark', 'supplementaries']
   const COMMONS_RADIUS = 1000
 
@@ -74,7 +74,7 @@
   function placeable(level) {
     let source = level.getChunkSource()
     let possible = source.getGenerator().getBiomeSource().possibleBiomes()
-    let isWild = biomeTag(level, 'modpack:wilds'), isSky = biomeTag(level, 'modpack:open_sky')
+    let isWild = biomeTag(level, 'starcrumbs:wilds'), isSky = biomeTag(level, 'starcrumbs:open_sky')
     let structures = level.registryAccess().registryOrThrow(Registries.STRUCTURE)
     let disabledTag = structures.getTag(TagKey.create(Registries.STRUCTURE, rl('integrated_api:disabled_structures')))
     let out = []
@@ -148,7 +148,7 @@
     check(deeds.length == 0, `the airship, the workshop and the bazaar can generate (${deeds.join(', ') || 'all three'})`)
     // Wild waystones (L25's biome modifier): none in the open sky, so none in
     // the Commons, and some in the Wilds.
-    let skyWs = waystoneBiomes(level, 'modpack:open_sky'), wildWs = waystoneBiomes(level, 'modpack:wilds')
+    let skyWs = waystoneBiomes(level, 'starcrumbs:open_sky'), wildWs = waystoneBiomes(level, 'starcrumbs:wilds')
     check(skyWs.with == 0 && wildWs.with > 0,
       `wild waystones generate only in the Wilds (open sky ${skyWs.with}/${skyWs.all} biomes, Wilds ${wildWs.with}/${wildWs.all})`)
     // The hub waystone (waystones.js, D-296).

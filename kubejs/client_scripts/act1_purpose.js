@@ -5,8 +5,8 @@
 //   - an intermediate or reworked item gets one dark aqua line "Used for: ...";
 //   - a mechanic that no recipe shows (in-world crafting, events, loot) gets a
 //     JEI information page.
-// Text keys live in tools/strings.d/l11.jsonc: modpack.purpose.act1.<key> for
-// tooltip lines, modpack.jei.act1.<key> for JEI pages. Several items may
+// Text keys live in tools/strings.d/l11.jsonc: starcrumbs.purpose.act1.<key> for
+// tooltip lines, starcrumbs.jei.act1.<key> for JEI pages. Several items may
 // share one key. One line per item: if another lote's line lands on the same
 // item, the merge keeps one.
 ;(function () {
@@ -47,7 +47,7 @@
     'tconstruct:grout': 'grout',
     'tconstruct:seared_brick': 'seared_brick',
     'minecraft:experience_bottle': 'experience_bottle',
-    'modpack:fallen_star': 'fallen_star',
+    'starcrumbs:fallen_star': 'fallen_star',
     'tconstruct:dagger': 'dagger',
     // P11-L17 (D-167): the kama gathers straw in an area.
     'tconstruct:kama': 'kama',
@@ -85,15 +85,15 @@
       'farmersdelight:tomato_seeds', 'farmersdelight:onion', 'farmersdelight:rice'],
     rich_soil: ['farmersdelight:organic_compost', 'farmersdelight:rich_soil'],
     fishing_box: ['aquaculture:box', 'aquaculture:lockbox', 'aquaculture:treasure_chest'],
-    fallen_star: ['modpack:fallen_star']
+    fallen_star: ['starcrumbs:fallen_star']
   }
 
   ItemEvents.tooltip(event => {
-    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`modpack.purpose.act1.${LOCKED[item]}`).gold()))
-    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`modpack.purpose.act1.${USED_FOR[item]}`).darkAqua()))
+    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act1.${LOCKED[item]}`).gold()))
+    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act1.${USED_FOR[item]}`).darkAqua()))
   })
 
   JEIEvents.information(event => {
-    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`modpack.jei.act1.${key}`)]))
+    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`starcrumbs.jei.act1.${key}`)]))
   })
 })()

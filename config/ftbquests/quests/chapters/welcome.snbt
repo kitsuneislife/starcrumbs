@@ -1,79 +1,79 @@
 {
-	id: "463774CFEDBFCBF7"
+	id: "3FB1BDB1B9290721"
 	filename: "welcome"
 	group: ""
 	order_index: -1
 	icon: "minecraft:campfire"
-	title: "{modpack.chapter.welcome.title}"
-	subtitle: ["{modpack.chapter.welcome.subtitle}"]
+	title: "{starcrumbs.chapter.welcome.title}"
+	subtitle: ["{starcrumbs.chapter.welcome.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "024A2ECEA2F0702B"
+			id: "2E8A96F99A118242"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 2.0d
 			icon: "minecraft:campfire"
-			title: "{modpack.quest.welcome.hello.title}"
-			subtitle: "{modpack.quest.welcome.hello.subtitle}"
-			description: ["{modpack.quest.welcome.hello.desc0}", "", "{modpack.quest.welcome.hello.desc2}", "", "{modpack.quest.welcome.hello.desc4}"]
-			tasks: [{ id: "18C16045F961BCFB", type: "checkmark" }]
-			rewards: [{ id: "6E6B58C060FCD59B", type: "item", item: "minecraft:apple", count: 3 }]
+			title: "{starcrumbs.quest.welcome.hello.title}"
+			subtitle: "{starcrumbs.quest.welcome.hello.subtitle}"
+			description: ["{starcrumbs.quest.welcome.hello.desc0}", "", "{starcrumbs.quest.welcome.hello.desc2}", "", "{starcrumbs.quest.welcome.hello.desc4}"]
+			tasks: [{ id: "1BF1BA66C00356DE", type: "checkmark" }]
+			rewards: [{ id: "2BDD66AF7B278F96", type: "item", item: "minecraft:apple", count: 3 }]
 		}
 		{
-			id: "14687BAD28151243"
+			id: "34F92A4173A5D7BD"
 			x: 3.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:grass_block"
-			title: "{modpack.quest.welcome.claim.title}"
-			subtitle: "{modpack.quest.welcome.claim.subtitle}"
-			description: ["{modpack.quest.welcome.claim.desc0}", "", "{modpack.quest.welcome.claim.desc2}", "", "{modpack.quest.welcome.claim.desc4}"]
-			dependencies: ["024A2ECEA2F0702B"]
-			tasks: [{ id: "56DC5ACCCE131AF1", type: "checkmark" }]
-			rewards: [{ id: "7B56CA3783C5C1F1", type: "command", command: "/skyblock create", elevate_perms: false, team_reward: false, silent: true }]
+			title: "{starcrumbs.quest.welcome.claim.title}"
+			subtitle: "{starcrumbs.quest.welcome.claim.subtitle}"
+			description: ["{starcrumbs.quest.welcome.claim.desc0}", "", "{starcrumbs.quest.welcome.claim.desc2}", "", "{starcrumbs.quest.welcome.claim.desc4}"]
+			dependencies: ["2E8A96F99A118242"]
+			tasks: [{ id: "39BE124782735034", type: "checkmark" }]
+			rewards: [{ id: "11ECAC272F6F2DCE", type: "command", command: "/skyblock create", elevate_perms: false, team_reward: false, silent: true }]
 		}
 		{
-			id: "0516A7305F9CF5E3"
+			id: "125F99DAE701C372"
 			x: 6.0d
 			y: -1.5d
 			shape: "circle"
 			icon: "minecraft:knowledge_book"
-			title: "{modpack.quest.welcome.tools.title}"
-			description: ["{modpack.quest.welcome.tools.desc0}", "{modpack.quest.welcome.tools.desc1}", "{modpack.quest.welcome.tools.desc2}", "{modpack.quest.welcome.tools.desc3}", "{modpack.quest.welcome.tools.desc4}", "{modpack.quest.welcome.tools.desc5}", "", "{modpack.quest.welcome.tools.desc7}"]
-			dependencies: ["14687BAD28151243"]
+			title: "{starcrumbs.quest.welcome.tools.title}"
+			description: ["{starcrumbs.quest.welcome.tools.desc0}", "{starcrumbs.quest.welcome.tools.desc1}", "{starcrumbs.quest.welcome.tools.desc2}", "{starcrumbs.quest.welcome.tools.desc3}", "{starcrumbs.quest.welcome.tools.desc4}", "{starcrumbs.quest.welcome.tools.desc5}", "", "{starcrumbs.quest.welcome.tools.desc7}"]
+			dependencies: ["34F92A4173A5D7BD"]
 			optional: true
-			tasks: [{ id: "5BBA5E84EEFBF962", type: "checkmark" }]
-			rewards: [{ id: "5A66CCC352B348FD", type: "xp_levels", xp_levels: 1 }]
+			tasks: [{ id: "58658040191441CF", type: "checkmark" }]
+			rewards: [{ id: "77167A2A09EA4714", type: "xp_levels", xp_levels: 1 }]
 		}
 		{
-			id: "615E7BC6DED0C60C"
+			id: "2F50934AE9557A56"
 			x: 6.0d
 			y: 1.5d
 			shape: "circle"
 			icon: "sereneseasons:calendar"
-			title: "{modpack.quest.welcome.seasons.title}"
-			description: ["{modpack.quest.welcome.seasons.desc0}", "", "{modpack.quest.welcome.seasons.desc2}"]
-			dependencies: ["14687BAD28151243"]
+			title: "{starcrumbs.quest.welcome.seasons.title}"
+			description: ["{starcrumbs.quest.welcome.seasons.desc0}", "", "{starcrumbs.quest.welcome.seasons.desc2}"]
+			dependencies: ["34F92A4173A5D7BD"]
 			optional: true
-			tasks: [{ id: "44BFBCE84FFBE2D9", type: "checkmark" }]
-			rewards: [{ id: "6BF843638561B738", type: "item", item: "minecraft:bread", count: 4 }]
+			tasks: [{ id: "0F29F2A9B01CDCC4", type: "checkmark" }]
+			rewards: [{ id: "1DD962F74B35789A", type: "item", item: "minecraft:bread", count: 4 }]
 		}
 		{
-			id: "53BDB0931BF7A52C"
+			id: "5A8C94235223462F"
 			x: 9.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:map"
-			title: "{modpack.quest.welcome.road_ahead.title}"
-			subtitle: "{modpack.quest.welcome.road_ahead.subtitle}"
-			description: ["{modpack.quest.welcome.road_ahead.desc0}", "{modpack.quest.welcome.road_ahead.desc1}", "{modpack.quest.welcome.road_ahead.desc2}", "{modpack.quest.welcome.road_ahead.desc3}", "{modpack.quest.welcome.road_ahead.desc4}", "{modpack.quest.welcome.road_ahead.desc5}", "{modpack.quest.welcome.road_ahead.desc6}", "", "{modpack.quest.welcome.road_ahead.desc8}"]
-			dependencies: ["14687BAD28151243"]
+			title: "{starcrumbs.quest.welcome.road_ahead.title}"
+			subtitle: "{starcrumbs.quest.welcome.road_ahead.subtitle}"
+			description: ["{starcrumbs.quest.welcome.road_ahead.desc0}", "{starcrumbs.quest.welcome.road_ahead.desc1}", "{starcrumbs.quest.welcome.road_ahead.desc2}", "{starcrumbs.quest.welcome.road_ahead.desc3}", "{starcrumbs.quest.welcome.road_ahead.desc4}", "{starcrumbs.quest.welcome.road_ahead.desc5}", "{starcrumbs.quest.welcome.road_ahead.desc6}", "", "{starcrumbs.quest.welcome.road_ahead.desc8}"]
+			dependencies: ["34F92A4173A5D7BD"]
 			optional: true
-			tasks: [{ id: "3CABFDF9AE945BAD", type: "checkmark" }]
-			rewards: [{ id: "140D1DBBE59F9AC9", type: "xp", xp: 10 }]
+			tasks: [{ id: "79556391CEB6153B", type: "checkmark" }]
+			rewards: [{ id: "24B71314E8927DC5", type: "xp", xp: 10 }]
 		}
 	]
 	quest_links: [ ]

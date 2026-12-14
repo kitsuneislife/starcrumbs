@@ -5,7 +5,7 @@
 // armor line. What stays has a job:
 // - draconium comes from play (deep Nether veins, Draconic Comets, burning
 //   dungeon chests, the Ancient Forge) and only a blood-hot smeltery turns it
-//   into metal: the Tinkers material modpack:draconium;
+//   into metal: the Tinkers material starcrumbs:draconium;
 // - the fusion altar is the act's gate machine, its injectors fed with Forge
 //   Energy from Create Crafts & Additions; the twelve End portal frames are
 //   one fusion craft;
@@ -26,9 +26,9 @@ function act5DraconicRemovedPatterns() {
 }
 
 ServerEvents.tags('fluid', event => {
-  event.add('forge:molten_draconium', 'modpack:molten_draconium')
+  event.add('forge:molten_draconium', 'starcrumbs:molten_draconium')
   // Shown in ingots and nuggets in Tinkers tanks and JEI, like every metal.
-  event.add('tconstruct:tooltips/metal', 'modpack:molten_draconium')
+  event.add('tconstruct:tooltips/metal', 'starcrumbs:molten_draconium')
 })
 
 ServerEvents.recipes(event => {
@@ -42,10 +42,10 @@ ServerEvents.recipes(event => {
   // 1300 C: only blazing blood (1500 C) melts it, so a team that mines the
   // dust in Act IV keeps it until the forge burns white-hot.
   let T = 1300
-  let molten = amount => ({ fluid: 'modpack:molten_draconium', amount: amount })
+  let molten = amount => ({ fluid: 'starcrumbs:molten_draconium', amount: amount })
   let melt = (name, ingredient, amount, time) => event.custom({
     type: 'tconstruct:melting', ingredient: ingredient, result: molten(amount), temperature: T, time: time
-  }).id(`modpack:act5/draconium/melting/${name}`)
+  }).id(`starcrumbs:act5/draconium/melting/${name}`)
   melt('dust', { tag: 'forge:dusts/draconium' }, 90, 60)
   melt('ingot', { tag: 'forge:ingots/draconium' }, 90, 72)
   melt('nugget', { tag: 'forge:nuggets/draconium' }, 10, 24)
@@ -55,13 +55,13 @@ ServerEvents.recipes(event => {
   event.custom({
     type: 'tconstruct:ore_melting', ingredient: { tag: 'forge:ores/draconium' }, rate: 'metal',
     result: molten(180), temperature: T, time: 162
-  }).id('modpack:act5/draconium/melting/ore')
+  }).id('starcrumbs:act5/draconium/melting/ore')
 
   let fluid = amount => ({ tag: 'forge:molten_draconium', amount: amount })
   let cast = (name, castTag, consumed, amount, result, cooling) => {
     let recipe = { type: 'tconstruct:casting_table', cast: { tag: castTag }, fluid: fluid(amount), result: { tag: result }, cooling_time: cooling }
     if (consumed) recipe.cast_consumed = true
-    event.custom(recipe).id(`modpack:act5/draconium/casting/${name}`)
+    event.custom(recipe).id(`starcrumbs:act5/draconium/casting/${name}`)
   }
   cast('ingot_gold_cast', 'tconstruct:casts/multi_use/ingot', false, 90, 'forge:ingots/draconium', 72)
   cast('ingot_sand_cast', 'tconstruct:casts/single_use/ingot', true, 90, 'forge:ingots/draconium', 72)
@@ -69,17 +69,17 @@ ServerEvents.recipes(event => {
   cast('nugget_sand_cast', 'tconstruct:casts/single_use/nugget', true, 10, 'forge:nuggets/draconium', 24)
   event.custom({
     type: 'tconstruct:casting_basin', fluid: fluid(810), result: { tag: 'forge:storage_blocks/draconium' }, cooling_time: 216
-  }).id('modpack:act5/draconium/casting/block')
+  }).id('starcrumbs:act5/draconium/casting/block')
 
-  // The Tinkers material (kubejs/data/modpack/tinkering/materials): cast
+  // The Tinkers material (kubejs/data/starcrumbs/tinkering/materials): cast
   // parts from the fluid, repair with ingots, melt parts back.
-  event.custom({ type: 'tconstruct:material_fluid', fluid: fluid(90), output: 'modpack:draconium', temperature: T })
-    .id('modpack:act5/draconium/material/casting')
-  event.custom({ type: 'tconstruct:material_melting', input: 'modpack:draconium', result: molten(90), temperature: T })
-    .id('modpack:act5/draconium/material/melting')
+  event.custom({ type: 'tconstruct:material_fluid', fluid: fluid(90), output: 'starcrumbs:draconium', temperature: T })
+    .id('starcrumbs:act5/draconium/material/casting')
+  event.custom({ type: 'tconstruct:material_melting', input: 'starcrumbs:draconium', result: molten(90), temperature: T })
+    .id('starcrumbs:act5/draconium/material/melting')
   let material = (name, tag, value, needed) => event.custom({
-    type: 'tconstruct:material', ingredient: { tag: tag }, material: 'modpack:draconium', value: value, needed: needed
-  }).id(`modpack:act5/draconium/material/${name}`)
+    type: 'tconstruct:material', ingredient: { tag: tag }, material: 'starcrumbs:draconium', value: value, needed: needed
+  }).id(`starcrumbs:act5/draconium/material/${name}`)
   material('ingot', 'forge:ingots/draconium', 1, 1)
   material('nugget', 'forge:nuggets/draconium', 1, 9)
   material('block', 'forge:storage_blocks/draconium', 9, 1)
@@ -97,7 +97,7 @@ ServerEvents.recipes(event => {
     ],
     result: { fluid: 'tconstruct:molten_manyullyn', amount: 180 },
     temperature: T
-  }).id('modpack:act5/draconium/manyullyn_alloy')
+  }).id('starcrumbs:act5/draconium/manyullyn_alloy')
 
   // ------------------------------------------------------ The fusion altar
   // Tier 4 alloys and Create's late parts go into Draconic's own parts, so
@@ -108,24 +108,24 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'draconicevolution:components/draconium_core' })
   event.shaped('draconicevolution:draconium_core', ['ABA', 'BCB', 'ABA'], {
     A: '#forge:ingots/draconium', B: 'tconstruct:hepatizon_ingot', C: 'botania:mana_diamond'
-  }).id('modpack:act5/draconium_core')
+  }).id('starcrumbs:act5/draconium_core')
   // P11-L21 (D-206): the energy pylon, the tap of the island's power bank,
   // takes a Crafts & Additions large connector where it took a diamond.
   event.remove({ id: 'draconicevolution:machines/energy_pylon' })
   event.shaped('2x draconicevolution:energy_pylon', ['ABA', 'CDC', 'AEA'], {
     A: '#forge:ingots/draconium', B: 'minecraft:ender_eye', C: '#forge:gems/emerald',
     D: 'draconicevolution:draconium_core', E: 'createaddition:large_connector'
-  }).id('modpack:act5/energy_pylon')
+  }).id('starcrumbs:act5/energy_pylon')
   event.remove({ id: 'draconicevolution:machines/crafting_core' })
   event.shaped('draconicevolution:crafting_core', ['ABA', 'BCB', 'ABA'], {
     A: '#forge:storage_blocks/lapis', B: 'create:precision_mechanism', C: 'draconicevolution:draconium_core'
-  }).id('modpack:act5/crafting_core')
+  }).id('starcrumbs:act5/crafting_core')
   // Each injector holds a Crafts & Additions capacitor: it drinks FE from
   // connectors, an accumulator or the energy core's pylon.
   event.remove({ id: 'draconicevolution:machines/basic_crafting_injector' })
   event.shaped('draconicevolution:basic_crafting_injector', ['ABA', 'CDC', 'CCC'], {
     A: '#forge:gems/diamond', B: 'draconicevolution:draconium_core', C: 'create:brass_casing', D: 'createaddition:capacitor'
-  }).id('modpack:act5/basic_crafting_injector')
+  }).id('starcrumbs:act5/basic_crafting_injector')
 
   // The island power bank: an accumulator reforged on the altar (1 M FE).
   // It needs no wyvern core (that stays Act VI).
@@ -142,7 +142,7 @@ ServerEvents.recipes(event => {
     ],
     tier: 'DRACONIUM',
     total_energy: 1000000
-  }).id('modpack:act5/fusion/energy_core')
+  }).id('starcrumbs:act5/fusion/energy_core')
 
   // The Twelve-Eyed Gate: one fusion craft forges the whole ring (8 M FE, a
   // quarter hour of one alternator, or seconds from a charged energy core).
@@ -159,7 +159,7 @@ ServerEvents.recipes(event => {
     ],
     tier: 'DRACONIUM',
     total_energy: 8000000
-  }).id('modpack:act5/fusion/end_portal_frames')
+  }).id('starcrumbs:act5/fusion/end_portal_frames')
 })
 
 // ------------------------------------------------------- Draconic Comets
@@ -203,7 +203,7 @@ function spawnComet(server, x, y, z) {
   comet.mergeNbt({
     Size: 5,
     Tags: [COMET_TAG, 'act5_comet_new'],
-    CustomName: '{"translate":"modpack.act5.comet.name","color":"light_purple"}',
+    CustomName: '{"translate":"starcrumbs.act5.comet.name","color":"light_purple"}',
     CustomNameVisible: true,
     PersistenceRequired: true
   })
@@ -237,9 +237,9 @@ function cometFor(server, player) {
   let key = islandKey(server, player)
   cometLog(server).putLong(key, cometClock(server))
   islandMembers(server, key).forEach(p => {
-    global.littleStar.say(p, 'modpack.act5.comet.incoming')
-    server.runCommandSilent(`title ${p.username} title {"translate":"modpack.act5.comet.title","color":"light_purple"}`)
-    server.runCommandSilent(`title ${p.username} subtitle {"translate":"modpack.act5.comet.subtitle","color":"gray"}`)
+    global.littleStar.say(p, 'starcrumbs.act5.comet.incoming')
+    server.runCommandSilent(`title ${p.username} title {"translate":"starcrumbs.act5.comet.title","color":"light_purple"}`)
+    server.runCommandSilent(`title ${p.username} subtitle {"translate":"starcrumbs.act5.comet.subtitle","color":"gray"}`)
   })
   console.info(`act5: draconic comet for ${player.username} (${key})`)
   return comet
@@ -276,7 +276,7 @@ function cometCheck(server) {
   let seen = {}
   server.players.forEach(p => {
     if (!p.stages.has('blaze') || p.isSpectator()) return
-    if (announce) global.littleStar.say(p, 'modpack.act5.comet.night')
+    if (announce) global.littleStar.say(p, 'starcrumbs.act5.comet.night')
     if (!p.onGround() || String(p.level.dimension) != 'minecraft:overworld') return
     let key = islandKey(server, p)
     if (seen[key]) return
@@ -319,7 +319,7 @@ EntityEvents.death('minecraft:magma_cube', event => {
   comet.block.popItem(Item.of('draconicevolution:draconium_dust', 8 + Math.floor(Math.random() * 5)))
   comet.block.popItem(Item.of('minecraft:magma_cream', 4))
   islandMembers(server, islandKey(server, player)).forEach(p => {
-    global.littleStar.say(p, 'modpack.act5.comet.slain', [player.username])
+    global.littleStar.say(p, 'starcrumbs.act5.comet.slain', [player.username])
     if (p.stages.has(COMET_STAGE)) return
     p.stages.add(COMET_STAGE)
     // Let FTB Quests see the new stage now (as act2_island_life.js does).
@@ -364,23 +364,23 @@ ServerEvents.commandRegistry(event => {
       // The draconium core proves the output list is real, not empty.
       check(`the output scan sees the draconium core (${outputs.length} outputs${scanError ? ", first error " + scanError : ""})`, () => outputs.indexOf('draconicevolution:draconium_core') >= 0)
       check('draconic gear really is gone', () => outputs.indexOf('draconicevolution:wyvern_pickaxe') < 0 && outputs.indexOf('draconicevolution:dislocator') < 0)
-      check('act 6 draconic recipes are in place (L16)', () => has('draconicevolution:machines/reactor_core') && has('modpack:draconic/awakened_core'))
+      check('act 6 draconic recipes are in place (L16)', () => has('draconicevolution:machines/reactor_core') && has('starcrumbs:draconic/awakened_core'))
       check('no furnace makes draconium ingots', () => !has('draconicevolution:components/draconium_ingot_from_dust') && !has('draconicevolution:components/draconium_ingot_from_ore'))
-      check('draconium melts at blood heat', () => has('modpack:act5/draconium/melting/dust') && has('modpack:act5/draconium/casting/ingot_gold_cast'))
-      check('molten draconium is registered', () => Fluid.of('modpack:molten_draconium').getId() == 'modpack:molten_draconium')
+      check('draconium melts at blood heat', () => has('starcrumbs:act5/draconium/melting/dust') && has('starcrumbs:act5/draconium/casting/ingot_gold_cast'))
+      check('molten draconium is registered', () => Fluid.of('starcrumbs:molten_draconium').getId() == 'starcrumbs:molten_draconium')
       check('tinkers knows the draconium material', () => {
         let MaterialRegistry = Java.loadClass('slimeknights.tconstruct.library.materials.MaterialRegistry')
         let MaterialId = Java.loadClass('slimeknights.tconstruct.library.materials.definition.MaterialId')
-        return String(MaterialRegistry.getMaterial(new MaterialId('modpack', 'draconium')).getIdentifier()) == 'modpack:draconium'
+        return String(MaterialRegistry.getMaterial(new MaterialId('starcrumbs', 'draconium')).getIdentifier()) == 'starcrumbs:draconium'
       })
-      check('draconium casts into tinkers parts', () => has('modpack:act5/draconium/material/casting') && has('modpack:act5/draconium/material/ingot'))
-      check('manyullyn pours without debris', () => has('modpack:act5/draconium/manyullyn_alloy'))
-      check('end portal frames are one fusion craft', () => !has('modpack:act5/end_portal_frame') &&
-        String(byId('modpack:act5/fusion/end_portal_frames').get().getType()) == 'draconicevolution:fusion_crafting')
-      check('the energy core is a fusion craft', () => !has('draconicevolution:machines/energy_core') && has('modpack:act5/fusion/energy_core'))
+      check('draconium casts into tinkers parts', () => has('starcrumbs:act5/draconium/material/casting') && has('starcrumbs:act5/draconium/material/ingot'))
+      check('manyullyn pours without debris', () => has('starcrumbs:act5/draconium/manyullyn_alloy'))
+      check('end portal frames are one fusion craft', () => !has('starcrumbs:act5/end_portal_frame') &&
+        String(byId('starcrumbs:act5/fusion/end_portal_frames').get().getType()) == 'draconicevolution:fusion_crafting')
+      check('the energy core is a fusion craft', () => !has('draconicevolution:machines/energy_core') && has('starcrumbs:act5/fusion/energy_core'))
       check('injectors hold a capacitor', () => {
         let found = false
-        byId('modpack:act5/basic_crafting_injector').get().getIngredients().forEach(ing => { if (ing.test(Item.of('createaddition:capacitor'))) found = true })
+        byId('starcrumbs:act5/basic_crafting_injector').get().getIngredients().forEach(ing => { if (ing.test(Item.of('createaddition:capacitor'))) found = true })
         return found
       })
       // The altar really drinks Forge Energy (Brandon's Core wraps its OP storage).

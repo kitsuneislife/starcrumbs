@@ -139,7 +139,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerEvent$PlayerCh
     let pos = commonsGuardRelink(player)
     if (pos == null) return
     player.teleportTo(pos[0], pos[1], pos[2])
-    player.displayClientMessage(Text.translate('modpack.commons.portal_relinked').gold(), true)
+    player.displayClientMessage(Text.translate('starcrumbs.commons.portal_relinked').gold(), true)
   } catch (err) {
     console.error(`commons_guard: portal relink failed: ${err}`)
   }

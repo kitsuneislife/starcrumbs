@@ -11,7 +11,7 @@ ServerEvents.recipes(event => {
   // meal on grass grows them) is the way in, and it needs a slime ball.
   event.remove({ id: 'botania:fertilizer_dye' })
   event.shapeless('botania:fertilizer', ['minecraft:bone_meal', 'minecraft:slime_ball', '#forge:dyes', '#forge:dyes'])
-    .id('modpack:gates/botania/fertilizer')
+    .id('starcrumbs:gates/botania/fertilizer')
   // Act 5. Terrasteel is Botania's late metal: its plate takes manyullyn
   // (which also drops the lapis a void world cannot give).
   event.remove({ id: 'botania:terra_plate' })
@@ -20,7 +20,7 @@ ServerEvents.recipes(event => {
     0: 'botania:rune_water', 1: 'botania:rune_fire', 2: 'botania:rune_earth', 3: 'botania:rune_air',
     8: 'botania:rune_mana',
     M: '#botania:manasteel_blocks'
-  }).id('modpack:gates/botania/terra_plate')
+  }).id('starcrumbs:gates/botania/terra_plate')
 
   // ---------------------------------------------------- Dimensional Dungeons
   // Act 3. Keys are quest rewards, so the blank key recipe goes. The keyhole
@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'dimdungeons:recipe_item_blank_key' })
   event.remove({ id: 'dimdungeons:recipe_block_portal_keyhole' })
   event.shapeless('dimdungeons:block_portal_keyhole', ['dimdungeons:block_gilded_portal', 'minecraft:slime_ball', '#forge:chests/trapped'])
-    .id('modpack:gates/dimdungeons/portal_keyhole')
+    .id('starcrumbs:gates/dimdungeons/portal_keyhole')
 
   // ---------------------------------------------------- Gateways to Eternity
   // Act 4 for the basic gates (they all need an eye of ender or blaze rods).
@@ -49,7 +49,7 @@ ServerEvents.recipes(event => {
     },
     result: { item: 'gateways:gate_pearl' },
     gateway: 'gateways:basic/slime'
-  }).id('modpack:gates/gateways/basic_slime')
+  }).id('starcrumbs:gates/gateways/basic_slime')
   event.remove({ id: 'gateways:endless/blaze' })
   event.custom({
     type: 'gateways:gate_recipe',
@@ -63,7 +63,7 @@ ServerEvents.recipes(event => {
     },
     result: { item: 'gateways:gate_pearl' },
     gateway: 'gateways:endless/blaze'
-  }).id('modpack:gates/gateways/endless_blaze')
+  }).id('starcrumbs:gates/gateways/endless_blaze')
   event.remove({ id: 'gateways:hellish_fortress' })
   event.custom({
     type: 'gateways:gate_recipe',
@@ -78,15 +78,15 @@ ServerEvents.recipes(event => {
     },
     result: { item: 'gateways:gate_pearl' },
     gateway: 'gateways:hellish_fortress'
-  }).id('modpack:gates/gateways/hellish_fortress')
+  }).id('starcrumbs:gates/gateways/hellish_fortress')
 
   // ------------------------------------- Iron's Spells 'n Spellbooks (+ Construct's Casting)
   // Act 4. Arcane essence is the base of every spell item; its ore and its
   // necromancer drop do not exist here (the necromancer's overworld spawn is
-  // removed in kubejs/data/modpack/forge/biome_modifier). Construct's Casting
+  // removed in kubejs/data/starcrumbs/forge/biome_modifier). Construct's Casting
   // materials melt from it, so they follow.
   event.shapeless(Item.of('irons_spellbooks:arcane_essence', 2), ['minecraft:blaze_powder', 'minecraft:quartz', 'minecraft:glowstone_dust'])
-    .id('modpack:gates/irons_spellbooks/arcane_essence')
+    .id('starcrumbs:gates/irons_spellbooks/arcane_essence')
 
   // ------------------------------------------------------------- Apotheosis
   // Act 4. Gem dust only comes from gems (no mob drops, see
@@ -101,14 +101,14 @@ ServerEvents.recipes(event => {
     A: 'tconstruct:small_axe_head',
     G: 'apotheosis:gem_dust',
     L: 'minecraft:blaze_rod'
-  }).id('modpack:gates/apotheosis/salvaging_table')
+  }).id('starcrumbs:gates/apotheosis/salvaging_table')
   event.remove({ id: 'apotheosis:gem_cutting_table' })
   event.shaped('apotheosis:gem_cutting_table', ['TST', 'PGP', 'P P'], {
     T: 'minecraft:nether_bricks',
     S: 'minecraft:shears',
     P: '#minecraft:planks',
     G: 'apotheosis:gem_dust'
-  }).id('modpack:gates/apotheosis/gem_cutting_table')
+  }).id('starcrumbs:gates/apotheosis/gem_cutting_table')
   // Sockets in act 4 (P5): the sigil of socketing takes a ghast tear in
   // place of dragon's breath (act 6). Its gem-fused slate needs deepslate,
   // which a heated basin presses from cobblestone (act4_nether.js).
@@ -118,28 +118,28 @@ ServerEvents.recipes(event => {
     G: 'apotheosis:gem_dust',
     S: 'apotheosis:gem_fused_slate',
     A: 'minecraft:amethyst_shard'
-  }).id('modpack:gates/apotheosis/sigil_of_socketing')
+  }).id('starcrumbs:gates/apotheosis/sigil_of_socketing')
 
   // --------------------------------------------------- Mystical Agriculture
   // Act 4. Prosperity shards come from an ore a void world lacks: they are
   // made from Nether quartz, and the altar, the watering can and the first
   // inferium seeds need them (mobs drop no inferium, see the MA config).
   event.shapeless('mysticalagriculture:prosperity_shard', ['minecraft:quartz', 'minecraft:glowstone_dust', 'minecraft:gold_nugget'])
-    .id('modpack:gates/mysticalagriculture/prosperity_shard')
+    .id('starcrumbs:gates/mysticalagriculture/prosperity_shard')
   event.shapeless('mysticalagriculture:inferium_seeds', ['mysticalagriculture:prosperity_seed_base', 'minecraft:bone_meal', 'minecraft:bone_meal'])
-    .id('modpack:gates/mysticalagriculture/inferium_seeds')
+    .id('starcrumbs:gates/mysticalagriculture/inferium_seeds')
   event.remove({ id: 'mysticalagriculture:infusion_altar' })
   event.shaped('mysticalagriculture:infusion_altar', ['GCG', ' S ', 'SSS'], {
     G: '#forge:ingots/gold',
     C: 'mysticalagriculture:prosperity_shard',
     S: 'minecraft:stone'
-  }).id('modpack:gates/mysticalagriculture/infusion_altar')
+  }).id('starcrumbs:gates/mysticalagriculture/infusion_altar')
   event.remove({ id: 'mysticalagriculture:watering_can' })
   event.shaped('mysticalagriculture:watering_can', [' BI', 'IWI', ' I '], {
     B: 'mysticalagriculture:prosperity_shard',
     I: '#forge:ingots/iron',
     W: 'minecraft:bowl'
-  }).id('modpack:gates/mysticalagriculture/watering_can')
+  }).id('starcrumbs:gates/mysticalagriculture/watering_can')
   // Act 4 trim (P5): crops multiply the smeltery, they do not replace it.
   // Only the four elements and the smeltery metals keep seed recipes, and
   // metal and quartz essence melt into half an ingot (or half a quartz)
@@ -159,7 +159,7 @@ ServerEvents.recipes(event => {
       result: essenceMelting[crop].result,
       temperature: essenceMelting[crop].temperature,
       time: 40
-    }).id(`modpack:gates/mysticalagriculture/melting/${crop}_essence`)
+    }).id(`starcrumbs:gates/mysticalagriculture/melting/${crop}_essence`)
   })
   ;['iron_ingot', 'copper_ingot', 'gold_ingot', 'quartz'].forEach(item => {
     event.remove({ id: `mysticalagriculture:essence/minecraft/${item}` })
@@ -173,11 +173,11 @@ ServerEvents.recipes(event => {
     a: '#forge:ingots/iron',
     b: 'minecraft:sticky_piston',
     c: 'minecraft:end_stone'
-  }).id('modpack:gates/ae2/inscriber')
+  }).id('starcrumbs:gates/ae2/inscriber')
   event.shapeless('ae2:certus_quartz_crystal', ['minecraft:quartz', 'minecraft:end_stone'])
-    .id('modpack:gates/ae2/certus_quartz_crystal')
+    .id('starcrumbs:gates/ae2/certus_quartz_crystal')
   event.shapeless('ae2:sky_stone_block', ['minecraft:obsidian', 'minecraft:end_stone'])
-    .id('modpack:gates/ae2/sky_stone_block')
+    .id('starcrumbs:gates/ae2/sky_stone_block')
   let presses = {
     silicon_press: 'ae2:silicon',
     calculation_processor_press: 'ae2:certus_quartz_crystal',
@@ -186,7 +186,7 @@ ServerEvents.recipes(event => {
   }
   Object.keys(presses).forEach(press => {
     event.shapeless(`ae2:${press}`, ['minecraft:iron_block', 'minecraft:shulker_shell', presses[press]])
-      .id(`modpack:gates/ae2/${press}`)
+      .id(`starcrumbs:gates/ae2/${press}`)
   })
 
   // ---------------------------------------------------- L_Ender's Cataclysm

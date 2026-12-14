@@ -4,6 +4,6 @@
 // Design: docs/knowledge/act3-slime-brass.md ("Review (P11, L19)").
 {
   "expect": {
-    "modpack:nether_sigil": 3
+    "starcrumbs:nether_sigil": 3
   }
 }

@@ -42,7 +42,7 @@ ServerEvents.recipes(event => {
       { fluidTag: 'minecraft:water', amount: 1000 }
     ],
     results: [{ fluid: 'create_wizardry:mana', amount: 1000 }]
-  }).id('modpack:act4/mana_from_powder')
+  }).id('starcrumbs:act4/mana_from_powder')
 
   // ---------------------------------------------------------- 2. Mithril
   // A void world has no mithril ore and no arcane debris, so upgrade orbs,
@@ -59,7 +59,7 @@ ServerEvents.recipes(event => {
     ],
     result: { fluid: 'constructs_casting:molten_mithril', amount: 90 },
     temperature: 950
-  }).id('modpack:act4/mithril_alloy')
+  }).id('starcrumbs:act4/mithril_alloy')
   // Mithril parts cast at the alloy's temperature (stock 1175, which the
   // progression audit reads as blazing blood, Act 5).
   event.remove({ id: 'constructs_casting:tools/materials/casting/mithril' })
@@ -68,7 +68,7 @@ ServerEvents.recipes(event => {
     fluid: { tag: 'constructs_casting:molten_mithril', amount: 90 },
     output: 'constructs_casting:mithril',
     temperature: 950
-  }).id('modpack:act4/mithril_material')
+  }).id('starcrumbs:act4/mithril_material')
   // Create: Wizardry assembles rings from its own mithril nugget, which only
   // came from crushed mithril ore. A mechanical saw cuts an ingot into nine.
   event.custom({
@@ -76,7 +76,7 @@ ServerEvents.recipes(event => {
     ingredients: [{ item: 'irons_spellbooks:mithril_ingot' }],
     results: [{ item: 'create_wizardry:mithril_nugget', count: 9 }],
     processingTime: 100
-  }).id('modpack:act4/wizardry_mithril_nuggets')
+  }).id('starcrumbs:act4/wizardry_mithril_nuggets')
 
   // ---------------------------------------------------------- 3. Salvage keys
   // Imperium (tier 4: gold seeds) and supremium (tier 5) essence each need a
@@ -86,13 +86,13 @@ ServerEvents.recipes(event => {
     '#': 'mysticalagriculture:tertium_essence',
     R: 'apotheosis:rare_material',
     X: '#mysticalagriculture:infusion_crystals'
-  }).id('modpack:act4/imperium_essence')
+  }).id('starcrumbs:act4/imperium_essence')
   event.remove({ id: 'mysticalagriculture:supremium_essence' })
   event.shaped('mysticalagriculture:supremium_essence', ['#R#', '#X#'], {
     '#': 'mysticalagriculture:imperium_essence',
     R: 'apotheosis:epic_material',
     X: '#mysticalagriculture:infusion_crystals'
-  }).id('modpack:act4/supremium_essence')
+  }).id('starcrumbs:act4/supremium_essence')
 
   // ---------------------------------------------------------- Trims
   // Supremium armor with augments outclassed Tinkers; Iron's melee weapons
@@ -116,7 +116,7 @@ ServerEvents.recipes(event => {
     G: '#forge:ingots/gold',
     C: 'mysticalagriculture:prosperity_shard',
     S: 'botania:livingrock'
-  }).id('modpack:act4/infusion_pedestal')
+  }).id('starcrumbs:act4/infusion_pedestal')
   // Tinkers cobalt tops the simple reforging table (stock: an iron ingot).
   event.remove({ id: 'apotheosis:simple_reforging_table' })
   event.shaped('apotheosis:simple_reforging_table', [' N ', 'GEG', 'BBB'], {
@@ -124,7 +124,7 @@ ServerEvents.recipes(event => {
     G: 'apotheosis:gem_dust',
     E: 'minecraft:enchanting_table',
     B: 'minecraft:smooth_stone'
-  }).id('modpack:act4/simple_reforging_table')
+  }).id('starcrumbs:act4/simple_reforging_table')
   // A Botania mana diamond sets the arcane anvil, by hand and by Create:
   // Wizardry's assembly (stock: a plain diamond in both).
   event.remove({ id: 'irons_spellbooks:arcane_anvil' })
@@ -133,7 +133,7 @@ ServerEvents.recipes(event => {
     D: 'botania:mana_diamond',
     V: 'minecraft:anvil',
     S: 'minecraft:polished_deepslate'
-  }).id('modpack:act4/arcane_anvil')
+  }).id('starcrumbs:act4/arcane_anvil')
   event.remove({ id: 'irons_spellbooks:sequenced_assembly/arcane_anvil' })
   event.custom({
     type: 'create:sequenced_assembly',
@@ -147,7 +147,7 @@ ServerEvents.recipes(event => {
       { type: 'create:deploying', ingredients: [{ item: 'minecraft:anvil' }, { item: 'botania:mana_diamond' }], results: [{ item: 'minecraft:anvil' }] },
       { type: 'create:pressing', ingredients: [{ item: 'minecraft:anvil' }], results: [{ item: 'minecraft:anvil' }] }
     ]
-  }).id('modpack:act4/arcane_anvil_assembly')
+  }).id('starcrumbs:act4/arcane_anvil_assembly')
 })
 
 // The selftest reads the live recipe manager, so it proves what the server
@@ -166,12 +166,12 @@ function l14Selftest(server) {
     recipes.byKey(new ResourceLocation(id)).get().getIngredients().forEach(ing => { if (ing.test(Item.of(item))) found = true })
     return found
   }
-  check('liquid mana takes mana powder', () => !has('create_wizardry:mixing/mana') && has('modpack:act4/mana_from_powder'))
-  check('mithril alloys in the smeltery', () => has('modpack:act4/mithril_alloy') && has('modpack:act4/mithril_material'))
+  check('liquid mana takes mana powder', () => !has('create_wizardry:mixing/mana') && has('starcrumbs:act4/mana_from_powder'))
+  check('mithril alloys in the smeltery', () => has('starcrumbs:act4/mithril_alloy') && has('starcrumbs:act4/mithril_material'))
   check('mithril parts cast below blazing blood', () => !has('constructs_casting:tools/materials/casting/mithril'))
-  check('a saw cuts mithril into ring nuggets', () => has('modpack:act4/wizardry_mithril_nuggets'))
-  check('imperium essence takes rare material', () => !has('mysticalagriculture:imperium_essence') && uses('modpack:act4/imperium_essence', 'apotheosis:rare_material'))
-  check('supremium essence takes epic material', () => !has('mysticalagriculture:supremium_essence') && uses('modpack:act4/supremium_essence', 'apotheosis:epic_material'))
+  check('a saw cuts mithril into ring nuggets', () => has('starcrumbs:act4/wizardry_mithril_nuggets'))
+  check('imperium essence takes rare material', () => !has('mysticalagriculture:imperium_essence') && uses('starcrumbs:act4/imperium_essence', 'apotheosis:rare_material'))
+  check('supremium essence takes epic material', () => !has('mysticalagriculture:supremium_essence') && uses('starcrumbs:act4/supremium_essence', 'apotheosis:epic_material'))
   // One sample per gear family: tools, armor, awakened gear, augments.
   check('no mystical agriculture gear or augments', () => ['gear/inferium_sword', 'gear/supremium_chestplate',
     'gear/awakened_supremium_pickaxe', 'augment/strength_iii', 'augment/absorption_i']
@@ -184,12 +184,12 @@ function l14Selftest(server) {
   check('netherite mage armor needs the smithing template', () =>
     ['helmet', 'chestplate', 'leggings', 'boots'].every(p => !has('irons_spellbooks:deploying/netherite_mage_' + p)))
   check('livingrock builds the infusion pedestal', () => !has('mysticalagriculture:infusion_pedestal') &&
-    uses('modpack:act4/infusion_pedestal', 'botania:livingrock'))
+    uses('starcrumbs:act4/infusion_pedestal', 'botania:livingrock'))
   check('cobalt tops the simple reforging table', () => !has('apotheosis:simple_reforging_table') &&
-    uses('modpack:act4/simple_reforging_table', 'tconstruct:cobalt_ingot'))
+    uses('starcrumbs:act4/simple_reforging_table', 'tconstruct:cobalt_ingot'))
   check('a mana diamond sets the arcane anvil', () => !has('irons_spellbooks:arcane_anvil') &&
-    !has('irons_spellbooks:sequenced_assembly/arcane_anvil') && uses('modpack:act4/arcane_anvil', 'botania:mana_diamond') &&
-    has('modpack:act4/arcane_anvil_assembly'))
+    !has('irons_spellbooks:sequenced_assembly/arcane_anvil') && uses('starcrumbs:act4/arcane_anvil', 'botania:mana_diamond') &&
+    has('starcrumbs:act4/arcane_anvil_assembly'))
   return results
 }
 

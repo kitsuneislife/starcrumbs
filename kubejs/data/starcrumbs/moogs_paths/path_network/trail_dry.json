@@ -1,0 +1,16 @@
+{
+  "path_type": "starcrumbs:trail_dry",
+  "biomes": "#starcrumbs:paths/dry",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "starcrumbs:dry_roadside",
+    "starcrumbs:signs_oak",
+    "starcrumbs:pebbles_sand"
+  ],
+  "feature_decorator_sets": [
+    "starcrumbs:dead_bushes"
+  ],
+  "bush_decorator_sets": []
+}
+

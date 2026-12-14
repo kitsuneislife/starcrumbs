@@ -21,7 +21,7 @@
           "&7Qualquer mistura de mudas de ilhas distantes. Uma vez por hora.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "#modpack:wilds/far_saplings", "count": 16, "consume": true } ],
+      "tasks": [ { "type": "item", "item": "#starcrumbs:wilds/far_saplings", "count": 16, "consume": true } ],
       "rewards": [ { "type": "item", "item": "minecraft:emerald", "count": 8 }, { "type": "item", "item": "minecraft:bone_meal", "count": 16 }, { "type": "xp", "value": 20 } ]
     }
   ]

@@ -28,7 +28,7 @@
 
 - Java getters without arguments are properties in KubeJS: `level.players` works, `level.players()` throws "is not a function". Such a mistake only fails when the handler runs, so the startup check stays green.
 - An event handler is untested until the event fires. Fire it from the server console with `smoke-server.ps1 -Tests` (a file in `tools/tests`) and assert with `execute if ... run say TEST PASS ...`.
-- `event.forEachRecipe` walks only recipes loaded from data packs, not the ones scripts add with `event.custom` or `event.shaped`; those are in `event.addedRecipes`. `tools/audit/dump.js` read only the first until P4, so every `modpack:` recipe reached the audit as an empty recipe with result air.
+- `event.forEachRecipe` walks only recipes loaded from data packs, not the ones scripts add with `event.custom` or `event.shaped`; those are in `event.addedRecipes`. `tools/audit/dump.js` read only the first until P4, so every `starcrumbs:` recipe reached the audit as an empty recipe with result air.
 - On a dedicated server, list items through `ItemStack` only (`Item.of(id)`): wrapping a mod `Item` or `Block` object makes Rhino reflect over client classes and log ERRORs. Java streams (`ItemStack#getTags`, registry tag listings) throw an IllegalAccessException on `ReferencePipeline$Head`, and a `java.util.Map` keyed by `ResourceLocation` reads `.keySet` as a key lookup (ClassCastException); copy it into `new HashMap(...)` first. Item tag names come from `server.getResourceManager().listResources('tags/items', ...)`, members from `Ingredient.of('#tag').getItemIds()` (D-421).
 - `Math.PI` is undefined in KubeJS 6's Rhino (so `Math.cos(Math.random() * Math.PI)` is NaN, and a NaN passed to a Java `int` throws "Cannot convert NaN"); `Math.random`, `floor` and `sqrt` work. Found in P10-L12.
 - `server.getRecipeManager().getRecipes()` sometimes resolves, from Rhino, to the collection of recipe *types*, so a scan over it sees nothing (the first element is `ae2:entropy`, with no `getResultItem`). It depends on the run, so a test can pass once and fail the next time. Walk `getRecipeIds()` and call `byKey(id).get()` instead, as `tools/audit/dump.js` does (P9-L9, again in P10 at the merge).
@@ -39,7 +39,7 @@
 - `Entity.setYRot` is not reachable from Rhino either; set a summoned entity's yaw through its `Rotation:[yawf,0f]` NBT (`act5_forge_board.js`).
 
 ## Worldgen (1.20.1)
-- `minecraft:clamp` takes its `input` only inline: a reference such as `"modpack:archipelago/column_mask"` fails the registry with "Unbound values ... Not a JSON object". Use `max(min, min(max, ref))`, which accept references. JSON parsing and the C# noise model do not catch it; only a server start does.
+- `minecraft:clamp` takes its `input` only inline: a reference such as `"starcrumbs:archipelago/column_mask"` fails the registry with "Unbound values ... Not a JSON object". Use `max(min, min(max, ref))`, which accept references. JSON parsing and the C# noise model do not catch it; only a server start does.
 
 ## FTB Quests 2001.4.x
 - Ids are quoted 16-digit hex strings in the range 2 to 7FFFFFFFFFFFFFFF. An invalid or duplicate id is replaced at random, which breaks progress. `build-quests.ps1` hashes stable keys instead. Never rename a quest key once players have a world.

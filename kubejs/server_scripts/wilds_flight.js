@@ -8,21 +8,21 @@
 // /wildsflight selftest checks the recipes (tools/tests/q2-flight.txt).
 ServerEvents.recipes(event => {
   // Create (brass sheet from the press) + Act 1 animals (feathers, leather).
-  event.shaped('modpack:wing_frame', ['FBF', 'L L', 'F F'], {
+  event.shaped('starcrumbs:wing_frame', ['FBF', 'L L', 'F F'], {
     F: 'minecraft:feather',
     B: 'create:brass_sheet',
     L: 'minecraft:leather'
-  }).id('modpack:wilds_flight/wing_frame')
+  }).id('starcrumbs:wilds_flight/wing_frame')
   // Tinkers: the same basin tool casting as the elytra recipe
   // (tconstruct:tools/armor/slimelytra), with the frame as the consumed cast;
   // the slime poured in picks the material (earth slime in Act 3).
   event.custom({
     type: 'tconstruct:basin_tool_casting',
-    cast: { item: 'modpack:wing_frame' },
+    cast: { item: 'starcrumbs:wing_frame' },
     cast_purpose: 'consumed',
     item_cost: 8,
     result: 'tconstruct:slime_wings'
-  }).id('modpack:wilds_flight/slimelytra_from_frame')
+  }).id('starcrumbs:wilds_flight/slimelytra_from_frame')
 })
 
 const WILDS_FLIGHT_RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
@@ -37,8 +37,8 @@ ServerEvents.commandRegistry(event => {
       let recipes = server.getRecipeManager()
       let has = id => recipes.byKey(new WILDS_FLIGHT_RL(id)).isPresent()
       try {
-        check('the wing frame has its recipe', has('modpack:wilds_flight/wing_frame'))
-        check('the frame casts into slime wings', has('modpack:wilds_flight/slimelytra_from_frame'))
+        check('the wing frame has its recipe', has('starcrumbs:wilds_flight/wing_frame'))
+        check('the frame casts into slime wings', has('starcrumbs:wilds_flight/slimelytra_from_frame'))
         check('the elytra still casts into slime wings', has('tconstruct:tools/armor/slimelytra'))
         check('the Wings modifier still needs an elytra', has('tconstruct:tools/modifiers/ability/wings'))
       } catch (err) { out.push(`TEST FAIL wildsflight selftest threw ${err}`) }

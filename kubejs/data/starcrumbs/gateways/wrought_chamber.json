@@ -1,0 +1,28 @@
+{
+  "size": "small",
+  "color": "#9AA3A8",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "mowziesmobs:ferrous_wroughtnaut", "nbt": { "active": 1, "alwaysActive": 1, "Tags": ["starcrumbs_gate_boss"] } }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "mowziesmobs:ferrous_wroughtnaut", "rolls": 1 },
+        { "type": "gateways:experience", "experience": 150, "orb_size": 10 }
+      ],
+      "max_wave_time": 7200,
+      "setup_time": 160
+    }
+  ],
+  "rewards": [
+    { "type": "gateways:stack", "stack": { "item": "create:brass_ingot", "count": 16 } }
+  ],
+  "failures": [
+    { "type": "gateways:explosion", "strength": 2.0, "fire": false, "block_damage": false }
+  ],
+  "rules": {
+    "player_damage_only": false,
+    "spawn_range": 4,
+    "leash_range": 24
+  }
+}

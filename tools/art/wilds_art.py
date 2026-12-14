@@ -7,7 +7,7 @@ chest can hold and of the two guides that lead to wild structures:
   - wayfinder_village, wayfinder_dungeon (a brass compass, the gem and needle
     tell the kind) and wild_chart (a parchment with a dotted trail to an X).
   uv run --with pillow tools/art/wilds_art.py [repo_root]
-Outputs go to kubejs/assets/modpack/textures/item/ plus a preview sheet in
+Outputs go to kubejs/assets/starcrumbs/textures/item/ plus a preview sheet in
 tools/art/out/ (git-ignored).
 """
 import math
@@ -18,7 +18,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parents[1]
-TEX = ROOT / "kubejs" / "assets" / "modpack" / "textures" / "item"
+TEX = ROOT / "kubejs" / "assets" / "starcrumbs" / "textures" / "item"
 N = 16
 
 

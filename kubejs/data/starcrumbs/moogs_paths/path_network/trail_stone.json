@@ -1,0 +1,16 @@
+{
+  "path_type": "starcrumbs:trail_stone",
+  "biomes": "#starcrumbs:paths/stone",
+  "weight": 1,
+  "region_size": 16,
+  "structure_sets": [
+    "starcrumbs:stone_roadside",
+    "starcrumbs:signs_spruce",
+    "starcrumbs:pebbles"
+  ],
+  "feature_decorator_sets": [
+    "starcrumbs:stone_flowers"
+  ],
+  "bush_decorator_sets": []
+}
+

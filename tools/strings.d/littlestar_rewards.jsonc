@@ -3,14 +3,14 @@
 // Scripts: kubejs/startup_scripts/little_star_blocks.js,
 // kubejs/server_scripts/little_star/rewards.js. Cover: tools/album/album.ps1.
 {
-  "block.modpack.star_lamp": { "en": "Star Lamp", "pt": "Lâmpada Estrela" },
-  "modpack.star_lamp.tooltip": { "en": "A gift from Littlestar for 27 stickers.", "pt": "Presente da Estrelinha por 27 figurinhas." },
-  "modpack.star_lamp.tooltip2": { "en": "It glows, and hums softly on some nights.", "pt": "Brilha e cantarola baixinho em algumas noites." },
-  "modpack.rewards.pennant": { "en": "A star on our pennant! We're getting good.", "pt": "Uma estrela na nossa bandeirola! Tamos craques." },
-  "modpack.rewards.lamp": { "en": "I made you a lamp. It hums when I'm sleepy.", "pt": "Fiz uma lâmpada pra vocês. Ela canta quando dá sono." },
-  "modpack.rewards.gold": { "en": "Our album turned gold! Look up tonight.", "pt": "Álbum dourado! Olha pro céu hoje à noite." },
-  "modpack.rewards.constellation": { "en": "Look up! I wrote all of you in the sky.", "pt": "Olha pra cima! Escrevi vocês todos no céu." },
-  "modpack.rewards.sleepy": { "en": "All my secrets found. Now I can nap in peace.", "pt": "Acharam todos os meus segredos. Hora da soneca." },
-  "modpack.album.cover": { "en": "Littlestar's album", "pt": "Álbum da Estrelinha" },
-  "modpack.album.cover.gold": { "en": "Littlestar's album, complete", "pt": "Álbum da Estrelinha, completo" }
+  "block.starcrumbs.star_lamp": { "en": "Star Lamp", "pt": "Lâmpada Estrela" },
+  "starcrumbs.star_lamp.tooltip": { "en": "A gift from Littlestar for 27 stickers.", "pt": "Presente da Estrelinha por 27 figurinhas." },
+  "starcrumbs.star_lamp.tooltip2": { "en": "It glows, and hums softly on some nights.", "pt": "Brilha e cantarola baixinho em algumas noites." },
+  "starcrumbs.rewards.pennant": { "en": "A star on our pennant! We're getting good.", "pt": "Uma estrela na nossa bandeirola! Tamos craques." },
+  "starcrumbs.rewards.lamp": { "en": "I made you a lamp. It hums when I'm sleepy.", "pt": "Fiz uma lâmpada pra vocês. Ela canta quando dá sono." },
+  "starcrumbs.rewards.gold": { "en": "Our album turned gold! Look up tonight.", "pt": "Álbum dourado! Olha pro céu hoje à noite." },
+  "starcrumbs.rewards.constellation": { "en": "Look up! I wrote all of you in the sky.", "pt": "Olha pra cima! Escrevi vocês todos no céu." },
+  "starcrumbs.rewards.sleepy": { "en": "All my secrets found. Now I can nap in peace.", "pt": "Acharam todos os meus segredos. Hora da soneca." },
+  "starcrumbs.album.cover": { "en": "Littlestar's album", "pt": "Álbum da Estrelinha" },
+  "starcrumbs.album.cover.gold": { "en": "Littlestar's album, complete", "pt": "Álbum da Estrelinha, completo" }
 }

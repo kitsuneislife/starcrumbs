@@ -207,7 +207,7 @@
         "pt": [ "Uma pérola da Maré de Magma pronta: três ondas de cubos de magma, pagas em creme de magma e blocos de magma." ]
       },
       "tasks": [ { "type": "item", "item": "minecraft:emerald", "count": 20, "consume": true } ],
-      "rewards": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"modpack:magma_tide\"}" } ]
+      "rewards": [ { "type": "item", "item": "gateways:gate_pearl", "nbt": "{gateway:\"starcrumbs:magma_tide\"}" } ]
     },
     {
       "key": "burning_ashes",

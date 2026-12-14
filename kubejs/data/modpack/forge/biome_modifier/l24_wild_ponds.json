@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "#modpack:wilds",
-  "features": ["modpack:wilds/pond", "modpack:wilds/creek_pool"],
-  "step": "lakes"
-}

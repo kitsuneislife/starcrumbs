@@ -1,621 +1,621 @@
 {
-	id: "48C1E5A06F6FB196"
+	id: "1F7879B69BEBB7BB"
 	filename: "market"
 	group: ""
 	order_index: 23
 	icon: "minecraft:emerald"
-	title: "{modpack.chapter.market.title}"
-	subtitle: ["{modpack.chapter.market.subtitle}"]
+	title: "{starcrumbs.chapter.market.title}"
+	subtitle: ["{starcrumbs.chapter.market.subtitle}"]
 	default_quest_shape: "square"
 	quests: [
 		{
-			id: "26031B1CF88B3DBD"
+			id: "17C0ABC897DEF72C"
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:emerald"
-			title: "{modpack.quest.market.stall.title}"
-			description: ["{modpack.quest.market.stall.desc0}", "{modpack.quest.market.stall.desc1}", "{modpack.quest.market.stall.desc2}"]
-			dependencies: ["5E0B73F71D6A01B1"]
-			tasks: [{ id: "4B01BE645820C5B3", type: "checkmark" }]
-			rewards: [{ id: "709625CE420CFB83", type: "xp", xp: 10 }]
+			title: "{starcrumbs.quest.market.stall.title}"
+			description: ["{starcrumbs.quest.market.stall.desc0}", "{starcrumbs.quest.market.stall.desc1}", "{starcrumbs.quest.market.stall.desc2}"]
+			dependencies: ["04E2CEA4294EB90C"]
+			tasks: [{ id: "2A69805ED408EEBF", type: "checkmark" }]
+			rewards: [{ id: "506B8C881273B8F0", type: "xp", xp: 10 }]
 		}
 		{
-			id: "09DA32553E81F220"
+			id: "5599BB104083CEFD"
 			x: 2.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:name_tag"
-			title: "{modpack.quest.market.name_tag.title}"
-			description: ["{modpack.quest.market.name_tag.desc0}"]
-			dependencies: ["26031B1CF88B3DBD"]
+			title: "{starcrumbs.quest.market.name_tag.title}"
+			description: ["{starcrumbs.quest.market.name_tag.desc0}"]
+			dependencies: ["17C0ABC897DEF72C"]
 			can_repeat: true
-			tasks: [{ id: "1A6DE37F0DEAEBFC", type: "item", item: "minecraft:emerald", count: 6L, consume_items: true }]
-			rewards: [{ id: "653A2B990AACDFC5", type: "item", item: "minecraft:name_tag", count: 1 }]
+			tasks: [{ id: "7AE9759DF47284A9", type: "item", item: "minecraft:emerald", count: 6L, consume_items: true }]
+			rewards: [{ id: "194FFBE12EE68E56", type: "item", item: "minecraft:name_tag", count: 1 }]
 		}
 		{
-			id: "5869629DF00E76F0"
+			id: "385613D85236D017"
 			x: 3.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:saddle"
-			title: "{modpack.quest.market.saddle.title}"
-			description: ["{modpack.quest.market.saddle.desc0}"]
-			dependencies: ["26031B1CF88B3DBD"]
+			title: "{starcrumbs.quest.market.saddle.title}"
+			description: ["{starcrumbs.quest.market.saddle.desc0}"]
+			dependencies: ["17C0ABC897DEF72C"]
 			can_repeat: true
-			tasks: [{ id: "3DD54BA98E389724", type: "item", item: "minecraft:emerald", count: 10L, consume_items: true }]
-			rewards: [{ id: "51E5E81487564C50", type: "item", item: "minecraft:saddle", count: 1 }]
+			tasks: [{ id: "6E04EB1EBAD84DE2", type: "item", item: "minecraft:emerald", count: 10L, consume_items: true }]
+			rewards: [{ id: "642744EFA821CA3B", type: "item", item: "minecraft:saddle", count: 1 }]
 		}
 		{
-			id: "5259D00CB14CE618"
+			id: "1932B16FCDDFD784"
 			x: 4.0d
 			y: 0.0d
 			shape: "circle"
 			icon: "minecraft:globe_banner_pattern"
-			title: "{modpack.quest.market.banner_globe.title}"
-			description: ["{modpack.quest.market.banner_globe.desc0}"]
-			dependencies: ["26031B1CF88B3DBD"]
+			title: "{starcrumbs.quest.market.banner_globe.title}"
+			description: ["{starcrumbs.quest.market.banner_globe.desc0}"]
+			dependencies: ["17C0ABC897DEF72C"]
 			can_repeat: true
-			tasks: [{ id: "5C2C7913AA5C861E", type: "item", item: "minecraft:emerald", count: 8L, consume_items: true }]
-			rewards: [{ id: "5A546CD186850EC3", type: "item", item: "minecraft:globe_banner_pattern", count: 1 }]
+			tasks: [{ id: "23BD2C987BED8E94", type: "item", item: "minecraft:emerald", count: 8L, consume_items: true }]
+			rewards: [{ id: "504CC674E40DED93", type: "item", item: "minecraft:globe_banner_pattern", count: 1 }]
 		}
 		{
-			id: "3421100D00DBDB6F"
+			id: "6323D3CC9B627613"
 			x: 2.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "dimdungeons:item_portal_key"
-			title: "{modpack.quest.market.dungeon_key.title}"
-			description: ["{modpack.quest.market.dungeon_key.desc0}", "{modpack.quest.market.dungeon_key.desc1}"]
-			dependencies: ["26031B1CF88B3DBD", "32194F3023C25E9A"]
+			title: "{starcrumbs.quest.market.dungeon_key.title}"
+			description: ["{starcrumbs.quest.market.dungeon_key.desc0}", "{starcrumbs.quest.market.dungeon_key.desc1}"]
+			dependencies: ["17C0ABC897DEF72C", "3A5809D4334E1354"]
 			can_repeat: true
-			tasks: [{ id: "4523FA6B6733D714", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
-			rewards: [{ id: "438FF2117DC6A4B4", type: "command", command: "/dimdungeons givekey basic {p}", elevate_perms: true, team_reward: true }]
+			tasks: [{ id: "34F0A2357161ACE1", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
+			rewards: [{ id: "19ACDD10385E5A64", type: "command", command: "/dimdungeons givekey basic {p}", elevate_perms: true, team_reward: true }]
 		}
 		{
-			id: "687CD234B7083EE9"
+			id: "4A14F7AA4C4AA50C"
 			x: 3.0d
 			y: 3.5d
 			shape: "circle"
 			icon: "gateways:gate_pearl"
-			title: "{modpack.quest.market.blaze_pearl.title}"
-			description: ["{modpack.quest.market.blaze_pearl.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "52B3740A854544DD"]
+			title: "{starcrumbs.quest.market.blaze_pearl.title}"
+			description: ["{starcrumbs.quest.market.blaze_pearl.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "6176820F7D570204"]
 			can_repeat: true
-			tasks: [{ id: "4C0A782A33901EDD", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
-			rewards: [{ id: "15CAD556522DD647", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:basic/blaze"} }, count: 1 }]
+			tasks: [{ id: "4EAED1309D377808", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
+			rewards: [{ id: "038AC8FC590A3E41", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"gateways:basic/blaze"} }, count: 1 }]
 		}
 		{
-			id: "1EA3C48751371D2F"
+			id: "77353A8FC6E51C2D"
 			x: 4.0d
 			y: 3.5d
 			shape: "circle"
 			icon: "dimdungeons:item_portal_key"
-			title: "{modpack.quest.market.advanced_key.title}"
-			description: ["{modpack.quest.market.advanced_key.desc0}", "{modpack.quest.market.advanced_key.desc1}"]
-			dependencies: ["26031B1CF88B3DBD", "6FCDD7CCD758072D"]
+			title: "{starcrumbs.quest.market.advanced_key.title}"
+			description: ["{starcrumbs.quest.market.advanced_key.desc0}", "{starcrumbs.quest.market.advanced_key.desc1}"]
+			dependencies: ["17C0ABC897DEF72C", "541737CA5F916436"]
 			can_repeat: true
-			tasks: [{ id: "6F01329AF6F4F778", type: "item", item: "minecraft:emerald", count: 32L, consume_items: true }]
-			rewards: [{ id: "2562A657ABC2019C", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]
+			tasks: [{ id: "4177DFD1FC9C3207", type: "item", item: "minecraft:emerald", count: 32L, consume_items: true }]
+			rewards: [{ id: "7DCE99C7D5BF5387", type: "command", command: "/dimdungeons givekey advanced {p}", elevate_perms: true, team_reward: true }]
 		}
 		{
-			id: "57B849FA1F8A9B78"
+			id: "2AFA6ED933E84396"
 			x: 3.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "minecraft:blaze_powder"
-			title: "{modpack.quest.market.burning_key.title}"
-			description: ["{modpack.quest.market.burning_key.desc0}", "{modpack.quest.market.burning_key.desc1}"]
-			dependencies: ["26031B1CF88B3DBD", "3984B1C18246478F"]
+			title: "{starcrumbs.quest.market.burning_key.title}"
+			description: ["{starcrumbs.quest.market.burning_key.desc0}", "{starcrumbs.quest.market.burning_key.desc1}"]
+			dependencies: ["17C0ABC897DEF72C", "2D227E98337DAD5B"]
 			can_repeat: true
-			tasks: [{ id: "3FB151E2E40184B3", type: "item", item: "minecraft:emerald", count: 40L, consume_items: true }]
-			rewards: [{ id: "6BC6169B43912BC9", type: "command", command: "/dimdungeons givekey basic {p} 1", elevate_perms: true, team_reward: true }]
+			tasks: [{ id: "66DA277444C06A27", type: "item", item: "minecraft:emerald", count: 40L, consume_items: true }]
+			rewards: [{ id: "4B8E73CBA08C65AF", type: "command", command: "/dimdungeons givekey basic {p} 1", elevate_perms: true, team_reward: true }]
 		}
 		{
-			id: "1DD0EC22094A1012"
+			id: "7BA8575314DE3D49"
 			x: 4.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "minecraft:netherite_upgrade_smithing_template"
-			title: "{modpack.quest.market.netherite_template.title}"
-			description: ["{modpack.quest.market.netherite_template.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "15B7C3DD4A773B21"]
+			title: "{starcrumbs.quest.market.netherite_template.title}"
+			description: ["{starcrumbs.quest.market.netherite_template.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "22F761E18E6A4138"]
 			can_repeat: true
-			tasks: [{ id: "241094A6F1CFF721", type: "item", item: "minecraft:emerald", count: 48L, consume_items: true }]
-			rewards: [{ id: "35AA09B73284304E", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1 }]
+			tasks: [{ id: "33835339C72C54A1", type: "item", item: "minecraft:emerald", count: 48L, consume_items: true }]
+			rewards: [{ id: "557DEA1A975A9A49", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1 }]
 		}
 		{
-			id: "46FFA7981FF1811A"
+			id: "3FBE7852D8C78AB7"
 			x: 5.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "minecraft:rib_armor_trim_smithing_template"
-			title: "{modpack.quest.market.rib_trim.title}"
-			description: ["{modpack.quest.market.rib_trim.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "724E2D550882B051"]
+			title: "{starcrumbs.quest.market.rib_trim.title}"
+			description: ["{starcrumbs.quest.market.rib_trim.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "0ED054AC3A085939"]
 			can_repeat: true
-			tasks: [{ id: "75E1E75AA7A57316", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
-			rewards: [{ id: "531E5EFC678D456E", type: "item", item: "minecraft:rib_armor_trim_smithing_template", count: 1 }]
+			tasks: [{ id: "5D3287220587218E", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
+			rewards: [{ id: "301271B237F9494E", type: "item", item: "minecraft:rib_armor_trim_smithing_template", count: 1 }]
 		}
 		{
-			id: "1F75644E0DA735FE"
+			id: "7F6A71A787D77706"
 			x: 6.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "minecraft:music_disc_pigstep"
-			title: "{modpack.quest.market.pigstep.title}"
-			description: ["{modpack.quest.market.pigstep.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "724E2D550882B051"]
+			title: "{starcrumbs.quest.market.pigstep.title}"
+			description: ["{starcrumbs.quest.market.pigstep.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "0ED054AC3A085939"]
 			can_repeat: true
-			tasks: [{ id: "55312F5EAEC02A3A", type: "item", item: "minecraft:emerald", count: 20L, consume_items: true }]
-			rewards: [{ id: "36F09D7A4504B4FD", type: "item", item: "minecraft:music_disc_pigstep", count: 1 }]
+			tasks: [{ id: "0335C08EDC6B866B", type: "item", item: "minecraft:emerald", count: 20L, consume_items: true }]
+			rewards: [{ id: "13CCF4B128530CAA", type: "item", item: "minecraft:music_disc_pigstep", count: 1 }]
 		}
 		{
-			id: "0F20A384D78E737C"
+			id: "2F267B20E2468547"
 			x: 2.0d
 			y: 3.5d
 			shape: "circle"
 			icon: "minecraft:ghast_tear"
-			title: "{modpack.quest.market.ghast_tear.title}"
-			description: ["{modpack.quest.market.ghast_tear.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "05253650B4898A85"]
+			title: "{starcrumbs.quest.market.ghast_tear.title}"
+			description: ["{starcrumbs.quest.market.ghast_tear.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "721D4A930B3DCA87"]
 			can_repeat: true
-			tasks: [{ id: "55983EB4A78DFF1C", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
-			rewards: [{ id: "0EA1DEA56970110C", type: "item", item: "minecraft:ghast_tear", count: 2 }]
+			tasks: [{ id: "270DF158AC5345FE", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
+			rewards: [{ id: "054FD9FD4C6E557F", type: "item", item: "minecraft:ghast_tear", count: 2 }]
 		}
 		{
-			id: "448D63CE29EE41B8"
+			id: "677EFDDC518FD487"
 			x: 7.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "create:blaze_cake"
-			title: "{modpack.quest.market.blaze_cakes.title}"
-			description: ["{modpack.quest.market.blaze_cakes.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "78324A4A1E088168"]
+			title: "{starcrumbs.quest.market.blaze_cakes.title}"
+			description: ["{starcrumbs.quest.market.blaze_cakes.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "2BA8D659B40E5C49"]
 			can_repeat: true
-			tasks: [{ id: "429F0253ABA8959E", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
-			rewards: [{ id: "217E43B0BF78A82E", type: "item", item: "create:blaze_cake", count: 4 }]
+			tasks: [{ id: "31595F1A0FA93D89", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
+			rewards: [{ id: "1D48D29D6FB34866", type: "item", item: "create:blaze_cake", count: 4 }]
 		}
 		{
-			id: "684E8E490FF47300"
+			id: "381B169FF8C258CA"
 			x: 8.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "minecraft:magma_cream"
-			title: "{modpack.quest.market.magma_tide_pearl.title}"
-			description: ["{modpack.quest.market.magma_tide_pearl.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "36B0078A137287FE"]
+			title: "{starcrumbs.quest.market.magma_tide_pearl.title}"
+			description: ["{starcrumbs.quest.market.magma_tide_pearl.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "09F4D8598E1D55C6"]
 			can_repeat: true
-			tasks: [{ id: "433F2A080F078E53", type: "item", item: "minecraft:emerald", count: 20L, consume_items: true }]
-			rewards: [{ id: "4845ABFF42E8A651", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"modpack:magma_tide"} }, count: 1 }]
+			tasks: [{ id: "3807B113B88358B8", type: "item", item: "minecraft:emerald", count: 20L, consume_items: true }]
+			rewards: [{ id: "67E28685A8F0AB51", type: "item", item: { Count: 1b, id: "gateways:gate_pearl", tag: {gateway:"starcrumbs:magma_tide"} }, count: 1 }]
 		}
 		{
-			id: "4FFD6A4FB11DC8DC"
+			id: "09D9968C0289F0B3"
 			x: 9.0d
 			y: 5.0d
 			shape: "circle"
 			icon: "cataclysm:burning_ashes"
-			title: "{modpack.quest.market.burning_ashes.title}"
-			description: ["{modpack.quest.market.burning_ashes.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "326D588EA83EA4C4"]
+			title: "{starcrumbs.quest.market.burning_ashes.title}"
+			description: ["{starcrumbs.quest.market.burning_ashes.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "12849F2118B99A6F"]
 			can_repeat: true
-			tasks: [{ id: "45699B46B8019017", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
-			rewards: [{ id: "1987426AB526A184", type: "item", item: "cataclysm:burning_ashes", count: 1 }]
+			tasks: [{ id: "031DBD2E0544D315", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
+			rewards: [{ id: "6B001C7995959FE3", type: "item", item: "cataclysm:burning_ashes", count: 1 }]
 		}
 		{
-			id: "78DA6C146340C632"
+			id: "64ABA83A252F289F"
 			x: 2.0d
 			y: 6.5d
 			shape: "circle"
 			icon: "minecraft:shulker_shell"
-			title: "{modpack.quest.market.shulker_shell.title}"
-			description: ["{modpack.quest.market.shulker_shell.desc0}"]
-			dependencies: ["26031B1CF88B3DBD", "0297F537A3D4DD70"]
+			title: "{starcrumbs.quest.market.shulker_shell.title}"
+			description: ["{starcrumbs.quest.market.shulker_shell.desc0}"]
+			dependencies: ["17C0ABC897DEF72C", "31AEE6FABF5975B0"]
 			can_repeat: true
-			tasks: [{ id: "5527ADA8C2AA4346", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
-			rewards: [{ id: "02F7BF6FDA41E3A3", type: "item", item: "minecraft:shulker_shell", count: 1 }]
+			tasks: [{ id: "4A472107547CD745", type: "item", item: "minecraft:emerald", count: 24L, consume_items: true }]
+			rewards: [{ id: "3BF6B4A4D90576E3", type: "item", item: "minecraft:shulker_shell", count: 1 }]
 		}
 		{
-			id: "1EDC58741B425F32"
+			id: "6706015E7F72AEA1"
 			x: 0.0d
 			y: 9.5d
 			shape: "hexagon"
 			size: 1.5d
 			icon: "ftbquests:screen_1"
-			title: "{modpack.quest.market.contracts.title}"
-			subtitle: "{modpack.quest.market.contracts.subtitle}"
-			description: ["{modpack.quest.market.contracts.desc0}", "{modpack.quest.market.contracts.desc1}", "{modpack.quest.market.contracts.desc2}"]
-			dependencies: ["26031B1CF88B3DBD", "32194F3023C25E9A"]
-			tasks: [{ id: "6C8E3F86D97489BE", type: "item", item: "ftbquests:screen_1", count: 1L }]
-			rewards: [{ id: "4E718553F2F9F819", type: "item", item: "ftbquests:screen_1", count: 1 }, { id: "60EA129F5E1F6863", type: "xp", xp: 20 }]
+			title: "{starcrumbs.quest.market.contracts.title}"
+			subtitle: "{starcrumbs.quest.market.contracts.subtitle}"
+			description: ["{starcrumbs.quest.market.contracts.desc0}", "{starcrumbs.quest.market.contracts.desc1}", "{starcrumbs.quest.market.contracts.desc2}"]
+			dependencies: ["17C0ABC897DEF72C", "3A5809D4334E1354"]
+			tasks: [{ id: "4256435DC90C6D72", type: "item", item: "ftbquests:screen_1", count: 1L }]
+			rewards: [{ id: "3E6A7330EC114D26", type: "item", item: "ftbquests:screen_1", count: 1 }, { id: "520483F1EE114C2B", type: "xp", xp: 20 }]
 		}
 		{
-			id: "37824551D1AA1686"
+			id: "226F479BE4A001F5"
 			x: 2.0d
 			y: 8.0d
 			shape: "rsquare"
 			icon: "minecraft:iron_ingot"
-			title: "{modpack.quest.market.c_iron.title}"
-			description: ["{modpack.quest.market.c_iron.desc0}", "{modpack.quest.market.c_iron.desc1}"]
-			dependencies: ["1EDC58741B425F32", "23D3D95BBB729E92"]
+			title: "{starcrumbs.quest.market.c_iron.title}"
+			description: ["{starcrumbs.quest.market.c_iron.desc0}", "{starcrumbs.quest.market.c_iron.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "64ABD5828B0C367A"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "3DCFB6953BAE0BA9", type: "item", item: "minecraft:iron_ingot", count: 256L, consume_items: true }]
-			rewards: [{ id: "32DAC9E7EEBDCFFE", type: "item", item: "minecraft:emerald", count: 12 }, { id: "443D8BDBEBF02634", type: "xp", xp: 50 }]
+			tasks: [{ id: "29A58C5BE4E50C9A", type: "item", item: "minecraft:iron_ingot", count: 256L, consume_items: true }]
+			rewards: [{ id: "519CCF0F5C54B2CA", type: "item", item: "minecraft:emerald", count: 12 }, { id: "3C6CAAE5F5FE6125", type: "xp", xp: 50 }]
 		}
 		{
-			id: "766D852AB107EFFF"
+			id: "7A79C4A9607B4650"
 			x: 3.0d
 			y: 8.0d
 			shape: "rsquare"
 			icon: "create:andesite_alloy"
-			title: "{modpack.quest.market.c_andesite.title}"
-			description: ["{modpack.quest.market.c_andesite.desc0}", "{modpack.quest.market.c_andesite.desc1}"]
-			dependencies: ["1EDC58741B425F32", "2191F3860E403322"]
+			title: "{starcrumbs.quest.market.c_andesite.title}"
+			description: ["{starcrumbs.quest.market.c_andesite.desc0}", "{starcrumbs.quest.market.c_andesite.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "2D01A0E8A09A9FFC"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "3FA5D789047D3D6D", type: "item", item: "create:andesite_alloy", count: 512L, consume_items: true }]
-			rewards: [{ id: "481CF146A64C301C", type: "item", item: "minecraft:emerald", count: 12 }, { id: "6E2509EF5D56779D", type: "item", item: "create:shaft", count: 32 }, { id: "2DE810F9CD501AB6", type: "item", item: "create:cogwheel", count: 16 }]
+			tasks: [{ id: "46B3A1998057C4D9", type: "item", item: "create:andesite_alloy", count: 512L, consume_items: true }]
+			rewards: [{ id: "7E7DD68BCDD89290", type: "item", item: "minecraft:emerald", count: 12 }, { id: "324A58F223DA4689", type: "item", item: "create:shaft", count: 32 }, { id: "3D1A282D502C5AE9", type: "item", item: "create:cogwheel", count: 16 }]
 		}
 		{
-			id: "6235F59385817229"
+			id: "682E00AB730ACB6E"
 			x: 4.0d
 			y: 8.0d
 			shape: "rsquare"
 			icon: "minecraft:bread"
-			title: "{modpack.quest.market.c_bread.title}"
-			description: ["{modpack.quest.market.c_bread.desc0}", "{modpack.quest.market.c_bread.desc1}"]
-			dependencies: ["1EDC58741B425F32"]
+			title: "{starcrumbs.quest.market.c_bread.title}"
+			description: ["{starcrumbs.quest.market.c_bread.desc0}", "{starcrumbs.quest.market.c_bread.desc1}"]
+			dependencies: ["6706015E7F72AEA1"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "49C711926851A6AF", type: "item", item: "minecraft:bread", count: 256L, consume_items: true }]
-			rewards: [{ id: "0AF6B5AFC0AEEFFF", type: "item", item: "minecraft:emerald", count: 8 }, { id: "7D3FD66268304F75", type: "item", item: "minecraft:bone_meal", count: 32 }]
+			tasks: [{ id: "28AD6E815D4FF125", type: "item", item: "minecraft:bread", count: 256L, consume_items: true }]
+			rewards: [{ id: "4D05E110C2DC016A", type: "item", item: "minecraft:emerald", count: 8 }, { id: "1D76A6143F55CEC3", type: "item", item: "minecraft:bone_meal", count: 32 }]
 		}
 		{
-			id: "6213F18A49AAD63C"
+			id: "36829D87EB8C3C42"
 			x: 5.0d
 			y: 8.0d
 			shape: "rsquare"
 			icon: "minecraft:cooked_beef"
-			title: "{modpack.quest.market.c_beef.title}"
-			description: ["{modpack.quest.market.c_beef.desc0}", "{modpack.quest.market.c_beef.desc1}"]
-			dependencies: ["1EDC58741B425F32", "0EE1EB8874AB1DBE"]
+			title: "{starcrumbs.quest.market.c_beef.title}"
+			description: ["{starcrumbs.quest.market.c_beef.desc0}", "{starcrumbs.quest.market.c_beef.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "0551150FB82F0178"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "5AB07821B39DE1E4", type: "item", item: "minecraft:cooked_beef", count: 128L, consume_items: true }]
-			rewards: [{ id: "527743BD5CCA0161", type: "item", item: "minecraft:emerald", count: 10 }, { id: "2ED57B8B7F11E438", type: "item", item: "minecraft:leather", count: 16 }]
+			tasks: [{ id: "60387B2FF77F5268", type: "item", item: "minecraft:cooked_beef", count: 128L, consume_items: true }]
+			rewards: [{ id: "0C0945C9F19F4C45", type: "item", item: "minecraft:emerald", count: 10 }, { id: "28FB6625A44D3A09", type: "item", item: "minecraft:leather", count: 16 }]
 		}
 		{
-			id: "1645F310DB0F8377"
+			id: "6F7AEC6AE52A8517"
 			x: 2.0d
 			y: 9.5d
 			shape: "rsquare"
 			icon: "create:brass_sheet"
-			title: "{modpack.quest.market.c_brass.title}"
-			description: ["{modpack.quest.market.c_brass.desc0}", "{modpack.quest.market.c_brass.desc1}"]
-			dependencies: ["1EDC58741B425F32", "2D1F5F2D79176014"]
+			title: "{starcrumbs.quest.market.c_brass.title}"
+			description: ["{starcrumbs.quest.market.c_brass.desc0}", "{starcrumbs.quest.market.c_brass.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "3A847FF9FFCDE45F"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "4B8B5F3D5C978490", type: "item", item: "create:brass_sheet", count: 512L, consume_items: true }]
-			rewards: [{ id: "58A6B0869D7BD0D9", type: "item", item: "minecraft:emerald", count: 24 }, { id: "266A4576FABBA1F4", type: "item", item: "create:electron_tube", count: 8 }]
+			tasks: [{ id: "533D1C835D32B241", type: "item", item: "create:brass_sheet", count: 512L, consume_items: true }]
+			rewards: [{ id: "3B1DAF352C54001A", type: "item", item: "minecraft:emerald", count: 24 }, { id: "7F9C723AC6397CCD", type: "item", item: "create:electron_tube", count: 8 }]
 		}
 		{
-			id: "61E2F9562F79FDF7"
+			id: "644DACAE674558FF"
 			x: 3.0d
 			y: 9.5d
 			shape: "rsquare"
 			icon: "minecraft:slime_ball"
-			title: "{modpack.quest.market.c_slime.title}"
-			description: ["{modpack.quest.market.c_slime.desc0}", "{modpack.quest.market.c_slime.desc1}"]
-			dependencies: ["1EDC58741B425F32", "3890249409B6B67C"]
+			title: "{starcrumbs.quest.market.c_slime.title}"
+			description: ["{starcrumbs.quest.market.c_slime.desc0}", "{starcrumbs.quest.market.c_slime.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "582104E8DD436512"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "5E5362AD9298A4F3", type: "item", item: "minecraft:slime_ball", count: 256L, consume_items: true }]
-			rewards: [{ id: "0F538881C55FAA91", type: "item", item: "minecraft:emerald", count: 12 }, { id: "6502FF4D8FBC9FBD", type: "xp", xp: 150 }]
+			tasks: [{ id: "1236BE1B4FD23C14", type: "item", item: "minecraft:slime_ball", count: 256L, consume_items: true }]
+			rewards: [{ id: "21C5E08BA9754F54", type: "item", item: "minecraft:emerald", count: 12 }, { id: "42562934541C96A2", type: "xp", xp: 150 }]
 		}
 		{
-			id: "22C890251762237F"
+			id: "40253EA9D4356CA3"
 			x: 2.0d
 			y: 11.0d
 			shape: "rsquare"
 			icon: "tconstruct:cobalt_ingot"
-			title: "{modpack.quest.market.c_cobalt.title}"
-			description: ["{modpack.quest.market.c_cobalt.desc0}", "{modpack.quest.market.c_cobalt.desc1}"]
-			dependencies: ["1EDC58741B425F32", "29D3B68FEF9263A1"]
+			title: "{starcrumbs.quest.market.c_cobalt.title}"
+			description: ["{starcrumbs.quest.market.c_cobalt.desc0}", "{starcrumbs.quest.market.c_cobalt.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "79E8487FB06EB012"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "2B2D0BFD16E3EFD2", type: "item", item: "tconstruct:cobalt_ingot", count: 128L, consume_items: true }]
-			rewards: [{ id: "26029B266012ACE9", type: "item", item: "minecraft:emerald", count: 24 }, { id: "3D7D213B0BAC3778", type: "item", item: "minecraft:ghast_tear", count: 2 }]
+			tasks: [{ id: "1AB9B2621D790102", type: "item", item: "tconstruct:cobalt_ingot", count: 128L, consume_items: true }]
+			rewards: [{ id: "69E70BDA6C68B7A3", type: "item", item: "minecraft:emerald", count: 24 }, { id: "6BAB9B65E332C696", type: "item", item: "minecraft:ghast_tear", count: 2 }]
 		}
 		{
-			id: "27062300422A26A3"
+			id: "477928AE2C9B8089"
 			x: 3.0d
 			y: 11.0d
 			shape: "rsquare"
 			icon: "tconstruct:amethyst_bronze_ingot"
-			title: "{modpack.quest.market.c_bronze.title}"
-			description: ["{modpack.quest.market.c_bronze.desc0}", "{modpack.quest.market.c_bronze.desc1}"]
-			dependencies: ["1EDC58741B425F32", "79CF5081A1870E5C"]
+			title: "{starcrumbs.quest.market.c_bronze.title}"
+			description: ["{starcrumbs.quest.market.c_bronze.desc0}", "{starcrumbs.quest.market.c_bronze.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "2B796DB901DDAFE7"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "58F7E69BDB9AC8F7", type: "item", item: "tconstruct:amethyst_bronze_ingot", count: 128L, consume_items: true }]
-			rewards: [{ id: "20D3ABEF586AAF7A", type: "item", item: "minecraft:emerald", count: 20 }, { id: "2F9726C851576425", type: "item", item: "minecraft:lapis_lazuli", count: 16 }]
+			tasks: [{ id: "7A5F86F2EAA95822", type: "item", item: "tconstruct:amethyst_bronze_ingot", count: 128L, consume_items: true }]
+			rewards: [{ id: "1911EB6C1BBCE227", type: "item", item: "minecraft:emerald", count: 20 }, { id: "7FF8F90BBB0C29F4", type: "item", item: "minecraft:lapis_lazuli", count: 16 }]
 		}
 		{
-			id: "7D0217A72587EA28"
+			id: "64114EAF14B5556D"
 			x: 2.0d
 			y: 12.5d
 			shape: "rsquare"
 			icon: "tconstruct:manyullyn_ingot"
-			title: "{modpack.quest.market.c_manyullyn.title}"
-			description: ["{modpack.quest.market.c_manyullyn.desc0}", "{modpack.quest.market.c_manyullyn.desc1}"]
-			dependencies: ["1EDC58741B425F32", "6F80E66CAEE2EB87"]
+			title: "{starcrumbs.quest.market.c_manyullyn.title}"
+			description: ["{starcrumbs.quest.market.c_manyullyn.desc0}", "{starcrumbs.quest.market.c_manyullyn.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "001B4B4135501826"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "4EDA9AFDE5133407", type: "item", item: "tconstruct:manyullyn_ingot", count: 64L, consume_items: true }]
-			rewards: [{ id: "53A1A13EAA40FB59", type: "item", item: "minecraft:emerald", count: 32 }, { id: "3E50C54D83B6E7E2", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1 }]
+			tasks: [{ id: "354CDB2A545AC2E4", type: "item", item: "tconstruct:manyullyn_ingot", count: 64L, consume_items: true }]
+			rewards: [{ id: "62DCEF47C42F623C", type: "item", item: "minecraft:emerald", count: 32 }, { id: "45B4F89D6B4B071F", type: "item", item: "minecraft:netherite_upgrade_smithing_template", count: 1 }]
 		}
 		{
-			id: "1963F19B367F3077"
+			id: "5B38596391850961"
 			x: 3.0d
 			y: 12.5d
 			shape: "rsquare"
 			icon: "tconstruct:blazing_blood_bucket"
-			title: "{modpack.quest.market.c_blood.title}"
-			description: ["{modpack.quest.market.c_blood.desc0}", "{modpack.quest.market.c_blood.desc1}"]
-			dependencies: ["1EDC58741B425F32", "78324A4A1E088168"]
+			title: "{starcrumbs.quest.market.c_blood.title}"
+			description: ["{starcrumbs.quest.market.c_blood.desc0}", "{starcrumbs.quest.market.c_blood.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "2BA8D659B40E5C49"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "7C63B02081CC5AFF", type: "fluid", fluid: "tconstruct:blazing_blood", amount: 32000L }]
-			rewards: [{ id: "71197E24F59B6757", type: "item", item: "minecraft:emerald", count: 24 }, { id: "0969DA58BC60FCCC", type: "item", item: "create:blaze_cake", count: 4 }]
+			tasks: [{ id: "4F82F216EA3E5051", type: "fluid", fluid: "tconstruct:blazing_blood", amount: 32000L }]
+			rewards: [{ id: "57F4FB50F24A7737", type: "item", item: "minecraft:emerald", count: 24 }, { id: "1EA369D22735111A", type: "item", item: "create:blaze_cake", count: 4 }]
 		}
 		{
-			id: "39AB92F53ED58141"
+			id: "0CD9A047805FAD7F"
 			x: 4.0d
 			y: 12.5d
 			shape: "rsquare"
 			icon: "createaddition:modular_accumulator"
-			title: "{modpack.quest.market.c_power.title}"
-			description: ["{modpack.quest.market.c_power.desc0}", "{modpack.quest.market.c_power.desc1}"]
-			dependencies: ["1EDC58741B425F32", "0E1D809590CF5A08"]
+			title: "{starcrumbs.quest.market.c_power.title}"
+			description: ["{starcrumbs.quest.market.c_power.desc0}", "{starcrumbs.quest.market.c_power.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "5B013F76883EA02C"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "71A77870B0EAF152", type: "forge_energy", value: 10000000L }]
-			rewards: [{ id: "5FB1B182B7AC1A79", type: "item", item: "minecraft:emerald", count: 20 }, { id: "2DC8E35D425935C3", type: "item", item: "createaddition:copper_spool", count: 4 }]
+			tasks: [{ id: "28EA998154D673A2", type: "forge_energy", value: 10000000L }]
+			rewards: [{ id: "7C809FF644325B61", type: "item", item: "minecraft:emerald", count: 20 }, { id: "7D606E96613B0657", type: "item", item: "createaddition:copper_spool", count: 4 }]
 		}
 		{
-			id: "39F93552B2584041"
+			id: "68B81AFA4F980EAB"
 			x: 5.0d
 			y: 12.5d
 			shape: "rsquare"
 			icon: "draconicevolution:energy_core"
-			title: "{modpack.quest.market.c_core.title}"
-			description: ["{modpack.quest.market.c_core.desc0}", "{modpack.quest.market.c_core.desc1}"]
-			dependencies: ["1EDC58741B425F32", "41505536947E4204"]
+			title: "{starcrumbs.quest.market.c_core.title}"
+			description: ["{starcrumbs.quest.market.c_core.desc0}", "{starcrumbs.quest.market.c_core.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "0A52FAABAE05B618"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "6345A4FE5CEC4241", type: "forge_energy", value: 100000000L }]
-			rewards: [{ id: "13589B1D0140BDD1", type: "item", item: "minecraft:emerald", count: 28 }, { id: "568E6FB2C0D913CA", type: "item", item: "createaddition:capacitor", count: 4 }]
+			tasks: [{ id: "0AB4815A4D12B85E", type: "forge_energy", value: 100000000L }]
+			rewards: [{ id: "6015606F9D3B6A8C", type: "item", item: "minecraft:emerald", count: 28 }, { id: "12599D635D6FF61A", type: "item", item: "createaddition:capacitor", count: 4 }]
 		}
 		{
-			id: "689C1E613ABEA715"
+			id: "668DAA20751594DD"
 			x: 6.0d
 			y: 12.5d
 			shape: "rsquare"
 			icon: "create:precision_mechanism"
-			title: "{modpack.quest.market.c_precision.title}"
-			description: ["{modpack.quest.market.c_precision.desc0}", "{modpack.quest.market.c_precision.desc1}"]
-			dependencies: ["1EDC58741B425F32", "3270B3FDB0B452ED"]
+			title: "{starcrumbs.quest.market.c_precision.title}"
+			description: ["{starcrumbs.quest.market.c_precision.desc0}", "{starcrumbs.quest.market.c_precision.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "5ED45E1901A7206F"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "55A8239A81E8C81D", type: "item", item: "create:precision_mechanism", count: 64L, consume_items: true }]
-			rewards: [{ id: "1048144C8035B8CA", type: "item", item: "minecraft:emerald", count: 28 }, { id: "6CD1511C77D8D4B9", type: "item", item: "create:brass_casing", count: 8 }]
+			tasks: [{ id: "6B6E26DA87F89911", type: "item", item: "create:precision_mechanism", count: 64L, consume_items: true }]
+			rewards: [{ id: "7634B0C9D998B869", type: "item", item: "minecraft:emerald", count: 28 }, { id: "3DDDC7F458DCD792", type: "item", item: "create:brass_casing", count: 8 }]
 		}
 		{
-			id: "7030B41634FE2103"
+			id: "289D70E02361CA05"
 			x: 7.0d
 			y: 12.5d
 			shape: "rsquare"
 			icon: "minecraft:experience_bottle"
-			title: "{modpack.quest.market.c_experience.title}"
-			description: ["{modpack.quest.market.c_experience.desc0}", "{modpack.quest.market.c_experience.desc1}"]
-			dependencies: ["1EDC58741B425F32", "769F200CFCCFAC42"]
+			title: "{starcrumbs.quest.market.c_experience.title}"
+			description: ["{starcrumbs.quest.market.c_experience.desc0}", "{starcrumbs.quest.market.c_experience.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "4B3A450985A0B806"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "0375B41C206AF1BF", type: "fluid", fluid: "create_enchantment_industry:experience", amount: 10000L }]
-			rewards: [{ id: "2BF6EA9A79E5B1D5", type: "item", item: "minecraft:emerald", count: 16 }, { id: "6534601DB785838F", type: "item", item: "minecraft:lapis_lazuli", count: 16 }]
+			tasks: [{ id: "6A602B3DCD891F0A", type: "fluid", fluid: "create_enchantment_industry:experience", amount: 10000L }]
+			rewards: [{ id: "61940BEE9E8427F1", type: "item", item: "minecraft:emerald", count: 16 }, { id: "1719FBAAF032E47C", type: "item", item: "minecraft:lapis_lazuli", count: 16 }]
 		}
 		{
-			id: "3221A37A09879490"
+			id: "062F8CD75D7028E8"
 			x: 2.0d
 			y: 14.0d
 			shape: "rsquare"
 			icon: "ae2:fluix_crystal"
-			title: "{modpack.quest.market.c_fluix.title}"
-			description: ["{modpack.quest.market.c_fluix.desc0}", "{modpack.quest.market.c_fluix.desc1}"]
-			dependencies: ["1EDC58741B425F32", "44721C251E07584D"]
+			title: "{starcrumbs.quest.market.c_fluix.title}"
+			description: ["{starcrumbs.quest.market.c_fluix.desc0}", "{starcrumbs.quest.market.c_fluix.desc1}"]
+			dependencies: ["6706015E7F72AEA1", "26DD59FF180E1955"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "53237F5FD4A0CD72", type: "item", item: "ae2:fluix_crystal", count: 256L, consume_items: true }]
-			rewards: [{ id: "42BFB6C44E34D67D", type: "item", item: "minecraft:emerald", count: 32 }, { id: "2C4C1112D36E1448", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 8 }]
+			tasks: [{ id: "2C50731BBCD712DA", type: "item", item: "ae2:fluix_crystal", count: 256L, consume_items: true }]
+			rewards: [{ id: "6D99F9C11241064F", type: "item", item: "minecraft:emerald", count: 32 }, { id: "74BBE214AA55D5F4", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 8 }]
 		}
 		{
-			id: "319D83810D58E285"
+			id: "157A72AEAD97AED4"
 			x: 0.0d
 			y: 76.25d
 			shape: "hexagon"
 			size: 1.25d
-			icon: "modpack:relic_starglass"
-			title: "{modpack.quest.market.l27_curios.title}"
-			description: ["{modpack.quest.market.l27_curios.desc0}", "{modpack.quest.market.l27_curios.desc1}"]
-			dependencies: ["26031B1CF88B3DBD"]
-			tasks: [{ id: "035081C8D866CC9B", type: "checkmark" }]
-			rewards: [{ id: "7A57F1863A1D8493", type: "item", item: "modpack:wild_chart", count: 1 }]
+			icon: "starcrumbs:relic_starglass"
+			title: "{starcrumbs.quest.market.l27_curios.title}"
+			description: ["{starcrumbs.quest.market.l27_curios.desc0}", "{starcrumbs.quest.market.l27_curios.desc1}"]
+			dependencies: ["17C0ABC897DEF72C"]
+			tasks: [{ id: "545703C334EA58EF", type: "checkmark" }]
+			rewards: [{ id: "401F414E5D6EE775", type: "item", item: "starcrumbs:wild_chart", count: 1 }]
 		}
 		{
-			id: "459C58D115E3C1B8"
+			id: "6345F9F0C4A7BF77"
 			x: 2.0d
 			y: 75.5d
 			shape: "rsquare"
-			icon: "modpack:relic_wind_feather"
-			title: "{modpack.quest.market.l27_sell_feather.title}"
-			description: ["{modpack.quest.market.l27_sell_feather.desc0}", "{modpack.quest.market.l27_sell_feather.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:relic_wind_feather"
+			title: "{starcrumbs.quest.market.l27_sell_feather.title}"
+			description: ["{starcrumbs.quest.market.l27_sell_feather.desc0}", "{starcrumbs.quest.market.l27_sell_feather.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "5DB15700B6462F02", type: "item", item: "modpack:relic_wind_feather", count: 4L, consume_items: true }]
-			rewards: [{ id: "6BC72F8039EA8BAF", type: "item", item: "minecraft:emerald", count: 4 }, { id: "536E28786FEA7BB5", type: "xp", xp: 20 }]
+			tasks: [{ id: "09F32BE2D1A76F76", type: "item", item: "starcrumbs:relic_wind_feather", count: 4L, consume_items: true }]
+			rewards: [{ id: "5F6A816E59C942B7", type: "item", item: "minecraft:emerald", count: 4 }, { id: "76B15CD1398A161C", type: "xp", xp: 20 }]
 		}
 		{
-			id: "233FFC1660F0CC32"
+			id: "7951B75F86B58809"
 			x: 3.0d
 			y: 75.5d
 			shape: "rsquare"
-			icon: "modpack:relic_starglass"
-			title: "{modpack.quest.market.l27_sell_starglass.title}"
-			description: ["{modpack.quest.market.l27_sell_starglass.desc0}", "{modpack.quest.market.l27_sell_starglass.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:relic_starglass"
+			title: "{starcrumbs.quest.market.l27_sell_starglass.title}"
+			description: ["{starcrumbs.quest.market.l27_sell_starglass.desc0}", "{starcrumbs.quest.market.l27_sell_starglass.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "5A1F3BC9D7CA1A28", type: "item", item: "modpack:relic_starglass", count: 4L, consume_items: true }]
-			rewards: [{ id: "2DB47888CB0297B0", type: "item", item: "minecraft:emerald", count: 6 }, { id: "7FC27913850AAA96", type: "xp", xp: 30 }]
+			tasks: [{ id: "1CDDB189D3D51001", type: "item", item: "starcrumbs:relic_starglass", count: 4L, consume_items: true }]
+			rewards: [{ id: "7C5819022CEBE217", type: "item", item: "minecraft:emerald", count: 6 }, { id: "4799724AAC264F7E", type: "xp", xp: 30 }]
 		}
 		{
-			id: "77BC2C61426A7934"
+			id: "008444F82703E000"
 			x: 4.0d
 			y: 75.5d
 			shape: "rsquare"
-			icon: "modpack:relic_clockwork_heart"
-			title: "{modpack.quest.market.l27_sell_heart.title}"
-			description: ["{modpack.quest.market.l27_sell_heart.desc0}", "{modpack.quest.market.l27_sell_heart.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:relic_clockwork_heart"
+			title: "{starcrumbs.quest.market.l27_sell_heart.title}"
+			description: ["{starcrumbs.quest.market.l27_sell_heart.desc0}", "{starcrumbs.quest.market.l27_sell_heart.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "0287575DF1AC735A", type: "item", item: "modpack:relic_clockwork_heart", count: 1L, consume_items: true }]
-			rewards: [{ id: "76E4FE23E6C12C0B", type: "item", item: "minecraft:emerald", count: 8 }, { id: "17B025044A0FA236", type: "xp", xp: 40 }]
+			tasks: [{ id: "7F1688BCA371026E", type: "item", item: "starcrumbs:relic_clockwork_heart", count: 1L, consume_items: true }]
+			rewards: [{ id: "7E05FE32D003B473", type: "item", item: "minecraft:emerald", count: 8 }, { id: "3BDD2E5C5A239B39", type: "xp", xp: 40 }]
 		}
 		{
-			id: "2A1EF968DE4AB0EE"
+			id: "5C5593E2A910B992"
 			x: 5.0d
 			y: 75.5d
 			shape: "rsquare"
-			icon: "modpack:relic_moon_idol"
-			title: "{modpack.quest.market.l27_sell_idol.title}"
-			description: ["{modpack.quest.market.l27_sell_idol.desc0}", "{modpack.quest.market.l27_sell_idol.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:relic_moon_idol"
+			title: "{starcrumbs.quest.market.l27_sell_idol.title}"
+			description: ["{starcrumbs.quest.market.l27_sell_idol.desc0}", "{starcrumbs.quest.market.l27_sell_idol.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "3B16DDFB6044F975", type: "item", item: "modpack:relic_moon_idol", count: 1L, consume_items: true }]
-			rewards: [{ id: "75BD474D7E074D4E", type: "item", item: "minecraft:emerald", count: 10 }, { id: "1550F1BB16F36CC0", type: "xp", xp: 50 }]
+			tasks: [{ id: "2D7FDB7F3A7A1A71", type: "item", item: "starcrumbs:relic_moon_idol", count: 1L, consume_items: true }]
+			rewards: [{ id: "525AEF846805208D", type: "item", item: "minecraft:emerald", count: 10 }, { id: "2D7F0425B53BF85B", type: "xp", xp: 50 }]
 		}
 		{
-			id: "538E6E18B679C948"
+			id: "265C0A624C9344E5"
 			x: 6.0d
 			y: 75.5d
 			shape: "rsquare"
-			icon: "modpack:relic_drift_crown"
-			title: "{modpack.quest.market.l27_sell_crown.title}"
-			description: ["{modpack.quest.market.l27_sell_crown.desc0}", "{modpack.quest.market.l27_sell_crown.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:relic_drift_crown"
+			title: "{starcrumbs.quest.market.l27_sell_crown.title}"
+			description: ["{starcrumbs.quest.market.l27_sell_crown.desc0}", "{starcrumbs.quest.market.l27_sell_crown.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "4DBAAE408022258C", type: "item", item: "modpack:relic_drift_crown", count: 1L, consume_items: true }]
-			rewards: [{ id: "5CB5A61E24134D59", type: "item", item: "minecraft:emerald", count: 20 }, { id: "4779511FFD817A41", type: "xp", xp: 100 }]
+			tasks: [{ id: "2DC378F56CC22D1F", type: "item", item: "starcrumbs:relic_drift_crown", count: 1L, consume_items: true }]
+			rewards: [{ id: "659E6F1D3034DAFA", type: "item", item: "minecraft:emerald", count: 20 }, { id: "2B5807FCB9640DE2", type: "xp", xp: 100 }]
 		}
 		{
-			id: "272E5C7FC5F8FAC5"
+			id: "4859F0265E1EACC6"
 			x: 2.0d
 			y: 77.0d
 			shape: "circle"
-			icon: "modpack:wayfinder_village"
-			title: "{modpack.quest.market.l27_buy_wayfinder_village.title}"
-			description: ["{modpack.quest.market.l27_buy_wayfinder_village.desc0}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:wayfinder_village"
+			title: "{starcrumbs.quest.market.l27_buy_wayfinder_village.title}"
+			description: ["{starcrumbs.quest.market.l27_buy_wayfinder_village.desc0}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
-			tasks: [{ id: "3331EB20EB233931", type: "item", item: "minecraft:emerald", count: 6L, consume_items: true }]
-			rewards: [{ id: "5681AE4808949347", type: "item", item: "modpack:wayfinder_village", count: 1 }]
+			tasks: [{ id: "1BA59ECF1A086958", type: "item", item: "minecraft:emerald", count: 6L, consume_items: true }]
+			rewards: [{ id: "5A79004F0E0A5AC0", type: "item", item: "starcrumbs:wayfinder_village", count: 1 }]
 		}
 		{
-			id: "0CBA3F453BA30AB4"
+			id: "1632F154542B559B"
 			x: 3.0d
 			y: 77.0d
 			shape: "circle"
-			icon: "modpack:wayfinder_dungeon"
-			title: "{modpack.quest.market.l27_buy_wayfinder_dungeon.title}"
-			description: ["{modpack.quest.market.l27_buy_wayfinder_dungeon.desc0}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:wayfinder_dungeon"
+			title: "{starcrumbs.quest.market.l27_buy_wayfinder_dungeon.title}"
+			description: ["{starcrumbs.quest.market.l27_buy_wayfinder_dungeon.desc0}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
-			tasks: [{ id: "4FEE8321957A700E", type: "item", item: "minecraft:emerald", count: 8L, consume_items: true }]
-			rewards: [{ id: "63E4D42A23607CE1", type: "item", item: "modpack:wayfinder_dungeon", count: 1 }]
+			tasks: [{ id: "309520184A92E4AD", type: "item", item: "minecraft:emerald", count: 8L, consume_items: true }]
+			rewards: [{ id: "27C52D169E4A7EAE", type: "item", item: "starcrumbs:wayfinder_dungeon", count: 1 }]
 		}
 		{
-			id: "169158C4307E681C"
+			id: "274EE38103EB6E25"
 			x: 4.0d
 			y: 77.0d
 			shape: "circle"
-			icon: "modpack:wild_chart"
-			title: "{modpack.quest.market.l27_buy_wild_chart.title}"
-			description: ["{modpack.quest.market.l27_buy_wild_chart.desc0}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:wild_chart"
+			title: "{starcrumbs.quest.market.l27_buy_wild_chart.title}"
+			description: ["{starcrumbs.quest.market.l27_buy_wild_chart.desc0}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
-			tasks: [{ id: "32583DB0E203CB71", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
-			rewards: [{ id: "0E12B96A84119716", type: "item", item: "modpack:wild_chart", count: 1 }]
+			tasks: [{ id: "26698F76CFC922E2", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
+			rewards: [{ id: "4F6A0059B42556A7", type: "item", item: "starcrumbs:wild_chart", count: 1 }]
 		}
 		{
-			id: "3E150713070325EF"
+			id: "085128AE2BB3B958"
 			x: 6.0d
 			y: 77.0d
 			shape: "rsquare"
 			icon: "minecraft:cherry_sapling"
-			title: "{modpack.quest.market.lh_wild_garden.title}"
-			description: ["{modpack.quest.market.lh_wild_garden.desc0}", "{modpack.quest.market.lh_wild_garden.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			title: "{starcrumbs.quest.market.lh_wild_garden.title}"
+			description: ["{starcrumbs.quest.market.lh_wild_garden.desc0}", "{starcrumbs.quest.market.lh_wild_garden.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "6118C785BE3CE4FA", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(modpack:wilds/far_saplings)" } }, count: 16L, consume_items: true }]
-			rewards: [{ id: "75AFCA0EF1741529", type: "item", item: "minecraft:emerald", count: 8 }, { id: "2839C1D7A9153AE5", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "196AC5C4DF6E54CF", type: "xp", xp: 20 }]
+			tasks: [{ id: "31E0AF291013C391", type: "item", item: { Count: 1b, id: "ftbfiltersystem:smart_filter", tag: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(starcrumbs:wilds/far_saplings)" } }, count: 16L, consume_items: true }]
+			rewards: [{ id: "256701721429221D", type: "item", item: "minecraft:emerald", count: 8 }, { id: "14C4F7A427B0498C", type: "item", item: "minecraft:bone_meal", count: 16 }, { id: "2BECE9E3C19C58E0", type: "xp", xp: 20 }]
 		}
 		{
-			id: "2406BCA11174C8E9"
+			id: "227EC930904ECD31"
 			x: 3.0d
 			y: 2.0d
 			shape: "circle"
 			icon: "minecraft:firework_rocket"
-			title: "{modpack.quest.market.q2_rockets.title}"
-			description: ["{modpack.quest.market.q2_rockets.desc0}", "{modpack.quest.market.q2_rockets.desc1}"]
-			dependencies: ["26031B1CF88B3DBD", "26CE4F5831230A14"]
+			title: "{starcrumbs.quest.market.q2_rockets.title}"
+			description: ["{starcrumbs.quest.market.q2_rockets.desc0}", "{starcrumbs.quest.market.q2_rockets.desc1}"]
+			dependencies: ["17C0ABC897DEF72C", "29E738D5942F4D0B"]
 			can_repeat: true
-			tasks: [{ id: "510FF2837FC1B82E", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
-			rewards: [{ id: "02F5D10FF7C2C1AB", type: "item", item: { Count: 1b, id: "minecraft:firework_rocket", tag: {Fireworks:{Flight:1b}} }, count: 16 }]
+			tasks: [{ id: "41C5B17BD9E81AF5", type: "item", item: "minecraft:emerald", count: 4L, consume_items: true }]
+			rewards: [{ id: "70BE849C23D0F157", type: "item", item: { Count: 1b, id: "minecraft:firework_rocket", tag: {Fireworks:{Flight:1b}} }, count: 16 }]
 		}
 		{
-			id: "3AC8A79F114AD55C"
+			id: "37A8A22BC9294C8F"
 			x: 7.0d
 			y: 77.0d
 			shape: "rsquare"
-			icon: "modpack:disc_caramelldansen"
-			title: "{modpack.quest.market.q2_record.title}"
-			description: ["{modpack.quest.market.q2_record.desc0}", "{modpack.quest.market.q2_record.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:disc_caramelldansen"
+			title: "{starcrumbs.quest.market.q2_record.title}"
+			description: ["{starcrumbs.quest.market.q2_record.desc0}", "{starcrumbs.quest.market.q2_record.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "66D4B341EAE15518", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
-			rewards: [{ id: "4E5F6C7EA2897FCD", type: "command", command: "/jukebox gift {p}", elevate_perms: true, team_reward: false, silent: true }]
+			tasks: [{ id: "77E28839A20FD493", type: "item", item: "minecraft:emerald", count: 16L, consume_items: true }]
+			rewards: [{ id: "25EABF98E45252F6", type: "command", command: "/jukebox gift {p}", elevate_perms: true, team_reward: false, silent: true }]
 		}
 		{
-			id: "75514E76A754685B"
+			id: "4FE99D91EB4010D6"
 			x: 8.0d
 			y: 77.0d
 			shape: "rsquare"
-			icon: "modpack:magic_jukebox"
-			title: "{modpack.quest.market.q2_jukebox.title}"
-			description: ["{modpack.quest.market.q2_jukebox.desc0}", "{modpack.quest.market.q2_jukebox.desc1}"]
-			dependencies: ["319D83810D58E285"]
+			icon: "starcrumbs:magic_jukebox"
+			title: "{starcrumbs.quest.market.q2_jukebox.title}"
+			description: ["{starcrumbs.quest.market.q2_jukebox.desc0}", "{starcrumbs.quest.market.q2_jukebox.desc1}"]
+			dependencies: ["157A72AEAD97AED4"]
 			can_repeat: true
 			repeat_cooldown: 3600
-			tasks: [{ id: "32129BBE17F124B2", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
-			rewards: [{ id: "4C9514979AC863E0", type: "item", item: "modpack:magic_jukebox", count: 1 }]
+			tasks: [{ id: "29CA70A448666FFA", type: "item", item: "minecraft:emerald", count: 12L, consume_items: true }]
+			rewards: [{ id: "293F987A9CA22D0C", type: "item", item: "starcrumbs:magic_jukebox", count: 1 }]
 		}
 	]
 	quest_links: [ ]

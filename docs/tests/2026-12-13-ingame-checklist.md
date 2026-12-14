@@ -103,11 +103,11 @@ Faróis: Norte 128 -336, Leste 336 128, Sul -128 336, Oeste -336 -128.
 10. Pise no chão a mais de 2500 blocos do centro: quest "The Far Shore" completa.
 
 ## 8. Moog's Paths at a Wilds village (D-362)
-1. `/locate structure #modpack:wilds/villages`, depois `/tp @s <x> 200 <z>` em espectador.
+1. `/locate structure #starcrumbs:wilds/villages`, depois `/tp @s <x> 200 <z>` em espectador.
    - Bom: três estradas de terra com lanternas saindo da vila; placas de caminho nas bifurcações.
 2. Siga uma estrada até a beirada da ilha.
    - Bom: ela termina na borda; **nada de caminho ou ponte sobre o vazio**.
-3. `/locate structure #modpack:wilds/landmarks`.
+3. `/locate structure #starcrumbs:wilds/landmarks`.
    - Bom: uma trilha marcada por pilhas de pedra sai do prédio.
 
 ## 9. New Wilds mobs and a boss gateway (only if `claude/mobs-bosses-6100cf` is merged)
@@ -115,12 +115,12 @@ Faróis: Norte 128 -336, Leste 336 128, Sul -128 336, Oeste -336 -128.
    - Bom: todos aparecem com modelo e animação; o minimapa **não** mostra pontos de mobs.
    - Bom (sobrevivência, alguns dias): eles aparecem sozinhos só nas Terras Selvagens, nunca na sua ilha. Anote se viu nagas na praia (podem ser raras, risco conhecido).
 2. `/execute in minecraft:the_nether run tp @s 0 80 0`: foxhounds nos ermos e no vale das almas, wraiths no vale das almas.
-3. Porta de chefe do Ato II, numa plataforma longe de casa: `/give @s gateways:gate_pearl{gateway:"modpack:sun_grove"}` e use a pérola no chão.
+3. Porta de chefe do Ato II, numa plataforma longe de casa: `/give @s gateways:gate_pearl{gateway:"starcrumbs:sun_grove"}` e use a pérola no chão.
    - Bom: portal com barra de chefe, ondas de umvuthana e depois Umvuthi, que **acorda** quando você chega perto e não quebra blocos; recompensa ao fim. Anote se as ondas de umvuthana pagaram algo (risco conhecido).
-4. O chamado do Escultor (Ato III): `/give @s modpack:sculptor_call`, use **no meio da ilha, olhando para chão livre**.
+4. O chamado do Escultor (Ato III): `/give @s starcrumbs:sculptor_call`, use **no meio da ilha, olhando para chão livre**.
    - Bom: o Escultor e um pilar aparecem 4 blocos à frente; falar com ele inicia o teste de escalada; usar de novo com ele por perto diz que ele está ocupado.
    - Anote: perto da beirada ele pode cair no vazio, e olhando para uma parede pode nascer dentro dela (risco conhecido).
-5. (Opcional) `/give @s gateways:gate_pearl{gateway:"modpack:abyssal_rift"}` e `{gateway:"modpack:storm_spire"}` (Atos V e VI), longe de casa.
+5. (Opcional) `/give @s gateways:gate_pearl{gateway:"starcrumbs:abyssal_rift"}` e `{gateway:"starcrumbs:storm_spire"}` (Atos V e VI), longe de casa.
    - Bom: o Leviatã e a Cila lutam de verdade fora d'água, acordam quando você chega perto e não quebram blocos. Anote se ficarem parados ou morrerem sozinhos no seco.
 
 ## 10. Tooltips and client polish (only if `claude/polish-mods-2477d0` is merged)

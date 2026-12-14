@@ -1,7 +1,7 @@
 // The Debris Board (P9-L9, D-089): every win at The Ancient Forge counts for the
 // winner's island, and a board on the hub's west plaque ranks the islands (D-323).
 // The gateway runs `/act5 forge_win <summoner>` on completion
-// (kubejs/data/modpack/gateways/ancient_forge.json); gateways command at
+// (kubejs/data/starcrumbs/gateways/ancient_forge.json); gateways command at
 // permission level 2, like the Last Gate's `/act6 victory`.
 // `/act5 selftest` checks the board logic and the L9 recipe changes.
 // Design: docs/knowledge/act5-blaze.md (Expansion, L9).
@@ -10,7 +10,7 @@
   let CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   let TagParser = Java.loadClass('net.minecraft.nbt.TagParser')
-  let BOARD_TAG = 'modpack_forge_board'
+  let BOARD_TAG = 'starcrumbs_forge_board'
   let BOARD_ROWS = 8
   // On the hub's west plaque (global.commonsHub.board, D-323): flat on its face,
   // half size, no background, seen only from about 20 blocks (view_range).
@@ -91,8 +91,8 @@
   // Replaces the board on the hub plaque with the current ranking.
   function refreshBoard(server) {
     let rows = ranking(server)
-    let text = [{ translate: 'modpack.act5.board.title', color: 'gold', bold: true }]
-    if (rows.length == 0) text.push('\n', { translate: 'modpack.act5.board.empty', color: 'gray' })
+    let text = [{ translate: 'starcrumbs.act5.board.title', color: 'gold', bold: true }]
+    if (rows.length == 0) text.push('\n', { translate: 'starcrumbs.act5.board.empty', color: 'gray' })
     rows.slice(0, BOARD_ROWS).forEach((row, i) => {
       text.push('\n', { text: `${i + 1}. `, color: i == 0 ? 'yellow' : 'white' }, { text: row[0] }, { text: ` · ${row[1]}`, color: 'gold' })
     })
@@ -132,14 +132,14 @@
 
     let recipes = server.getRecipeManager()
     let has = id => recipes.byKey(new ResourceLocation(id)).isPresent()
-    check('blazing blood superheats a straw burner', () => has('modpack:act5/blazing_blood_burning'))
-    check('straws roll from sugar cane', () => has('modpack:act5/straw_from_sugar_cane'))
+    check('blazing blood superheats a straw burner', () => has('starcrumbs:act5/blazing_blood_burning'))
+    check('straws roll from sugar cane', () => has('starcrumbs:act5/straw_from_sugar_cane'))
     check('tinkers alloys do not mix in a basin', () => !has('createaddition:compat/tconstruct/manyullyn') && !has('createaddition:compat/tconstruct/blaze_blood'))
     check('no super enchanting template', () => !has('create_enchantment_industry:pressing/super_enchanting_template'))
     ;['alternator', 'electric_motor', 'tesla_coil'].forEach(machine => {
       check(`${machine} takes manyullyn`, () => {
         if (has(`createaddition:mechanical_crafting/${machine}`)) return false
-        let recipe = recipes.byKey(new ResourceLocation(`modpack:act5/${machine}`)).get()
+        let recipe = recipes.byKey(new ResourceLocation(`starcrumbs:act5/${machine}`)).get()
         let found = false
         recipe.getIngredients().forEach(ing => { if (ing.test(Item.of('tconstruct:manyullyn_ingot'))) found = true })
         return found
@@ -177,11 +177,11 @@
         let player = Arguments.PLAYER.getResult(ctx, 'player')
         let wins = addWin(server, player)
         if (wins < 0) {
-          player.tell(Text.translate('modpack.act5.board.no_island').gray())
+          player.tell(Text.translate('starcrumbs.act5.board.no_island').gray())
           return 0
         }
         let island = BoardSkyblock.get(server.overworld()).getTeamFromPlayer(player.getUuid())
-        server.players.forEach(p => global.littleStar.say(p, 'modpack.act5.board.win', [player.getName().getString(), islandName(island), String(wins)]))
+        server.players.forEach(p => global.littleStar.say(p, 'starcrumbs.act5.board.win', [player.getName().getString(), islandName(island), String(wins)]))
         refreshBoard(server)
         forgeParty(server, player, String(island.getId()))
         return wins

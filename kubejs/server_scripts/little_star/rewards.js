@@ -25,7 +25,7 @@
   // Looked up at call time, like every other Littlestar script.
   let album = () => global.littleStar.album
   let say = (player, key, args, opts) => global.littleStar.say(player, key, args, opts)
-  let LAMP = 'modpack:star_lamp'
+  let LAMP = 'starcrumbs:star_lamp'
   let LAMP_AT = 27
   let PENNANT_AT = 18
   let COMPLETE_STAGE = 'album_complete'
@@ -114,7 +114,7 @@
     if (got.contains(id)) return
     player.give(Item.of(LAMP))
     got.putBoolean(id, true)
-    say(player, 'modpack.rewards.lamp')
+    say(player, 'starcrumbs.rewards.lamp')
   }
 
   // ---- 36: the gold cover and the constellation ----
@@ -203,7 +203,7 @@
         if (!night) return
         state.putString('phase', 'active')
         state.putInt('day', day)
-        g.viewers.forEach(p => say(p, 'modpack.rewards.constellation'))
+        g.viewers.forEach(p => say(p, 'starcrumbs.rewards.constellation'))
       } else if (state.getInt('day') != day || !night) {
         state.putString('phase', 'done')
         return
@@ -225,12 +225,12 @@
     try {
       let server = player.server
       let members = onlineMembers(server, island)
-      if (n == PENNANT_AT) members.forEach(p => say(p, 'modpack.rewards.pennant'))
+      if (n == PENNANT_AT) members.forEach(p => say(p, 'starcrumbs.rewards.pennant'))
       if (n >= LAMP_AT) members.forEach(p => giveLamp(p, island))
       if (n == album().total) {
-        members.forEach(p => { completeFor(p, island); say(p, 'modpack.rewards.gold') })
+        members.forEach(p => { completeFor(p, island); say(p, 'starcrumbs.rewards.gold') })
       }
-      if (SECRETS.indexOf(key) >= 0 && allSecrets(player)) members.forEach(p => say(p, 'modpack.rewards.sleepy'))
+      if (SECRETS.indexOf(key) >= 0 && allSecrets(player)) members.forEach(p => say(p, 'starcrumbs.rewards.sleepy'))
     } catch (err) {
       console.error(`little_star rewards: award hook failed on ${key}: ${err}`)
     }

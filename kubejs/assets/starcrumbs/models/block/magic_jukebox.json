@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "starcrumbs:block/magic_jukebox_top",
+    "side": "starcrumbs:block/magic_jukebox_side",
+    "bottom": "starcrumbs:block/magic_jukebox_bottom",
+    "particle": "starcrumbs:block/magic_jukebox_side"
+  }
+}

@@ -6,7 +6,7 @@
 // Model: models/block/star_lamp.json; art: tools/art/littlestar_rewards.py.
 // Name and tooltip: tools/strings.d/littlestar_rewards.jsonc.
 StartupEvents.registry('block', event => {
-  event.create('modpack:star_lamp')
+  event.create('starcrumbs:star_lamp')
     .soundType('glass')
     .hardness(0.4)
     .resistance(0.4)
@@ -14,11 +14,11 @@ StartupEvents.registry('block', event => {
     .notSolid()
     .renderType('cutout')
     .box(2, 0, 2, 14, 16, 14, true)
-    .model('modpack:block/star_lamp')
+    .model('starcrumbs:block/star_lamp')
     .item(item => {
       try {
-        item.tooltip(Text.translate('modpack.star_lamp.tooltip').gray())
-        item.tooltip(Text.translate('modpack.star_lamp.tooltip2').darkGray())
+        item.tooltip(Text.translate('starcrumbs.star_lamp.tooltip').gray())
+        item.tooltip(Text.translate('starcrumbs.star_lamp.tooltip2').darkGray())
       } catch (err) {
         console.error(`little_star_blocks: tooltip failed: ${err}`)
       }
@@ -29,7 +29,7 @@ StartupEvents.registry('block', event => {
         let level = block.level
         let timeOfDay = level.getDayTime() % 24000
         if (timeOfDay < 13500 || timeOfDay > 22500 || Math.random() > 0.5) return
-        level.server.runCommandSilent(`execute in ${level.dimension} run playsound modpack:star.end ambient @a ${block.x + 0.5} ${block.y + 0.5} ${block.z + 0.5} 0.25 1.5`)
+        level.server.runCommandSilent(`execute in ${level.dimension} run playsound starcrumbs:star.end ambient @a ${block.x + 0.5} ${block.y + 0.5} ${block.z + 0.5} 0.25 1.5`)
       } catch (err) {
         console.error(`little_star_blocks: chime failed: ${err}`)
       }

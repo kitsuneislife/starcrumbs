@@ -1082,7 +1082,7 @@
     {
       "key": "last_gate",
       "x": 16.5, "y": 6.5, "shape": "gear", "size": 2,
-      "icon": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}",
+      "icon": "gateways:gate_pearl{gateway:\"starcrumbs:last_gate\"}",
       "deps": ["crowned", "island_runs", "guardian", "void_core", "dragon_head", "awakening"],
       "title": { "en": "The Key of Six Acts", "pt": "A Chave dos Seis Atos" },
       "subtitle": { "en": "Team goal · ends Act VI", "pt": "Meta do time · fecha o Ato VI" },
@@ -1098,7 +1098,7 @@
           "Fabriquem a pérola do &5Último Portal&r. Depois sigam para o capítulo &6Final&r."
         ]
       },
-      "tasks": [ { "type": "item", "item": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}", "match_nbt": true } ],
+      "tasks": [ { "type": "item", "item": "gateways:gate_pearl{gateway:\"starcrumbs:last_gate\"}", "match_nbt": true } ],
       "rewards": [ { "type": "xp_levels", "value": 10 } ]
     }
   ]

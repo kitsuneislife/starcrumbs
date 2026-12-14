@@ -17,7 +17,7 @@ ServerEvents.recipes(event => {
     S: 'create:shaft',
     C: 'create:andesite_casing',
     H: ironPart('tconstruct:hammer_head')
-  }).id('modpack:act2/mechanical_press')
+  }).id('starcrumbs:act2/mechanical_press')
 
   // 2. Leather from the farm's rotten flesh: a press over a basin.
   event.custom({
@@ -27,7 +27,7 @@ ServerEvents.recipes(event => {
       { item: 'minecraft:rotten_flesh' }, { item: 'minecraft:rotten_flesh' }
     ],
     results: [{ item: 'minecraft:leather' }]
-  }).id('modpack:act2/compacting/leather_from_rotten_flesh')
+  }).id('starcrumbs:act2/compacting/leather_from_rotten_flesh')
 
   // 3. Magnet upgrades: the copper spool takes the lapis slot. Same type, so
   // the pickup upgrade's filters carry over.
@@ -44,7 +44,7 @@ ServerEvents.recipes(event => {
         C: { item: 'createaddition:copper_spool' }
       },
       result: { item: `sophisticatedbackpacks:${id}` }
-    }).id(`modpack:act2/${id}`)
+    }).id(`starcrumbs:act2/${id}`)
   }
   magnet('magnet_upgrade', 'pickup_upgrade')
   magnet('advanced_magnet_upgrade', 'advanced_pickup_upgrade')
@@ -68,11 +68,11 @@ function a2kSelftest(server) {
   }
   let ironHammer = Item.of('tconstruct:hammer_head', '{Material:"tconstruct:iron"}')
   check('the press ram is an iron hammer head', () => !has('create:crafting/kinetics/mechanical_press') &&
-    uses('modpack:act2/mechanical_press', ironHammer) && !uses('modpack:act2/mechanical_press', Item.of('minecraft:iron_block')))
-  check('a press squeezes rotten flesh into leather', () => uses('modpack:act2/compacting/leather_from_rotten_flesh', Item.of('minecraft:rotten_flesh')))
+    uses('starcrumbs:act2/mechanical_press', ironHammer) && !uses('starcrumbs:act2/mechanical_press', Item.of('minecraft:iron_block')))
+  check('a press squeezes rotten flesh into leather', () => uses('starcrumbs:act2/compacting/leather_from_rotten_flesh', Item.of('minecraft:rotten_flesh')))
   check('magnet upgrades take a copper spool, not lapis', () => ['magnet_upgrade', 'advanced_magnet_upgrade'].every(id =>
-    !has(`sophisticatedbackpacks:${id}`) && uses(`modpack:act2/${id}`, Item.of('createaddition:copper_spool')) &&
-    !uses(`modpack:act2/${id}`, Item.of('minecraft:lapis_lazuli'))))
+    !has(`sophisticatedbackpacks:${id}`) && uses(`starcrumbs:act2/${id}`, Item.of('createaddition:copper_spool')) &&
+    !uses(`starcrumbs:act2/${id}`, Item.of('minecraft:lapis_lazuli'))))
   // Tinkers recipes the review's quests teach; their inputs sit outside
   // getIngredients(), so presence is checked.
   check('bronze alloys from copper and obsidian', () => has('tcintegrations:smeltery/alloys/molten_bronze'))

@@ -2,7 +2,7 @@
 {
   "sources": {
     "1": [
-      // Village trades (VillagersTradingPlus, kubejs/data/modpack/default_villager_trades):
+      // Village trades (VillagersTradingPlus, kubejs/data/starcrumbs/default_villager_trades):
       // novice barters need no emeralds, so an Act 1 visitor gets these.
       "minecraft:bread", "minecraft:pumpkin_seeds", "minecraft:melon_seeds", "minecraft:cooked_porkchop",
       "minecraft:cooked_chicken", "minecraft:cooked_cod", "minecraft:dried_kelp", "minecraft:white_wool",

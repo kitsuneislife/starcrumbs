@@ -22,7 +22,7 @@ ServerEvents.recipes(event => {
     entity: { type: 'minecraft:stray' },
     result: { tag: 'forge:molten_zinc', amount: 10 },
     damage: 4
-  }).id('modpack:entity_melting/stray_to_zinc')
+  }).id('starcrumbs:entity_melting/stray_to_zinc')
   // The stray head joins the zinc side too (skulls of the other skeletons stay milk).
   event.remove({ id: 'tconstruct:smeltery/entity_melting/heads/skeleton' })
   event.custom({
@@ -31,14 +31,14 @@ ServerEvents.recipes(event => {
     result: { fluid: 'minecraft:milk', amount: 250 },
     temperature: 0,
     time: 47
-  }).id('modpack:melting/skeleton_heads_to_milk')
+  }).id('starcrumbs:melting/skeleton_heads_to_milk')
   event.custom({
     type: 'tconstruct:melting',
     ingredient: { item: 'tconstruct:stray_head' },
     result: { tag: 'forge:molten_zinc', amount: 90 },
     temperature: 420,
     time: 50
-  }).id('modpack:melting/stray_head_to_zinc')
+  }).id('starcrumbs:melting/stray_head_to_zinc')
 
   // ---------------------------------------------------------- 1. Slime flux
   event.remove({ id: 'tconstruct:smeltery/alloys/molten_brass' })
@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
     ],
     result: { tag: 'forge:molten_brass', amount: 180 },
     temperature: 605
-  }).id('modpack:alloys/brass_with_slime_flux')
+  }).id('starcrumbs:alloys/brass_with_slime_flux')
   event.remove({ id: 'tconstruct:smeltery/alloys/molten_pig_iron' })
   event.custom({
     type: 'tconstruct:alloy',
@@ -63,7 +63,7 @@ ServerEvents.recipes(event => {
     ],
     result: { fluid: 'tconstruct:molten_pig_iron', amount: 180 },
     temperature: 811
-  }).id('modpack:alloys/pig_iron_with_slime_flux')
+  }).id('starcrumbs:alloys/pig_iron_with_slime_flux')
 
   // -------------------------------------------------------- 3. Mana bridges
   // Sky slimes spawn only on sky slimy grass; mana brightens the earth kind.
@@ -72,13 +72,13 @@ ServerEvents.recipes(event => {
     input: { item: 'tconstruct:earth_slime_grass_seeds' },
     output: { item: 'tconstruct:sky_slime_grass_seeds' },
     mana: 2000
-  }).id('modpack:mana_infusion/sky_slime_grass_seeds')
+  }).id('starcrumbs:mana_infusion/sky_slime_grass_seeds')
   event.custom({
     type: 'botania:mana_infusion',
     input: { item: 'tconstruct:earth_slime_sapling' },
     output: { item: 'tconstruct:sky_slime_sapling' },
     mana: 5000
-  }).id('modpack:mana_infusion/sky_slime_sapling')
+  }).id('starcrumbs:mana_infusion/sky_slime_sapling')
   // Electron tubes need rose quartz, and quartz is a Nether item (act 4).
   // Nine redstone and mana make one rose quartz; Create's own recipe stays.
   event.custom({
@@ -86,14 +86,14 @@ ServerEvents.recipes(event => {
     input: { item: 'minecraft:redstone_block' },
     output: { item: 'create:rose_quartz' },
     mana: 5000
-  }).id('modpack:mana_infusion/rose_quartz')
+  }).id('starcrumbs:mana_infusion/rose_quartz')
   // Runes of earth need a coal block; the island grows only charcoal.
   event.custom({
     type: 'botania:mana_infusion',
     input: { item: 'minecraft:charcoal' },
     output: { item: 'minecraft:coal' },
     mana: 500
-  }).id('modpack:mana_infusion/coal_from_charcoal')
+  }).id('starcrumbs:mana_infusion/coal_from_charcoal')
   // Powder snow for the Freezing Pit outside winter (in winter a cauldron
   // left in the snowfall fills for free).
   event.custom({
@@ -101,7 +101,7 @@ ServerEvents.recipes(event => {
     input: { item: 'minecraft:water_bucket' },
     output: { item: 'minecraft:powder_snow_bucket' },
     mana: 2500
-  }).id('modpack:mana_infusion/powder_snow_bucket')
+  }).id('starcrumbs:mana_infusion/powder_snow_bucket')
 
   // Crushing wheels arrive here, and crushed gold (from dungeon raw gold or
   // precision mechanism salvage) washes into Nether quartz by default. Quartz
@@ -111,7 +111,7 @@ ServerEvents.recipes(event => {
     type: 'create:splashing',
     ingredients: [{ item: 'create:crushed_raw_gold' }],
     results: [{ item: 'minecraft:gold_nugget', count: 9 }]
-  }).id('modpack:splashing/crushed_raw_gold')
+  }).id('starcrumbs:splashing/crushed_raw_gold')
 })
 
 // ------------------------------------------------------- Breaking the Seal
@@ -121,7 +121,7 @@ ServerEvents.recipes(event => {
 // The seal itself is kubejs/startup_scripts/nether_seal.js.
 let A3_SkyblockSavedData = Java.loadClass('de.melanx.skyblockbuilder.data.SkyblockSavedData')
 let A3_NETHER_STAGE = 'nether'
-let A3_SIGIL = 'modpack:nether_sigil'
+let A3_SIGIL = 'starcrumbs:nether_sigil'
 // Server flag nether_seal.js reads: a sigil is lighting a frame right now.
 let A3_SIGIL_LIGHTING = 'netherSigilLighting'
 
@@ -129,7 +129,7 @@ let A3_SIGIL_LIGHTING = 'netherSigilLighting'
 // for all three pillars at once: a Botania rune, a Tinkers slimesteel ingot
 // pressed in by a deployer, and molten brass poured by a spout.
 ServerEvents.recipes(event => {
-  let part = 'modpack:incomplete_nether_sigil'
+  let part = 'starcrumbs:incomplete_nether_sigil'
   event.custom({
     type: 'create:sequenced_assembly',
     ingredient: { item: 'botania:rune_summer' },
@@ -153,7 +153,7 @@ ServerEvents.recipes(event => {
         results: [{ item: part }]
       }
     ]
-  }).id('modpack:sequenced_assembly/nether_sigil')
+  }).id('starcrumbs:sequenced_assembly/nether_sigil')
 
   // Slime flux reaches Create's mixer too (it is an Act 4 machine, heated by
   // a blaze burner): brass from copper and zinc always takes a splash of slime.
@@ -167,7 +167,7 @@ ServerEvents.recipes(event => {
       { fluidTag: 'forge:slime', amount: 25 }
     ],
     results: [{ item: 'create:brass_ingot', count: 2 }]
-  }).id('modpack:mixing/brass_with_slime_flux')
+  }).id('starcrumbs:mixing/brass_with_slime_flux')
 
   // P11-L23 (D-225): Botania's manasteel gear and bows leave the pack; the
   // list and reasons are in startup_scripts/act3_botania_gear.js.
@@ -211,7 +211,7 @@ function a3SyncSeal(server, player) {
   let island = a3IslandId(server, player)
   if (island != null && a3UnsealedIslands(server).contains(island)) {
     player.stages.add(A3_NETHER_STAGE)
-    global.littleStar.say(player, 'modpack.nether.unsealed')
+    global.littleStar.say(player, 'starcrumbs.nether.unsealed')
   }
 }
 
@@ -242,7 +242,7 @@ function a3BreakSeal(server, level, fire, player) {
   server.players.forEach(member => {
     if (member.uuid.equals(player.uuid) || (island != null && a3IslandId(server, member) == island)) {
       if (!member.stages.has(A3_NETHER_STAGE)) member.stages.add(A3_NETHER_STAGE)
-      global.littleStar.say(member, 'modpack.nether.unsealed')
+      global.littleStar.say(member, 'starcrumbs.nether.unsealed')
     }
   })
   let dim = level.dimension
@@ -259,7 +259,7 @@ BlockEvents.rightClicked('minecraft:obsidian', event => {
   try {
     let fire = event.block.offset(event.facing)
     if (!a3LightFrame(event.server, event.level, fire)) {
-      player.displayClientMessage(Text.translate('modpack.nether.frame').gold(), true)
+      player.displayClientMessage(Text.translate('starcrumbs.nether.frame').gold(), true)
       return
     }
     if (!player.isCreative()) event.item.shrink(1)

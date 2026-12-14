@@ -3,14 +3,14 @@
 // Create belt fits with slimesteel and molten brass, used on an obsidian frame
 // (kubejs/server_scripts/act3_slime_brass.js).
 StartupEvents.registry('item', event => {
-  event.create('modpack:nether_sigil')
+  event.create('starcrumbs:nether_sigil')
     .texture('minecraft:item/fire_charge')
     .maxStackSize(1)
     .rarity('epic')
     .glow(true)
-    .tooltip(Text.translate('item.modpack.nether_sigil.tooltip').gray())
+    .tooltip(Text.translate('item.starcrumbs.nether_sigil.tooltip').gray())
   // P11 L19: the rune between the steps of the sigil's sequenced assembly.
-  event.create('modpack:incomplete_nether_sigil')
+  event.create('starcrumbs:incomplete_nether_sigil')
     .texture('botania:item/rune_summer')
     .maxStackSize(1)
 })

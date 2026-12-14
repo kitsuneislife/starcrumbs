@@ -3,17 +3,17 @@
 // Littlestar lines stay at 50 characters or fewer (little-star.md).
 {
   // First join (D-254): said by Littlestar when the player lands on their own island.
-  "modpack.commons.born": { "en": "Home! Your neighbours are just across the sky.", "pt": "Lar! Seus vizinhos estão logo ali no céu." },
+  "starcrumbs.commons.born": { "en": "Home! Your neighbours are just across the sky.", "pt": "Lar! Seus vizinhos estão logo ali no céu." },
   // Plain chat hint right after, for friends who want one shared island.
-  "modpack.commons.share": {
+  "starcrumbs.commons.share": {
     "en": "This island is yours. To share a friend's instead: they run /skyblock invite <you>, then you run /skyblock leave and /skyblock accept <island>. Leaving drops what you carry here.",
     "pt": "Esta ilha é sua. Para dividir a de um amigo: ele usa /skyblock invite <você>, depois você usa /skyblock leave e /skyblock accept <ilha>. Ao sair, o que você carrega cai aqui."
   },
   // Co-op stages (D-260, tools/quests/coop.l25.jsonc). The bridge and the
   // lights speak through their album stickers (tools/album/album.jsonc).
-  "modpack.commons.coop_neighbours": { "en": "Knock knock! Hello, neighbours!", "pt": "Toc toc! Oi, vizinhos!" },
+  "starcrumbs.commons.coop_neighbours": { "en": "Knock knock! Hello, neighbours!", "pt": "Toc toc! Oi, vizinhos!" },
   // Nether link fix (D-258): action bar after a trip was moved to a portal of one's own.
-  "modpack.commons.portal_relinked": {
+  "starcrumbs.commons.portal_relinked": {
     "en": "Your portal led to a neighbour's; a Nether portal of your own opened here.",
     "pt": "Seu portal levava ao de um vizinho; um portal do Nether só seu se abriu aqui."
   }

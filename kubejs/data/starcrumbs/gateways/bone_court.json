@@ -1,0 +1,62 @@
+{
+  "size": "medium",
+  "color": "#7A2E3A",
+  "waves": [
+    {
+      "entities": [
+        { "entity": "irons_spellbooks:catacombs_zombie", "count": 4 },
+        { "entity": "irons_spellbooks:necromancer", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "irons_spellbooks:necromancer", "rolls": 1 }
+      ],
+      "max_wave_time": 2100,
+      "setup_time": 160
+    },
+    {
+      "entities": [
+        { "entity": "irons_spellbooks:cultist", "count": 3 },
+        { "entity": "irons_spellbooks:apothecarist", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "irons_spellbooks:apothecarist", "rolls": 1 }
+      ],
+      "max_wave_time": 2100,
+      "setup_time": 240
+    },
+    {
+      "entities": [
+        { "entity": "irons_spellbooks:cryomancer", "count": 1 },
+        { "entity": "irons_spellbooks:pyromancer", "count": 1 },
+        { "entity": "irons_spellbooks:archevoker", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "irons_spellbooks:archevoker", "rolls": 1 }
+      ],
+      "max_wave_time": 3200,
+      "setup_time": 240
+    },
+    {
+      "entities": [
+        { "entity": "irons_spellbooks:dead_king", "nbt": { "Tags": ["starcrumbs_gate_boss"], "PersistenceRequired": 1 } }
+      ],
+      "rewards": [
+        { "type": "gateways:entity_loot", "entity": "irons_spellbooks:dead_king", "rolls": 1 },
+        { "type": "gateways:experience", "experience": 250, "orb_size": 10 }
+      ],
+      "max_wave_time": 9600,
+      "setup_time": 300
+    }
+  ],
+  "rewards": [
+    { "type": "gateways:stack", "stack": { "item": "tconstruct:cobalt_ingot", "count": 6 } }
+  ],
+  "failures": [
+    { "type": "gateways:explosion", "strength": 2.0, "fire": false, "block_damage": false }
+  ],
+  "rules": {
+    "player_damage_only": false,
+    "spawn_range": 6,
+    "leash_range": 32
+  }
+}

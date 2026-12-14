@@ -1,5 +1,0 @@
-{
-  "type": "minecraft:min",
-  "argument1": "modpack:archipelago/terrain",
-  "argument2": { "type": "minecraft:add", "argument1": -0.5, "argument2": { "type": "moredfs:floor_mod", "numerator": { "type": "minecraft:y_clamped_gradient", "from_y": -64, "to_y": 320, "from_value": -64.0, "to_value": 320.0 }, "denominator": 16.0 } }
-}

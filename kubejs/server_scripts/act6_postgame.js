@@ -1,7 +1,7 @@
 // Act 6 post-game (P9 lote L10). Design: docs/knowledge/hub-endgame.md.
 //   The Monument: winning the Last Gate raises a purpur pillar crowned with a
 //     dragon head where the gate was opened, with a sign naming the team and day.
-//   The Ascension: an endless Gateways trial (data/modpack/gateways/ascension.json)
+//   The Ascension: an endless Gateways trial (data/starcrumbs/gateways/ascension.json)
 //     that calls back Ignis, the Netherite Monstrosity and the Harbinger. Every
 //     fifth wave cleared runs `/act6 ascend <summoner>`; the team's best run is
 //     its ascension, shown by `/act6 ascensions` and granted as stages.
@@ -17,15 +17,15 @@
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   let Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 
-  let ASCENSION_GATE = 'modpack:ascension'
+  let ASCENSION_GATE = 'starcrumbs:ascension'
   let WAVES_PER_TIER = 5
   let MAX_STAGE_TIER = 4
-  let BOSS_TAGS = ['modpack_last_gate', 'modpack_ascension']
+  let BOSS_TAGS = ['starcrumbs_last_gate', 'starcrumbs_ascension']
   let BOSS_TYPES = ['cataclysm:the_harbinger', 'cataclysm:ignis', 'cataclysm:netherite_monstrosity']
-  let SCALED_TAG = 'modpack_scaled'
+  let SCALED_TAG = 'starcrumbs_scaled'
   // Any boss a creature trial brings (creatures_bosses.js) carries this tag
   // and scales whatever its type (D-346).
-  let GATE_BOSS_TAG = 'modpack_gate_boss'
+  let GATE_BOSS_TAG = 'starcrumbs_gate_boss'
   let PARTY_RADIUS = 48
 
   let core = () => global.act6Core
@@ -133,8 +133,8 @@
       let line = component => `'${JSON.stringify(component)}'`
       let lines = [
         line({ text: `✦ ${safeName(team)} ✦`, color: 'dark_purple' }),
-        line({ translate: 'modpack.monument.sign.won' }),
-        line({ translate: 'modpack.monument.sign.day', with: [String(day)] }),
+        line({ translate: 'starcrumbs.monument.sign.won' }),
+        line({ translate: 'starcrumbs.monument.sign.day', with: [String(day)] }),
         line({ text: '' })
       ]
       run(`setblock ${spot.x} ${spot.y} ${spot.z + 1} minecraft:oak_wall_sign[facing=south]{front_text:{messages:[${lines.join(',')}],has_glowing_text:1b,color:"black"}}`)
@@ -154,8 +154,8 @@
     }
     let name = team == null ? summoner.getName().getString() : c.teamName(team)
     let spot = placeMonument(server, level, x, y, z, name, c.dayOf(server))
-    if (spot == null) summoner.tell(Text.translate('modpack.monument.blocked').gold())
-    else global.littleStar.say(summoner, 'modpack.monument.raised')
+    if (spot == null) summoner.tell(Text.translate('starcrumbs.monument.blocked').gold())
+    else global.littleStar.say(summoner, 'starcrumbs.monument.raised')
     return spot
   }
 
@@ -172,10 +172,10 @@
     let members = team == null ? [summoner] : team.getOnlineMembers()
     members.forEach(member => {
       giveAscensionStages(member, state.best)
-      c.title(server, member, { translate: 'modpack.ascension.title', with: [String(state.run)], color: 'light_purple', bold: true },
-        { translate: 'modpack.ascension.subtitle', with: [String(state.run * WAVES_PER_TIER)], color: 'yellow' })
+      c.title(server, member, { translate: 'starcrumbs.ascension.title', with: [String(state.run)], color: 'light_purple', bold: true },
+        { translate: 'starcrumbs.ascension.subtitle', with: [String(state.run * WAVES_PER_TIER)], color: 'yellow' })
     })
-    if (state.run == state.best) server.players.forEach(p => global.littleStar.say(p, 'modpack.ascension.broadcast', [name, String(state.run)]))
+    if (state.run == state.best) server.players.forEach(p => global.littleStar.say(p, 'starcrumbs.ascension.broadcast', [name, String(state.run)]))
     return state
   }
 
@@ -188,19 +188,19 @@
   function chronicleLines(server, player) {
     let c = core()
     let team = c.teamOf(player)
-    if (team == null) return [Text.translate('modpack.chronicle.no_team').gray()]
-    let out = [Text.translate('modpack.chronicle.header', c.teamName(team)).gold().bold()]
-    c.chronicleOf(server, team.getId()).forEach(line => out.push(Text.of('✦ ').gold().append(Text.translate(`modpack.chronicle.${line.key}`, String(line.day), line.who).white())))
+    if (team == null) return [Text.translate('starcrumbs.chronicle.no_team').gray()]
+    let out = [Text.translate('starcrumbs.chronicle.header', c.teamName(team)).gold().bold()]
+    c.chronicleOf(server, team.getId()).forEach(line => out.push(Text.of('✦ ').gold().append(Text.translate(`starcrumbs.chronicle.${line.key}`, String(line.day), line.who).white())))
     let state = ascensionOf(server, team.getId())
-    if (state.best > 0) out.push(Text.translate('modpack.ascension.line', String(state.best), String(state.total)).lightPurple())
+    if (state.best > 0) out.push(Text.translate('starcrumbs.ascension.line', String(state.best), String(state.total)).lightPurple())
     return out
   }
 
   function leaderboardLines(server) {
     let rows = leaderboard(server)
-    if (rows.length == 0) return [Text.translate('modpack.ascension.board.empty').gray()]
-    let out = [Text.translate('modpack.ascension.board.header').lightPurple().bold()]
-    rows.slice(0, 10).forEach((row, i) => out.push(Text.translate('modpack.ascension.board.row', String(i + 1), row.name, String(row.best), String(row.total))))
+    if (rows.length == 0) return [Text.translate('starcrumbs.ascension.board.empty').gray()]
+    let out = [Text.translate('starcrumbs.ascension.board.header').lightPurple().bold()]
+    rows.slice(0, 10).forEach((row, i) => out.push(Text.translate('starcrumbs.ascension.board.row', String(i + 1), row.name, String(row.best), String(row.total))))
     return out
   }
 
@@ -263,7 +263,7 @@
       },
       result: { item: 'gateways:gate_pearl' },
       gateway: ASCENSION_GATE
-    }).id('modpack:ascension')
+    }).id('starcrumbs:ascension')
   })
 
   // ---- Self test ----
@@ -304,10 +304,10 @@
     check('monument has a sign', () => String(level.getBlock(x, y, z + 1).id) == 'minecraft:oak_wall_sign')
     server.runCommandSilent(`fill ${x - 4} ${y - 1} ${z - 4} ${x + 4} ${y + 6} ${z + 4} minecraft:air`)
 
-    check('ascension recipe is loaded', () => server.getRecipeManager().byKey(new ResourceLocation('modpack', 'ascension')).isPresent())
+    check('ascension recipe is loaded', () => server.getRecipeManager().byKey(new ResourceLocation('starcrumbs', 'ascension')).isPresent())
     try {
       let GatewayRegistry = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')
-      check('ascension gateway is loaded', () => GatewayRegistry.INSTANCE.getValue(new ResourceLocation('modpack', 'ascension')) != null)
+      check('ascension gateway is loaded', () => GatewayRegistry.INSTANCE.getValue(new ResourceLocation('starcrumbs', 'ascension')) != null)
     } catch (err) {
       check(`ascension gateway lookup (${err})`, () => false)
     }

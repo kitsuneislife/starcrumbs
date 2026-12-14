@@ -12,10 +12,10 @@ A wild chest pays for the act of whoever opens it, and nothing from a later act:
 
 What counts as "later": the progression audit. `tools/audit/audit.ps1` reads every `wilds/<tier>_act<N>.json` (following its parts and tags) as a source of act N; any `expect` item that becomes reachable earlier is a skip and fails the gate [measured: 0 skips]. Saplings or flowers that the recipe graph reaches only later through Botania or Mystical Agriculture transmutation are wild-only goods, not later-act items, because none of them opens a key item early. Two plants were left out because they did: bamboo and sugar cane both make `createaddition:straw` (Act III) [measured].
 
-Optional mods (Supplementaries, Quark) reach the tables through item tags with `"required": false` entries (`kubejs/data/modpack/tags/items/wilds/{decor,garden,pantry}.json`): until L26 adds them the tags are empty and roll nothing.
+Optional mods (Supplementaries, Quark) reach the tables through item tags with `"required": false` entries (`kubejs/data/starcrumbs/tags/items/wilds/{decor,garden,pantry}.json`): until L26 adds them the tags are empty and roll nothing.
 
 ## Tables (D-282)
-`tools/wilds/build-loot.ps1` is the one source; it writes `kubejs/data/modpack/loot_tables/wilds/`. Edit the script, run it, then `packwiz refresh`, the smoke test with `-Dump` and the audit.
+`tools/wilds/build-loot.ps1` is the one source; it writes `kubejs/data/starcrumbs/loot_tables/wilds/`. Edit the script, run it, then `packwiz refresh`, the smoke test with `-Dump` and the audit.
 
 | Pool | Common | Rare | Epic |
 |---|---|---|---|
@@ -24,18 +24,18 @@ Optional mods (Supplementaries, Quark) reach the tables through item tags with `
 | Relic: common / rare / crown / nothing | 8 / 0 / 0 / 92 % | 15 / 6 / 0 / 79 % | 30 / 25 / 10 / 35 % |
 | Guide (chart in Act I; chart or wayfinder from Act II) | 4 % | 10 % | 20 % |
 
-`modpack:wilds/dig` is a one-item table for brushed suspicious blocks: a sherd, a wind feather or starglass shard, the relic disc or the globe pattern.
+`starcrumbs:wilds/dig` is a one-item table for brushed suspicious blocks: a sherd, a wind feather or starglass shard, the relic disc or the globe pattern.
 
 ## The swap (D-275, D-279)
 `kubejs/server_scripts/wilds_loot.js`, on a right click or a break of a container in the overworld more than 1000 blocks from 0,0:
 
 | Step | Rule |
 |---|---|
-| Which tables | Namespaces `integrated_villages` and `idas` (`WILD_NAMESPACES`; Dungeons Arise was not shipped, D-293), any id in `TIER_BY_ID`, and vanilla `minecraft:chests/*` and `minecraft:archaeology/*`. Others (this pack's `modpack`, Dimensional Dungeons, any new mod) are left alone; a new namespace is logged once with `console.info` so L29 can add it. |
+| Which tables | Namespaces `integrated_villages` and `idas` (`WILD_NAMESPACES`; Dungeons Arise was not shipped, D-293), any id in `TIER_BY_ID`, and vanilla `minecraft:chests/*` and `minecraft:archaeology/*`. Others (this pack's `starcrumbs`, Dimensional Dungeons, any new mod) are left alone; a new namespace is logged once with `console.info` so L29 can add it. |
 | Tier | `TIER_BY_ID` (explicit ids; **L29 fills it from L26's list**), then path patterns (`_treasure`, `_vault`, `_throne`, `_hoard` epic; `library`, `cartographer`, `_tomb`, `armorer`, `blacksmith`, `_armory` rare), else common. Fail closed: an unknown table never pays more than common. |
 | Act | The opener's team: 1 plus the act gate quests done in order (`act1_spark/smeltery`, `act2_smeltery/foundry`, `act3_slime_brass/seal`, `act4_nether/wakes`, `act5_blaze/gate`), floored by the stages `nether` (4), `blaze` (5) and `end` (6). |
-| Per player | A chest already on `modpack:wilds/<tier>_act<N>` is re-pointed to the next opener's act. Lootr rolls once per player from the table it has when that player first opens it, so friends in different acts each get their own act's loot. A plain vanilla container unpacks once. |
-| Brushed blocks | Always `modpack:wilds/dig` (one item; a chest table would log a warning and give only the first item). |
+| Per player | A chest already on `starcrumbs:wilds/<tier>_act<N>` is re-pointed to the next opener's act. Lootr rolls once per player from the table it has when that player first opens it, so friends in different acts each get their own act's loot. A plain vanilla container unpacks once. |
+| Brushed blocks | Always `starcrumbs:wilds/dig` (one item; a chest table would log a warning and give only the first item). |
 
 The first wild chest gives the stage `wilds_chest` and an action-bar line.
 
@@ -59,13 +59,13 @@ After FTB StoneBlock 4's dungeon compasses ([research](research/notes/2026-12-13
 
 | Guide | Use (overworld) | Becomes |
 |---|---|---|
-| Wayfinder (Village) | nearest `#modpack:wilds/villages` | a lodestone compass aimed at it, named "Wayfinder · Wild village" |
-| Wayfinder (Dungeon) | nearest `#modpack:wilds/dungeons` | the same, for a dungeon |
-| Weathered Chart | nearest `#modpack:wilds/landmarks` | an explorer map with a red X |
+| Wayfinder (Village) | nearest `#starcrumbs:wilds/villages` | a lodestone compass aimed at it, named "Wayfinder · Wild village" |
+| Wayfinder (Dungeon) | nearest `#starcrumbs:wilds/dungeons` | the same, for a dungeon |
+| Weathered Chart | nearest `#starcrumbs:wilds/landmarks` | an explorer map with a red X |
 
 - The search is `ServerLevel.findNearestMapStructure(tag, pos, 50, skipKnown = true)`, as the vanilla explorer maps: each guide points at a structure no guide has shown yet.
 - While a bound guide is held, the action bar shows "Wild village · 734 blocks"; within 32 blocks it says "You found it" once and gives the stages `wilds_arrived` and `wilds_arrived_<kind>`; all three kinds give `wilds_cartographer`. Going past 1000 blocks gives `wilds_far`.
-- Degrades gracefully: the structure tags (`kubejs/data/modpack/tags/worldgen/structure/wilds/`) list the Integrated tags as optional entries (`#integrated_villages:villages`, `#idas:common` and others) plus `#minecraft:village`. Without the mods the tag is empty, the guide says "Nothing of that kind is in reach yet" and stays in the hand.
+- Degrades gracefully: the structure tags (`kubejs/data/starcrumbs/tags/worldgen/structure/wilds/`) list the Integrated tags as optional entries (`#integrated_villages:villages`, `#idas:common` and others) plus `#minecraft:village`. Without the mods the tag is empty, the guide says "Nothing of that kind is in reach yet" and stays in the hand.
 - Act: a lodestone compass is iron (Act II), so the wayfinders roll only in Act II+ tables and are sold at the Market; the audit `expect`s them at Act II (`tools/audit/progression.d/l27.jsonc`). The chart becomes a filled map, which no recipe turns back into iron, so it rolls in every act [inferred from the recipe dump: no recipe takes a filled map except cloning].
 
 ## The `wilds` chapter (D-280)
@@ -76,13 +76,13 @@ After FTB StoneBlock 4's dungeon compasses ([research](research/notes/2026-12-13
 | The Wilds | checkmark | a Weathered Chart, xp |
 | Past the Horizon | stage `wilds_far` | 8 firework rockets, xp |
 | Finders Keepers | stage `wilds_chest` | xp |
-| Neighbours Afar | structure `#modpack:wilds/villages` | a bell, xp |
-| X Marks the Spot | structure `#modpack:wilds/landmarks` | globe banner pattern, xp |
-| Into the Deep | structure `#modpack:wilds/dungeons` | a name tag, xp |
+| Neighbours Afar | structure `#starcrumbs:wilds/villages` | a bell, xp |
+| X Marks the Spot | structure `#starcrumbs:wilds/landmarks` | globe banner pattern, xp |
+| Into the Deep | structure `#starcrumbs:wilds/dungeons` | a name tag, xp |
 | A Shelf of Souvenirs | checkmark (home with a story) | 4 item frames, xp |
-| Seeds of Elsewhere | a sapling from `#modpack:wilds/far_saplings` | bone meal, flower pots |
+| Seeds of Elsewhere | a sapling from `#starcrumbs:wilds/far_saplings` | bone meal, flower pots |
 | A Song from Far Away | any music disc | note blocks, xp |
-| Something for the Dealer | any relic (`#modpack:wilds/relics`) | xp |
+| Something for the Dealer | any relic (`#starcrumbs:wilds/relics`) | xp |
 | Heavy Is the Head | the crown | host trim template, xp |
 | Follow the Needle | stage `wilds_arrived` | a Weathered Chart, xp |
 | A Full Map | stage `wilds_cartographer` | wayfinder trim template, xp |

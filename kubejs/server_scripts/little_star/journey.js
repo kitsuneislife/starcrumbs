@@ -11,7 +11,7 @@
 // [island][beat] = 1. Recipients are the island members online when it fires.
 // Quest ids come from the generated quest_ids.js (priority 100).
 ;(() => {
-  let K = 'modpack.littlestar.journey.'
+  let K = 'starcrumbs.littlestar.journey.'
   // quest: 'chapter/quest' (as in tools/quests); line: one lang key.
   let BEATS = [
     { id: 'act1', quest: 'act1_spark/smeltery', line: 'act1' },

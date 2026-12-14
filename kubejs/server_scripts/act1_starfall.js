@@ -10,7 +10,7 @@
 // (act1_links.js), which feeds the Tinkers Experienced modifier.
 //
 // State: server.persistentData.starfall {night: last night rolled + 1}.
-// Scoreboard modpack_l11 mirrors it for console tests (tools/tests/act1.txt):
+// Scoreboard starcrumbs_l11 mirrors it for console tests (tools/tests/act1.txt):
 // #night is 1 while the sky can drop a star, #stars counts stars dropped.
 // Commands (permission 2): /act1 starfall <x> <y> <z> drops a star there;
 // /act1 selftest prints TEST PASS/FAIL lines for the L11 recipes.
@@ -19,7 +19,7 @@
 // == 1; phase 0 is the Slime Moon, 2 the Iron Tide, 4 the Arcane
 // Convergence) a clear night drops three stars on every team instead of the
 // coin flip. Teams hear about it that morning and again at dusk. #shower in
-// modpack_l11 is 1 while a shower night is on; state.warned holds the last
+// starcrumbs_l11 is 1 while a shower night is on; state.warned holds the last
 // warned day + 1.
 ;(function () {
   let SFTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
@@ -28,7 +28,7 @@
   let CHANCE = 0.5
   let NIGHT_FROM = 13000
   let NIGHT_TO = 22000
-  let STAR_TAG = 'modpack_fallen_star'
+  let STAR_TAG = 'starcrumbs_fallen_star'
   let SHOWER_PHASE = 1
   let SHOWER_STARS = 3
   let ticks = 0
@@ -40,8 +40,8 @@
   }
 
   function score(server, holder, value) {
-    server.runCommandSilent('scoreboard objectives add modpack_l11 dummy')
-    server.runCommandSilent(`scoreboard players set ${holder} modpack_l11 ${value}`)
+    server.runCommandSilent('scoreboard objectives add starcrumbs_l11 dummy')
+    server.runCommandSilent(`scoreboard players set ${holder} starcrumbs_l11 ${value}`)
   }
 
   function isStarNight(level) {
@@ -77,7 +77,7 @@
       run(`particle minecraft:flash ${cx} ${y + 1} ${cz} 0 0 0 0 1 force`)
       run(`playsound minecraft:entity.firework_rocket.twinkle_far ambient @a ${cx} ${y + 1} ${cz} 2 1.2`)
       run(`playsound minecraft:block.amethyst_block.chime ambient @a ${cx} ${y + 1} ${cz} 2 0.8`)
-      run(`summon minecraft:item ${cx} ${y + 1} ${cz} {Item:{id:"modpack:fallen_star",Count:1b},Glowing:1b,PickupDelay:20,Age:-12000s,Tags:["${STAR_TAG}"]}`)
+      run(`summon minecraft:item ${cx} ${y + 1} ${cz} {Item:{id:"starcrumbs:fallen_star",Count:1b},Glowing:1b,PickupDelay:20,Age:-12000s,Tags:["${STAR_TAG}"]}`)
       let stars = data(server)
       stars.putInt('stars', stars.getInt('stars') + 1)
       score(server, '#stars', stars.getInt('stars'))
@@ -103,7 +103,7 @@
     if (player == null || String(player.level.dimension) != 'minecraft:overworld') return
     if (!isStarNight(player.level)) return
     server.getPlayerList().getPlayers().forEach(member => {
-      if (teamId(member) == team) global.littleStar.say(member, 'modpack.act1.starfall.chat', [player.getName().getString()])
+      if (teamId(member) == team) global.littleStar.say(member, 'starcrumbs.act1.starfall.chat', [player.getName().getString()])
     })
     let spot = landingSpot(player)
     starfallAt(server, spot[0], spot[1], spot[2])
@@ -120,7 +120,7 @@
     // Morning warning on a shower day (P11-L17), once per day.
     if (level.getMoonPhase() == SHOWER_PHASE && level.getDayTime() % 24000 < 12000 && state.getInt('warned') != day + 1) {
       state.putInt('warned', day + 1)
-      overworldPlayers(server).forEach(p => global.littleStar.say(p, 'modpack.act1.shower.warn'))
+      overworldPlayers(server).forEach(p => global.littleStar.say(p, 'starcrumbs.act1.shower.warn'))
     }
     if (!starNight) return
     let night = day + 1
@@ -131,7 +131,7 @@
       let team = teamId(player)
       if (!teams[team]) teams[team] = []
       teams[team].push(player.getUuid())
-      if (shower) global.littleStar.say(player, 'modpack.act1.shower.start')
+      if (shower) global.littleStar.say(player, 'starcrumbs.act1.shower.start')
     })
     Object.keys(teams).forEach(team => {
       if (!shower && Math.random() >= CHANCE) return
@@ -177,15 +177,15 @@
     check('white sail takes canvas, not wool', () => uses('create:crafting/kinetics/white_sail', 'farmersdelight:canvas') && !uses('create:crafting/kinetics/white_sail', 'minecraft:white_wool'))
     check('rope pulley takes rope, not wool', () => uses('create:crafting/kinetics/rope_pulley', 'farmersdelight:rope') && !uses('create:crafting/kinetics/rope_pulley', 'minecraft:white_wool'))
     check('hose pulley takes canvas, not kelp', () => uses('create:crafting/kinetics/hose_pulley', 'farmersdelight:canvas') && !uses('create:crafting/kinetics/hose_pulley', 'minecraft:dried_kelp_block'))
-    check('fallen star bottles experience', () => has('modpack:act1/experience_from_fallen_star') && uses('modpack:act1/experience_from_fallen_star', 'modpack:fallen_star'))
-    check('algae composts', () => has('modpack:act1/organic_compost_from_algae'))
+    check('fallen star bottles experience', () => has('starcrumbs:act1/experience_from_fallen_star') && uses('starcrumbs:act1/experience_from_fallen_star', 'starcrumbs:fallen_star'))
+    check('algae composts', () => has('starcrumbs:act1/organic_compost_from_algae'))
     // Tinkers modifier recipes keep their inputs outside getIngredients(); the
     // audit dump shows three bottles o' enchanting, so presence is checked here.
     check('experienced modifier recipe is loaded', () => has('tconstruct:tools/modifiers/upgrade/experienced'))
     // P11-L17 (D-164): the Act 1 gate quest waits on this Tinkers advancement.
     check('smeltery gate advancement exists', () => server.getAdvancements().getAdvancement(new ResourceLocation('tconstruct:smeltery/structure')) != null)
     // P11-L17 (D-165): beetroot cuts into sugar on the board, with a knife.
-    check('beetroot cuts into sugar', () => has('modpack:seasons/sugar_from_beetroot') && uses('modpack:seasons/sugar_from_beetroot', 'minecraft:beetroot'))
+    check('beetroot cuts into sugar', () => has('starcrumbs:seasons/sugar_from_beetroot') && uses('starcrumbs:seasons/sugar_from_beetroot', 'minecraft:beetroot'))
     // P11-L17 (D-166, D-167): fish bones are Tinkers bones; the kama gathers
     // straw (FD knife tag) but is no cutting-board knife.
     check('fish bones are tinkers bones', () => inTag('tconstruct:bones', 'aquaculture:fish_bones'))

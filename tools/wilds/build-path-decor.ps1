@@ -1,13 +1,13 @@
 # Writes the roadside decorations of the wild paths (lote Q1, D-411,
 # docs/knowledge/wilds-paths.md) as structure templates: every entry of
-# tools/wilds/path-decor.jsonc becomes kubejs/data/modpack/structures/paths/<name>.nbt,
+# tools/wilds/path-decor.jsonc becomes kubejs/data/starcrumbs/structures/paths/<name>.nbt,
 # a gzipped NBT template (DataVersion 3465, Minecraft 1.20.1). Entries whose
 # name starts with "$" are shared block entity data, not templates.
 # Run after editing the spec, then `packwiz refresh`:
 #   pwsh tools/wilds/build-path-decor.ps1
 param(
   [string]$Spec = (Join-Path $PSScriptRoot 'path-decor.jsonc'),
-  [string]$Out = (Join-Path $PSScriptRoot '../../kubejs/data/modpack/structures/paths')
+  [string]$Out = (Join-Path $PSScriptRoot '../../kubejs/data/starcrumbs/structures/paths')
 )
 $ErrorActionPreference = 'Stop'
 $DataVersion = 3465

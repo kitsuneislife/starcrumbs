@@ -31,7 +31,7 @@
       "tasks": [ { "type": "gamestage", "stage": "lighthouse_visited" } ],
       "rewards": [
         { "type": "command", "command": "/kubejs stages add {p} lighthouse_keeper", "elevate": true, "silent": true },
-        { "type": "item", "item": "modpack:wild_chart" },
+        { "type": "item", "item": "starcrumbs:wild_chart" },
         { "type": "item", "item": "minecraft:bread", "count": 8 },
         { "type": "xp", "value": 30 }
       ]
@@ -60,7 +60,7 @@
         "pt": [ "Pise numa ilha a 2500 blocos do hub. Lá longe os faróis são só uma história que você conta." ]
       },
       "tasks": [ { "type": "gamestage", "stage": "wilds_far_shore" } ],
-      "rewards": [ { "type": "item", "item": "modpack:wild_chart", "count": 2 }, { "type": "xp", "value": 150 } ]
+      "rewards": [ { "type": "item", "item": "starcrumbs:wild_chart", "count": 2 }, { "type": "xp", "value": 150 } ]
     }
   ]
 }

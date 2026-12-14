@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/relic_rare",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "starcrumbs:relic_clockwork_heart", "weight": 1 },
+        { "type": "minecraft:item", "name": "starcrumbs:relic_moon_idol", "weight": 1 }
+      ]
+    }
+  ]
+}

@@ -14,9 +14,9 @@ difficulty normal
 act6 selftest
 
 # The Last Gate's final wave: the Harbinger, already awake, tagged by the gate.
-summon cataclysm:the_harbinger 8 200 8 {Is_Act:1b,NoAI:1b,Tags:["modpack_last_gate"]}
-execute if entity @e[type=cataclysm:the_harbinger,tag=modpack_last_gate] run say TEST PASS harbinger summons awake with the gate tag
-execute unless entity @e[type=cataclysm:the_harbinger,tag=modpack_last_gate] run say TEST FAIL harbinger did not summon
+summon cataclysm:the_harbinger 8 200 8 {Is_Act:1b,NoAI:1b,Tags:["starcrumbs_last_gate"]}
+execute if entity @e[type=cataclysm:the_harbinger,tag=starcrumbs_last_gate] run say TEST PASS harbinger summons awake with the gate tag
+execute unless entity @e[type=cataclysm:the_harbinger,tag=starcrumbs_last_gate] run say TEST FAIL harbinger did not summon
 kill @e[type=cataclysm:the_harbinger]
 
 # Island guard (kubejs/startup_scripts/act6_island_guard.js): a Cataclysm
@@ -37,17 +37,17 @@ scoreboard objectives add act6 dummy
 
 # Fair fights: a gate boss scales to the players around it (none online, so
 # solo: 60 % health) and is tagged so a chunk reload does not scale it again.
-summon cataclysm:the_harbinger 8 200 8 {Is_Act:1b,NoAI:1b,Tags:["modpack_last_gate"]}
-execute if entity @e[type=cataclysm:the_harbinger,tag=modpack_scaled] run say TEST PASS the last gate harbinger scales to the party
-execute unless entity @e[type=cataclysm:the_harbinger,tag=modpack_scaled] run say TEST FAIL the last gate harbinger was not scaled
+summon cataclysm:the_harbinger 8 200 8 {Is_Act:1b,NoAI:1b,Tags:["starcrumbs_last_gate"]}
+execute if entity @e[type=cataclysm:the_harbinger,tag=starcrumbs_scaled] run say TEST PASS the last gate harbinger scales to the party
+execute unless entity @e[type=cataclysm:the_harbinger,tag=starcrumbs_scaled] run say TEST FAIL the last gate harbinger was not scaled
 kill @e[type=cataclysm:the_harbinger]
-summon cataclysm:ignis 8 200 8 {NoAI:1b,Tags:["modpack_ascension"]}
-execute if entity @e[type=cataclysm:ignis,tag=modpack_scaled] run say TEST PASS an ascension ignis scales to the party
-execute unless entity @e[type=cataclysm:ignis,tag=modpack_scaled] run say TEST FAIL an ascension ignis was not scaled
+summon cataclysm:ignis 8 200 8 {NoAI:1b,Tags:["starcrumbs_ascension"]}
+execute if entity @e[type=cataclysm:ignis,tag=starcrumbs_scaled] run say TEST PASS an ascension ignis scales to the party
+execute unless entity @e[type=cataclysm:ignis,tag=starcrumbs_scaled] run say TEST FAIL an ascension ignis was not scaled
 kill @e[type=cataclysm:ignis]
 summon cataclysm:the_harbinger 8 200 8 {NoAI:1b}
-execute if entity @e[type=cataclysm:the_harbinger,tag=!modpack_scaled] run say TEST PASS a wild harbinger keeps its strength
-execute unless entity @e[type=cataclysm:the_harbinger,tag=!modpack_scaled] run say TEST FAIL a wild harbinger was scaled
+execute if entity @e[type=cataclysm:the_harbinger,tag=!starcrumbs_scaled] run say TEST PASS a wild harbinger keeps its strength
+execute unless entity @e[type=cataclysm:the_harbinger,tag=!starcrumbs_scaled] run say TEST FAIL a wild harbinger was scaled
 kill @e[type=cataclysm:the_harbinger]
 
 # Player commands: the board prints to the console; the chronicle needs a

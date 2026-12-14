@@ -13,7 +13,7 @@ ServerEvents.recipes(event => {
   event.shaped('minecraft:stonecutter', [' F ', 'SSS'], {
     F: 'minecraft:flint',
     S: 'minecraft:stone'
-  }).id('modpack:stonecutter_from_flint')
+  }).id('starcrumbs:stonecutter_from_flint')
 
   // Tinkers melts a stonecutter into an iron ingot; ours has no iron in it.
   event.remove({ id: 'tconstruct:smeltery/melting/metal/iron/ingot_1' })
@@ -24,17 +24,17 @@ ServerEvents.recipes(event => {
     result: { tag: 'forge:molten_iron', amount: 90 },
     temperature: 800,
     time: 60
-  }).id('modpack:melting/iron_from_rails_and_pistons')
+  }).id('starcrumbs:melting/iron_from_rails_and_pistons')
 
-  event.stonecutting('minecraft:gravel', 'minecraft:cobblestone').id('modpack:stonecutting/gravel_from_cobblestone')
-  event.stonecutting('minecraft:sand', 'minecraft:gravel').id('modpack:stonecutting/sand_from_gravel')
+  event.stonecutting('minecraft:gravel', 'minecraft:cobblestone').id('starcrumbs:stonecutting/gravel_from_cobblestone')
+  event.stonecutting('minecraft:sand', 'minecraft:gravel').id('starcrumbs:stonecutting/sand_from_gravel')
 
-  event.shapeless('2x minecraft:clay_ball', ['minecraft:mud', '#minecraft:sand']).id('modpack:clay_ball_from_mud')
+  event.shapeless('2x minecraft:clay_ball', ['minecraft:mud', '#minecraft:sand']).id('starcrumbs:clay_ball_from_mud')
 
   // A stone cauldron so the dripstone lava farm works before iron.
   event.shaped('minecraft:cauldron', ['S S', 'S S', 'SSS'], {
     S: 'minecraft:smooth_stone'
-  }).id('modpack:cauldron_from_smooth_stone')
+  }).id('starcrumbs:cauldron_from_smooth_stone')
   // Tinkers melts a cauldron into 7 iron ingots: with a stone cauldron that
   // would be free iron from the Melter.
   event.remove({ id: 'tconstruct:smeltery/melting/metal/iron/cauldron' })

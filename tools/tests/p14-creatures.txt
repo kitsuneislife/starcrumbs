@@ -23,7 +23,7 @@ fill 160 200 0 192 200 32 minecraft:air
 forceload remove 160 0 192 32
 # Tyros' home (D-347): Iron's Spells' Citadel generates in the Nether among
 # the bastions, so the Bestiary page can send players there.
-execute in minecraft:the_nether store success storage modpack:p14 citadel byte 1 run locate structure irons_spellbooks:citadel
+execute in minecraft:the_nether store success storage starcrumbs:p14 citadel byte 1 run locate structure irons_spellbooks:citadel
 @wait 100
-execute if data storage modpack:p14 {citadel:1b} run say TEST PASS the iron's citadel generates in the nether
-execute unless data storage modpack:p14 {citadel:1b} run say TEST FAIL no iron's citadel in the nether
+execute if data storage starcrumbs:p14 {citadel:1b} run say TEST PASS the iron's citadel generates in the nether
+execute unless data storage starcrumbs:p14 {citadel:1b} run say TEST FAIL no iron's citadel in the nether

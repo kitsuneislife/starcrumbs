@@ -8,8 +8,8 @@ execute if block 4 67 5 minecraft:polished_andesite run say TEST PASS p13-l24 hu
 execute unless block 4 67 5 minecraft:polished_andesite run say TEST FAIL p13-l24 hub floor is missing
 
 # Seed-independent sweep (kubejs/server_scripts/world_map.js): the Commons is
-# void within 1000 blocks, its sky is in the modpack:open_sky tag (checked
+# void within 1000 blocks, its sky is in the starcrumbs:open_sky tag (checked
 # here because the console rejects `execute if biome`), the Wilds beyond have
-# land, every land sample is in the modpack:wilds tag, and a generated island
+# land, every land sample is in the starcrumbs:wilds tag, and a generated island
 # chunk holds no forge:ores block.
 worldmap selftest

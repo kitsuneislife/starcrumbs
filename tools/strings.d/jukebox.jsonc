@@ -1,23 +1,23 @@
 // Wish Night and the Magic Jukebox (D-470 to D-476, docs/knowledge/jukebox.md;
 // kubejs/server_scripts/wish_night.js and jukebox.js). Disc names and her
 // first-play line per disc come from tools/jukebox/discs.jsonc. Lines under
-// modpack.littlestar.* are key moments (her bubble and voice, 50 chars max);
+// starcrumbs.littlestar.* are key moments (her bubble and voice, 50 chars max);
 // the others are quiet chat lines.
 {
-  "modpack.sky.moon.3": { "en": "Wish Night", "pt": "Noite dos Desejos" },
-  "modpack.sky.card.3": { "en": "Toss a star into water and wish", "pt": "Jogue uma estrela na água e peça" },
-  "modpack.littlestar.guide.sky.3": { "en": "Wish Night! Got a star for the water?", "pt": "Noite dos Desejos! Tem estrela pra água?" },
+  "starcrumbs.sky.moon.3": { "en": "Wish Night", "pt": "Noite dos Desejos" },
+  "starcrumbs.sky.card.3": { "en": "Toss a star into water and wish", "pt": "Jogue uma estrela na água e peça" },
+  "starcrumbs.littlestar.guide.sky.3": { "en": "Wish Night! Got a star for the water?", "pt": "Noite dos Desejos! Tem estrela pra água?" },
 
-  "modpack.littlestar.wish.dusk": { "en": "Thin moon! Toss a star in water and wish.", "pt": "Lua fininha! Joga uma estrela na água e pede." },
-  "modpack.littlestar.wish.sent": { "en": "Caught it! I'll carry it up for you.", "pt": "Peguei! Eu levo lá pra cima pra você." },
-  "modpack.littlestar.wish.granted": { "en": "The sky wrote back! Check your pockets.", "pt": "O céu respondeu! Olha nos bolsos." },
-  "modpack.littlestar.wish.granted_disc": { "en": "The sky wrote back with a song!", "pt": "O céu respondeu com uma música!" },
-  "modpack.wish.one_a_night": { "en": "One wish a night, or the sky gets greedy.", "pt": "Um desejo por noite, senão o céu fica guloso." },
+  "starcrumbs.littlestar.wish.dusk": { "en": "Thin moon! Toss a star in water and wish.", "pt": "Lua fininha! Joga uma estrela na água e pede." },
+  "starcrumbs.littlestar.wish.sent": { "en": "Caught it! I'll carry it up for you.", "pt": "Peguei! Eu levo lá pra cima pra você." },
+  "starcrumbs.littlestar.wish.granted": { "en": "The sky wrote back! Check your pockets.", "pt": "O céu respondeu! Olha nos bolsos." },
+  "starcrumbs.littlestar.wish.granted_disc": { "en": "The sky wrote back with a song!", "pt": "O céu respondeu com uma música!" },
+  "starcrumbs.wish.one_a_night": { "en": "One wish a night, or the sky gets greedy.", "pt": "Um desejo por noite, senão o céu fica guloso." },
 
-  "block.modpack.magic_jukebox": { "en": "Magic Jukebox", "pt": "Toca-Discos Mágico" },
-  "modpack.jukebox.tooltip": { "en": "Plays records. Littlestar dances to them.", "pt": "Toca discos. A Estrelinha dança junto." },
-  "modpack.jukebox.tooltip2": { "en": "Use a record on it; use it again to take it out.", "pt": "Use um disco nele; use de novo para tirar." },
-  "modpack.littlestar.jukebox.arrived": { "en": "The sky sent music! Place it, play it.", "pt": "O céu mandou música! Coloca e toca." },
-  "modpack.jukebox.gift.festival": { "en": "The festival band left you a record.", "pt": "A banda da festa deixou um disco pra vocês." },
-  "modpack.jukebox.gift.market": { "en": "A new record for the jukebox!", "pt": "Disco novo pro toca-discos!" }
+  "block.starcrumbs.magic_jukebox": { "en": "Magic Jukebox", "pt": "Toca-Discos Mágico" },
+  "starcrumbs.jukebox.tooltip": { "en": "Plays records. Littlestar dances to them.", "pt": "Toca discos. A Estrelinha dança junto." },
+  "starcrumbs.jukebox.tooltip2": { "en": "Use a record on it; use it again to take it out.", "pt": "Use um disco nele; use de novo para tirar." },
+  "starcrumbs.littlestar.jukebox.arrived": { "en": "The sky sent music! Place it, play it.", "pt": "O céu mandou música! Coloca e toca." },
+  "starcrumbs.jukebox.gift.festival": { "en": "The festival band left you a record.", "pt": "A banda da festa deixou um disco pra vocês." },
+  "starcrumbs.jukebox.gift.market": { "en": "A new record for the jukebox!", "pt": "Disco novo pro toca-discos!" }
 }

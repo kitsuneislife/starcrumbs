@@ -641,7 +641,7 @@
     {
       "key": "ember",
       "x": 9, "y": 9, "shape": "rsquare", "size": 1.5,
-      "icon": "modpack:wakening_ember",
+      "icon": "starcrumbs:wakening_ember",
       "deps": ["ignis", "amethyst_bronze", "cobalt_ingot", "piglin_trade"],
       "title": { "en": "The Wakening Ember", "pt": "A Brasa do Despertar" },
       "description": {
@@ -654,13 +654,13 @@
           "Faça a &6Brasa do Despertar&r. É a última ferramenta do ato, e o time só precisa de uma."
         ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:wakening_ember" } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:wakening_ember" } ],
       "rewards": [ { "type": "xp_levels", "value": 5 } ]
     },
     {
       "key": "wakes",
       "x": 11.5, "y": 9, "shape": "hexagon", "size": 2,
-      "icon": "modpack:blazing_heart",
+      "icon": "starcrumbs:blazing_heart",
       "deps": ["ember"],
       "title": { "en": "The Nether Wakes", "pt": "O Nether Desperta" },
       "description": {

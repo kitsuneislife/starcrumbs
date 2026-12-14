@@ -1,7 +1,7 @@
 // Act V Draconic Evolution (P10-L15): molten draconium, the fluid of the
-// Tinkers material modpack:draconium. Design: docs/knowledge/act5-blaze.md
+// Tinkers material starcrumbs:draconium. Design: docs/knowledge/act5-blaze.md
 // (Expansion, P10 L15), decisions D-145 to D-154. The material, melting and
-// casting are data and recipes (kubejs/data/modpack/tinkering,
+// casting are data and recipes (kubejs/data/starcrumbs/tinkering,
 // kubejs/server_scripts/act5_draconic.js); names in tools/strings.d/l15.jsonc.
 // Act VI (L16) builds on these exact ids.
 
@@ -27,7 +27,7 @@ global.act5DraconicRemoved = [
 StartupEvents.registry('fluid', event => {
   // No fluid block: like every molten metal it lives in tanks and casts, and a
   // placed pool of it would have no Tinkers behaviour.
-  event.create('modpack:molten_draconium')
+  event.create('starcrumbs:molten_draconium')
     .thickTexture(0x6A2C9E)
     .bucketColor(0x6A2C9E)
     .temperature(1300)

@@ -31,7 +31,7 @@
     {
       "key": "p14_sculptor",
       "x": 2, "y": 27, "shape": "circle",
-      "icon": "modpack:sculptor_call",
+      "icon": "starcrumbs:sculptor_call",
       "deps": ["act3_slime_brass/brass"],
       "title": { "en": "The Sculptor's Test", "pt": "O Desafio do Escultor" },
       "description": {
@@ -48,7 +48,7 @@
           "&7Você pode lutar com ele em vez disso; ele deixa uma peça do conjunto do geomante ou o cajado.&r"
         ]
       },
-      "tasks": [ { "type": "item", "item": "modpack:sculptor_call" } ],
+      "tasks": [ { "type": "item", "item": "starcrumbs:sculptor_call" } ],
       "rewards": [ { "type": "item", "item": "create:zinc_ingot", "count": 8 }, { "type": "xp_levels", "value": 3 } ]
     },
     {

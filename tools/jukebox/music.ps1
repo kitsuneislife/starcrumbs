@@ -174,7 +174,7 @@ foreach ($d in $data.discs) {
 
 $build = Join-Path $MusicDir 'build'
 $packDir = Join-Path $build $packName
-$soundDir = Join-Path $packDir 'assets/modpack/sounds/music'
+$soundDir = Join-Path $packDir 'assets/starcrumbs/sounds/music'
 $lyricsOut = Join-Path $build 'lyrics'
 New-Item -ItemType Directory -Force $soundDir, $lyricsOut | Out-Null
 
@@ -274,11 +274,11 @@ foreach ($song in $songs) {
 # Only the songs built this run and earlier ones still in music/build.
 $ids = @(Get-ChildItem $soundDir -Filter *.ogg | ForEach-Object BaseName | Sort-Object)
 $sounds = [ordered]@{}
-foreach ($id in $ids) { $sounds["music.$id"] = @{ sounds = @(@{ name = "modpack:music/$id"; stream = $true }) } }
-Set-Content (Join-Path $packDir 'assets/modpack/sounds.json') ($sounds | ConvertTo-Json -Depth 6) -Encoding utf8NoBOM
+foreach ($id in $ids) { $sounds["music.$id"] = @{ sounds = @(@{ name = "starcrumbs:music/$id"; stream = $true }) } }
+Set-Content (Join-Path $packDir 'assets/starcrumbs/sounds.json') ($sounds | ConvertTo-Json -Depth 6) -Encoding utf8NoBOM
 $mcmeta = @{ pack = @{ pack_format = 15; description = 'Starcrumbs: songs for the Magic Jukebox' } } | ConvertTo-Json -Depth 3
 Set-Content (Join-Path $packDir 'pack.mcmeta') $mcmeta -Encoding utf8NoBOM
-$icon = Join-Path $root 'kubejs/assets/modpack/textures/block/magic_jukebox_side.png'
+$icon = Join-Path $root 'kubejs/assets/starcrumbs/textures/block/magic_jukebox_side.png'
 if (Test-Path $icon) { Copy-Item $icon (Join-Path $packDir 'pack.png') -Force }
 $zip = Join-Path $build "$packName.zip"
 Remove-Item -LiteralPath $zip -ErrorAction SilentlyContinue

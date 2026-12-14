@@ -1,17 +1,17 @@
 // Script text of lote L9 (Act V power and the Market), merged by tools/build-quests.ps1.
 {
   // The Debris Board (kubejs/server_scripts/act5_forge_board.js).
-  "modpack.gateway.forge_board": { "en": "A win for your island on the Debris Board", "pt": "Uma vitória da sua ilha no Placar de Detritos" },
-  "modpack.act5.board.title": { "en": "Ancient Forge · wins per island", "pt": "Forja Ancestral · vitórias por ilha" },
-  "modpack.act5.board.empty": {
+  "starcrumbs.gateway.forge_board": { "en": "A win for your island on the Debris Board", "pt": "Uma vitória da sua ilha no Placar de Detritos" },
+  "starcrumbs.act5.board.title": { "en": "Ancient Forge · wins per island", "pt": "Forja Ancestral · vitórias por ilha" },
+  "starcrumbs.act5.board.empty": {
     "en": "No island has beaten the Forgemaster yet.",
     "pt": "Nenhuma ilha venceu o Mestre da Forja ainda."
   },
-  "modpack.act5.board.win": {
+  "starcrumbs.act5.board.win": {
     "en": "%s beat the Ancient Forge! Island %s has %s wins.",
     "pt": "%s venceu a Forja Ancestral! A ilha %s tem %s vitórias."
   },
-  "modpack.act5.board.no_island": {
+  "starcrumbs.act5.board.no_island": {
     "en": "Only players with an island count on the Debris Board.",
     "pt": "Só jogadores com ilha contam no Placar de Detritos."
   }

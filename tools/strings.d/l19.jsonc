@@ -1,10 +1,10 @@
 // Script text of lote L19 (P11, Act 3 review), merged by tools/build-quests.ps1.
 {
   // The sigil's transitional item (kubejs/startup_scripts/act3_items.js).
-  "item.modpack.incomplete_nether_sigil": { "en": "Incomplete Nether Sigil", "pt": "Sigilo do Nether Incompleto" },
+  "item.starcrumbs.incomplete_nether_sigil": { "en": "Incomplete Nether Sigil", "pt": "Sigilo do Nether Incompleto" },
 
   // Purpose tooltips (kubejs/client_scripts/act3_purpose.js, D-106).
-  "modpack.purpose.act3.nether_sigil": {
+  "starcrumbs.purpose.act3.nether_sigil": {
     "en": "Act 3: a rune of summer on a Create belt: a deployer adds a slimesteel ingot, a spout pours 360 mB of molten brass, a press seals it.",
     "pt": "Ato 3: uma runa do verão numa esteira do Create: um implantador põe um lingote de aço-de-slime, uma bica despeja 360 mB de latão derretido, uma prensa fecha."
   }

@@ -2,7 +2,7 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "name": "modpack:act4_advanced_easy",
+      "name": "starcrumbs:act4_advanced_easy",
       "rolls": 1,
       "entries": [
         { "type": "minecraft:item", "name": "minecraft:quartz", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } }] },

@@ -13,14 +13,14 @@
 // with /littlestar voice <mode> (any player), kept in player.persistentData.
 // Every new line the pack speaks to the player should go through say().
 ;(() => {
-  let CHANNEL = 'modpack_star'
+  let CHANNEL = 'starcrumbs_star'
   let MODES = ['full', 'simple', 'off']
   let TELL_AT = 8   // her line count at which she mentions the voice setting, once (after the hub greeting)
   // Only key moments get her bubble and voice: her own lines (onboarding, journey,
   // guide, rewards), stickers, and calls that pass opts.moment. Every other line
   // (the act and hub scripts: event follow-ups, broadcasts, season notes) is a
   // quiet chat line with her face, so hours of play never feel chatty.
-  let MOMENT_PREFIXES = ['modpack.onboarding.', 'modpack.littlestar.', 'modpack.rewards.']
+  let MOMENT_PREFIXES = ['starcrumbs.onboarding.', 'starcrumbs.littlestar.', 'starcrumbs.rewards.']
 
   function isMoment(key, o) {
     if (o.moment || o.sticker) return true
@@ -61,7 +61,7 @@
     if (o.sticker) {
       let s = stickerInfo(String(o.sticker))
       msg.sticker = String(o.sticker)
-      msg.icon = s ? String(s.icon) : 'modpack:fallen_star'
+      msg.icon = s ? String(s.icon) : 'starcrumbs:fallen_star'
     }
     player.sendData(CHANNEL, msg)
     if (!o.quiet) lastLine[String(player.getUuid())] = Date.now()
@@ -82,7 +82,7 @@
         pd.putInt('littleStarSaid', said)
         if (said >= TELL_AT) {
           pd.putBoolean('littleStarVoiceTold', true)
-          send(player, 'modpack.littlestar.voice.tip', [], {})
+          send(player, 'starcrumbs.littlestar.voice.tip', [], {})
         }
       }
     } catch (err) {
@@ -100,7 +100,7 @@
         let player = ctx.source.getPlayerOrException()
         player.persistentData.putString('littleStarVoice', mode)
         player.persistentData.putBoolean('littleStarVoiceTold', true)
-        say(player, `modpack.littlestar.voice.${mode}`)
+        say(player, `starcrumbs.littlestar.voice.${mode}`)
         return 1
       }))
     })

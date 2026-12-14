@@ -1,6 +1,6 @@
 // Littlestar's speech bubble, voice and sticker toast, on the client
 // (docs/knowledge/little-star.md).
-// The server sends a line (little_star/core.js, channel modpack_star); here it
+// The server sends a line (little_star/core.js, channel starcrumbs_star); here it
 // is typed out in a bubble under the sky window with her chime voice: one
 // syllable every second letter, never the same twice in a row, the note moving
 // along a pentatonic scale from word to word (so she hums, never off-key),
@@ -17,15 +17,15 @@
 // under the coin and star counter (server_scripts/sky_hud.js).
 // The bubble and the card pause while a screen is open or the HUD is hidden.
 // Sounds play in the Voice/Speech category, so that slider is her volume.
-// Sounds: kubejs/assets/modpack/sounds.json, rendered by tools/sound/build.sh.
+// Sounds: kubejs/assets/starcrumbs/sounds.json, rendered by tools/sound/build.sh.
 ;(() => {
   let SoundEvent = Java.loadClass('net.minecraft.sounds.SoundEvent')
   let SoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
   let ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   let Minecraft = Java.loadClass('net.minecraft.client.Minecraft')
   let I18n = Java.loadClass('net.minecraft.client.resources.language.I18n')
-  let FACE = new ResourceLocation('modpack', 'textures/font/star_face.png')
-  let STICKER = new ResourceLocation('modpack', 'textures/gui/album/sticker.png')
+  let FACE = new ResourceLocation('starcrumbs', 'textures/font/star_face.png')
+  let STICKER = new ResourceLocation('starcrumbs', 'textures/gui/album/sticker.png')
 
   let SYLLABLES = ['ti', 'na', 'lu', 'pi']
   let SCALE = [-5, -3, 0, 2, 4, 7, 9]     // pentatonic, in semitones from G5
@@ -55,7 +55,7 @@
   let sneaking = false
 
   function sound(name) {
-    if (!sounds[name]) sounds[name] = SoundEvent.createVariableRangeEvent(new ResourceLocation('modpack', `star.${name}`))
+    if (!sounds[name]) sounds[name] = SoundEvent.createVariableRangeEvent(new ResourceLocation('starcrumbs', `star.${name}`))
     return sounds[name]
   }
 
@@ -91,7 +91,7 @@
   }
 
   function titleOf(key) {
-    let k = `modpack.album.${key}.title`
+    let k = `starcrumbs.album.${key}.title`
     if (I18n.exists(k)) return I18n.get(k)
     // No title key yet: show the sticker key as words ("wish_caught" -> "Wish caught").
     let words = String(key).replace(/_/g, ' ')
@@ -107,7 +107,7 @@
   // Her line in chat, after her face glyph; plain if the styled copy fails.
   function record(comp) {
     try {
-      let line = Text.of('').append(Text.of({ text: '\ue002', font: 'modpack:hud', color: '#ffffff' })).append(Text.of(' '))
+      let line = Text.of('').append(Text.of({ text: '\ue002', font: 'starcrumbs:hud', color: '#ffffff' })).append(Text.of(' '))
       line.append(comp.copy().color(parseInt(CHAT_INK.substring(1), 16)))
       Client.player.tell(line)
     } catch (err) {
@@ -259,7 +259,7 @@
       left -= l.length + 1
     }
     // Her name on a small tab above the bubble.
-    let name = Text.translate('modpack.littlestar.name').getString()
+    let name = Text.translate('starcrumbs.littlestar.name').getString()
     let nw = Client.font.width(name) + 6
     g.fill(x + w - nw - 6, y - 9, x + w - 6, y + 1, edge)
     drawText(g, name, x + w - nw - 3, y - 7, argb(NAME_INK, alpha))
@@ -307,12 +307,12 @@
     pose.popPose()
     g.renderItem(Item.of(toast.icon), x + 8, y + 6)
     let tx = x + 32
-    drawText(g, Text.translate('modpack.littlestar.toast').getString(), tx, y + 6, argb(EDGE, 1))
+    drawText(g, Text.translate('starcrumbs.littlestar.toast').getString(), tx, y + 6, argb(EDGE, 1))
     let title = Client.font.plainSubstrByWidth(toast.title, w - 32 - 6)
     drawText(g, title, tx, y + 16, argb(INK, 1))
   }
 
-  NetworkEvents.dataReceived('modpack_star', event => {
+  NetworkEvents.dataReceived('starcrumbs_star', event => {
     try {
       let d = event.data
       let args = []

@@ -36,15 +36,15 @@
       !creaturesMoobloomSeason('AUTUMN') && !creaturesMoobloomSeason('WINTER'))
 
     CREATURES_MELTING.forEach(m =>
-      check(`${m.id} melting recipe is loaded`, () => recipe(`modpack:entity_melting/creatures/${m.id}`)))
-    check('wrought chamber pearl recipe is loaded', () => recipe('modpack:act3/gate_wrought_chamber'))
-    check('frozen throne pearl recipe is loaded', () => recipe('modpack:act3/gate_frozen_throne'))
+      check(`${m.id} melting recipe is loaded`, () => recipe(`starcrumbs:entity_melting/creatures/${m.id}`)))
+    check('wrought chamber pearl recipe is loaded', () => recipe('starcrumbs:act3/gate_wrought_chamber'))
+    check('frozen throne pearl recipe is loaded', () => recipe('starcrumbs:act3/gate_frozen_throne'))
     check('mutant skeleton armor recipes are gone', () =>
       ['arms', 'boots', 'chestplate', 'leggings', 'rib_cage'].every(p => !recipe(`mutantmonsters:mutant_skeleton_${p}`)))
     // P14 boss trials (creatures_bosses.js, D-340 to D-346).
     Object.keys(CREATURES_BOSS_GATES).forEach(g =>
       check(`${g} pearl recipe is loaded`, () => recipe(CREATURES_BOSS_GATES[g].id)))
-    check('sculptor call recipe is loaded', () => recipe('modpack:act3/sculptor_call'))
+    check('sculptor call recipe is loaded', () => recipe('starcrumbs:act3/sculptor_call'))
     // The Commons sky between homes is void: no room for the Sculptor there.
     check('the sculptor is not called over the void', () =>
       !creaturesSculptorRoom(server.overworld(), 64.5, 100, 64.5))
@@ -74,7 +74,7 @@
     try {
       let creaturesGateways = Java.loadClass('dev.shadowsoffire.gateways.gate.GatewayRegistry')
       ;['wrought_chamber', 'frozen_throne'].concat(Object.keys(CREATURES_BOSS_GATES)).forEach(g =>
-        check(`${g} gateway is loaded`, () => creaturesGateways.INSTANCE.getValue(new ResourceLocation('modpack', g)) != null))
+        check(`${g} gateway is loaded`, () => creaturesGateways.INSTANCE.getValue(new ResourceLocation('starcrumbs', g)) != null))
     } catch (err) {
       check(`gateway lookup (${err})`, () => false)
     }

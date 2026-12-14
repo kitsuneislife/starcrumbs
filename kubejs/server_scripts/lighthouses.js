@@ -371,7 +371,7 @@
     let pd = player.persistentData
     if (pd.getInt('lighthouseShowerNight') == night) return
     pd.putInt('lighthouseShowerNight', night)
-    player.tell(Text.translate('modpack.lighthouse.shower').aqua())
+    player.tell(Text.translate('starcrumbs.lighthouse.shower').aqua())
     // A function per star, so each callback keeps its own delay (Rhino's
     // loop `let` is not a fresh binding per iteration).
     let fall = delay => server.scheduleInTicks(delay, () => {
@@ -393,7 +393,7 @@
     let server = player.getServer()
     let spot = landingFor(server, site)
     if (spot == null) {
-      player.setStatusMessage(Text.translate('modpack.lighthouse.searching').yellow())
+      player.setStatusMessage(Text.translate('starcrumbs.lighthouse.searching').yellow())
       return false
     }
     let name = player.username
@@ -405,7 +405,7 @@
     server.scheduleInTicks(2, () => {
       run(server, `particle minecraft:end_rod ${x} ${spot.y + 1} ${z} 0.5 1 0.5 0.03 50`)
       run(server, `playsound minecraft:block.amethyst_block.chime block @a ${x} ${spot.y} ${z} 1.5 0.9`)
-      player.setStatusMessage(Text.translate('modpack.lighthouse.arrived', Text.translate(`modpack.lighthouse.name.${site.key}`)).gold())
+      player.setStatusMessage(Text.translate('starcrumbs.lighthouse.arrived', Text.translate(`starcrumbs.lighthouse.name.${site.key}`)).gold())
     })
     stage(player, 'lighthouse_trip')
     stage(player, `lighthouse_${site.key}`)
@@ -441,7 +441,7 @@
           checkQuests(player)
         }
         if (player.stages.has('lighthouse_keeper') && stage(player, 'lighthouse_told') && global.littleStar && global.littleStar.say) {
-          global.littleStar.say(player, 'modpack.lighthouse.star.unlocked', [], { moment: true })
+          global.littleStar.say(player, 'starcrumbs.lighthouse.star.unlocked', [], { moment: true })
         }
       } catch (err) {
         console.warn(`lighthouses: sweep failed for ${player.username}: ${err}`)
@@ -560,7 +560,7 @@
     let pos = event.block.pos
     if (global.lighthouseAt(pos.x, pos.y, pos.z, 0) == null || isOp(event.player)) return
     event.cancel()
-    if (event.player != null) event.player.setStatusMessage(Text.translate('modpack.lighthouse.protected').gold())
+    if (event.player != null) event.player.setStatusMessage(Text.translate('starcrumbs.lighthouse.protected').gold())
   })
 
   BlockEvents.placed(event => {
@@ -568,7 +568,7 @@
     let pos = event.block.pos
     if (global.lighthouseAt(pos.x, pos.y, pos.z, PLACE_MARGIN) == null || isOp(event.entity)) return
     event.cancel()
-    if (event.entity != null && event.entity.isPlayer()) event.entity.setStatusMessage(Text.translate('modpack.lighthouse.protected').gold())
+    if (event.entity != null && event.entity.isPlayer()) event.entity.setStatusMessage(Text.translate('starcrumbs.lighthouse.protected').gold())
   })
 
   BlockEvents.rightClicked(event => {
@@ -584,7 +584,7 @@
       if (!player.stages.has('lighthouse_keeper')) {
         stage(player, 'lighthouse_visited')
         checkQuests(player)
-        if (main) player.setStatusMessage(Text.translate('modpack.lighthouse.locked').yellow())
+        if (main) player.setStatusMessage(Text.translate('starcrumbs.lighthouse.locked').yellow())
         return                                       // the menu still opens: the way back
       }
       event.cancel()

@@ -2,7 +2,7 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "name": "modpack:act3_basic_easy",
+      "name": "starcrumbs:act3_basic_easy",
       "rolls": 1,
       "entries": [
         { "type": "minecraft:item", "name": "minecraft:raw_copper_block", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },

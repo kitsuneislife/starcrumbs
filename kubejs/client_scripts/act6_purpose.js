@@ -47,31 +47,31 @@
     [['draconicevolution:wyvern_crafting_injector', 'draconicevolution:awakened_crafting_injector'], 'injector', true, false],
     ['draconicevolution:chaotic_crafting_injector', 'chaotic_injector', true, false],
     [['draconicevolution:reactor_core', 'draconicevolution:reactor_stabilizer', 'draconicevolution:reactor_injector'], 'reactor', false, true],
-    ['modpack:molten_awakened_draconium_bucket', 'molten', true, false]
+    ['starcrumbs:molten_awakened_draconium_bucket', 'molten', true, false]
   ]
   let REACTOR_PARTS = ['draconicevolution:reactor_prt_stab_frame', 'draconicevolution:reactor_prt_in_rotor',
     'draconicevolution:reactor_prt_out_rotor', 'draconicevolution:reactor_prt_rotor_full', 'draconicevolution:reactor_prt_focus_ring']
   // The two finale pearls: a gray line with the Fellowship rule.
-  let FINALE_GATES = ['modpack:last_gate', 'modpack:ascension']
+  let FINALE_GATES = ['starcrumbs:last_gate', 'starcrumbs:ascension']
 
   ItemEvents.tooltip(event => {
-    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`modpack.purpose.act6.${LOCKED[item]}`).gold()))
-    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`modpack.purpose.act6.${USED_FOR[item]}`).darkAqua()))
+    Object.keys(LOCKED).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act6.${LOCKED[item]}`).gold()))
+    Object.keys(USED_FOR).forEach(item => event.add(item, Text.translate(`starcrumbs.purpose.act6.${USED_FOR[item]}`).darkAqua()))
     DRACONIC.forEach(t => {
-      let lines = [Text.translate(`modpack.purpose.act6.${t[1]}`).gold()]
-      if (t[2]) lines.push(Text.translate(`modpack.purpose.act6.${t[1]}.use`).darkAqua())
-      if (t[3]) lines.push(Text.translate(`modpack.purpose.act6.${t[1]}.how`).gray())
+      let lines = [Text.translate(`starcrumbs.purpose.act6.${t[1]}`).gold()]
+      if (t[2]) lines.push(Text.translate(`starcrumbs.purpose.act6.${t[1]}.use`).darkAqua())
+      if (t[3]) lines.push(Text.translate(`starcrumbs.purpose.act6.${t[1]}.how`).gray())
       event.add(t[0], lines)
     })
-    event.add(REACTOR_PARTS, Text.translate('modpack.purpose.act6.reactor_part').darkAqua())
+    event.add(REACTOR_PARTS, Text.translate('starcrumbs.purpose.act6.reactor_part').darkAqua())
     event.addAdvanced('gateways:gate_pearl', (item, advanced, text) => {
       let tag = item.nbt
       if (tag == null || FINALE_GATES.indexOf(String(tag.getString('gateway'))) < 0) return
-      text.add(Text.translate('modpack.purpose.act6.fellowship').gray())
+      text.add(Text.translate('starcrumbs.purpose.act6.fellowship').gray())
     })
   })
 
   JEIEvents.information(event => {
-    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`modpack.jei.act6.${key}`)]))
+    Object.keys(INFO).forEach(key => event.addItem(INFO[key], [Text.translate(`starcrumbs.jei.act6.${key}`)]))
   })
 })()

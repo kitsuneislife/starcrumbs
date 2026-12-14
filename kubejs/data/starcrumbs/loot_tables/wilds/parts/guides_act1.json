@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/guides_act1",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "starcrumbs:wild_chart", "weight": 1 }
+      ]
+    }
+  ]
+}

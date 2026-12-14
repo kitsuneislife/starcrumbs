@@ -1,12 +1,12 @@
 name = "Starcrumbs"
 author = "kitsuneislife"
-version = "0.2.0"
+version = "0.2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4a745671f144ab344a8c4f09f61a776c50e90dc94238668236e1ccd439ec4fbd"
+hash = "a7c14e74eaa18a11d9bb726f52a42f46bd63e8dbfee15b8235999d208a94fda2"
 
 [versions]
 forge = "47.4.29"

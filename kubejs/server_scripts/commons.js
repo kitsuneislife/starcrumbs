@@ -70,7 +70,7 @@
   function stage(player, name) {
     if (player.stages.has(name)) return
     player.stages.add(name)
-    if (SPOKEN[name]) global.littleStar.say(player, `modpack.commons.${name}`)
+    if (SPOKEN[name]) global.littleStar.say(player, `starcrumbs.commons.${name}`)
     try {
       Java.loadClass('dev.ftb.mods.ftbquests.quest.task.StageTask').checkStages(player)
     } catch (err) {
@@ -172,8 +172,8 @@
       console.warn(`commons: island ${team.getName()} at ${c.getX()} ${c.getZ()} lies past the Commons (D-253: 24 to 29 teams fit)`)
     }
     if (!speak) return true
-    global.littleStar.say(player, 'modpack.commons.born')
-    player.tell(Text.translate('modpack.commons.share').gray())
+    global.littleStar.say(player, 'starcrumbs.commons.born')
+    player.tell(Text.translate('starcrumbs.commons.share').gray())
     return true
   }
 
@@ -194,7 +194,7 @@
     entry.going = true
     entry.due = now(server) + GO_DELAY
     player.persistentData.putBoolean(LEAVING_KEY, true)
-    global.littleStar.say(player, 'modpack.onboarding.hub.off')
+    global.littleStar.say(player, 'starcrumbs.onboarding.hub.off')
   }
 
   PlayerEvents.loggedIn(event => {

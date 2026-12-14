@@ -1,11 +1,11 @@
 // Finale (P7): the Fellowship, the Last Gate and the epilogue. The gate is a
-// Gateways trial (kubejs/data/modpack/gateways/last_gate.json); the credits and
+// Gateways trial (kubejs/data/starcrumbs/gateways/last_gate.json); the credits and
 // the chronicle book come from kubejs/server_scripts/act6_end.js.
 // Design: docs/knowledge/act6-end.md.
 {
   "key": "finale",
   "order": 30,
-  "icon": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}",
+  "icon": "gateways:gate_pearl{gateway:\"starcrumbs:last_gate\"}",
   "title": { "en": "Finale", "pt": "Final" },
   "subtitle": { "en": "The story you lived together", "pt": "A história que vocês viveram juntos" },
   "quests": [

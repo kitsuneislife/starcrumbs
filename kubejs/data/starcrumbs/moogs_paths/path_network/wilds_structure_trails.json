@@ -1,0 +1,11 @@
+{
+  "path_type": "starcrumbs:trail_meadow",
+  "biomes": "#starcrumbs:wilds",
+  "structure_sets": ["starcrumbs:meadow_roadside", "starcrumbs:signs_oak", "starcrumbs:pebbles"],
+  "feature_decorator_sets": ["starcrumbs:grass_tufts"],
+  "bush_decorator_sets": ["starcrumbs:leaf_bushes"],
+  "origin": {
+    "structure_set": ["idas:idas_common", "idas:idas_rare", "idas:idas_small"],
+    "path_count": 2
+  }
+}

@@ -43,7 +43,7 @@
     ]
   },
   "ignore_recipes": {
-    "modpack:act3/gate_wrought_chamber": "Act 3 gate pearl (iron blocks, brass, slimesteel): it summons only the Ferrous Wroughtnaut, whose loot is its helm, iron blocks and brass, all act 3 or earlier",
-    "modpack:act3/gate_frozen_throne": "Act 3 gate pearl (blue ice, snow, a winter iceologer's totem): it summons strays and the Frostmaw, whose loot is zinc, blue ice and powder snow, all act 3"
+    "starcrumbs:act3/gate_wrought_chamber": "Act 3 gate pearl (iron blocks, brass, slimesteel): it summons only the Ferrous Wroughtnaut, whose loot is its helm, iron blocks and brass, all act 3 or earlier",
+    "starcrumbs:act3/gate_frozen_throne": "Act 3 gate pearl (blue ice, snow, a winter iceologer's totem): it summons strays and the Frostmaw, whose loot is zinc, blue ice and powder snow, all act 3"
   }
 }

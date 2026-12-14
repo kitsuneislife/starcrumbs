@@ -11,14 +11,14 @@ The chapter `seasons_kitchen` (order 21, `tools/quests/seasons_kitchen.jsonc`) s
 | Does | How |
 |---|---|
 | Reads the season | `SeasonHelper.getSeasonState(overworld)` from Serene Seasons |
-| Announces a new season | title and chat line from `modpack.almanac.<season>.*` (tools/strings.d/l5.jsonc) |
+| Announces a new season | title and chat line from `starcrumbs.almanac.<season>.*` (tools/strings.d/l5.jsonc) |
 | Warns before winter | at late autumn (sub-season 8, eight days before winter): "Before the frost" |
 | Season stages | each player holds exactly one of `season_spring`, `season_summer`, `season_autumn`, `season_winter` |
 | Festival stage | `festival_<season>` for players whose FTB team has not held this season's festival |
 | Records festivals | `FTBQuestsEvents.completed` on the four festival quest ids saves team id and season serial, and takes the stage back |
-| Test hook | scoreboard `modpack_almanac`: `#season` 0-3, `#sub` 0-11, `#serial` |
+| Test hook | scoreboard `starcrumbs_almanac`: `#season` 0-3, `#sub` 0-11, `#serial` |
 
-State lives in `server.persistentData.almanac` (`season`, `sub`, `serial`, `festivals` {team id: serial}). The first reading of a new world is not announced. The festival quest ids are hard-coded (SHA-256 of `modpack:quest/seasons_kitchen/festival_<season>`): renaming those keys breaks the script.
+State lives in `server.persistentData.almanac` (`season`, `sub`, `serial`, `festivals` {team id: serial}). The first reading of a new world is not announced. The festival quest ids are hard-coded (SHA-256 of `starcrumbs:quest/seasons_kitchen/festival_<season>`): renaming those keys breaks the script.
 
 ## Quests
 
@@ -73,7 +73,7 @@ Out of season every crop still grows at one sixth of the speed (D-050); glass wi
 
 ## Review (P11, L17)
 Reviewed with Act 1 on 2026-12-13 ([act1-spark.md](act1-spark.md#review-p11-l17), [research note](research/notes/2026-12-13-p11-l17-act1-review.md)).
-- **The Harvest Supper was out of reach (D-165).** It needs four sugar and three apples; Act 1 sugar came only from witches and rare lockboxes, apples only from oak leaves. Now beetroot (autumn) cuts into one sugar on the cutting board with a knife or the Tinkers dagger (`modpack:seasons/sugar_from_beetroot` in `seasons_kitchen.js`; Slice & Dice copies it for the slicer), and fishing boxes roll 1 to 2 apples (weight 3). The festival text names both sources.
+- **The Harvest Supper was out of reach (D-165).** It needs four sugar and three apples; Act 1 sugar came only from witches and rare lockboxes, apples only from oak leaves. Now beetroot (autumn) cuts into one sugar on the cutting board with a knife or the Tinkers dagger (`starcrumbs:seasons/sugar_from_beetroot` in `seasons_kitchen.js`; Slice & Dice copies it for the slicer), and fishing boxes roll 1 to 2 apples (weight 3). The festival text names both sources.
 - **New optional quest *sugar_beet*** (8,-4, after *first_autumn* and *cutting_board*): four sugar, rewarded with three apples.
 - **Text.** *cutting_board* names tree bark (an axe on a log placed on the board) for compost and paper; *rich_soil* no longer promises mushrooms before Act III; *dagger* mentions the kama.
 - **Tags.** The Tinkers kama joins `farmersdelight:tools/knives` for straw only (D-167); fish bones join `tconstruct:bones` (D-166).

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "name": "starcrumbs:wilds/epic_act5/supplies",
+      "rolls": { "min": 4, "max": 5 },
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/supplies_act5", "weight": 1 }
+      ]
+    },
+    {
+      "name": "starcrumbs:wilds/epic_act5/goods",
+      "rolls": { "min": 3, "max": 4 },
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/garden", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/pantry", "weight": 2 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/decor", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/curios", "weight": 3 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/trims", "weight": 1 }
+      ]
+    },
+    {
+      "name": "starcrumbs:wilds/epic_act5/relic",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/relic_common", "weight": 30 },
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/relic_rare", "weight": 25 },
+        { "type": "minecraft:item", "name": "starcrumbs:relic_drift_crown", "weight": 10 },
+        { "type": "minecraft:empty", "weight": 35 }
+      ]
+    },
+    {
+      "name": "starcrumbs:wilds/epic_act5/guide",
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "starcrumbs:wilds/parts/guides", "weight": 20 },
+        { "type": "minecraft:empty", "weight": 80 }
+      ]
+    }
+  ]
+}

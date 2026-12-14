@@ -41,7 +41,7 @@ ServerEvents.recipes(event => {
       entity: Array.isArray(m.entity) ? { types: m.entity } : { type: m.entity },
       result: m.result,
       damage: m.damage
-    }).id(`modpack:entity_melting/creatures/${m.id}`)
+    }).id(`starcrumbs:entity_melting/creatures/${m.id}`)
   })
 })
 

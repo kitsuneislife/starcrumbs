@@ -4,6 +4,12 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-14
+The pack's own items now show the mod name Starcrumbs. Worlds from 0.2.0 or older lose those items and quest progress: start a new world.
+
+### Changed
+- The pack's namespace is `starcrumbs` instead of `modpack` for every item, block, tag, loot table, gateway and quest (D-524).
+
 ## [0.2.0] - 2026-12-14
 Smoother and ready for friends: optimization pass, Luxium lighting, Skyblock as the default world type, internet LAN with e4mc, and the Prism instance named with its version and the star icon. Existing 0.1.0 worlds keep working; re-import the zip to get the new name, icon and Java flags.
 

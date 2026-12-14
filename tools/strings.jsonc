@@ -1,130 +1,130 @@
 // Text shown by KubeJS scripts (chat and action bar), in English and Portuguese.
-// tools/build-quests.ps1 merges it into kubejs/assets/modpack/lang.
+// tools/build-quests.ps1 merges it into kubejs/assets/starcrumbs/lang.
 {
-  "modpack.nether.sealed": {
+  "starcrumbs.nether.sealed": {
     "en": "The portal will not take. The Nether stays sealed until a Nether Sigil breaks the seal (Act III).",
     "pt": "O portal não acende. O Nether fica selado até um Sigilo do Nether romper o selo (Ato III)."
   },
-  "modpack.nether.unsealed": {
+  "starcrumbs.nether.unsealed": {
     "en": "The seal breaks. The Nether is open to your island!",
     "pt": "O selo se rompeu. O Nether está aberto para a ilha!"
   },
-  "modpack.nether.frame": {
+  "starcrumbs.nether.frame": {
     "en": "The sigil needs a complete obsidian frame.",
     "pt": "O sigilo precisa de uma moldura de obsidiana completa."
   },
-  "item.modpack.nether_sigil": {
+  "item.starcrumbs.nether_sigil": {
     "en": "Nether Sigil",
     "pt": "Sigilo do Nether"
   },
-  "item.modpack.nether_sigil.tooltip": {
+  "item.starcrumbs.nether_sigil.tooltip": {
     "en": "Use it on an obsidian frame to break the seal for your whole island.",
     "pt": "Use numa moldura de obsidiana para romper o selo para toda a sua ilha."
   },
   // Act 4 items (kubejs/startup_scripts/act4_items.js).
-  "item.modpack.blazing_heart": { "en": "Blazing Heart", "pt": "Coração Flamejante" },
-  "item.modpack.blazing_heart.tooltip": {
+  "item.starcrumbs.blazing_heart": { "en": "Blazing Heart", "pt": "Coração Flamejante" },
+  "item.starcrumbs.blazing_heart.tooltip": {
     "en": "Melts into blazing blood.",
     "pt": "Derrete em sangue flamejante."
   },
-  "item.modpack.wakening_ember": { "en": "Wakening Ember", "pt": "Brasa do Despertar" },
-  "item.modpack.wakening_ember.tooltip": {
+  "item.starcrumbs.wakening_ember": { "en": "Wakening Ember", "pt": "Brasa do Despertar" },
+  "item.starcrumbs.wakening_ember.tooltip": {
     "en": "Use it on a blaze spawner in the Nether to wake it for your whole island.",
     "pt": "Use num gerador de blazes no Nether para despertá-lo para toda a sua ilha."
   },
   // The Nether wakes (kubejs/server_scripts/act4_nether.js).
-  "modpack.act4.wakes.not_nether": {
+  "starcrumbs.act4.wakes.not_nether": {
     "en": "The ember stays cold. It only burns in the Nether.",
     "pt": "A brasa continua fria. Ela só arde no Nether."
   },
-  "modpack.act4.wakes.not_blaze": {
+  "starcrumbs.act4.wakes.not_blaze": {
     "en": "This cage holds no blaze. Find a blaze spawner in a fortress.",
     "pt": "Esta jaula não guarda nenhum blaze. Ache um gerador de blazes numa fortaleza."
   },
-  "modpack.act4.wakes.already": {
+  "starcrumbs.act4.wakes.already": {
     "en": "The Nether is already awake for your island.",
     "pt": "O Nether já despertou para a sua ilha."
   },
-  "modpack.act4.wakes.title": { "en": "The Nether wakes", "pt": "O Nether desperta" },
-  "modpack.act4.wakes.subtitle": {
+  "starcrumbs.act4.wakes.title": { "en": "The Nether wakes", "pt": "O Nether desperta" },
+  "starcrumbs.act4.wakes.subtitle": {
     "en": "Blazes now carry their hearts",
     "pt": "Os blazes agora carregam o coração"
   },
-  "modpack.act4.wakes.member": {
+  "starcrumbs.act4.wakes.member": {
     "en": "Your island woke the Nether! Blazes drop blazing hearts.",
     "pt": "A ilha acordou o Nether! Blazes soltam corações flamejantes."
   },
-  "modpack.end.eye_refused": {
+  "starcrumbs.end.eye_refused": {
     "en": "The eye will not seat. The frame waits for the end of Act V.",
     "pt": "O olho não encaixa. A moldura espera o fim do Ato V."
   },
-  "modpack.end.sealed": {
+  "starcrumbs.end.sealed": {
     "en": "The portal will not take you. The End stays sealed until the end of Act V.",
     "pt": "O portal não te leva. O Fim fica selado até o fim do Ato V."
   },
-  "modpack.end.opened": {
+  "starcrumbs.end.opened": {
     "en": "Your island earned the End! The eyes will seat now.",
     "pt": "Sua ilha conquistou o Fim! Agora os olhos encaixam."
   },
   // Titles shown by Act V quest rewards (tools/quests/act5_blaze.jsonc).
-  "modpack.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
-  "modpack.act5.gate": { "en": "The End is open", "pt": "O Fim está aberto" },
+  "starcrumbs.act5.white_hot": { "en": "The forge burns white-hot", "pt": "A forja arde em brasa branca" },
+  "starcrumbs.act5.gate": { "en": "The End is open", "pt": "O Fim está aberto" },
   // Gateway names: Gateways to Eternity names a gate by its id with ':' as '.'.
-  "modpack.magma_tide": { "en": "Magma Tide", "pt": "Maré de Magma" },
-  "modpack.ancient_forge": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },
-  "modpack.gateway.forgemaster": { "en": "The Forgemaster", "pt": "O Mestre da Forja" },
+  "starcrumbs.magma_tide": { "en": "Magma Tide", "pt": "Maré de Magma" },
+  "starcrumbs.ancient_forge": { "en": "The Ancient Forge", "pt": "A Forja Ancestral" },
+  "starcrumbs.gateway.forgemaster": { "en": "The Forgemaster", "pt": "O Mestre da Forja" },
 
   // Act 6 and the finale (kubejs/server_scripts/act6_end.js, docs/knowledge/act6-end.md).
-  "modpack.last_gate": { "en": "The Last Gate", "pt": "O Último Portal" },
-  "modpack.last_gate.harbinger": { "en": "Harbinger of the End", "pt": "Arauto do Fim" },
-  "modpack.last_gate.reward": { "en": "The end of the story", "pt": "O fim da história" },
-  "modpack.last_gate.home": {
+  "starcrumbs.last_gate": { "en": "The Last Gate", "pt": "O Último Portal" },
+  "starcrumbs.last_gate.harbinger": { "en": "Harbinger of the End", "pt": "Arauto do Fim" },
+  "starcrumbs.last_gate.reward": { "en": "The end of the story", "pt": "O fim da história" },
+  "starcrumbs.last_gate.home": {
     "en": "The Last Gate opens only at home, where the story began.",
     "pt": "O Último Portal só se abre em casa, onde a história começou."
   },
-  "modpack.last_gate.uncrowned": {
+  "starcrumbs.last_gate.uncrowned": {
     "en": "The gate waits for every legend. Not yet crowned: %s",
     "pt": "O portal espera todas as lendas. Ainda sem coroa: %s"
   },
-  "modpack.last_gate.apart": {
+  "starcrumbs.last_gate.apart": {
     "en": "The gate waits for the whole team. Too far away (more than %2$s blocks): %1$s",
     "pt": "O portal espera o time inteiro. Longe demais (mais de %2$s blocos): %1$s"
   },
-  "modpack.legend.lore": { "en": "Forged by %s on day %s", "pt": "Forjada por %s no dia %s" },
-  "modpack.legend.tool.title": { "en": "A Legendary Tool", "pt": "Uma Ferramenta Lendária" },
-  "modpack.legend.tool.subtitle": { "en": "It will never break.", "pt": "Ela nunca vai quebrar." },
-  "modpack.legend.tool.broadcast": {
+  "starcrumbs.legend.lore": { "en": "Forged by %s on day %s", "pt": "Forjada por %s no dia %s" },
+  "starcrumbs.legend.tool.title": { "en": "A Legendary Tool", "pt": "Uma Ferramenta Lendária" },
+  "starcrumbs.legend.tool.subtitle": { "en": "It will never break.", "pt": "Ela nunca vai quebrar." },
+  "starcrumbs.legend.tool.broadcast": {
     "en": "%s forged a tool that will never break!",
     "pt": "%s forjou uma ferramenta que nunca quebra!"
   },
-  "modpack.legend.armor.title": { "en": "Legendary Armor", "pt": "Armadura Lendária" },
-  "modpack.legend.armor.subtitle": { "en": "Dragon scale and shulker shell, with wings.", "pt": "Escama de dragão e casco de shulker, com asas." },
-  "modpack.legend.armor.broadcast": {
+  "starcrumbs.legend.armor.title": { "en": "Legendary Armor", "pt": "Armadura Lendária" },
+  "starcrumbs.legend.armor.subtitle": { "en": "Dragon scale and shulker shell, with wings.", "pt": "Escama de dragão e casco de shulker, com asas." },
+  "starcrumbs.legend.armor.broadcast": {
     "en": "%s now wears the armor of the End!",
     "pt": "%s agora veste a armadura do Fim!"
   },
-  "modpack.legend.crowned.title": { "en": "Crowned a Legend", "pt": "Coroado uma Lenda" },
-  "modpack.legend.crowned.subtitle": { "en": "The Last Gate will remember you.", "pt": "O Último Portal vai se lembrar de você." },
-  "modpack.chronicle.arrival": { "en": "Day %1$s · %2$s woke up on a rock in the sky.", "pt": "Dia %1$s · %2$s acordou numa pedra no céu." },
-  "modpack.chronicle.first_tool": { "en": "Day %1$s · %2$s built the first Tinkers tool.", "pt": "Dia %1$s · %2$s montou a primeira ferramenta do Tinkers." },
-  "modpack.chronicle.smeltery": { "en": "Day %1$s · %2$s lit the first smeltery.", "pt": "Dia %1$s · %2$s acendeu a primeira fundição." },
-  "modpack.chronicle.create": { "en": "Day %1$s · %2$s made the first andesite alloy, and the island began to turn.", "pt": "Dia %1$s · %2$s fez a primeira liga de andesito, e a ilha começou a girar." },
-  "modpack.chronicle.brass": { "en": "Day %1$s · %2$s poured the first brass.", "pt": "Dia %1$s · %2$s derramou o primeiro latão." },
-  "modpack.chronicle.nether": { "en": "Day %1$s · %2$s stepped into the Nether.", "pt": "Dia %1$s · %2$s pisou no Nether." },
-  "modpack.chronicle.foundry": { "en": "Day %1$s · %2$s raised the foundry.", "pt": "Dia %1$s · %2$s ergueu a fundição de liga." },
-  "modpack.chronicle.end": { "en": "Day %1$s · %2$s crossed into the End.", "pt": "Dia %1$s · %2$s atravessou para o Fim." },
-  "modpack.chronicle.dragon": { "en": "Day %1$s · %2$s struck the last blow on the dragon.", "pt": "Dia %1$s · %2$s deu o golpe final no dragão." },
-  "modpack.chronicle.network": { "en": "Day %1$s · %2$s woke the ME network: the island runs itself.", "pt": "Dia %1$s · %2$s acordou a rede ME: a ilha anda sozinha." },
-  "modpack.chronicle.guardian": { "en": "Day %1$s · %2$s broke the Ender Guardian.", "pt": "Dia %1$s · %2$s quebrou o Guardião do Ender." },
-  "modpack.chronicle.legend": { "en": "Day %1$s · %2$s was the first to be crowned a legend.", "pt": "Dia %1$s · %2$s foi o primeiro a ser coroado lenda." },
-  "modpack.chronicle.victory": { "en": "Day %1$s · %2$s opened the Last Gate, and the team closed it.", "pt": "Dia %1$s · %2$s abriu o Último Portal, e o time o fechou." },
-  "modpack.chronicle.book.cover": { "en": "The Chronicle of %s", "pt": "A Crônica de %s" },
-  "modpack.chronicle.book.span": { "en": "From day %s to day %s.", "pt": "Do dia %s ao dia %s." },
-  "modpack.credits.title": { "en": "The End", "pt": "Fim" },
-  "modpack.credits.subtitle": { "en": "The chronicle of %s", "pt": "A crônica de %s" },
-  "modpack.credits.made_for": { "en": "Made for the team.", "pt": "Feito para o time." },
-  "modpack.credits.thanks": { "en": "Thank you for playing, together.", "pt": "Obrigado por jogarem, juntos." },
-  "modpack.victory.title": { "en": "Victory", "pt": "Vitória" },
-  "modpack.victory.subtitle": { "en": "The Last Gate is closed.", "pt": "O Último Portal está fechado." },
-  "modpack.victory.broadcast": { "en": "%s closed the Last Gate. Their story is told!", "pt": "%s fechou o Último Portal. A história está contada!" }
+  "starcrumbs.legend.crowned.title": { "en": "Crowned a Legend", "pt": "Coroado uma Lenda" },
+  "starcrumbs.legend.crowned.subtitle": { "en": "The Last Gate will remember you.", "pt": "O Último Portal vai se lembrar de você." },
+  "starcrumbs.chronicle.arrival": { "en": "Day %1$s · %2$s woke up on a rock in the sky.", "pt": "Dia %1$s · %2$s acordou numa pedra no céu." },
+  "starcrumbs.chronicle.first_tool": { "en": "Day %1$s · %2$s built the first Tinkers tool.", "pt": "Dia %1$s · %2$s montou a primeira ferramenta do Tinkers." },
+  "starcrumbs.chronicle.smeltery": { "en": "Day %1$s · %2$s lit the first smeltery.", "pt": "Dia %1$s · %2$s acendeu a primeira fundição." },
+  "starcrumbs.chronicle.create": { "en": "Day %1$s · %2$s made the first andesite alloy, and the island began to turn.", "pt": "Dia %1$s · %2$s fez a primeira liga de andesito, e a ilha começou a girar." },
+  "starcrumbs.chronicle.brass": { "en": "Day %1$s · %2$s poured the first brass.", "pt": "Dia %1$s · %2$s derramou o primeiro latão." },
+  "starcrumbs.chronicle.nether": { "en": "Day %1$s · %2$s stepped into the Nether.", "pt": "Dia %1$s · %2$s pisou no Nether." },
+  "starcrumbs.chronicle.foundry": { "en": "Day %1$s · %2$s raised the foundry.", "pt": "Dia %1$s · %2$s ergueu a fundição de liga." },
+  "starcrumbs.chronicle.end": { "en": "Day %1$s · %2$s crossed into the End.", "pt": "Dia %1$s · %2$s atravessou para o Fim." },
+  "starcrumbs.chronicle.dragon": { "en": "Day %1$s · %2$s struck the last blow on the dragon.", "pt": "Dia %1$s · %2$s deu o golpe final no dragão." },
+  "starcrumbs.chronicle.network": { "en": "Day %1$s · %2$s woke the ME network: the island runs itself.", "pt": "Dia %1$s · %2$s acordou a rede ME: a ilha anda sozinha." },
+  "starcrumbs.chronicle.guardian": { "en": "Day %1$s · %2$s broke the Ender Guardian.", "pt": "Dia %1$s · %2$s quebrou o Guardião do Ender." },
+  "starcrumbs.chronicle.legend": { "en": "Day %1$s · %2$s was the first to be crowned a legend.", "pt": "Dia %1$s · %2$s foi o primeiro a ser coroado lenda." },
+  "starcrumbs.chronicle.victory": { "en": "Day %1$s · %2$s opened the Last Gate, and the team closed it.", "pt": "Dia %1$s · %2$s abriu o Último Portal, e o time o fechou." },
+  "starcrumbs.chronicle.book.cover": { "en": "The Chronicle of %s", "pt": "A Crônica de %s" },
+  "starcrumbs.chronicle.book.span": { "en": "From day %s to day %s.", "pt": "Do dia %s ao dia %s." },
+  "starcrumbs.credits.title": { "en": "The End", "pt": "Fim" },
+  "starcrumbs.credits.subtitle": { "en": "The chronicle of %s", "pt": "A crônica de %s" },
+  "starcrumbs.credits.made_for": { "en": "Made for the team.", "pt": "Feito para o time." },
+  "starcrumbs.credits.thanks": { "en": "Thank you for playing, together.", "pt": "Obrigado por jogarem, juntos." },
+  "starcrumbs.victory.title": { "en": "Victory", "pt": "Vitória" },
+  "starcrumbs.victory.subtitle": { "en": "The Last Gate is closed.", "pt": "O Último Portal está fechado." },
+  "starcrumbs.victory.broadcast": { "en": "%s closed the Last Gate. Their story is told!", "pt": "%s fechou o Último Portal. A história está contada!" }
 }

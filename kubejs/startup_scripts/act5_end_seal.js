@@ -19,7 +19,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerInteractEvent$
   let player = event.getEntity()
   if (player.stages.has(END_STAGE)) return
   event.setCanceled(true)
-  player.displayClientMessage(Text.translate('modpack.end.eye_refused').gold(), true)
+  player.displayClientMessage(Text.translate('starcrumbs.end.eye_refused').gold(), true)
 })
 
 ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityTravelToDimensionEvent', event => {
@@ -28,7 +28,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityTravelToDimensionEven
   if (entity.isPlayer()) {
     if (entity.stages.has(END_STAGE)) return
     event.setCanceled(true)
-    entity.displayClientMessage(Text.translate('modpack.end.sealed').gold(), true)
+    entity.displayClientMessage(Text.translate('starcrumbs.end.sealed').gold(), true)
     return
   }
   let pos = entity.blockPosition()

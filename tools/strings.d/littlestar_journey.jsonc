@@ -2,18 +2,18 @@
 // key moment only (act gates, the finale, the Ascension summit) and her goodbye
 // in the credits. Short, direct and playful: 50 characters or fewer a line.
 {
-  "modpack.littlestar.journey.act1": { "en": "Fire's lit! The smeltery's hungry for metal now.", "pt": "Fogo aceso! Agora a fundição quer metal." },
-  "modpack.littlestar.journey.act2": { "en": "A foundry! Next stop: slime and shiny brass.", "pt": "Uma fundição! Próxima parada: slime e latão." },
-  "modpack.littlestar.journey.act3": { "en": "Slime, brass, mana. Next stop: somewhere hot!", "pt": "Slime, latão, mana. Próxima: um lugar quente!" },
-  "modpack.littlestar.journey.act4": { "en": "Back from the fire! Eyebrows intact? Good.", "pt": "Voltou do fogo! Sobrancelhas inteiras? Ótimo." },
-  "modpack.littlestar.journey.act5": { "en": "Twelve eyes open. Beyond: quiet, and very old.", "pt": "Doze olhos abertos. Além: silêncio e coisa antiga." },
-  "modpack.littlestar.journey.act6": { "en": "The island runs itself! One door left. Together.", "pt": "A ilha anda sozinha! Falta uma porta. Juntos." },
-  "modpack.littlestar.journey.key": { "en": "Six acts, one key. Still warm!", "pt": "Seis atos, uma chave. Ainda quentinha!" },
-  "modpack.littlestar.journey.fellowship": { "en": "Everyone crowned! Best sky ever.", "pt": "Todo mundo coroado! Melhor céu de todos." },
-  "modpack.littlestar.journey.homeward": { "en": "Eat, rest, then the gate. I'll shine for you!", "pt": "Come, descansa, e aí o portal. Eu brilho por vocês!" },
-  "modpack.littlestar.journey.victory": { "en": "You did it! The sky's looking back at you.", "pt": "Conseguiram! O céu tá olhando de volta." },
-  "modpack.littlestar.journey.tier4": { "en": "The summit! I'm too proud to hum.", "pt": "O topo! Tô orgulhosa demais pra cantarolar." },
-  "modpack.littlestar.journey.credits.bye.1": { "en": "Thanks for taking me along. Stickers are safe.", "pt": "Obrigada por me levar junto. Figurinhas guardadas." },
-  "modpack.littlestar.journey.credits.bye.2": { "en": "Goodnight, island...", "pt": "Boa noite, ilha..." },
-  "modpack.littlestar.journey.credits.count": { "en": "%s: %s gold stars", "pt": "%s: %s estrelas douradas" }
+  "starcrumbs.littlestar.journey.act1": { "en": "Fire's lit! The smeltery's hungry for metal now.", "pt": "Fogo aceso! Agora a fundição quer metal." },
+  "starcrumbs.littlestar.journey.act2": { "en": "A foundry! Next stop: slime and shiny brass.", "pt": "Uma fundição! Próxima parada: slime e latão." },
+  "starcrumbs.littlestar.journey.act3": { "en": "Slime, brass, mana. Next stop: somewhere hot!", "pt": "Slime, latão, mana. Próxima: um lugar quente!" },
+  "starcrumbs.littlestar.journey.act4": { "en": "Back from the fire! Eyebrows intact? Good.", "pt": "Voltou do fogo! Sobrancelhas inteiras? Ótimo." },
+  "starcrumbs.littlestar.journey.act5": { "en": "Twelve eyes open. Beyond: quiet, and very old.", "pt": "Doze olhos abertos. Além: silêncio e coisa antiga." },
+  "starcrumbs.littlestar.journey.act6": { "en": "The island runs itself! One door left. Together.", "pt": "A ilha anda sozinha! Falta uma porta. Juntos." },
+  "starcrumbs.littlestar.journey.key": { "en": "Six acts, one key. Still warm!", "pt": "Seis atos, uma chave. Ainda quentinha!" },
+  "starcrumbs.littlestar.journey.fellowship": { "en": "Everyone crowned! Best sky ever.", "pt": "Todo mundo coroado! Melhor céu de todos." },
+  "starcrumbs.littlestar.journey.homeward": { "en": "Eat, rest, then the gate. I'll shine for you!", "pt": "Come, descansa, e aí o portal. Eu brilho por vocês!" },
+  "starcrumbs.littlestar.journey.victory": { "en": "You did it! The sky's looking back at you.", "pt": "Conseguiram! O céu tá olhando de volta." },
+  "starcrumbs.littlestar.journey.tier4": { "en": "The summit! I'm too proud to hum.", "pt": "O topo! Tô orgulhosa demais pra cantarolar." },
+  "starcrumbs.littlestar.journey.credits.bye.1": { "en": "Thanks for taking me along. Stickers are safe.", "pt": "Obrigada por me levar junto. Figurinhas guardadas." },
+  "starcrumbs.littlestar.journey.credits.bye.2": { "en": "Goodnight, island...", "pt": "Boa noite, ilha..." },
+  "starcrumbs.littlestar.journey.credits.count": { "en": "%s: %s gold stars", "pt": "%s: %s estrelas douradas" }
 }

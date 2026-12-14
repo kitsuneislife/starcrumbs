@@ -23,7 +23,7 @@ Each act hands the next one a material, a machine and a reason to leave. The [pr
 
 ## Decisions
 
-- **D-224 One purpose script per act, all on the D-106 keys.** The act 3 lines moved from `modpack.tip.act3.*` and the Draconic lines from `modpack.tip.l16.*` to `modpack.purpose.act3.*` and `modpack.purpose.act6.*`, text unchanged; `act6_draconic.js` (client) merged into `act6_purpose.js`; the ignitium line moved to the Act 4 script.
+- **D-224 One purpose script per act, all on the D-106 keys.** The act 3 lines moved from `starcrumbs.tip.act3.*` and the Draconic lines from `starcrumbs.tip.l16.*` to `starcrumbs.purpose.act3.*` and `starcrumbs.purpose.act6.*`, text unchanged; `act6_draconic.js` (client) merged into `act6_purpose.js`; the ignitium line moved to the Act 4 script.
 - **D-225 Act III Botania gear leaves the pack** (the act 3 half of D-204): manasteel tools and armor, the livingwood bow and the crystal bow.
 - **D-226 The salvaging table takes a Tinkers pick head and small axe head**, not vanilla iron tools.
 - **D-227 The Wither is the Act IV source of nether stars.** The beacon, the Apotheosis augmenting table and the Gaia ritual (pylons and terrasteel in Act V) follow from it. It gets a bestiary page that says to summon it in the Nether.

@@ -1,6 +1,6 @@
 // P9 L7 script text: the names of the Act 3 creature gateways
-// (kubejs/data/modpack/gateways), read by Gateways to Eternity.
+// (kubejs/data/starcrumbs/gateways), read by Gateways to Eternity.
 {
-  "modpack.wrought_chamber": { "en": "The Wrought Chamber", "pt": "A Câmara Forjada" },
-  "modpack.frozen_throne": { "en": "The Frozen Throne", "pt": "O Trono Congelado" }
+  "starcrumbs.wrought_chamber": { "en": "The Wrought Chamber", "pt": "A Câmara Forjada" },
+  "starcrumbs.frozen_throne": { "en": "The Frozen Throne", "pt": "O Trono Congelado" }
 }
