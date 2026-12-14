@@ -23,6 +23,9 @@
   let BOSS_TAGS = ['modpack_last_gate', 'modpack_ascension']
   let BOSS_TYPES = ['cataclysm:the_harbinger', 'cataclysm:ignis', 'cataclysm:netherite_monstrosity']
   let SCALED_TAG = 'modpack_scaled'
+  // Any boss a creature trial brings (creatures_bosses.js) carries this tag
+  // and scales whatever its type (D-343).
+  let GATE_BOSS_TAG = 'modpack_gate_boss'
   let PARTY_RADIUS = 48
 
   let core = () => global.act6Core
@@ -226,7 +229,8 @@
   EntityEvents.spawned(event => {
     try {
       let entity = event.entity
-      if (BOSS_TYPES.indexOf(String(entity.getEncodeId())) < 0 || !hasBossTag(entity)) return
+      let gateBoss = entity.getTags().contains(GATE_BOSS_TAG)
+      if (!gateBoss && (BOSS_TYPES.indexOf(String(entity.getEncodeId())) < 0 || !hasBossTag(entity))) return
       scaleBoss(entity)
     } catch (err) {
       console.error(`act6_postgame: boss scaling failed: ${err}`)

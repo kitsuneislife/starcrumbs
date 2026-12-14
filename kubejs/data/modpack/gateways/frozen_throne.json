@@ -14,7 +14,7 @@
     },
     {
       "entities": [
-        { "entity": "mowziesmobs:frostmaw", "nbt": { "active": 1, "alwaysActive": 1 } }
+        { "entity": "mowziesmobs:frostmaw", "nbt": { "active": 1, "alwaysActive": 1, "Tags": ["modpack_gate_boss"] } }
       ],
       "rewards": [
         { "type": "gateways:entity_loot", "entity": "mowziesmobs:frostmaw", "rolls": 1 },

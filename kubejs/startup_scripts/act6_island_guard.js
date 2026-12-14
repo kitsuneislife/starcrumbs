@@ -1,7 +1,7 @@
 // Act 6 finale (docs/knowledge/act6-end.md): the Last Gate is opened on a home
 // island, and its last wave is the Harbinger, whose missiles explode and whose
-// charge breaks blocks. Cataclysm mobs never spawn naturally in the overworld
-// (config/cataclysm-common.toml), so any of them there came through a gate:
+// charge breaks blocks. In the overworld a Cataclysm mob came through a gate,
+// or is a Wilds desert koboleton (D-340), which throws no explosions:
 // they may hurt the players, never the island. The Harbinger's own
 // "ignore_mobgriefing" is false in that config, so it asks the event below.
 // Any other mob a gate brings (blazes, wither skeletons) is covered the same way.
@@ -19,6 +19,8 @@ function act6IsGateMonster(entity) {
   if (entity == null) return false
   let id = entity.getEncodeId()
   if (id != null && String(id).startsWith('cataclysm:')) return true
+  // The Sculptor's call tags him like a gate boss (creatures_bosses.js, D-342).
+  if (entity.getTags().contains('modpack_gate_boss')) return true
   let data = entity.getPersistentData()
   return data != null && data.contains(ACT6_GATE_OWNER)
 }
