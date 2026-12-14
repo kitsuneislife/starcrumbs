@@ -1,0 +1,23 @@
+# Starcrumbs client JVM flags (D-506, docs/knowledge/performance.md), read by
+# tools/setup-prism-instance.ps1 and tools/build-prism-zip.ps1 into the Prism
+# instance's JvmArgs. One flag per line; lines starting with # are skipped.
+# G1 with short pauses (brucethemoose's client set, without the two flags that
+# Java 21 removed). No AlwaysPreTouch: the heap starts at 2 GB and grows to 6 GB,
+# so an 8 GB PC does not commit 6 GB at launch. Starts on Java 17 and 21.
+-XX:+UseG1GC
+-XX:MaxGCPauseMillis=37
+-XX:+UnlockExperimentalVMOptions
+-XX:+DisableExplicitGC
+-XX:G1NewSizePercent=23
+-XX:G1ReservePercent=20
+-XX:G1HeapRegionSize=16M
+-XX:G1MixedGCCountTarget=3
+-XX:G1HeapWastePercent=20
+-XX:InitiatingHeapOccupancyPercent=10
+-XX:G1RSetUpdatingPauseTimePercent=0
+-XX:SurvivorRatio=32
+-XX:MaxTenuringThreshold=1
+-XX:G1SATBBufferEnqueueingThresholdPercent=30
+-XX:G1ConcMarkStepDurationMillis=5.0
+-XX:GCTimeRatio=99
+-XX:+PerfDisableSharedMem

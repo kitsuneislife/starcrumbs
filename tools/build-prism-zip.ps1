@@ -32,6 +32,8 @@ $stage = Join-Path ([IO.Path]::GetTempPath()) ("starcrumbs-zip-" + [guid]::NewGu
 $game = Join-Path $stage 'minecraft'
 New-Item -ItemType Directory -Force $game | Out-Null
 try {
+  # Client GC flags (D-506): one home in tools/client-jvm-args.txt.
+  $jvmArgs = (Get-Content (Join-Path $PSScriptRoot 'client-jvm-args.txt') | Where-Object { $_ -match '^\s*-' } | ForEach-Object { $_.Trim() }) -join ' '
   # No Java path: Prism picks (or downloads) a Java 17 itself.
   @"
 [General]
@@ -44,6 +46,8 @@ PreLaunchCommand="\"`$INST_JAVA\" -jar packwiz-installer-bootstrap.jar \"$PackUr
 OverrideMemory=true
 MinMemAlloc=2048
 MaxMemAlloc=$MaxMemoryMB
+OverrideJavaArgs=true
+JvmArgs=$jvmArgs
 "@ | Set-Content (Join-Path $stage 'instance.cfg') -Encoding utf8
 
   @"

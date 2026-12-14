@@ -38,6 +38,8 @@ $javaw = (Join-Path $java.FullName 'bin\javaw.exe') -replace '\\', '/'
 
 # Values are written in QSettings INI form: quoted, with inner quotes escaped.
 $packUrl = if ($FromGitHub) { $PackUrl } else { 'file:///' + ($packToml -replace '\\', '/') }
+# Client GC flags (D-506): one home in tools/client-jvm-args.txt.
+$jvmArgs = (Get-Content (Join-Path $PSScriptRoot 'client-jvm-args.txt') | Where-Object { $_ -match '^\s*-' } | ForEach-Object { $_.Trim() }) -join ' '
 @"
 [General]
 ConfigVersion=1.2
@@ -51,6 +53,8 @@ PreLaunchCommand="\"`$INST_JAVA\" -jar packwiz-installer-bootstrap.jar \"$packUr
 OverrideMemory=true
 MinMemAlloc=2048
 MaxMemAlloc=$MaxMemoryMB
+OverrideJavaArgs=true
+JvmArgs=$jvmArgs
 "@ | Set-Content (Join-Path $inst 'instance.cfg') -Encoding utf8
 
 @"
