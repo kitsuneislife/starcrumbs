@@ -10,6 +10,9 @@
 # generation, tick and spark lines (docs/knowledge/performance.md).
 # -JvmArgs replaces the heap and GC flags given before user_jvm_args.txt.
 # -Seed sets level-seed for a fresh world, so two -Fresh runs can be compared.
+# -Affinity pins the server to a CPU mask, so runs on a hybrid CPU compare (on
+# primarina 0xFF, logical CPUs 0-7, should be the four P-cores; unpinned, Windows
+# may move a background server onto the E-cores and a run is about 1.7x slower).
 # -AcceptEula writes eula=true: only pass it if you accept the Minecraft EULA
 # (https://aka.ms/MinecraftEULA).
 [CmdletBinding()]
@@ -21,6 +24,7 @@ param(
     [switch]$Bench,
     [string]$JvmArgs = '-Xmx4G',
     [string]$Seed,
+    [long]$Affinity = 0,
     [int]$TimeoutSec = 300
 )
 $ErrorActionPreference = 'Stop'
@@ -98,6 +102,7 @@ try {
     $psi.RedirectStandardOutput = $true
     $psi.UseShellExecute = $false
     $proc = [System.Diagnostics.Process]::Start($psi)
+    if ($Affinity) { $proc.ProcessorAffinity = [IntPtr]$Affinity }
     $deadline = (Get-Date).AddSeconds($TimeoutSec)
     $done = $false
     $doneLine = ''
