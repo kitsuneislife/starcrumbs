@@ -30,7 +30,7 @@ Every island and the hub sit in plains, so seasons, crops and night mobs are the
 | Stone | Cobblestone generator from the pond water and the kit lava |
 | Gravel, sand | Stonecutter (crafted from flint over stone): cobblestone → gravel → sand |
 | Clay | Mud (water bottle on dirt) + sand → 2 clay balls; or mud dried on dripstone |
-| Lava | Lava source above dripstone drips into a cauldron (crafted from smooth stone) |
+| Lava | Lava source above dripstone drips into a cauldron (crafted from smooth stone); more dripstone from 2 stone + 2 clay, split into 4 points on the stonecutter (D-528) |
 | Seared bricks | Grout (clay + sand + gravel) smelted in a furnace |
 | First copper | 8 ingots as the *melter* quest reward: one-off, enough for the controller |
 | Wood, food | The oak tree and saplings, wheat; spawn eggs for sheep, cows and chickens from a quest |
