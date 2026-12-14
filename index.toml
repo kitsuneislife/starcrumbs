@@ -381,10 +381,6 @@ file = "defaultconfigs/dimdungeons-server.toml"
 hash = "a2f413acb726306b835dadb06922c4509ccc64bdb841cbadc177b1bb350167a6"
 
 [[files]]
-file = "defaultconfigs/ftbultimine/ftbultimine-server.snbt"
-hash = "aa0bcd587c1d2729f7376aede93c4378d6848da6c49fa037d8d942eba3adbed9"
-
-[[files]]
 file = "defaultconfigs/irons_spellbooks-server.toml"
 hash = "2e17e867cf6440ce28aafc136de94b23920ebc4842b9b2f61d38bef08d0f3051"
 
@@ -478,11 +474,11 @@ hash = "d3c8c3c60718b3c7d3d12570e090a62b7e7e08567d92905e9175d8d7d3c7deef"
 
 [[files]]
 file = "kubejs/assets/starcrumbs/lang/en_us.json"
-hash = "ed895303b228eab592dcffa2921d199682c910371a9f0aa92a6ba2d3b6d3c8a1"
+hash = "b7696ad6073e92997019ed4ec0d9b970013a7a5970bf088665b1e6a804fd4230"
 
 [[files]]
 file = "kubejs/assets/starcrumbs/lang/pt_br.json"
-hash = "39fe8c1a2d4028e9a8f10f31c3367ca0df31393791bc4c20a81e73b5a28ff6c7"
+hash = "c004557e73d68829c3dc09b5897bf5b11b67f63d0c991a1cd3578e2a864bc807"
 
 [[files]]
 file = "kubejs/assets/starcrumbs/models/block/magic_jukebox.json"
@@ -2633,6 +2629,10 @@ file = "kubejs/data/tombstone/tags/worldgen/biome/has_structure/abandoned_grave_
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/server_scripts/act1_dripstone.js"
+hash = "3a2dadd10a14270ad3e6e91faf4484437080e3268615a7518b4c314d6efe6e5f"
+
+[[files]]
 file = "kubejs/server_scripts/act1_links.js"
 hash = "3a8a1f0f7f4e94a2712a371eb2c39b1011a807f13e31341c5ecf5067b9781e70"
 
@@ -3290,11 +3290,6 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
-metafile = true
-
-[[files]]
-file = "mods/ftb-ultimine-forge.pw.toml"
-hash = "7bf6963cff9dbef5e273d29bdea0106060c3079acfed974e1eb73ae95430afbe"
 metafile = true
 
 [[files]]
