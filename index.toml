@@ -2310,7 +2310,7 @@ hash = "f7df97b15ae328454b4d8db05c6d6dd4e12dcf0ef5649d11a1e98c6573a463d1"
 
 [[files]]
 file = "kubejs/server_scripts/lighthouses.js"
-hash = "ecc548b37b630b7da0b07466a243018f7ab2cec03966a8c625697c0a17641092"
+hash = "212bb19d57b13fda0402f12a6e84486f1edd3c87c3e5a6d26cd7490ce129bb1b"
 
 [[files]]
 file = "kubejs/server_scripts/little_star/album.js"

@@ -56,6 +56,9 @@
   let NIGHT_FROM = 12500
   let NIGHT_TO = 23500
   let SHOWER_STARS = 2
+  // KubeJS 6's Rhino has no Math.PI (docs/knowledge/pitfalls.md); a NaN yaw
+  // makes the trip's /tp fail after its stages are given.
+  let PI = 3.141592653589793
   // Landing candidates: along the site's direction from the hub, from just
   // inside the Wilds edge (land fades in from 1000 to 1250) outward, with
   // sideways offsets; the first safe one wins, so it is the nearest island.
@@ -350,7 +353,7 @@
   // Facing away from the hub, toward the Wilds (yaw 0 is south, 180 north).
   function outwardYaw(site) {
     let len = Math.hypot(site.x, site.z)
-    return Math.round(Math.atan2(-site.x / len, site.z / len) * 180 / Math.PI)
+    return Math.round(Math.atan2(-site.x / len, site.z / len) * 180 / PI)
   }
 
   function starSpot(level, spot) {
@@ -516,7 +519,7 @@
     if (!lit(level)) return
     let d = data(server)
     let players = server.getPlayerList().getPlayers()
-    let angle = (server.tickCount / BEAM_EVERY) * 9 * Math.PI / 180
+    let angle = (server.tickCount / BEAM_EVERY) * 9 * PI / 180
     sites().forEach(site => {
       if (!d.getBoolean(`placed_${site.key}`)) return
       let near = []
@@ -524,7 +527,7 @@
       if (near.length == 0) return
       let c = lampCentre(site)
       for (let ray = 0; ray < 2; ray++) {
-        let a = angle + ray * Math.PI
+        let a = angle + ray * PI
         for (let r = 3; r <= 27; r += 3) {
           let x = c.x + Math.cos(a) * r, z = c.z + Math.sin(a) * r
           near.forEach(p => level.sendParticles(p, ParticleTypes.END_ROD, true, x, c.y, z, 1, 0, 0, 0, 0))
@@ -618,6 +621,7 @@
         }
         return true
       })
+      check(`${site.key} trip faces outward with a finite yaw`, () => isFinite(outwardYaw(site)))
       check(`${site.key} is placed`, () => d.getBoolean(`placed_${site.key}`))
       check(`${site.key} waystone stands in its box`, () => {
         let pos = waystonePos(site)

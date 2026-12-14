@@ -91,6 +91,7 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - Grassier Grass: the flowers, bushes and logs above give the floor its life at a fraction of the GPU cost (D-305).
 
 ### Fixed
+- A lighthouse waystone trip no longer fails after it is granted: the trip and the lamp beams used a constant KubeJS does not have, so the teleport got no facing (D-390).
 - New players were whisked to their island 15 seconds after joining, before they could see the hub or its waystone. Now Littlestar points at the waystone, touching it takes them home (or she does after 2 minutes), and the hub waystone is always remembered so they can come back (D-322).
 - The Ancient Forge ranking no longer floats in the sky near spawn: it hangs on a plaque at the hub, seen only up close (D-323).
 - The Wilds sky was full of 1 to 5 block specks: the floating rocks are now islets of about 20 to 80 blocks, a few per square kilometre, only in the gaps between islands; big islands are unchanged (D-314). Needs a new world.
