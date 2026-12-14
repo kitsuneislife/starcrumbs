@@ -9,6 +9,7 @@
 # -Bench runs tools/perf/bench.txt (after the tests) and prints its chunk
 # generation, tick and spark lines (docs/knowledge/performance.md).
 # -JvmArgs replaces the heap and GC flags given before user_jvm_args.txt.
+# -Seed sets level-seed for a fresh world, so two -Fresh runs can be compared.
 # -AcceptEula writes eula=true: only pass it if you accept the Minecraft EULA
 # (https://aka.ms/MinecraftEULA).
 [CmdletBinding()]
@@ -19,6 +20,7 @@ param(
     [switch]$Tests,
     [switch]$Bench,
     [string]$JvmArgs = '-Xmx4G',
+    [string]$Seed,
     [int]$TimeoutSec = 300
 )
 $ErrorActionPreference = 'Stop'
@@ -76,7 +78,8 @@ try {
 
     # 3. World settings: Skyblock Builder world type, no player needed.
     if (-not (Test-Path server.properties)) {
-        "level-type=skyblockbuilder\:skyblock`nonline-mode=false`nspawn-protection=0`n" | Set-Content server.properties -Encoding ascii
+        $seedLine = if ($Seed) { "level-seed=$Seed`n" } else { '' }
+        "level-type=skyblockbuilder\:skyblock`nonline-mode=false`nspawn-protection=0`n$seedLine" | Set-Content server.properties -Encoding ascii
     }
     if ($AcceptEula) { 'eula=true' | Set-Content eula.txt -Encoding ascii }
     elseif (-not ((Test-Path eula.txt) -and (Select-String -Path eula.txt -Pattern 'eula=true' -Quiet))) {
@@ -184,6 +187,11 @@ try {
     if ($Bench) {
         # spark prints a header line and its numbers on the next line.
         Write-Host 'Bench:'
+        # Startup: the process start to "Done", from the first and the Done log lines.
+        $stamp = { param($l) if ($l -match '^\[[^ ]+ (\d+:\d+:\d+\.\d+)\]') { [TimeSpan]::Parse($Matches[1]) } }
+        $first = & $stamp (Get-Content logs\latest.log -TotalCount 1)
+        $doneAt = & $stamp ((Select-String -Path logs\latest.log -Pattern 'Done \([\d.]+s\)!' | Select-Object -First 1).Line)
+        if ($first -and $doneAt) { Write-Host ('  startup to Done: {0:N1} s' -f ($doneAt - $first).TotalSeconds) }
         Select-String -Path logs\latest.log -Pattern '(archipelago|netherbiomes|endbiomes) (gen|mspt)|TPS from last|Tick durations|Memory usage|CPU usage' -Context 0, 1 |
             ForEach-Object {
                 Write-Host ('  ' + ($_.Line -replace '^.*?\]: ', ''))
