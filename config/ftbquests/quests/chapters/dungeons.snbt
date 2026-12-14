@@ -2,7 +2,7 @@
 	id: "04077275EF5259DF"
 	filename: "dungeons"
 	group: ""
-	order_index: 24
+	order_index: 26
 	icon: "dimdungeons:item_portal_key"
 	title: "{modpack.chapter.dungeons.title}"
 	subtitle: ["{modpack.chapter.dungeons.subtitle}"]

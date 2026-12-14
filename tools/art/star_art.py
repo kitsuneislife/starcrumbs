@@ -30,7 +30,7 @@ ROWS = [
     "......oLo...sWs.",
     "......oLo....s..",
     ".....oLYDo......",
-    "................",
+    "....oLYYYDo.....",
     "oLLLLYYWYYYYDDo.",
     ".oLYYYWYYYYYDo..",
     "..oYYYYYYYYDo...",

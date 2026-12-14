@@ -2,7 +2,7 @@
 	id: "7BA1636A31CEE572"
 	filename: "bestiary"
 	group: ""
-	order_index: 20
+	order_index: 22
 	icon: "minecraft:zombie_head"
 	title: "{modpack.chapter.bestiary.title}"
 	subtitle: ["{modpack.chapter.bestiary.subtitle}"]

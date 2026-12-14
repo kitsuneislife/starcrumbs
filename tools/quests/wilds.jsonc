@@ -6,7 +6,7 @@
 // waystones.js (wilds_waystone).
 {
   "key": "wilds",
-  "order": 26,
+  "order": 20,
   "icon": "modpack:wayfinder_village",
   "title": { "en": "The Wilds", "pt": "As Terras Selvagens" },
   "subtitle": { "en": "Far islands, far stories", "pt": "Ilhas distantes, histórias distantes" },

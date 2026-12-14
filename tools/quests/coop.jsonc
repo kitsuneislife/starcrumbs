@@ -6,7 +6,7 @@
 // bands listed in hub-coop.md.
 {
   "key": "coop",
-  "order": 23,
+  "order": 25,
   "icon": "waystones:warp_stone",
   "title": { "en": "Co-op", "pt": "Cooperativa" },
   "subtitle": { "en": "Islands are better together", "pt": "Ilhas são melhores juntas" },

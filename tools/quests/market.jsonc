@@ -5,7 +5,7 @@
 // Later acts add their own row here (y = act row).
 {
   "key": "market",
-  "order": 22,
+  "order": 23,
   "icon": "minecraft:emerald",
   "title": { "en": "Market", "pt": "Mercado" },
   "subtitle": { "en": "Emeralds for what the sky cannot give", "pt": "Esmeraldas pelo que o céu não dá" },

@@ -2,7 +2,7 @@
 	id: "2F3C6DF4C6E10DAA"
 	filename: "workshop"
 	group: ""
-	order_index: 25
+	order_index: 24
 	icon: "create:mechanical_crafter"
 	title: "{modpack.chapter.workshop.title}"
 	subtitle: ["{modpack.chapter.workshop.subtitle}"]

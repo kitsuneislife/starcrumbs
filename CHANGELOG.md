@@ -91,6 +91,8 @@ All notable changes to the pack. Format: [Keep a Changelog](https://keepachangel
 - The moon no longer passes over a planet every night: the planets on its track were redrawn off it, all six acts still in the sky (D-307).
 - The fallen star has its own solid gold texture (it showed holes and a purple glint), and asking Littlestar with it takes sneak + use, once per 30 s (D-308).
 - The HUD no longer logs "Unknown Painter type" at login.
+- The fallen star sprite had a missing row under its top point; the point now joins the arms. The "A Wish Caught" and "Her Name" stickers show a bottle o' enchanting and a name tag instead of a fallen star, so no sticker is a star inside the gold star (D-312).
+- The Wilds no longer sits at the bottom of the quest book: hubs follow the acts in the order they open (Wilds, Seasons & Kitchen, Bestiary, Market, Workshop, Co-op, Dungeons), and the locked Finale and Ascension move to the end (D-313).
 
 ### Changed
 - Polish (P12): a title card and chime when an event night falls, a countdown to the next event on quiet nights, festival pennant next to the date while the season festival is open, and an island birthday each season with fireworks and a cake.

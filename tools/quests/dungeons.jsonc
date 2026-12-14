@@ -7,7 +7,7 @@
 // y 4 burning (act 5), y 6 End (act 6). Design: docs/knowledge/hub-dungeons.md.
 {
   "key": "dungeons",
-  "order": 24,
+  "order": 26,
   "icon": "dimdungeons:item_portal_key",
   "title": { "en": "Dungeons", "pt": "Masmorras" },
   "subtitle": { "en": "Keys, bosses and loot worth the fight", "pt": "Chaves, chefes e saque que vale a luta" },

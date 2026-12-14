@@ -1,4 +1,4 @@
-> **Summary.** The Workshop hub chapter (P10, owned by L12, order 25, 2026-12-12): one row of automation milestones per act, each a goal only a running machine line can meet. Covers why it exists, the Act II row, the row layout by act (D-180) and what was checked. Decision D-121; the act 2 machines behind it are in [act2-smeltery.md](act2-smeltery.md#expansion-p10-l12).
+> **Summary.** The Workshop hub chapter (P10, owned by L12, order 24, 2026-12-12): one row of automation milestones per act, each a goal only a running machine line can meet. Covers why it exists, the Act II row, the row layout by act (D-180) and what was checked. Decision D-121; the act 2 machines behind it are in [act2-smeltery.md](act2-smeltery.md#expansion-p10-l12).
 
 # Workshop hub
 

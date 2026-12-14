@@ -2,7 +2,7 @@
 
 # Hub: Seasons & Kitchen
 
-The chapter `seasons_kitchen` (order 21, `tools/quests/seasons_kitchen.jsonc`) sits next to the Bestiary and the Market. The Welcome quest *seasons* points to it. It opens in Act 1 and keeps giving goals in every later act, because each festival comes back every in-game year.
+The chapter `seasons_kitchen` (order 21, `tools/quests/seasons_kitchen.jsonc`) sits between the Wilds and the Bestiary (D-313). The Welcome quest *seasons* points to it. It opens in Act 1 and keeps giving goals in every later act, because each festival comes back every in-game year.
 
 ## The Island Almanac (D-047)
 

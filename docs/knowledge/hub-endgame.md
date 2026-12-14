@@ -24,7 +24,7 @@
 ## Fair fights (D-100)
 `EntityEvents.spawned` scales a `cataclysm:the_harbinger`, `ignis` or `netherite_monstrosity` tagged `modpack_last_gate` or `modpack_ascension`: max health x0.6 alone, x0.8 for two, x1.0 for three, +0.15 per player past three (non-spectators within 48 blocks), then tags it `modpack_scaled` so a reload does not scale it twice. Wild bosses keep their stock health.
 
-## Chapter "Ascension" (order 8)
+## Chapter "Ascension" (order 31)
 Row 1: The Monument (checkmark) → The Key That Comes Back (pearl, NBT) → Ascension I to IV (stage tasks; rewards XP, two totems, an enchanted golden apple, a dragon egg). Row 2, optional: Tell the Others (`/act6 chronicle`), The Board, The Assembler Matrix (ExtendedAE), Endless Cobblestone (MEGA bulk cell), 256 Million, A Shell Farm (64 shells; shulker duplication). Row 3, optional (P10 L16, D-162): Chaos Tithe (four medium chaos fragments, paid every 10th wave), The Heart of the Island (1,000,000,000 FE; a reactor goal).
 
 ## Data

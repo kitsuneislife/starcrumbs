@@ -4,7 +4,7 @@
 // Design: docs/knowledge/act6-end.md.
 {
   "key": "finale",
-  "order": 7,
+  "order": 30,
   "icon": "gateways:gate_pearl{gateway:\"modpack:last_gate\"}",
   "title": { "en": "Finale", "pt": "Final" },
   "subtitle": { "en": "The story you lived together", "pt": "A história que vocês viveram juntos" },

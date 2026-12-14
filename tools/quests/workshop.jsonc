@@ -9,7 +9,7 @@
 // Island Contracts, not here.
 {
   "key": "workshop",
-  "order": 25,
+  "order": 24,
   "icon": "create:mechanical_crafter",
   "title": { "en": "Workshop", "pt": "Oficina" },
   "subtitle": { "en": "Let the machines do it", "pt": "Deixe as máquinas trabalharem" },

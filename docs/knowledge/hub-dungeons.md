@@ -19,7 +19,7 @@ Bosses: Ignis and the Netherite Monstrosity (act 4) pay an advanced key per repe
 - **Salvage feeds the farm (P10 L14, D-137).** Rare material keys imperium essence and epic material supremium essence; the act 4 quests `rare_salvage` and `supremium` depend on `salvage` and `epic_salvage`. YUNG fortress chests now also roll Iron's Nether loot (D-140).
 - **Lootr (D-082).** Defaults: every DD chest is per player; keys make fresh dungeons, so no refresh.
 
-## Quests (`dungeons`, order 24)
+## Quests (`dungeons`, order 26)
 | Key | Row | Kind | Pays |
 |---|---|---|---|
 | `intro` | 0 | checkmark after `act3_slime_brass/dungeon_portal` | 20 xp |

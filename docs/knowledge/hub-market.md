@@ -1,4 +1,4 @@
-> **Summary.** The hub Market (`tools/quests/market.jsonc`, order 22) as of P11 lote L21: emerald shop offers by act, and the Island Contracts, repeatable bulk orders that pay emeralds and time savers once per team per real hour. Prices, income bounds and reasons are here; decisions D-033 (shop), D-087 (contracts) and D-210 (the Act 5 additions). Balanced on paper, not playtested [unverified in game].
+> **Summary.** The hub Market (`tools/quests/market.jsonc`, order 23) as of P11 lote L21: emerald shop offers by act, and the Island Contracts, repeatable bulk orders that pay emeralds and time savers once per team per real hour. Prices, income bounds and reasons are here; decisions D-033 (shop), D-087 (contracts) and D-210 (the Act 5 additions). Balanced on paper, not playtested [unverified in game].
 
 # Hub Market
 
